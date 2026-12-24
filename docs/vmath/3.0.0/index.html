@@ -8,6 +8,7 @@
   <title>vmath 3.0.0 API · Nim Directory</title>
   <meta name="description" content="vmath 3.0.0 API reference. 1 modules and 517 exported symbols. Compiler documentation.">
   <link rel="canonical" href="https://nimble.eu.org/docs/vmath/3.0.0/">
+  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/vmath/3.0.0/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="vmath 3.0.0 API · Nim Directory">
@@ -26,7 +27,7 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -87,11 +88,11 @@
     <details><summary>Inspect changes</summary><ul><li><code>− src/vmath.nim · <span class="hljs-keyword">proc</span> lookAt[T](eye, center, up: <span class="hljs-type">GVec3</span>[T]): <span class="hljs-type">GMat4</span>[T] <span class="hljs-meta">{.deprecated: &quot;Wrong coordinate system. Use toAngles(eye, center).fromAngles() instead to get right-handed-z-forward coordinate system&quot;,
     inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> lookAt[T](eye, center, up: <span class="hljs-type">GVec3</span>[T]): <span class="hljs-type">GMat4</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>− src/vmath.nim · <span class="hljs-keyword">proc</span> lookAt[T](eye, center: <span class="hljs-type">GVec3</span>[T]): <span class="hljs-type">GMat4</span>[T] <span class="hljs-meta">{.deprecated: &quot;Wrong coordinate system. Use toAngles(eye, center).fromAngles() instead to get right-handed-z-forward coordinate system&quot;,
     inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> lookAt[T](eye, center: <span class="hljs-type">GVec3</span>[T]): <span class="hljs-type">GMat4</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> `*`[T](a, b: <span class="hljs-type">GMat2</span>[T]): <span class="hljs-type">GMat2</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> `*`[T](a: <span class="hljs-type">GVec4</span>[T]; b: <span class="hljs-type">GVec3</span>[T]): <span class="hljs-type">GVec3</span>[T] <span class="hljs-meta">{.inline, inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> mat4(m: <span class="hljs-type">DMat4</span>): <span class="hljs-type">Mat4</span> <span class="hljs-meta">{.inline, inline, raises: [], tags: [], forbids: [].}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> mat4(m: <span class="hljs-type">Mat4</span>): <span class="hljs-type">Mat4</span> <span class="hljs-meta">{.inline, inline, raises: [], tags: [], forbids: [].}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> dmat4(m: <span class="hljs-type">Mat4</span>): <span class="hljs-type">DMat4</span> <span class="hljs-meta">{.inline, inline, raises: [], tags: [], forbids: [].}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> dmat4(m: <span class="hljs-type">DMat4</span>): <span class="hljs-type">DMat4</span> <span class="hljs-meta">{.inline, inline, raises: [], tags: [], forbids: [].}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> transpose[T](a: <span class="hljs-type">GMat2</span>[T]): <span class="hljs-type">GMat2</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> determinant[T](a: <span class="hljs-type">GMat2</span>[T]): T <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> inverse[T](a: <span class="hljs-type">GMat2</span>[T]): <span class="hljs-type">GMat2</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> toAngles[T](m: <span class="hljs-type">GVec4</span>[T]): <span class="hljs-type">GVec3</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> quatInverse[T](q: <span class="hljs-type">GVec4</span>[T]): <span class="hljs-type">GVec4</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> slerp[T](a, b: <span class="hljs-type">GVec4</span>[T]; t: T): <span class="hljs-type">GVec4</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> quatRotateX[T](angle: T): <span class="hljs-type">GVec4</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> quatRotateY[T](angle: T): <span class="hljs-type">GVec4</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> quatRotateZ[T](angle: T): <span class="hljs-type">GVec4</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> quatMultiply[T](a: <span class="hljs-type">GVec4</span>[T]; b: <span class="hljs-type">GVec4</span>[T]): <span class="hljs-type">GVec4</span>[T] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/vmath.nim · <span class="hljs-keyword">proc</span> quatRotate[T](q: <span class="hljs-type">GVec4</span>[T]; v: <span class="hljs-type">GVec3</span>[T]): <span class="hljs-type">GVec3</span>[T] <span class="hljs-meta">{.inline.}</span></code></li></ul></details></section>
-    </div></div></div>
+    </div></div></div><p class="md-link"><a href="/docs/vmath/3.0.0/index.md">View Markdown</a></p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -99,6 +100,7 @@
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

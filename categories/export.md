@@ -1,0 +1,7 @@
+# export packages
+
+1 packages · 0 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [exporttosqlite3](https://nimble.eu.org/pkg/exporttosqlite3.md): Export Nim functions to sqlite3 (archived) · Nim >= 1.4.0

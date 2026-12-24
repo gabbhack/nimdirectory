@@ -1,0 +1,72 @@
+# database packages
+
+66 packages · 16 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [norm](https://nimble.eu.org/pkg/norm.md): Nim ORM. · Nim >= 1.4.0
+- [ormin](https://nimble.eu.org/pkg/ormin.md): Prepared SQL statement generator. A lightweight ORM. · Nim >= 2.0.0
+- [allographer](https://nimble.eu.org/pkg/allographer.md): A Nim query builder library inspired by Laravel/PHP and Orator/Python · stable v0.32.1 · Nim >= 2.0.0
+- [gatabase](https://nimble.eu.org/pkg/gatabase.md): Postgres Database ORM for Nim · Nim >= 1.2.6
+- [nimongo](https://nimble.eu.org/pkg/nimongo.md): MongoDB driver in pure Nim language with synchronous and asynchronous I/O support · stable v0.2.0
+- [tiny\_sqlite](https://nimble.eu.org/pkg/tiny_sqlite.md): A thin SQLite wrapper with proper type safety · Nim >= 1.4.8
+- [asyncpg](https://nimble.eu.org/pkg/asyncpg.md): Asynchronous PostgreSQL driver for Nim Language. · Nim >= 0.16.0
+- [sqliteral](https://nimble.eu.org/pkg/sqliteral.md): A high level SQLite API for Nim · stable 6.0.0 · Nim >= 2.0
+- [flatdb](https://nimble.eu.org/pkg/flatdb.md): small/tiny, flatfile, jsonl based, inprogress database for nim · Nim >= 0.17.0
+- [LimDB](https://nimble.eu.org/pkg/LimDB.md): A wrapper for LMDB the Lightning Memory-Mapped Database · Nim >= 0.20.0
+- [rocksdb](https://nimble.eu.org/pkg/rocksdb.md): A wrapper for Facebook's RocksDB, an embeddable, persistent key-value store for fast storage · Nim >= 2.0
+- [ndb](https://nimble.eu.org/pkg/ndb.md): A db\_sqlite fork with a proper typing · Nim >= 0.19.0
+- [nio](https://nimble.eu.org/pkg/nio.md): Low Overhead Numerical/Native IO library & tools · stable 0.8.0 · Nim >= 1.6.12
+- [tinypool](https://nimble.eu.org/pkg/tinypool.md): A minimalistic connection pooling package · Nim >= 1.6.4
+- [db\_connector](https://nimble.eu.org/pkg/db_connector.md): Unified database connector. · Nim >= 1.7.3
+- [sqlite3\_abi](https://nimble.eu.org/pkg/sqlite3_abi.md): A wrapper for SQLite · Nim >= 0.18.1
+- [db\_clickhouse](https://nimble.eu.org/pkg/db_clickhouse.md): ClickHouse Nim interface · Nim >= 0.19.0
+- [koutendb](https://nimble.eu.org/pkg/koutendb.md): Locality-aware NoSQL document/vector database built around rings and orbit-inspired retrieval. · stable v0.15.2 · Nim >= 2.0.0
+- [wavecore](https://nimble.eu.org/pkg/wavecore.md): Client and server database and networking utils · Nim >= 1.2.6
+- [easy\_sqlite3](https://nimble.eu.org/pkg/easy_sqlite3.md): Yet another SQLite wrapper for Nim. · stable v0.1.11 · Nim >= 1.4.2
+- [csvql](https://nimble.eu.org/pkg/csvql.md): csvql. · stable 3.0 · Nim >= 1.0.2
+- [kdb](https://nimble.eu.org/pkg/kdb.md): Nim structs to work with Kdb in type-safe manner and low-level Nim to Kdb bindings · Nim >= 1.2.0
+- [leveldb](https://nimble.eu.org/pkg/leveldb.md): LevelDB bindings · Nim >= 1.4.0
+- [lowdb](https://nimble.eu.org/pkg/lowdb.md): Low level db\_sqlite and db\_postgres forks with a proper typing · Nim >= 2.0.0
+- [cassandra](https://nimble.eu.org/pkg/cassandra.md): Bindings to Cassandra DB driver
+- [simpledb](https://nimble.eu.org/pkg/simpledb.md): A simple NoSQL JSON document database · stable v0.1.2 · Nim >= 2.0.0
+- [surrealdb](https://nimble.eu.org/pkg/surrealdb.md): SurrealDB driver for Nim · Nim >= 2.0.0
+- [asyncredis](https://nimble.eu.org/pkg/asyncredis.md): Pure Nim asyncronous driver for Redis DB · Nim >= 2.0
+- [dbschema](https://nimble.eu.org/pkg/dbschema.md): Database schema migration library for Nim language. · Nim >= 0.17.2
+- [nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md): Bindings and a high-level interface with DSL for the YottaDB NoSQL database · stable v0.5.4 · Nim >= 2.2.4
+- [sophia](https://nimble.eu.org/pkg/sophia.md): Nim wrapper of the Sophia key/value store
+- [mongo](https://nimble.eu.org/pkg/mongo.md): Bindings and a high-level interface for MongoDB
+- [orient](https://nimble.eu.org/pkg/orient.md): OrientDB driver written in pure Nim, uses the OrientDB 2.0 Binary Protocol with Binary Serialization.
+- [qt5\_qtsql](https://nimble.eu.org/pkg/qt5_qtsql.md): Binding for Qt 5's Qt SQL library that integrates with the features of the Nim language. Uses one API for multiple database engines.
+- [mongopool](https://nimble.eu.org/pkg/mongopool.md): MongoDb pooled driver · stable v1.0.1 · Nim >= 1.0.0
+- [torm](https://nimble.eu.org/pkg/torm.md): Tiny object relational mapper (torm) for SQLite in Nim. · Nim >= 1.4.1
+- [boogie](https://nimble.eu.org/pkg/boogie.md): A suite of WAL-based data stores · Nim >= 2.0.0
+- [crossdb](https://nimble.eu.org/pkg/crossdb.md): CrossDB Driver for Nim · Nim >= 2.0.0
+- [db](https://nimble.eu.org/pkg/db.md): Unified db access module, providing a single library module to access the db\_sqlite, db\_mysql and db\_postgres modules. · stable 1.1.0
+- [triplets](https://nimble.eu.org/pkg/triplets.md): The Nim bindings for linksplatform/Data.Triplets.Kernel. · stable csharp\_0.1.1
+- [zfdbms](https://nimble.eu.org/pkg/zfdbms.md): Simple database generator, connector and query tools. · stable v0.2.3 · Nim >= 2.0.0
+- [couchdb](https://nimble.eu.org/pkg/couchdb.md): A library for managing your CouchDB. Easy & comfortably to use. · Nim >= 1.4.0
+- [duckdb](https://nimble.eu.org/pkg/duckdb.md): Bindings for DuckDB analytical database · Nim >= 2.2.0
+- [ozark](https://nimble.eu.org/pkg/ozark.md): A magical ORM for Nim · Nim >= 2.0.0
+- [calibre](https://nimble.eu.org/pkg/calibre.md): Calibre Database Lib for Nim · Nim >= 0.20.0
+- [ladybug](https://nimble.eu.org/pkg/ladybug.md): A wrapper for LadybugDB: an embedded graph database built for query speed and scalability. · Nim >= 2.2.10
+- [libsql](https://nimble.eu.org/pkg/libsql.md): Nim binding for libSQL - an open source, open contribution fork of SQLite · Nim >= 2.0.0
+- [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
+- [tlv](https://nimble.eu.org/pkg/tlv.md): Simplified TLV parsing for nim. · Nim >= 1.6.6
+- [couchdbapi](https://nimble.eu.org/pkg/couchdbapi.md): Apache CouchDb driver (REST API) for nim lang. · stable v0.3.1 · Nim >= 2.0.0
+- [ndbex](https://nimble.eu.org/pkg/ndbex.md): extension modules for Nim's 'db\_\*' modules
+- [valkey](https://nimble.eu.org/pkg/valkey.md): Pure Nim async client for Valkey (Redis-compatible database), forked from nim-lang/redis · Nim >= 2.0.0
+- [db\_presto](https://nimble.eu.org/pkg/db_presto.md): prestodb simple connector · stable 1.1.0 · Nim >= 0.18.0
+- [greskewel](https://nimble.eu.org/pkg/greskewel.md): Embedded Postgres in a Box · Nim >= 2.0.0
+- [duquack](https://nimble.eu.org/pkg/duquack.md): Nim interface to DuckDB / Quack and samples, including duQuack server. · Nim >= 2.2.10
+- [firebird](https://nimble.eu.org/pkg/firebird.md): firebird/fbclient is a Nim binding for Firebird database (available for Linux, macOS and Windows) · Nim >= 2.0.0
+- [nimql](https://nimble.eu.org/pkg/nimql.md): A declarative logic interpreter written in Nim, very similar in spirit to Prolog: it is an SLD resolution engine (unification + backtracking) featuring a knowledge base of facts and rules. · stable v1.0.1 · Nim >= 2.2.4
+- [njsdb](https://nimble.eu.org/pkg/njsdb.md): NJSDB - Nim JSON SQLite Database - A simple NoSQL JSON document database · Nim >= 2.0.0
+- [exa](https://nimble.eu.org/pkg/exa.md): Ergonomic database connectors for Nim. · Nim >= 2.0.0
+- [litestore](https://nimble.eu.org/pkg/litestore.md): A lightweight, self-contained, RESTful, searchable, multi-format NoSQL document store · Nim >= 2.0.0
+- [NimDBX](https://nimble.eu.org/pkg/NimDBX.md): Fast persistent key-value store, based on libmdbx (archived) · Nim >= 1.4.2
+- [waterpark](https://nimble.eu.org/pkg/waterpark.md): Thread-safe database connection pools (archived) · stable 0.1.7 · Nim >= 1.6.8
+- [db\_wrapper](https://nimble.eu.org/pkg/db_wrapper.md): this libraly able to use database/sql of Go (archived) · Nim >= 1.0.0
+- [respite](https://nimble.eu.org/pkg/respite.md): Redis protocol backed by SQLite (archived) · stable 0.1.0 · Nim >= 1.6.10
+- [exporttosqlite3](https://nimble.eu.org/pkg/exporttosqlite3.md): Export Nim functions to sqlite3 (archived) · Nim >= 1.4.0
+- [migrate](https://nimble.eu.org/pkg/migrate.md): A simple database migration utility for Nim. (archived) · Nim >= 0.14.0

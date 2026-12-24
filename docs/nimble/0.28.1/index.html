@@ -8,6 +8,7 @@
   <title>nimble 0.28.1 API · Nim Directory</title>
   <meta name="description" content="nimble 0.28.1 API reference. 51 modules and 795 exported symbols. Source index.">
   <link rel="canonical" href="https://nimble.eu.org/docs/nimble/0.28.1/">
+  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/nimble/0.28.1/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="nimble 0.28.1 API · Nim Directory">
@@ -26,7 +27,7 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -129,11 +130,11 @@
   pkgVersionTable*: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>]
   gitErrors*: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
   lockFileDeps*: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">LockFileDep</span>]</code></li><li><code>− src/nimblepkg/nimenv.nim · <span class="hljs-keyword">proc</span> useNimFromDir(options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, realDir: <span class="hljs-type">string</span>, v: <span class="hljs-type">VersionRange</span>, tryCompiling = <span class="hljs-literal">false</span>)</code></li><li><code>− src/nimblepkg/packageinfo.nim · <span class="hljs-keyword">proc</span> getPackage(pkg: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, resPkg: <span class="hljs-keyword">var</span> <span class="hljs-type">Package</span>, ignorePackageCache = <span class="hljs-literal">false</span>): <span class="hljs-type">bool</span></code></li><li><code>− src/nimblepkg/packageinfotypes.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">PackageDependenciesInfo</span> = <span class="hljs-keyword">tuple</span>[deps: <span class="hljs-type">HashSet</span>[<span class="hljs-type">PackageInfo</span>], pkg: <span class="hljs-type">PackageInfo</span>]</code></li><li><code>+ src/nimblepkg/checksums.nim · <span class="hljs-keyword">proc</span> warnIfNotLocked(pkg: <span class="hljs-type">string</span>, checksum, locked: <span class="hljs-type">Sha1Hash</span>)</code></li><li><code>+ src/nimblepkg/download.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">HttpNotFoundError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">HttpRequestError</span></code></li><li><code>+ src/nimblepkg/download.nim · <span class="hljs-keyword">proc</span> isDownloadOf(pkgDir, cloneDir, url: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">bool</span></code></li><li><code>+ src/nimblepkg/downloadnim.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">NimArchive</span> = <span class="hljs-keyword">tuple</span>[url, digest: <span class="hljs-type">string</span>]</code></li><li><code>+ src/nimblepkg/downloadnim.nim · <span class="hljs-keyword">proc</span> downloadNimArchive(url, digest: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.async.}</span></code></li><li><code>+ src/nimblepkg/downloadnim.nim · <span class="hljs-keyword">proc</span> getBinaryFromReleases( releases: <span class="hljs-type">JsonNode</span>, version: <span class="hljs-type">Version</span>, platform: <span class="hljs-type">string</span></code></li><li><code>+ src/nimblepkg/nimblesolver.nim · <span class="hljs-keyword">proc</span> warnAboutOtherSources(satResult: <span class="hljs-type">SATResult</span>, options: <span class="hljs-type">Options</span>)</code></li><li><code>+ src/nimblepkg/nimblesolver.nim · <span class="hljs-keyword">proc</span> warnAboutLockChecksums(satResult: <span class="hljs-type">SATResult</span>)</code></li><li><code>+ src/nimblepkg/publish.nim · <span class="hljs-keyword">proc</span> saveToken(path, token: <span class="hljs-type">string</span>)</code></li><li><code>+ src/nimblepkg/publish.nim · <span class="hljs-keyword">proc</span> loadToken(path: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></li><li><code>+ src/nimblepkg/publish.nim · <span class="hljs-keyword">proc</span> gitWithPushToken(args: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></li><li><code>+ src/nimblepkg/publish.nim · <span class="hljs-keyword">template</span> withPushToken(token: <span class="hljs-type">string</span>, body: untyped)</code></li><li><code>+ src/nimblepkg/publish.nim · <span class="hljs-keyword">proc</span> pushCmd(user, branch: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></li><li><code>+ src/nimblepkg/urls.nim · <span class="hljs-keyword">proc</span> sameRepoUrl(a, b: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></li></ul></details></section>
-    </div></div></div>
+    </div></div></div><p class="md-link"><a href="/docs/nimble/0.28.1/index.md">View Markdown</a></p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -141,6 +142,7 @@
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

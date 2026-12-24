@@ -1,0 +1,95 @@
+# gui packages
+
+89 packages · 23 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [nimx](https://nimble.eu.org/pkg/nimx.md): Cross-platform GUI framework
+- [nigui](https://nimble.eu.org/pkg/nigui.md): NiGui is a cross-platform, desktop GUI toolkit using native widgets. · stable v0.2.8 · Nim >= 1.0.0
+- [owlkettle](https://nimble.eu.org/pkg/owlkettle.md): A declarative user interface framework based on GTK · stable v3.1.0 · Nim >= 1.6.0
+- [wNim](https://nimble.eu.org/pkg/wNim.md): Nim's Windows GUI Framework. · Nim >= 1.4.0
+- [Neel](https://nimble.eu.org/pkg/Neel.md): A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities. · stable v2.2.0 · Nim >= 2.2.12
+- [ui](https://nimble.eu.org/pkg/ui.md): A wrapper for libui · Nim >= 0.19.4
+- [uing](https://nimble.eu.org/pkg/uing.md): Bindings for the libui-ng C library. Fork of ui. · stable 0.8.2 · Nim >= 1.2.0
+- [nimqml](https://nimble.eu.org/pkg/nimqml.md): Qt Qml bindings · stable 0.9.3 · Nim >= 1.2.0
+- [nimview](https://nimble.eu.org/pkg/nimview.md): Nim / Python / C library to run webview with HTML/JS as UI · stable 0.4.2 · Nim >= 1.4.8
+- [webui](https://nimble.eu.org/pkg/webui.md): Nim wrapper for WebUI · stable 2.4.2 · Nim >= 1.2.0
+- [webgui](https://nimble.eu.org/pkg/webgui.md): Web Technologies based Crossplatform GUI, modified wrapper for modified webview.h · stable 0.9.0 · Nim >= 1.6.0
+- [koi](https://nimble.eu.org/pkg/koi.md): Immediate mode UI for Nim · Nim >= 2.2.4
+- [wxnim](https://nimble.eu.org/pkg/wxnim.md): Nim wrapper for wxWidgets. Also contains high-level genui macro · Nim >= 0.17.0
+- [webview](https://nimble.eu.org/pkg/webview.md): Nim bindings for https&#58;//github.com/zserge/webview, a cross platform single header webview library · Nim >= 0.17.2
+- [imguin](https://nimble.eu.org/pkg/imguin.md): Nim binding for Dear ImGui / CImGui · stable v1.89.4 · Nim >= 2.0.16
+- [uirelays](https://nimble.eu.org/pkg/uirelays.md): Native Nim UI library based on "relays" (dependency injection via global callbacks). Has Windows API, X11, Cocoa and SDL 3 support. · Nim >= 2.0.0
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.54.0 · Nim >= 2.2.12
+- [cssgrid](https://nimble.eu.org/pkg/cssgrid.md): pure Nim CSS Grid layout engine · Nim >= 1.2
+- [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.43.1 · Nim >= 2.2.12
+- [iup](https://nimble.eu.org/pkg/iup.md): Bindings for the IUP widget toolkit
+- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.0 · Nim >= 2.4.4
+- [nimrad](https://nimble.eu.org/pkg/nimrad.md): A Delphi-style RAD IDE with a visual form designer for building nimvcl applications · Nim >= 2.4.0
+- [sigui](https://nimble.eu.org/pkg/sigui.md): Easy to use and flexible UI framework in pure Nim · stable 0.3.2 · Nim >= 2.2.12
+- [silky](https://nimble.eu.org/pkg/silky.md): Silky immediate mode UI graphics. · stable 0.1.0 · Nim >= 2.2.4
+- [niup](https://nimble.eu.org/pkg/niup.md): IUP FFI bindings · Nim >= 1.6.0
+- [fidget2](https://nimble.eu.org/pkg/fidget2.md): Cross platform UI, with Figma API and OpenGL backend. · stable 0.1.2 · Nim >= 2.2.4
+- [seaqt](https://nimble.eu.org/pkg/seaqt.md): Generator-based bindings for Qt/QML
+- [xdo](https://nimble.eu.org/pkg/xdo.md): Nim GUI Automation Linux, simulate user interaction, mouse and keyboard. · Nim >= 1.6.0
+- [crowngui](https://nimble.eu.org/pkg/crowngui.md): Web Technologies based Crossplatform GUI Framework · Nim >= 1.1.1
+- [gtk2](https://nimble.eu.org/pkg/gtk2.md): Wrapper for gtk2, a feature rich toolkit for creating graphical user interfaces · stable v1.3 · Nim > 0.9.2
+- [nimbox](https://nimble.eu.org/pkg/nimbox.md): A Rustbox-inspired termbox wrapper · Nim >= 0.14.3
+- [nanovg](https://nimble.eu.org/pkg/nanovg.md): Nim wrapper for the C NanoVG antialiased vector graphics rendering library for OpenGL · Nim >= 1.6.4
+- [implot](https://nimble.eu.org/pkg/implot.md): Nim binding for ImPlot (CImPlot/ImGui/CImGui) · Nim >= 2.2.10
+- [nimvcl](https://nimble.eu.org/pkg/nimvcl.md): Delphi VCL-style UI library for Nim, drawn with SDL3 · Nim >= 2.4.0
+- [nsdl3](https://nimble.eu.org/pkg/nsdl3.md): High level SDL 3.0 shared library wrapper · stable 0.9.12
+- [denim\_ui](https://nimble.eu.org/pkg/denim_ui.md): The Denim UI library · Nim >= 1.4.0
+- [notifishower](https://nimble.eu.org/pkg/notifishower.md): Small program to draw notifications on the screen in a highly customisable way · Nim >= 1.2.6
+- [autome](https://nimble.eu.org/pkg/autome.md): Write GUI automation scripts with Nim · Nim >= 0.11.2
+- [nimgui](https://nimble.eu.org/pkg/nimgui.md): bindings to cimgui - https&#58;//github.com/cimgui/cimgui · Nim >= 0.19.0
+- [nimtk](https://nimble.eu.org/pkg/nimtk.md): High-level Tk wrapper for Nim · Nim >= 2.0.0
+- [fltk](https://nimble.eu.org/pkg/fltk.md): The Fast-Light Tool Kit · Nim >= 0.18.0
+- [notifications](https://nimble.eu.org/pkg/notifications.md): Library for displaying notifications on the desktop · Nim >= 0.12.0
+- [libtray](https://nimble.eu.org/pkg/libtray.md): Wrapper for dmikushin/tray · Nim >= 2.0.0
+- [happyx-ui](https://nimble.eu.org/pkg/happyx-ui.md): UI library for HappyX web framework · Nim >= 1.6.14
+- [jazzy\_desktop](https://nimble.eu.org/pkg/jazzy_desktop.md): Build lightning-fast, cross-platform desktop applications using Nim and modern web technologies. · stable v0.1.1 · Nim >= 2.0.0
+- [buju](https://nimble.eu.org/pkg/buju.md): buju (布局) is a simple layout engine, based on layout.h · Nim >= 1.6.0
+- [nimblegui](https://nimble.eu.org/pkg/nimblegui.md): A simple GUI front for Nimble. · Nim >= 1.2.0
+- [NimbleImGui](https://nimble.eu.org/pkg/NimbleImGui.md): ImGui Frontend for Nimble · Nim >= 1.4.2
+- [AntTweakBar](https://nimble.eu.org/pkg/AntTweakBar.md): nim wrapper around the AntTweakBar c library · stable v1.0.2 · Nim >= 0.12.0
+- [tinyfiledialogs](https://nimble.eu.org/pkg/tinyfiledialogs.md): TinyFileDialogs for Nim. · Nim >= 1.6.0
+- [clay\_board\_style\_system](https://nimble.eu.org/pkg/clay_board_style_system.md): A CSS-inspired primitive engine for native GUI toolkits. · stable v0.10.0 · Nim >= 2.2.0
+- [imnotify](https://nimble.eu.org/pkg/imnotify.md): A notifications library for Dear ImGui · Nim >= 1.6.5
+- [metalx](https://nimble.eu.org/pkg/metalx.md): metal bindings · Nim >= 2.0.10
+- [rdgui](https://nimble.eu.org/pkg/rdgui.md): A modular GUI toolkit for rapid · Nim >= 1.0.2
+- [dialogs](https://nimble.eu.org/pkg/dialogs.md): wraps GTK+ or Windows' open file dialogs
+- [libGTK4](https://nimble.eu.org/pkg/libGTK4.md): A full-featured wrapper for the GTK4 library in the Nim programming language · stable v1.4 · Nim >= 2.2.6
+- [luigi](https://nimble.eu.org/pkg/luigi.md): Nim bindings for the barebones single-header GUI library for Win32, X11, and Essence: Luigi. · Nim >= 1.2.0
+- [wChart](https://nimble.eu.org/pkg/wChart.md): Chart plugin for wNim.
+- [kdialog](https://nimble.eu.org/pkg/kdialog.md): KDialog Qt5 Wrapper, easy API, KISS design · Nim >= 0.20.0
+- [xgui](https://nimble.eu.org/pkg/xgui.md): XGui is a tool for nigui that imports xml files and turns them into nim at compile-time. · stable v0.2.0 · Nim >= 2.0.0
+- [kiwiberry](https://nimble.eu.org/pkg/kiwiberry.md): Nim port of Kiwi/C++ · Nim >= 2.0.0
+- [pugl](https://nimble.eu.org/pkg/pugl.md): PUGL plugin graphics bindings · Nim >= 2.0.2
+- [impeller](https://nimble.eu.org/pkg/impeller.md): Bindings to Flutter's 2D vector graphics renderer · Nim >= 2.0.0
+- [nimwin](https://nimble.eu.org/pkg/nimwin.md): Platform Agnostic Windowing Library for Nim · Nim >= 1.6.6
+- [oldgtk3](https://nimble.eu.org/pkg/oldgtk3.md): Low level bindings for GTK3 related libraries · Nim >= 0.17.0
+- [chatgptclient](https://nimble.eu.org/pkg/chatgptclient.md): Native gui client for OpenAI chatgpt · stable 0.1.2 · Nim ^= 2.0.0
+- [nsdl2](https://nimble.eu.org/pkg/nsdl2.md): High level SDL 2.0 shared library wrapper · stable 0.9.10
+- [wZeeGrid](https://nimble.eu.org/pkg/wZeeGrid.md): Grid plugin for wNim.
+- [wdgui](https://nimble.eu.org/pkg/wdgui.md): Nim GUI library on top of SDL3 modelled on WD-style controls and API · Nim >= 2.0.0
+- [hexclock](https://nimble.eu.org/pkg/hexclock.md): Hex clock made in SDL and Nim · Nim >= 1.4.8
+- [denim\_ui\_canvas](https://nimble.eu.org/pkg/denim_ui_canvas.md): HTML Canvas backend for the denim ui engine · Nim >= 1.4.0
+- [denim\_ui\_cairo](https://nimble.eu.org/pkg/denim_ui_cairo.md): Cairo backend for the denim ui engine · Nim >= 1.4.2
+- [gintro](https://nimble.eu.org/pkg/gintro.md): High level GObject-Introspection based GTK4/GTK3 bindings (Nim 2.x compatible) · Nim >= 2.0.0
+- [nimclutter](https://nimble.eu.org/pkg/nimclutter.md): Nim bindings for Clutter toolkit. · Nim >= 0.18.0
+- [nimino\_core](https://nimble.eu.org/pkg/nimino_core.md): Nimino application framework: app lifecycle, typed RPC, profiles, downloads, navigation and permission policy over native WebViews · stable v0.2.9 · Nim >= 2.2.0
+- [nimino\_native](https://nimble.eu.org/pkg/nimino_native.md): Thin native Window/WebView layer for Nimino: Win32 + WebView2, GTK 4 + WebKitGTK 6.0, and AppKit + WKWebView · stable v0.2.9 · Nim >= 2.2.0
+- [nimino\_wsl](https://nimble.eu.org/pkg/nimino_wsl.md): Authenticated WSL client / Windows host transport for Nimino: Nim application logic in WSL, GUI ownership in a WebView2 host process · stable v0.2.9 · Nim >= 2.2.0
+- [nsdl1](https://nimble.eu.org/pkg/nsdl1.md): High level SDL 1.2 shared library wrapper · stable 0.9.6
+- [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md): Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies. · stable v0.5.4 · Nim >= 2.4.2
+- [hashbrowns](https://nimble.eu.org/pkg/hashbrowns.md): Small GUI utility for hashing files or mass hashing directories · Nim >= 1.6
+- [nimx2](https://nimble.eu.org/pkg/nimx2.md): GUI framework
+- [pdcurses](https://nimble.eu.org/pkg/pdcurses.md): Nim wrapper for PDCurses
+- [powernim](https://nimble.eu.org/pkg/powernim.md): Basic power menu for Linux (with systemd)
+- [yukiko](https://nimble.eu.org/pkg/yukiko.md): The Nim GUI asynchronous framework based on SDL2.
+- [nodesnim](https://nimble.eu.org/pkg/nodesnim.md): The Nim GUI/2D framework based on OpenGL and SDL2. (archived) · stable stable-0.4.2
+- [native\_dialogs](https://nimble.eu.org/pkg/native_dialogs.md): Implements framework-agnostic native operating system dialogs calls (archived) · Nim >= 0.10.0
+- [uibuilder](https://nimble.eu.org/pkg/uibuilder.md): UI building with Gnome's Glade (archived) · Nim >= 0.18.1
+- [fenstim](https://nimble.eu.org/pkg/fenstim.md): The most minimal cross-platform GUI library - in Nim. (archived) · Nim >= 1.0.0
+- [spinner](https://nimble.eu.org/pkg/spinner.md): Prebuilt components for the Fidget GUI library. (archived) · Nim >= 1.2.6

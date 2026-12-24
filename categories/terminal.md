@@ -1,0 +1,87 @@
+# terminal packages
+
+81 packages · 24 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.4.0 · Nim >= 2.2.4
+- [cligen](https://nimble.eu.org/pkg/cligen.md): Infer & generate command-line interface/option/argument parsers · stable 1.13.2 · Nim >= 1.4.0
+- [nimwave](https://nimble.eu.org/pkg/nimwave.md): A TUI -> GUI library · stable 1.2.1 · Nim >= 1.6.4
+- [illwill](https://nimble.eu.org/pkg/illwill.md): A curses inspired simple cross-platform console library for Nim · Nim >= 1.6.10
+- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.3 · Nim >= 2.0.0
+- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.19.2 · Nim >= 2.0.0
+- [lc](https://nimble.eu.org/pkg/lc.md): A post-modern, "multi-dimensional" configurable ls/file lister · stable 0.21.5 · Nim >= 1.6.0
+- [suru](https://nimble.eu.org/pkg/suru.md): A tqdm-style progress bar in Nim · Nim >= 1.4.0
+- [terminaltables](https://nimble.eu.org/pkg/terminaltables.md): terminal tables · Nim >= 0.19.4
+- [nancy](https://nimble.eu.org/pkg/nancy.md): Nancy - Nim fancy ANSI tables · Nim >= 1.0.0
+- [progress](https://nimble.eu.org/pkg/progress.md): A simple progress bar for Nim. · stable v1.1.1 · Nim >= 0.13.0
+- [wewbo](https://nimble.eu.org/pkg/wewbo.md): An interactive terminal application for streaming and downloading anime from various streaming sources. · stable 1.4.1
+- [nimmm](https://nimble.eu.org/pkg/nimmm.md): A terminal file manager written in nim · stable v0.5.0 · Nim >= 1.4.4
+- [textalot](https://nimble.eu.org/pkg/textalot.md): A High-Performance Terminal I/O & TUI Engine written in Nim
+- [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.18.0 · Nim >= 2.0.6
+- [termstyle](https://nimble.eu.org/pkg/termstyle.md): Easy to use styles for terminal output · Nim >= 0.17.2
+- [termui](https://nimble.eu.org/pkg/termui.md): Simple UI components for the terminal. · stable v0.1.11 · Nim >= 1.4.4
+- [procs](https://nimble.eu.org/pkg/procs.md): Unix process&system query&formatting library&multi-command CLI in Nim · stable 0.8.15 · Nim >= 1.6.0
+- [nimtetris](https://nimble.eu.org/pkg/nimtetris.md): A simple terminal tetris in Nim · stable v1.2.0 · Nim >= 1.2.2
+- [hldiff](https://nimble.eu.org/pkg/hldiff.md): A highlighter for diff -u-like output & port of Python difflib · stable 1.0.7 · Nim >= 0.20.2
+- [cap10](https://nimble.eu.org/pkg/cap10.md): A tool to capture and replay command line terminal sessions · Nim >= 2.0.0
+- [drawille](https://nimble.eu.org/pkg/drawille.md): Drawing in terminal with Unicode Braille characters. · Nim >= 0.17.0
+- [imgcat](https://nimble.eu.org/pkg/imgcat.md): See pictures in your console · Nim >= 1.0.0
+- [terminal\_graph](https://nimble.eu.org/pkg/terminal_graph.md): Pure-Nim terminal bar, line, XY, live, surface, and sparkline graphs · stable v0.1.2 · Nim >= 2.0.0
+- [dnd](https://nimble.eu.org/pkg/dnd.md): Drag and drop source / target · stable v0.7.0 · Nim >= 1.6.2
+- [nimf](https://nimble.eu.org/pkg/nimf.md): Search for files in a directory hierarchy. · Nim >= 2.0.0
+- [illwave](https://nimble.eu.org/pkg/illwave.md): A cross-platform terminal UI library · Nim >= 1.6.4
+- [metar](https://nimble.eu.org/pkg/metar.md): Read metadata from jpeg and tiff images. · stable v0.1.26 · Nim >= 2.2.4
+- [nimothello](https://nimble.eu.org/pkg/nimothello.md): A teminal othello (reversi) in Nim. · stable v1.0.0 · Nim >= 1.4.4
+- [terminal\_table](https://nimble.eu.org/pkg/terminal_table.md): Pure-Nim terminal table construction and rendering · stable v0.1.3 · Nim >= 2.0.0
+- [termbox](https://nimble.eu.org/pkg/termbox.md): Termbox wrapper.
+- [conio](https://nimble.eu.org/pkg/conio.md): .NET-inspired lightweight terminal library · Nim >= 0.18.0
+- [QRterm](https://nimble.eu.org/pkg/QRterm.md): A simple QR generator in your terminal. · stable v1.0.1 · Nim >= 1.6.0
+- [autotyper](https://nimble.eu.org/pkg/autotyper.md): Keyboard typing emulator · Nim >= 1.0.2
+- [rain](https://nimble.eu.org/pkg/rain.md): Rain simulation in your terminal · Nim >= 0.20.0
+- [terminal\_style](https://nimble.eu.org/pkg/terminal_style.md): ANSI styling and terminal-aware text utilities for Nim · stable v0.1.2 · Nim >= 2.0.0
+- [cliprompts](https://nimble.eu.org/pkg/cliprompts.md): Interactive CLI prompt library for Nim. Simple, typed, cross-platform, still cozy. · Nim >= 2.0.0
+- [ncurses](https://nimble.eu.org/pkg/ncurses.md): A wrapper for NCurses · Nim >= 0.19.0
+- [nimpretty\_t](https://nimble.eu.org/pkg/nimpretty_t.md): Use nimpretty with tab indentation. · stable v0.4.0 · Nim >= 2.0.4
+- [pnimrp](https://nimble.eu.org/pkg/pnimrp.md): simple terminal radio station player in nim making life easier · stable v0.3.1 · Nim >= 1.4.0
+- [tatui](https://nimble.eu.org/pkg/tatui.md): TATUÍ is a ergonomic, immediate-mode Terminal User Interface library for Nim. · stable v0.1.2 · Nim >= 2.0.0
+- [bearlibterminal](https://nimble.eu.org/pkg/bearlibterminal.md): Wrapper for the C\[++\] library BearLibTerminal · Nim >= 0.19.0
+- [webterminal](https://nimble.eu.org/pkg/webterminal.md): Very simple browser Javascript TTY web terminal · stable v0.0.2 · Nim >= 1.0.0
+- [colors](https://nimble.eu.org/pkg/colors.md): A simple, powerful terminal coloring and styling library akin to NPM \`colors\` · Nim >= 1.0.0
+- [nimcolor](https://nimble.eu.org/pkg/nimcolor.md): Color printing interface for nim · Nim >= 1.6.8
+- [nimo](https://nimble.eu.org/pkg/nimo.md): nano-inspired terminal text editor written in pure Nim. · stable v0.2.0 · Nim >= 2.0.0
+- [nivot](https://nimble.eu.org/pkg/nivot.md): nivot is a simple pivot library for nim. · Nim >= 2.2.0
+- [pinggraph](https://nimble.eu.org/pkg/pinggraph.md): Simple terminal ping graph · Nim >= 2.0.0
+- [prettyterm](https://nimble.eu.org/pkg/prettyterm.md): Make your terminal interfaces prettier! · Nim >= 1.6.0
+- [qwertycd](https://nimble.eu.org/pkg/qwertycd.md): Terminal UI based cd command · stable v0.1.3 · Nim >= 1.4.0
+- [asciigraph](https://nimble.eu.org/pkg/asciigraph.md): Console ascii line charts in pure nim · Nim >= 1.0.0
+- [paint](https://nimble.eu.org/pkg/paint.md): Colorize strings in a simple and clean way · Nim >= 2.0.0
+- [ttty](https://nimble.eu.org/pkg/ttty.md): Headless ANSI VT grid renderer · Nim >= 2.0
+- [hwylterm](https://nimble.eu.org/pkg/hwylterm.md): bringing some fun (hwyl) to the terminal · Nim >= 2.0.8
+- [lscolors](https://nimble.eu.org/pkg/lscolors.md): A library for colorizing paths according to LS\_COLORS · Nim >= 0.20.0
+- [ngum](https://nimble.eu.org/pkg/ngum.md): Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI. · stable v0.4.0 · Nim >= 2.0.0
+- [sshterm](https://nimble.eu.org/pkg/sshterm.md): SSH terminal for interactive sessions for Nim · Nim >= 2.0.0
+- [tabulator](https://nimble.eu.org/pkg/tabulator.md): Nim library for generating plain-text tables (with Unicode and ANSI code support) · stable v2.0.0 · Nim >= 1.6.0
+- [terminal\_layout](https://nimble.eu.org/pkg/terminal_layout.md): Pure-Nim terminal layout library with trees for hierarchies, panels and cards, lists with indentation, callouts and banners. · stable v0.1.3 · Nim >= 2.0.0
+- [terminal\_screen](https://nimble.eu.org/pkg/terminal_screen.md): Pure-Nim Terminal screen and cursor manipulation library providing alternate screen buffers, raw mode toggling, and terminal geometry detection. · stable v0.1.2 · Nim >= 2.0.0
+- [cozylogwriter](https://nimble.eu.org/pkg/cozylogwriter.md): Basic zero-dependency logging with automatic colors and styling for Nim. · Nim >= 2.0.0
+- [illview](https://nimble.eu.org/pkg/illview.md): Retained-mode, Turbo Vision-inspired TUI widget framework on chronos, with a declarative DSL and typed nim-brokers events · Nim >= 2.2.4
+- [illwill\_unsafe](https://nimble.eu.org/pkg/illwill_unsafe.md): A fork of John Novak (john@johnnovak.net)'s illwill package that is less safe numbers wise · Nim >= 0.20.0
+- [nim\_opentui](https://nimble.eu.org/pkg/nim_opentui.md): Nim bindings for OpenTUI native Zig core · Nim >= 2.0.0
+- [nimlist](https://nimble.eu.org/pkg/nimlist.md): View nim packages in your browser. · stable v0.1.5 · Nim >= 1.6.12
+- [nimprompt](https://nimble.eu.org/pkg/nimprompt.md): Terminal UI utilities: pretty tables, progress bars, spinners and user prompts · Nim >= 2.0.0
+- [nimsterm](https://nimble.eu.org/pkg/nimsterm.md): Windows-friendly terminal helpers that work in both Nim and NimScript. · Nim >= 1.6.0
+- [spinny](https://nimble.eu.org/pkg/spinny.md): Spinny is a tiny terminal spinner package for the Nim Programming Language. · Nim >= 1.0.0
+- [terminal\_deck](https://nimble.eu.org/pkg/terminal_deck.md): Meta package for eight pure-Nim terminal libraries: styling, screen control, status displays, tables, layouts, graphs, prompts, and widgets. · stable v0.1.0 · Nim >= 2.2.0
+- [terminal\_prompt](https://nimble.eu.org/pkg/terminal_prompt.md): Pure-Nim terminal input boxes, password masking, single-select, multi-select, and confirm prompts. · stable v0.1.3 · Nim >= 2.0.0
+- [terminal\_status](https://nimble.eu.org/pkg/terminal_status.md): Pure-Nim terminal spinners, single and multi-progress bars, and task step-trackers. · stable v0.1.2 · Nim >= 2.0.0
+- [terminal\_widgets](https://nimble.eu.org/pkg/terminal_widgets.md): Pure-Nim persistent, composable terminal controls and focus handling · stable v0.2.0 · Nim >= 2.0.0
+- [tide](https://nimble.eu.org/pkg/tide.md): Modular terminal editor framework · stable v1.0
+- [bestfetch](https://nimble.eu.org/pkg/bestfetch.md): a customizable, beautiful, and blazing fast system fetch · Nim >= 2.0.8
+- [nimterm](https://nimble.eu.org/pkg/nimterm.md): Terminal UI primitives for Nim applications
+- [spectra](https://nimble.eu.org/pkg/spectra.md): Spectra is a simple text coloring, styling and formatting library(terminal coloring).
+- [dashing](https://nimble.eu.org/pkg/dashing.md): Terminal dashboards. (archived) · Nim >= 0.17.2
+- [fab](https://nimble.eu.org/pkg/fab.md): Print fabulously in your terminal (archived) · stable v0.4.3 · Nim >= 0.19.0
+- [asciitables](https://nimble.eu.org/pkg/asciitables.md): terminal ascii tables for nim (archived) · Nim >= 0.19.0
+- [noxen](https://nimble.eu.org/pkg/noxen.md): highly customizable terminal boxes for nim! (archived) · Nim >= 2.0.0
+- [shellcmd](https://nimble.eu.org/pkg/shellcmd.md): Collection of Terminal commands to be used inside nim (archived) · stable v0.2.1 · Nim >= 2.0.2

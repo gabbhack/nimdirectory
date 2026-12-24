@@ -1,0 +1,80 @@
+# game packages
+
+74 packages · 11 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [nico](https://nimble.eu.org/pkg/nico.md): Nico game engine · Nim >= 1.4.0
+- [godot](https://nimble.eu.org/pkg/godot.md): Nim bindings for Godot Engine · Nim >= 0.17.3
+- [nimes](https://nimble.eu.org/pkg/nimes.md): NES emulator using SDL2, also compiles to JavaScript with emscripten. · Nim >= 0.12.0
+- [natu](https://nimble.eu.org/pkg/natu.md): Game Boy Advance development library · stable 0.1.2 · Nim >= 1.4.2
+- [gdext](https://nimble.eu.org/pkg/gdext.md): Nim for Godot GDExtension. A pure library and a CLI tool. · stable v0.17.1 · Nim >= 2.2.0
+- [nimgame2](https://nimble.eu.org/pkg/nimgame2.md): A simple 2D game engine for Nim language. · Nim >= 1.4.0
+- [neverwinter](https://nimble.eu.org/pkg/neverwinter.md): Neverwinter Nights 1 data accessor library · stable 2.4.2 · Nim >= 2.0.0
+- [sdl2\_nim](https://nimble.eu.org/pkg/sdl2_nim.md): Wrapper of the SDL 2 library for the Nim language. · Nim >= 0.12.0
+- [alasgar](https://nimble.eu.org/pkg/alasgar.md): Game Engine · Nim >= 2.2.0
+- [sokol](https://nimble.eu.org/pkg/sokol.md): sokol is a minimal cross-platform standalone graphics library · Nim >= 1.4.4
+- [c4](https://nimble.eu.org/pkg/c4.md): Game framework, modular and extensible · Nim >= 2.0
+- [csfml](https://nimble.eu.org/pkg/csfml.md): Bindings for Simple and Fast Multimedia Library (through CSFML) · stable v2.5.0
+- [kirpi](https://nimble.eu.org/pkg/kirpi.md): A lightweight 2D game framework for Nim · stable 1.0.6 · Nim >= 2.2.4
+- [playdate](https://nimble.eu.org/pkg/playdate.md): Playdate Nim bindings with extra features. · stable v0.26.0 · Nim >= 2.0.0
+- [platformer](https://nimble.eu.org/pkg/platformer.md): Writing a 2D Platform Game in Nim with SDL2 · Nim >= 0.10.0
+- [nasher](https://nimble.eu.org/pkg/nasher.md): A build tool for Neverwinter Nights projects · stable 1.2.3 · Nim >= 2.0.14
+- [fowltek](https://nimble.eu.org/pkg/fowltek.md): A collection of reusable modules and wrappers.
+- [glfw](https://nimble.eu.org/pkg/glfw.md): A high-level GLFW 3 wrapper · Nim >= 2.0.8
+- [staticglfw](https://nimble.eu.org/pkg/staticglfw.md): Static GLFW for nim · stable 4.1.3 · Nim >= 1.0.2
+- [libtcod\_nim](https://nimble.eu.org/pkg/libtcod_nim.md): Wrapper of the libtcod library for the Nim language. · Nim >= 0.18.1
+- [tigr](https://nimble.eu.org/pkg/tigr.md): TIGR is a tiny cross-platform graphics library · Nim >= 1.6.6
+- [steamworks](https://nimble.eu.org/pkg/steamworks.md): Steamworks SDK API for shipping games on Steam. · stable 0.2.1
+- [gamelib](https://nimble.eu.org/pkg/gamelib.md): A library of functions to make creating games using Nim and SDL2 easier. This does not intend to be a full blown engine and tries to keep all the components loosely coupled so that individual parts c…
+- [nimtetris](https://nimble.eu.org/pkg/nimtetris.md): A simple terminal tetris in Nim · stable v1.2.0 · Nim >= 1.2.2
+- [norx](https://nimble.eu.org/pkg/norx.md): A wrapper of the ORX 2.5D game engine · stable 0.8.1 · Nim >= 2.2.4
+- [turn\_based\_game](https://nimble.eu.org/pkg/turn_based_game.md): Game rules engine for simulating or playing turn-based games · stable v1.1.6 · Nim >= 1.0.0
+- [nim2d](https://nimble.eu.org/pkg/nim2d.md): 2d game engine for Nim, inspired by Love2d (SDL3 / SDL\_GPU) · Nim >= 2.0.0
+- [nimgui](https://nimble.eu.org/pkg/nimgui.md): bindings to cimgui - https&#58;//github.com/cimgui/cimgui · Nim >= 0.19.0
+- [nimgame](https://nimble.eu.org/pkg/nimgame.md): A simple 2D game engine for Nim language. Deprecated, use nimgame2 instead.
+- [box2d](https://nimble.eu.org/pkg/box2d.md): Nim bindings for Erin Catto's Box2D physics engine. · Nim >= 2.0.4
+- [ludens](https://nimble.eu.org/pkg/ludens.md): Little game library using opengl and sfml
+- [Xors3D](https://nimble.eu.org/pkg/Xors3D.md): Blitz3D-esque DX9 engine for Nim · Nim >= 0.18.0
+- [negamax](https://nimble.eu.org/pkg/negamax.md): Negamax AI search-tree algorithm for two player games · stable v0.0.3 · Nim >= 0.18.0
+- [tecs](https://nimble.eu.org/pkg/tecs.md): Simple ECS implementation for Nim · Nim >= 1.0.4
+- [gamepad](https://nimble.eu.org/pkg/gamepad.md): Cross-platform gamepad driver · Nim >= 1.6.10
+- [sfml](https://nimble.eu.org/pkg/sfml.md): High level OpenGL-based Game Library
+- [enet](https://nimble.eu.org/pkg/enet.md): Wrapper for ENet UDP networking library
+- [nimothello](https://nimble.eu.org/pkg/nimothello.md): A teminal othello (reversi) in Nim. · stable v1.0.0 · Nim >= 1.4.4
+- [nwnt](https://nimble.eu.org/pkg/nwnt.md): GFF <-> NWNT Converter (NeverWinter Nights Text) · stable v1.4.0 · Nim >= 1.6.0
+- [tinamou](https://nimble.eu.org/pkg/tinamou.md): Game Library in Nim with SDL2 · Nim >= 0.18.0
+- [assimp](https://nimble.eu.org/pkg/assimp.md): Wrapper for the assimp library
+- [chipmunk6](https://nimble.eu.org/pkg/chipmunk6.md): Bindings for Chipmunk2D 6.x physics library · Nim >= 0.14.0
+- [hangover](https://nimble.eu.org/pkg/hangover.md): A game engine in Nim with an opengl backend · Nim >= 1.6.4
+- [cglm](https://nimble.eu.org/pkg/cglm.md): Nim wrapper for cglm, an optimized 3D math library written in C99 · Nim >= 2.0.0
+- [chipmunk7](https://nimble.eu.org/pkg/chipmunk7.md): Bindings for Chipmunk, a fast and lightweight 2D game physics library. · Nim >= 1.4.6
+- [freeimage](https://nimble.eu.org/pkg/freeimage.md): Wrapper for the FreeImage library
+- [nimchess](https://nimble.eu.org/pkg/nimchess.md): A chess library for Nim · stable 0.10.3 · Nim >= 2.2.4
+- [chipmunk7\_demos](https://nimble.eu.org/pkg/chipmunk7_demos.md): Chipmunk7 demos for Nim · Nim >= 0.18.0
+- [paddy](https://nimble.eu.org/pkg/paddy.md): Paddy is a gamepad API for Nim. · Nim >= 1.4.8
+- [steam](https://nimble.eu.org/pkg/steam.md): Steam API Client for Nim · Nim >= 0.20.0
+- [climinesweeper](https://nimble.eu.org/pkg/climinesweeper.md): Play MineSweeper on CLI · stable v1.2.2 · Nim >= 1.6.8
+- [itchio](https://nimble.eu.org/pkg/itchio.md): itch.io API Client for Nim · Nim >= 0.20.0
+- [rconv](https://nimble.eu.org/pkg/rconv.md): Universal Rhythm-Game File parser and converter · stable v0.1.0 · Nim >= 1.6.0
+- [spacenimtraders](https://nimble.eu.org/pkg/spacenimtraders.md): A new awesome nimble package · Nim >= 1.2.0
+- [zxc](https://nimble.eu.org/pkg/zxc.md): Bindings to ZXC compression library · Nim >= 2.0.0
+- [bassy](https://nimble.eu.org/pkg/bassy.md): A fast, safe, deterministic VM for games and untrusted scripts. · stable v0.1.0 · Nim >= 2.2.10
+- [fixxy](https://nimble.eu.org/pkg/fixxy.md): Deterministic fixed-point numbers and 2D vectors. · stable v0.1.0 · Nim >= 2.2.10
+- [hate5d](https://nimble.eu.org/pkg/hate5d.md): häte5d: a lightweight moddable 2D game engine for Nim · Nim >= 2.0.0
+- [hayaa](https://nimble.eu.org/pkg/hayaa.md): Conway's Game of Life implemented in Nim · Nim >= 1.2.4
+- [fmod](https://nimble.eu.org/pkg/fmod.md): Nim wrapper for the FMOD Low Level C API · stable v0.1.1 · Nim >= 0.20.0
+- [nim\_2048](https://nimble.eu.org/pkg/nim_2048.md): 2048 game clone runs in your terminal, written in Nim · Nim >= 2.2.0
+- [nim\_sdl2](https://nimble.eu.org/pkg/nim_sdl2.md): SDL2 Autogenerated wrapper · Nim >= 1.0.6
+- [periapsisEngine](https://nimble.eu.org/pkg/periapsisEngine.md): A 2D game engine made by Periapsis Studios · Nim >= 1.6.4
+- [steamworksgen](https://nimble.eu.org/pkg/steamworksgen.md): Autogenerated sanitized steamworks Binds · Nim >= 2.2.0
+- [fig](https://nimble.eu.org/pkg/fig.md): Native 2D development library for Nim with UI and GPU compute. · Nim >= 2.0.0
+- [linagl](https://nimble.eu.org/pkg/linagl.md): OpenGL math library
+- [nage](https://nimble.eu.org/pkg/nage.md): Not Another Game Engine; CLI text adventure engine
+- [snekim](https://nimble.eu.org/pkg/snekim.md): A simple implementation of the classic snake game · Nim >= 1.6.6
+- [frag](https://nimble.eu.org/pkg/frag.md): A 2D\|3D game engine (archived) · Nim >= 0.16.0
+- [rapid](https://nimble.eu.org/pkg/rapid.md): A game engine for rapid development and easy prototyping (archived) · stable 2019.1 · Nim >= 0.20.0
+- [nwsync](https://nimble.eu.org/pkg/nwsync.md): NWSync Repository Management utilities (archived) · stable 0.4.3 · Nim >= 1.6.0
+- [nimrod-glfw](https://nimble.eu.org/pkg/nimrod-glfw.md): Nim bindings for GLFW library. (archived)
+- [gnu](https://nimble.eu.org/pkg/gnu.md): Godot-Nim Utility - Godot gamedev with Nim (archived) · Nim >= 1.4.8
+- [nico\_font\_tool](https://nimble.eu.org/pkg/nico_font_tool.md): A tool for converting fonts to NICO Game Framework format fonts. (archived) · Nim >= 1.4.0

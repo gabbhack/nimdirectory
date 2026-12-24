@@ -1,0 +1,23 @@
+# Categories: Digits and other characters
+
+- [.dll](https://nimble.eu.org/categories/x~81907992dd4830c96203.md): 1 packages
+- [.env](https://nimble.eu.org/categories/x~e9cbb0224c4a3d23a601.md): 1 packages
+- [0](https://nimble.eu.org/categories/0.md): 1 packages
+- [1.0.0](https://nimble.eu.org/categories/1.0.0.md): 1 packages
+- [128](https://nimble.eu.org/categories/128.md): 1 packages
+- [1364-2005](https://nimble.eu.org/categories/1364-2005.md): 1 packages
+- [1800-2017](https://nimble.eu.org/categories/1800-2017.md): 1 packages
+- [2048](https://nimble.eu.org/categories/2048.md): 1 packages
+- [256-colors](https://nimble.eu.org/categories/256-colors.md): 1 packages
+- [2d](https://nimble.eu.org/categories/2d.md): 32 packages
+- [2d-game](https://nimble.eu.org/categories/2d-game.md): 1 packages
+- [2d-graphics](https://nimble.eu.org/categories/2d-graphics.md): 1 packages
+- [2fa](https://nimble.eu.org/categories/2fa.md): 1 packages
+- [2factor](https://nimble.eu.org/categories/2factor.md): 1 packages
+- [3-way comparison](https://nimble.eu.org/categories/x~56c32449efb27a678407.md): 1 packages
+- [3d](https://nimble.eu.org/categories/3d.md): 16 packages
+- [3dconnexion](https://nimble.eu.org/categories/3dconnexion.md): 2 packages
+- [3ds](https://nimble.eu.org/categories/3ds.md): 1 packages
+- [3dx](https://nimble.eu.org/categories/3dx.md): 2 packages
+- [7z](https://nimble.eu.org/categories/7z.md): 3 packages
+- [7zip](https://nimble.eu.org/categories/7zip.md): 1 packages

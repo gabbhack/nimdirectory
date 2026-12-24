@@ -1,0 +1,8 @@
+# money packages
+
+2 packages · 1 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [money](https://nimble.eu.org/pkg/money.md): Create, calculate and format money in Nim language · Nim >= 1.6.12
+- [openexchangerates](https://nimble.eu.org/pkg/openexchangerates.md): OpenExchangeRates API Client for Nim. Works with/without SSL. Partially works with/without Free API Key. · Nim >= 0.20.0

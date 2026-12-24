@@ -1,0 +1,70 @@
+# math packages
+
+64 packages · 4 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [constantine](https://nimble.eu.org/pkg/constantine.md): Modular, high-performance, zero-dependency cryptography stack for proof systems and blockchain protocols. · stable v0.2.0 · Nim >= 2.2.0
+- [bigints](https://nimble.eu.org/pkg/bigints.md): Arbitrary-precision integers · stable v1.1.0 · Nim >= 1.6.20
+- [vmath](https://nimble.eu.org/pkg/vmath.md): Collection of math routines for 2d and 3d graphics. · stable 3.0.0 · Nim >= 1.4.0
+- [glm](https://nimble.eu.org/pkg/glm.md): Port of c++ glm library with shader-like syntax · stable v1.1.0 · Nim >= 0.17.2
+- [stint](https://nimble.eu.org/pkg/stint.md): Stack-based arbitrary-precision integers - Fast and portable with natural syntax for resource-restricted devices · stable v0.9.0 · Nim >= 2.0.16
+- [fragments](https://nimble.eu.org/pkg/fragments.md): Our very personal collection of utilities · Nim >= 0.19.2
+- [symbolicnim](https://nimble.eu.org/pkg/symbolicnim.md): A symbolic library written purely in Nim with the ability to compile expressions into efficient functions. · stable v0.2.3 · Nim >= 1.2.6
+- [nimplex](https://nimble.eu.org/pkg/nimplex.md): NIM simPLEX: A concise scientific Nim library (with CLI and Python binding) providing samplings, uniform grids, and traversal graphs in compositional (simplex) spaces. · stable v0.8.0 · Nim >= 2.0.0
+- [nimkalc](https://nimble.eu.org/pkg/nimkalc.md): An advanced parsing library for mathematical expressions and equations · Nim >= 1.2.0
+- [fftw3](https://nimble.eu.org/pkg/fftw3.md): Bindings to the FFTW library · stable v0.5.3 · Nim >= 1.2.0
+- [distributions](https://nimble.eu.org/pkg/distributions.md): Distributions is a Nim library for distributions and their functions. · Nim >= 2.0.0
+- [ptr\_math](https://nimble.eu.org/pkg/ptr_math.md): Pointer arithmetic library · Nim >= 1.4.6
+- [constants](https://nimble.eu.org/pkg/constants.md): Mathematical numerical named static constants useful for different disciplines · Nim >= 1.4.8
+- [ttmath](https://nimble.eu.org/pkg/ttmath.md): A Nim wrapper for ttmath: big numbers with fixed size · Nim >= 1.6.12
+- [fixmath](https://nimble.eu.org/pkg/fixmath.md): LibFixMath 16:16 fixed point support for nim · Nim >= 0.13.1
+- [integers](https://nimble.eu.org/pkg/integers.md): Ergonomic arbitrary precision integers wrapping GMP · Nim >= 1.6
+- [linear\_models](https://nimble.eu.org/pkg/linear_models.md): Generalized linear models in Nim. · Nim >= 1.4.6
+- [seqmath](https://nimble.eu.org/pkg/seqmath.md): Nim math library for sequences and nested sequences (extends math library) · stable 0.1.2 · Nim >= 0.18.0
+- [special\_functions](https://nimble.eu.org/pkg/special_functions.md): Special mathematical functions in Nim · Nim >= 2.0.0
+- [easings](https://nimble.eu.org/pkg/easings.md): Robert Penner Easing Functions for Nim · Nim >= 0.20.2
+- [statistical\_tests](https://nimble.eu.org/pkg/statistical_tests.md): Statistical tests in Nim. · Nim >= 2.0.0
+- [librng](https://nimble.eu.org/pkg/librng.md): RNG for dummies in Nim · stable 0.1.3 · Nim >= 1.6.12
+- [geometrymath](https://nimble.eu.org/pkg/geometrymath.md): Linear algebra library for computer graphics applications · stable v1.0.0 · Nim >= 1.6.0
+- [delight](https://nimble.eu.org/pkg/delight.md): Engine-agnostic library for computing 2D raycasted lights · stable 0.1.0 · Nim >= 1.0.4
+- [distances](https://nimble.eu.org/pkg/distances.md): Distances is a high performance Nim library for calculating distances. · Nim >= 1.4.6
+- [emath](https://nimble.eu.org/pkg/emath.md): math parser/evaluator library · stable 0.2.0 · Nim >= 1.6.6
+- [cglm](https://nimble.eu.org/pkg/cglm.md): Nim wrapper for cglm, an optimized 3D math library written in C99 · Nim >= 2.0.0
+- [geometryutils](https://nimble.eu.org/pkg/geometryutils.md): A collection of geometry utilities for nim · stable v1.2.0 · Nim >= 1.2.4
+- [kexpr](https://nimble.eu.org/pkg/kexpr.md): wrapper for kexpr math expression evaluation library · Nim >= 0.17.0
+- [mentat](https://nimble.eu.org/pkg/mentat.md): A Nim library for data science and machine learning · Nim >= 0.19.4
+- [pffft](https://nimble.eu.org/pkg/pffft.md): The fast, small and liberally licensed pffft fast-fourier-transform (FFT) library wrapped for Nim · Nim >= 2.0.0
+- [science](https://nimble.eu.org/pkg/science.md): A library for scientific computations in pure Nim · Nim >= 0.18.0
+- [tweens](https://nimble.eu.org/pkg/tweens.md): Basic tweening library for Nim · Nim >= 1.4.4
+- [complex](https://nimble.eu.org/pkg/complex.md): The ex-stdlib module complex. · Nim >= 0.19.0
+- [mmops](https://nimble.eu.org/pkg/mmops.md): Zero-cost typed SIMD operations for Nim using familiar math operators (\`+\`, \`-\`, \`\*\`, \`/\`, etc.) that compile directly to AVX2 instructions. · Nim >= 2.0.0
+- [skEasing](https://nimble.eu.org/pkg/skEasing.md): A collection of easing curves for animation purposes. · Nim >= 0.17.0
+- [dual](https://nimble.eu.org/pkg/dual.md): Implementation of dual numbers · Nim >= 2.0.0
+- [libgraph](https://nimble.eu.org/pkg/libgraph.md): Converts 2D linear graph coordinates to pixels on screen · Nim >= 0.17.2
+- [proven](https://nimble.eu.org/pkg/proven.md): Formally verified safety primitives - safe math, crypto, paths, email, network · stable v1.0.0 · Nim >= 2.0.0
+- [nimrat](https://nimble.eu.org/pkg/nimrat.md): Module for working with rational numbers (fractions)
+- [fixxy](https://nimble.eu.org/pkg/fixxy.md): Deterministic fixed-point numbers and 2D vectors. · stable v0.1.0 · Nim >= 2.2.10
+- [gmp](https://nimble.eu.org/pkg/gmp.md): wrapper for the GNU multiple precision arithmetic library (GMP) · stable v0.2.5 · Nim > 0.9.6
+- [pmath](https://nimble.eu.org/pkg/pmath.md): library that resolves the inaccuracies of normal float math. · stable v0.1.1 · Nim >= 2.0.0
+- [vecmath](https://nimble.eu.org/pkg/vecmath.md): various vector maths utils for nimrod
+- [chebyshev](https://nimble.eu.org/pkg/chebyshev.md): Chebyshev approximation. · Nim >= 0.16.0
+- [formulas](https://nimble.eu.org/pkg/formulas.md): Mathematical formulas · Nim >= 1.0.0
+- [getprime](https://nimble.eu.org/pkg/getprime.md): Generate random prime numbers, and do prime number tests. Note: don't support prime numbers larger than approximately 3037000499 (sqrt(int.high)). · Nim >= 1.0.0
+- [smoothing](https://nimble.eu.org/pkg/smoothing.md): Smoothing functions for Regression and Density Estimation · stable 0.1.0 · Nim >= 1.6.2
+- [sums](https://nimble.eu.org/pkg/sums.md): Accurate summation functions · Nim >= 1.0.0
+- [vectors](https://nimble.eu.org/pkg/vectors.md): Simple multidimensional vector math
+- [euclidean](https://nimble.eu.org/pkg/euclidean.md): Euclidean Division & Euclidean Modulo · Nim >= 0.20.2
+- [mathcrypto](https://nimble.eu.org/pkg/mathcrypto.md): Lightweight, efficient, and dependency-free cryptographic and mathematical utilities in pure Nim. · Nim >= 2.0.0
+- [mathexpr](https://nimble.eu.org/pkg/mathexpr.md): MathExpr - pure-Nim mathematical expression evaluator library · Nim >= 1.0.0
+- [AccurateSums](https://nimble.eu.org/pkg/AccurateSums.md): Accurate Floating Point Sums and Products. · Nim >= 1.0.0
+- [bytesized](https://nimble.eu.org/pkg/bytesized.md): a library for manipulating data storage units · Nim >= 2.0.8
+- [extmath](https://nimble.eu.org/pkg/extmath.md): Nim math library
+- [fpn](https://nimble.eu.org/pkg/fpn.md): A fixed point number library in pure Nim. · Nim >= 2.0.0
+- [heine](https://nimble.eu.org/pkg/heine.md): A compact notation for math that transpiles to LaTeX · Nim >= 1.6.4
+- [linagl](https://nimble.eu.org/pkg/linagl.md): OpenGL math library
+- [matext](https://nimble.eu.org/pkg/matext.md): Render LaTeX math as multiline Unicode text · Nim >= 1.6.0
+- [origin](https://nimble.eu.org/pkg/origin.md): A graphics math library
+- [pythonmath](https://nimble.eu.org/pkg/pythonmath.md): Module to provide an interface as similar as possible to Python's math libary
+- [roots](https://nimble.eu.org/pkg/roots.md): Root finding functions for Nim (archived) · stable v0.4.1 · Nim >= 1.0.0
+- [nimpari](https://nimble.eu.org/pkg/nimpari.md): Nim wrapper for the PARI library (archived) · stable v0.2.0 · Nim >= 1.2.0

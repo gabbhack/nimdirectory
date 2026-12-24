@@ -8,6 +8,7 @@
   <title>cps_bittorrent · Nim Package Directory</title>
   <meta name="description" content="BitTorrent client with DHT, uTP, trackers and disk storage for the CPS Nim runtime">
   <link rel="canonical" href="https://nimble.eu.org/pkg/cps_bittorrent.html">
+  <link rel="describedby" href="/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="cps_bittorrent · Nim Package Directory">
@@ -26,7 +27,11 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  
   <link rel="stylesheet" href="/css/insights.css">
+  <link rel="alternate" type="text/markdown" href="/pkg/cps_bittorrent.md">
+  <script type="module" src="/js/context.js"></script>
+
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -63,7 +68,7 @@
     
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:cps_bittorrent"
-           data-pagefind-sort="catalog:476" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+           data-pagefind-sort="catalog:476" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
     <div class="title-line">
       <h1 itemprop="name">cps_bittorrent</h1>
       <meta itemprop="programmingLanguage" content="Nim">
@@ -131,13 +136,21 @@
           
         </div>
       </section>
+      <section class="ai-context" aria-label="Package context">
+        <button type="button" id="copy-context" hidden><svg class="icon"><use href="/img/icons.svg#copy"/></svg>Copy for AI</button>
+        <a id="view-markdown" href="/pkg/cps_bittorrent.md">View Markdown</a>
+        <a href="/pkg/cps_bittorrent/context.md" download="cps_bittorrent-context.md">Download context</a>
+        <a href="/examples/cps_bittorrent.md">Examples.md</a>
+        <small>Copy the package summary or download the available README and indexed API in one file.</small>
+        <span role="status" id="context-status"></span>
+      </section>
       <details class="metadata" open>
         <summary>Package details</summary>
         <dl>
           <dt>Author</dt> <dd>Gabriel Arrouye</dd>
           <dt>Owner</dt> <dd><a href="/author/gabearro.html">gabearro</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-09-09</dd>
+          <dt>Last commit</dt> <dd>2026-12-23</dd>
           <dt>Stars</dt> <dd>1</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -205,8 +218,42 @@
   <p>Repository created 2026-08-20. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+    <figure class="chart">
+      <figcaption>Stars over time <span>Peak: 1</span></figcaption>
+      <p>Observed GitHub star count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars over time. Peak: 1. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-23: 1</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2026-12-24: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-23</dt><dd>1</dd><dt>2026-12-24</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+    <figure class="chart">
+      <figcaption>Forks over time <span>Peak: 0</span></figcaption>
+      <p>Observed GitHub fork count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Forks over time. Peak: 0. Values below.">
+        
+          <rect x="1" y="100" width="8" height="0"><title>2026-12-23: 0</title></rect>
+        
+          <rect x="11" y="100" width="8" height="0"><title>2026-12-24: 0</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-23</dt><dd>0</dd><dt>2026-12-24</dt><dd>0</dd></dl>
+      </details>
+    </figure>
+  
   <div class="ix"><p>Registered in Nimble on 2026-08-26.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>3</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
-  <p>No historical observations available yet.</p>
+  
 </section>
 
 
@@ -218,55 +265,106 @@
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-cps-bittorrent">CPS BitTorrent</h1>
-<p>A BitTorrent client implemented on the CPS runtime. This is not only a bencode
-or metainfo package: it includes the peer state machines, trackers, piece
-storage, discovery protocols, bandwidth controls, and the long-running client
-orchestrator used by the native torrent application.</p>
+<p>A BitTorrent client implemented on the CPS runtime. The package includes
+bencoding, metainfo, peer state machines, trackers, piece storage, discovery,
+bandwidth controls and the long-running client used by the native torrent
+application.</p>
 <h2 id="readme-protocol-coverage">Protocol coverage</h2>
-<ul>
-<li>BEP 3 core protocol and metainfo</li>
-<li>BEP 5 DHT</li>
-<li>BEP 6 fast extension</li>
-<li>BEP 9/10 metadata and extension protocol</li>
-<li>BEP 11 peer exchange</li>
-<li>BEP 14 local service discovery</li>
-<li>BEP 15 UDP trackers</li>
-<li>BEP 19 web seeds</li>
-<li>BEP 29 uTP</li>
-<li>BEP 52-related validation foundations</li>
-<li>BEP 55 hole punching</li>
-<li>Magnet metadata exchange, private-torrent gating, and encrypted peer traffic</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Behavior</th>
+<th>Specifications</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Metainfo</td>
+<td>v1, v2 and hybrid files, virtual padding and piece layer proofs</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0003.html">BEP 3</a>, <a href="https://www.bittorrent.org/beps/bep_0047.html">BEP 47</a>, <a href="https://www.bittorrent.org/beps/bep_0052.html">BEP 52</a></td>
+</tr>
+<tr>
+<td>Magnets</td>
+<td>Hex and base32 BTIH, BTMH, percent-encoded topics, tracker deduplication, peer hints and file selection</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0009.html">BEP 9</a>, <a href="https://www.bittorrent.org/beps/bep_0053.html">BEP 53</a></td>
+</tr>
+<tr>
+<td>Peer wire</td>
+<td>TCP, message stream encryption, fast extension, extension IDs, partial seed signals and piece withdrawals</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0006.html">BEP 6</a>, <a href="https://www.bittorrent.org/beps/bep_0010.html">BEP 10</a>, <a href="https://www.bittorrent.org/beps/bep_0021.html">BEP 21</a>, <a href="https://www.bittorrent.org/beps/bep_0054.html">BEP 54</a></td>
+</tr>
+<tr>
+<td>Discovery</td>
+<td>PEX, local discovery, private swarm restrictions and canonical peer priority</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0011.html">BEP 11</a>, <a href="https://www.bittorrent.org/beps/bep_0014.html">BEP 14</a>, <a href="https://www.bittorrent.org/beps/bep_0027.html">BEP 27</a>, <a href="https://www.bittorrent.org/beps/bep_0040.html">BEP 40</a></td>
+</tr>
+<tr>
+<td>DHT</td>
+<td>IPv4 and IPv6 routing, PORT exchange, scrape estimates and read-only mode</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0005.html">BEP 5</a>, <a href="https://www.bittorrent.org/beps/bep_0032.html">BEP 32</a>, <a href="https://www.bittorrent.org/beps/bep_0033.html">BEP 33</a>, <a href="https://www.bittorrent.org/beps/bep_0043.html">BEP 43</a></td>
+</tr>
+<tr>
+<td>DHT data</td>
+<td>Signed and immutable items, local infohash samples and explicit single-node sample requests</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0044.html">BEP 44</a>, <a href="https://www.bittorrent.org/beps/bep_0051.html">BEP 51</a></td>
+</tr>
+<tr>
+<td>Trackers</td>
+<td>HTTP, HTTPS and UDP, IPv6 peers, tier metadata, observed IP, UDP URL data and scrape</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0007.html">BEP 7</a>, <a href="https://www.bittorrent.org/beps/bep_0012.html">BEP 12</a>, <a href="https://www.bittorrent.org/beps/bep_0015.html">BEP 15</a>, <a href="https://www.bittorrent.org/beps/bep_0024.html">BEP 24</a>, <a href="https://www.bittorrent.org/beps/bep_0041.html">BEP 41</a>, <a href="https://www.bittorrent.org/beps/bep_0048.html">BEP 48</a></td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>Optional super-seeding and tracker exchange, HTTP and HTTPS web seeds</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0016.html">BEP 16</a>, <a href="https://www.bittorrent.org/beps/bep_0017.html">BEP 17</a>, <a href="https://www.bittorrent.org/beps/bep_0019.html">BEP 19</a>, <a href="https://www.bittorrent.org/beps/bep_0028.html">BEP 28</a></td>
+</tr>
+<tr>
+<td>Connectivity</td>
+<td>uTP and relay-assisted hole punching</td>
+<td><a href="https://www.bittorrent.org/beps/bep_0029.html">BEP 29</a>, <a href="https://www.bittorrent.org/beps/bep_0055.html">BEP 55</a></td>
+</tr>
+</tbody></table>
 <h2 id="readme-client-behavior">Client behavior</h2>
 <ul>
 <li>TCP and uTP peer connections</li>
 <li>HTTP, HTTPS, and UDP trackers</li>
-<li>Rarest-first piece selection and endgame racing</li>
-<li>Existing-file verification and multi-file storage</li>
+<li>Indexed rarest-first and sequential selection, adaptive peer request limits and endgame racing</li>
+<li>Verified media reads and seek-aware playback priorities</li>
+<li>Multi-file storage, optional fast resume and a bounded hash and write pipeline</li>
 <li>DHT bootstrap/routing, PEX, LSD, web seeds, and NAT port mapping</li>
 <li>Per-file priority and selective download support</li>
-<li>Upload/download rate limits and bandwidth percentages</li>
+<li>Upload/download rate limits, bandwidth percentages and weighted transfer budgets</li>
 <li>Tit-for-tat choking with optimistic unchoke</li>
 <li>Typed event channel for UI or service integration</li>
 </ul>
 <h2 id="readme-requirements">Requirements</h2>
 <ul>
 <li>Nim 2.0 or newer</li>
-<li><a href="https://github.com/gabearro/cps-runtime">cps-runtime</a></li>
-<li><a href="https://github.com/gabearro/cps-tls">cps-tls</a></li>
+<li>Matching <a href="https://github.com/gabearro/cps-runtime">cps-runtime</a> and
+<a href="https://github.com/gabearro/cps-tls">cps-tls</a> sibling checkouts. The
+development build uses the 2.0.2 sources for both. The older Nimble
+pins predate scoped DNS, bounded UDP bursts and TLS server verification.</li>
+<li>OpenSSL 3 with <code>libssl</code> and <code>libcrypto</code>. BEP 44 uses the
+<a href="https://docs.openssl.org/3.0/man7/EVP_SIGNATURE-ED25519/">Ed25519 provider</a>.</li>
 <li>A CPS runtime built with ARC, ORC, or AtomicARC</li>
 </ul>
 <h2 id="readme-install">Install</h2>
+<p>To install the tagged release, run</p>
 <pre><code>nimble install https://github.com/gabearro/cps-bittorrent@#v1.0.1</code></pre>
+<p>This guide describes the current source checkout. Run <code>nimble install -d</code>
+from its root to install dependencies. <code>config.nims</code> prefers matching
+sibling runtime and TLS checkouts when present. Its macOS defaults use
+<code>/opt/homebrew/opt/openssl@3/lib</code>. A consuming project also needs to
+link both OpenSSL libraries.</p>
 <p>The consuming project must enable threads. ORC is the default and is a good
-fit when the application can form cycles:</p>
+fit when the application can form cycles.</p>
 <pre><code>--threads:on
 --mm:orc
 --deepcopy:on
 </code></pre>
 <p>Use <code>--mm:arc</code> for acyclic ownership graphs, or <code>--mm:atomicArc</code> when the
 application itself deliberately shares managed references across raw OS
-threads instead of using the runtime's ownership-preserving APIs.</p>
+threads.</p>
 <h2 id="readme-inspect-a-torrent">Inspect a torrent</h2>
 <pre><code><span class="hljs-keyword">import</span> cps/bittorrent
 
@@ -291,10 +389,439 @@ echo metainfo.info.infoHashHex()</code></pre>
   <span class="hljs-keyword">let</span> client = newTorrentClient(metainfo, config)
   await client.start()
 
-runCps(download(<span class="hljs-string">"example.torrent"</span>))</code></pre>
+<span class="hljs-keyword">let</span> transfer = download(<span class="hljs-string">"example.torrent"</span>)
+runCps(transfer)
+transfer.read()  <span class="hljs-comment"># Propagate any terminal error from the void future.</span></code></pre>
 <p><code>start</code> runs until the client is stopped. A UI or service normally starts it
 as a task, consumes <code>client.events</code>, and calls <code>client.stop()</code> during
 shutdown.</p>
+<p>Start with <code>defaultConfig()</code>. It enables DHT, PEX, local discovery, uTP,
+hole punching, web seeds, tracker scrapes and block racing. It prefers
+encrypted peer connections and allows plaintext fallback. Configure the
+route, shared services and optional policies before constructing the client.</p>
+<h2 id="readme-network-routes">Network routes</h2>
+<table>
+<thead>
+<tr>
+<th>Set <code>config.route</code> to</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>NetworkRoute()</code></td>
+<td>Direct connections with the operating system's default routing</td>
+</tr>
+<tr>
+<td><code>NetworkRoute(bindInterface: name, bindAddress: ip)</code></td>
+<td>Pin sockets and DNS to one local address on macOS or Linux. Either selector can be omitted.</td>
+</tr>
+<tr>
+<td><code>NetworkRoute(proxyKind: pkSocks5, proxyHost: host, proxyPort: port)</code></td>
+<td>Outbound TCP peers, HTTP and HTTPS trackers and web seeds through SOCKS5. Use <code>pkHttpConnect</code> for HTTP CONNECT.</td>
+</tr>
+</tbody></table>
+<p>Use <code>availableBindings()</code> to list choices. An interface alone prefers IPv4.
+Binding needs a runtime with <code>resolveScoped</code> and OS permission to pin
+sockets. A missing binding raises <code>RouteError</code>. Recreate the client to
+change its route. Shared listeners must match the bound address. Pass the
+same <code>route</code> to <code>newDhtService</code> and <code>newUtpManager</code> when sharing them.</p>
+<p>Both binding and proxying disable multicast discovery and gateway mapping.
+A proxy can itself use a binding. Supply <code>proxyUsername</code> and <code>proxyPassword</code>
+together for authentication. The local resolver handles the proxy host.
+The proxy resolves destination hostnames. A proxied client disables
+incoming sockets, UDP trackers, uTP, hole punching, DHT and tracker exchange.
+It skips hostname-based magnet peer hints. Numeric peer hints and PEX can
+still provide outbound TCP candidates.</p>
+<h2 id="readme-magnets-hybrid-torrents-and-shared-services">Magnets, hybrid torrents and shared services</h2>
+<p>Pass the complete result of <code>parseMagnet(uri)</code> to <code>newMagnetClient(magnet, config)</code>. This preserves a full BTIH, BTMH or dual identity for metadata
+verification. A 20-byte wire ID alone cannot check a v2 magnet. The client
+obtains missing v2 piece layers from peers and verifies them against file
+roots. A hybrid torrent can use both swarms with one piece manager, one
+selection and one set of files. Each tracker route retains its own announce
+schedule, transfer accounting and stopped event. Padding contributes zeroes
+to the piece stream and never creates a payload file. The v2 implementation
+accepts power-of-two piece sizes from 16 KiB through 128 MiB.</p>
+<p>Magnet <code>x.pe</code> entries supply up to 32 initial peer hints. Set
+<code>allowLocalMagnetPeers</code> only for links allowed to name loopback or LAN peers.
+For cached authenticated metainfo, call <code>client.setMagnetPeers(magnet.peerHints)</code>
+before starting. Set <code>metadataOnly</code> to receive <code>cekMetadataReady</code> and stop
+before opening payload storage. A magnet can contact discovery services
+before its privacy flag is known. To restrict automatic peer discovery to
+the supplied trackers, disable DHT, PEX, LSD, hole punching and tracker
+exchange, leave <code>peerCacheDir</code> empty and clear peer hints with
+<code>client.setMagnetPeers(@[])</code> before starting.</p>
+<p>For several clients on one executor, make a single <code>newDhtService(statePath)</code>
+and assign it to each <code>config.sharedDht</code>. The first public torrent starts
+discovery. The last departure saves confirmed routes and closes the socket.
+An empty path keeps state in memory. Call <code>await service.shutdown()</code> during
+application shutdown. Known private torrents skip this service. A magnet
+leaves it as soon as authenticated metadata establishes that it is private.</p>
+<p>For a shared rate cap, import <code>cps/bittorrent/ratelimit</code> and construct a
+<code>newBandwidthLimiter</code>. Before starting a client, assign
+<code>client.bandwidthLimiter = newTransferLimiter(shared, weight = 4)</code>. Optional
+<code>uploadBps</code> and <code>downloadBps</code> limit that transfer in bytes per second. Weights
+from 1 through 64 divide capacity among waiting transfers. Idle transfers
+reserve no bandwidth. Use <code>setTransferWeight</code> to change priority at runtime.</p>
+<h2 id="readme-dht-operations">DHT operations</h2>
+<p>Constructing a service performs no network I/O. Use a shared service on the
+clients' executor for the operations below. Keep at least one eligible
+transfer active and check <code>service.dhtHealth().ready</code> before querying.
+An explicit <code>bootstrapNodes</code> list replaces the public DNS roots. The
+service checks saved contacts first and retries bootstrap after an outage.
+The state file contains routing data only. With a known public IPv4
+address from the gateway, the client can derive a local
+<a href="https://www.bittorrent.org/beps/bep_0042.html">BEP 42 node ID</a>. It also
+accepts peers using ordinary node IDs.</p>
+<ul>
+<li>Set <code>readOnly = true</code> on <code>newDhtService</code> or <code>config.dhtReadOnly = true</code>
+on a standalone client. Read-only nodes mark queries, ignore inbound
+queries and skip announcements, PORT exchange and publication.</li>
+<li><code>service.dhtHealth()</code> reports IPv4 and IPv6 node counts, pending requests,
+bootstrap attempts and failures, last response time and storage counts.
+<code>client.dhtScrape()</code> returns separate peer and seed estimates from active
+lookups. A zero <code>responses</code> count means there is no recent estimate.
+Fresh tracker scrapes suppress these requests, and estimates expire
+after ten minutes.</li>
+<li>Build an item with <code>immutableDhtItem(value)</code> or
+<code>signedDhtItem(value, seed, sequence, salt)</code>. A bencoded value can occupy
+at most 1,000 bytes. Mutable items use a 32-byte Ed25519 seed, an increasing
+sequence and up to 64 bytes of optional salt.
+<code>await service.putDhtItem(item)</code> publishes once. For a conditional update
+pass <code>cas = previousSequence</code>. Check the result's <code>stored</code> count and
+<code>errorCode</code>. The caller owns key storage and republication.</li>
+<li>Use <code>await service.getDhtItem(item.dhtItemTarget(), salt = item.salt)</code>
+to read a verified value. A reader with just the public key can derive
+<code>mutableDhtTarget(publicKey, salt)</code>. An empty <code>result.item.encoded</code> means
+no value was returned, including when <code>afterSeq</code> suppresses an old value.</li>
+<li><code>await service.sampleDhtInfohashes(node, target)</code> queries one endpoint and
+honors its refresh interval. A responding node samples at most 20 live
+hashes from its local peer store. For an opt-in index, call
+<code>service.openDhtSampleLease()</code>, then <code>await lease.sampleInfohashBatch()</code>.
+The lease reuses the service's sockets, contacts and query limits. Call
+<code>await lease.close()</code> when the consumer stops. Sampling replies and
+requesting samples are independent. Treat every returned hash as
+unverified until the metadata has been fetched and checked.</li>
+</ul>
+<h2 id="readme-local-discovery-and-trackerless-seeding">Local discovery and trackerless seeding</h2>
+<p>Local discovery uses IPv4 multicast on the default interface. To share
+one socket among torrents, create <code>newLsdDispatcher(nil)</code> and pass it in
+<code>config.sharedLsd</code>. After the last client stops, call <code>dispatcher.close()</code>
+and <code>await dispatcher.join()</code>. The dispatcher groups public hashes into
+bounded announcements and delivers incoming matches during initialization.
+An unresolved magnet, private torrent, explicit network binding or proxy
+cannot advertise through this dispatcher.</p>
+<p>A public seed without trackers seeks up to two negotiated PEX contacts,
+subject to its peer budget. When a downloader needs a slot, idle seeds
+without peer exchange are considered first. A single-slot client can
+still rotate its last contact. Losing a useful contact wakes DHT discovery
+and lets seeders appear in the response while the client continues to
+announce itself as a seed. The other end can still close the connection.</p>
+<h2 id="readme-port-mapping-and-hole-punching">Port mapping and hole punching</h2>
+<p>Unbound direct clients discover the gateway in the background while starting
+peer and tracker work. Applications sharing listeners can pass a
+<code>sharedNatMgr</code> and manage the leases once for the whole application.
+With the matching CPS runtime, public IPv4 announces and extension
+handshakes use the active external TCP port. LAN and native IPv6 peers
+use the listener port. If a mapping arrives late, the next scheduled
+tracker announce picks it up. A gateway can assign separate TCP and UDP
+ports, which can limit incoming uTP connections.</p>
+<p><a href="https://www.bittorrent.org/beps/bep_0055.html">BEP 55</a> hole punching uses
+a connected peer as a rendezvous point. Enable <code>enableUtp</code> and
+<code>enableHolepunch</code> for this path. Enable <code>enablePex</code> to learn which peers
+can introduce the client to a target. Private torrents disable this path.
+When verified magnet metadata marks a torrent private, the client also
+removes queued and connected peers learned through decentralized discovery
+and withdraws those extensions from existing handshakes.
+Success depends on the relay, both remote endpoints and their routers.
+The <a href="https://github.com/gabearro/cps-bittorrent/blob/HEAD/tests/bittorrent/test_holepunch_client.nim">loopback test</a> negotiates
+extension IDs and exchanges PEX and rendezvous messages over TCP before
+establishing a direct uTP connection. Separate cases cover port translation
+and packet loss. An <a href="https://github.com/gabearro/cps-bittorrent/blob/HEAD/docs/development.md#libtorrent-interoperability">optional interoperability test</a>
+uses libtorrent as a sender, receiver and relay.</p>
+<p><code>PeerConn.inbound</code> indicates which side accepted the socket. A matching
+relay exchange assigns <code>srcHolepunch</code> on IPv4 and IPv6, including a late
+CONNECT after the uTP handshake. <code>introducedBy</code> holds the control endpoint.
+An introduction is checked against the exact UDP address and port and
+the requested swarm, including v1 handshakes upgraded to v2. A peer can
+advertise the extension without using it. TCP peers can introduce other
+connections. Their data still flows over their own TCP sockets.</p>
+<p>Each uTP stream has a 1 MiB receive budget for unread and out-of-order
+payload combined. A slow reader reduces the advertised window. The
+sender can resume when space returns, even if a window update is lost.
+The receive buffer grows on demand. A stream supports one outstanding
+read and one outstanding write. A second read fails without taking
+the first reader's bytes.</p>
+<p>The receive path acknowledges gaps with BEP 29 selective ACKs. Delivery
+above a gap can trigger early repair. A timeout backs off the oldest
+outstanding packet and an advancing ACK can release the next overdue
+repair. Retransmitted packets do not supply RTT samples. The delay
+baseline uses the difference observed at packet receipt, independently of
+local reply latency. Graceful close can keep a bounded set of final DATA
+and FIN packets for up to ten seconds. Use <code>abort()</code> for immediate teardown.</p>
+<p>Import <code>cps/bittorrent/utp_stream</code> for <code>newUtpManager</code>. Pass <code>receiveLimit</code> in bytes to
+choose a per-stream budget from 1,500 to 1,048,576 bytes. Low-level
+<code>newUtpSocket</code> users can also set this limit. With <code>bufferPayload = true</code>,
+check <code>readableBytes()</code>, call <code>takeReceived(size)</code>, then send any nonempty
+<code>windowUpdate()</code> packet. The <code>receiveBuffer</code> field now holds circular
+storage and may contain already consumed bytes. The default low-level
+<code>processIncoming</code> still returns ordered data directly in <code>payload</code>.</p>
+<h2 id="readme-peer-controls-and-distribution">Peer controls and distribution</h2>
+<p>Load local rules on a worker with <code>loadPeerIpFilter(path)</code> and
+<code>loadPeerLocations(path)</code>. Assign the immutable results to <code>config.peerFilter</code>
+and <code>config.peerLocations</code>. Filters accept individual addresses, CIDR blocks
+and inclusive ranges. Location rows use <code>network,country,provider</code> with
+non-overlapping networks. No online lookup is involved. Both files have
+a 32 MiB limit and allow up to 500,000 entries.</p>
+<p>Use the client executor under <code>client.mtx</code> for live controls. For public
+swarms, <code>addManualPeer(endpoint)</code> accepts numeric <code>IPv4:port</code> and
+<code>[IPv6]:port</code> endpoints. <code>disconnectPeer(endpoint, generation)</code> checks the
+connection generation and suppresses reconnection to that IP for 60 seconds.
+Pass <code>ban = true</code> for an IP ban. Save <code>client.config.bannedPeerIps()</code> and
+restore with <code>config.setPeerBans(ips)</code>. Use <code>updatePeerPolicy(list, ips)</code>
+to replace the live filter and ban list and recheck existing connections.</p>
+<p>Set <code>config.peerCacheDir</code> to a private directory outside the payload to
+remember up to 64 routable contributors per public torrent for six hours.
+Only verified contributions qualify. Restored contacts go through ordinary
+admission checks. <code>forgetCachedPeer(ip)</code> suppresses history for that address
+during the session. Use a ban to block new discoveries too.</p>
+<table>
+<thead>
+<tr>
+<th>Optional policy</th>
+<th>When to use it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>config.superSeeding = true</code></td>
+<td>Distribute a complete original to multiple peers. New peers see one offer at a time. Progress can stall with one recipient while the seed waits for evidence of redistribution.</td>
+</tr>
+<tr>
+<td><code>config.shareMode = true</code></td>
+<td>Acquire one rare selected piece at a time when peers need it. Further downloads depend on upload credit. This mode skips racing, web seeds and playback ordering. The torrent may stay incomplete.</td>
+</tr>
+<tr>
+<td><code>config.uploadPolicy</code></td>
+<td>Choose <code>uspReciprocal</code> (default), <code>uspRoundRobin</code> or <code>uspFastest</code> for the three regular slots. A fourth slot remains available for optimistic unchoking.</td>
+</tr>
+</tbody></table>
+<p>Share mode uses a target upload ratio of three by default. Set
+<code>shareModeTarget</code> to an integer of at least two. Restore prior payload
+totals through <code>shareModeDownloaded</code> and <code>shareModeUploaded</code> so restarting
+a client preserves the budget.</p>
+<h2 id="readme-file-selection-and-verification">File selection and verification</h2>
+<p>Call <code>client.configureFiles(@["sequential", "high", "normal", "skip"])</code> before
+<code>start</code> to restore one priority per file in metainfo order. This also works
+before magnet metadata arrives. An empty snapshot preserves the magnet's
+selection. Metadata requests are distributed across peers, with at most
+four requests per peer and 16 for a torrent. The client retries incomplete
+requests and accepts magnet metadata up to 64 MiB. During a transfer, use
+<code>await client.setFilePriority(0, "high")</code> for one file. Use
+<code>await client.setFilePriorities(priorities)</code> to replace the entire selection
+in one pass. Each file needs a value of <code>normal</code>, <code>high</code>, <code>sequential</code> or
+<code>skip</code>. A mismatched list leaves the old selection intact.</p>
+<p>Sequential files take precedence, in torrent order. Other files use rarest-first
+selection within their priority level, favoring partial pieces. Files sharing a
+piece are verified together. The storage manager reads existing skipped files
+on resume and leaves them untouched. When a piece crosses a boundary, its
+skipped bytes go into a hidden <code>.cps-parts-&lt;infohash&gt;</code> directory inside the
+torrent folder. This also handles a few bytes at the end of a very large file
+on drives that allocate the entire file when written at a high offset.
+Selecting a file verifies the affected pieces and copies their cached ranges
+into place. Missing or damaged pieces return to the download queue.
+Overall progress and seeding status describe the complete torrent.
+<code>wantedBytes</code>, <code>wantedBytesRemaining</code> and <code>wantedProgress</code> describe the selected
+pieces, counting shared boundaries once. <code>wantedComplete</code> requires a nonempty
+selection.</p>
+<p>The client sends HAVE and completion events after both the piece hash and disk
+write succeed. Block racing is limited to three peers by default. With
+<code>enableOptimisticVerification</code> and racing enabled, a piece can enter the
+background queue when distinct peer IDs deliver identical blocks. Defaults
+require two peers including the original source (<code>optimisticMinAgreePeers</code>)
+on three blocks (<code>optimisticMinAgreeBlocks</code>). The client never waits for a
+missing match. Small pieces, insufficient agreement and a full queue use the
+ordinary hash and write path.</p>
+<p>The scheduler can spend one extra block request per 32 useful requests
+on agreement samples. It can reduce this to one per 256 when the cost of
+duplicates is high or few groups contribute to verified pieces. Each peer
+starts with up to 16 outstanding requests, increases the window in batches
+after fast deliveries and then adapts to measured rate and response time.
+The advertised request limit and local disk pressure can lower that window.
+Slow-peer and endgame races can also produce matching
+blocks. The pending queue, including the piece being hashed, is limited to
+four pieces and 16 MiB per client. While all selected bytes await verification,
+peers and web seeds can stop searching for blocks. A failed hash makes the
+piece requestable again.</p>
+<p>Pending candidates remain unavailable to peers and contribute no verified
+progress. Read <code>pieceMgr.optimisticCount</code> and <code>pieceMgr.optimisticBytes()</code> for
+pending work. The session counters <code>optimisticAccepted</code>, <code>optimisticVerified</code>
+and <code>optimisticFailed</code> track scheduled candidates, successful commits and
+failures, respectively. Cancelling work does not count as a failure.
+For a map of the current run, <code>pieceMgr.pieces[i].optimisticVerified</code>
+identifies successful background commits even when a check finishes
+between polls. These pieces have state <code>psVerified</code>. Resetting, invalidating
+or rechecking a piece from disk clears its marker.</p>
+<p>For a compact view, read <code>pieceMgr.pieceRevision</code> and
+<code>pieceMgr.pieceRegions()</code> while holding <code>client.mtx</code>. Cache the revision
+with its manager. It changes when states move between pieces even if the
+totals stay equal. The first call indexes the pieces once. Later calls
+copy at most 768 consecutive regions in torrent order. Each region reports
+the number of pieces and counts for verified, partial, pending and failed
+states. The optimistic verified count is a subset of the verified count.
+The region for piece <code>i</code> is <code>i * regions.len div pieceMgr.totalPieces</code>.</p>
+<p>For the exact set of verified pieces use <code>pieceMgr.generateBitfield()</code>.
+It returns an independent snapshot in wire order, with spare bits cleared.
+The first call scans all pieces. Later calls copy one bit per piece, rounded
+up to the next byte. Compare <code>pieceMgr.verifiedRevision</code> within one manager
+to detect membership changes, including equal-count swaps after a recheck.
+Take both readings under <code>client.mtx</code> and modify states through the piece
+manager so the indexes stay current.</p>
+<p>Block tables allocate on demand. Use <code>piece.blockAt(i)</code> and
+<code>piece.blockEntries</code> for inspection. Mutable <code>piece.blocks</code> access pins
+that table so existing references remain valid. When constructing
+<code>PieceData</code> by hand, assign <code>blocks</code> after construction.</p>
+<p><code>config.partialBytes</code> controls how many multi-block pieces can have live
+requests. The default is 32 MiB per transfer, divided by the nominal piece
+length, with a minimum of one piece. A seek or independent source can use
+one extra slot. Large partial pieces keep individual blocks until half full.
+Disconnected peers leave at most 512 idle partials in a separate cache
+budgeted at half of <code>partialBytes</code>. The latest piece can exceed that budget
+so clients with a single outstanding request can still finish it.
+<code>pieceMgr.partialBufferBytes()</code> reports retained incomplete payload bytes.
+Budget separately for metadata, merging blocks, web seeds and disk work.</p>
+<h2 id="readme-playback-and-storage">Playback and storage</h2>
+<p>Use <code>await client.setPlaybackWindow(fileIndex, offset, length, bytesPerSecond)</code>
+to prioritize a selected file range. Offsets are file-relative. A zero rate
+assumes 1 MiB/s. A seek replaces the window. The picker reserves work for
+other files and uses ordinary priorities again after
+<code>await client.clearPlaybackWindow()</code>. Read verified data with
+<code>await client.readPlayback(fileIndex, offset, length)</code> in chunks of 1 through
+65,536 bytes. Retry <code>PlaybackPendingError</code> when those pieces become available.
+Never serve provisional data to a player.</p>
+<p>Under <code>client.mtx</code>, read <code>playbackWindow().readyBytes</code> for the verified
+prefix from the playhead. <code>pieceDeadline(i)</code> returns a Unix timestamp or
+zero when no deadline applies. The scheduler estimates delivery time from
+each source's queue, measured responses and reliability. An imminent
+deadline can trigger an early backup request when racing is enabled.
+<code>peerScheduling(peer)</code> reports effective request depth and response data.
+<code>pieceRequests(i)</code> identifies active owners, including duplicate requests.
+<code>recentPeerEvents()</code> returns up to 64 recent events, newest first.</p>
+<p>Set <code>config.enableDiskPipeline = true</code> to allow parallel hashes, batched
+writes and queued reads. The defaults are two hash workers and a 32 MiB
+queue per client. The queue makes room for at least one piece. Use the
+multithreaded runtime for off-executor work. <code>diskStats()</code>, <code>requestStats()</code>
+and <code>recentVerifications()</code> expose pressure, rates and recent checks.</p>
+<p>To share disk capacity, construct <code>let disk = newDiskResources()</code> on the
+runtime and assign <code>config.sharedDisk = disk</code> for each transfer. This
+enables the pipeline. Defaults allow two simultaneous verifications, one
+write batch and 32 MiB of cached upload reads across the group. Startup
+and recheck scans share the verification budget. Set <code>cacheBytes = 0</code> to
+disable upload read-ahead and retention. The default <code>pendingBytes</code> budget
+shares 64 MiB of completed pieces awaiting verification or writing. An
+oversized piece can proceed alone. Zero allows one piece at a time.
+Per-transfer limits still apply. The read cache, partial downloads,
+and network buffers are separate. Use <code>disk.diskResourceStats()</code> to inspect
+slots, waits, hits, evictions and reserved bytes. <code>pendingWaiters</code> counts
+producers waiting for space, including peer inboxes and web seeds.</p>
+<p>The client's private incoming peer queue holds 512 events. If it fills,
+peer readers wait for space while the client commits data. For ordinary
+16 KiB block replies the queue holds 8 MiB of payload. Each peer can have
+one additional frame waiting, and extension messages can be larger.</p>
+<p>Use <code>await client.recheckAllPieces()</code> to
+scan an active torrent and reschedule damaged or missing pieces. An I/O error
+during commit stops that transfer and emits <code>cekError</code>. A corrupt block is
+eligible for retry. A failed read of verified data stops the transfer until
+the next start checks the files. The storage cache keeps at most 32 open
+payload files per torrent and releases scan handles after verification.
+To cap retained handles across clients, create one <code>newFileCacheBudget(512)</code>
+and assign it to each <code>config.fileCacheBudget</code> before starting the clients.
+Zero disables caching. A disk worker can temporarily open a file to finish
+a request when the budget is full. Allow separate headroom for those opens,
+fragment files, network sockets and session writes.</p>
+<p>Before and after a write, the client checks
+that the cached handle still belongs to the file at the download path.
+An exFAT file can acquire a different ID as the first blocks reach disk.
+On macOS this change is accepted only when the current path and the open
+file agree. Across handle evictions the client retains and checks file
+IDs on volumes that support persistent IDs.
+If you move or replace a file during download, the transfer can stop with
+a storage error. Recheck the files before resuming.</p>
+<p>While a scan runs, <code>client.storageMgr.verificationProgress()</code> reports the
+number of pieces examined and the number to check. It returns <code>(0, 0)</code> when
+idle. An interrupted startup leaves <code>client.initialCheckComplete</code> false,
+so a display can keep the last verified snapshot until a scan succeeds.</p>
+<p>Set <code>config.resumeDir</code> to a private checkpoint directory to reuse a clean
+stop. The client consumes a checkpoint once and checks the torrent, file
+identities, sizes and timestamps before reusing verified ranges. For newly
+created sparse files, the client can also remember unwritten pieces that
+cannot match zero-filled data. Pieces that might contain valid zeros still
+require verification. An empty directory setting, coarse change timestamps
+or an uncertain file identity disable reuse for affected data. Check
+<code>client.storageMgr.resumeStats()</code> for hits, misses, bytes hashed and any
+filesystem limitation. A forced recheck bypasses the checkpoint.</p>
+<p>For an original you only want to share, set <code>config.downloadDir</code> to its
+parent and <code>config.seedSource</code> to <code>sskFile</code> or <code>sskFolder</code>. In file mode the
+single file is <code>&lt;parent&gt;/&lt;name&gt;</code>. In folder mode the files are under that
+directory. Both verify the entire source, including skipped and empty
+files, before seeding. The engine opens the payload read-only, ignores
+resume data and boundary fragments, and stops on a failed check. Keep the
+files unchanged until the client stops. Coarse timestamps can hide edits
+made between reads. The default <code>sskNone</code> keeps normal download behavior.</p>
+<p>Clients on one CPS executor can share a single <code>newDownloadDestinations()</code>
+in <code>config.sharedDestinations</code>. A client reserves its download folder once
+it knows the real torrent name, including for a magnet. It holds that
+reservation until its files are closed. The check compares normalized paths
+and their parents. It does not resolve symlinks or coordinate separate processes.</p>
+<p>On macOS, read <code>storageVolumeId(path)</code> on the blocking pool when adding an
+external drive. Save a nonempty result and supply it in
+<code>config.expectedVolumeId</code> on resume. Volumes without a UUID still get
+mount checks. Use <code>cekError.retrying</code> to distinguish temporary tracker or
+DHT errors from failures that need intervention.</p>
+<p>On macOS, the storage manager checks for conflicting payload names on
+case-insensitive volumes, including equivalent Unicode spellings. Writes
+check the open file's identity against its path before and after each
+region. A file replaced elsewhere stops the transfer so it can be rechecked.
+On external drives that report no sparse file
+support, new files start empty and grow to the end of each write. An
+out-of-order piece near the end can still allocate the intervening space.
+Set <code>CPS_TORRENT_TEST_VOLUME</code> to a writable test directory to include the
+optional external-volume sizing and reopen checks in <code>test_storage</code>.</p>
+<h2 id="readme-trackers-and-web-seeds">Trackers and web seeds</h2>
+<p>Tracker announces and scrapes have separate queues. A client runs at most
+eight announces and four scrapes concurrently. Each tracker uses its own
+announce interval and schedules its next scrape 120 seconds after a response.
+In <code>TrackerRuntime</code>, a count of <code>-1</code> means the tracker hasn't provided that
+number. A next-update time of zero means there is no scheduled deadline.
+<code>externalIp</code> records the address observed by the tracker. UDP announces
+carry the tracker URL's escaped path and query in BEP 41 options. Use
+<code>client.forceReannounce()</code> to wake active routes subject to the tracker's
+minimum interval. Repeated requests coalesce.</p>
+<p>Call <code>client.replaceTrackers(tiers)</code> on the owning executor for a resolved
+public torrent. A list can hold up to 128 URLs. An empty list disables
+tracking. <code>client.restoreTrackers()</code> restores the originals. Save
+<code>client.trackerTiers()</code> and the override flag to restore an explicit edit
+through <code>config.trackerTiers</code> and <code>config.overrideTrackers</code>. Public URLs
+announce concurrently within the queue limit. Tier order is preserved for
+display and restore. Private torrents use one tracker URL at a time and
+discard the previous peer set on failover.</p>
+<p>Set <code>config.enableTrackerExchange = true</code> to negotiate <code>lt_tex</code> after
+authenticating public metainfo. This can share eligible tracker URLs with
+peers. Explicit overrides prevent additions. Peer suggestions are temporary,
+limited to 32 per torrent and only forwarded after a successful announce.
+They use public endpoints and allow no redirects. Configured HTTP trackers
+and web seeds can follow up to five redirects on the original route.
+HTTPS verifies the certificate chain and the destination hostname,
+including on redirected requests through proxies. An HTTPS request cannot
+redirect to HTTP. If the TLS dependency lacks <code>verifyPeer</code>, HTTPS fails
+before connecting. HTTP and UDP are still available.</p>
+<p>With <code>enableWebSeed</code>, the engine uses HTTP or HTTPS sources from both
+<code>url-list</code> (file-relative ranges) and <code>httpseeds</code> (piece-relative script
+requests). Web seeds reuse a connection for up to 64 responses from one
+origin when supported. Under a bandwidth limit the scheduler targets 50 ms
+of capacity per turn, in 16 KiB blocks up to 1 MiB. Short pieces and file
+boundaries can shorten a request. Failed mirrors retry after 500 ms,
+doubling the delay up to 60 seconds. Scripts can specify a delay in a 503
+response. Other script failures start at 30 seconds. Idle seeds release the
+socket and wait for a change in selection or piece availability.</p>
 <h2 id="readme-client-events">Client events</h2>
 <pre><code><span class="hljs-keyword">let</span> runFuture = client.start()
 
@@ -303,15 +830,34 @@ shutdown.</p>
   <span class="hljs-keyword">case</span> event.kind
   <span class="hljs-keyword">of</span> cekProgress:
     echo event.completedPieces, <span class="hljs-string">" / "</span>, event.totalPieces
-    echo <span class="hljs-string">"peers: "</span>, event.peerCount, <span class="hljs-string">", down: "</span>, event.downloadRate, <span class="hljs-string">" B/s"</span>
+    echo event.peerCount, <span class="hljs-string">" peers, "</span>, event.payloadDownloadRate, <span class="hljs-string">" B/s"</span>
   <span class="hljs-keyword">of</span> cekCompleted:
     echo <span class="hljs-string">"download complete"</span>
+    client.stop()  <span class="hljs-comment"># Omit to keep seeding.</span>
+  <span class="hljs-keyword">of</span> cekStopped:
+    <span class="hljs-keyword">break</span>
   <span class="hljs-keyword">of</span> cekError:
     echo <span class="hljs-string">"torrent error: "</span>, event.errMsg
   <span class="hljs-keyword">else</span>:
     <span class="hljs-keyword">discard</span>
 
 await runFuture</code></pre>
+<p>Progress events also cover magnet metadata exchange. A zero piece count
+means the layout is still unknown. <code>downloadRate</code> and <code>uploadRate</code> include
+protocol traffic. Use <code>payloadDownloadRate</code> and <code>payloadUploadRate</code> for file
+data. <code>client.payloadBytesReceived</code> counts this session's payload, including
+web seeds and retries. Existing verified files only affect disk progress.</p>
+<p>For multiple torrents on one event loop, <code>newLsdDispatcher(lookup)</code> joins
+the local discovery group once. Supply its <code>socket</code> as <code>sharedLsdSock</code> in
+each client configuration. The lookup takes an info hash and returns the
+matching live client or <code>nil</code>. Stop all clients before closing the dispatcher.</p>
+<p>The rate limiter uses FIFO for direct requests. Child transfer limiters
+share the parent budget by byte count divided by transfer weight, preserving
+order within each transfer. The number of peers does not set the weight.
+Each limiter has at most one active timer per direction. Changing the rate
+preserves outstanding debt. Disabling a limit
+releases waiting consumers. Cancelling an unused reservation returns its
+credit. Idle sockets wait for a frame header before reserving payload bytes.</p>
 <h2 id="readme-module-map">Module map</h2>
 <table>
 <thead>
@@ -329,6 +875,10 @@ await runFuture</code></pre>
 <td>Torrent and magnet metadata</td>
 </tr>
 <tr>
+<td><code>merkle</code> / <code>hash_exchange</code></td>
+<td>v2 roots, piece layers and peer proofs</td>
+</tr>
+<tr>
 <td><code>peer_protocol</code></td>
 <td>Wire messages and handshake</td>
 </tr>
@@ -337,16 +887,36 @@ await runFuture</code></pre>
 <td>Piece/block state and scheduling</td>
 </tr>
 <tr>
-<td><code>storage</code></td>
-<td>Multi-file disk I/O and verification</td>
+<td><code>peer_priority</code></td>
+<td>Per-torrent connection order</td>
 </tr>
 <tr>
-<td><code>tracker</code></td>
-<td>HTTP/HTTPS/UDP announce and scrape</td>
+<td><code>peer_filter</code> / <code>peer_cache</code></td>
+<td>Local IP rules, labels and verified contact history</td>
 </tr>
 <tr>
-<td><code>dht</code></td>
-<td>Kademlia routing and KRPC</td>
+<td><code>network_route</code></td>
+<td>Interface binding, routed DNS and TCP proxy tunnels</td>
+</tr>
+<tr>
+<td><code>ratelimit</code></td>
+<td>Shared upload and download budgets</td>
+</tr>
+<tr>
+<td><code>storage</code> / <code>fast_resume</code></td>
+<td>Multi-file disk I/O, verification and checkpoints</td>
+</tr>
+<tr>
+<td><code>tracker</code> / <code>tracker_exchange</code></td>
+<td>HTTP/HTTPS/UDP announces, scrapes and tracker exchange</td>
+</tr>
+<tr>
+<td><code>webseed</code></td>
+<td>File mirrors and HTTP seed scripts</td>
+</tr>
+<tr>
+<td><code>dht</code> / <code>dht_cache</code></td>
+<td>Kademlia routing, KRPC, items, samples and saved contacts</td>
 </tr>
 <tr>
 <td><code>utp</code> / <code>utp_stream</code></td>
@@ -374,13 +944,62 @@ APIs, ownership, protocol state, or execution behavior.</p>
 nimble checkDocs
 nimble docs
 nimble <span class="hljs-built_in">test</span>
+nimble testMt
 nimble testMms</code></pre>
 <p>The library supports ARC, ORC, and AtomicARC. <code>nimble testMms</code> runs the
 same supported surface under all three memory managers.</p>
 <p><code>nimble docs</code> writes the generated API reference to
 <a href="https://github.com/gabearro/cps-bittorrent/blob/HEAD/docs/api/theindex.html"><code>docs/api/theindex.html</code></a>.</p>
-<p>The default suite covers bencode, metainfo, peer messages, extension
-negotiation, and DHT validation without joining the public swarm.</p>
+<p>The default suite uses deterministic fixtures and loopback transfers.
+<code>nimble testMt</code> exercises the worker pool. No public swarm is required.</p>
+<p>Optional interoperability checks use Python 3 on loopback. The HTTPS
+fixture creates a temporary local CA with the OpenSSL command-line tools
+and supplies it to the test process only. The holepunch fixture requires
+the Python bindings for libtorrent 2.x.</p>
+<pre><code>python3 tests/bittorrent/interop_https.py
+python3 tests/bittorrent/interop_holepunch.py</code></pre>
+<pre><code>nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-piece-picker <span class="hljs-attr">-r</span> benchmarks/piece_picker.nim
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-requests <span class="hljs-attr">-r</span> benchmarks/request_pipeline.nim
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-queue <span class="hljs-attr">-r</span> benchmarks/connection_queue.nim
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-webpick <span class="hljs-attr">-r</span> benchmarks/webseed_picker.nim
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-candidates <span class="hljs-attr">-r</span> benchmarks/candidate_index.nim
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-allocations <span class="hljs-attr">-r</span> benchmarks/piece_allocation.nim
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-bitfield <span class="hljs-attr">-r</span> benchmarks/verified_bitfield.nim
+nim c <span class="hljs-attr">--mm</span>:atomicArc <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-resume <span class="hljs-attr">-r</span> benchmarks/fast_resume.nim
+nim c <span class="hljs-attr">--mm</span>:atomicArc <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-storage <span class="hljs-attr">-r</span> benchmarks/storage_responsiveness.nim
+nim c <span class="hljs-attr">--mm</span>:atomicArc <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-loopback <span class="hljs-attr">-r</span> benchmarks/loopback_transfer.nim 128
+/tmp/cps-loopback 128 <span class="hljs-attr">--pipeline</span>
+nim c <span class="hljs-attr">--mm</span>:atomicArc <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-utp <span class="hljs-attr">-r</span> benchmarks/utp_backpressure.nim
+nim c <span class="hljs-attr">--threads</span>:on <span class="hljs-attr">--mm</span>:atomicArc <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:/tmp/cps-burst benchmarks/utp_burst.nim
+/tmp/cps-burst
+/tmp/cps-burst 1024 3
+/tmp/cps-burst 8188 3
+/tmp/cps-burst 0 0 <span class="hljs-attr">-120000000</span></code></pre>
+<p>The first three benchmarks measure piece selection, a 250-request refill
+across 100,000 pieces, and the pending peer queue. The web seed benchmark
+selects 500 pieces after verifying the first 95,000 of 100,000 in normal
+and sequential modes. The candidate benchmark compares a linear scan with
+the picker index as the remaining set shrinks. The allocation benchmark
+compares lazy and eagerly populated block tables and measures retained
+memory across interrupted partial pieces.</p>
+<p>The resume benchmark times initial, unchanged and modified-file scans.
+The storage benchmark times disk commits while sampling a 1 ms timer.
+Pass a directory as the last argument to either to test a specific volume.
+Each uses a fresh temporary directory and removes it when done.
+The TCP benchmark runs a complete seeder and downloader on one worker.
+It times the handshake through the final verified piece, then compares the
+files byte for byte. The optional number selects the size in MiB. Add
+<code>--pipeline</code> to use the asynchronous hash and write queue. Both
+listeners bind to loopback and all discovery is disabled.
+The uTP benchmark sends 8 MiB to a reader that pauses for 500 ms, then
+reads 4 KiB at a time. It checks every byte and reports whether the writer
+was still waiting at the end of the pause.
+The burst benchmark runs two 8 MiB streams. The optional arguments
+specify the offset in KiB at which to withhold DATA, the number of
+consecutive packets to withhold and the receiver clock offset in
+microseconds. The example runs cover clean delivery, midstream loss,
+tail loss and a two-minute clock difference.
+These measurements isolate local costs and do not predict swarm throughput.</p>
 <h2 id="readme-license">License</h2>
 <p>MIT</p>
 
@@ -392,7 +1011,7 @@ negotiation, and DHT validation without joining the public swarm.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -400,6 +1019,7 @@ negotiation, and DHT validation without joining the public swarm.</p>
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

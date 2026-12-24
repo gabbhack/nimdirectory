@@ -1,0 +1,93 @@
+# nim packages
+
+87 packages · 32 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [arturo](https://nimble.eu.org/pkg/arturo.md): Simple, modern and portable interpreted programming language for efficient scripting · stable v0.11.1
+- [Neel](https://nimble.eu.org/pkg/Neel.md): A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities. · stable v2.2.0 · Nim >= 2.2.12
+- [nph](https://nimble.eu.org/pkg/nph.md): Opinionated code formatter · stable v0.7.0 · Nim >= 2.2.0 & < 2.3
+- [gara](https://nimble.eu.org/pkg/gara.md): A pattern matching library · Nim >= 0.18.1
+- [nimjl](https://nimble.eu.org/pkg/nimjl.md): Nim Julia bridge · stable v0.9.0 · Nim >= 1.4.0
+- [constructor](https://nimble.eu.org/pkg/constructor.md): Nim macros to aid in object construction including event programming, and constructors. · Nim >= 1.2.0
+- [niup](https://nimble.eu.org/pkg/niup.md): IUP FFI bindings · Nim >= 1.6.0
+- [nimtesseract](https://nimble.eu.org/pkg/nimtesseract.md): A wrapper to Tesseract OCR library for Nim · stable v0.3.0
+- [ned](https://nimble.eu.org/pkg/ned.md): A fast, safe code editor and Nim IDE for Termux and Linux · stable v6.59.0 · Nim >= 2.2.0
+- [cpuwhat](https://nimble.eu.org/pkg/cpuwhat.md): Nim utilities for advanced CPU operations: CPU identification, bindings to assorted intrinsics · Nim >= 1.0.0
+- [thorvg](https://nimble.eu.org/pkg/thorvg.md): ThorVG Nim Wrapper
+- [sarcophagus](https://nimble.eu.org/pkg/sarcophagus.md): mummy higher level api wrapper · Nim >= 2.0.0
+- [nobject](https://nimble.eu.org/pkg/nobject.md): A partially compile and runtime evaluated object, inspired from .net object
+- [nimdenter](https://nimble.eu.org/pkg/nimdenter.md): A tool for people who don't like Nim's indentation-based syntax · Nim >= 1.6.0
+- [parseini](https://nimble.eu.org/pkg/parseini.md): A high-performance ini parse library for nim. · Nim >= 0.19.0
+- [httpstat](https://nimble.eu.org/pkg/httpstat.md): curl statistics made simple · Nim >= 1.6
+- [asciitext](https://nimble.eu.org/pkg/asciitext.md): Ascii Text allows you to print large ASCII fonts for the console and for the web · Nim >= 1.2.6
+- [nimctx](https://nimble.eu.org/pkg/nimctx.md): Nim Context MCP Server - Provides Nim stdlib and project dependencies context for AI assistants · Nim >= 1.6.0
+- [iridium](https://nimble.eu.org/pkg/iridium.md): The International Standard for country codes and codes for their subdivisions on Nim (ISO-3166) · Nim >= 1.2.0
+- [avrman](https://nimble.eu.org/pkg/avrman.md): A tool for managing nim and c projects targetting AVR microcontrollers. · stable v0.4.0 · Nim >= 2.0.0
+- [macroplus](https://nimble.eu.org/pkg/macroplus.md): a collection of useful macro functionalities · stable 0.2.5 · Nim >= 1.5.1
+- [mycouch](https://nimble.eu.org/pkg/mycouch.md): a couchDB client written in Nim · stable 0.4.2 · Nim >= 1.6.0
+- [nimbitarray](https://nimble.eu.org/pkg/nimbitarray.md): A simple bitarray library for nim. · stable 0.2.1 · Nim >= 1.0.0
+- [nimAesCrypt](https://nimble.eu.org/pkg/nimAesCrypt.md): Nim file-encryption module that uses AES256-CBC to encrypt/decrypt files. · Nim > 0.18.0
+- [BipBuffer](https://nimble.eu.org/pkg/BipBuffer.md): A Nim implementation of Simon Cooke's Bip Buffer. A type of circular buffer ensuring contiguous blocks of memory · Nim >= 0.19.2
+- [basedOn](https://nimble.eu.org/pkg/basedOn.md): A library for cleanly creating an object or tuple based on another object or tuple · Nim >= 0.20.2
+- [jv](https://nimble.eu.org/pkg/jv.md): A Java version manager and build tool written in Nim · Nim >= 2.0.0
+- [tiara](https://nimble.eu.org/pkg/tiara.md): Pure Nim UI component library for SSR-first applications · Nim >= 2.2.0
+- [nimo](https://nimble.eu.org/pkg/nimo.md): nano-inspired terminal text editor written in pure Nim. · stable v0.2.0 · Nim >= 2.0.0
+- [RaytracingAlgorithm](https://nimble.eu.org/pkg/RaytracingAlgorithm.md): RayTracing Algorith in Nim · stable v2.1.1 · Nim >= 1.6.4
+- [dhbp](https://nimble.eu.org/pkg/dhbp.md): App to build Nim Docker images and push them to Docker Hub. · Nim >= 2.2.2
+- [nimtest](https://nimble.eu.org/pkg/nimtest.md): Simple testing framework for Nim · Nim >= 1.6.6
+- [nimtra](https://nimble.eu.org/pkg/nimtra.md): Async-first ORM and libSQL client for Nim · Nim >= 2.0.0
+- [randgen](https://nimble.eu.org/pkg/randgen.md): A random variable generating library for nim. · Nim >= 1.0.0
+- [wcwidth](https://nimble.eu.org/pkg/wcwidth.md): Implementation of wcwidth with Nim. · Nim >= 1.2.18
+- [wxpay](https://nimble.eu.org/pkg/wxpay.md): A wechat payment sdk for nim. · Nim >= 1.4.0
+- [bau](https://nimble.eu.org/pkg/bau.md): A modern build tool for Nim · stable v0.5.3 · Nim >=2.2
+- [chronim](https://nimble.eu.org/pkg/chronim.md): Chronim is Chrome DevTools Protocol (CDP) for Nim lang · Nim >= 2.0.0
+- [nimlink](https://nimble.eu.org/pkg/nimlink.md): Links Nim packages via \`srcDir\` correctly · Nim >= 1.0.0
+- [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md): A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti… (Nimony)
+- [nimatch](https://nimble.eu.org/pkg/nimatch.md): Rust-like match syntax macros for Nim · Nim >= 1.0.0
+- [nimchromepath](https://nimble.eu.org/pkg/nimchromepath.md): Thin lib to find if chrome exists on Windows, Mac, or Linux. · Nim >= 1.2.6
+- [psutilim](https://nimble.eu.org/pkg/psutilim.md): Updated psutil module from https&#58;//github.com/johnscillieri/psutil-nim · Nim >= 1.2.6
+- [ukpolice](https://nimble.eu.org/pkg/ukpolice.md): Nim wrapper for the UK Police Data API · Nim >= 1.6
+- [agify](https://nimble.eu.org/pkg/agify.md): Nim wrapper for the Agify.io API · Nim >= 1.6
+- [array2d](https://nimble.eu.org/pkg/array2d.md): A 2D Array Implementation · Nim >= 1.6.4
+- [genderize](https://nimble.eu.org/pkg/genderize.md): Nim wrapper for the Genderize.io API · Nim >= 1.6
+- [miniblink](https://nimble.eu.org/pkg/miniblink.md): A miniblink library for nim. · Nim >= 1.2.0
+- [myip](https://nimble.eu.org/pkg/myip.md): Nim client for the MyIP (https&#58;//my-ip.io) API · Nim >= 1.6
+- [nationalize](https://nimble.eu.org/pkg/nationalize.md): Nim wrapper for the Nationalize.io API · Nim >= 1.6
+- [nimaroma](https://nimble.eu.org/pkg/nimaroma.md): A Nim code-metric analyzer for cyclomatic complexity, maintainability, and Halstead volume · Nim == 2.2.10
+- [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md): The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren… (Nimony)
+- [nimony\~aoughwl\~compress](https://nimble.eu.org/pkg/nimony~aoughwl~compress.md): One-shot gzip / brotli / zstd compression codecs for the aoughwl stack — encode/decode feeding the net and HTTP layers. (Nimony)
+- [nimony\~aoughwl\~docs](https://nimble.eu.org/pkg/nimony~aoughwl~docs.md): The aoughwl documentation site, authored entirely in .aowl — pure UI, no Markdown, no Jekyll: every page is a nimony module returning an HTML fragment from the aoughwl/ui pack, framed by a shared she… (Nimony)
+- [nimony\~aoughwl\~html](https://nimble.eu.org/pkg/nimony~aoughwl~html.md): Typed HTML5 for nimony: a registry of every HTML5 element and its attributes (void/deprecated/experimental), a document-tree builder, and a correct escaping, void-aware renderer. Pure stdlib, no deps. (Nimony)
+- [nimony\~aoughwl\~http](https://nimble.eu.org/pkg/nimony~aoughwl~http.md): Transport-free HTTP helpers for nimony: headers, URL/query/form codecs, request parsing, typed methods and status codes, response building, chunked-transfer codec. No socket loop — backs any transpor… (Nimony)
+- [nimony\~aoughwl\~net](https://nimble.eu.org/pkg/nimony~aoughwl~net.md): A stdlib-style network API for nimony built on tcp — the middle of the tcp to net to serve stack. Wraps raw handles in a Socket with an Ipv4Address/Endpoint model, a buffered line reader, and connect… (Nimony)
+- [nimony\~aoughwl\~obfuscate](https://nimble.eu.org/pkg/nimony~aoughwl~obfuscate.md): Nim/Nimony obfuscators as adversarial test articles: obfuscate.nim renames every defined identifier to opaque tokens (source layer); obfnif.nim is a typed .s.nif to .s.nif compiler pass that renames … (Nimony)
+- [nimony\~aoughwl\~serve](https://nimble.eu.org/pkg/nimony~aoughwl~serve.md): A high-level, programmable HTTP/1.1 server for nimony — the top of the tcp to net to serve stack. Pairs transport-free http helpers with the native tcp transport: pass a handler, return a Response. K… (Nimony)
+- [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md): Native, blocking TCP primitives for nimony — the bottom of the tcp to net to serve stack. Binds directly to the platform socket API (POSIX/Winsock), hands you raw TcpHandles and caller-owned buffers,… (Nimony)
+- [nimony\~aoughwl\~tls](https://nimble.eu.org/pkg/nimony~aoughwl~tls.md): TLS/SSL for the aoughwl net stack, over OpenSSL 3 — client and server, HTTPS-ready. (Nimony)
+- [nimony\~aoughwl\~web](https://nimble.eu.org/pkg/nimony~aoughwl~web.md): HTML + validated CSS in one nimony block: a declarative DSL that builds a typed HTML tree and inline-validates every style declaration against the MDN grammar, lowering each style block to a single s… (Nimony)
+- [nimony\~aoughwl\~ws](https://nimble.eu.org/pkg/nimony~aoughwl~ws.md): Pure-nimony WebSocket (RFC 6455), server and client, over net / net-tls — framing, masking, ping/pong, close handshake, ws:// and wss://. (Nimony)
+- [nimony\~nim-nation\~aegis](https://nimble.eu.org/pkg/nimony~nim-nation~aegis.md): Principals, roles, grants and composable decisions for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~anchor](https://nimble.eu.org/pkg/nimony~nim-nation~anchor.md): Cookies, signed values and CSRF middleware for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~breeze](https://nimble.eu.org/pkg/nimony~nim-nation~breeze.md): HTTP policy and SQL glue for the Nimony web stack (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~folio](https://nimble.eu.org/pkg/nimony~nim-nation~folio.md): Typed Nim views for Nimony: a page is a Doc value, escaping by constructor, Site for static writer and stratus router (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~glyph](https://nimble.eu.org/pkg/nimony~nim-nation~glyph.md): RFC 9562 UUID v4 and v7 generation and parsing for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~helm](https://nimble.eu.org/pkg/nimony~nim-nation~helm.md): Server-side sessions for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~jot](https://nimble.eu.org/pkg/nimony~nim-nation~jot.md): JSON extensions for Nimony on the std/json flat NIF buffer (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~lattice](https://nimble.eu.org/pkg/nimony~nim-nation~lattice.md): Format-neutral NIF value model and typed codecs for Nimony (Nimony) · stable v0.1.0 · Nim >= 0.6.5
+- [nimony\~nim-nation\~loam](https://nimble.eu.org/pkg/nimony~nim-nation~loam.md): Typed .env loading and validation for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~oath](https://nimble.eu.org/pkg/nimony~nim-nation~oath.md): Password authentication, opaque refresh rotation and access tokens for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~pulse](https://nimble.eu.org/pkg/nimony~nim-nation~pulse.md): WebSocket runtime for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~sigil](https://nimble.eu.org/pkg/nimony~nim-nation~sigil.md): JWT/JWS compact tokens for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~siphon](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.md): Typed SQL, schema, migrations and seeders for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~stratus](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.md): Nimony backend framework (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~tide](https://nimble.eu.org/pkg/nimony~nim-nation~tide.md): Result composition helpers for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~tome](https://nimble.eu.org/pkg/nimony~nim-nation~tome.md): TOML 1.0 parser, writer and typed codec for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~vessel](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.md): Typed dependency injection for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~yurt](https://nimble.eu.org/pkg/nimony~nim-nation~yurt.md): YAML 1.2 subset parser, writer and typed codec for Nimony (Nimony) · Nim >= 0.6.5
+- [nimtop](https://nimble.eu.org/pkg/nimtop.md): Fast and multiplatform htop-like system-monitor with Vi-keybindings · Nim >= 2.2.0
+- [tpdne](https://nimble.eu.org/pkg/tpdne.md): Fetch and optionally save AI-generated faces from thispersondoesnotexist.com · Nim >= 1.6
+- [wrenim](https://nimble.eu.org/pkg/wrenim.md): High-level Nim wrapper for Wren VM · Nim >= 2.0.0
+- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.
+- [ffmpeg\_cli](https://nimble.eu.org/pkg/ffmpeg_cli.md): Nim library for interfacing with the FFmpeg CLI to start, observe and terminate encode jobs with an intuitive API
+- [nimtools](https://nimble.eu.org/pkg/nimtools.md): Lightweight, zero-dependency Nim library with expressive helper APIs for numbers, strings, and collections

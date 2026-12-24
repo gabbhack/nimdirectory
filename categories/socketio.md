@@ -1,0 +1,7 @@
+# socketio packages
+
+1 packages · 0 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [engineio](https://nimble.eu.org/pkg/engineio.md): An Engine.IO client library for Nim · Nim >= 1.0.0

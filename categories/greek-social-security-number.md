@@ -1,0 +1,7 @@
+# greek-social-security-number packages
+
+1 packages · 0 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [amka](https://nimble.eu.org/pkg/amka.md): A validator for greek social security number (AMKA) · Nim >= 1.4.2

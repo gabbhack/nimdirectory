@@ -1,0 +1,66 @@
+# crypto packages
+
+60 packages · 16 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [constantine](https://nimble.eu.org/pkg/constantine.md): Modular, high-performance, zero-dependency cryptography stack for proof systems and blockchain protocols. · stable v0.2.0 · Nim >= 2.2.0
+- [nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md): Nim cryptographic library · Nim >= 1.6
+- [tradingview](https://nimble.eu.org/pkg/tradingview.md): TradingView client · Nim >= 1.6.0
+- [jwt](https://nimble.eu.org/pkg/jwt.md): JSON Web Tokens for Nim · Nim >= 2.0
+- [nimAES](https://nimble.eu.org/pkg/nimAES.md): Advanced Encryption Standard, Rijndael Algorithm
+- [bearssl](https://nimble.eu.org/pkg/bearssl.md): Bindings to BearSSL library · stable v0.3.0 · Nim >= 2.2.12
+- [hashtree\_abi](https://nimble.eu.org/pkg/hashtree_abi.md): Low-level ABI package for hashtree, a SHA256 implementation specialized for merkle trees and 64-byte chunks · stable v0.2.6 · Nim >= 1.6.0
+- [nimSHA2](https://nimble.eu.org/pkg/nimSHA2.md): Secure Hash Algorithm - 2, \[224, 256, 384, and 512 bits\] · Nim >= 0.11.2
+- [quickjwt](https://nimble.eu.org/pkg/quickjwt.md): JSON Web Tokens for Nim · stable 0.2.1 · Nim >= 1.1.1
+- [xxtea](https://nimble.eu.org/pkg/xxtea.md): XXTEA encryption algorithm library written in pure Nim.
+- [checksums](https://nimble.eu.org/pkg/checksums.md): Hash algorithms in Nim. · stable v0.2.2 · Nim >= 2.0.0
+- [cloudbet](https://nimble.eu.org/pkg/cloudbet.md): Cloudbet Virtual Crypto Casino API Client · Nim >= 1.6.0
+- [bcrypt](https://nimble.eu.org/pkg/bcrypt.md): Wraps the bcrypt (blowfish) library for creating encrypted hashes (useful for passwords)
+- [monocypher](https://nimble.eu.org/pkg/monocypher.md): Monocypher
+- [bitcoinlightning](https://nimble.eu.org/pkg/bitcoinlightning.md): Bitcoin Lightning client · Nim >= 1.6.0
+- [quickcrypt](https://nimble.eu.org/pkg/quickcrypt.md): A library for quickly and easily encrypting strings & files. User-friendly and highly compatible. · Nim >= 1.4.0
+- [isaac](https://nimble.eu.org/pkg/isaac.md): ISAAC PRNG implementation on Nim
+- [argon2](https://nimble.eu.org/pkg/argon2.md): A nim wrapper for the Argon2 hashing library · Nim >= 0.18.0
+- [sph](https://nimble.eu.org/pkg/sph.md): Large number of cryptographic hashes for Nim · Nim >= 0.13.1
+- [nimcrypt](https://nimble.eu.org/pkg/nimcrypt.md): Implementation of Unix crypt with support for Crypt-MD5, Crypt-SHA256 and Crypt-SHA512 · Nim >= 1.2.0
+- [shimsham](https://nimble.eu.org/pkg/shimsham.md): Hashing/Digest collection in pure Nim · stable 0.3.4
+- [nimsodium](https://nimble.eu.org/pkg/nimsodium.md): Safe high-level libsodium wrapper for Nim applications · stable v0.2.4 · Nim >= 2.0.0
+- [sodium](https://nimble.eu.org/pkg/sodium.md): High-level libsodium bindings · Nim >= 0.18.0
+- [des](https://nimble.eu.org/pkg/des.md): 3DES native library for Nim · Nim >= 1.0.0
+- [neoid](https://nimble.eu.org/pkg/neoid.md): Nim implementation of NanoID, a tiny, secure, URL-friendly, unique string ID generator. Works with Linux and Windows! · Nim >= 1.4.0
+- [RC4](https://nimble.eu.org/pkg/RC4.md): RC4 library implementation · Nim >= 0.20.0
+- [ed25519](https://nimble.eu.org/pkg/ed25519.md): ed25519 key crypto bindings · Nim >= 0.13.0
+- [gnutls](https://nimble.eu.org/pkg/gnutls.md): GnuTLS wrapper · Nim >= 0.19.4
+- [libgcrypt](https://nimble.eu.org/pkg/libgcrypt.md): libgcrypt wrapper · Nim >= 0.19.6
+- [nimcypher](https://nimble.eu.org/pkg/nimcypher.md): A pure-Nim port of Monocypher 4.0.3: a small, easy to use crypto library. · Nim >= 2.2.10
+- [nimmonocypher](https://nimble.eu.org/pkg/nimmonocypher.md): monocypher wrapper for Nim
+- [coinbase\_pro](https://nimble.eu.org/pkg/coinbase_pro.md): Coinbase pro client for Nim · Nim >= 1.4.2
+- [proven](https://nimble.eu.org/pkg/proven.md): Formally verified safety primitives - safe math, crypto, paths, email, network · stable v1.0.0 · Nim >= 2.0.0
+- [easy\_bcrypt](https://nimble.eu.org/pkg/easy_bcrypt.md): A simple wrapper providing a convenient reentrant interface for the bcrypt password hashing algorithm.
+- [nimtls](https://nimble.eu.org/pkg/nimtls.md): Static BearSSL TLS, tiered OS/embedded CA trust store, Sans-I/O engine, HTTP fetch, C-ABI, and readable TLS errors for Nim · stable v0.3.1 · Nim >= 2.0.0
+- [noiseprotocol](https://nimble.eu.org/pkg/noiseprotocol.md): Noise protocol framework implementation in Nim · Nim >= 2.2.4
+- [argon2\_highlevel](https://nimble.eu.org/pkg/argon2_highlevel.md): A high-level Nim Argon2 password hashing library · stable 1.0.0 · Nim >= 1.6.2
+- [boringssl](https://nimble.eu.org/pkg/boringssl.md): Nim ffi bindings for boringssl · stable v0.0.18 · Nim >= 2.0.0
+- [nssh](https://nimble.eu.org/pkg/nssh.md): Pure Nim SSH client and server · Nim >= 2.2.10
+- [openssl\_evp](https://nimble.eu.org/pkg/openssl_evp.md): Wrapper for OpenSSL's EVP interface
+- [e2ee](https://nimble.eu.org/pkg/e2ee.md): Monocypher E2EE, Hashing, Password Hashing, Sealing and Key Exchange · Nim >= 2.0.0
+- [entgrep](https://nimble.eu.org/pkg/entgrep.md): A grep but for secrets (based on entropy). · Nim >= 1.6.6
+- [pelagic](https://nimble.eu.org/pkg/pelagic.md): Experimental cryptography library with post-quantum algorithms (ML-KEM, ML-DSA, SLH-DSA, Falcon, FrodoKEM, HQC, Classic McEliece), Ed25519, X25519, AES-GCM, ChaCha20-Poly1305, SHA-2, SHA-3, BLAKE2 an… · Nim >= 2.0.0
+- [argon2\_bind](https://nimble.eu.org/pkg/argon2_bind.md): Bindings to the high-level Argon2 C API · Nim >= 1.0.0
+- [bearssl\_tls](https://nimble.eu.org/pkg/bearssl_tls.md): I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork) · stable v0.3.19 · Nim >= 2.2.12
+- [blake2](https://nimble.eu.org/pkg/blake2.md): blake2 - cryptographic hash function
+- [nim\_cryptkit](https://nimble.eu.org/pkg/nim_cryptkit.md): Nim's General Cryptography Library · Nim >= 2.2.12
+- [sha3](https://nimble.eu.org/pkg/sha3.md): sha3 - cryptographic hash function
+- [urand](https://nimble.eu.org/pkg/urand.md): Simple method of obtaining secure random numbers from the OS · Nim >= 0.18.0
+- [NimBTC](https://nimble.eu.org/pkg/NimBTC.md): A BTC RPC Wrapper for Nim
+- [aptos](https://nimble.eu.org/pkg/aptos.md): aptos library for nim lang
+- [chacha20](https://nimble.eu.org/pkg/chacha20.md): ChaCha20 stream cipher · Nim >= 1.4.0
+- [isa](https://nimble.eu.org/pkg/isa.md): Binding for Intel Storage Acceleration library
+- [libsaedea](https://nimble.eu.org/pkg/libsaedea.md): Library implementing a variation of the Simple And Efficient Data Encryption Algorithm (INTERNATIONAL JOURNAL OF SCIENTIFIC & TECHNOLOGY RESEARCH VOLUME 8, ISSUE 12, DECEMBER 2019 ISSN 2277-8616)
+- [nim\_kyber](https://nimble.eu.org/pkg/nim_kyber.md): Implementation of KYBER in NIM
+- [rng](https://nimble.eu.org/pkg/rng.md): Basic wrapper over std/sysrand · Nim >= 1.6.14
+- [scrypt.nim](https://nimble.eu.org/pkg/scrypt.nim.md): Binding and utilities for scrypt
+- [sphincs](https://nimble.eu.org/pkg/sphincs.md): SPHINCS⁺ stateless hash-based signature scheme · Nim >= 0.17.3
+- [libsodium](https://nimble.eu.org/pkg/libsodium.md): libsodium wrapper (archived) · stable 0.3.0 · Nim >= 0.13.0
+- [tor](https://nimble.eu.org/pkg/tor.md): Tor helper library (archived) · Nim >= 1.0.0

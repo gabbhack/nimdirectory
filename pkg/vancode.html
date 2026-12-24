@@ -8,6 +8,7 @@
   <title>vancode · Nim Package Directory</title>
   <meta name="description" content="A flexible AST, Codegen and Virtual Machine library">
   <link rel="canonical" href="https://nimble.eu.org/pkg/vancode.html">
+  <link rel="describedby" href="/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="vancode · Nim Package Directory">
@@ -26,7 +27,11 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  
   <link rel="stylesheet" href="/css/insights.css">
+  <link rel="alternate" type="text/markdown" href="/pkg/vancode.md">
+  <script type="module" src="/js/context.js"></script>
+
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -63,7 +68,7 @@
     
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:vancode"
-           data-pagefind-sort="catalog:2870" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+           data-pagefind-sort="catalog:2874" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
     <div class="title-line">
       <h1 itemprop="name">vancode</h1>
       <meta itemprop="programmingLanguage" content="Nim">
@@ -139,13 +144,21 @@
           
         </div>
       </section>
+      <section class="ai-context" aria-label="Package context">
+        <button type="button" id="copy-context" hidden><svg class="icon"><use href="/img/icons.svg#copy"/></svg>Copy for AI</button>
+        <a id="view-markdown" href="/pkg/vancode.md">View Markdown</a>
+        <a href="/pkg/vancode/context.md" download="vancode-context.md">Download context</a>
+        <a href="/examples/vancode.md">Examples.md</a>
+        <small>Copy the package summary or download the available README and indexed API in one file.</small>
+        <span role="status" id="context-status"></span>
+      </section>
       <details class="metadata" open>
         <summary>Package details</summary>
         <dl>
           <dt>Author</dt> <dd>George Lemon</dd>
           <dt>Owner</dt> <dd><a href="/author/openpeeps.html">openpeeps</a></dd>
           <dt>License</dt> <dd>LGPL-3.0-or-later</dd>
-          <dt>Last commit</dt> <dd>2026-12-20</dd>
+          <dt>Last commit</dt> <dd>2026-12-23</dd>
           <dt>Stars</dt> <dd>7</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -161,7 +174,7 @@
       </details>
       
         <details class="related">
-          <summary>Requirements (8)</summary>
+          <summary>Requirements (4)</summary>
           <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.0</a></li>
@@ -169,14 +182,6 @@
               <li><a href="/pkg/voodoo.html">voodoo &gt;= 0.2.2</a></li>
             
               <li><a href="/pkg/openparser.html">openparser &gt;= 0.4.1</a></li>
-            
-              <li><a href="/pkg/flysystem.html">flysystem &gt;= 0.2.3</a></li>
-            
-              <li><a href="/pkg/checksums.html">checksums &gt;= 0.2.2</a></li>
-            
-              <li><a href="/pkg/semver.html">semver &gt;= 1.2.3</a></li>
-            
-              <li><a href="/pkg/threading.html">threading &gt;= 0.1.0</a></li>
             
               <li><a href="/pkg/dynasm.html">dynasm &gt;= 0.1.0</a></li>
             
@@ -200,7 +205,7 @@
       <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/vancode/docs.svg)](https://nimble.eu.org/pkg/vancode.html)" readonly>
       <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vancode/coverage.svg" alt="docs coverage · unknown">
       <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/vancode/coverage.svg)](https://nimble.eu.org/pkg/vancode.html)" readonly>
-      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vancode/dependencies.svg" alt="dependencies · 7">
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vancode/dependencies.svg" alt="dependencies · 3">
       <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/vancode/dependencies.svg)](https://nimble.eu.org/pkg/vancode.html)" readonly>
       <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vancode/builds.svg" alt="compiled · unknown">
       <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/vancode/builds.svg)](https://nimble.eu.org/pkg/vancode.html)" readonly>
@@ -210,7 +215,7 @@
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
         <a href="#dependencies">Dependencies</a>
-        <a href="/examples/?package=vancode">Examples <span>4</span></a>
+        <a href="/examples/?package=vancode">Examples <span>2</span></a>
         
         <a href="#activity">Activity</a>
         
@@ -228,21 +233,55 @@
   <p>Repository created 2026-04-18. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
-  <div class="ix"><p>Registered in Nimble on 2026-04-21.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>3</dd></div><div><dt>Other owners</dt><dd>2</dd></div><div><dt>All levels · packages</dt><dd>5</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>4</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
-  <p>No historical observations available yet.</p>
+    <figure class="chart">
+      <figcaption>Stars over time <span>Peak: 7</span></figcaption>
+      <p>Observed GitHub star count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars over time. Peak: 7. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-23: 7</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2026-12-24: 7</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-23</dt><dd>7</dd><dt>2026-12-24</dt><dd>7</dd></dl>
+      </details>
+    </figure>
+  
+    <figure class="chart">
+      <figcaption>Forks over time <span>Peak: 0</span></figcaption>
+      <p>Observed GitHub fork count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Forks over time. Peak: 0. Values below.">
+        
+          <rect x="1" y="100" width="8" height="0"><title>2026-12-23: 0</title></rect>
+        
+          <rect x="11" y="100" width="8" height="0"><title>2026-12-24: 0</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-23</dt><dd>0</dd><dt>2026-12-24</dt><dd>0</dd></dl>
+      </details>
+    </figure>
+  
+  <div class="ix"><p>Registered in Nimble on 2026-04-21.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>3</dd></div><div><dt>Other owners</dt><dd>2</dd></div><div><dt>All levels · packages</dt><dd>5</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  
 </section>
 
 
       <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
-    <dl><dt>Direct dependencies</dt><dd>7</dd><dt>Transitive dependencies</dt><dd>4</dd><dt>Unique dependencies</dt><dd>11</dd><dt>Maximum depth</dt><dd>5</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>5</dd></dl>
+    <dl><dt>Direct dependencies</dt><dd>3</dd><dt>Transitive dependencies</dt><dd>3</dd><dt>Unique dependencies</dt><dd>6</dd><dt>Maximum depth</dt><dd>3</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>5</dd></dl>
     
     
-    <a href="/compare.html?packages=vancode#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to vancode</h3><ul><li><a href="/pkg/arturo.html">arturo</a> <small>#vm</small></li><li><a href="/pkg/NPython.html">NPython</a> <small>#vm</small></li><li><a href="/pkg/bassy.html">bassy</a> <small>#vm</small></li></ul><a href="/compare.html?packages=vancode,arturo,NPython,bassy">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/voodoo.html">voodoo</a> <small>3 shared consumers</small></li><li><a href="/pkg/openparser.html">openparser</a> <small>3 shared consumers</small></li><li><a href="/pkg/semver.html">semver</a> <small>3 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nimpk.html">nimpk</a> <small>#scripting</small></li><li><a href="/pkg/duktape.html">duktape</a> <small>#interpreter</small></li><li><a href="/pkg/wrenim.html">wrenim</a> <small>#vm</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/tim.html">tim</a> <small>uses voodoo</small></li><li><a href="/pkg/spry.html">spry</a> <small>#scripting</small></li><li><a href="/pkg/nimbase.html">nimbase</a> <small>uses openparser</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/voodoo.html">voodoo</a></li><li><a href="/pkg/spinoza.html">spinoza</a></li><li><a href="/pkg/libvirt.html">libvirt</a></li></ul></section></div></section>
+    <a href="/compare.html?packages=vancode#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to vancode</h3><ul><li><a href="/pkg/arturo.html">arturo</a> <small>#vm</small></li><li><a href="/pkg/NPython.html">NPython</a> <small>#vm</small></li><li><a href="/pkg/bassy.html">bassy</a> <small>#vm</small></li></ul><a href="/compare.html?packages=vancode,arturo,NPython,bassy">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/voodoo.html">voodoo</a> <small>3 shared consumers</small></li><li><a href="/pkg/openparser.html">openparser</a> <small>3 shared consumers</small></li><li><a href="/pkg/semver.html">semver</a> <small>3 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nimpk.html">nimpk</a> <small>#scripting</small></li><li><a href="/pkg/duktape.html">duktape</a> <small>#interpreter</small></li><li><a href="/pkg/wrenim.html">wrenim</a> <small>#vm</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/tim.html">tim</a> <small>uses voodoo</small></li><li><a href="/pkg/spry.html">spry</a> <small>#scripting</small></li><li><a href="/pkg/bali.html">bali</a> <small>#interpreter</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/voodoo.html">voodoo</a></li><li><a href="/pkg/spinoza.html">spinoza</a></li><li><a href="/pkg/libvirt.html">libvirt</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p align="center">
-  A flexible AST, Codegen and VM + JIT framework library<br />
-  for building your own toy language, scripting engines and DSLs.
+  A flexible AST, bytecode VM and multi-tier JIT framework library<br />
+  for building your own toy language, scripting engines and DSLs in Nim.
 </p><p align="center">
   <code>nimble install vancode</code>
 </p><p align="center">
@@ -250,17 +289,23 @@
   <img src="https://github.com/openpeeps/vancode/workflows/test/badge.svg" alt="Github Actions" loading="lazy" />  <img src="https://github.com/openpeeps/vancode/workflows/docs/badge.svg" alt="Github Actions" loading="lazy" />
 </p><h2 id="readme-about">About</h2>
 <p>VanCode is a tiny library for building bytecode interpreters and virtual machines in Nim. It provides a simple and efficient way to define and execute bytecode instructions, making it easier to create custom programming languages, scripting engines and DSLs (domain-specific languages).</p>
-<p>This is a <em>bring-your-own-parsing</em> library, so it doesn't come with a built-in Parser or Lexer. When implementing your own Parser you must use the <a href="https://openpeeps.github.io/vancode/vancode/interpreter/ast.html">VanCode AST</a> provided by the library. No worries, most of the AST is pretty self-explanatory and easy to use.</p>
-<p>It's also pretty flexible so you can easily extend it with your own custom nodes via Nim's macro system at compile-time without having to modify the library's source code.</p>
+<p>This is a <em>bring-your-own-parsing</em> library, so it doesn't come with a built-in Parser or Lexer. When implementing your own Parser you must use the VanCode AST provided by the library (<code>vancode/frontend/ast</code>, re-exported by the frontend layer). No worries, most of the AST is pretty self-explanatory and easy to use.</p>
+<p>It's also pretty flexible so you can easily extend it with your own custom nodes and operators via Nim's macro system at compile-time without having to modify the library's source code.</p>
 <h2 id="readme--key-features">😍 Key Features</h2>
 <ul>
 <li><input checked disabled="disabled" type="checkbox" /> Bring-your-own Lexer and Parser for maximum flexibility</li>
-<li><input checked disabled="disabled" type="checkbox" /> Built-in AST (Abstract Syntax Tree) representation</li>
-<li><input checked disabled="disabled" type="checkbox" /> Simple and efficient bytecode instruction definition and execution</li>
-<li><input checked disabled="disabled" type="checkbox" /> Support for multiple data types and operations</li>
-<li><input checked disabled="disabled" type="checkbox" /> FFI for calling Nim code or external libraries</li>
-<li><input checked disabled="disabled" type="checkbox" /> JIT (Just-In-Time) compilation for improved performance</li>
-<li><input checked disabled="disabled" type="checkbox" /> Choice of stack or register VM backend at compile time (<code>-d:features.vancode.registerVm</code>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Built-in AST (Abstract Syntax Tree) representation shared by all frontends</li>
+<li><input checked disabled="disabled" type="checkbox" /> Register-based bytecode VM over a frame register file, with mostly three-address instructions</li>
+<li><input checked disabled="disabled" type="checkbox" /> Two JIT tiers on top of the interpreter: a fast Baseline compiler, then an optimizing SSA tier with inlining, OSR (on-stack replacement) and deoptimization to the tiers below</li>
+<li><input checked disabled="disabled" type="checkbox" /> Feedback-guided optimization: per-site type/call feedback, exit profiling with exponential backoff, and recompilation when observed shapes change</li>
+<li><input checked disabled="disabled" type="checkbox" /> Rope strings with lazy flattening, plus a generic optimizing string-builder lowering for <code>+=</code> loops (no quadratic copying, no special-casing in your frontend)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Its own garbage collector: a mark-and-sweep collector over a runtime-owned heap, independent of the host language GC (the backend builds with <code>--mm:none</code> and never uses Nim's GC)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Module-isolated runtime namespaces: every compiled module owns its globals, init state and GC-traced namespace object; imports and host variables are resolved per module</li>
+<li><input checked disabled="disabled" type="checkbox" /> Persistent runtime sessions: compile and load modules incrementally into one live runtime while globals, GC state and JIT code stay warm</li>
+<li><input checked disabled="disabled" type="checkbox" /> Async functions with suspended contexts (await points park the frame; hosts resume or settle them)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Friendly host FFI: register Nim procs with <code>addProc</code> (legacy <code>ForeignProc</code> shape or the raw <code>HostProcImpl</code>), overloads dispatch by runtime argument kinds, and native addons can be built as <code>.addon</code> shared libraries exporting callable host-function cells</li>
+<li><input checked disabled="disabled" type="checkbox" /> Embeddable C ABI: build <code>libvancode</code> (static or shared, <code>--mm:none</code>) and drive the runtime from C or any other language</li>
+<li><input checked disabled="disabled" type="checkbox" /> Typed or dynamic languages, chosen per host build at compile time: the default frontend statically checks annotated declarations, assignments, returns, calls and overloads (with int→float widening and nominal object types); <code>-d:features.vancode.dynamic</code> relaxes every check to gradual <code>any</code> semantics for JS-like frontends, and <code>-d:features.vancode.caseSensitive</code> switches symbol-name matching from Nim-style canonicalization to exact spelling</li>
 <li><input checked disabled="disabled" type="checkbox" /> Written in Nim language</li>
 </ul>
 <blockquote>
@@ -271,12 +316,13 @@ improvements as I go, while still learning about how to design a good flexible i
 <h2 id="readme-examples">Examples</h2>
 <p>Let's showcase some cool examples!</p>
 <h3 id="readme-calculator-example">Calculator example</h3>
-<p>Here is a simple calculator example that demonstrates how to use VanCode to construct the AST for a simple expression, pass it trough the code generator to produce bytecode, and then execute it in the VM.</p>
+<p>Here is a simple calculator example that demonstrates how to use VanCode to construct the AST for a simple expression, pass it through the code generator to produce bytecode, and then execute it in the VM.</p>
 <pre><code><span class="hljs-keyword">import</span> std/options
-<span class="hljs-keyword">import</span> vancode/interpreter/[ast, codegen, chunk, value, vm, sym]
-<span class="hljs-keyword">import</span> vancode/interpreter/stdlib/syslib
+<span class="hljs-keyword">import</span> ../src/vancode/frontend/[ast, script, symbols]
+<span class="hljs-keyword">import</span> ../src/vancode/abi/value
+<span class="hljs-keyword">import</span> ../src/vancode/ffi/loader
 
-<span class="hljs-comment"># 1. Build the AST for: 1 + 2 * 3</span>
+<span class="hljs-comment"># 1. Build the AST for: 1 + 2 * 3 wrapped in a call to `echo`</span>
 <span class="hljs-keyword">let</span> astExpr =
   ast.newCall(
     ast.newIdent(<span class="hljs-string">"echo"</span>),
@@ -297,32 +343,28 @@ improvements as I go, while still learning about how to design a good flexible i
   nodes: @[astExpr]
 )
 
-<span class="hljs-comment"># 3. Prepare codegen context</span>
-<span class="hljs-keyword">let</span> mainChunk = newChunk(<span class="hljs-string">"calculator"</span>)
-<span class="hljs-keyword">let</span> script = newScript(mainChunk)
-
+<span class="hljs-comment"># 3. Prepare the script and module, with a type system to resolve against</span>
+<span class="hljs-keyword">let</span> script = newScript()
 <span class="hljs-keyword">let</span> module = newModule(<span class="hljs-string">"calculator"</span>, some(<span class="hljs-string">"calculator"</span>))
-<span class="hljs-keyword">block</span> init_system_module:
-  module.initSystemTypes()
-  script.initSystemOps(module)
+module.initSystemTypes()
 
-  <span class="hljs-comment"># Adding a FFI proc for `echo` so we can see the output of the calculation</span>
-  script.addProc(module, <span class="hljs-string">"echo"</span>, @[paramDef(<span class="hljs-string">"x"</span>, ttyInt)], ttyVoid,
-    <span class="hljs-keyword">proc</span> (args: <span class="hljs-type">StackView</span>, argc: <span class="hljs-type">int</span>): <span class="hljs-type">Value</span> =
-      echo args[<span class="hljs-number">0</span>].intVal)
+<span class="hljs-comment"># Adding FFI procs for `echo`, overloaded for int and float: the same</span>
+<span class="hljs-comment"># name registered twice, dispatched by the runtime argument kind.</span>
+script.addProc(module, <span class="hljs-string">"echo"</span>, @[paramDef(<span class="hljs-string">"x"</span>, ttyInt)], ttyVoid,
+  <span class="hljs-keyword">proc</span> (args: <span class="hljs-type">StackView</span>, argc: <span class="hljs-type">int</span>): <span class="hljs-type">Value</span> =
+    echo args[<span class="hljs-number">0</span>].intVal)
 
-  script.addProc(module, <span class="hljs-string">"echo"</span>, @[paramDef(<span class="hljs-string">"x"</span>, ttyFloat)], ttyVoid,
-    <span class="hljs-keyword">proc</span> (args: <span class="hljs-type">StackView</span>, argc: <span class="hljs-type">int</span>): <span class="hljs-type">Value</span> =
-      echo args[<span class="hljs-number">0</span>].floatVal)
+script.addProc(module, <span class="hljs-string">"echo"</span>, @[paramDef(<span class="hljs-string">"x"</span>, ttyFloat)], ttyVoid,
+  <span class="hljs-keyword">proc</span> (args: <span class="hljs-type">StackView</span>, argc: <span class="hljs-type">int</span>): <span class="hljs-type">Value</span> =
+    echo args[<span class="hljs-number">0</span>].floatVal)
 
 <span class="hljs-comment"># 4. Generate bytecode from AST</span>
-<span class="hljs-keyword">let</span> gen = initCompiler(script, module, mainChunk, <span class="hljs-keyword">nil</span>, <span class="hljs-keyword">nil</span>)
-gen.genScript(astScript, none(<span class="hljs-type">string</span>))
+<span class="hljs-keyword">let</span> gen = initCompiler(script, module)
+gen.genScript(astScript)
 
-<span class="hljs-comment"># 5. Run in the VM</span>
-<span class="hljs-keyword">let</span> vmInstance = newVm()
-<span class="hljs-keyword">discard</span> vmInstance.interpret(script, mainChunk)</code></pre>
-<p>👉 Check the <a href="https://github.com/openpeeps/vancode/blob/main/examples/calculator.nim">examples/calculator.nim</a> for a more complete REPL implementation of the calculator example.</p>
+<span class="hljs-comment"># 5. Run it (fresh runtime per call; raises CatchableError on failure)</span>
+<span class="hljs-keyword">discard</span> interpret(script)</code></pre>
+<p>👉 Check the <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/calculator.nim">examples/calculator.nim</a> for a more complete REPL implementation of the calculator example.</p>
 <h3 id="readme-miniscript-example">MiniScript example</h3>
 <p>A tiny scripting language built on the same embedder pipeline: lex + parse a small language into VanCode AST nodes, generate bytecode, expose host builtins through <code>addProc</code> FFI, and run it in the VM.</p>
 <pre><code>let name = "Ada"
@@ -339,187 +381,251 @@ if total == 55 {
 } else {
   print "hmm, unexpected"
 }</code></pre>
-<pre><code>nim c <span class="hljs-attr">-r</span> examples/miniscript.nim                 <span class="hljs-comment"># runs the embedded demo</span>
-nim c <span class="hljs-attr">-r</span> examples/miniscript.nim examples/fizzbuzz.ms</code></pre>
-<p>👉 Check the <a href="https://github.com/openpeeps/vancode/blob/main/examples/miniscript.nim">examples/miniscript.nim</a> for the lexer, parser, AST lowering, FFI builtins (<code>print</code>, <code>len</code>) and CLI, plus the <a href="https://github.com/openpeeps/vancode/blob/main/examples/fizzbuzz.ms">examples/fizzbuzz.ms</a> sample script.</p>
+<pre><code>clue build examples/miniscript.nim &amp;&amp; ./miniscript            <span class="hljs-comment"># embedded demo</span>
+clue build examples/miniscript.nim &amp;&amp; ./miniscript examples/fizzbuzz.ms</code></pre>
+<p>👉 Check the <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/miniscript.nim">examples/miniscript.nim</a> for the lexer, parser, AST lowering, FFI builtins (<code>print</code>, <code>len</code>) and CLI, plus the <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/fizzbuzz.ms">examples/fizzbuzz.ms</a> sample script.</p>
 <h3 id="readme-extending-vancode-with-voodoo">Extending VanCode with Voodoo</h3>
-<p>VanCode's <code>ast</code>, <code>codegen</code> and <code>vm</code> are open for extension without forking:
-extension points are declared with <code>extendableCase "&lt;anchor&gt;"</code> (plus
-<code>injectExtendedModule()</code> sites for new procs), and hosts inject branches
-with <code>pkg/voodoo/extensibles</code> macros. This is how Tim adds HTML opcodes
-and how Dfkup adds <code>enum</code> declarations. Simplified example — a
-compile-time <code>unless cond { ... }</code> statement reusing the existing
-<code>if</code> lowering:</p>
-<pre><code><span class="hljs-keyword">import</span> pkg/voodoo/extensibles
-
-<span class="hljs-keyword">block</span> extendVancode:
-  extendEnum <span class="hljs-type">NodeKind</span>:
-    nkUnless                      <span class="hljs-comment"># 1. new AST node kind</span>
-
-  extendCase <span class="hljs-keyword">do</span>:
-    <span class="hljs-keyword">type</span> <span class="hljs-type">Node</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>        <span class="hljs-comment"># required by `extendCase`</span>
-      <span class="hljs-keyword">case</span> kind: <span class="hljs-type">NodeKind</span>
-      <span class="hljs-keyword">of</span> nkUnless:
-        unlessCond*: <span class="hljs-type">Node</span>         <span class="hljs-comment"># 2. its fields</span>
-        unlessBody*: <span class="hljs-type">Node</span>
-
-  extendCaseStmt <span class="hljs-string">"codeGenStmt"</span>:   <span class="hljs-comment"># 3. lower it in codegen...</span>
-    <span class="hljs-keyword">case</span> node.kind
-    <span class="hljs-keyword">of</span> nkUnless:
-      <span class="hljs-comment"># ...by reusing vancode's own builders (or emit custom opcodes)</span>
-      <span class="hljs-keyword">discard</span> gen.genIf(newTree(nkIf, node.unlessCond, node.unlessBody), <span class="hljs-literal">true</span>)</code></pre>
-<p>Custom opcodes follow the same shape (Tim's HTML backend does this):
-<code>extendEnum Opcode</code> declares <code>opcMyOp</code>, then <code>extendCaseStmt "vmParseChunkCase"</code>
-decodes its operands and <code>extendCaseStmt "vmInterpretCase"</code> executes it.
-<code>injectSnippet "VanCodeVMBeforeMainLoop"</code> runs setup code when the VM starts,
-and <code>extendModule "vancode/interpreter/codegen.nim"</code> injects helper procs
-(Dfkup registers per-enum builtins this way).</p>
-<p>Available anchors: <code>astHashCase</code> (ast); <code>codeGenStmt</code>, <code>codeGenExpr</code>,
-<code>codegenInfixExpr</code>, <code>codegenGetField</code>, <code>codeGenTypeDef</code> (codegen);
-<code>vmParseChunkCase</code>, <code>vmInterpretCase</code> (vm); <code>jitAllow</code>,
-<code>jitEmit</code>, <code>jitTrace</code> (JIT).</p>
-<h3 id="readme-vm-backends-stack-default-and-register">VM backends: stack (default) and register</h3>
-<p>VanCode ships two interchangeable backends behind the same API: the
-original <strong>stack VM</strong> (the default) and a <strong>register VM</strong> with
-three-address instructions over a frame register file (params at
-R0.., then locals, then temps). Choosing is compile-time only, in the
-host program:</p>
-<pre><code><span class="hljs-comment"># Direct nim build:</span>
-nim c <span class="hljs-attr">-d</span>:features.vancode.registerVm your_main.nim
-
-<span class="hljs-comment"># clue consumers: declare the feature on the dependency, or in your</span>
-<span class="hljs-comment"># project's config.nims:</span>
-<span class="hljs-comment">#   requires "vancode [registerVm]"</span>
-<span class="hljs-comment">#   switch("define", "features.vancode.registerVm")</span></code></pre>
-<p>What stays identical across backends: import paths
-(<code>vancode/interpreter/[codegen, vm]</code> resolve through shims to
-<code>stack/</code> or <code>register/</code>), <code>initCompiler</code>/<code>gen*</code> signatures,
-<code>interpret</code>, the <code>ForeignProc</code>/<code>StackView</code> FFI contract (register
-calls pass arguments in consecutive registers, zero-copy), the
-<strong>Voodoo extension points</strong> (<code>vmParseChunkCase</code>, <code>vmInterpretCase</code>,
-<code>codeGenStmt</code>, <code>codeGenExpr</code>, <code>codegenInfixExpr</code>, <code>codegenGetField</code>,
-<code>codeGenTypeDef</code>, <code>dynFallbackName</code>, <code>patFallbackName</code>, plus the JIT
-anchors), and <strong>JIT support</strong> (opt-in via <code>-d:features.vancode.jit</code>
-or <code>--features:vancode.jit</code> in both modes; frontends compile each
-dialect's <code>CachedOps</code> directly through
-the shared emitter). Host-defined opcodes work in both backends: the
-injected parse/interpret branches are written against the active
-dialect (operand stack vs register packing), and a procs using them
-JIT-compiles when <code>jitAllow</code> admits the opcode and
-<code>jitEmit</code> emits it (<code>tests/test_custom_opcode.nim</code> proves
-the full path in both modes).</p>
-<p>What differs:</p>
+<p>VanCode's frontend <code>ast</code> and <code>codegen</code> are open for extension without forking:
+extension points are declared with <code>extendableCase "&lt;anchor&gt;"</code>, and hosts
+inject branches with <code>pkg/voodoo/extensibles</code> macros. Frontends use this to
+give operators and calls language-specific semantics on top of the core
+opcodes — for example a JavaScript frontend lowers <code>==</code>/<code>&amp;</code>/indexing through
+guard branches and extension opcodes, while the bare frontend compiles them
+to core instructions directly.</p>
+<p>Available frontend anchors: <code>astHashCase</code> (ast); <code>vancodeStmtGuard</code>,
+<code>vancodeExprGuard</code>, <code>vancodeBinaryGuard</code>, <code>vancodeUnaryGuard</code>,
+<code>vancodeCallGuard</code>, <code>vancodePostfixGuard</code> (codegen). Custom nodes follow the
+same pattern: <code>extendEnum NodeKind</code> declares the kind, <code>extendCaseStmt</code> on a
+guard anchor lowers it, and compile-time extension opcodes (ids ≥ 1000)
+route to the host's extension hook at run time, falling back to the
+interpreter when unhandled.</p>
+<h3 id="readme-typed-or-dynamic-languages">Typed or dynamic languages</h3>
+<p>The frontend's static type system is compile-time gated with Nim
+<code>features</code> defines, so one library serves both kinds of language —
+pick a row per host build in your <code>.nims</code>/nimble:</p>
+<table>
+<thead>
+<tr>
+<th>Defines</th>
+<th>Semantics</th>
+<th>Typical host</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>(none)</em></td>
+<td>strict type checking, case-insensitive names (Nim-style: first letter kept, rest lowered)</td>
+<td>typed DSLs in the Tim style</td>
+</tr>
+<tr>
+<td><code>caseSensitive</code></td>
+<td>strict type checking, exact name spelling</td>
+<td>case-sensitive typed languages</td>
+</tr>
+<tr>
+<td><code>dynamic</code></td>
+<td>checks relaxed to gradual <code>any</code>, case-insensitive</td>
+<td>(rare alone)</td>
+</tr>
+<tr>
+<td><code>dynamic</code> + <code>caseSensitive</code></td>
+<td>checks relaxed, exact spelling</td>
+<td>JavaScript-like runtimes (Carne)</td>
+</tr>
+</tbody></table>
+<pre><code><span class="hljs-comment"># typed language host:  no defines</span>
+<span class="hljs-comment"># dynamic language host:</span>
+<span class="hljs-attr">--define</span>:features.vancode.dynamic
+<span class="hljs-attr">--define</span>:features.vancode.caseSensitive</code></pre>
+<p>In strict mode the code generator infers expression types and
+rejects, at compile time: undeclared names and unknown type
+annotations, assignment/return/argument type mismatches (the one
+implicit conversion is int→float widening; <code>any</code> is assignable both
+ways), reassignment of <code>let</code>/<code>const</code>, reads of never-assigned
+variables, missing fields on declared object types, non-int
+indexes, non-bool conditions, and heterogeneous array literals.
+Overloads resolve by static argument types (exact match beats
+widening beats <code>any</code>); script procs, host procs and qualified
+module calls all participate. Declared types include nominal
+objects (<code>newObjectType</code>), aliases (<code>newAliasType</code>), pointers,
+JSON kinds, generic instantiation with caching (<code>array[T]</code>,
+<code>coroutine[T]</code>, custom generics via <code>newGenericParam</code> /
+<code>instantiateType</code>), and coroutine result/yield types. Declare them
+on the module, annotate AST declarations (<code>nkIdentDefs</code> type slot,
+<code>nkFormalParams</code> slot/return slot), and the checker does the rest —
+see <code>examples/typed_calc.nim</code> and <code>tests/test_typed.nim</code>, which must
+pass in both mode configurations. Dynamic builds fold every check
+away (<code>when defined(features.vancode.dynamic)</code>), so dynamic
+frontends pay nothing and guard-lowered operations (dynamic ops,
+pattern ops, JS coercion hooks) stay entirely in host territory.</p>
+<h3 id="readme-execution-tiers-interpreter-baseline-jit-optimizing-jit">Execution tiers: interpreter, Baseline JIT, optimizing JIT</h3>
+<p>One bytecode format, three execution strategies, chosen automatically per
+code block as it heats up:</p>
 <ul>
-<li><strong>Bytecode is backend-specific</strong> (register dumps show <code>r*</code> opcodes);
-chunks are not interchangeable between backends, and injected
-Voodoo branches must use the active backend's operand conventions.</li>
-<li><strong>JIT coverage is close but not identical.</strong> Both frontends share
-the emitter and bridges. The register frontend compiles whole
-procs (call-threshold, hot-loop and whole-main promotion, direct
-self-calls with tail-loop conversion, indirect calls via a
-resolving bridge, leaf inlining, guarded float lanes,
-TOS-in-register operand cache) plus validated loop
-fragments with guarded side exits (diamonds, calls, nested
-loops, break and multiple exits). The stack frontend keeps its
-provenance/versioning ladder (unguarded lanes on proven flows,
-loop versioning for mixed-encoding loop-carried slots). Shapes
-neither frontend proves (try/catch, coroutines) bail to the
-interpreter in both modes; indirect calls bail in the stack
-frontend only.</li>
-<li><strong>Performance:</strong> on arithmetic/control-heavy loops the register
-interpreter measured ~3.5x the stack interpreter with JIT off
-(<code>tests/bench_backends.nim</code>), and register-JIT measures at or
-above stack-JIT on the bench workloads (sum loop, fib, float,
-string build, array/object access, DynOp). The JIT remains the
-larger win where it applies. Measure with your workload before
-choosing.</li>
+<li><strong>Interpreter</strong> — the reference semantics. Every opcode is implemented
+here first; anything the JITs decline stays correct by construction.</li>
+<li><strong>Baseline JIT</strong> — a fast one-pass compiler to native code. Hot blocks are
+promoted on a call/loop counter; guard and shape failures fall back to
+the interpreter at the same pc, so a misprediction costs a deopt exit,
+never a wrong answer.</li>
+<li><strong>Optimizing tier</strong> — SSA-based compilation with leaf inlining, loop
+versioning, string-builder lowering for concat loops, and guarded
+side exits. Per-pc exit profiling watches where optimized code gives up:
+sites that keep failing back off exponentially (up to 32×) instead of
+recompiling forever, and a feedback-version change invalidates stale
+code so shape changes are relearned rather than obeyed forever.</li>
 </ul>
-<p>Tests: <code>clue test</code> (stack, default) and
-<code>clue test -d:features.vancode.registerVm</code> (register) both run the
-full dual-mode suite (JIT define on in both, via <code>tests/config.nims</code>);
-hand-emitted stack suites skip in register mode, with equivalents in
-<code>tests/test_register.nim</code>, <code>tests/test_jit_register.nim</code> and
-<code>tests/test_custom_opcode.nim</code>.</p>
+<p>Cold code never pays for compilation; hot loops — including loops that are
+already running when they get promoted (OSR) — speed up in place. Both JIT
+tiers run on macOS/Linux x86_64 and ARM64. Two stack-safety measures keep
+deep recursion from taking the host down: typed-mode frontends get self
+tail-call lowering (<code>return f(args)</code> inside <code>f</code> compiles to argument moves
+plus a jump, so tail recursion runs in constant stack in every tier), and
+the interpreter refuses to nest past <code>maxInterpreterDepth</code> activations,
+unwinding as a catchable <code>call stack overflow</code> throw instead of
+exhausting the C stack on cold call chains.</p>
+<p>Tests: <code>clue test test_vancode</code>, <code>clue test test_jit</code>, <code>clue test test_codegen</code>, <code>clue test test_modules</code>, <code>clue test test_typed</code>
+(typed and dynamic modes: retry with
+<code>--define:features.vancode.dynamic --define:features.vancode.caseSensitive</code>),
+and <code>clue test test_core_none</code> for the <code>--mm:none</code> embed build.</p>
+<h3 id="readme-embedding-and-native-addons">Embedding and native addons</h3>
+<p>Two ways to drive the runtime from a host:</p>
+<ul>
+<li><p><strong>In-process (Nim hosts):</strong> compile with the frontend (<code>compileScript</code>),
+then run with <code>ffi/loader.interpret</code>, or keep a <code>RuntimeSession</code> alive
+and load modules incrementally (<code>compileAndLoadModule</code>). Sessions keep
+module globals, GC roots and JIT code between runs, which is how the
+Carne JavaScript runtime hosts its CommonJS loader on top.</p>
+</li>
+<li><p><strong>Embedded (C/other hosts):</strong> build the C ABI library and call it like
+any C library:</p>
+<pre><code>clue build src/vancode_embed.nim <span class="hljs-attr">--app</span>:lib <span class="hljs-attr">--mm</span>:none <span class="hljs-attr">--release</span> \
+  <span class="hljs-attr">--nimMainPrefix</span>:vancode <span class="hljs-attr">--out</span>:dist/libvancode.dylib</code></pre>
+<p>C hosts call <code>vancodeNimMain()</code> once, then create runtimes, load compiled
+modules and execute them through the stable <code>vancode_*</code> entry points
+(see <code>src/vancode/backend/embed.nim</code> and the Nim-side wrappers in
+<code>src/vancode/ffi/client.nim</code>).</p>
+</li>
+</ul>
+<p>Native addons are shared libraries that export host-function cells created
+with <code>vancode_new_host_function</code>: calling them from script code dispatches
+straight into the addon, with the usual handled/throw/unhandled result
+contract. The host loads the library once per process and initializes a
+fresh exports object per session.</p>
 <h3 id="readme-standard-library-adding-a-std-module">Standard library: adding a <code>std/</code> module</h3>
 <p>A stdlib module is an <code>initX(script, module)</code> proc that registers foreign
-procs with <code>addProc</code> (<code>p</code> is vancode's shorthand for <code>paramDef</code>).
-From Dfkup's <code>libstrings.nim</code>:</p>
-<pre><code><span class="hljs-keyword">import</span> pkg/vancode/interpreter/[chunk, sym, value]
-<span class="hljs-keyword">import</span> pkg/vancode/interpreter/stdlib/[syslib, utils]
+procs with <code>addProc</code> (<code>p</code> is the shorthand for <code>paramDef</code>). The friendly
+overload takes legacy-shaped procs — plain <code>Value</code> arguments in, plain
+<code>Value</code> out — and dispatches same-name overloads by runtime argument kind:</p>
+<pre><code><span class="hljs-keyword">import</span> vancode/frontend/[symbols, script]
+<span class="hljs-keyword">import</span> vancode/abi/value
+<span class="hljs-keyword">import</span> vancode/ffi/client   <span class="hljs-comment"># stringVal accessors</span>
 
-<span class="hljs-keyword">proc</span> initStrings*(script: <span class="hljs-type">Script</span>, module: <span class="hljs-type">Module</span>) =
+<span class="hljs-keyword">proc</span> initStrings(script: <span class="hljs-type">Script</span>, module: <span class="hljs-type">Module</span>) =
   script.addProc(module, <span class="hljs-string">"contains"</span>,
     @[p(<span class="hljs-string">"s"</span>, ttyString), p(<span class="hljs-string">"sub"</span>, ttyString)], ttyBool,
     <span class="hljs-keyword">proc</span> (args: <span class="hljs-type">StackView</span>, argc: <span class="hljs-type">int</span>): <span class="hljs-type">Value</span> =
-      <span class="hljs-built_in">result</span> = initValue(args[<span class="hljs-number">0</span>].stringVal[].contains(args[<span class="hljs-number">1</span>].stringVal[])))
+      initValue(args[<span class="hljs-number">0</span>].stringVal.contains(args[<span class="hljs-number">1</span>].stringVal)))
 
   script.addProc(module, <span class="hljs-string">"find"</span>,
     @[p(<span class="hljs-string">"s"</span>, ttyString), p(<span class="hljs-string">"sub"</span>, ttyString),
-      p(<span class="hljs-string">"start"</span>, ttyInt, initValue(<span class="hljs-number">0</span>.<span class="hljs-type">int64</span>))], ttyInt,
+      p(<span class="hljs-string">"start"</span>, ttyInt)], ttyInt,
     <span class="hljs-keyword">proc</span> (args: <span class="hljs-type">StackView</span>, argc: <span class="hljs-type">int</span>): <span class="hljs-type">Value</span> =
-      <span class="hljs-built_in">result</span> = initValue(args[<span class="hljs-number">0</span>].stringVal[].find(
-        args[<span class="hljs-number">1</span>].stringVal[], args[<span class="hljs-number">2</span>].intVal.<span class="hljs-type">int</span>).<span class="hljs-type">int64</span>)</code></pre>
-<p>Register each module once at startup, then hand VanCode a lazy loader so
-<code>import "std/strings"</code> resolves (and initializes) on first use —
-Dfkup's <code>stdlib_loader.nim</code> pattern:</p>
-<pre><code><span class="hljs-keyword">var</span> stdlibInits = initTable[<span class="hljs-type">string</span>, <span class="hljs-type">StdlibInit</span>]()
-<span class="hljs-keyword">proc</span> registerStdlib*(name: <span class="hljs-type">string</span>, init: <span class="hljs-type">StdlibInit</span>) =
-  stdlibInits[name] = init                                  <span class="hljs-comment"># called once per module</span>
-
-<span class="hljs-keyword">proc</span> loadStdlibFactory*(name: <span class="hljs-type">string</span>): <span class="hljs-type">ModuleLibrary</span> =
-  <span class="hljs-keyword">if</span> name <span class="hljs-keyword">notin</span> stdlibInits: <span class="hljs-keyword">return</span> <span class="hljs-keyword">nil</span>                     <span class="hljs-comment"># unknown -&gt; ErrImportError</span>
-  <span class="hljs-keyword">var</span> cached: <span class="hljs-type">Module</span> = <span class="hljs-keyword">nil</span>
-  <span class="hljs-keyword">var</span> done = <span class="hljs-literal">false</span>
-  <span class="hljs-built_in">result</span> = <span class="hljs-keyword">proc</span>(scr: <span class="hljs-type">Script</span>, sysMod: <span class="hljs-type">Module</span>): <span class="hljs-type">Module</span> =
-    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> done:                                            <span class="hljs-comment"># init once, reuse after</span>
-      cached = newModule(name, some(name))
-      cached.importModule(sysMod, <span class="hljs-string">"system"</span>)
-      stdlibInits[name](scr, cached)
-      done = <span class="hljs-literal">true</span>
-    <span class="hljs-keyword">return</span> cached
-
-<span class="hljs-comment"># when building the compiler:</span>
-<span class="hljs-keyword">let</span> gen = initCompiler(..., stdlibLoader = loadStdlibFactory, ...)
-<span class="hljs-comment"># scripts then simply do:  import "std/strings"</span>
-
-<span class="hljs-comment">## What's included</span>
-
-<span class="hljs-comment">### Codegen prebuilt operations</span>
-<span class="hljs-type">VanCode</span> comes <span class="hljs-keyword">with</span> a <span class="hljs-type">set</span> <span class="hljs-keyword">of</span> prebuilt operations <span class="hljs-keyword">for</span> common tasks like arithmetic, logic, control flow, function calls <span class="hljs-keyword">and</span> more. [<span class="hljs-type">Check</span> <span class="hljs-type">Codegen</span> <span class="hljs-type">API</span> reference](https://openpeeps.github.io/vancode/vancode/interpreter/codegen.html) <span class="hljs-keyword">for</span> the full list <span class="hljs-keyword">of</span> prebuilt operations <span class="hljs-keyword">and</span> how to use them.
-
-<span class="hljs-type">Find</span> the system operation functions <span class="hljs-keyword">in</span> the [`vancode/interpreter/stdlib/syslib.nim`](https://github.com/openpeeps/vancode/blob/main/src/vancode/interpreter/stdlib/syslib.nim) module. <span class="hljs-type">You</span> can use these prebuilt functions to quickly add common
-functionality to your language <span class="hljs-keyword">without</span> having to implement them <span class="hljs-keyword">from</span> scratch.
-
-<span class="hljs-comment">#### FFI support</span>
-<span class="hljs-type">VanCode</span> provides a simple <span class="hljs-type">FFI</span> (<span class="hljs-type">Foreign</span> <span class="hljs-type">Function</span> <span class="hljs-type">Interface</span>) mechanism that allows you to call <span class="hljs-type">Nim</span> code <span class="hljs-keyword">or</span> C libraries directly <span class="hljs-keyword">from</span> your <span class="hljs-type">Script</span> modules. <span class="hljs-type">From</span> there you can easily expose <span class="hljs-type">any</span> functionality you want to your scripts.
-
-<span class="hljs-comment">### AST prebuilt nodes</span>
-<span class="hljs-type">VanCode</span> also comes <span class="hljs-keyword">with</span> a <span class="hljs-type">set</span> <span class="hljs-keyword">of</span> prebuilt <span class="hljs-type">AST</span> nodes <span class="hljs-keyword">for</span> common constructs like literals, variables, function calls, control flow <span class="hljs-keyword">and</span> more. [<span class="hljs-type">Check</span> <span class="hljs-type">AST</span> <span class="hljs-type">API</span> reference](https://openpeeps.github.io/vancode/vancode/interpreter/ast.html) <span class="hljs-keyword">for</span> the full list.
-
-<span class="hljs-comment">### Operation Codes</span>
-<span class="hljs-type">VanCode</span>'s <span class="hljs-type">VM</span> comes <span class="hljs-keyword">with</span> a <span class="hljs-type">set</span> <span class="hljs-keyword">of</span> prebuilt instructions <span class="hljs-keyword">for</span> executing the bytecode generated by the <span class="hljs-type">Codegen</span>. <span class="hljs-type">These</span> instructions cover a wide <span class="hljs-type">range</span> <span class="hljs-keyword">of</span> operations, <span class="hljs-keyword">from</span> basic arithmetic <span class="hljs-keyword">and</span> logic to control flow <span class="hljs-keyword">and</span> function calls. [<span class="hljs-type">Check</span> <span class="hljs-type">Chunk</span> <span class="hljs-type">API</span> reference](https://openpeeps.github.io/vancode/vancode/interpreter/chunk.html<span class="hljs-comment">#Opcode) for more details.</span>
-
-<span class="hljs-comment">## Extend AST, Codegen and VM with Voodoo</span>
-<span class="hljs-type">VanCode</span> provides a powerful <span class="hljs-keyword">and</span> flexible way to extend the <span class="hljs-type">AST</span>, <span class="hljs-type">Codegen</span> <span class="hljs-keyword">and</span> <span class="hljs-type">VM</span> <span class="hljs-keyword">with</span> your own custom nodes, instructions <span class="hljs-keyword">and</span> operations <span class="hljs-keyword">using</span> <span class="hljs-type">Nim</span>'s <span class="hljs-keyword">macro</span> system.
-
-
-<span class="hljs-comment">## Projects using VanCode</span>
-<span class="hljs-type">Here</span> you can find some cool little projects <span class="hljs-keyword">and</span> <span class="hljs-type">DSLs</span> engines.
-
-- [tim](https://github.com/openpeeps/tim) - A beautiful <span class="hljs-keyword">template</span> engine <span class="hljs-keyword">and</span> <span class="hljs-type">DSL</span> <span class="hljs-keyword">for</span> generating <span class="hljs-type">HTML</span> templates
-- [dfkup](https://github.com/dfkup/dfkup) - A scripting language easy to learn <span class="hljs-keyword">and</span> work <span class="hljs-keyword">with</span> so you don't f*ck up!
-- [bowdy](https://github.com/openpeeps/bowdy) - A <span class="hljs-type">CSS</span> preprocessor <span class="hljs-keyword">and</span> <span class="hljs-type">DSL</span> <span class="hljs-keyword">for</span> writing <span class="hljs-type">CSS</span> (alternative to <span class="hljs-type">SassC</span>, <span class="hljs-type">DartSass</span>)
-
-<span class="hljs-type">Notes</span>:
-- https://github.com/liquidev/hayago - <span class="hljs-type">VanCode</span> contains work <span class="hljs-keyword">from</span> hayago, a very interesting project that <span class="hljs-keyword">is</span> no longer maintained but provides a good reference <span class="hljs-keyword">for</span> <span class="hljs-type">Nim</span>-based bytecode <span class="hljs-type">VMs</span>. <span class="hljs-type">Cheers</span> to the author! 😻
-
-<span class="hljs-comment">### ❤ Contributions &amp; Support</span>
-- 🐛 <span class="hljs-type">Found</span> a bug? [<span class="hljs-type">Create</span> a new <span class="hljs-type">Issue</span>](https://github.com/openpeeps/vancode/issues)
-- 👋 <span class="hljs-type">Wanna</span> help? [<span class="hljs-type">Fork</span> it!](https://github.com/openpeeps/vancode/fork)
-
-<span class="hljs-comment">### 🎩 License</span>
-<span class="hljs-type">MIT</span> license. [<span class="hljs-type">Made</span> by <span class="hljs-type">Humans</span> <span class="hljs-keyword">from</span> <span class="hljs-type">OpenPeeps</span>](https://github.com/openpeeps).&lt;br&gt;
-<span class="hljs-type">Copyright</span> <span class="hljs-type">OpenPeeps</span> &amp; <span class="hljs-type">Contributors</span> &amp;mdash; <span class="hljs-type">All</span> rights reserved.</code></pre>
+      initValue(<span class="hljs-type">int64</span>(args[<span class="hljs-number">0</span>].stringVal.find(
+        args[<span class="hljs-number">1</span>].stringVal, args[<span class="hljs-number">2</span>].intVal.<span class="hljs-type">int</span>))))</code></pre>
+<p>Register each module once at startup (<code>initSystemTypes</code> first so the
+primitive types exist), compile, and run. Hosts that need the full
+<code>HostProcImpl</code> contract (runtime pointer, out-value, error channels) can
+use the lower-level <code>addProc</code> overload directly.</p>
+<h2 id="readme-roadmap">Roadmap</h2>
+<p>What has landed and what is planned next. Items are checked off as they
+ship; unchecked items are ordered roughly by priority within each group.</p>
+<h3 id="readme-execution-tiers-and-jit">Execution tiers and JIT</h3>
+<ul>
+<li><input checked disabled="disabled" type="checkbox" /> Interpreter tier as the exact reference semantics, with per-pc fallback from every compiled tier</li>
+<li><input checked disabled="disabled" type="checkbox" /> Baseline JIT for x86_64 and ARM64: slot-direct code, inline fast paths for arithmetic, comparisons, branches, globals and loop hints</li>
+<li><input checked disabled="disabled" type="checkbox" /> Baseline inline caches: property shape/offset, array and string length/index (including integral double indices), monomorphic call IC, and host-call IC through the resolver hook</li>
+<li><input checked disabled="disabled" type="checkbox" /> Baseline try/catch/finally support (compiled handler stack with cross-tier unwinding)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Baseline OSR entry at any pc through the pc-to-native table</li>
+<li><input checked disabled="disabled" type="checkbox" /> Optimizing SSA tier: CFG construction, dominators, phi placement, and demand-driven double/bool specialization with explicit guards</li>
+<li><input checked disabled="disabled" type="checkbox" /> Optimizing tier passes: move elimination, dead-code elimination, and constant hoisting</li>
+<li><input checked disabled="disabled" type="checkbox" /> Leaf inlining for small straight-line callees (bounded instr/frame budget, depth 1)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Monomorphic direct calls in optimized code, with polymorphic sites staying compiled via a dynamic-call fallback</li>
+<li><input checked disabled="disabled" type="checkbox" /> Pure intrinsic inlining via the host classifier hook (<code>floor</code>, <code>ceil</code>, <code>abs</code>, <code>sqrt</code>, string <code>charCodeAt</code>/<code>charAt</code>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Loop OSR for the optimizing tier, including nested loops and live-in materialization from the canonical frame</li>
+<li><input checked disabled="disabled" type="checkbox" /> Unboxed fast entry for self-recursive numeric functions, plus tail calls as jumps to a shared restart path</li>
+<li><input checked disabled="disabled" type="checkbox" /> String operations in the optimizing tier: concat, index, <code>charCodeAt</code>, with inline rope allocation and safepoint root sync</li>
+<li><input checked disabled="disabled" type="checkbox" /> Generic string-builder lowering for concat loops, with escape freezing and deopt materialization</li>
+<li><input checked disabled="disabled" type="checkbox" /> Feedback-guided policy: per-site profiles, per-pc exit profiling, exponential backoff (up to 32x), and feedback-versioned invalidation with reoptimization when observed facts change</li>
+<li><input checked disabled="disabled" type="checkbox" /> Array and property operations in the optimizing tier: guarded inline <code>opGetIndex</code>/<code>opSetIndex</code> and shape-IC <code>opGetProperty</code>/<code>opSetProperty</code>, plus generic helper fallbacks for unlearned sites and <code>opNewArray</code>/<code>opNewObject</code> allocation, so array/object literals no longer exclude a function from the tier</li>
+<li><input checked disabled="disabled" type="checkbox" /> Handler ops in the optimizing tier: native push/pop on the shared compiled handler stack, throws and in-try calls deopt to Baseline at the exact pc so catch blocks execute there, and return/call-throw exits pop the frame's handlers</li>
+<li><input checked disabled="disabled" type="checkbox" /> Closures in the optimizing tier (<code>opNewFunction</code>, capture load/store, env scopes) via runtime helpers with full prototype-chain capture semantics</li>
+<li><input checked disabled="disabled" type="checkbox" /> Extension opcodes in the optimizing tier as deopt barriers: the conventional operand slots (a/b, plus an <code>imm</code>-encoded slot when in range) are recorded as uses, and Baseline executes the op at the exact pc</li>
+<li><input checked disabled="disabled" type="checkbox" /> CSE and LICM for pure arithmetic operations (dominator-ordered common-subexpression elimination; loop-invariant hoisting into the unique entry predecessor for dominated uses)</li>
+<li><input disabled="disabled" type="checkbox" /> Bounds- and check-elimination and induction strength reduction in loops</li>
+<li><input disabled="disabled" type="checkbox" /> Broader inlining: multi-block callees, callees with loops, and nesting depth above 1</li>
+<li><input disabled="disabled" type="checkbox" /> Polymorphic inline-cache stubs for multi-target call sites</li>
+<li><input disabled="disabled" type="checkbox" /> More pure intrinsic classifications for common host builtins (rounding, string and array methods)</li>
+<li><input disabled="disabled" type="checkbox" /> Full cross-block register allocation (currently stack spills plus block-local double allocation)</li>
+<li><input disabled="disabled" type="checkbox" /> Background (off-thread) compilation instead of synchronous tier-up on the hot path</li>
+<li><input disabled="disabled" type="checkbox" /> Dictionary-mode shapes for very large objects (layout reserved, not yet implemented)</li>
+</ul>
+<h3 id="readme-frontend">Frontend</h3>
+<ul>
+<li><input checked disabled="disabled" type="checkbox" /> AST contract shared by all frontends, with Voodoo guards for custom nodes and operators</li>
+<li><input checked disabled="disabled" type="checkbox" /> Typed mode (default): static checks on annotations, assignments, returns, calls and overloads, immutable <code>let</code>/<code>const</code>, and read-before-assignment</li>
+<li><input checked disabled="disabled" type="checkbox" /> Dynamic mode (<code>features.vancode.dynamic</code>) and exact-name mode (<code>features.vancode.caseSensitive</code>), selectable per host build</li>
+<li><input checked disabled="disabled" type="checkbox" /> Nominal object types, aliases, pointers, generics with constraints and cached instantiation, arrays, JSON-shaped values, and coroutines in the type system</li>
+<li><input checked disabled="disabled" type="checkbox" /> Script/module system with imports, includes, exports, and host proc/variable registration</li>
+<li><input checked disabled="disabled" type="checkbox" /> Self tail-call lowering in typed builds (<code>return f(args)</code> inside <code>f</code> compiles to argument moves plus a jump)</li>
+<li><input disabled="disabled" type="checkbox" /> Proc-type signatures, so calls through proc-typed variables are type-checked instead of returning <code>any</code></li>
+<li><input disabled="disabled" type="checkbox" /> Declared default arguments filled at script call sites (currently filled with undefined at runtime)</li>
+<li><input disabled="disabled" type="checkbox" /> Uniform function call syntax (UFCS) in the frontend</li>
+</ul>
+<h3 id="readme-runtime-embedding-and-safety">Runtime, embedding and safety</h3>
+<ul>
+<li><input checked disabled="disabled" type="checkbox" /> Its own garbage collector: VanCode's mark-and-sweep collector over a runtime-owned heap, independent of the host language GC (for Nim hosts, independent of Nim's GC, since the backend builds with <code>--mm:none</code>); explicit roots, GC-scanned frames, and registered root ranges for code-block constants and IC roots</li>
+<li><input checked disabled="disabled" type="checkbox" /> Rope strings with lazy, cached flattening and Latin-1 to UTF-16 promotion</li>
+<li><input checked disabled="disabled" type="checkbox" /> Module-isolated runtime namespaces with a GC-traced namespace object per module</li>
+<li><input checked disabled="disabled" type="checkbox" /> Persistent runtime sessions for incremental module loading with warm globals, GC state and JIT code</li>
+<li><input checked disabled="disabled" type="checkbox" /> Async functions with suspended contexts that hosts can resume or settle</li>
+<li><input checked disabled="disabled" type="checkbox" /> Catchable host throws routed through the normal handler stack in every tier</li>
+<li><input checked disabled="disabled" type="checkbox" /> Interpreter nesting-depth guard, so deep cold call chains unwind as a catchable <code>call stack overflow</code> instead of exhausting the host stack</li>
+<li><input checked disabled="disabled" type="checkbox" /> Embeddable C ABI (<code>libvancode</code>, static or shared, built <code>--mm:none</code>) with a friendly C header</li>
+<li><input checked disabled="disabled" type="checkbox" /> Native addon support: host-function cells exportable from <code>.addon</code> shared libraries</li>
+<li><input disabled="disabled" type="checkbox" /> Generational or incremental collection for large long-lived heaps</li>
+<li><input disabled="disabled" type="checkbox" /> An FTL-style third optimizing tier, only if future profiles justify it</li>
+</ul>
+<h2 id="readme-whats-included">What's included</h2>
+<h3 id="readme-codegen-prebuilt-operations">Codegen prebuilt operations</h3>
+<p>VanCode comes with a set of prebuilt operations for common tasks like arithmetic, logic, control flow, function calls and more. Arithmetic (<code>+ - * / %</code>), comparisons (<code>== != &lt; &lt;= &gt; &gt;=</code>), bitwise ops, string concatenation (<code>&amp;</code> — concat for strings, bit-and for numbers), indexing, property access, calls and closures are all compiled by the frontend codegen; language-specific extras (loose equality, spread, destructuring…) layer on through the Voodoo guards above.</p>
+<h3 id="readme-ast-prebuilt-nodes">AST prebuilt nodes</h3>
+<p>VanCode also comes with a set of prebuilt AST nodes for common constructs like literals, variables, function calls, control flow and more. The frontend AST (<code>Ast</code>, <code>Node</code>, <code>newTree</code>, <code>newIntLit</code>…) is the contract every frontend builds against.</p>
+<h3 id="readme-operation-codes">Operation Codes</h3>
+<p>VanCode's VM comes with a set of prebuilt instructions for executing the bytecode generated by the Codegen. These instructions cover a wide range of operations, from basic arithmetic and logic to control flow and function calls. Core opcodes live below 1000 (<code>src/vancode/abi/instr.nim</code>); language extensions claim ids from 1000 up and are dispatched to the host's extension hook.</p>
+<h3 id="readme-runtime-gc-and-strings">Runtime, GC and strings</h3>
+<p>VanCode has its own garbage collector. Script values live in a heap owned by the runtime and are collected by VanCode's mark-and-sweep collector, independent of any host-language garbage collector (for Nim hosts, independent of Nim's GC: the backend is built with <code>--mm:none</code> and manages its heap itself). Values are tagged 64-bit words (small ints, doubles, bools, nil/undefined) or pointers to GC cells (strings, arrays, objects, functions, builders). Strings are ropes: concatenation builds a tree in O(1) and flattening is lazy, cached, and encoding-aware (Latin-1 fast path with UTF-16 promotion). The optimizing tier recognizes concat loops and lowers them to a mutable builder cell with geometric growth and escape-freezing, which is how string-heavy loops avoid quadratic copying without frontend help. Frames are explicit slot arrays scanned as GC roots; module namespaces are GC-traced so sessions can keep modules alive across runs.</p>
+<h2 id="readme-extend-ast-codegen-and-vm-with-voodoo">Extend AST, Codegen and VM with Voodoo</h2>
+<p>VanCode provides a powerful and flexible way to extend the AST, Codegen and VM with your own custom nodes, instructions and operations using Nim's macro system.</p>
+<h2 id="readme-projects-using-vancode">Projects using VanCode</h2>
+<p>Here you can find some cool little projects and DSLs engines.</p>
+<ul>
+<li><a href="https://github.com/openpeeps/tim">tim</a> - A beautiful template engine and DSL for generating HTML templates</li>
+<li><a href="https://github.com/dfkup/dfkup">dfkup</a> - A scripting language easy to learn and work with so you don't f*ck up!</li>
+<li><a href="https://github.com/openpeeps/bowdy">bowdy</a> - A CSS preprocessor and DSL for writing CSS (alternative to SassC, DartSass)</li>
+<li><a href="https://github.com/openpeeps/carne">carne</a> - A JavaScript runtime in Nim, built on VanCode's frontend, JIT tiers and session loader</li>
+</ul>
+<p>Notes:</p>
+<ul>
+<li><a href="https://github.com/liquidev/hayago">https://github.com/liquidev/hayago</a> - VanCode contains work from hayago, a very interesting project that is no longer maintained but provides a good reference for Nim-based bytecode VMs. Cheers to the author! 😻</li>
+</ul>
+<h3 id="readme--contributions--support">❤ Contributions &amp; Support</h3>
+<ul>
+<li>🐛 Found a bug? <a href="https://github.com/openpeeps/vancode/issues">Create a new Issue</a></li>
+<li>👋 Wanna help? <a href="https://github.com/openpeeps/vancode/fork">Fork it!</a></li>
+</ul>
+<h3 id="readme--license">🎩 License</h3>
+<p>MIT license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
+Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
 
         
       </article>
@@ -529,7 +635,7 @@ functionality to your language <span class="hljs-keyword">without</span> having 
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -537,6 +643,7 @@ functionality to your language <span class="hljs-keyword">without</span> having 
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

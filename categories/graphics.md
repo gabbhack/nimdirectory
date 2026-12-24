@@ -1,0 +1,84 @@
+# graphics packages
+
+78 packages · 18 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [pixie](https://nimble.eu.org/pkg/pixie.md): Full-featured 2d graphics library for Nim. · stable 6.1.0 · Nim >= 2.0.0
+- [nimgl](https://nimble.eu.org/pkg/nimgl.md): Nim Game Library · stable 1.3.2 · Nim >= 1.0.0
+- [ggplotnim](https://nimble.eu.org/pkg/ggplotnim.md): A port of ggplot2 for Nim · Nim >= 1.0.0
+- [windy](https://nimble.eu.org/pkg/windy.md): Windowing library for Nim using OS native APIs. · stable 0.5.0 · Nim >= 1.4.8
+- [vmath](https://nimble.eu.org/pkg/vmath.md): Collection of math routines for 2d and 3d graphics. · stable 3.0.0 · Nim >= 1.4.0
+- [boxy](https://nimble.eu.org/pkg/boxy.md): 2D GPU rendering with a tiling atlas. · stable 0.7.0 · Nim >= 1.2.2
+- [alasgar](https://nimble.eu.org/pkg/alasgar.md): Game Engine · Nim >= 2.2.0
+- [wxnim](https://nimble.eu.org/pkg/wxnim.md): Nim wrapper for wxWidgets. Also contains high-level genui macro · Nim >= 0.17.0
+- [sokol](https://nimble.eu.org/pkg/sokol.md): sokol is a minimal cross-platform standalone graphics library · Nim >= 1.4.4
+- [nimPNG](https://nimble.eu.org/pkg/nimPNG.md): PNG(Portable Network Graphics) encoder and decoder · stable v0.3.7 · Nim >= 1.6.0
+- [kirpi](https://nimble.eu.org/pkg/kirpi.md): A lightweight 2D game framework for Nim · stable 1.0.6 · Nim >= 2.2.4
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.54.0 · Nim >= 2.2.12
+- [flippy](https://nimble.eu.org/pkg/flippy.md): Flippy is a simple 2d image and drawing library. · stable 0.4.7 · Nim >= 1.0.0
+- [imageman](https://nimble.eu.org/pkg/imageman.md): Image manipulation library · Nim >= 1.2.0
+- [bgfx](https://nimble.eu.org/pkg/bgfx.md): BGFX wrapper for the nim programming language. · Nim >= 0.16.1
+- [silky](https://nimble.eu.org/pkg/silky.md): Silky immediate mode UI graphics. · stable 0.1.0 · Nim >= 2.2.4
+- [gamelight](https://nimble.eu.org/pkg/gamelight.md): A set of simple modules for writing a JavaScript 2D game. · Nim >= 0.16.0
+- [tigr](https://nimble.eu.org/pkg/tigr.md): TIGR is a tiny cross-platform graphics library · Nim >= 1.6.6
+- [aglet](https://nimble.eu.org/pkg/aglet.md): A safe, high-level, optimized OpenGL wrapper · stable 0.4.4 · Nim >= 1.2.6
+- [ginger](https://nimble.eu.org/pkg/ginger.md): A Grid (R) like package in Nim · Nim >= 1.0.0
+- [thorvg](https://nimble.eu.org/pkg/thorvg.md): ThorVG Nim Wrapper
+- [nsdl3](https://nimble.eu.org/pkg/nsdl3.md): High level SDL 3.0 shared library wrapper · stable 0.9.12
+- [matplotnim](https://nimble.eu.org/pkg/matplotnim.md): A Nim wrapper for Python's matplotlib · Nim >= 0.19.4
+- [notifishower](https://nimble.eu.org/pkg/notifishower.md): Small program to draw notifications on the screen in a highly customisable way · Nim >= 1.2.6
+- [nim2d](https://nimble.eu.org/pkg/nim2d.md): 2d game engine for Nim, inspired by Love2d (SDL3 / SDL\_GPU) · Nim >= 2.0.0
+- [nimAGG](https://nimble.eu.org/pkg/nimAGG.md): Hi Fidelity Rendering Engine
+- [sdfy](https://nimble.eu.org/pkg/sdfy.md): A package implementing signed distance functions
+- [drawille](https://nimble.eu.org/pkg/drawille.md): Drawing in terminal with Unicode Braille characters. · Nim >= 0.17.0
+- [surfer](https://nimble.eu.org/pkg/surfer.md): A high-level, minimal, opinionated windowing library written in Nim. · stable 0.2.5 · Nim >= 2.2.0
+- [jscanvas](https://nimble.eu.org/pkg/jscanvas.md): a wrapper for the Canvas API · Nim >= 1.0.9
+- [nimBMP](https://nimble.eu.org/pkg/nimBMP.md): BMP encoder and decoder · stable v0.1.8
+- [Xors3D](https://nimble.eu.org/pkg/Xors3D.md): Blitz3D-esque DX9 engine for Nim · Nim >= 0.18.0
+- [pixels](https://nimble.eu.org/pkg/pixels.md): Toy support library for primitive graphics programming. · Nim >= 1.6.0
+- [nimgnuplot](https://nimble.eu.org/pkg/nimgnuplot.md): A Nim interface to gnuplot loosely based on pygnuplot. · Nim >= 2.0.0
+- [vk14](https://nimble.eu.org/pkg/vk14.md): Vulkan 1.4 wrapper for Nim. · stable 0.1.0 · Nim >= 2.2.4
+- [fpdf](https://nimble.eu.org/pkg/fpdf.md): Pure Nim PDF generation library — create PDF documents with text, fonts, graphics, and images. Inspired by the PHP FPDF API. · Nim >= 2.0.0
+- [metalx](https://nimble.eu.org/pkg/metalx.md): metal bindings · Nim >= 2.0.10
+- [geometrymath](https://nimble.eu.org/pkg/geometrymath.md): Linear algebra library for computer graphics applications · stable v1.0.0 · Nim >= 1.6.0
+- [gltf](https://nimble.eu.org/pkg/gltf.md): glTF 2.0 library and viewer. · stable 0.2.0 · Nim >= 1.6.0
+- [sdl1](https://nimble.eu.org/pkg/sdl1.md): SDL 1.2 wrapper for Nim.
+- [geometryutils](https://nimble.eu.org/pkg/geometryutils.md): A collection of geometry utilities for nim · stable v1.2.0 · Nim >= 1.2.4
+- [gnuplotlib](https://nimble.eu.org/pkg/gnuplotlib.md): gnuplot interface · Nim >= 1.6.0
+- [ncurses](https://nimble.eu.org/pkg/ncurses.md): A wrapper for NCurses · Nim >= 0.19.0
+- [pugl](https://nimble.eu.org/pkg/pugl.md): PUGL plugin graphics bindings · Nim >= 2.0.2
+- [xm](https://nimble.eu.org/pkg/xm.md): Nim rewrite of \`xzoom\` with many new features · stable 1.2.0 · Nim >= 2.2.0
+- [impeller](https://nimble.eu.org/pkg/impeller.md): Bindings to Flutter's 2D vector graphics renderer · Nim >= 2.0.0
+- [metal4](https://nimble.eu.org/pkg/metal4.md): Metal 4 bindings for Nim. · stable 0.1.0 · Nim >= 2.2.4
+- [nim-libgd](https://nimble.eu.org/pkg/nim-libgd.md): Nim Wrapper for LibGD 2.x · Nim >= 0.19.4
+- [nimwin](https://nimble.eu.org/pkg/nimwin.md): Platform Agnostic Windowing Library for Nim · Nim >= 1.6.6
+- [rice](https://nimble.eu.org/pkg/rice.md): GPU-accelerated 2D/3D rendering library, built on OpenGL · stable 0.1.8 · Nim >= 2.2.4
+- [allegro5](https://nimble.eu.org/pkg/allegro5.md): Wrapper for Allegro version 5.X · stable v1.0
+- [dither](https://nimble.eu.org/pkg/dither.md): Dithering algorithms in Nim · stable 0.2.0 · Nim >= 1.6.14
+- [glbits](https://nimble.eu.org/pkg/glbits.md): A light interface and selection of utilities for working with OpenGL and SDL2 · Nim >= 1.4.0
+- [imlib2](https://nimble.eu.org/pkg/imlib2.md): Simple wrapper of the Imlib2 library · stable v0.2.0 · Nim >= 1.2.6
+- [linuxfb](https://nimble.eu.org/pkg/linuxfb.md): Wrapper around the Linux framebuffer driver ioctl API · Nim >= 0.15.3
+- [nsdl2](https://nimble.eu.org/pkg/nsdl2.md): High level SDL 2.0 shared library wrapper · stable 0.9.10
+- [ogl46](https://nimble.eu.org/pkg/ogl46.md): OpenGL 4.6 DSA wrapper for Nim. · stable 0.1.0 · Nim >= 2.2.4
+- [bgfxim](https://nimble.eu.org/pkg/bgfxim.md): Complete Nim bindings for the bgfx C99 API. · stable v0.4.1 · Nim >= 2.0.0
+- [blend2d](https://nimble.eu.org/pkg/blend2d.md): Blend2D for Nim language · Nim >= 2.0.0
+- [gbm](https://nimble.eu.org/pkg/gbm.md): Raw low-level bindings and idiomatic high-level bindings for Mesa's GBM API · Nim >= 2.2.0
+- [rsvg](https://nimble.eu.org/pkg/rsvg.md): Wrapper for librsvg, a Scalable Vector Graphics (SVG) rendering library
+- [Phosphor](https://nimble.eu.org/pkg/Phosphor.md): eaiser use of OpenGL and GLSL shaders
+- [dx12](https://nimble.eu.org/pkg/dx12.md): DirectX 12 wrapper for Nim on Windows. · stable 0.1.0 · Nim >= 2.2.4
+- [skia](https://nimble.eu.org/pkg/skia.md): Idiomatic Nim bindings for the Skia 2D graphics library · Nim >= 2.2.10
+- [DevIL](https://nimble.eu.org/pkg/DevIL.md): Wrapper for the DevIL image library
+- [nimFF](https://nimble.eu.org/pkg/nimFF.md): Farbfeld Encoder and Decoder written in Nim.
+- [nim\_sdl2](https://nimble.eu.org/pkg/nim_sdl2.md): SDL2 Autogenerated wrapper · Nim >= 1.0.6
+- [nsdl1](https://nimble.eu.org/pkg/nsdl1.md): High level SDL 1.2 shared library wrapper · stable 0.9.6
+- [PPM](https://nimble.eu.org/pkg/PPM.md): lib for ppm image
+- [fig](https://nimble.eu.org/pkg/fig.md): Native 2D development library for Nim with UI and GPU compute. · Nim >= 2.0.0
+- [horde3d](https://nimble.eu.org/pkg/horde3d.md): Wrapper for Horde3D, a small open source 3D rendering engine.
+- [tinyvg](https://nimble.eu.org/pkg/tinyvg.md): TinyVG - A compact binary vector graphics format implementation in Nim · Nim >= 2.2.4
+- [directnimrod](https://nimble.eu.org/pkg/directnimrod.md): Wrapper for microsoft's DirectX libraries
+- [html5\_canvas](https://nimble.eu.org/pkg/html5_canvas.md): HTML5 Canvas and drawing for the JavaScript backend. · Nim >= 0.16.0
+- [stb\_image](https://nimble.eu.org/pkg/stb_image.md): A wrapper for stb\_image and stb\_image\_write. · Nim >= 0.15.0
+- [rapid](https://nimble.eu.org/pkg/rapid.md): A game engine for rapid development and easy prototyping (archived) · stable 2019.1 · Nim >= 0.20.0
+- [ferusgfx](https://nimble.eu.org/pkg/ferusgfx.md): A high-performance graphics renderer made for web engines (archived) · stable 1.0.23 · Nim >= 2.0.0
+- [suffer](https://nimble.eu.org/pkg/suffer.md): a nim library for drawing 2d shapes, text, and images to 32bit software pixel buffers (archived) · Nim >= 1.2.2

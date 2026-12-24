@@ -1,0 +1,35 @@
+# Categories: Q
+
+- [q](https://nimble.eu.org/categories/q.md): 1 packages
+- [qbittorrent](https://nimble.eu.org/categories/qbittorrent.md): 1 packages
+- [qemu](https://nimble.eu.org/categories/qemu.md): 2 packages
+- [qml](https://nimble.eu.org/categories/qml.md): 2 packages
+- [qpak](https://nimble.eu.org/categories/qpak.md): 1 packages
+- [qr](https://nimble.eu.org/categories/qr.md): 7 packages
+- [qr code](https://nimble.eu.org/categories/x~f6deff009574373a69c8.md): 2 packages
+- [qr code generator](https://nimble.eu.org/categories/x~f36ace7abf67069a489b.md): 2 packages
+- [qr codes](https://nimble.eu.org/categories/x~11487aaccb674b8e1969.md): 2 packages
+- [qr generator](https://nimble.eu.org/categories/x~284863c9ee44cbd8323f.md): 2 packages
+- [qrcode](https://nimble.eu.org/categories/qrcode.md): 5 packages
+- [qrcode generator](https://nimble.eu.org/categories/x~4f894fa0712c34b82496.md): 2 packages
+- [qt](https://nimble.eu.org/categories/qt.md): 6 packages
+- [qt5](https://nimble.eu.org/categories/qt5.md): 2 packages
+- [qtsql](https://nimble.eu.org/categories/qtsql.md): 1 packages
+- [quack](https://nimble.eu.org/categories/quack.md): 1 packages
+- [quadtree](https://nimble.eu.org/categories/quadtree.md): 2 packages
+- [quantile](https://nimble.eu.org/categories/quantile.md): 1 packages
+- [quantum](https://nimble.eu.org/categories/quantum.md): 1 packages
+- [query](https://nimble.eu.org/categories/query.md): 6 packages
+- [query language](https://nimble.eu.org/categories/x~6884577cc3de157e2e4a.md): 1 packages
+- [query\_builder](https://nimble.eu.org/categories/query_builder.md): 1 packages
+- [questions](https://nimble.eu.org/categories/questions.md): 1 packages
+- [queue](https://nimble.eu.org/categories/queue.md): 8 packages
+- [queues](https://nimble.eu.org/categories/queues.md): 1 packages
+- [quic](https://nimble.eu.org/categories/quic.md): 4 packages
+- [quick](https://nimble.eu.org/categories/quick.md): 2 packages
+- [quickcheck](https://nimble.eu.org/categories/quickcheck.md): 1 packages
+- [quickjs](https://nimble.eu.org/categories/quickjs.md): 2 packages
+- [quickselect](https://nimble.eu.org/categories/quickselect.md): 1 packages
+- [quicksort](https://nimble.eu.org/categories/quicksort.md): 3 packages
+- [quiz](https://nimble.eu.org/categories/quiz.md): 1 packages
+- [quotients](https://nimble.eu.org/categories/quotients.md): 1 packages

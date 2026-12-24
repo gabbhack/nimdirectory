@@ -8,6 +8,7 @@
   <title>nimlangserver · Nim Package Directory</title>
   <meta name="description" content="The Nim language server implementation (based on nimsuggest)">
   <link rel="canonical" href="https://nimble.eu.org/pkg/nimlangserver.html">
+  <link rel="describedby" href="/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="nimlangserver · Nim Package Directory">
@@ -26,7 +27,11 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  
   <link rel="stylesheet" href="/css/insights.css">
+  <link rel="alternate" type="text/markdown" href="/pkg/nimlangserver.md">
+  <script type="module" src="/js/context.js"></script>
+
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -63,7 +68,7 @@
     
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nimlangserver"
-           data-pagefind-sort="catalog:1727" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+           data-pagefind-sort="catalog:1728" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
     <div class="title-line">
       <h1 itemprop="name">nimlangserver</h1>
       <meta itemprop="programmingLanguage" content="Nim">
@@ -127,17 +132,25 @@
           
         </div>
       </section>
+      <section class="ai-context" aria-label="Package context">
+        <button type="button" id="copy-context" hidden><svg class="icon"><use href="/img/icons.svg#copy"/></svg>Copy for AI</button>
+        <a id="view-markdown" href="/pkg/nimlangserver.md">View Markdown</a>
+        <a href="/pkg/nimlangserver/context.md" download="nimlangserver-context.md">Download context</a>
+        
+        <small>Copy the package summary or download the available README and indexed API in one file.</small>
+        <span role="status" id="context-status"></span>
+      </section>
       <details class="metadata" open>
         <summary>Package details</summary>
         <dl>
           <dt>Author</dt> <dd>The core Nim team</dd>
           <dt>Owner</dt> <dd><a href="/author/nim-lang.html">nim-lang</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-12-02</dd>
+          <dt>Last commit</dt> <dd>2026-12-23</dd>
           <dt>Stars</dt> <dd>320</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">19,526</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">19,548</a></dd>
           <dt>Forks</dt> <dd>55</dd>
-          <dt>Requires Nim</dt> <dd>&gt;= 2.4.2</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.4.4</dd>
           <dt>Development</dt> <dd>1.18.0</dd>
           <dt>Stable release</dt> <dd><a href="https://github.com/nim-lang/langserver/releases/tag/v1.18.0">v1.18.0</a></dd>
           <dt>Pre-release</dt> <dd><a href="https://github.com/nim-lang/langserver/releases/tag/latest">latest</a></dd>
@@ -152,11 +165,11 @@
           <summary>Requirements (10)</summary>
           <ul>
             
-              <li><a href="/pkg/nim.html">nim &gt;= 2.4.2</a></li>
+              <li><a href="/pkg/nim.html">nim &gt;= 2.4.4</a></li>
             
-              <li><a href="/pkg/chronos.html">chronos &gt;= 4.2.2</a></li>
+              <li><a href="/pkg/chronos.html">chronos &gt;= 4.6.0</a></li>
             
-              <li><a href="/pkg/json_rpc.html">https://github.com/status-im/nim-json-rpc#e00ae937ed3c35ca65dd2b674eebb9b4a31c19cc</a></li>
+              <li><a href="/pkg/json_rpc.html">json_rpc &gt;= 0.8.0</a></li>
             
               <li><a href="/pkg/with.html">with &gt;= 0.5.0</a></li>
             
@@ -181,7 +194,7 @@
       <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nimlangserver/version.svg)](https://nimble.eu.org/pkg/nimlangserver.html)" readonly>
       <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimlangserver/used.svg" alt="used by · 0">
       <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nimlangserver/used.svg)](https://nimble.eu.org/pkg/nimlangserver.html)" readonly>
-      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimlangserver/nim.svg" alt="Nim · &gt;= 2.4.2">
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimlangserver/nim.svg" alt="Nim · &gt;= 2.4.4">
       <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nimlangserver/nim.svg)](https://nimble.eu.org/pkg/nimlangserver.html)" readonly>
       <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimlangserver/docs.svg" alt="docs · unavailable">
       <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nimlangserver/docs.svg)](https://nimble.eu.org/pkg/nimlangserver.html)" readonly>
@@ -210,12 +223,61 @@
     <div><dt>Stars</dt><dd><a href="https://github.com/nim-lang/langserver/stargazers">320</a></dd></div>
     <div><dt>Forks</dt><dd><a href="https://github.com/nim-lang/langserver/forks">55</a></dd></div>
     <div><dt>Open issues</dt><dd><a href="https://github.com/nim-lang/langserver/issues">39</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/nim-lang/langserver/pulls">17</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nim-lang/langserver/pulls">15</a></dd></div>
   </dl>
   <p>Repository created 2018-06-06. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">19,526 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">19,548 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
+  
+    <figure class="chart">
+      <figcaption>Stars over time <span>Peak: 320</span></figcaption>
+      <p>Observed GitHub star count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars over time. Peak: 320. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-23: 320</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2026-12-24: 320</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-23</dt><dd>320</dd><dt>2026-12-24</dt><dd>320</dd></dl>
+      </details>
+    </figure>
+  
+    <figure class="chart">
+      <figcaption>Forks over time <span>Peak: 55</span></figcaption>
+      <p>Observed GitHub fork count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Forks over time. Peak: 55. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-23: 55</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2026-12-24: 55</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-23</dt><dd>55</dd><dt>2026-12-24</dt><dd>55</dd></dl>
+      </details>
+    </figure>
+  
+    <figure class="chart">
+      <figcaption>Daily asset downloads <span>Peak: 22</span></figcaption>
+      <p>Increases between consecutive daily snapshots. Not installs.</p>
+      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Daily asset downloads. Peak: 22. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-24: 22</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-24</dt><dd>22</dd></dl>
+      </details>
+    </figure>
   
     <figure class="chart">
       <figcaption>Stars added by year <span>Peak: 72</span></figcaption>
@@ -248,7 +310,7 @@
     <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
     <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
     <tbody><tr><td>2026-01-08</td><td>1</td></tr><tr><td>2026-02-12</td><td>1</td></tr><tr><td>2026-03-29</td><td>1</td></tr><tr><td>2026-04-30</td><td>2</td></tr><tr><td>2026-05-08</td><td>11</td></tr><tr><td>2026-05-13</td><td>4</td></tr><tr><td>2026-05-20</td><td>2</td></tr><tr><td>2026-05-25</td><td>3</td></tr><tr><td>2026-05-30</td><td>2</td></tr><tr><td>2026-06-01</td><td>1</td></tr><tr><td>2026-07-15</td><td>4</td></tr><tr><td>2026-07-16</td><td>1</td></tr><tr><td>2026-08-18</td><td>3</td></tr><tr><td>2026-08-28</td><td>2</td></tr><tr><td>2026-09-01</td><td>3</td></tr><tr><td>2026-09-12</td><td>2</td></tr><tr><td>2026-09-13</td><td>1</td></tr><tr><td>2026-09-14</td><td>3</td></tr><tr><td>2026-09-15</td><td>1</td></tr><tr><td>2026-09-16</td><td>1</td></tr><tr><td>2026-09-17</td><td>3</td></tr><tr><td>2026-09-18</td><td>4</td></tr><tr><td>2026-09-21</td><td>7</td></tr><tr><td>2026-09-22</td><td>1</td></tr><tr><td>2026-09-24</td><td>4</td></tr><tr><td>2026-09-25</td><td>1</td></tr><tr><td>2026-10-01</td><td>4</td></tr><tr><td>2026-10-02</td><td>2</td></tr><tr><td>2026-10-07</td><td>1</td></tr><tr><td>2026-10-08</td><td>1</td></tr><tr><td>2026-10-09</td><td>2</td></tr><tr><td>2026-10-12</td><td>1</td></tr><tr><td>2026-10-14</td><td>2</td></tr><tr><td>2026-10-16</td><td>2</td></tr><tr><td>2026-10-21</td><td>3</td></tr><tr><td>2026-10-24</td><td>1</td></tr><tr><td>2026-10-26</td><td>1</td></tr><tr><td>2026-10-27</td><td>2</td></tr><tr><td>2026-10-28</td><td>7</td></tr><tr><td>2026-10-29</td><td>3</td></tr><tr><td>2026-10-30</td><td>3</td></tr><tr><td>2026-11-03</td><td>1</td></tr><tr><td>2026-11-04</td><td>1</td></tr><tr><td>2026-11-05</td><td>2</td></tr><tr><td>2026-11-06</td><td>4</td></tr><tr><td>2026-11-08</td><td>2</td></tr><tr><td>2026-11-09</td><td>1</td></tr><tr><td>2026-11-11</td><td>3</td></tr><tr><td>2026-11-12</td><td>2</td></tr><tr><td>2026-11-13</td><td>1</td></tr><tr><td>2026-11-16</td><td>4</td></tr><tr><td>2026-11-17</td><td>1</td></tr><tr><td>2026-11-19</td><td>2</td></tr><tr><td>2026-11-21</td><td>1</td></tr><tr><td>2026-11-22</td><td>1</td></tr><tr><td>2026-11-23</td><td>1</td></tr><tr><td>2026-11-24</td><td>2</td></tr><tr><td>2026-11-26</td><td>1</td></tr><tr><td>2026-11-27</td><td>1</td></tr><tr><td>2026-12-02</td><td>1</td></tr></tbody></table>
-  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. Sampled from the latest 20 records per list.</p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>20</dd></div><div><dt>Issues closed</dt><dd>20</dd></div><div><dt>First reply · h</dt><dd>12.1</dd></div><div><dt>Issue close · h</dt><dd>804.4</dd></div><div><dt>PR merge · h</dt><dd>0.8</dd></div><div><dt>PR reply rate</dt><dd>5%</dd></div><div><dt>Oldest open · days</dt><dd>2,916</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>96</dd></div><div><dt>Days since last</dt><dd>37</dd></div><div><dt>Commits since release</dt><dd>12</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. Sampled from the latest 20 records per list.</p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>20</dd></div><div><dt>Issues closed</dt><dd>20</dd></div><div><dt>First reply · h</dt><dd>12.1</dd></div><div><dt>Issue close · h</dt><dd>804.4</dd></div><div><dt>PR merge · h</dt><dd>0.8</dd></div><div><dt>PR reply rate</dt><dd>5%</dd></div><div><dt>Oldest open · days</dt><dd>2,916</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>96</dd></div><div><dt>Days since last</dt><dd>38</dd></div><div><dt>Commits since release</dt><dd>12</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -257,21 +319,21 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>19,526</strong>
+          <strong>19,548</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="31.875448120454777 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="31.839574381010845 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="14.631773020587934 100" stroke-dashoffset="-31.875448120454777" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="14.620421526498875 100" stroke-dashoffset="-31.839574381010845" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="53.49277885895729 100" stroke-dashoffset="-46.50722114104271" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="53.54000409249028 100" stroke-dashoffset="-46.45999590750972" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
-            <div><dt>v1.12.0</dt><dd>31.9%</dd></div><div><dt>v1.14.0</dt><dd>14.6%</dd></div><div><dt>Other versions</dt><dd>53.5%</dd></div>
+            <div><dt>v1.12.0</dt><dd>31.8%</dd></div><div><dt>v1.14.0</dt><dd>14.6%</dd></div><div><dt>Other versions</dt><dd>53.5%</dd></div>
           </dl>
         
       </div>
@@ -284,21 +346,21 @@
         <tr>
           <td><a href="/versions/nimlangserver/v1.18.0.html">v1.18.0</a> <a href="https://github.com/nim-lang/langserver/releases/tag/v1.18.0" aria-label="Release notes for v1.18.0">↗</a><time datetime="2026-11-16">2026-11-16</time></td>
           <td>2026-11-16</td>
-          <td>853</td>
-          <td>4.4%</td>
+          <td>873</td>
+          <td>4.5%</td>
         </tr>
       
         <tr>
           <td><a href="/versions/nimlangserver/v1.16.0.html">v1.16.0</a> <a href="https://github.com/nim-lang/langserver/releases/tag/v1.16.0" aria-label="Release notes for v1.16.0">↗</a><time datetime="2026-10-09">2026-10-09</time></td>
           <td>2026-10-09</td>
-          <td>1,519</td>
+          <td>1,520</td>
           <td>7.8%</td>
         </tr>
       
         <tr>
           <td><a href="/versions/nimlangserver/v1.14.0.html">v1.14.0</a> <a href="https://github.com/nim-lang/langserver/releases/tag/v1.14.0" aria-label="Release notes for v1.14.0">↗</a><time datetime="2026-05-08">2026-05-08</time></td>
           <td>2026-05-08</td>
-          <td>2,857</td>
+          <td>2,858</td>
           <td>14.6%</td>
         </tr>
       
@@ -306,7 +368,7 @@
           <td><a href="/versions/nimlangserver/v1.12.0.html">v1.12.0</a> <a href="https://github.com/nim-lang/langserver/releases/tag/v1.12.0" aria-label="Release notes for v1.12.0">↗</a><time datetime="2025-05-05">2025-05-05</time></td>
           <td>2025-05-05</td>
           <td>6,224</td>
-          <td>31.9%</td>
+          <td>31.8%</td>
         </tr>
       
         <tr>
@@ -320,7 +382,7 @@
           <td><a href="/versions/nimlangserver/v1.10.0.html">v1.10.0</a> <a href="https://github.com/nim-lang/langserver/releases/tag/v1.10.0" aria-label="Release notes for v1.10.0">↗</a><time datetime="2025-03-19">2025-03-19</time></td>
           <td>2025-03-19</td>
           <td>420</td>
-          <td>2.2%</td>
+          <td>2.1%</td>
         </tr>
       
         <tr>
@@ -341,7 +403,7 @@
           <td><a href="/versions/nimlangserver/v1.6.0.html">v1.6.0</a> <a href="https://github.com/nim-lang/langserver/releases/tag/v1.6.0" aria-label="Release notes for v1.6.0">↗</a><time datetime="2024-09-24">2024-09-24</time></td>
           <td>2024-09-24</td>
           <td>967</td>
-          <td>5.0%</td>
+          <td>4.9%</td>
         </tr>
       
         <tr>
@@ -355,7 +417,7 @@
           <td><a href="/versions/nimlangserver/v1.2.0.html">v1.2.0</a> <a href="https://github.com/nim-lang/langserver/releases/tag/v1.2.0" aria-label="Release notes for v1.2.0">↗</a><time datetime="2024-02-05">2024-02-05</time></td>
           <td>2024-02-05</td>
           <td>1,964</td>
-          <td>10.1%</td>
+          <td>10.0%</td>
         </tr>
       
         <tr>
@@ -405,7 +467,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -413,6 +475,7 @@
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

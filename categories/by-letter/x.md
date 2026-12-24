@@ -1,0 +1,42 @@
+# Categories: X
+
+- [x](https://nimble.eu.org/categories/x.md): 1 packages
+- [x-plane](https://nimble.eu.org/categories/x-plane.md): 1 packages
+- [x11](https://nimble.eu.org/categories/x11.md): 8 packages
+- [x25519](https://nimble.eu.org/categories/x25519.md): 2 packages
+- [x509](https://nimble.eu.org/categories/x509.md): 1 packages
+- [x64](https://nimble.eu.org/categories/x64.md): 1 packages
+- [x64,](https://nimble.eu.org/categories/x~07b4b10cd4f01f839d00.md): 1 packages
+- [x86](https://nimble.eu.org/categories/x86.md): 5 packages
+- [x86-64](https://nimble.eu.org/categories/x86-64.md): 2 packages
+- [x86-64,](https://nimble.eu.org/categories/x~f80e7b9f4dc2886b1125.md): 1 packages
+- [xapian](https://nimble.eu.org/categories/xapian.md): 1 packages
+- [xcb](https://nimble.eu.org/categories/xcb.md): 1 packages
+- [xchacha20\_poly1305](https://nimble.eu.org/categories/xchacha20_poly1305.md): 1 packages
+- [xdcc](https://nimble.eu.org/categories/xdcc.md): 1 packages
+- [xdo](https://nimble.eu.org/categories/xdo.md): 1 packages
+- [xgboost](https://nimble.eu.org/categories/xgboost.md): 1 packages
+- [xhtml](https://nimble.eu.org/categories/xhtml.md): 1 packages
+- [xiaomi](https://nimble.eu.org/categories/xiaomi.md): 2 packages
+- [xiph](https://nimble.eu.org/categories/xiph.md): 1 packages
+- [xkb](https://nimble.eu.org/categories/xkb.md): 1 packages
+- [xkbcommon](https://nimble.eu.org/categories/xkbcommon.md): 1 packages
+- [xkcd](https://nimble.eu.org/categories/xkcd.md): 1 packages
+- [xl](https://nimble.eu.org/categories/xl.md): 1 packages
+- [xlsx](https://nimble.eu.org/categories/xlsx.md): 5 packages
+- [xlsxio](https://nimble.eu.org/categories/xlsxio.md): 1 packages
+- [xml](https://nimble.eu.org/categories/xml.md): 21 packages
+- [xmlhttprequest](https://nimble.eu.org/categories/xmlhttprequest.md): 1 packages
+- [xmlnode](https://nimble.eu.org/categories/xmlnode.md): 1 packages
+- [xp](https://nimble.eu.org/categories/xp.md): 1 packages
+- [xpath](https://nimble.eu.org/categories/xpath.md): 1 packages
+- [xpath-injection](https://nimble.eu.org/categories/xpath-injection.md): 1 packages
+- [xplm](https://nimble.eu.org/categories/xplm.md): 1 packages
+- [xpm](https://nimble.eu.org/categories/xpm.md): 1 packages
+- [xray interactions](https://nimble.eu.org/categories/x~4225a9b04ef9f3766fb9.md): 1 packages
+- [xray optics](https://nimble.eu.org/categories/x~265220b18fa16d220690.md): 1 packages
+- [xrays](https://nimble.eu.org/categories/xrays.md): 1 packages
+- [xspf](https://nimble.eu.org/categories/xspf.md): 1 packages
+- [xss](https://nimble.eu.org/categories/xss.md): 1 packages
+- [xxhash](https://nimble.eu.org/categories/xxhash.md): 2 packages
+- [xxtea](https://nimble.eu.org/categories/xxtea.md): 1 packages

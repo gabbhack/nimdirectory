@@ -1,0 +1,25 @@
+# Categories: Z
+
+- [z3](https://nimble.eu.org/categories/z3.md): 2 packages
+- [zbar](https://nimble.eu.org/categories/zbar.md): 1 packages
+- [zend](https://nimble.eu.org/categories/zend.md): 1 packages
+- [zendbit](https://nimble.eu.org/categories/zendbit.md): 1 packages
+- [zendflow](https://nimble.eu.org/categories/zendflow.md): 1 packages
+- [zenity,](https://nimble.eu.org/categories/x~fb6a65d74c58a8cc16d0.md): 1 packages
+- [zephyr](https://nimble.eu.org/categories/zephyr.md): 1 packages
+- [zero-allocation](https://nimble.eu.org/categories/zero-allocation.md): 1 packages
+- [zero-copy](https://nimble.eu.org/categories/zero-copy.md): 3 packages
+- [zeromq](https://nimble.eu.org/categories/zeromq.md): 1 packages
+- [zig](https://nimble.eu.org/categories/zig.md): 3 packages
+- [zip](https://nimble.eu.org/categories/zip.md): 15 packages
+- [zk](https://nimble.eu.org/categories/zk.md): 1 packages
+- [zlib](https://nimble.eu.org/categories/zlib.md): 6 packages
+- [zmq](https://nimble.eu.org/categories/zmq.md): 1 packages
+- [zod](https://nimble.eu.org/categories/zod.md): 1 packages
+- [zoom](https://nimble.eu.org/categories/zoom.md): 2 packages
+- [zsh](https://nimble.eu.org/categories/zsh.md): 3 packages
+- [zstandard](https://nimble.eu.org/categories/zstandard.md): 2 packages
+- [zstd](https://nimble.eu.org/categories/zstd.md): 4 packages
+- [ztag](https://nimble.eu.org/categories/ztag.md): 1 packages
+- [zxcvbn](https://nimble.eu.org/categories/zxcvbn.md): 1 packages
+- [zz](https://nimble.eu.org/categories/zz.md): 1 packages
