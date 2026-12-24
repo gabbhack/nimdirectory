@@ -46,27 +46,28 @@ jobs:
         run: |
           bash tests/snapshots.sh
           npm test
+          node --test tests/baseline.test.ts
           nim r tests/test_rankings.nim
           NIMDIR_SOURCE=tests/packages.json nimble make
           CHROMIUM=$(command -v google-chrome) npm run test:browser
 
-      # Fork PRs use the same offline tests, without a token or network crawl.
+      # All PRs use the same offline tests, without a token or network crawl.
       - name: Restore public source files by Git blob ID
-        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        if: github.event_name != 'pull_request'
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/sources.json
           key: sources-v1-${{ github.run_id }}
           restore-keys: sources-v1-
       - name: Restore documentation from the isolated build
-        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        if: github.event_name != 'pull_request'
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/docs.json
           key: docs-v1-${{ github.run_id }}
           restore-keys: docs-v1-
       - name: Build current registry and full-text index
-        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLAB_TOKEN: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && secrets.GITLAB_TOKEN || '' }}
@@ -83,7 +84,7 @@ jobs:
           gzip -f public/stats.json
           tar -czf directory.tar.gz -C public .
       - name: Save site for preview or deployment
-        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: directory
