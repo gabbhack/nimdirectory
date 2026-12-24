@@ -92,7 +92,7 @@ export function board<T>(
 
 export function chart(
   title: string,
-  samples: (readonly [string, number, string?])[],
+  samples: (readonly [string, number | null, string?])[],
   interactive?: 'releases' | 'publishers',
 ) {
   if (!samples.length) return '';
@@ -100,11 +100,11 @@ export function chart(
     const [[label, n]] = samples;
     return `<figure class="ix-chart"><figcaption>${title}</figcaption><strong>${number(n)}</strong> · ${esc(label)} · one observation</figure>`;
   }
-  const peak = Math.max(1, ...samples.map(([, n]) => n));
+  const peak = Math.max(1, ...samples.map(([, n]) => n ?? 0));
   return `<figure class="ix-chart"><figcaption>${title}</figcaption>
     <div class="ix-bars${peak >= 1000 ? ' ix-wide' : ''}">${samples
       .map(([label, n, month], i) => {
-        const height = n > 0 ? Math.max(1, (100 * n) / peak) : 0;
+        const height = n != null && n > 0 ? Math.max(1, (100 * n) / peak) : 0;
         const element = interactive ? 'a' : 'span';
         return `<${element}${interactive ? ` href="#month-${i}" data-month="${esc(month)}" data-${interactive}="${n}"` : ''}><b>${number(n)}</b>
         <svg viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><rect y="${100 - height}" width="10" height="${height}"><title>${number(n)}</title></rect></svg>

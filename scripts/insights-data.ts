@@ -105,7 +105,7 @@ export function indexRegistry(
         if (event.size !== size) records[i] = { ...event, size };
         i++;
       }
-      monthly.push({ month, size, added, removed, net: added - removed });
+      monthly.push({ month, size: size < 0 ? null : size, added, removed, net: added - removed });
     }
   }
   return {
@@ -135,7 +135,15 @@ export function growth(registry: Registry, start: string, end: string) {
     count(change.added, 1);
     count(change.removed, -1);
   }
-  return { size, added, removed, owners, changes, tags, net: added.length - removed.length };
+  return {
+    size: size != null && size < 0 ? null : size,
+    added,
+    removed,
+    owners,
+    changes,
+    tags,
+    net: added.length - removed.length,
+  };
 }
 
 // Classify only an increase between two consecutive, numeric stable tags.
