@@ -75,9 +75,9 @@ test('graph changes require a shared methodology, impact is cycle safe, and miss
   assert.equal(changes.get('c')?.[0].added, true);
   const [a, b] = parsePackages([{ name: 'a', requires: ['b'] }, { name: 'b', requires: ['a'] }]);
   assert.deepEqual([...impact(a, new Map([['a', a], ['b', b]]))], ['b']);
-  const points: [string, number, number][] = [['2026-02-16', 12, 1], ['2026-02-23', 17, 2]];
+  const points: [string, number, number][] = [['2026-02-16', 12, 2], ['2026-02-23', 17, 3]];
   assert.equal(delta(points, '2026-02-23', day, 1, true), null);
-  points[0][2] = 2;
+  points[0][2] = 3;
   assert.equal(delta(points, '2026-02-23', day, 1, true), 5);
   assert.equal(delta(points, '2026-02-23', day, 1), null);
   a.activity.development = development([['2025-11-01', 1], ['2026-02-01', 2]]);

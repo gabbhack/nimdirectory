@@ -18,7 +18,7 @@ The [Nim client](client/nimdirectory.nim) exports `packageInfo(id, origin)` and 
 | `authors/<slug>.json` | One owner record. Take the slug from the index, including for non-GitHub owners. |
 | `analytics.json` | Object with UTC `day`, collection `coverage`, aggregate `periods`, `registry` history, release `months` and `compilers`. See [metric definitions](ANALYTICS.md). |
 
-A summary includes identity (`id`, `name`, `aliases`), text (`description`, `license`, `tags`), origin (`repository`, `owner`, `registered`), flags (`unlisted`, `archived`, `nimony`, `hasManifest`), `updated`, `stars`, development `version`, stable release tag `stable`, declared `requiresNim`, `docs`, `docStatus`, percentage `coverage` and counts of `examples` and direct `dependents`. `nimony` records declared support. Repository owners can differ from manifest authors.
+A summary includes identity (`id`, `name`, `aliases`), text (`description`, `license`, `tags`), origin (`repository`, `owner`, `registered`), flags (`unlisted`, `archived`, `nimony`, `hasManifest`), `updated`, `stars`, development `version`, stable release tag `stable`, declared `requiresNim`, `docs`, `docStatus`, percentage `coverage` and counts of `examples` and direct `dependents`. `nimony` records declared support. The fields `declaredDirect`, `resolvedDirect` and `unresolvedDirect` count distinct non-compiler requirements, resolved packages and unresolved references. They are null when no manifest was read. Repository owners can differ from manifest authors.
 
 ## Read a package
 

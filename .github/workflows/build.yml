@@ -77,7 +77,7 @@ jobs:
           NIMDIR_GITHUB: '1'
         run: |
           bash scripts/restore-snapshots.sh
-          if [ -s .cache/stats.json ]; then export NIMDIR_HISTORY=.cache/stats.json; fi
+          export NIMDIR_HISTORY=.build/restored-stats.json
           gh repo clone nim-lang/packages .cache/registry -- --single-branch --no-checkout
           node scripts/insights-registry.mjs .cache/registry
           export NIMDIR_REGISTRY_HISTORY=.cache/registry-history.json
