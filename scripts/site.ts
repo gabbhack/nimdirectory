@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { constants, copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import type { PageInput } from '../src/templates/page.ts';
 import { asOf } from './time.ts';
@@ -37,7 +37,18 @@ export function renderPages() {
     mkdirSync(dirname(target), { recursive: true });
     renameSync('.build/html/pages/' + i + '.html', target);
   }
-  cpSync('.build/html', 'dist', { recursive: true, force: false, errorOnExist: true });
+  copyAssets();
+}
+
+export function copyAssets() {
+  // The destination already contains exports. Only files, not shared parent directories, collide.
+  for (const file of readdirSync('.build/html', { recursive: true, encoding: 'utf8' })) {
+    const source = '.build/html/' + file;
+    if (!statSync(source).isFile()) continue;
+    const target = 'dist/' + file;
+    mkdirSync(dirname(target), { recursive: true });
+    copyFileSync(source, target, constants.COPYFILE_EXCL);
+  }
 }
 
 export const origin = 'https://' + readFileSync(new URL('../static/CNAME', import.meta.url), 'utf8').trim();
