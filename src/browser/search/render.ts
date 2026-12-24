@@ -7,6 +7,13 @@ const template = document.querySelector<HTMLTemplateElement>('#card')!;
 export const number = new Intl.NumberFormat('en');
 
 function snippet(el: HTMLElement, text: string, term: string) {
+  if (!el.isConnected) return;
+  const selection = getSelection();
+  if (selection && !selection.isCollapsed && selection.containsNode(el, true)) {
+    document.addEventListener('selectionchange', () => snippet(el, text, term), { once: true });
+    return;
+  }
+  const keepVisible = trackKeyboardFocus();
   // Render only the highlight boundaries, never HTML from the search index.
   const pieces = text.split(/<\/?mark>/);
   el.className = 'excerpt';
@@ -28,6 +35,7 @@ function snippet(el: HTMLElement, text: string, term: string) {
       el.append(value.slice(0, at), mark, value.slice(at + term.length));
     }
   }
+  keepVisible?.();
 }
 
 interface Options {
@@ -163,9 +171,7 @@ export async function excerpt(row: HTMLElement, pkg: Package, hit: Hit, term: st
     const fragment = await hit.data();
     if (!row.isConnected || fragment.meta.pid !== pkg.id) return;
     if (fragment.excerpt) {
-      const keepVisible = trackKeyboardFocus();
       snippet(row.querySelector('p')!, fragment.excerpt, term);
-      keepVisible?.();
       const anchor = fragment.sub_results?.[0]?.url.split('#')[1];
       if (anchor?.startsWith('readme-')) {
         const link = row.querySelector<HTMLAnchorElement>('.package-link')!;
