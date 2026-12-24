@@ -10,11 +10,10 @@ import {
 } from 'node:fs';
 import { dirname } from 'node:path';
 import { layout, type PageInput } from '../src/templates/page.ts';
-import { asOf } from './time.ts';
 
-let timestamp = asOf;
+let timestamp: string;
 
-export function beginPages(asOfUtc = asOf) {
+export function beginPages(asOfUtc: string) {
   timestamp = asOfUtc;
   previews.clear();
 }
