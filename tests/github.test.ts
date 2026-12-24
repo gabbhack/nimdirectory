@@ -21,6 +21,13 @@ test('GitHub keeps partial lookups and classifies actionable errors before falli
     ['RATE_LIMITED', 'try again later', 'limit'],
     ['MAX_NODE_LIMIT_EXCEEDED', 'quota exceeded', 'split'],
     ['FORBIDDEN', 'resource limits', undefined],
+    ['FORBIDDEN', 'API rate limit exceeded', undefined],
+    [undefined, 'Could not resolve repository team/quotations', undefined],
+    [undefined, 'Could not resolve repository team/quota', undefined],
+    [undefined, 'Could not resolve repository quota/project', undefined],
+    [undefined, 'API quota exhausted', 'limit'],
+    [undefined, 'Your API quota has been exceeded.', 'limit'],
+    [undefined, 'You have exceeded your quota', 'limit'],
     [undefined, 'query timed out', 'split'],
   ]) {
     assert.throws(
@@ -35,6 +42,7 @@ test('GitHub keeps partial lookups and classifies actionable errors before falli
   assert.equal(githubFailure(new Error('unexpected CLI failure')), undefined);
   for (const response of [
     { message: 'API rate limit exceeded' },
+    { data, errors: mixed, message: 'API rate limit exceeded' },
     { errors: [{ message: 'failed' }, { message: 'API rate limit exceeded' }] },
   ]) {
     assert.throws(

@@ -124,24 +124,26 @@ const graphResponse = Schema.decodeUnknownSync(
 
 class GitHubError extends Data.TaggedError('GitHubError')<{ type?: string; message: string }> {}
 
+// Match quota as a word in the message, never as part of a repository path.
+const rateLimit = /\brate limit(?:ed|ing)?\b|(?:^|\s)quota[.,:!]?(?:\s|$)/i;
+
 export function decodeGraph(stdout: string) {
   const { data, errors = [], message } = graphResponse(stdout);
+  const untyped = errors.filter((e) => !e.type);
+  const reason = [message, ...untyped.map((e) => e.message)].filter(Boolean).join('\n');
+  if (rateLimit.test(reason)) throw new GitHubError({ message: reason });
   const error =
     errors.find((e) => e.type === 'RATE_LIMITED') ??
     errors.find((e) => e.type === 'MAX_NODE_LIMIT_EXCEEDED') ??
     errors.find((e) => e.type && e.type !== 'NOT_FOUND');
   if (error) throw new GitHubError(error);
-  const untyped = errors.filter((e) => !e.type);
-  if (!data || untyped.length) {
-    const reason = [message, ...untyped.map((e) => e.message)].filter(Boolean).join('\n');
-    throw new GitHubError({ message: reason || 'No data from GitHub GraphQL' });
-  }
+  if (!data || untyped.length) throw new GitHubError({ message: reason || 'No data from GitHub GraphQL' });
   return data;
 }
 
 export function githubFailure(error: unknown) {
   const type = error instanceof GitHubError ? error.type : undefined;
-  if (type ? type === 'RATE_LIMITED' : /rate limit|quota/i.test(String(error))) return 'limit';
+  if (type ? type === 'RATE_LIMITED' : rateLimit.test(String(error))) return 'limit';
   if (type ? type === 'MAX_NODE_LIMIT_EXCEEDED' : /resource limits|timed? out/i.test(String(error))) return 'split';
 }
 
