@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { activity, observe, updateHistory, statistics } from '../scripts/statistics.ts';
 import { readReleases, collectReleases } from '../scripts/releases.ts';
+import { decodeGraph } from '../scripts/source-schema.ts';
 import { starEvents } from '../scripts/star-events.ts';
 import { prepare, checkDependencies } from '../scripts/prepare.ts';
 
@@ -112,6 +113,86 @@ test('paginate published releases and discard truncated per-release asset totals
     [{ a: 12 }, null],
   );
   assert.equal(github.cursor, null);
+});
+
+const pendingReleases = (size: number) =>
+  Array.from({ length: size }, (_, i) => {
+    const name = `project${i + 1}`;
+    const repo = `team/${name}`;
+    return { name, source: { repo }, github: { ...pkg({ a: 12 }).github, name: repo, id: i + 1, cursor: 'next' } };
+  });
+
+test('a mixed GitHub quota failure stops release pagination before any split or retry', async () => {
+  const quota = { message: 'API rate limit exceeded' };
+  for (const type of ['FORBIDDEN', 'MAX_NODE_LIMIT_EXCEEDED']) {
+    const typed = { type, message: 'failed' };
+    for (const errors of [
+      [typed, quota],
+      [quota, typed],
+    ]) {
+      const rows = pendingReleases(9); // The ninth repository would start a second batch.
+      let requests = 0;
+      await collectReleases(
+        rows,
+        async () => {
+          requests++;
+          decodeGraph(JSON.stringify({ data: { p0: null }, errors }));
+          return {};
+        },
+        () => '',
+      );
+      assert.equal(requests, 1, JSON.stringify(errors));
+      assert.deepEqual(rows, pendingReleases(9));
+    }
+  }
+});
+
+test('after a split, only a repository with an advancing release cursor is queried again', async () => {
+  const rows = pendingReleases(2);
+  const calls: string[][] = [];
+  await collectReleases(
+    rows,
+    async (fields) => {
+      calls.push(fields);
+      if (fields.length > 1) throw Error('query timed out');
+      if (fields[0] === 'team/project1') throw Error('Access denied');
+      return {
+        p0: {
+          databaseId: 2,
+          visibility: 'PUBLIC',
+          releases: { totalCount: 1, nodes: [], pageInfo: { hasNextPage: true, endCursor: 'last' } },
+        },
+      };
+    },
+    (p) => p.source?.repo ?? '',
+  );
+  assert.deepEqual(calls, [
+    ['team/project1', 'team/project2'],
+    ['team/project1'],
+    ['team/project2'],
+    ['team/project2'],
+  ]);
+  assert.equal(rows[0].github.cursor, 'next');
+  assert.equal(rows[1].github.cursor, 'last');
+});
+
+test('release pagination respects cancellation even when the request returns data', async () => {
+  const controller = new AbortController();
+  let requests = 0;
+  const run = () =>
+    collectReleases(
+      pendingReleases(2),
+      async () => {
+        requests++;
+        controller.abort();
+        return {};
+      },
+      () => '',
+      controller.signal,
+    );
+  await assert.rejects(run, { name: 'AbortError' });
+  await assert.rejects(run, { name: 'AbortError' });
+  assert.equal(requests, 1);
 });
 
 test('reuse annual archive by repository ID, excluding years before repository creation', async (t) => {
