@@ -105,6 +105,7 @@ export interface Package {
 export type PackageRecord = Partial<Omit<Package, 'activity'>> & {
   name: string;
   alias?: string;
+  cachedCompiler?: boolean;
   activity?: Partial<Activity>;
 };
 
@@ -241,18 +242,18 @@ export function directDependencies(dependencies: Dependency[]) {
   return { resolved, unresolved };
 }
 
+export function uncertainManifest(p: Package) {
+  return p.cachedManifestAt !== undefined || (!p.hasManifest && !!(p.manifestName || p.manifestLookupFailed));
+}
+
 export function parsePackages(records: PackageRecord[], unavailable: PackageRecord[] = []) {
   const packages = records.filter((row) => row.alias == null).map(normalize);
-  const failedSiblings = new Map<string, string>();
+  const cachedCompilers = new Set(records.filter((row) => row.cachedCompiler).map(packageId));
+  const candidates = unavailable.map(normalize);
   const failedUrls = new Map<string, string | null>();
-  for (const p of unavailable) {
-    const id = packageId(p);
-    failedSiblings.set(sibling(p.owner ?? '', p.name), id);
-    indexUrls(failedUrls, p, id);
-  }
+  for (const p of candidates) indexUrls(failedUrls, p, p.id);
   const byName = new Map<string, Package>(),
-    byUrl = new Map<string, Package | null>(),
-    byOwner = new Map<string, Package | null>();
+    byUrl = new Map<string, Package | null>();
   const spellings = new Map<string, string | null>();
   const byId = new Map<string, Package>();
   for (const p of packages) {
@@ -262,12 +263,26 @@ export function parsePackages(records: PackageRecord[], unavailable: PackageReco
       byName.set(p.name, p);
       indexUnique(spellings, key(p.name), p.name);
     }
-    if (p.nimony) {
-      const localKey = sibling(p.owner, p.name);
-      if (p.pnakUrl) indexUnique(byOwner, localKey, p);
-      if (p.manifestLookupFailed || p.cachedManifestAt !== undefined) failedSiblings.set(localKey, p.id);
-    }
+    // Both the compiler field and the file extension can disappear during a failed lookup.
+    const unknownFile = !p.manifestName || p.cachedManifestAt !== undefined;
+    if (p.pnakUrl && (p.nimony || uncertainManifest(p))) candidates.push(p);
+    else if (unknownFile && uncertainManifest(p) && !p.subdir && p.url.startsWith('https://github.com/'))
+      candidates.push(p);
     indexUrls(byUrl, p, p);
+  }
+
+  const byOwner = new Map<string, Package>();
+  const failedSiblings = new Map<string, string[]>();
+  for (const [key, group] of Map.groupBy(candidates, (p) => sibling(p.owner, p.name))) {
+    const local = group.filter((p) => p.nimony && p.pnakUrl);
+    if (local.length === 1) byOwner.set(key, local[0]);
+    const known = local.filter((p) => p.cachedManifestAt === undefined);
+    // A confirmed sibling can lose its unique match, but no other sibling can become unique.
+    if (known.length < group.length && known.length <= 1)
+      failedSiblings.set(
+        key,
+        (known.length ? known : group).map((p) => p.id),
+      );
   }
 
   const aliases = new Map<string, string | null>();
@@ -306,24 +321,27 @@ export function parsePackages(records: PackageRecord[], unavailable: PackageReco
       }
     }
 
+    const cached = cachedCompilers.has(p.id);
     for (const dep of p.dependencies) {
       const url = dependencyUrl(dep);
       const address = url && repositoryKey(url);
-      const localKey = !address && p.nimony && sibling(p.owner, dep.name);
+      const localKey = !address && (p.nimony || cached) && sibling(p.owner, dep.name);
       const local = localKey && byOwner.get(localKey);
-      const target = address ? byUrl.get(address) : local || lookup(dep.name);
+      const selected = p.nimony && local;
+      const target = address ? byUrl.get(address) : selected || lookup(dep.name);
       // Check the declared name before a registry alias can reclassify it as the compiler.
-      const failed = address
-        ? !target && failedUrls.get(address)
-        : localKey && dep.kind === 'package' && failedSiblings.get(localKey);
+      const failed = address && !target && failedUrls.get(address);
+      const possible =
+        localKey && dep.kind === 'package' && (failedSiblings.get(localKey) ?? (cached && local && [local.id]));
+      if (failed) (p.uncertainDependencies ??= []).push(failed);
       if (target && target !== p) {
         dep.id = dep.resolvedId = target.id;
         if (target.id.toLowerCase() === 'nim') dep.kind = 'compiler';
       }
-      if (failed) {
-        const registered = (local ? lookup(dep.name) : target)?.id;
-        if (failed === registered) continue;
-        for (const id of [failed, registered]) {
+      if (possible) {
+        const registered = (selected ? lookup(dep.name) : target)?.id;
+        if (possible.every((id) => id === registered)) continue;
+        for (const id of [...possible, registered]) {
           if (id && id !== p.id && id.toLowerCase() !== 'nim') (p.uncertainDependencies ??= []).push(id);
         }
       }
