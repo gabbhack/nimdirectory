@@ -1,4 +1,4 @@
-import { identifier } from './discover-search.ts';
+import { identifier } from './package-id.ts';
 
 // Public modules shipped with the catalogue's Nim 2.4 toolchain. A bare name
 // can also belong to a package, while an explicit std/ path is unambiguous.
