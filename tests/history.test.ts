@@ -198,6 +198,42 @@ test('a failed raw lookup across Monday leaves adoption open for the first succe
   assert.deepEqual(absent.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
 });
 
+test('a missing Nimony sibling cannot give its registered namesake a weekly gain during an outage', async (t) => {
+  const topic = (name: string) => ({
+    name,
+    method: 'git',
+    url: 'https://github.com/team/' + name,
+    nimony: true,
+    unlisted: true,
+  });
+  let status: number;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) => {
+    if (url.endsWith('app.nimble')) return new Response('requires "lib", "other"');
+    if (url.endsWith('lib.nimble')) return new Response('version = "1"', { status });
+    return new Response(null, { status: 404 });
+  });
+  const observe = async (day: string, code: number, previous?: Stats) => {
+    status = code;
+    const rows = decodeSources([{ name: 'lib' }, { name: 'other' }, topic('lib'), topic('app')]);
+    await Effect.runPromise(Effect.provide(enrichRaw(rows, new Map()), httpLive));
+    return Effect.runPromise(prepareCatalog(rows, day + 'T00:00:00Z', previous, false));
+  };
+  const sunday = await observe('2026-12-27', 200);
+  const monday = await observe('2026-12-28', 503, sunday.stats);
+  const app = 'nimony~team~app';
+  assert.deepEqual(sunday.stats.packages?.[app].graph?.at(-1)?.[1], ['nimony~team~lib', 'other']);
+  assert.deepEqual(monday.stats.packages?.[app].graph?.at(-1)?.[1], ['lib', 'other']);
+  assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+  assert.deepEqual(monday.stats.packages?.other.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 1]);
+  const repeated = await observe('2026-12-29', 503, monday.stats);
+  assert.deepEqual(repeated.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+  const recovered = await observe('2026-12-29', 200, monday.stats);
+  assert.deepEqual(recovered.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 0]);
+  const absent = await observe('2026-12-28', 404, sunday.stats);
+  assert.deepEqual(absent.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 1]);
+});
+
 const connection = <T = never>(
   ...nodes: T[]
 ): { nodes: T[]; pageInfo: { hasNextPage: boolean; endCursor?: string } } => ({

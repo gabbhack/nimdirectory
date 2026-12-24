@@ -236,13 +236,14 @@ export const prepareCatalog = Effect.fnUntraced(function* (
 ) {
   const day = asOfUtc.slice(0, 10);
   const rows = sources.filter(includeSource);
-  const unlistedFailures = sources
+  const unavailable = sources
     .filter((p) => p.manifestLookupFailed && !includeSource(p))
-    .map((p) => packageId(prepare(p)));
+    .map((p) => prepare(p, asOfUtc));
   const { activities, stats } = yield* Effect.tryPromise((signal) => statistics(rows, day, previous, online, signal));
   console.log(`Preparing ${rows.length} records…`);
   let packages = parsePackages(
     rows.map((pkg) => prepare({ ...pkg, activity: pkg.github && activities.get(pkg.github.id) }, asOfUtc)),
+    unavailable,
   );
   if (!packages.length) throw Error('No packages to publish');
   if (online) {
@@ -255,7 +256,7 @@ export const prepareCatalog = Effect.fnUntraced(function* (
   // Pagefind uses canonical ASCII ID positions, independently of registry order.
   packages.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   const byId = new Map(packages.map((p) => [p.id, p]));
-  const result = updatePackageHistory({ packages, byId, stats, day, unlistedFailures });
+  const result = updatePackageHistory({ packages, byId, stats, day, unlistedFailures: unavailable.map(packageId) });
   validateHistory(previous, result.stats, day);
   return { packages: result.packages, stats: result.stats };
 });
