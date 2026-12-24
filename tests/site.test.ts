@@ -1,9 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { beginPages, origin, page, write } from '../scripts/site.ts';
+import { renderPreviews } from '../scripts/previews.ts';
 import { readPage } from '../src/templates/page.ts';
 
 test('page inputs retain exact URLs and cannot replace static files or exports', t => {
@@ -31,4 +32,16 @@ test('page inputs retain exact URLs and cannot replace static files or exports',
   beginPages('2026-12-25T00:00:00Z');
   create(path);
   assert.equal(readPage(path).buildTime, '2026-12-25 00:00 UTC');
+});
+
+test('a generated JPEG cannot replace an existing preview', async t => {
+  const cwd = process.cwd();
+  const root = mkdtempSync(join(tmpdir(), 'nim-previews-'));
+  process.chdir(root);
+  t.after(() => { process.chdir(cwd); rmSync(root, { force: true, recursive: true }); });
+  beginPages();
+  cpSync(join(cwd, 'static'), 'dist', { recursive: true });
+  mkdirSync('dist/previews', { recursive: true });
+  writeFileSync('dist/previews/directory.jpg', 'existing');
+  await assert.rejects(renderPreviews([]), /Duplicate site path/);
 });

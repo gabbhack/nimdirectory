@@ -1,15 +1,12 @@
 // A real raster image for link unfurlers. Draw only local artwork and text;
 // no remote README badges, HTML, external fonts or browser runtime required.
 import { createCanvas, GlobalFonts, loadImage } from '@napi-rs/canvas';
-import { dirname } from 'node:path';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { previews } from './site.ts';
+import { readFileSync } from 'node:fs';
+import { previews, write } from './site.ts';
 import type { Package } from './packages.ts';
 
 export async function renderPreviews(packages: Package[]) {
-  const dir = 'dist/previews';
   const domain = readFileSync('dist/CNAME', 'utf8').trim();
-  mkdirSync(`${dir}/pkg`, { recursive: true });
   const canvas = createCanvas(1200, 630);
   const ctx = canvas.getContext('2d');
   const logo = await loadImage(Buffer.from(readFileSync('dist/img/crown.svg', 'utf8')
@@ -69,14 +66,13 @@ export async function renderPreviews(packages: Package[]) {
     ctx.textAlign = 'right';
     ctx.fillText(domain, 1130, 575);
     ctx.textAlign = 'left';
-    writeFileSync(`${dir}/${file}.jpg`, canvas.toBuffer('image/jpeg', 85));
+    write(`/previews/${file}.jpg`, canvas.toBuffer('image/jpeg', 85));
   }
 
   draw({ name: 'Nim packages', description: 'Search libraries, tools and documentation for Nim and Nimony.' }, 'directory');
   for (const pkg of packages) draw(pkg, `pkg/${pkg.id}`);
   for (const [image, info] of previews) {
     if (!/^\/previews\/(?:[\w~-]+\/)*[\w~-][\w~.-]*\.jpg$/.test(image)) throw Error('Invalid preview path ' + image);
-    mkdirSync(dirname('dist' + image), { recursive: true });
     draw(info, image.slice('/previews/'.length, -4));
   }
 }

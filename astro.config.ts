@@ -4,6 +4,6 @@ export default defineConfig({
   output: 'static',
   publicDir: './static',
   outDir: './.build/html',
-  build: { format: 'file' },
+  build: { format: 'file', concurrency: 6 },
   compressHTML: false,
 });
