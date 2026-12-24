@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimarrow](https://nimble.eu.org/pkg/nimarrow.md) | Selected | — | >= 1.0.0 | Apache-2.0 | 2021-07-08 | 0
-[narrow](https://nimble.eu.org/pkg/narrow.md) | #data | — | >= 2.2.6 | MIT | 2026-12-23 | 0
+[narrow](https://nimble.eu.org/pkg/narrow.md) | #data | v0.1.1 | >= 2.2.6 | MIT | 2026-12-24 | 0
 [saezh](https://nimble.eu.org/pkg/saezh.md) | #data | v0.1.0 | >= 2.2.0 | Apache-2.0 | 2026-12-14 | 0
 [mq\_bridge](https://nimble.eu.org/pkg/mq_bridge.md) | #parquet | v2.2.0 | >= 2.0.0 | MIT OR Apache-2.0 | 2026-12-23 | 0
 

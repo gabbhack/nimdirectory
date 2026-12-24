@@ -19,8 +19,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [dimscord](https://nimble.eu.org/pkg/dimscord.md): A Discord Bot & REST Library. · stable v1.8.0 · Nim >= 2.0.6
 - [docopt](https://nimble.eu.org/pkg/docopt.md): Command-line args parser based on Usage message · stable v0.6.7 · Nim >= 0.20.0
 - [jnim](https://nimble.eu.org/pkg/jnim.md): Nim - Java bridge · stable v0.5.3 · Nim >= 0.19
-- [nimib](https://nimble.eu.org/pkg/nimib.md): nimib 🐳 - nim 👑 driven ⛵ publishing ✍ · stable v0.4.3 · Nim >= 1.4.0
 - [yaml](https://nimble.eu.org/pkg/yaml.md): YAML 1.2 implementation for Nim · Nim >= 2.0.0
+- [nimib](https://nimble.eu.org/pkg/nimib.md): nimib 🐳 - nim 👑 driven ⛵ publishing ✍ · stable v0.4.3 · Nim >= 1.4.0
 - [uing](https://nimble.eu.org/pkg/uing.md): Bindings for the libui-ng C library. Fork of ui. · stable 0.8.2 · Nim >= 1.2.0
 - [ggplotnim](https://nimble.eu.org/pkg/ggplotnim.md): A port of ggplot2 for Nim · Nim >= 1.0.0
 - [nimPDF](https://nimble.eu.org/pkg/nimPDF.md): library for generating PDF files
@@ -80,9 +80,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [gen](https://nimble.eu.org/pkg/gen.md): Boilerplate generator for Jester web framework · Nim >= 1.0.2
 - [jsonschema](https://nimble.eu.org/pkg/jsonschema.md): JSON schema validation and creation. · Nim >= 0.18.0
 - [toml\_serialization](https://nimble.eu.org/pkg/toml_serialization.md): Flexible TOML serialization \[not\] relying on run-time type information · stable v0.2.20 · Nim >= 2.2.14
+- [metrics](https://nimble.eu.org/pkg/metrics.md): Nim metrics client library supporting the Prometheus monitoring toolkit · stable v0.2.3 · Nim >= 2.0.6
 - [webdriver](https://nimble.eu.org/pkg/webdriver.md): Implementation of the WebDriver w3c spec. · Nim >= 0.17.2
 - [faker](https://nimble.eu.org/pkg/faker.md): faker is a Nim package that generates fake data for you. · stable v0.16.0 · Nim >= 1.0.0
-- [metrics](https://nimble.eu.org/pkg/metrics.md): Nim metrics client library supporting the Prometheus monitoring toolkit · stable v0.2.3 · Nim >= 2.0.6
 - [struct](https://nimble.eu.org/pkg/struct.md): Python-like 'struct' for Nim · stable v0.2.3
 - [anonimongo](https://nimble.eu.org/pkg/anonimongo.md): ANOther pure NIm MONGO driver. · Nim >= 1.6.12
 - [hashtree\_abi](https://nimble.eu.org/pkg/hashtree_abi.md): Low-level ABI package for hashtree, a SHA256 implementation specialized for merkle trees and 64-byte chunks · stable v0.2.6 · Nim >= 1.6.0
@@ -331,6 +331,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [libgcrypt](https://nimble.eu.org/pkg/libgcrypt.md): libgcrypt wrapper · Nim >= 0.19.6
 - [maze](https://nimble.eu.org/pkg/maze.md): A command and library to generate mazes · stable 1.0.0 · Nim >= 1.0.2
 - [nim\_midi](https://nimble.eu.org/pkg/nim_midi.md): Read and write midi files · Nim >= 1.2.0
+- [nimaki](https://nimble.eu.org/pkg/nimaki.md): Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte · stable v0.4.0 · Nim >= 2.2.4
 - [nordaudio](https://nimble.eu.org/pkg/nordaudio.md): A small wrapper around PortAudio for cross-platform audio IO. · Nim >= 1.0.0
 - [oldgtk3](https://nimble.eu.org/pkg/oldgtk3.md): Low level bindings for GTK3 related libraries · Nim >= 0.17.0
 - [package\_visible\_types](https://nimble.eu.org/pkg/package_visible_types.md): A hacky helper lib for authoring Nim packages with package-level visiblity · Nim >= 0.18.0
@@ -363,7 +364,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nap](https://nimble.eu.org/pkg/nap.md): Argument parser · stable v5.2.0 · Nim >= 2.0.0
 - [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
 - [nimagehide](https://nimble.eu.org/pkg/nimagehide.md): A library to hide data in images. Usable as library or cli tool. · Nim >= 1.0.0
-- [nimaki](https://nimble.eu.org/pkg/nimaki.md): Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte · stable v0.4.0 · Nim >= 2.2.4
 - [nimish](https://nimble.eu.org/pkg/nimish.md): C macro for Nim. · stable v0.1.0 · Nim >= 1.2.0
 - [nimnoise](https://nimble.eu.org/pkg/nimnoise.md): A port of libnoise into pure nim, heavily inspired by Libnoise.Unity, but true to the original Libnoise · Nim >= 1.0.0
 - [niqlite](https://nimble.eu.org/pkg/niqlite.md): sqlite wrapper with fts5 and cflags configuration for sqlite.c. Builds sqlite from source · Nim >= 2.0.8

@@ -1,99 +1,122 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>Compiler &amp; tooling · Nim Directory</title>
-  <meta name="description" content="Declared requirements across Nim and Nimony projects, and results from tested environments.">
-  <link rel="canonical" href="https://nimble.eu.org/compilers.html">
-  <link rel="describedby" href="/llms.txt"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/insights.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="Compiler &amp; tooling · Nim Directory">
-  <meta property="og:description" content="Declared requirements across Nim and Nimony projects, and results from tested environments.">
-  <meta property="og:url" content="https://nimble.eu.org/compilers.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/compilers.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Compiler &amp; tooling · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Compiler &amp; tooling · Nim Directory">
-  <meta name="twitter:description" content="Declared requirements across Nim and Nimony projects, and results from tested environments.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/compilers.jpg">
-  <meta name="twitter:image:alt" content="Compiler &amp; tooling · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <article class="ix">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>Compiler &amp; tooling · Nim Directory</title>
+    <meta name="description" content="Declared requirements across Nim and Nimony projects, and results from tested environments.">
+    <link rel="canonical" href="https://nimble.eu.org/compilers.html">
+    <link rel="describedby" href="/llms.txt"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/insights.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="Compiler &amp; tooling · Nim Directory">
+    <meta property="og:description" content="Declared requirements across Nim and Nimony projects, and results from tested environments.">
+    <meta property="og:url" content="https://nimble.eu.org/compilers.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/compilers.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Compiler &amp; tooling · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Compiler &amp; tooling · Nim Directory">
+    <meta name="twitter:description" content="Declared requirements across Nim and Nimony projects, and results from tested environments.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/compilers.jpg">
+    <meta name="twitter:image:alt" content="Compiler &amp; tooling · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <article class="ix">
     <a class="back" href="/analytics.html">← Ecosystem</a><h1>Compiler &amp; tooling</h1><p>Declared requirements across Nim and Nimony projects, and results from tested environments.</p>
-    <section class="ix-section"><h2>Minimum Nim version</h2><p>Simple minimum or exact constraints by package. Active cohorts exclude archived projects and use the latest GitHub commit. Installation statistics are unavailable.</p><h3>All packages · 3,058 packages · 24.9% require Nim 2.x</h3>
-      <svg class="ix-stack" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="17.62589928057554" height="8"><title>Nim 0.x · 17.6%</title></rect><rect x="17.62589928057554" width="39.143230869849575" height="8"><title>Nim 1.x · 39.1%</title></rect><rect x="56.76913015042511" width="24.85284499672989" height="8"><title>Nim 2.x · 24.9%</title></rect><rect x="81.62197514715501" width="18.378024852844995" height="8"><title>Other / unknown · 18.4%</title></rect></svg>
-      <div class="ix-legend"><span>Nim 0.x · 539</span><span>Nim 1.x · 1,197</span><span>Nim 2.x · 760</span><span>Other / unknown · 562</span></div><h3>Active in 365 days · 863 packages · 63.4% require Nim 2.x</h3>
-      <svg class="ix-stack" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="5.098493626882966" height="8"><title>Nim 0.x · 5.1%</title></rect><rect x="5.098493626882966" width="24.33371958285052" height="8"><title>Nim 1.x · 24.3%</title></rect><rect x="29.432213209733483" width="63.383545770567785" height="8"><title>Nim 2.x · 63.4%</title></rect><rect x="92.81575898030127" width="7.184241019698725" height="8"><title>Other / unknown · 7.2%</title></rect></svg>
-      <div class="ix-legend"><span>Nim 0.x · 44</span><span>Nim 1.x · 210</span><span>Nim 2.x · 547</span><span>Other / unknown · 62</span></div><h3>Active in 90 days · 468 packages · 69% require Nim 2.x</h3>
-      <svg class="ix-stack" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="5.555555555555555" height="8"><title>Nim 0.x · 5.6%</title></rect><rect x="5.555555555555554" width="19.871794871794872" height="8"><title>Nim 1.x · 19.9%</title></rect><rect x="25.42735042735042" width="69.01709401709401" height="8"><title>Nim 2.x · 69%</title></rect><rect x="94.44444444444443" width="5.555555555555555" height="8"><title>Other / unknown · 5.6%</title></rect></svg>
-      <div class="ix-legend"><span>Nim 0.x · 26</span><span>Nim 1.x · 93</span><span>Nim 2.x · 323</span><span>Other / unknown · 26</span></div></section><section class="ix-section"><h2>Requirements over time</h2><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Snapshot, Nim 0.x, Nim 1.x, Nim 2.x, Other / unknown">
+    <section class="ix-section"><h2>Minimum Nim version</h2><p>Simple minimum or exact constraints by package. Active cohorts exclude archived projects and use the latest GitHub commit. Installation statistics are unavailable.</p><h3>All packages · 3,059 packages · 24.8% require Nim 2.x</h3>
+      <svg class="ix-stack" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="17.620137299771166" height="8"><title>Nim 0.x · 17.6%</title></rect><rect x="17.620137299771166" width="39.163125204315136" height="8"><title>Nim 1.x · 39.2%</title></rect><rect x="56.78326250408631" width="24.84472049689441" height="8"><title>Nim 2.x · 24.8%</title></rect><rect x="81.62798300098072" width="18.372016999019287" height="8"><title>Other / unknown · 18.4%</title></rect></svg>
+      <div class="ix-legend"><span>Nim 0.x · 539</span><span>Nim 1.x · 1,198</span><span>Nim 2.x · 760</span><span>Other / unknown · 562</span></div><h3>Active in 365 days · 864 packages · 63.3% require Nim 2.x</h3>
+      <svg class="ix-stack" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="5.092592592592593" height="8"><title>Nim 0.x · 5.1%</title></rect><rect x="5.092592592592592" width="24.421296296296298" height="8"><title>Nim 1.x · 24.4%</title></rect><rect x="29.513888888888893" width="63.31018518518518" height="8"><title>Nim 2.x · 63.3%</title></rect><rect x="92.82407407407408" width="7.175925925925926" height="8"><title>Other / unknown · 7.2%</title></rect></svg>
+      <div class="ix-legend"><span>Nim 0.x · 44</span><span>Nim 1.x · 211</span><span>Nim 2.x · 547</span><span>Other / unknown · 62</span></div><h3>Active in 90 days · 469 packages · 68.9% require Nim 2.x</h3>
+      <svg class="ix-stack" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="5.543710021321962" height="8"><title>Nim 0.x · 5.5%</title></rect><rect x="5.543710021321964" width="20.042643923240938" height="8"><title>Nim 1.x · 20%</title></rect><rect x="25.5863539445629" width="68.86993603411514" height="8"><title>Nim 2.x · 68.9%</title></rect><rect x="94.45628997867804" width="5.543710021321962" height="8"><title>Other / unknown · 5.5%</title></rect></svg>
+      <div class="ix-legend"><span>Nim 0.x · 26</span><span>Nim 1.x · 94</span><span>Nim 2.x · 323</span><span>Other / unknown · 26</span></div></section><section class="ix-section"><h2>Requirements over time</h2><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Snapshot, Nim 0.x, Nim 1.x, Nim 2.x, Other / unknown">
     <table><thead><tr><th scope="col">Snapshot</th><th scope="col">Nim 0.x</th><th scope="col">Nim 1.x</th><th scope="col">Nim 2.x</th><th scope="col">Other / unknown</th></tr></thead>
     <tbody><tr><td>2026-12-23</td><td>539</td><td>1,198</td><td>758</td><td>559</td></tr></tbody></table>
-  </div></div></section><section class="ix-section"><h2>Tooling detected in project files</h2><dl class="ix-metrics"><div><dt>Nimble</dt><dd>31</dd></div><div><dt>Atlas</dt><dd>0</dd></div><div><dt>pnak</dt><dd>0</dd></div><div><dt>.nimble</dt><dd>2,852</dd></div><div><dt>.nimk</dt><dd>18</dd></div><div><dt>Nimony</dt><dd>37</dd></div></dl><p>Markers include nimble.lock, atlas.config and pnak.nif. Projects can use more than one tool. Missing files leave tool support unknown.</p></section><section class="ix-section"><h2>Verified environments</h2><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Compiler, Jobs, Full docs, Compiled, Tests passed">
+  </div></div></section><section class="ix-section"><h2>Tooling detected in project files</h2><dl class="ix-metrics"><div><dt>Nimble</dt><dd>31</dd></div><div><dt>Atlas</dt><dd>0</dd></div><div><dt>pnak</dt><dd>0</dd></div><div><dt>.nimble</dt><dd>2,853</dd></div><div><dt>.nimk</dt><dd>18</dd></div><div><dt>Nimony</dt><dd>37</dd></div></dl><p>Markers include nimble.lock, atlas.config and pnak.nif. Projects can use more than one tool. Missing files leave tool support unknown.</p></section><section class="ix-section"><h2>Verified environments</h2><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Compiler, Jobs, Full docs, Compiled, Tests passed">
     <table><thead><tr><th scope="col">Compiler</th><th scope="col">Jobs</th><th scope="col">Full docs</th><th scope="col">Compiled</th><th scope="col">Tests passed</th></tr></thead>
-    <tbody><tr><td>2.4.4</td><td>124</td><td>47</td><td>46%</td><td>35.7%</td></tr><tr><td>2.2.4</td><td>124</td><td>47</td><td>46%</td><td>35.7%</td></tr></tbody></table>
-  </div></div><p>Percentages use only attempts with an explicit result. Documentation, compilation and test outcomes are independent.</p></section></article>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    <tbody><tr><td>2.4.4</td><td>111</td><td>39</td><td>44.1%</td><td>30.8%</td></tr><tr><td>2.2.4</td><td>111</td><td>39</td><td>44.1%</td><td>30.8%</td></tr></tbody></table>
+  </div></div><p>Each job counts once per package, commit, compiler and platform. Percentages include only explicit results for the operation.</p></section></article>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

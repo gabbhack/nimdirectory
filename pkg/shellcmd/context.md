@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [shellcmd](https://nimble.eu.org/pkg/shellcmd.md) | Selected | v0.2.1 | >= 2.0.2 | MIT | 2024-05-24 | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #terminal | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #terminal | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [terminal\_style](https://nimble.eu.org/pkg/terminal_style.md) | #terminal | v0.1.2 | >= 2.0.0 | MIT | 2026-10-26 | 7
 [terminal\_graph](https://nimble.eu.org/pkg/terminal_graph.md) | #terminal | v0.1.2 | >= 2.0.0 | MIT | 2026-10-22 | 1
 

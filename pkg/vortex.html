@@ -1,74 +1,93 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>vortex · Nim Package Directory</title>
-  <meta name="description" content="A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets">
-  <link rel="canonical" href="https://nimble.eu.org/pkg/vortex.html">
-  <link rel="describedby" href="/llms.txt">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="vortex · Nim Package Directory">
-  <meta property="og:description" content="A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets">
-  <meta property="og:url" content="https://nimble.eu.org/pkg/vortex.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/vortex.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="vortex · Nim Package Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="vortex · Nim Package Directory">
-  <meta name="twitter:description" content="A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/vortex.jpg">
-  <meta name="twitter:image:alt" content="vortex · Nim Package Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <link rel="stylesheet" href="/css/insights.css">
-  <link rel="alternate" type="text/markdown" href="/pkg/vortex.md">
-  <script type="module" src="/js/context.js"></script>
-
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>vortex · Nim Package Directory</title>
+    <meta name="description" content="A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets">
+    <link rel="canonical" href="https://nimble.eu.org/pkg/vortex.html">
+    <link rel="describedby" href="/llms.txt"><link rel="alternate" type="text/markdown" href="/pkg/vortex.md"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/context.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="vortex · Nim Package Directory">
+    <meta property="og:description" content="A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets">
+    <meta property="og:url" content="https://nimble.eu.org/pkg/vortex.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/pkg/vortex.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="vortex · Nim Package Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="vortex · Nim Package Directory">
+    <meta name="twitter:description" content="A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/vortex.jpg">
+    <meta name="twitter:image:alt" content="vortex · Nim Package Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:vortex"
-           data-pagefind-sort="catalog:2905" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
+           data-pagefind-sort="catalog:2906" data-pagefind-filter="catalogId:f87a86e16d6cbdc9717ee378883e50ece61f2edfc90cec23b2a97dd4e40bd376">
     <div class="title-line">
       <h1 itemprop="name">vortex</h1>
       <meta itemprop="programmingLanguage" content="Nim">
@@ -158,7 +177,7 @@
           <dt>Author</dt> <dd>Craig Younker</dd>
           <dt>Owner</dt> <dd><a href="/author/cryo2010.html">cryo2010</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-10-21</dd>
+          <dt>Last commit</dt> <dd>2026-12-24</dd>
           <dt>Stars</dt> <dd>2</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -169,6 +188,7 @@
           <dt>Latest Git tag</dt> <dd>v0.5.0</dd>
           
           <dt>Manifest</dt> <dd><a href="https://github.com/cryo2010/nim-vortex/blob/HEAD/vortex.nimble">vortex.nimble</a></dd>
+          
           
         </dl>
       </details>
@@ -258,7 +278,10 @@
       </details>
     </figure>
   
-  <div class="ix"><p>Registered in Nimble on 2026-08-20.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>5</dd></div><div><dt>Median days apart</dt><dd>9</dd></div><div><dt>Days since last</dt><dd>90</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>49</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  <div class="ix"><p>Registered in Nimble on 2026-08-20.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>5</dd></div><div><dt>Median days apart</dt><dd>9</dd></div><div><dt>Days since last</dt><dd>90</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl><details><summary>Adoption history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Direct, Active, Owners, Method">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Direct</th><th scope="col">Active</th><th scope="col">Owners</th><th scope="col">Method</th></tr></thead>
+    <tbody><tr><td>2026-12-23</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>2026-12-24</td><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>49</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -310,7 +333,6 @@
     <p>— No asset count available. <a href="https://github.com/cryo2010/nim-vortex/releases">All releases on GitHub ↗</a></p>
   </section>
 
-
       <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
     <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
     
@@ -337,7 +359,10 @@ app.serve(<span class="hljs-number">8080</span>)</code></pre>
 <ul>
 <li><a href="#readme-features">Features</a></li>
 <li><a href="#readme-requirements">Requirements</a></li>
-<li><a href="#readme-install">Install</a></li>
+<li><a href="#readme-install">Install</a><ul>
+<li><a href="#readme-installing-the-tls-stack">Installing the TLS stack</a></li>
+</ul>
+</li>
 <li><a href="#readme-build-flags">Build flags</a></li>
 <li><a href="#readme-choose-an-implementation">Choose an implementation</a></li>
 <li><a href="#readme-quick-start">Quick start</a></li>
@@ -402,13 +427,13 @@ hardened <code>setCookie</code> helpers (see <a href="#readme-security">Security
 <ul>
 <li><strong>Linux or macOS</strong> host environment. Windows requires running via Docker.</li>
 <li><strong>Nim &gt;= 2.2.10</strong>.</li>
-<li><strong>OpenSSL &gt;= 3.5</strong> at runtime, for TLS and HTTP/2-over-TLS (and as ngtcp2's
-crypto backend for HTTP/3). A <code>-d:plainHttp</code> build needs no OpenSSL at all (see
-<a href="#readme-build-flags">Build flags</a>).</li>
-<li><strong>ngtcp2 + nghttp3</strong> (with the ngtcp2 <code>ossl</code> crypto backend) to build HTTP/3.
-Only needed for a TLS build; a <code>-d:plainHttp</code> build needs neither. On Arch
-<code>pacman -S libngtcp2 libnghttp3</code>; elsewhere build from source with
-<code>--with-openssl</code> (see <code>conformance/h3load/deps.Dockerfile</code>).</li>
+<li><strong>OpenSSL &gt;= 3.5</strong>, <strong>ngtcp2</strong> (with its OpenSSL crypto library,
+<code>libngtcp2_crypto_ossl</code>) and <strong>nghttp3</strong> for a TLS build: TLS, HTTP/2 over
+TLS and HTTP/3. A <code>-d:plainHttp</code> build needs none of them (see
+<a href="#readme-build-flags">Build flags</a>). vortex finds them through pkg-config, so
+nothing goes in your own config or environment, and the program runs without
+<code>LD_LIBRARY_PATH</code> / <code>DYLD_LIBRARY_PATH</code> (see <a href="#readme-installing-the-tls-stack">Installing the TLS
+stack</a>).</li>
 <li>The chronos adapter additionally needs <code>chronos &gt;= 4.0.0</code> in your own project
 (it is never a dependency of a bare <code>import vortex</code>).</li>
 </ul>
@@ -418,6 +443,78 @@ You can run a <code>vortex</code> server on Windows via <a href="https://www.doc
 </blockquote>
 <h2 id="readme-install">Install</h2>
 <pre><code>nimble add https://github.com/cryo2010/nim-vortex</code></pre>
+<h3 id="readme-installing-the-tls-stack">Installing the TLS stack</h3>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>macOS (Homebrew)</td>
+<td><code>brew install libngtcp2 libnghttp3</code> (pulls in the OpenSSL ngtcp2 is built with)</td>
+</tr>
+<tr>
+<td>Arch</td>
+<td><code>pacman -S openssl libngtcp2 libnghttp3 pkgconf</code></td>
+</tr>
+<tr>
+<td>Fedora 43 and later</td>
+<td><code>dnf install gcc-c++ pkgconf-pkg-config openssl-devel ngtcp2-crypto-ossl-devel libnghttp3-devel</code></td>
+</tr>
+<tr>
+<td>Ubuntu 26.04</td>
+<td><code>apt install g++ pkg-config libssl-dev libngtcp2-dev libngtcp2-crypto-ossl-dev libnghttp3-dev</code></td>
+</tr>
+<tr>
+<td>Debian 13, Ubuntu 25.10, Alpine 3.22+</td>
+<td>OpenSSL 3.5 from the distro (<code>libssl-dev</code> / <code>openssl-dev</code>), then nghttp3 and ngtcp2 from source (below): their ngtcp2 packages ship only the GnuTLS crypto library</td>
+</tr>
+<tr>
+<td>Older releases (Debian 12, Ubuntu 24.04 and earlier)</td>
+<td>OpenSSL 3.5, nghttp3 and ngtcp2 from source (below), or a <code>-d:plainHttp</code> build</td>
+</tr>
+</tbody></table>
+<p>vortex compiles and links against the OpenSSL that ngtcp2's crypto library was
+built with, so the two always share one libssl. That is OpenSSL 4 on Fedora 45
+and on current Homebrew (<code>libngtcp2</code> depends on <code>openssl@4</code>), and OpenSSL 3.5 or
+3.6 elsewhere; the packaging checks in CI serve HTTPS on both, while the full
+test suite runs on OpenSSL 3. On macOS vortex reads which OpenSSL that is from
+the ngtcp2 library itself, so a Mac with several (a keg-only <code>openssl@3</code>
+alongside Homebrew's <code>openssl@4</code>, or MacPorts) still gets one. No <code>brew link</code>
+and no pkg-config are required: without pkg-config vortex uses the Homebrew or
+MacPorts directories directly.</p>
+<p>On Apple Silicon Homebrew installs prebuilt packages; on an Intel Mac it
+compiles these formulae, OpenSSL included, which takes several minutes.</p>
+<p>Nim's own std/openssl (std/net TLS in a <code>-d:ssl</code> program) looks for OpenSSL 3,
+1.1 or LibreSSL by versioned name, so it finds OpenSSL 4 only through an
+unversioned development symlink (<code>libssl.so</code> from a <code>-devel</code> package on Linux). vortex records the OpenSSL 3 kegs
+as rpaths on macOS so that std/openssl prefers Homebrew's <code>openssl@3</code> over
+Apple's LibreSSL when it is installed. When vortex is on OpenSSL 4 the two are
+separate libraries in one process, which is safe: they never share objects.</p>
+<p><strong>From source</strong>, into any prefix, with OpenSSL &gt;= 3.5 visible to pkg-config
+(the versions <code>conformance/h3load/deps.Dockerfile</code> pins):</p>
+<pre><code>git <span class="hljs-built_in">clone</span> <span class="hljs-attr">--depth</span> 1 <span class="hljs-attr">-b</span> v1.20.0 https://github.com/ngtcp2/nghttp3
+git <span class="hljs-built_in">clone</span> <span class="hljs-attr">--depth</span> 1 <span class="hljs-attr">-b</span> v1.27.0 https://github.com/ngtcp2/ngtcp2
+<span class="hljs-built_in">export</span> PKG_CONFIG_PATH=/opt/h3/lib/pkgconfig
+(<span class="hljs-built_in">cd</span> nghttp3 &amp;&amp; git submodule update <span class="hljs-attr">--init</span> <span class="hljs-attr">--depth</span> 1 &amp;&amp; autoreconf <span class="hljs-attr">-i</span> &amp;&amp;
+ ./configure <span class="hljs-attr">--prefix</span>=/opt/h3 <span class="hljs-attr">--enable-lib-only</span> &amp;&amp; make <span class="hljs-attr">-j</span> &amp;&amp; make install)
+(<span class="hljs-built_in">cd</span> ngtcp2 &amp;&amp; git submodule update <span class="hljs-attr">--init</span> <span class="hljs-attr">--depth</span> 1 &amp;&amp; autoreconf <span class="hljs-attr">-i</span> &amp;&amp;
+ ./configure <span class="hljs-attr">--prefix</span>=/opt/h3 <span class="hljs-attr">--enable-lib-only</span> <span class="hljs-attr">--with-openssl</span> &amp;&amp; make <span class="hljs-attr">-j</span> &amp;&amp; make install)</code></pre>
+<p>Keep <code>PKG_CONFIG_PATH</code> set when you build your program (add OpenSSL's
+<code>lib/pkgconfig</code> too if it is in its own prefix). A library directory outside the
+system's own is recorded in the binary as an rpath, so the program finds
+<code>/opt/h3</code> at run time with no <code>LD_LIBRARY_PATH</code> and no <code>ldconfig</code> entry. Build
+with <code>-d:vortexNoOpenSSLRpath</code> to leave the rpaths out, for instance when you
+bundle the libraries yourself.</p>
+<blockquote>
+<p>[!NOTE]
+A notarized macOS app runs with the hardened runtime, whose library
+validation refuses a Homebrew dylib, so the app would not start. Bundle and
+sign OpenSSL, ngtcp2 and nghttp3 with the app, or add the
+<code>com.apple.security.cs.disable-library-validation</code> entitlement.</p>
+</blockquote>
 <blockquote>
 <p>[!IMPORTANT]
 You must add <code>chronos</code> to your project in order to use the <code>vortex/chronos</code> server.</p>
@@ -1687,25 +1784,24 @@ its worker-pool design directly shaped <code>blocking:</code>.</li>
       </article>
     </section>
   </div>
-
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

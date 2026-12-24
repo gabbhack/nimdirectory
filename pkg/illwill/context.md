@@ -19,7 +19,7 @@ Nimble: `nimble install illwill` · Atlas: `atlas use illwill`
 - Development manifest: 0.4.1
 - Requires Nim: >= 1.6.10
 - Last commit date: 2026-05-15
-- Stars: 475
+- Stars: 476
 - Documentation: full
 
 Tags: [terminal](https://nimble.eu.org/categories/terminal.md), [console](https://nimble.eu.org/categories/console.md), [curses](https://nimble.eu.org/categories/curses.md), [ui](https://nimble.eu.org/categories/ui.md)

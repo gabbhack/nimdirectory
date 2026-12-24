@@ -18,7 +18,7 @@ Nimble: `nimble install vancode` · Atlas: `atlas use vancode`
 - Latest tag: 0.4.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 7
 - Documentation: unavailable
 
@@ -47,8 +47,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[vancode](https://nimble.eu.org/pkg/vancode.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-23 | 3
-[arturo](https://nimble.eu.org/pkg/arturo.md) | #vm | v0.11.1 | — | MIT | 2026-12-23 | 0
+[vancode](https://nimble.eu.org/pkg/vancode.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-24 | 3
+[arturo](https://nimble.eu.org/pkg/arturo.md) | #vm | v0.11.1 | — | MIT | 2026-12-24 | 0
 [NPython](https://nimble.eu.org/pkg/NPython.md) | #vm | v0.2.2 | > 2.0.8 | MIT | 2026-09-20 | 0
 [bassy](https://nimble.eu.org/pkg/bassy.md) | #vm | v0.1.0 | >= 2.2.10 | MIT | 2026-12-10 | 0
 
@@ -153,11 +153,11 @@ module.initSystemTypes()
 # Adding FFI procs for `echo`, overloaded for int and float: the same
 # name registered twice, dispatched by the runtime argument kind.
 script.addProc(module, "echo", @[paramDef("x", ttyInt)], ttyVoid,
-  proc (args: StackView, argc: int): Value =
+  proc (rt: Runtime, args: StackView, argc: int): Value =
     echo args[0].intVal)
 
 script.addProc(module, "echo", @[paramDef("x", ttyFloat)], ttyVoid,
-  proc (args: StackView, argc: int): Value =
+  proc (rt: Runtime, args: StackView, argc: int): Value =
     echo args[0].floatVal)
 
 # 4. Generate bytecode from AST
@@ -332,13 +332,13 @@ import vancode/ffi/client   # stringVal accessors
 proc initStrings(script: Script, module: Module) =
   script.addProc(module, "contains",
     @[p("s", ttyString), p("sub", ttyString)], ttyBool,
-    proc (args: StackView, argc: int): Value =
+    proc (rt: Runtime, args: StackView, argc: int): Value =
       initValue(args[0].stringVal.contains(args[1].stringVal)))
 
   script.addProc(module, "find",
     @[p("s", ttyString), p("sub", ttyString),
       p("start", ttyInt)], ttyInt,
-    proc (args: StackView, argc: int): Value =
+    proc (rt: Runtime, args: StackView, argc: int): Value =
       initValue(int64(args[0].stringVal.find(
         args[1].stringVal, args[2].intVal.int))))
 
@@ -397,6 +397,8 @@ Execution tiers and JIT
 -  Bounds- and check-elimination and induction strength reduction in loops
 
 -  Broader inlining: multi-block callees, callees with loops, and nesting depth above 1
+
+-  Optimizing-tier call coverage: unlearned call sites resolve dynamically and learn their monomorphic IC at runtime (instead of declining the whole function), receiver-this calls compile in the optimizing tier, and host-function cells invoke directly from the dynamic helper
 
 -  Polymorphic inline-cache stubs for multi-target call sites
 
@@ -486,9 +488,7 @@ Here you can find some cool little projects and DSLs engines.
 
 - carne - A JavaScript runtime in Nim, built on VanCode's frontend, JIT tiers and session loader
 
-Notes:
-
-- https://github.com/liquidev/hayago - VanCode contains work from hayago, a very interesting project that is no longer maintained but provides a good reference for Nim-based bytecode VMs. Cheers to the author! 😻
+VanCode contains work adapted from hayago, a Nim bytecode VM that is no longer maintained. Thanks to its author for the solid reference implementation. VanCode has since been heavily modified and extended far beyond that foundation.
 
 ❤ Contributions & Support
 

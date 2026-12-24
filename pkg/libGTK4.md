@@ -19,7 +19,7 @@ Nimble: `nimble install libGTK4` · Atlas: `atlas use libGTK4`
 - Latest tag: v1.4
 - Development manifest: 1.4
 - Requires Nim: >= 2.2.6
-- Last commit date: 2026-12-13
+- Last commit date: 2026-12-24
 - Stars: 9
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[libGTK4](https://nimble.eu.org/pkg/libGTK4.md) | Selected | v1.4 | >= 2.2.6 | MIT | 2026-12-13 | 0
+[libGTK4](https://nimble.eu.org/pkg/libGTK4.md) | Selected | v1.4 | >= 2.2.6 | MIT | 2026-12-24 | 0
 [gintro](https://nimble.eu.org/pkg/gintro.md) | #gtk | — | >= 2.0.0 | MIT | 2026-04-07 | 1
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #ffi | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
 [merenda](https://nimble.eu.org/pkg/merenda.md) | #gui | v0.40.0 | >= 2.4.4 | BSD-3-Clause | 2026-12-24 | 0

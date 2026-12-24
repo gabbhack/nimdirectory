@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimcx](https://nimble.eu.org/pkg/nimcx.md) | Selected | — | — | MIT | — | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [ktls](https://nimble.eu.org/pkg/ktls.md) | #linux | — | >= 2.2.10 | MIT | 2026-09-29 | 0
 [xdo](https://nimble.eu.org/pkg/xdo.md) | #linux | — | >= 1.6.0 | MIT | 2022-01-26 | 0
 

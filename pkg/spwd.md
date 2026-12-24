@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [spwd](https://nimble.eu.org/pkg/spwd.md) | Selected | — | — | MIT | — | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #unix | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #unix | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #password | — | >= 2.2.10 | MIT | 2026-12-08 | 15
 [pwd](https://nimble.eu.org/pkg/pwd.md) | #unix | — | — | MIT | — | 0
 

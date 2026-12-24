@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [facedetect](https://nimble.eu.org/pkg/facedetect.md) | Selected | — | >= 1.6.12 | MIT | 2023-05-28 | 0
-[ndup](https://nimble.eu.org/pkg/ndup.md) | #detection | 0.3.1 | >= 1.6.0 | MIT/ISC | 2026-12-09 | 0
+[ndup](https://nimble.eu.org/pkg/ndup.md) | #detection | 0.3.2 | >= 1.6.0 | MIT/ISC | 2026-12-24 | 0
 [terminal\_screen](https://nimble.eu.org/pkg/terminal_screen.md) | #detection | v0.1.2 | >= 2.0.0 | MIT | 2026-10-22 | 4
 [chardet](https://nimble.eu.org/pkg/chardet.md) | #detection | — | >= 2.0.0 | 0BSD | 2026-10-17 | 0
 

@@ -1,71 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>stew/sorted_set · stew devel · Nim Directory</title>
-  <meta name="description" content="stew/sorted_set in stew devel. 33 API symbols, signatures and source links.">
-  <link rel="canonical" href="https://nimble.eu.org/docs/stew/devel/m-2bdee0e27ff6.html">
-  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/stew/devel/m-2bdee0e27ff6.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="stew/sorted_set · stew devel · Nim Directory">
-  <meta property="og:description" content="stew/sorted_set in stew devel. 33 API symbols, signatures and source links.">
-  <meta property="og:url" content="https://nimble.eu.org/docs/stew/devel/m-2bdee0e27ff6.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="stew/sorted_set · stew devel · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="stew/sorted_set · stew devel · Nim Directory">
-  <meta name="twitter:description" content="stew/sorted_set in stew devel. 33 API symbols, signatures and source links.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="stew/sorted_set · stew devel · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <div class="docs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>stew/sorted_set · stew devel · Nim Directory</title>
+    <meta name="description" content="stew/sorted_set in stew devel. 33 API symbols, signatures and source links.">
+    <link rel="canonical" href="https://nimble.eu.org/docs/stew/devel/m-2bdee0e27ff6.html">
+    <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/stew/devel/m-2bdee0e27ff6.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="stew/sorted_set · stew devel · Nim Directory">
+    <meta property="og:description" content="stew/sorted_set in stew devel. 33 API symbols, signatures and source links.">
+    <meta property="og:url" content="https://nimble.eu.org/docs/stew/devel/m-2bdee0e27ff6.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="stew/sorted_set · stew devel · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="stew/sorted_set · stew devel · Nim Directory">
+    <meta name="twitter:description" content="stew/sorted_set in stew devel. 33 API symbols, signatures and source links.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="stew/sorted_set · stew devel · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/stew/devel/">stew devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
     <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/stew/0.7.0/m-2bdee0e27ff6.html">0.7.0</a><a href="/docs/stew/0.6.5/m-2bdee0e27ff6.html">0.6.5</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>5</small></li><li><a href="#kind-func">Functions</a><small>27</small></li><li><a href="#kind-proc">Procedures</a><small>1</small></li></ul></nav>
-      <details><summary>All modules · 51</summary><ul class="docs-list"><li><a href="/docs/stew/devel/m-57119bbfa229.html">stew/arraybuf</a></li><li><a href="/docs/stew/devel/m-91e03ca2b5a1.html">stew/arrayops</a></li><li><a href="/docs/stew/devel/m-63fc14e839d1.html">stew/assign2</a></li><li><a href="/docs/stew/devel/m-13e73e808f38.html">stew/base10</a></li><li><a href="/docs/stew/devel/m-9e984ff0451c.html">stew/base32</a></li><li><a href="/docs/stew/devel/m-4d9b3475d92a.html">stew/base36</a></li><li><a href="/docs/stew/devel/m-5bfcbb45048c.html">stew/base58</a></li><li><a href="/docs/stew/devel/m-94b59a7d9fc7.html">stew/base64</a></li><li><a href="/docs/stew/devel/m-a4c45d70cf13.html">stew/bitops2</a></li><li><a href="/docs/stew/devel/m-96ad8f884fb7.html">stew/bitseqs</a></li><li><a href="/docs/stew/devel/m-019fac5c4268.html">stew/byteutils</a></li><li><a href="/docs/stew/devel/m-014d89fa82ff.html">stew/closures</a></li><li><a href="/docs/stew/devel/m-aacf8af04314.html">stew/ctops</a></li><li><a href="/docs/stew/devel/m-dbf3a972ede4.html">stew/endians2</a></li><li><a href="/docs/stew/devel/m-2044bc68987b.html">stew/enums</a></li><li><a href="/docs/stew/devel/m-ab5953fb66b2.html">stew/evalonce</a></li><li><a href="/docs/stew/devel/m-651fbd4889fc.html">stew/faux_closures</a></li><li><a href="/docs/stew/devel/m-071cd78d4e8e.html">stew/importops</a></li><li><a href="/docs/stew/devel/m-76ff6d690bd1.html">stew/interval_set</a></li><li><a href="/docs/stew/devel/m-90173926c9d9.html">stew/io2</a></li><li><a href="/docs/stew/devel/m-1023a85fe212.html">stew/keyed_queue</a></li><li><a href="/docs/stew/devel/m-8750f93437b6.html">stew/keyed_queue/kq_debug</a></li><li><a href="/docs/stew/devel/m-c61d2a44a789.html">stew/leb128</a></li><li><a href="/docs/stew/devel/m-99d75aab3409.html">stew/lentutils</a></li><li><a href="/docs/stew/devel/m-91034258bb9c.html">stew/objects</a></li><li><a href="/docs/stew/devel/m-ec42e4d89a13.html">stew/ptrops</a></li><li><a href="/docs/stew/devel/m-40fc2c345520.html">stew/ranges/stackarrays</a></li><li><a href="/docs/stew/devel/m-2e498104e7b2.html">stew/sequtils2</a></li><li><a href="/docs/stew/devel/m-acac289cc56f.html">stew/shims/hashes</a></li><li><a href="/docs/stew/devel/m-c20c401af695.html">stew/shims/iterators</a></li><li><a href="/docs/stew/devel/m-80135b79d4f3.html">stew/shims/macros</a></li><li><a href="/docs/stew/devel/m-73763e01c548.html">stew/shims/sets</a></li><li><a href="/docs/stew/devel/m-790f024c606b.html">stew/shims/struninit</a></li><li><a href="/docs/stew/devel/m-af4e885b2218.html">stew/shims/tables</a></li><li><a href="/docs/stew/devel/m-9892112afff8.html">stew/shims/typetraits</a></li><li><a href="/docs/stew/devel/m-2bdee0e27ff6.html">stew/sorted_set</a></li><li><a href="/docs/stew/devel/m-2ab21b255ed1.html">stew/sorted_set/rbtree_delete</a></li><li><a href="/docs/stew/devel/m-7fa4ba9d2aa3.html">stew/sorted_set/rbtree_desc</a></li><li><a href="/docs/stew/devel/m-ddec0b41739c.html">stew/sorted_set/rbtree_find</a></li><li><a href="/docs/stew/devel/m-2dad4c32f8b2.html">stew/sorted_set/rbtree_flush</a></li><li><a href="/docs/stew/devel/m-cd3275a574d0.html">stew/sorted_set/rbtree_insert</a></li><li><a href="/docs/stew/devel/m-7cf6e4fde566.html">stew/sorted_set/rbtree_reset</a></li><li><a href="/docs/stew/devel/m-bd42f9e8a3f2.html">stew/sorted_set/rbtree_rotate</a></li><li><a href="/docs/stew/devel/m-ce4f64ca9101.html">stew/sorted_set/rbtree_verify</a></li><li><a href="/docs/stew/devel/m-bd89a4af87c0.html">stew/sorted_set/rbtree_walk</a></li><li><a href="/docs/stew/devel/m-7ef8ce5d76bd.html">stew/staticcase</a></li><li><a href="/docs/stew/devel/m-eb4d0d89650b.html">stew/staticfor</a></li><li><a href="/docs/stew/devel/m-a2e04ec11e17.html">stew/strings</a></li><li><a href="/docs/stew/devel/m-f8c997f45da7.html">stew/templateutils</a></li><li><a href="/docs/stew/devel/m-39af96daf060.html">stew/utfutils</a></li><li><a href="/docs/stew/devel/m-47df2d63ba6e.html">stew/windows/acl</a></li></ul></details>
+      <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/stew/devel/">Module index</a></details>
     </aside>
     <article><h1>stew/sorted_set</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set.nim">View source ↗</a></p>
     
@@ -262,24 +285,24 @@ causing this function to fail so that a rewind is needed.</div>
         
       </div></section>
     </article></div></div><p class="md-link"><a href="/docs/stew/devel/m-2bdee0e27ff6.md">View Markdown</a></p>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

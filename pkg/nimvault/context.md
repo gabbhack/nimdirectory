@@ -19,7 +19,7 @@ Nimble: `nimble install nimvault` · Atlas: `atlas use nimvault`
 - Latest tag: v0.5.6
 - Development manifest: 0.5.6
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-19
+- Last commit date: 2026-12-24
 - Stars: 2
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimvault](https://nimble.eu.org/pkg/nimvault.md) | Selected | v0.5.6 | >= 2.0.0 | MIT | 2026-12-19 | 0
+[nimvault](https://nimble.eu.org/pkg/nimvault.md) | Selected | v0.5.6 | >= 2.0.0 | MIT | 2026-12-24 | 0
 [vaultclient](https://nimble.eu.org/pkg/vaultclient.md) | #vault | 0.1.1 | >= 1.2.0 | MIT | 2020-11-05 | 0
 [nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-08 | 15
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #encryption | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1

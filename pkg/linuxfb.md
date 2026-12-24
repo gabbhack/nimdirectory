@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [linuxfb](https://nimble.eu.org/pkg/linuxfb.md) | Selected | — | >= 0.15.3 | MIT | 2016-12-30 | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [qwatcher](https://nimble.eu.org/pkg/qwatcher.md) | #linux | v0.7.0 | >= 2.0.0 | MIT | 2026-09-26 | 0
 [fidget2](https://nimble.eu.org/pkg/fidget2.md) | #linux | 0.1.2 | >= 2.2.4 | MIT | 2026-11-15 | 0
 

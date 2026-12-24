@@ -24,7 +24,7 @@ requires "https://github.com/gabbhack/sersir"
 - Owner: gabbhack
 - Author: gabbhack
 - Development manifest: 1.0.0-rc
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 0
 - Documentation: unavailable
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimony\~gabbhack\~sersir](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.md) | Selected | — | Nimony | MIT | 2026-12-23 | 2
+[nimony\~gabbhack\~sersir](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.md) | Selected | — | Nimony | MIT | 2026-12-24 | 2
 [nimony\~nim-nation\~lattice](https://nimble.eu.org/pkg/nimony~nim-nation~lattice.md) | format | v0.1.0 | Nimony >= 0.6.5 | MIT | 2026-12-10 | 2
 [nifkit](https://nimble.eu.org/pkg/nifkit.md) | nif | v0.5.2 | >= 2.2.0 | MIT | 2026-12-15 | 2
 [json\_serialization](https://nimble.eu.org/pkg/json_serialization.md) | serialization | v0.5.1 | >= 2.0.16 | Apache-2.0 | 2026-12-05 | 9
@@ -76,6 +76,9 @@ JSON | UTF-8 messages and blocking streams | Named
 MessagePack | Binary messages with native byte strings | Named
 
 Sersir Postcard | Compact messages between peers with the same schema | Positional
+
+Protocol 3 is a source change for adapter authors. Upgrade the core and
+adapters together; see the migration guide.
 
 Install
 

@@ -1,79 +1,98 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>narrow · Nim Package Directory</title>
-  <meta name="description" content="A Nim wrapper around the Apache Arrow C API.">
-  <link rel="canonical" href="https://nimble.eu.org/pkg/narrow.html">
-  <link rel="describedby" href="/llms.txt">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="narrow · Nim Package Directory">
-  <meta property="og:description" content="A Nim wrapper around the Apache Arrow C API.">
-  <meta property="og:url" content="https://nimble.eu.org/pkg/narrow.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/narrow.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="narrow · Nim Package Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="narrow · Nim Package Directory">
-  <meta name="twitter:description" content="A Nim wrapper around the Apache Arrow C API.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/narrow.jpg">
-  <meta name="twitter:image:alt" content="narrow · Nim Package Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <link rel="stylesheet" href="/css/insights.css">
-  <link rel="alternate" type="text/markdown" href="/pkg/narrow.md">
-  <script type="module" src="/js/context.js"></script>
-
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>narrow · Nim Package Directory</title>
+    <meta name="description" content="A Nim wrapper around the Apache Arrow C API.">
+    <link rel="canonical" href="https://nimble.eu.org/pkg/narrow.html">
+    <link rel="describedby" href="/llms.txt"><link rel="alternate" type="text/markdown" href="/pkg/narrow.md"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/context.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="narrow · Nim Package Directory">
+    <meta property="og:description" content="A Nim wrapper around the Apache Arrow C API.">
+    <meta property="og:url" content="https://nimble.eu.org/pkg/narrow.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/pkg/narrow.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="narrow · Nim Package Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="narrow · Nim Package Directory">
+    <meta name="twitter:description" content="A Nim wrapper around the Apache Arrow C API.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/narrow.jpg">
+    <meta name="twitter:image:alt" content="narrow · Nim Package Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:narrow"
-           data-pagefind-sort="catalog:1478" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
+           data-pagefind-sort="catalog:1478" data-pagefind-filter="catalogId:f87a86e16d6cbdc9717ee378883e50ece61f2edfc90cec23b2a97dd4e40bd376">
     <div class="title-line">
       <h1 itemprop="name">narrow</h1>
       <meta itemprop="programmingLanguage" content="Nim">
       <link itemprop="codeRepository" href="https://github.com/BontaVlad/narrow">
-      <span class="version">dev 0.1.0</span>
+      <span class="version">dev 0.1.1</span>
       
       
     </div>
@@ -144,17 +163,18 @@
           <dt>Author</dt> <dd>Sergiu Vlad Bonta</dd>
           <dt>Owner</dt> <dd><a href="/author/bontavlad.html">BontaVlad</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-12-23</dd>
+          <dt>Last commit</dt> <dd>2026-12-24</dd>
           <dt>Stars</dt> <dd>4</dd>
           
           <dt>Forks</dt> <dd>0</dd>
           <dt>Requires Nim</dt> <dd>&gt;= 2.2.6</dd>
-          <dt>Development</dt> <dd>0.1.0</dd>
+          <dt>Development</dt> <dd>0.1.1</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/BontaVlad/narrow/releases/tag/v0.1.1">v0.1.1</a></dd>
           
-          
-          <dt>Latest Git tag</dt> <dd>v0.0.1</dd>
+          <dt>Latest Git tag</dt> <dd>v0.1.1</dd>
           
           <dt>Manifest</dt> <dd><a href="https://github.com/BontaVlad/narrow/blob/HEAD/narrow.nimble">narrow.nimble</a></dd>
+          
           
         </dl>
       </details>
@@ -172,7 +192,7 @@
       
       
       <p>Updates · <a href="/feed/pkg/narrow.xml">RSS</a> · <a href="/feed/pkg/narrow.atom.xml">Atom</a> · <a href="/api/v1/packages/narrow.json">JSON</a></p>
-      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/narrow/version.svg" alt="Nim Directory · dev 0.1.0">
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/narrow/version.svg" alt="Nim Directory · v0.1.1">
       <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/narrow/version.svg)](https://nimble.eu.org/pkg/narrow.html)" readonly>
       <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/narrow/used.svg" alt="used by · 0">
       <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/narrow/used.svg)](https://nimble.eu.org/pkg/narrow.html)" readonly>
@@ -196,7 +216,7 @@
         
         <a href="#activity">Activity</a>
         
-          
+          <a href="#releases">Releases <span>2</span></a>
         
         <a href="https://github.com/BontaVlad/narrow/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
@@ -205,7 +225,7 @@
     <div><dt>Stars</dt><dd><a href="https://github.com/BontaVlad/narrow/stargazers">4</a></dd></div>
     <div><dt>Forks</dt><dd><a href="https://github.com/BontaVlad/narrow/forks">0</a></dd></div>
     <div><dt>Open issues</dt><dd><a href="https://github.com/BontaVlad/narrow/issues">0</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/BontaVlad/narrow/pulls">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/BontaVlad/narrow/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2025-11-24. <a href="/about.html#statistics">How stats are collected</a></p>
   
@@ -244,224 +264,217 @@
       </details>
     </figure>
   
-  <div class="ix"><p>Registered in Nimble on 2026-06-23.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>6</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  <div class="ix"><p>Registered in Nimble on 2026-06-23.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>2</dd></div><div><dt>Median days apart</dt><dd>0</dd></div><div><dt>Days since last</dt><dd>0</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl><details><summary>Adoption history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Direct, Active, Owners, Method">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Direct</th><th scope="col">Active</th><th scope="col">Owners</th><th scope="col">Method</th></tr></thead>
+    <tbody><tr><td>2026-12-23</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>2026-12-24</td><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>6</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="/versions/narrow/v0.1.1.html">v0.1.1</a> <a href="https://github.com/BontaVlad/narrow/releases/tag/v0.1.1" aria-label="Release notes for v0.1.1">↗</a><time datetime="2026-12-24">2026-12-24</time></td>
+          <td>2026-12-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/narrow/v0.1.0.html">v0.1.0</a> <a href="https://github.com/BontaVlad/narrow/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2026-12-24">2026-12-24</time></td>
+          <td>2026-12-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/BontaVlad/narrow/releases">All releases on GitHub ↗</a></p>
+  </section>
 
       <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
     <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
     
     
-    <a href="/compare.html?packages=narrow#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to narrow</h3><ul><li><a href="/pkg/saezh.html">saezh</a> <small>#arrow</small></li><li><a href="/pkg/nimarrow.html">nimarrow</a> <small>#arrow</small></li><li><a href="/pkg/nimarrow_glib.html">nimarrow_glib</a> <small>#arrow</small></li></ul><a href="/compare.html?packages=narrow,saezh,nimarrow,nimarrow_glib">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/duckdb.html">duckdb</a> <small>#analytics</small></li><li><a href="/pkg/realdentalcosts.html">realdentalcosts</a> <small>#data</small></li><li><a href="/pkg/lsquic.html">lsquic</a> <small>around</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nimkdl.html">nimkdl</a> <small>#data</small></li><li><a href="/pkg/grim.html">grim</a> <small>#data</small></li><li><a href="/pkg/koutendb.html">koutendb</a> <small>around</small></li></ul></section></div></section>
+    <a href="/compare.html?packages=narrow#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to narrow</h3><ul><li><a href="/pkg/saezh.html">saezh</a> <small>#arrow</small></li><li><a href="/pkg/nimarrow.html">nimarrow</a> <small>#arrow</small></li><li><a href="/pkg/nimarrow_glib.html">nimarrow_glib</a> <small>#arrow</small></li></ul><a href="/compare.html?packages=narrow,saezh,nimarrow,nimarrow_glib">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/duckdb.html">duckdb</a> <small>#analytics</small></li><li><a href="/pkg/realdentalcosts.html">realdentalcosts</a> <small>#data</small></li><li><a href="/pkg/lsquic.html">lsquic</a> <small>around</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/winim.html">winim</a> <small>api</small></li><li><a href="/pkg/koutendb.html">koutendb</a> <small>around</small></li><li><a href="/pkg/libcapstone.html">libcapstone</a> <small>around</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <div align="center">
-  
-    
-    
-    <img alt="narrow logo" src="https://raw.githubusercontent.com/BontaVlad/narrow/HEAD/narrow.svg" loading="lazy" />
-  
-  <br />
-  <img src="https://github.com/BontaVlad/narrow/actions/workflows/tests.yml/badge.svg" alt="MainBranch" loading="lazy" />
-</div>
-<br /><h1 id="readme-narrow">narrow</h1>
-<p>Nim bindings for Apache Arrow, providing access to Arrow's columnar memory format and compute capabilities.</p>
-<h2 id="readme-overview">Overview</h2>
-<p>Narrow wraps the Apache Arrow GLib C API to provide Nim with:</p>
-<ul>
-<li><strong>Columnar data structures</strong> - Arrays, chunked arrays, tables, and record batches</li>
-<li><strong>I/O operations</strong> - Reading and writing Parquet, CSV, Feather, and IPC formats</li>
-<li><strong>Compute operations</strong> - Expression-based filtering, aggregations, and the Acero execution engine</li>
-<li><strong>Memory safety</strong> - Integration with Nim's ARC/ORC memory management via GObject reference counting</li>
-</ul>
-<h2 id="readme-documentation">Documentation</h2>
-<ul>
-<li><a href="https://bontavlad.github.io/narrow/">API docs</a> — generated from source</li>
-<li><a href="https://bontavlad.github.io/narrow/cookbook/cookbook.html">Cookbook</a> — task-oriented recipes; every snippet runs when the book is built</li>
-</ul>
-<h2 id="readme-requirements">Requirements</h2>
-<ul>
-<li>Nim 2.2.6 or later</li>
-<li>Apache Arrow GLib (<code>arrow-glib</code>) &gt;= 24.0.0</li>
-<li>Apache Parquet GLib (<code>parquet-glib</code>) &gt;= 24.0.0</li>
-<li>Apache Arrow Dataset GLib (<code>arrow-dataset-glib</code>) &gt;= 24.0.0</li>
-<li>GLib 2.0 (<code>glib-2.0</code>)</li>
-<li>GObject 2.0 (<code>gobject-2.0</code>)</li>
-<li>pkg-config</li>
-</ul>
-<h3 id="readme-installing-dependencies">Installing Dependencies</h3>
-<p><strong>Ubuntu/Debian:</strong></p>
-<pre><code><span class="hljs-built_in">sudo</span> apt install libarrow-glib-dev libparquet-glib-dev libarrow-dataset-glib-dev pkg-config</code></pre>
-<p><strong>macOS:</strong></p>
-<pre><code>brew install apache-arrow-glib</code></pre>
-<p>The <code>apache-arrow-glib</code> Homebrew formula includes all required components:</p>
-<ul>
-<li><code>arrow-glib</code> (Apache Arrow GLib)</li>
-<li><code>parquet-glib</code> (Apache Parquet GLib)</li>
-<li><code>arrow-dataset-glib</code> (Apache Arrow Dataset GLib)</li>
-<li>GLib and GObject (dependencies of apache-arrow-glib)</li>
-</ul>
-<p><strong>Windows (MSYS2):</strong></p>
-<p>Install <a href="https://www.msys2.org/">MSYS2</a>, then open a <strong>MSYS2 UCRT64</strong> terminal and run:</p>
-<pre><code>pacman <span class="hljs-attr">-S</span> mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-pkgconf mingw-w64-ucrt-x86_64-glib2 mingw-w64-ucrt-x86_64-arrow</code></pre>
-<p>All subsequent commands (<code>nimble install</code>, <code>nimble test</code>, etc.) must also be run from the <strong>MSYS2 UCRT64</strong> terminal, as <code>pkg-config</code> and the compiler are only available there.</p>
-<h2 id="readme-installation">Installation</h2>
-<p>Add to your <code>.nimble</code> file:</p>
-<pre><code>requires <span class="hljs-string">"narrow &gt;= 0.0.1"</span></code></pre>
-<p>Or install directly:</p>
-<pre><code>nimble install narrow</code></pre>
-<p>With <a href="https://github.com/nim-lang/atlas">atlas</a>:</p>
-<pre><code>atlas use narrow</code></pre>
-<blockquote>
-<p><strong>Note:</strong> Narrow wraps the Apache Arrow GLib C API. You must install the system
-libraries (<code>arrow-glib</code>, <code>parquet-glib</code>, <code>arrow-dataset-glib</code>) and link them
-via <code>pkg-config</code> when compiling your project. See
-<a href="#readme-installing-dependencies">Installing Dependencies</a> below.</p>
-</blockquote>
-<h2 id="readme-usage">Usage</h2>
-<h3 id="readme-creating-arrays">Creating Arrays</h3>
+  <img alt="narrow logo" src="https://raw.githubusercontent.com/BontaVlad/narrow/HEAD/narrow.svg" loading="lazy" />
+  <br /><br />
+  <a href="https://github.com/BontaVlad/narrow/actions/workflows/tests.yml"><img src="https://github.com/BontaVlad/narrow/actions/workflows/tests.yml/badge.svg?branch=main" alt="Tests" loading="lazy" /></a>
+  <a href="https://github.com/BontaVlad/narrow/actions/workflows/docs.yml"><img src="https://github.com/BontaVlad/narrow/actions/workflows/docs.yml/badge.svg?branch=main" alt="Docs" loading="lazy" /></a>
+</div><h1 id="readme-narrow">narrow</h1>
+<p><a href="https://arrow.apache.org/">Apache Arrow</a> for Nim: typed columnar arrays and
+tables, fast file formats, and Arrow's own query engine.</p>
 <pre><code><span class="hljs-keyword">import</span> narrow
 
-<span class="hljs-comment"># Create arrays from sequences</span>
-<span class="hljs-keyword">let</span> intArr = newArray(@[<span class="hljs-number">1'i32</span>, <span class="hljs-number">2'i32</span>, <span class="hljs-number">3'i32</span>])
-<span class="hljs-keyword">let</span> strArr = newArray(@[<span class="hljs-string">"hello"</span>, <span class="hljs-string">"world"</span>])
-
-<span class="hljs-comment"># Or use builders for more control</span>
-<span class="hljs-keyword">var</span> builder = newArrayBuilder[<span class="hljs-type">int64</span>]()
-builder.append(<span class="hljs-number">1'i64</span>)
-builder.append(<span class="hljs-number">2'i64</span>)
-builder.appendNull()
-<span class="hljs-keyword">let</span> arr = builder.finish()</code></pre>
-<h3 id="readme-creating-tables">Creating Tables</h3>
-<pre><code><span class="hljs-keyword">import</span> narrow
-<span class="hljs-keyword">import</span> narrow/column/metadata
-
-<span class="hljs-comment"># Define schema</span>
-<span class="hljs-keyword">let</span> schema = newSchema([
-  newField[<span class="hljs-type">int32</span>](<span class="hljs-string">"id"</span>),
-  newField[<span class="hljs-type">string</span>](<span class="hljs-string">"name"</span>),
-  newField[<span class="hljs-type">float64</span>](<span class="hljs-string">"score"</span>)
+<span class="hljs-keyword">let</span> trips = newArrowTable(@[
+  (city: <span class="hljs-string">"Oslo"</span>, km: <span class="hljs-number">12</span>.<span class="hljs-number">5</span>),
+  (city: <span class="hljs-string">"Lima"</span>, km: <span class="hljs-number">7</span>.<span class="hljs-number">0</span>),
+  (city: <span class="hljs-string">"Oslo"</span>, km: <span class="hljs-number">3</span>.<span class="hljs-number">5</span>),
 ])
 
-<span class="hljs-comment"># Create arrays</span>
-<span class="hljs-keyword">let</span> ids = newArray(@[<span class="hljs-number">1'i32</span>, <span class="hljs-number">2'i32</span>, <span class="hljs-number">3'i32</span>])
-<span class="hljs-keyword">let</span> names = newArray(@[<span class="hljs-string">"Alice"</span>, <span class="hljs-string">"Bob"</span>, <span class="hljs-string">"Charlie"</span>])
-<span class="hljs-keyword">let</span> scores = newArray(@[<span class="hljs-number">95</span>.<span class="hljs-number">5'f64</span>, <span class="hljs-number">87</span>.<span class="hljs-number">2'f64</span>, <span class="hljs-number">92</span>.<span class="hljs-number">1'f64</span>])
+<span class="hljs-keyword">let</span> perCity = trips
+  .groupBy(<span class="hljs-string">"city"</span>)
+  .aggregate([(field: <span class="hljs-string">"km"</span>, fn: <span class="hljs-string">"sum"</span>, output: <span class="hljs-string">"total"</span>)])
+  .sortBy([(<span class="hljs-string">"total"</span>, <span class="hljs-type">Descending</span>)])
 
-<span class="hljs-comment"># Build table</span>
-<span class="hljs-keyword">let</span> table = newArrowTable(schema, ids, names, scores)</code></pre>
-<h3 id="readme-reading-and-writing-parquet">Reading and Writing Parquet</h3>
-<pre><code><span class="hljs-keyword">import</span> narrow/io/parquet
-
-<span class="hljs-comment"># Write table to Parquet</span>
-writeTable(table, <span class="hljs-string">"data.parquet"</span>)
-
-<span class="hljs-comment"># Read table from Parquet</span>
-<span class="hljs-keyword">let</span> table = readTable(<span class="hljs-string">"data.parquet"</span>)
-
-<span class="hljs-comment"># Read with filtering</span>
-<span class="hljs-keyword">import</span> narrow/compute/expressions
-
-<span class="hljs-keyword">let</span> age = col(<span class="hljs-string">"age"</span>)
-<span class="hljs-keyword">let</span> filtered = readTable(<span class="hljs-string">"data.parquet"</span>, filter = age &gt; <span class="hljs-number">18</span>)</code></pre>
-<h3 id="readme-reading-and-writing-csv">Reading and Writing CSV</h3>
-<pre><code><span class="hljs-keyword">import</span> narrow/io/csv
-
-<span class="hljs-comment"># Read CSV</span>
-<span class="hljs-keyword">let</span> table = readCSV(<span class="hljs-string">"data.csv"</span>)
-
-<span class="hljs-comment"># Read with custom delimiter</span>
-<span class="hljs-keyword">let</span> table = readCSV(<span class="hljs-string">"data.csv"</span>, newCsvReadOptions(delimiter = some(';')))
-
-<span class="hljs-comment"># Write table to CSV</span>
-writeCsv(<span class="hljs-string">"output.csv"</span>, table)</code></pre>
-<h3 id="readme-filtering-data">Filtering Data</h3>
-<pre><code><span class="hljs-keyword">import</span> narrow/compute/expressions
-
-<span class="hljs-keyword">let</span> name = col(<span class="hljs-string">"name"</span>)
-<span class="hljs-keyword">let</span> age = col(<span class="hljs-string">"age"</span>)
-<span class="hljs-keyword">let</span> active = col(<span class="hljs-string">"active"</span>)
-
-<span class="hljs-comment"># Simple filters</span>
-<span class="hljs-keyword">let</span> filter1 = age &gt;= <span class="hljs-number">18</span>
-<span class="hljs-keyword">let</span> filter2 = name.contains(<span class="hljs-string">"admin"</span>)
-<span class="hljs-keyword">let</span> filter3 = startsWith(name, <span class="hljs-string">"A"</span>)
-
-<span class="hljs-comment"># Combined filters</span>
-<span class="hljs-keyword">let</span> complexFilter = (age &gt;= <span class="hljs-number">18</span>) <span class="hljs-keyword">and</span> (name.toLower().contains(<span class="hljs-string">"admin"</span>)) <span class="hljs-keyword">and</span> active.isValid()
-
-<span class="hljs-keyword">let</span> filtered = table.filter(complexFilter)</code></pre>
-<h2 id="readme-project-status">Project Status</h2>
-<p>This library is under active development. APIs may change until a stable release.</p>
-<p>Current capabilities:</p>
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; perCity.nRows:
+  echo perCity[<span class="hljs-string">"city"</span>, <span class="hljs-type">string</span>][i], <span class="hljs-string">": "</span>, perCity[<span class="hljs-string">"total"</span>, <span class="hljs-type">float64</span>][i], <span class="hljs-string">" km"</span></code></pre>
+<pre><code>Oslo: 16.0 km
+Lima: 7.0 km
+</code></pre>
+<p><strong><a href="https://bontavlad.github.io/narrow/cookbook/cookbook.html">Cookbook</a></strong> ·
+<strong><a href="https://bontavlad.github.io/narrow/">API reference</a></strong></p>
+<h2 id="readme-features">Features</h2>
 <ul>
-<li>Primitive array types (int, float, bool, string)</li>
-<li>Nested types (lists, structs, maps)</li>
-<li>Temporal types (date, timestamp, duration)</li>
-<li>CSV and Parquet I/O</li>
-<li>Expression-based filtering</li>
-<li>Acero execution engine bindings</li>
+<li><strong>Data types:</strong> numbers, strings, binary, decimals, dates and times, lists,
+structs, maps, unions, and dictionary and run-end encoded arrays</li>
+<li><strong>Files:</strong> read and write Parquet, CSV, Feather and Arrow IPC; read
+line-delimited JSON; scan and write partitioned datasets</li>
+<li><strong>Queries:</strong> filter expressions, grouping, joins, sorting, casts, Arrow's
+compute functions, and Acero query plans</li>
+<li><strong>Interop:</strong> exchange data with other Arrow libraries through the C data
+interface</li>
+<li><strong>Memory:</strong> Nim's ARC/ORC releases Arrow objects for you</li>
 </ul>
+<p>narrow wraps the Arrow GLib C API, so the work is done by the Arrow C++
+libraries.</p>
+<h2 id="readme-installation">Installation</h2>
+<p>narrow needs Nim 2.2.6 or newer, a C compiler, <code>pkg-config</code>, and version 24 or
+newer of three Arrow libraries: <code>arrow-glib</code>, <code>parquet-glib</code> and
+<code>arrow-dataset-glib</code>.</p>
+<h3 id="readme-1-install-arrow">1. Install Arrow</h3>
+<p><strong>Ubuntu and Debian:</strong> Arrow GLib comes from
+<a href="https://arrow.apache.org/install/">Apache's package repository</a>, so add that
+first:</p>
+<pre><code><span class="hljs-built_in">sudo</span> apt update
+<span class="hljs-built_in">sudo</span> apt install <span class="hljs-attr">-y</span> ca-certificates lsb-release wget
+wget https://packages.apache.org/artifactory/arrow/$(lsb_release <span class="hljs-attr">--id</span> <span class="hljs-attr">--short</span> | <span class="hljs-built_in">tr</span> <span class="hljs-string">'A-Z'</span> <span class="hljs-string">'a-z'</span>)/apache-arrow-apt-source-latest-$(lsb_release <span class="hljs-attr">--codename</span> <span class="hljs-attr">--short</span>).deb
+<span class="hljs-built_in">sudo</span> apt install <span class="hljs-attr">-y</span> ./apache-arrow-apt-source-latest-$(lsb_release <span class="hljs-attr">--codename</span> <span class="hljs-attr">--short</span>).deb
+<span class="hljs-built_in">sudo</span> apt update
+<span class="hljs-built_in">sudo</span> apt install <span class="hljs-attr">-y</span> libarrow-glib-dev libparquet-glib-dev libarrow-dataset-glib-dev pkg-config</code></pre>
+<p><strong>Arch Linux:</strong> install
+<a href="https://aur.archlinux.org/packages/apache-arrow-glib"><code>apache-arrow-glib</code></a>
+from the AUR.</p>
+<p><strong>macOS:</strong></p>
+<pre><code>brew install apache-arrow-glib pkg-config</code></pre>
+<p><strong>Windows:</strong> install <a href="https://www.msys2.org/">MSYS2</a>, open an <strong>MSYS2 UCRT64</strong>
+terminal, and run:</p>
+<pre><code>pacman <span class="hljs-attr">-S</span> mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-pkgconf mingw-w64-ucrt-x86_64-glib2 mingw-w64-ucrt-x86_64-arrow</code></pre>
+<p>Build and run your programs from that terminal too, because the compiler,
+<code>pkg-config</code> and the Arrow DLLs are only on its path.</p>
+<h3 id="readme-2-install-narrow">2. Install narrow</h3>
+<pre><code>nimble install narrow</code></pre>
+<p>Or add it to your <code>.nimble</code> file:</p>
+<pre><code>requires <span class="hljs-string">"narrow &gt;= 0.1.1"</span></code></pre>
+<p>This README and the documentation describe the <code>main</code> branch. To install that
+instead of the latest release, use <code>nimble install "narrow@#head"</code>.</p>
+<h3 id="readme-3-compile">3. Compile</h3>
+<p>Your program needs no extra flags. narrow asks <code>pkg-config</code> for them, and stops
+with the packages to install if a library is missing or too old:</p>
+<pre><code>nim c <span class="hljs-attr">-r</span> app.nim</code></pre>
+<p>For static linking or libraries in unusual places, see the cookbook's
+<a href="https://bontavlad.github.io/narrow/cookbook/basics/installation.html">installation page</a>.</p>
+<h2 id="readme-usage">Usage</h2>
+<p><code>import narrow</code> gives you everything. These examples continue from the <code>trips</code>
+table above.</p>
+<h3 id="readme-arrays-and-tables">Arrays and tables</h3>
+<pre><code><span class="hljs-keyword">let</span> distances = newArray(@[<span class="hljs-number">5'i32</span>, <span class="hljs-number">8</span>, <span class="hljs-number">13</span>])
+echo distances.sum, <span class="hljs-string">" "</span>, distances[<span class="hljs-number">1</span>]   <span class="hljs-comment"># 26 8</span>
+
+<span class="hljs-comment"># A builder can add nulls.</span>
+<span class="hljs-keyword">var</span> builder = newArrayBuilder[<span class="hljs-type">string</span>]()
+builder.append(<span class="hljs-string">"Ada"</span>)
+builder.appendNull()
+<span class="hljs-keyword">let</span> names = builder.finish()
+echo names.isNull(<span class="hljs-number">1</span>)                    <span class="hljs-comment"># true</span>
+
+<span class="hljs-comment"># Build a table column by column, with an explicit schema.</span>
+<span class="hljs-keyword">let</span> schema = newSchema([newField[<span class="hljs-type">int32</span>](<span class="hljs-string">"km"</span>), newField[<span class="hljs-type">string</span>](<span class="hljs-string">"driver"</span>)])
+<span class="hljs-keyword">let</span> drivers = newArrowTable(schema, newArray(@[<span class="hljs-number">5'i32</span>, <span class="hljs-number">8</span>]), names)</code></pre>
+<h3 id="readme-parquet">Parquet</h3>
+<pre><code>writeTable(trips, <span class="hljs-string">"trips.parquet"</span>)
+
+<span class="hljs-keyword">let</span> everything = readTable(<span class="hljs-string">"trips.parquet"</span>)
+<span class="hljs-keyword">let</span> cities = readTable(<span class="hljs-string">"trips.parquet"</span>, @[<span class="hljs-string">"city"</span>])            <span class="hljs-comment"># some columns</span>
+<span class="hljs-keyword">let</span> longTrips = readTable(<span class="hljs-string">"trips.parquet"</span>, filter = col(<span class="hljs-string">"km"</span>) &gt; <span class="hljs-number">5</span>.<span class="hljs-number">0</span>)</code></pre>
+<h3 id="readme-csv">CSV</h3>
+<pre><code><span class="hljs-keyword">import</span> std/options
+
+writeCsv(<span class="hljs-string">"trips.csv"</span>, trips)
+
+<span class="hljs-keyword">let</span> fromCsv = readCSV(<span class="hljs-string">"trips.csv"</span>)
+<span class="hljs-keyword">let</span> semicolons = readCSV(<span class="hljs-string">"trips.csv"</span>, newCsvReadOptions(delimiter = some(';')))</code></pre>
+<h3 id="readme-filtering">Filtering</h3>
+<pre><code><span class="hljs-keyword">let</span> far = trips.filterTable(
+  (col(<span class="hljs-string">"km"</span>) &gt;= <span class="hljs-number">5</span>.<span class="hljs-number">0</span>) <span class="hljs-keyword">and</span> col(<span class="hljs-string">"city"</span>).startsWith(<span class="hljs-string">"O"</span>))
+echo far.nRows   <span class="hljs-comment"># 1</span></code></pre>
+<p>The <a href="https://bontavlad.github.io/narrow/cookbook/cookbook.html">cookbook</a> covers
+the rest, including joins, datasets, streaming, nested types and query plans.
+Its examples run every time it is built.</p>
+<h2 id="readme-project-status">Project status</h2>
+<p>narrow is under active development, and its API may change before a stable
+release. Every change is tested on Linux and Windows. macOS is
+supported, but not tested automatically.</p>
 <h2 id="readme-development">Development</h2>
-<h3 id="readme-building-from-source">Building from Source</h3>
+<p>You need <a href="https://github.com/casey/just">just</a> and, for the default
+AddressSanitizer build, clang.</p>
 <pre><code>git <span class="hljs-built_in">clone</span> https://github.com/BontaVlad/narrow.git
 <span class="hljs-built_in">cd</span> narrow
-nimble install <span class="hljs-attr">-y</span></code></pre>
-<h3 id="readme-running-tests">Running Tests</h3>
-<pre><code>just <span class="hljs-built_in">test</span>
+nimble install <span class="hljs-attr">--depsOnly</span>
 
-<span class="hljs-comment"># or run tests in parallel</span>
-just test-debug-par</code></pre>
-<p>Or with nimble:</p>
-<pre><code>LSAN_OPTIONS=<span class="hljs-string">"suppressions=lsan.supp:print_suppressions=0"</span> nimble <span class="hljs-built_in">test</span> <span class="hljs-attr">-d</span>:useSanitizers</code></pre>
-<h3 id="readme-building-the-cookbook">Building the Cookbook</h3>
-<p>The <a href="https://github.com/BontaVlad/narrow/blob/HEAD/docs/cookbook/book">cookbook</a> is a <a href="https://github.com/pietroppeter/nimibook">nimibook</a>.
-Building it compiles and runs every snippet, so a broken recipe fails the build.
-It needs nimibook and, on Linux, PCRE1 (<code>libpcre3</code> on Ubuntu, <code>pcre</code> on Arch):</p>
-<pre><code>nimble install <span class="hljs-attr">-y</span> nimibook
+just <span class="hljs-built_in">test</span>             <span class="hljs-comment"># all tests</span>
+just test-debug-par   <span class="hljs-comment"># the same, in parallel</span>
+just docker-matrix    <span class="hljs-comment"># against every supported Arrow release, in Docker</span>
+just                  <span class="hljs-comment"># list all commands</span></code></pre>
+<h3 id="readme-cookbook">Cookbook</h3>
+<p>The <a href="https://github.com/BontaVlad/narrow/blob/HEAD/docs/cookbook/book">cookbook</a> is a
+<a href="https://github.com/pietroppeter/nimibook">nimibook</a>. Building it compiles and
+runs every snippet, so a broken recipe fails the build. On Linux it also needs
+PCRE1 (<code>libpcre3</code> on Ubuntu, <code>pcre</code> on Arch).</p>
+<pre><code>nimble install nimibook
 just cookbook                        <span class="hljs-comment"># whole book, into docs/cookbook/cookbook.html</span>
 just cookbook-page files/csv_files   <span class="hljs-comment"># only the pages you are editing</span></code></pre>
-<h3 id="readme-generating-bindings">Generating Bindings</h3>
-<p>The Arrow C API bindings are auto-generated using Futhark. This is only needed for development (updating bindings when Arrow C API changes), not for using the library:</p>
+<h3 id="readme-bindings">Bindings</h3>
+<p><a href="https://github.com/PMunch/futhark">Futhark</a> generates the C bindings in
+<code>src/narrow/core/generated.nim</code>. Regenerate them only to pick up a newer Arrow
+C API:</p>
 <pre><code>nimble generate</code></pre>
-<h2 id="readme-acknowledgments">Acknowledgments</h2>
-<p>This project relies on several open source libraries:</p>
-<ul>
-<li><a href="https://arrow.apache.org/">Apache Arrow</a> - Columnar data format and compute libraries</li>
-<li><a href="https://arrow.apache.org/docs/c_glib/">Arrow GLib</a> - GObject-based C bindings for Arrow</li>
-<li><a href="https://arrow.apache.org/docs/c_glib/parquet-glib/">Parquet GLib</a> - Parquet format support for Arrow GLib</li>
-<li><a href="https://arrow.apache.org/docs/c_glib/arrow-dataset-glib/">Arrow Dataset GLib</a> - Dataset API for Arrow GLib</li>
-<li><a href="https://docs.gtk.org/glib/">GLib</a> - Core application building blocks</li>
-<li><a href="https://docs.gtk.org/gobject/">GObject</a> - Object system for C</li>
-<li><a href="https://github.com/PMunch/futhark">Futhark</a> - Nim bindings generator for C libraries</li>
-</ul>
 <h2 id="readme-license">License</h2>
-<p>MIT License - see LICENSE file for details.</p>
+<p>narrow is released under the <a href="https://github.com/BontaVlad/narrow/blob/HEAD/LICENSE">MIT License</a>. It is built on
+<a href="https://arrow.apache.org/docs/c_glib/">Arrow GLib</a>,
+<a href="https://docs.gtk.org/">GLib and GObject</a> and Futhark.</p>
 
         
       </article>
     </section>
   </div>
-
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

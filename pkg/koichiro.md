@@ -17,7 +17,7 @@ Nimble: `nimble install koichiro` · Atlas: `atlas use koichiro`
 - Author: puffball1567
 - Stable release: v0.5.3
 - Latest tag: v0.5.3
-- Development manifest: 0.5.3
+- Development manifest: 0.5.4
 - Requires Nim: >= 2.2.0
 - Last commit date: 2026-12-24
 - Stars: 4
@@ -71,7 +71,7 @@ looks like, and repeats until the checks report nothing. Memory safety becomes p
 agent's write loop rather than a review after the fact, and the annotations it writes stay in
 the code as rules koichiro keeps checking.
 
-Status: v0.5.3, early development. The interfaces, the annotation vocabulary and the
+Status: v0.5.4, early development. The interfaces, the annotation vocabulary and the
 JSON output may still change.
 
 Formerly named kenbi (up to 0.3.4).

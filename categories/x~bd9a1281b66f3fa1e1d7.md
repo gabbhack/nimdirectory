@@ -4,4 +4,4 @@
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [ndup](https://nimble.eu.org/pkg/ndup.md): Near-Duplicate File Detection · stable 0.3.1 · Nim >= 1.6.0
+- [ndup](https://nimble.eu.org/pkg/ndup.md): Near-Duplicate File Detection · stable 0.3.2 · Nim >= 1.6.0

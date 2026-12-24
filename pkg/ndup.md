@@ -15,11 +15,11 @@ Nimble: `nimble install ndup` · Atlas: `atlas use ndup`
 - License: MIT/ISC
 - Owner: c-blake
 - Author: Charles Blake
-- Stable release: 0.3.1
-- Latest tag: 0.3.1
-- Development manifest: 0.3.1
+- Stable release: 0.3.2
+- Latest tag: 0.3.2
+- Development manifest: 0.3.2
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-12-09
+- Last commit date: 2026-12-24
 - Stars: 24
 - Documentation: unavailable
 
@@ -30,8 +30,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 1.6.0](https://nimble.eu.org/pkg/nim.md)
-- [cligen >= 1.12.0](https://nimble.eu.org/pkg/cligen.md)
-- [bu >= 0.19.2](https://nimble.eu.org/pkg/bu.md)
+- [cligen >= 1.13.2](https://nimble.eu.org/pkg/cligen.md)
+- [bu >= 0.19.3](https://nimble.eu.org/pkg/bu.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/ndup/dependents.json)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[ndup](https://nimble.eu.org/pkg/ndup.md) | Selected | 0.3.1 | >= 1.6.0 | MIT/ISC | 2026-12-09 | 0
+[ndup](https://nimble.eu.org/pkg/ndup.md) | Selected | 0.3.2 | >= 1.6.0 | MIT/ISC | 2026-12-24 | 0
 [terminal\_screen](https://nimble.eu.org/pkg/terminal_screen.md) | #detection | v0.1.2 | >= 2.0.0 | MIT | 2026-10-22 | 4
 [chardet](https://nimble.eu.org/pkg/chardet.md) | #detection | — | >= 2.0.0 | 0BSD | 2026-10-17 | 0
 [facedetect](https://nimble.eu.org/pkg/facedetect.md) | #detection | — | >= 1.6.12 | MIT | 2023-05-28 | 0

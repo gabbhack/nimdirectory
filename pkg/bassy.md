@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bassy](https://nimble.eu.org/pkg/bassy.md) | Selected | v0.1.0 | >= 2.2.10 | MIT | 2026-12-10 | 0
-[vancode](https://nimble.eu.org/pkg/vancode.md) | #interpreter | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-23 | 3
+[vancode](https://nimble.eu.org/pkg/vancode.md) | #interpreter | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-24 | 3
 [bali](https://nimble.eu.org/pkg/bali.md) | #interpreter | 0.8.3 | >= 2.2.0 | LGPL-3.0 | 2026-03-05 | 0
 [m](https://nimble.eu.org/pkg/m.md) | #scripting | — | >= 2.2.2 | BSD-3-Clause | 2026-04-24 | 0
 

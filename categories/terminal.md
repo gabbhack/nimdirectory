@@ -9,7 +9,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimwave](https://nimble.eu.org/pkg/nimwave.md): A TUI -> GUI library · stable 1.2.1 · Nim >= 1.6.4
 - [illwill](https://nimble.eu.org/pkg/illwill.md): A curses inspired simple cross-platform console library for Nim · Nim >= 1.6.10
 - [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.3 · Nim >= 2.0.0
-- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.19.2 · Nim >= 2.0.0
+- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.19.3 · Nim >= 2.0.0
 - [lc](https://nimble.eu.org/pkg/lc.md): A post-modern, "multi-dimensional" configurable ls/file lister · stable 0.21.5 · Nim >= 1.6.0
 - [suru](https://nimble.eu.org/pkg/suru.md): A tqdm-style progress bar in Nim · Nim >= 1.4.0
 - [terminaltables](https://nimble.eu.org/pkg/terminaltables.md): terminal tables · Nim >= 0.19.4
@@ -18,7 +18,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [wewbo](https://nimble.eu.org/pkg/wewbo.md): An interactive terminal application for streaming and downloading anime from various streaming sources. · stable 1.4.1
 - [nimmm](https://nimble.eu.org/pkg/nimmm.md): A terminal file manager written in nim · stable v0.5.0 · Nim >= 1.4.4
 - [textalot](https://nimble.eu.org/pkg/textalot.md): A High-Performance Terminal I/O & TUI Engine written in Nim
-- [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.18.0 · Nim >= 2.0.6
+- [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.19.0 · Nim >= 2.0.6
 - [termstyle](https://nimble.eu.org/pkg/termstyle.md): Easy to use styles for terminal output · Nim >= 0.17.2
 - [termui](https://nimble.eu.org/pkg/termui.md): Simple UI components for the terminal. · stable v0.1.11 · Nim >= 1.4.4
 - [procs](https://nimble.eu.org/pkg/procs.md): Unix process&system query&formatting library&multi-command CLI in Nim · stable 0.8.15 · Nim >= 1.6.0

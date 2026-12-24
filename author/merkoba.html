@@ -1,67 +1,90 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>@merkoba · Nim Directory</title>
-  <meta name="description" content="Repository account or organization. Metrics cover identified GitHub repositories. Repository ownership can differ from package maintainership.">
-  <link rel="canonical" href="https://nimble.eu.org/author/merkoba.html">
-  <link rel="describedby" href="/llms.txt"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/insights.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="@merkoba · Nim Directory">
-  <meta property="og:description" content="Repository account or organization. Metrics cover identified GitHub repositories. Repository ownership can differ from package maintainership.">
-  <meta property="og:url" content="https://nimble.eu.org/author/merkoba.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="@merkoba · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="@merkoba · Nim Directory">
-  <meta name="twitter:description" content="Repository account or organization. Metrics cover identified GitHub repositories. Repository ownership can differ from package maintainership.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="@merkoba · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <article class="ix">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>@merkoba · Nim Directory</title>
+    <meta name="description" content="Repository account or organization. Metrics cover identified GitHub repositories. Repository ownership can differ from package maintainership.">
+    <link rel="canonical" href="https://nimble.eu.org/author/merkoba.html">
+    <link rel="describedby" href="/llms.txt"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/insights.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="@merkoba · Nim Directory">
+    <meta property="og:description" content="Repository account or organization. Metrics cover identified GitHub repositories. Repository ownership can differ from package maintainership.">
+    <meta property="og:url" content="https://nimble.eu.org/author/merkoba.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="@merkoba · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="@merkoba · Nim Directory">
+    <meta name="twitter:description" content="Repository account or organization. Metrics cover identified GitHub repositories. Repository ownership can differ from package maintainership.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="@merkoba · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <article class="ix">
     <a class="back" href="/analytics.html">← Ecosystem</a><h1>@merkoba</h1><p>Repository account or organization. Metrics cover identified GitHub repositories. Repository ownership can differ from package maintainership.</p>
     <p><a href="/author/">All repository owners</a> · <a href="/feed/author/merkoba.xml">RSS</a> · <a href="/feed/author/merkoba.atom.xml">Atom</a></p><dl class="ix-metrics"><div><dt>Packages</dt><dd>3</dd></div><div><dt>GitHub repositories</dt><dd>3</dd></div><div><dt>Active · 90 days</dt><dd>3</dd></div><div><dt>Active · 365 days</dt><dd>3</dd></div><div><dt>Stars · distinct repos</dt><dd>45</dd></div><div><dt>Outside dependents</dt><dd>0</dd></div></dl><div class="ix-grid"><section class="ix-board"><h3>Most adopted · active repositories</h3><ol><li><a href="/pkg/nap.html">nap</a><strong>2</strong></li></ol></section><section class="ix-board"><h3>Most starred</h3><ol><li><a href="/pkg/lq.html">lq</a><strong>38</strong></li><li><a href="/pkg/nap.html">nap</a><strong>4</strong></li><li><a href="/pkg/goldie.html">goldie</a><strong>3</strong></li></ol></section><section class="ix-board"><h3>Recently released</h3><ol><li><a href="/pkg/goldie.html">goldie</a> 0.8.0<strong>2024-10-01</strong></li><li><a href="/pkg/goldie.html">goldie</a> 0.7.0<strong>2024-08-29</strong></li><li><a href="/pkg/goldie.html">goldie</a> 0.6.9<strong>2024-08-24</strong></li><li><a href="/pkg/goldie.html">goldie</a> 0.6.6<strong>2024-08-24</strong></li><li><a href="/pkg/goldie.html">goldie</a> 0.5.0<strong>2024-08-23</strong></li></ol></section><section class="ix-board"><h3>New to Nimble</h3><ol><li><a href="/pkg/goldie.html">goldie</a><strong>2026-12-08</strong></li><li><a href="/pkg/lq.html">lq</a><strong>2019-12-26</strong></li><li><a href="/pkg/nap.html">nap</a><strong>2019-11-15</strong></li></ol></section></div><section class="ix-board"><h3>Categories</h3><ol><li><a href="/categories/search.html">search</a><strong>1</strong></li><li><a href="/categories/grep.html">grep</a><strong>1</strong></li><li><a href="/categories/cli.html">cli</a><strong>1</strong></li><li><a href="/categories/regex.html">regex</a><strong>1</strong></li><li><a href="/categories/files.html">files</a><strong>1</strong></li></ol></section><section class="ix-section"><h2>Internal dependencies</h2><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Package, Requires">
     <table><thead><tr><th scope="col">Package</th><th scope="col">Requires</th></tr></thead>
@@ -83,24 +106,24 @@
     <table><thead><tr><th scope="col">Package</th><th scope="col">Stars</th><th scope="col">Active repos¹</th><th scope="col">Last commit</th></tr></thead>
     <tbody><tr><td><a href="/pkg/lq.html">lq</a></td><td>38</td><td>0</td><td>2026-12-13</td></tr><tr><td><a href="/pkg/nap.html">nap</a></td><td>4</td><td>2</td><td>2026-12-07</td></tr><tr><td><a href="/pkg/goldie.html">goldie</a></td><td>3</td><td>0</td><td>2026-12-07</td></tr></tbody></table>
   </div></div><p>¹ Distinct non-archived repositories requiring the package and active in the last year.</p></section></article>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

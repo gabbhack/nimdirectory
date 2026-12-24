@@ -24,7 +24,7 @@ requires "https://github.com/gabbhack/sersir_msgpack"
 - Owner: gabbhack
 - Author: gabbhack
 - Development manifest: 1.0.0-rc
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 0
 - Documentation: unavailable
 
@@ -34,7 +34,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [https&#58;//github.com/gabbhack/sersir#b6cb648ca5745ff53a9a3a52720df5bf6d57e7f0](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.md)
+- [https&#58;//github.com/gabbhack/sersir#0290d533267fdfc42d720f4a09c3b8e5d1a1b21b](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/nimony~gabbhack~sersir_msgpack/dependents.json)
 
@@ -50,8 +50,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimony\~gabbhack\~sersir\_msgpack](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.md) | Selected | — | Nimony | MIT | 2026-12-23 | 0
-[nimony\~gabbhack\~sersir\_json](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_json.md) | sersir | — | Nimony | MIT | 2026-12-23 | 0
+[nimony\~gabbhack\~sersir\_msgpack](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.md) | Selected | — | Nimony | MIT | 2026-12-24 | 0
+[nimony\~gabbhack\~sersir\_json](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_json.md) | sersir | — | Nimony | MIT | 2026-12-24 | 0
 [nigui](https://nimble.eu.org/pkg/nigui.md) | native | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
 [windy](https://nimble.eu.org/pkg/windy.md) | native | 0.5.0 | >= 1.4.8 | MIT | 2026-12-22 | 6
 
@@ -67,7 +67,7 @@ sersir_msgpack
 1.0.0-rc · MIT
 
 MessagePack for
-Sersir on Nimony 0.6.5 (Protocol 2). Decode typed values directly from openArray[byte].
+Sersir on Nimony 0.6.5 (Protocol 3). Decode typed values directly from openArray[byte].
 No mandatory tree, I/O layer or dependency on another adapter.
 
 Install
@@ -122,7 +122,7 @@ Message calls return values directly. Propagate {.raises: SerdeFailure.}
 or catch it and call diagnostic(failure) for an owned kind, message and path.
 The adapter does not export the error kind names. For comparisons like
 diagnostic(failure).kind == trailingData, also import sersir/protocol
-(or import sersir for models). The adapter checks Protocol 2 at import.
+(or import sersir for models). The adapter checks Protocol 3 at import.
 
 Reuse output storage
 
@@ -226,7 +226,7 @@ beside this repository and run from the adapter root:
 
 export SERSIR=../sersir NIMONY=../nimony/bin/nimony
 "$SERSIR/tools/ci.sh" test .
-"$SERSIR/tools/ci.sh" bench .
+"$SERSIR/tools/ci.sh" bench .  # manual only, on a stable host
 
 tests/check.sh runs check, both backends in debug and release, and compile-time
 borrow checks. It also runs tests/interop.sh, which replays 144 independent fixtures and a typed

@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [saezh](https://nimble.eu.org/pkg/saezh.md) | Selected | v0.1.0 | >= 2.2.0 | Apache-2.0 | 2026-12-14 | 0
-[narrow](https://nimble.eu.org/pkg/narrow.md) | #arrow | — | >= 2.2.6 | MIT | 2026-12-23 | 0
+[narrow](https://nimble.eu.org/pkg/narrow.md) | #arrow | v0.1.1 | >= 2.2.6 | MIT | 2026-12-24 | 0
 [nimarrow](https://nimble.eu.org/pkg/nimarrow.md) | #arrow | — | >= 1.0.0 | Apache-2.0 | 2021-07-08 | 0
 [nimarrow\_glib](https://nimble.eu.org/pkg/nimarrow_glib.md) | #arrow | — | >= 1.0.0 | Apache-2.0 | 2021-07-06 | 1
 

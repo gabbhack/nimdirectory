@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [niprefs](https://nimble.eu.org/pkg/niprefs.md) | Selected | 0.3.4 | >= 1.6.1 | MIT | 2023-10-23 | 0
-[nimony\~gabbhack\~sersir\_msgpack](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.md) | dynamic | — | Nimony | MIT | 2026-12-23 | 0
+[nimony\~gabbhack\~sersir\_msgpack](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.md) | dynamic | — | Nimony | MIT | 2026-12-24 | 0
 [polymorph](https://nimble.eu.org/pkg/polymorph.md) | system | — | >= 1.4.2 | Apache-2.0 | 2024-01-17 | 1
 [dnsprotocol](https://nimble.eu.org/pkg/dnsprotocol.md) | system | v0.2.2 | >= 1.6.0 | MIT | 2025-02-06 | 4
 

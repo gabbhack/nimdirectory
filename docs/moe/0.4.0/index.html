@@ -1,67 +1,90 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>moe 0.4.0 API · Nim Directory</title>
-  <meta name="description" content="moe 0.4.0 API reference. 130 modules and 2135 exported symbols. Source index.">
-  <link rel="canonical" href="https://nimble.eu.org/docs/moe/0.4.0/">
-  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/moe/0.4.0/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="moe 0.4.0 API · Nim Directory">
-  <meta property="og:description" content="moe 0.4.0 API reference. 130 modules and 2135 exported symbols. Source index.">
-  <meta property="og:url" content="https://nimble.eu.org/docs/moe/0.4.0/">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="moe 0.4.0 API · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="moe 0.4.0 API · Nim Directory">
-  <meta name="twitter:description" content="moe 0.4.0 API reference. 130 modules and 2135 exported symbols. Source index.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="moe 0.4.0 API · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <div class="docs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>moe 0.4.0 API · Nim Directory</title>
+    <meta name="description" content="moe 0.4.0 API reference. 130 modules and 2135 exported symbols. Source index.">
+    <link rel="canonical" href="https://nimble.eu.org/docs/moe/0.4.0/">
+    <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/moe/0.4.0/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="moe 0.4.0 API · Nim Directory">
+    <meta property="og:description" content="moe 0.4.0 API reference. 130 modules and 2135 exported symbols. Source index.">
+    <meta property="og:url" content="https://nimble.eu.org/docs/moe/0.4.0/">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="moe 0.4.0 API · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="moe 0.4.0 API · Nim Directory">
+    <meta name="twitter:description" content="moe 0.4.0 API reference. 130 modules and 2135 exported symbols. Source index.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="moe 0.4.0 API · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/pkg/moe.html">moe</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
     <h1>moe</h1><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/moe/devel/">devel</a><strong aria-current="page">0.4.0</strong><a href="/docs/moe/0.3.0/">0.3.0</a></nav>
     <p>Source index · <a href="https://github.com/fox0430/moe/tree/77f29d251d5b5f38af85b3d386fbf4a7674ff890">77f29d251d</a></p>
@@ -1410,24 +1433,24 @@
   root*, currentMainWindowNode*: <span class="hljs-type">WindowNode</span>
   numOfMainWindow*: <span class="hljs-type">int</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> initWindowNode(): <span class="hljs-type">Result</span>[<span class="hljs-type">WindowNode</span>, <span class="hljs-type">string</span>]</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> initMainWindow(): <span class="hljs-type">Result</span>[<span class="hljs-type">MainWindow</span>, <span class="hljs-type">string</span>]</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> verticalSplit[T](n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, buffer: T): <span class="hljs-type">WindowNode</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> horizontalSplit[T](n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, buffer: T): <span class="hljs-type">WindowNode</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> deleteWindowNode(root: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, windowIndex: <span class="hljs-type">int</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">template</span> isActualWin(n: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">bool</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getRootWindowNode(n: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">WindowNode</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> resize(root: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, position: <span class="hljs-type">Position</span>, size: <span class="hljs-type">Size</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> searchByWindowIndex(root: <span class="hljs-type">WindowNode</span>, index: <span class="hljs-type">int</span>): <span class="hljs-type">WindowNode</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> searchByBufferIndex(root: <span class="hljs-type">WindowNode</span>, index: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">WindowNode</span>]</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getAllWindowNode(root: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">WindowNode</span>]</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> findWindowByPosition(root: <span class="hljs-type">WindowNode</span>, y, x: <span class="hljs-type">int</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">WindowNode</span>]</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getAllBufferIndex(root: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">int</span>]</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getMainWindowHeight(settings: <span class="hljs-type">EditorSettings</span>): <span class="hljs-type">int</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> countReferencedWindow(root: <span class="hljs-type">WindowNode</span>, bufferIndex: <span class="hljs-type">int</span>): <span class="hljs-type">int</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> absolutePosition(windowNode: <span class="hljs-type">WindowNode</span>, line, column: <span class="hljs-type">int</span>): <span class="hljs-keyword">tuple</span>[y, x: <span class="hljs-type">int</span>]</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> absolutePosition(node: <span class="hljs-type">WindowNode</span>): <span class="hljs-keyword">tuple</span>[y, x: <span class="hljs-type">int</span>] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> rect(node: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">WindowRect</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> moveCursor(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, y, x: <span class="hljs-type">int</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> moveCursor(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, position: <span class="hljs-type">BufferPosition</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> moveCursor(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> noutrefresh(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> refresh(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getKey(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">Rune</span>] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getKey(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, timeout: <span class="hljs-type">int</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">Rune</span>] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getKeyBlocking(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>): <span class="hljs-type">Rune</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> eraseWindow(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getHeight(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> getWidth(node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> bufferPosition(windowNode: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">BufferPosition</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> reloadEditorView[T](node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, buffer: T) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> seekCursor[T](node: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, buffer: T) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> revertPosition( windowNode: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, positionRecord: <span class="hljs-type">PositionRecord</span>, id: <span class="hljs-type">int</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> findFoldingRange(n: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">FoldingRange</span>] <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> isFoldingStartLine(n: <span class="hljs-type">WindowNode</span>, line: <span class="hljs-type">int</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> addFoldingRange(n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, <span class="hljs-type">range</span>: <span class="hljs-type">FoldingRange</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> addFoldingRange(n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, firstLine, lastLine: <span class="hljs-type">int</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> removeFoldingRange(n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> removeFoldingRange(n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, line: <span class="hljs-type">int</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> removeAllFoldingRange(n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, line: <span class="hljs-type">int</span>)</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> removeAllFoldingRange(n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, <span class="hljs-type">range</span>: <span class="hljs-type">FoldingRange</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> removeAllFoldingRange(n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>, first, last: <span class="hljs-type">int</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> clearFoldingRange(n: <span class="hljs-keyword">var</span> <span class="hljs-type">WindowNode</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> recordJump(n: <span class="hljs-type">WindowNode</span>, bufferId: <span class="hljs-type">int</span>, path: <span class="hljs-type">Runes</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> jumpBack(n: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">JumpInfo</span>]</code></li><li><code>+ src/moepkg/windownode.nim · <span class="hljs-keyword">proc</span> jumpFoward(n: <span class="hljs-type">WindowNode</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">JumpInfo</span>]</code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">WordDictionary</span> = <span class="hljs-type">CritBitTree</span>[<span class="hljs-type">int</span>]</code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">const</span> <span class="hljs-type">SucceedingCharacter</span> =</code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">proc</span> add(d: <span class="hljs-keyword">var</span> <span class="hljs-type">WordDictionary</span>, word: <span class="hljs-type">Runes</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">proc</span> inc(d: <span class="hljs-keyword">var</span> <span class="hljs-type">WordDictionary</span>, word: <span class="hljs-type">Runes</span>) <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">proc</span> collect(wordDictionary: <span class="hljs-type">WordDictionary</span>, word: <span class="hljs-type">Runes</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Runes</span>]</code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">proc</span> getTextFromBuffer[T](buffer: T, firstDeletedIndex, lastDeletedIndex: <span class="hljs-type">int</span>): <span class="hljs-type">Runes</span></code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">proc</span> getTextFromLangKeywords(lang: <span class="hljs-type">SourceLanguage</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Runes</span>]</code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">iterator</span> enumerateWords(text: <span class="hljs-type">Runes</span>): <span class="hljs-type">Runes</span></code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">proc</span> update( d: <span class="hljs-keyword">var</span> <span class="hljs-type">WordDictionary</span>, text: <span class="hljs-type">Runes</span>, exclude: <span class="hljs-type">Runes</span>, lang: <span class="hljs-type">SourceLanguage</span> = <span class="hljs-type">SourceLanguage</span>.langNone, )</code></li><li><code>+ src/moepkg/worddictionary.nim · <span class="hljs-keyword">proc</span> update( d: <span class="hljs-keyword">var</span> <span class="hljs-type">WordDictionary</span>, buffers: <span class="hljs-type">seq</span>[<span class="hljs-type">Runes</span>], exclude: <span class="hljs-type">Runes</span>, lang: <span class="hljs-type">SourceLanguage</span> = <span class="hljs-type">SourceLanguage</span>.langNone, )</code></li></ul></details></section>
     </div></div></div><p class="md-link"><a href="/docs/moe/0.4.0/index.md">View Markdown</a></p>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

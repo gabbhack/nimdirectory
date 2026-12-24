@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lorem](https://nimble.eu.org/pkg/lorem.md) | Selected | — | >= 1.4.0 | MIT | 2023-05-10 | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #random | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #random | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [anano](https://nimble.eu.org/pkg/anano.md) | #random | — | >= 1.6.0 | MIT | 2026-06-21 | 1
 [isaac](https://nimble.eu.org/pkg/isaac.md) | #random | — | — | MIT | 2026-07-15 | 0
 

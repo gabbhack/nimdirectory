@@ -18,7 +18,7 @@ Nimble: `nimble install vancode` · Atlas: `atlas use vancode`
 - Latest tag: 0.4.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 7
 - Documentation: unavailable
 
@@ -47,8 +47,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[vancode](https://nimble.eu.org/pkg/vancode.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-23 | 3
-[arturo](https://nimble.eu.org/pkg/arturo.md) | #vm | v0.11.1 | — | MIT | 2026-12-23 | 0
+[vancode](https://nimble.eu.org/pkg/vancode.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-24 | 3
+[arturo](https://nimble.eu.org/pkg/arturo.md) | #vm | v0.11.1 | — | MIT | 2026-12-24 | 0
 [NPython](https://nimble.eu.org/pkg/NPython.md) | #vm | v0.2.2 | > 2.0.8 | MIT | 2026-09-20 | 0
 [bassy](https://nimble.eu.org/pkg/bassy.md) | #vm | v0.1.0 | >= 2.2.10 | MIT | 2026-12-10 | 0
 
@@ -153,11 +153,11 @@ module.initSystemTypes()
 # Adding FFI procs for `echo`, overloaded for int and float: the same
 # name registered twice, dispatched by the runtime argument kind.
 script.addProc(module, "echo", @[paramDef("x", ttyInt)], ttyVoid,
-  proc (args: StackView, argc: int): Value =
+  proc (rt: Runtime, args: StackView, argc: int): Value =
     echo args[0].intVal)
 
 script.addProc(module, "echo", @[paramDef("x", ttyFloat)], ttyVoid,
-  proc (args: StackView, argc: int): Value =
+  proc (rt: Runtime, args: StackView, argc: int): Value =
     echo args[0].floatVal)
 
 # 4. Generate bytecode from AST
@@ -195,8 +195,7 @@ clue build examples/miniscript.nim && ./miniscript examples/fizzbuzz.ms
 
 Extending VanCode with Voodoo
 
-VanCode's frontend ast and codegen are open for extension without forking:
-
+VanCode's frontend ast and codegen are open for e
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/vancode/context.md)

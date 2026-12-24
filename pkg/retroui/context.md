@@ -15,11 +15,11 @@ Nimble: `nimble install retroui` · Atlas: `atlas use retroui`
 - License: MIT
 - Owner: foxoman
 - Author: Sultan Al Isaiee (@foxoman) &lt;sultan@foxoman.net>
-- Stable release: v0.99.47
-- Latest tag: v0.99.47
-- Development manifest: 0.99.47
+- Stable release: v0.99.48
+- Latest tag: v0.99.48
+- Development manifest: 0.99.48
 - Requires Nim: >= 2.4.4
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 30
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[retroui](https://nimble.eu.org/pkg/retroui.md) | Selected | v0.99.47 | >= 2.4.4 | MIT | 2026-12-23 | 0
+[retroui](https://nimble.eu.org/pkg/retroui.md) | Selected | v0.99.48 | >= 2.4.4 | MIT | 2026-12-24 | 0
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #ui | — | >= 2.0.0 | MIT | 2026-12-14 | 0
 [merenda](https://nimble.eu.org/pkg/merenda.md) | #ui | v0.40.0 | >= 2.4.4 | BSD-3-Clause | 2026-12-24 | 0
 [nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | #ui | — | >= 2.4.0 | MIT | 2026-12-24 | 1
@@ -105,6 +105,8 @@ retrokit doctor | what this machine has, what is missing and how to get it
 
 retrokit run --watch app.nim | builds again and shows the new window on every save
 
+retrokit check app.nim | your app looked over, on a desktop and a phone: words cut or pale, sizes wrong, controls with no name; --fix
+
 retrokit designer app.nim | your file's windows drawn with the real controls: drag, drop, set, and the same file is written
 
 retrokit small app.nim | the smallest full build; retrokit tiny app.nim smaller still
@@ -157,8 +159,9 @@ they may (Looks).
 
 - Small and light. Hello is one file of 4.4 MB with every look, its fonts and
 icons, the GPU's drawing and the inspector in it, and holds 11 MB while it runs
-(3.3 MB of its own). retrokit small --lean makes it 2.3 MB, retrokit tiny 1.2 MB
-(0.5 MB to download, 1.9 MB of memory of its own)
+(3.3 MB of its own). retrokit small --lean makes it 2.3 MB, retrokit tiny under 1 MB
+(0.4 MB to download, 1.9 MB of memory of its own; an APK of 0.7 MB), 1.4 with the
+graphics card's drawing
 (Speed and size).
 
 - Quick under a finger. Only what changed is drawn, on the processor or
@@ -166,9 +169,9 @@ with the system's own GPU API (Vulkan, Direct3D 12, Metal, WebGPU). A frame of
 the kit allocates nothing.
 
 - For everyone. Screen readers on every platform, the keyboard for
-everything, input methods, Arabic and other right to left languages, the
-user's own text size and contrast -- with nothing for you to do but label a
-box.
+everything, input methods, Arabic and other right to left languages, India's
+scripts, spelling, the user's own text size and contrast -- with nothing for
+you to do but label a box.
 
 - The system's features, one call each. Notifications, sharing, the tray,
 links, files, sign-in, updates, background work, purchases. And any API the

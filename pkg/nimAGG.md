@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimAGG](https://nimble.eu.org/pkg/nimAGG.md) | Selected | — | — | MIT | 2019-05-30 | 0
-[figdraw](https://nimble.eu.org/pkg/figdraw.md) | #renderer | v0.54.0 | >= 2.2.12 | MIT | 2026-12-18 | 0
+[figdraw](https://nimble.eu.org/pkg/figdraw.md) | #renderer | v0.54.0 | >= 2.2.12 | MIT | 2026-12-18 | 1
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #2d | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
 [nim2d](https://nimble.eu.org/pkg/nim2d.md) | #2d | — | >= 2.0.0 | zlib | 2026-07-10 | 0
 

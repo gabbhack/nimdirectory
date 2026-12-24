@@ -1,67 +1,90 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>inim 0.6.1 API · Nim Directory</title>
-  <meta name="description" content="inim 0.6.1 API reference. 2 modules and 8 exported symbols. Source index.">
-  <link rel="canonical" href="https://nimble.eu.org/docs/inim/0.6.1/">
-  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/inim/0.6.1/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="inim 0.6.1 API · Nim Directory">
-  <meta property="og:description" content="inim 0.6.1 API reference. 2 modules and 8 exported symbols. Source index.">
-  <meta property="og:url" content="https://nimble.eu.org/docs/inim/0.6.1/">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="inim 0.6.1 API · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="inim 0.6.1 API · Nim Directory">
-  <meta name="twitter:description" content="inim 0.6.1 API reference. 2 modules and 8 exported symbols. Source index.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="inim 0.6.1 API · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <div class="docs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>inim 0.6.1 API · Nim Directory</title>
+    <meta name="description" content="inim 0.6.1 API reference. 2 modules and 8 exported symbols. Source index.">
+    <link rel="canonical" href="https://nimble.eu.org/docs/inim/0.6.1/">
+    <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/inim/0.6.1/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="inim 0.6.1 API · Nim Directory">
+    <meta property="og:description" content="inim 0.6.1 API reference. 2 modules and 8 exported symbols. Source index.">
+    <meta property="og:url" content="https://nimble.eu.org/docs/inim/0.6.1/">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="inim 0.6.1 API · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="inim 0.6.1 API · Nim Directory">
+    <meta name="twitter:description" content="inim 0.6.1 API reference. 2 modules and 8 exported symbols. Source index.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="inim 0.6.1 API · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/pkg/inim.html">inim</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
     <h1>inim</h1><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/inim/devel/">devel</a><a href="/docs/inim/1.0.0/">1.0.0</a><strong aria-current="page">0.6.1</strong></nav>
     <p>Source index · <a href="https://github.com/inim-repl/INim/tree/1d7dfa91265be4ab1252b6fa29a3b583683e947e">1d7dfa9126</a></p>
@@ -98,24 +121,24 @@
   prompt*: <span class="hljs-type">string</span>
   withTools*: <span class="hljs-type">bool</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> `$`(a: <span class="hljs-type">App</span>): <span class="hljs-type">string</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> app: <span class="hljs-type">App</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> indentSpaces = <span class="hljs-string">&quot;  &quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">const</span> <span class="hljs-type">ConfigDir</span> = getConfigDir() / <span class="hljs-string">&quot;inim&quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">const</span> <span class="hljs-type">RcFilePath</span> = <span class="hljs-type">ConfigDir</span> / <span class="hljs-string">&quot;inim.ini&quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">let</span> bufferSource = getTempDir() &amp; <span class="hljs-string">&quot;inim_&quot;</span> &amp; $uniquePrefix &amp; <span class="hljs-string">&quot;.nim&quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">let</span> validCodeSource = getTempDir() &amp; <span class="hljs-string">&quot;inimvc_&quot;</span> &amp; $uniquePrefix &amp; <span class="hljs-string">&quot;.nim&quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">let</span> tmpHistory = getTempDir() &amp; <span class="hljs-string">&quot;inim_history_&quot;</span> &amp; $uniquePrefix &amp; <span class="hljs-string">&quot;.nim&quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> currentExpression = <span class="hljs-string">&quot;&quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> currentOutputLine = <span class="hljs-number">0</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> validCode = <span class="hljs-string">&quot;&quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> tempIndentCode = <span class="hljs-string">&quot;&quot;</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> indentLevel = <span class="hljs-number">0</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> previouslyIndented = <span class="hljs-literal">false</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> sessionNoAutoIndent = <span class="hljs-literal">false</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">var</span> buffer: <span class="hljs-type">File</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> getNimVersion(): <span class="hljs-type">string</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> welcomeScreen()</code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> cleanExit(exitCode = <span class="hljs-number">0</span>)</code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> getFileData(path: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> init(preload = <span class="hljs-string">&quot;&quot;</span>)</code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> hasIndentTrigger(line: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> initApp(nim, srcFile: <span class="hljs-type">string</span>, showHeader: <span class="hljs-type">bool</span>, flags = <span class="hljs-string">&quot;&quot;</span>, rcFilePath = <span class="hljs-type">RcFilePath</span>, showColor = <span class="hljs-literal">true</span>, noAutoIndent = <span class="hljs-literal">false</span>): <span class="hljs-type">App</span></code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> runCodeAndExit()</code></li><li><code>+ inimpkg/logic.nim · <span class="hljs-keyword">proc</span> doRepl()</code></li></ul></details></section>
     </div></div></div><p class="md-link"><a href="/docs/inim/0.6.1/index.md">View Markdown</a></p>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

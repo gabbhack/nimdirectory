@@ -33,7 +33,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [https&#58;//github.com/fox0430/reni >= 0.2.0](https://nimble.eu.org/pkg/reni.md)
 - [https&#58;//github.com/guzba/zippy#cd562ba](https://nimble.eu.org/pkg/zippy.md)
 
-[Direct dependents: 0](https://nimble.eu.org/api/v1/packages/matter/dependents.json)
+[Direct dependents: 1](https://nimble.eu.org/api/v1/packages/matter/dependents.json)
 
 ## API and examples
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[matter](https://nimble.eu.org/pkg/matter.md) | Selected | v0.6.3 | >= 2.0.0 | MIT | 2026-12-04 | 0
+[matter](https://nimble.eu.org/pkg/matter.md) | Selected | v0.6.3 | >= 2.0.0 | MIT | 2026-12-04 | 1
 [textmate](https://nimble.eu.org/pkg/textmate.md) | #textmate | — | >= 2.0.0 | MIT | 2026-05-03 | 0
 [lrparser](https://nimble.eu.org/pkg/lrparser.md) | #tokenizer | — | >= 1.4.0 | MIT | 2022-01-21 | 0
 [sonaliwan](https://nimble.eu.org/pkg/sonaliwan.md) | #grammar | — | >= 2.2.10 | CC BY-NC-SA 4.0 | 2026-09-06 | 0

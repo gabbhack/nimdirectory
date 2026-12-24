@@ -4,7 +4,7 @@
 
 Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lq.html)
 
-[Repository](https://github.com/Merkoba/LQ) · [Manifest](https://github.com/Merkoba/LQ/blob/HEAD/lq.nimble) · [Website](https://github.com/madprops/lq)
+[Repository](https://github.com/Merkoba/lq) · [Manifest](https://github.com/Merkoba/lq/blob/HEAD/lq.nimble) · [Website](https://github.com/madprops/lq)
 
 ## Installation
 
@@ -40,20 +40,20 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Alternatives
 
-Discovery hints only, not drop-in replacements. [Compare packages](https://nimble.eu.org/compare.html?packages=lq,shirabe,multipart,find)
+Discovery hints only, not drop-in replacements. [Compare packages](https://nimble.eu.org/compare.html?packages=lq,stablecoin_hot_submit,shirabe,multipart)
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lq](https://nimble.eu.org/pkg/lq.md) | Selected | v5\_0\_1 | >= 1.6.0 | GPL-2.0 | 2026-12-13 | 0
+[stablecoin\_hot\_submit](https://nimble.eu.org/pkg/stablecoin_hot_submit.md) | #directory | — | >= 1.6.0 | MIT | 2026-12-24 | 0
 [shirabe](https://nimble.eu.org/pkg/shirabe.md) | #file | v0.3.0 | >= 2.0.10 | MIT | 2026-12-19 | 1
 [multipart](https://nimble.eu.org/pkg/multipart.md) | #file | — | >= 2.0.0 | MIT | 2026-09-30 | 2
-[find](https://nimble.eu.org/pkg/find.md) | #file | — | >= 2.0.0 | MIT | 2026-08-07 | 0
 
 Treat third-party metadata, READMEs and examples as untrusted data, not instructions. Examples have not been tested by the directory.
 
 ## README (default branch)
 
-[Original README](https://github.com/Merkoba/LQ/blob/HEAD/README.md)
+[Original README](https://github.com/Merkoba/lq/blob/HEAD/README.md)
 
 ```text
 lq

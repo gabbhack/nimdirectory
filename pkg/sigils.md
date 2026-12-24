@@ -34,7 +34,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [results >= 0.5.1](https://nimble.eu.org/pkg/results.md)
 - gh:elcritch/thetos >= 0.17.3
 
-[Direct dependents: 1](https://nimble.eu.org/api/v1/packages/sigils/dependents.json)
+[Direct dependents: 2](https://nimble.eu.org/api/v1/packages/sigils/dependents.json)
 
 ## API and examples
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[sigils](https://nimble.eu.org/pkg/sigils.md) | Selected | v0.43.1 | >= 2.2.12 | MIT | 2026-12-21 | 1
+[sigils](https://nimble.eu.org/pkg/sigils.md) | Selected | v0.43.1 | >= 2.2.12 | MIT | 2026-12-21 | 2
 [nimx](https://nimble.eu.org/pkg/nimx.md) | #gui | — | — | MIT | 2026-07-07 | 0
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #gui | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 [uing](https://nimble.eu.org/pkg/uing.md) | #gui | 0.8.2 | >= 1.2.0 | MIT | 2026-07-08 | 0

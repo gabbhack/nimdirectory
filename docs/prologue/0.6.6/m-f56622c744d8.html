@@ -1,71 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>prologue/signing/signingbase · prologue 0.6.6 · Nim Directory</title>
-  <meta name="description" content="prologue/signing/signingbase in prologue 0.6.6. 4 API symbols, signatures and source links.">
-  <link rel="canonical" href="https://nimble.eu.org/docs/prologue/0.6.6/m-f56622c744d8.html">
-  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/prologue/0.6.6/m-f56622c744d8.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="prologue/signing/signingbase · prologue 0.6.6 · Nim Directory">
-  <meta property="og:description" content="prologue/signing/signingbase in prologue 0.6.6. 4 API symbols, signatures and source links.">
-  <meta property="og:url" content="https://nimble.eu.org/docs/prologue/0.6.6/m-f56622c744d8.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="prologue/signing/signingbase · prologue 0.6.6 · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="prologue/signing/signingbase · prologue 0.6.6 · Nim Directory">
-  <meta name="twitter:description" content="prologue/signing/signingbase in prologue 0.6.6. 4 API symbols, signatures and source links.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="prologue/signing/signingbase · prologue 0.6.6 · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <div class="docs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>prologue/signing/signingbase · prologue 0.6.6 · Nim Directory</title>
+    <meta name="description" content="prologue/signing/signingbase in prologue 0.6.6. 4 API symbols, signatures and source links.">
+    <link rel="canonical" href="https://nimble.eu.org/docs/prologue/0.6.6/m-f56622c744d8.html">
+    <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/prologue/0.6.6/m-f56622c744d8.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="prologue/signing/signingbase · prologue 0.6.6 · Nim Directory">
+    <meta property="og:description" content="prologue/signing/signingbase in prologue 0.6.6. 4 API symbols, signatures and source links.">
+    <meta property="og:url" content="https://nimble.eu.org/docs/prologue/0.6.6/m-f56622c744d8.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="prologue/signing/signingbase · prologue 0.6.6 · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="prologue/signing/signingbase · prologue 0.6.6 · Nim Directory">
+    <meta name="twitter:description" content="prologue/signing/signingbase in prologue 0.6.6. 4 API symbols, signatures and source links.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="prologue/signing/signingbase · prologue 0.6.6 · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/prologue/0.6.6/">prologue 0.6.6</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
     <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/prologue/devel/m-f56622c744d8.html">devel</a><a href="/docs/prologue/0.6.8/m-f56622c744d8.html">0.6.8</a><strong aria-current="page">0.6.6</strong></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li></ul></nav>
-      <details><summary>All modules · 49</summary><ul class="docs-list"><li><a href="/docs/prologue/0.6.6/m-55b1c05472f7.html">prologue/auth/auth</a></li><li><a href="/docs/prologue/0.6.6/m-cc1661957223.html">prologue/auth/users</a></li><li><a href="/docs/prologue/0.6.6/m-76fc6e309414.html">prologue/cache/lfucache</a></li><li><a href="/docs/prologue/0.6.6/m-fb4e8c6c28fe.html">prologue/cache/lrucache</a></li><li><a href="/docs/prologue/0.6.6/m-578d2b09cf69.html">prologue/core/application</a></li><li><a href="/docs/prologue/0.6.6/m-bc7a55345d0f.html">prologue/core/async/sync</a></li><li><a href="/docs/prologue/0.6.6/m-835bb824494f.html">prologue/core/beast/request</a></li><li><a href="/docs/prologue/0.6.6/m-9df85c394c9f.html">prologue/core/beast/server</a></li><li><a href="/docs/prologue/0.6.6/m-a56955f6ebca.html">prologue/core/configure</a></li><li><a href="/docs/prologue/0.6.6/m-f72904f8a7f3.html">prologue/core/constants</a></li><li><a href="/docs/prologue/0.6.6/m-b61f73882b49.html">prologue/core/context</a></li><li><a href="/docs/prologue/0.6.6/m-6ee2b9e2d9af.html">prologue/core/encode</a></li><li><a href="/docs/prologue/0.6.6/m-0db61dd3fc5b.html">prologue/core/form</a></li><li><a href="/docs/prologue/0.6.6/m-e0e1b4980c11.html">prologue/core/group</a></li><li><a href="/docs/prologue/0.6.6/m-83860df7e466.html">prologue/core/httpcore/httplogue</a></li><li><a href="/docs/prologue/0.6.6/m-44287dd7bdfa.html">prologue/core/httpexception</a></li><li><a href="/docs/prologue/0.6.6/m-31862b0c3a1d.html">prologue/core/middlewaresbase</a></li><li><a href="/docs/prologue/0.6.6/m-7a662e222afc.html">prologue/core/naive/request</a></li><li><a href="/docs/prologue/0.6.6/m-3c4a4bd3cd5b.html">prologue/core/naive/server</a></li><li><a href="/docs/prologue/0.6.6/m-c0fc8043809e.html">prologue/core/nativesettings</a></li><li><a href="/docs/prologue/0.6.6/m-92414855e5df.html">prologue/core/pages</a></li><li><a href="/docs/prologue/0.6.6/m-e49ec3809569.html">prologue/core/request</a></li><li><a href="/docs/prologue/0.6.6/m-17a55c4d45f5.html">prologue/core/response</a></li><li><a href="/docs/prologue/0.6.6/m-ce3b8a3eac35.html">prologue/core/route</a></li><li><a href="/docs/prologue/0.6.6/m-36fbeb61aad2.html">prologue/core/server</a></li><li><a href="/docs/prologue/0.6.6/m-67606ff220b5.html">prologue/core/types</a></li><li><a href="/docs/prologue/0.6.6/m-cc2ab9711f32.html">prologue/core/uid</a></li><li><a href="/docs/prologue/0.6.6/m-6c86fdc6758c.html">prologue/core/urandom</a></li><li><a href="/docs/prologue/0.6.6/m-375803350bfc.html">prologue/core/utils</a></li><li><a href="/docs/prologue/0.6.6/m-254f560092ab.html">prologue/i18n/i18n</a></li><li><a href="/docs/prologue/0.6.6/m-480cfd36d5b1.html">prologue/middlewares/auth</a></li><li><a href="/docs/prologue/0.6.6/m-a886dae318f3.html">prologue/middlewares/clickjacking</a></li><li><a href="/docs/prologue/0.6.6/m-d126523774a2.html">prologue/middlewares/cors</a></li><li><a href="/docs/prologue/0.6.6/m-318d9c57fc81.html">prologue/middlewares/csrf</a></li><li><a href="/docs/prologue/0.6.6/m-878377dddb9b.html">prologue/middlewares/sessions/memorysession</a></li><li><a href="/docs/prologue/0.6.6/m-5a27de57c363.html">prologue/middlewares/sessions/redissession</a></li><li><a href="/docs/prologue/0.6.6/m-3f89a0d4334d.html">prologue/middlewares/sessions/sessionsbase</a></li><li><a href="/docs/prologue/0.6.6/m-11d81b5db94e.html">prologue/middlewares/sessions/signedcookiesession</a></li><li><a href="/docs/prologue/0.6.6/m-ed3c3b060811.html">prologue/middlewares/staticfile</a></li><li><a href="/docs/prologue/0.6.6/m-6359a3b4f7bb.html">prologue/middlewares/staticfilevirtualpath</a></li><li><a href="/docs/prologue/0.6.6/m-97cd3829781b.html">prologue/middlewares/utils</a></li><li><a href="/docs/prologue/0.6.6/m-95d21b44abb3.html">prologue/mocking/mocking</a></li><li><a href="/docs/prologue/0.6.6/m-3a17b19f7084.html">prologue/openapi/openapi</a></li><li><a href="/docs/prologue/0.6.6/m-4000cc7a875f.html">prologue/security/hasher</a></li><li><a href="/docs/prologue/0.6.6/m-b0272fdb66d8.html">prologue/signing/signing</a></li><li><a href="/docs/prologue/0.6.6/m-f56622c744d8.html">prologue/signing/signingbase</a></li><li><a href="/docs/prologue/0.6.6/m-a0106cf33851.html">prologue/validater/basic</a></li><li><a href="/docs/prologue/0.6.6/m-aadd822ea0ae.html">prologue/validater/validater</a></li><li><a href="/docs/prologue/0.6.6/m-037b4c2f743b.html">prologue/websocket/websocket</a></li></ul></details>
+      <details id="docs-modules"><summary>All modules · 49</summary><a href="/docs/prologue/0.6.6/">Module index</a></details>
     </aside>
     <article><h1>prologue/signing/signingbase</h1><p>Source index · <a href="https://github.com/planety/prologue/blob/81c8c1d7c7f4947c28eeeac55648f6edd1be37f1/src/prologue/signing/signingbase.nim">View source ↗</a></p>
     
@@ -89,24 +112,24 @@
         
       </div></section>
     </article></div></div><p class="md-link"><a href="/docs/prologue/0.6.6/m-f56622c744d8.md">View Markdown</a></p>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

@@ -1,71 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>weave/parallel_tasks · weave 0.4.10 · Nim Directory</title>
-  <meta name="description" content="weave/parallel_tasks in weave 0.4.10. 3 API symbols, signatures and source links.">
-  <link rel="canonical" href="https://nimble.eu.org/docs/weave/0.4.10/m-fe483cbe08b8.html">
-  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/weave/0.4.10/m-fe483cbe08b8.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="weave/parallel_tasks · weave 0.4.10 · Nim Directory">
-  <meta property="og:description" content="weave/parallel_tasks in weave 0.4.10. 3 API symbols, signatures and source links.">
-  <meta property="og:url" content="https://nimble.eu.org/docs/weave/0.4.10/m-fe483cbe08b8.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="weave/parallel_tasks · weave 0.4.10 · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="weave/parallel_tasks · weave 0.4.10 · Nim Directory">
-  <meta name="twitter:description" content="weave/parallel_tasks in weave 0.4.10. 3 API symbols, signatures and source links.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="weave/parallel_tasks · weave 0.4.10 · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <div class="docs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>weave/parallel_tasks · weave 0.4.10 · Nim Directory</title>
+    <meta name="description" content="weave/parallel_tasks in weave 0.4.10. 3 API symbols, signatures and source links.">
+    <link rel="canonical" href="https://nimble.eu.org/docs/weave/0.4.10/m-fe483cbe08b8.html">
+    <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/weave/0.4.10/m-fe483cbe08b8.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="weave/parallel_tasks · weave 0.4.10 · Nim Directory">
+    <meta property="og:description" content="weave/parallel_tasks in weave 0.4.10. 3 API symbols, signatures and source links.">
+    <meta property="og:url" content="https://nimble.eu.org/docs/weave/0.4.10/m-fe483cbe08b8.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="weave/parallel_tasks · weave 0.4.10 · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="weave/parallel_tasks · weave 0.4.10 · Nim Directory">
+    <meta name="twitter:description" content="weave/parallel_tasks in weave 0.4.10. 3 API symbols, signatures and source links.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="weave/parallel_tasks · weave 0.4.10 · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/weave/0.4.10/">weave 0.4.10</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
     <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/weave/devel/m-fe483cbe08b8.html">devel</a><strong aria-current="page">0.4.10</strong><a href="/docs/weave/0.4.0/m-fe483cbe08b8.html">0.4.0</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-macro">Macros</a><small>3</small></li></ul></nav>
-      <details><summary>All modules · 50</summary><ul class="docs-list"><li><a href="/docs/weave/0.4.10/m-e4a4b383e355.html">weave/config</a></li><li><a href="/docs/weave/0.4.10/m-9faa386d085d.html">weave/contexts</a></li><li><a href="/docs/weave/0.4.10/m-c937ac17e788.html">weave/cross_thread_com/channels_mpsc_unbounded_batch</a></li><li><a href="/docs/weave/0.4.10/m-6b95574ba15d.html">weave/cross_thread_com/channels_spsc_single</a></li><li><a href="/docs/weave/0.4.10/m-980e9101a8d3.html">weave/cross_thread_com/channels_spsc_single_ptr</a></li><li><a href="/docs/weave/0.4.10/m-8ca8802612f1.html">weave/cross_thread_com/event_notifiers</a></li><li><a href="/docs/weave/0.4.10/m-669f9a1a138f.html">weave/cross_thread_com/flow_events</a></li><li><a href="/docs/weave/0.4.10/m-5ea8bcc2b085.html">weave/cross_thread_com/scoped_barriers</a></li><li><a href="/docs/weave/0.4.10/m-c7e7c6fc13e4.html">weave/datatypes/binary_worker_trees</a></li><li><a href="/docs/weave/0.4.10/m-20809f7e819a.html">weave/datatypes/bounded_queues</a></li><li><a href="/docs/weave/0.4.10/m-dc6a8b500a4b.html">weave/datatypes/context_global</a></li><li><a href="/docs/weave/0.4.10/m-8599b4f2675a.html">weave/datatypes/context_thread_local</a></li><li><a href="/docs/weave/0.4.10/m-527ae46cea1b.html">weave/datatypes/flowvars</a></li><li><a href="/docs/weave/0.4.10/m-a5afbd210204.html">weave/datatypes/prell_deques</a></li><li><a href="/docs/weave/0.4.10/m-bc8e0ce6351b.html">weave/datatypes/sparsesets</a></li><li><a href="/docs/weave/0.4.10/m-c2f6628e28e1.html">weave/datatypes/sync_types</a></li><li><a href="/docs/weave/0.4.10/m-dd7354152ba7.html">weave/executor</a></li><li><a href="/docs/weave/0.4.10/m-c62569241fd1.html">weave/instrumentation/contracts</a></li><li><a href="/docs/weave/0.4.10/m-007e5e6ce2f4.html">weave/instrumentation/loggers</a></li><li><a href="/docs/weave/0.4.10/m-6324e78f8a6a.html">weave/instrumentation/sanitizers</a></li><li><a href="/docs/weave/0.4.10/m-caa27a493bab.html">weave/instrumentation/timers</a></li><li><a href="/docs/weave/0.4.10/m-54c098440a0a.html">weave/loop_splitting</a></li><li><a href="/docs/weave/0.4.10/m-19af32d38daa.html">weave/memory/allocs</a></li><li><a href="/docs/weave/0.4.10/m-cf12d4fdc6c4.html">weave/memory/lookaside_lists</a></li><li><a href="/docs/weave/0.4.10/m-5cbc919ae339.html">weave/memory/memory_pools</a></li><li><a href="/docs/weave/0.4.10/m-375fb5da2bb0.html">weave/memory/persistacks</a></li><li><a href="/docs/weave/0.4.10/m-066e2ea5f9f8.html">weave/parallel_for</a></li><li><a href="/docs/weave/0.4.10/m-c3f5421a2020.html">weave/parallel_for_staged</a></li><li><a href="/docs/weave/0.4.10/m-41bcdee107c3.html">weave/parallel_jobs</a></li><li><a href="/docs/weave/0.4.10/m-c32d61d14806.html">weave/parallel_macros</a></li><li><a href="/docs/weave/0.4.10/m-53b0f27f941e.html">weave/parallel_reduce</a></li><li><a href="/docs/weave/0.4.10/m-fe483cbe08b8.html">weave/parallel_tasks</a></li><li><a href="/docs/weave/0.4.10/m-827b706d6048.html">weave/primitives/affinity_posix</a></li><li><a href="/docs/weave/0.4.10/m-f20e1c457774.html">weave/primitives/affinity_windows</a></li><li><a href="/docs/weave/0.4.10/m-5dbcd8539626.html">weave/primitives/barriers_macos</a></li><li><a href="/docs/weave/0.4.10/m-245af03b6c0f.html">weave/primitives/barriers_windows</a></li><li><a href="/docs/weave/0.4.10/m-cdfaabe40291.html">weave/primitives/compiler_optimization_hints</a></li><li><a href="/docs/weave/0.4.10/m-1bd96f0d1dea.html">weave/primitives/futex_linux</a></li><li><a href="/docs/weave/0.4.10/m-0b3e9cda0753.html">weave/primitives/futex_windows</a></li><li><a href="/docs/weave/0.4.10/m-ffafb2212169.html">weave/random/rng</a></li><li><a href="/docs/weave/0.4.10/m-58c9cd11775a.html">weave/runtime</a></li><li><a href="/docs/weave/0.4.10/m-b13929fb2fff.html">weave/scheduler</a></li><li><a href="/docs/weave/0.4.10/m-5684ed09fab1.html">weave/signals</a></li><li><a href="/docs/weave/0.4.10/m-483c7aaf2d91.html">weave/state_machines/dispatch_events</a></li><li><a href="/docs/weave/0.4.10/m-458a781921ab.html">weave/state_machines/sync</a></li><li><a href="/docs/weave/0.4.10/m-b27faaafff92.html">weave/state_machines/sync_scope</a></li><li><a href="/docs/weave/0.4.10/m-1d81b5079074.html">weave/targets</a></li><li><a href="/docs/weave/0.4.10/m-2e53ab8feebb.html">weave/thieves</a></li><li><a href="/docs/weave/0.4.10/m-fe85bd277785.html">weave/victims</a></li><li><a href="/docs/weave/0.4.10/m-b351a60abb69.html">weave/workers</a></li></ul></details>
+      <details id="docs-modules"><summary>All modules · 50</summary><a href="/docs/weave/0.4.10/">Module index</a></details>
     </aside>
     <article><h1>weave/parallel_tasks</h1><p>Source index · <a href="https://github.com/mratsim/weave/blob/b6255afa5816ee431dbf2f59cc6bc605d8d657b8/weave/parallel_tasks.nim">View source ↗</a></p>
     
@@ -114,24 +137,24 @@ Ensure that before syncing on the flowvar of a triggered spawn,
 its event can be triggered or you will deadlock.</div>
       </div></section>
     </article></div></div><p class="md-link"><a href="/docs/weave/0.4.10/m-fe483cbe08b8.md">View Markdown</a></p>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

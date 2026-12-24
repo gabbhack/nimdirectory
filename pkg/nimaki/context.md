@@ -20,7 +20,7 @@ Nimble: `nimble install nimaki` · Atlas: `atlas use nimaki`
 - Development manifest: 0.4.0
 - Requires Nim: >= 2.2.4
 - Last commit date: 2026-12-22
-- Stars: 4
+- Stars: 5
 - Documentation: unavailable
 
 Tags: [mermaid](https://nimble.eu.org/categories/mermaid.md), [diagram](https://nimble.eu.org/categories/diagram.md), [svg](https://nimble.eu.org/categories/svg.md), [renderer](https://nimble.eu.org/categories/renderer.md), [javascript](https://nimble.eu.org/categories/javascript.md), [library](https://nimble.eu.org/categories/library.md)

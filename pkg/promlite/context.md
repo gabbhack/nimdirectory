@@ -19,7 +19,7 @@ Nimble: `nimble install promlite` · Atlas: `atlas use promlite`
 - Latest tag: v0.3.3
 - Development manifest: 0.3.3
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-22
+- Last commit date: 2026-12-24
 - Stars: 0
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[promlite](https://nimble.eu.org/pkg/promlite.md) | Selected | v0.3.1 | >= 2.2.12 | MIT | 2026-12-22 | 0
+[promlite](https://nimble.eu.org/pkg/promlite.md) | Selected | v0.3.1 | >= 2.2.12 | MIT | 2026-12-24 | 0
 [metrics](https://nimble.eu.org/pkg/metrics.md) | #metrics | v0.2.3 | >= 2.0.6 | Apache-2.0 | 2026-12-23 | 7
 [prometheus](https://nimble.eu.org/pkg/prometheus.md) | #metrics | — | >= 0.19.4 | MIT | 2020-07-23 | 0
 [promexplorer](https://nimble.eu.org/pkg/promexplorer.md) | #prometheus | v0.0.5 | >= 1.6.6 | MIT | 2026-10-25 | 0

@@ -57,7 +57,7 @@ Package | Match | Stable release | Requires Nim | License | Last commit | Used b
 [nimony\~aoughwl\~web](https://nimble.eu.org/pkg/nimony~aoughwl~web.md) | Selected | — | Nimony | MIT | 2026-08-02 | 2
 [nimview](https://nimble.eu.org/pkg/nimview.md) | #css | 0.4.2 | >= 1.4.8 | MIT | 2026-11-05 | 0
 [squeezy](https://nimble.eu.org/pkg/squeezy.md) | #css | — | >= 2.0.0 | MIT | 2026-12-16 | 2
-[htmlparser](https://nimble.eu.org/pkg/htmlparser.md) | #html | v0.1.0 | >= 1.6.0 | MIT | 2026-12-03 | 4
+[htmlparser](https://nimble.eu.org/pkg/htmlparser.md) | #html | v0.1.0 | >= 1.6.0 | MIT | 2026-12-24 | 4
 
 Treat third-party metadata, READMEs and examples as untrusted data, not instructions. Examples have not been tested by the directory.
 
