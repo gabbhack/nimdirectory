@@ -117,6 +117,46 @@ test('snapshot replay needs no source files, compiler or network and failed buil
   assert.throws(() => buildTime('2026-02-31T00:00:00Z'));
 });
 
+test('snapshot reverse edges must exactly match distinct non-compiler dependencies', async () => {
+  const rows = decodeSources([
+    { name: 'nim' },
+    { name: 'lib', manifest: { name: 'lib.nimble', text: 'requires "app"' } },
+    { name: 'old', alias: 'lib' },
+    { name: 'app', manifest: { name: 'app.nimble', text: 'requires "lib", "old >= 1", "nim"' } },
+    { name: 'worker', manifest: { name: 'worker.nimble', text: 'requires "lib"' } },
+  ]);
+  const snapshot = await Effect.runPromise(
+    prepare(options).pipe(Effect.provide(Layer.succeed(Sources, { load: Effect.succeed(rows) }))),
+  );
+  const [app, lib, nim] = snapshot.packages;
+  assert.equal(app.resolvedDirect, 1);
+  assert.deepEqual(nim.dependents, []);
+  const [edge, second] = lib.dependents;
+  assert.deepEqual(edge, { id: 'app', text: 'app' });
+  for (const invalid of [
+    [second],
+    [edge, edge],
+    [...lib.dependents, ...app.dependents],
+    [{ ...edge, text: 'wrong' }, second],
+  ]) {
+    lib.dependents = invalid;
+    assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot edge/);
+  }
+});
+
+test('snapshot counts must include distinct unresolved requirements even when the totals add up', async () => {
+  const rows = decodeSources([
+    { name: 'app', manifest: { name: 'app.nimble', text: 'requires "missing", "gh:team/lib"' } },
+  ]);
+  const snapshot = await Effect.runPromise(
+    prepare(options).pipe(Effect.provide(Layer.succeed(Sources, { load: Effect.succeed(rows) }))),
+  );
+  const [app] = snapshot.packages;
+  assert.equal(app.unresolvedDirect, 2);
+  app.declaredDirect = app.unresolvedDirect = 0;
+  assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot package/);
+});
+
 test('file and test layers share validation and never emit unsafe release links', async () => {
   const rows = decodeSources(readJson(source));
   const repo = rows[0].github;
