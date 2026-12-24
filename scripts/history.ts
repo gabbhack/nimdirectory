@@ -55,7 +55,7 @@ export interface Stats {
 // day replaces that sample, including when a partial run is repaired.
 const week = (day: string) => Math.floor((Date.parse(day) / 86400000 + 3) / 7);
 const month = (day: string) => day.slice(0, 7);
-const method = 3; // Resolve gh:owner/repository and classify compiler requirements.
+const method = 4; // Literal requirements can span block comments.
 
 function record<T extends DatedRow>(rows: T[] = [], row: T, period?: (day: string) => string | number) {
   const previous = rows.at(-1)?.[0];
