@@ -1,0 +1,21 @@
+import { Effect } from 'effect';
+import { projects } from './docs-worker.ts';
+import { readJson } from './snapshot.ts';
+import { collect, decodeSources } from './sources.ts';
+import { asOf } from './time.ts';
+
+function hasProjects() {
+  try {
+    return projects(decodeSources(readJson('.cache/sources.json'))).length > 0;
+  } catch {
+    return false;
+  }
+}
+
+if (import.meta.main && !hasProjects()) {
+  console.log('Collecting public metadata for the documentation worker');
+  const stop = new AbortController();
+  process.once('SIGINT', () => stop.abort());
+  process.once('SIGTERM', () => stop.abort());
+  await Effect.runPromise(collect(asOf), { signal: stop.signal });
+}
