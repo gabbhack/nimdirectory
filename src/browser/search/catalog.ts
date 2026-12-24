@@ -39,14 +39,19 @@ export async function load<T>(file: string): Promise<T> {
   return response.json();
 }
 
-let initial: Promise<{ all: Package[]; nimony: Package[] }>;
-let catalog: Promise<Package[]>;
-let api: Promise<ApiSymbol[]>;
-let links: Promise<SymbolLink[]>;
-let snippets: Promise<Example[]>;
+function cached<T>(file: string) {
+  let request: Promise<T> | undefined;
+  return () => {
+    request ??= load<T>(file).catch((error) => {
+      request = undefined;
+      throw error;
+    });
+    return request;
+  };
+}
 
-export const initialCatalog = () => (initial ??= load('initial'));
-export const fullCatalog = () => (catalog ??= load('packages'));
-export const symbols = () => (api ??= load<ApiSymbol[]>('symbols'));
-export const symbolLinks = () => (links ??= load<SymbolLink[]>('symbolLinks'));
-export const examples = () => (snippets ??= load('examples'));
+export const initialCatalog = cached<{ all: Package[]; nimony: Package[] }>('initial');
+export const fullCatalog = cached<Package[]>('packages');
+export const symbols = cached<ApiSymbol[]>('symbols');
+export const symbolLinks = cached<SymbolLink[]>('symbolLinks');
+export const examples = cached<Example[]>('examples');

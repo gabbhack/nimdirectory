@@ -20,7 +20,7 @@ interface Pagefind {
   ): Promise<{ results: Hit[]; filters: { catalogId?: Record<string, number> } }>;
 }
 
-let hitMapRequest: Promise<Map<string, Package>>;
+let hitMapRequest: Promise<Map<string, Package>> | undefined;
 let fuse: Fuse<Package>;
 
 async function metadata(q: string, packages: Package[]) {
@@ -64,7 +64,10 @@ async function indexPackages(pagefind: Pagefind, packages: Package[]) {
 async function textSearch(q: string, packages: Package[]) {
   const url = '/pagefind/pagefind.js';
   const pagefind: Pagefind = await import(url);
-  hitMapRequest ??= indexPackages(pagefind, packages);
+  hitMapRequest ??= indexPackages(pagefind, packages).catch((error) => {
+    hitMapRequest = undefined;
+    throw error;
+  });
   const byHit = await hitMapRequest;
   const { results } = await pagefind.search(q);
   const hits = new Map<Package, Hit>();
