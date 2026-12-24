@@ -127,8 +127,8 @@ export function dependencyUrl(dep: Dependency) {
 }
 
 function repositoryKey(url: string) {
-  const [base, subdir] = url.toLowerCase().split('?subdir=');
-  return base.replace(/\/$/, '').replace(/\.git$/, '') + (subdir ? '?subdir=' + subdir.replace(/\/$/, '') : '');
+  const [base, subdir] = url.split(/\?subdir=/i);
+  return base.toLowerCase().replace(/\/$/, '').replace(/\.git$/, '') + (subdir ? '?subdir=' + subdir.replace(/\/$/, '') : '');
 }
 
 const count = (value?: number | null) => value != null && value >= 0 ? value : null;
@@ -158,39 +158,52 @@ function normalize(row: PackageRecord): Package {
   };
 }
 
+function indexUnique<T>(map: Map<string, T | null>, key: string, value: T) {
+  map.set(key, map.has(key) && map.get(key) !== value ? null : value);
+}
+
 export function parsePackages(records: PackageRecord[]) {
   const packages = records.filter(row => row.alias == null).map(normalize);
-  const byName = new Map<string, Package>(), byUrl = new Map<string, Package | null>(), byOwner = new Map<string, Package>();
+  const byName = new Map<string, Package>(), byUrl = new Map<string, Package | null>(), byOwner = new Map<string, Package | null>();
+  const spellings = new Map<string, string | null>();
   const ids = new Set<string>();
   for (const p of packages) {
     if (ids.has(p.id)) throw Error('Duplicate package: ' + p.id);
     ids.add(p.id);
-    if (!p.unlisted) byName.set(key(p.name), p);
-    if (p.nimony && p.pnakUrl) byOwner.set(sibling(p.owner, p.name), p);
+    if (!p.unlisted) {
+      byName.set(p.name, p);
+      indexUnique(spellings, key(p.name), p.name);
+    }
+    if (p.nimony && p.pnakUrl) indexUnique(byOwner, sibling(p.owner, p.name), p);
     for (const url of [p.url, p.registryUrl]) {
       if (!url) continue;
       const address = repositoryKey(url + (p.subdir ? '?subdir=' + p.subdir : ''));
       // A repository with multiple packages at this path cannot identify one of them.
-      byUrl.set(address, byUrl.has(address) && byUrl.get(address) !== p ? null : p);
+      indexUnique(byUrl, address, p);
     }
   }
 
-  const aliases = records.filter((row): row is PackageRecord & { alias: string } => row.alias != null);
-  const targets = new Map(aliases.map(row => [key(row.name), key(row.alias)]));
-  for (const { name, alias } of aliases) {
-    if (byName.has(key(name))) continue;
+  const aliases = new Map<string, string | null>();
+  for (const { name, alias } of records) {
+    if (alias == null || byName.has(name)) continue;
+    indexUnique(aliases, name, alias);
+    indexUnique(spellings, key(name), name);
+  }
+  // Prefer an exact spelling at every hop. Fold case and underscores only when unambiguous.
+  function lookup(name: string) {
     const seen = new Set<string>();
-    let target = key(alias);
-    while (!byName.has(target) && targets.has(target) && !seen.has(target)) {
-      seen.add(target);
-      target = targets.get(target) ?? target;
-    }
-    const pkg = byName.get(target);
-    if (pkg) {
-      pkg.aliases.push(name);
-      byName.set(key(name), pkg);
+    while (!seen.has(name)) {
+      seen.add(name);
+      const spelling = byName.has(name) || aliases.has(name) ? name : spellings.get(key(name));
+      if (!spelling) return;
+      const target = byName.get(spelling);
+      if (target) return target;
+      const next = aliases.get(spelling);
+      if (!next) return;
+      name = next;
     }
   }
+  for (const name of aliases.keys()) lookup(name)?.aliases.push(name);
 
   for (const p of packages) {
     // Qualify transitive unpinned pnak siblings once, even in a cycle.
@@ -210,7 +223,7 @@ export function parsePackages(records: PackageRecord[]) {
     for (const dep of p.dependencies) {
       const url = dependencyUrl(dep);
       const local = p.nimony && byOwner.get(sibling(p.owner, dep.name));
-      const target = url ? byUrl.get(repositoryKey(url)) : local || byName.get(key(dep.name));
+      const target = url ? byUrl.get(repositoryKey(url)) : local || lookup(dep.name);
       if (target && target !== p) {
         dep.id = dep.resolvedId = target.id;
         if (target.id.toLowerCase() === 'nim') dep.kind = 'compiler';
