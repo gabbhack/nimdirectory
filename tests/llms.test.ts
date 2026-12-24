@@ -30,7 +30,7 @@ const pkg: FeaturedPackage = {
   alternatives: [],
   examples: [],
   examplesUrl: '',
-  transitive: 0,
+  consumerIds: new Set(),
 };
 
 test('brief context bounds the README; download includes the complete text and one indexed revision', () => {
