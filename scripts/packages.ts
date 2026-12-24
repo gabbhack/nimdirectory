@@ -215,16 +215,30 @@ function indexUnique<T>(map: Map<string, T | null>, key: string, value: T) {
   map.set(key, map.has(key) && map.get(key) !== value ? null : value);
 }
 
+export function directDependencies(dependencies: Dependency[]) {
+  const resolved = new Set<string>();
+  const unresolved = new Set<string>();
+  for (const dep of dependencies) {
+    if (dep.kind === 'compiler') continue;
+    if (dep.id) resolved.add(dep.id);
+    else {
+      const url = dependencyUrl(dep);
+      unresolved.add(url ? repositoryKey(url) : key(dep.name));
+    }
+  }
+  return { resolved, unresolved };
+}
+
 export function parsePackages(records: PackageRecord[]) {
   const packages = records.filter((row) => row.alias == null).map(normalize);
   const byName = new Map<string, Package>(),
     byUrl = new Map<string, Package | null>(),
     byOwner = new Map<string, Package | null>();
   const spellings = new Map<string, string | null>();
-  const ids = new Set<string>();
+  const byId = new Map<string, Package>();
   for (const p of packages) {
-    if (ids.has(p.id)) throw Error('Duplicate package: ' + p.id);
-    ids.add(p.id);
+    if (byId.has(p.id)) throw Error('Duplicate package: ' + p.id);
+    byId.set(p.id, p);
     if (!p.unlisted) {
       byName.set(p.name, p);
       indexUnique(spellings, key(p.name), p.name);
@@ -274,8 +288,6 @@ export function parsePackages(records: PackageRecord[]) {
       }
     }
 
-    const resolved = new Set<string>(),
-      unresolved = new Set<string>();
     for (const dep of p.dependencies) {
       const url = dependencyUrl(dep);
       const local = p.nimony && byOwner.get(sibling(p.owner, dep.name));
@@ -284,14 +296,9 @@ export function parsePackages(records: PackageRecord[]) {
         dep.id = dep.resolvedId = target.id;
         if (target.id.toLowerCase() === 'nim') dep.kind = 'compiler';
       }
-      if (dep.kind === 'compiler') continue;
-      if (!dep.id) {
-        unresolved.add(url ? repositoryKey(url) : key(dep.name));
-      } else if (target && !resolved.has(dep.id)) {
-        resolved.add(dep.id);
-        target.dependents.push({ id: p.id, text: p.name });
-      }
     }
+    const { resolved, unresolved } = directDependencies(p.dependencies);
+    for (const id of resolved) byId.get(id)?.dependents.push({ id: p.id, text: p.name });
     p.resolvedDirect = resolved.size;
     p.unresolvedDirect = unresolved.size;
     p.declaredDirect = resolved.size + unresolved.size;
