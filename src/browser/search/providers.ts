@@ -1,7 +1,7 @@
 import type Fuse from '../fuse.js';
 import { examples, symbolLinks, symbols, type Package } from './catalog.ts';
 import { type ApiSymbol, type SymbolLink, apiQuery, searchSymbols } from '../docs-search.ts';
-import { searchExamples, type Example } from '../discover-examples.ts';
+import type { Example } from '../discover-examples.ts';
 import { rankPackages, type parseQuery } from '../discover-search.ts';
 
 export interface Fragment {
@@ -146,7 +146,7 @@ export async function search(
   if (view === 'examples') {
     tasks.push(
       request('Example search unavailable', async () => {
-        const index = await examples();
+        const [index, { searchExamples }] = await Promise.all([examples(), import('../discover-examples.ts')]);
         if (current()) result.examples = searchExamples(index, { q }).filter((row) => allowed.has(row.package));
       }),
     );
