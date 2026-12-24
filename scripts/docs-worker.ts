@@ -328,10 +328,15 @@ const run = Effect.gen(function* () {
   }
   const { successful, attempted } = yield* updateDocumentation(cache, scheduled);
   console.log('Documentation updates', successful, '/', attempted);
-  writeFileSync(snapshotPath + '.tmp', JSON.stringify(cache));
-  readSnapshot(snapshotPath + '.tmp');
-  renameSync(snapshotPath + '.tmp', snapshotPath);
+  saveDocumentation(cache);
 });
+
+export function saveDocumentation(cache: DocSnapshot, path = snapshotPath) {
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path + '.tmp', JSON.stringify(cache));
+  readSnapshot(path + '.tmp');
+  renameSync(path + '.tmp', path);
+}
 
 if (import.meta.main) {
   const stop = new AbortController();

@@ -169,15 +169,23 @@ function mergeProjects(packages: SourcePackage[], projects: SourcePackage[]) {
 const discover = Effect.fnUntraced(function* () {
   const http = yield* Http;
   const projects: TopicMatch[] = [];
+  let incomplete = false;
   for (const topic of topics) {
     for (let page = 1; page <= 10; page++) {
       const url = `https://api.github.com/search/repositories?q=topic:${topic}+language:Nim+is:public+archived:false+fork:false&per_page=100&page=${page}`;
-      const { items } = yield* decodeTopics(yield* http.get(url, 4_000_000));
+      const result = yield* Effect.result(http.get(url, 4_000_000).pipe(Effect.flatMap(decodeTopics)));
+      if (Result.isFailure(result)) {
+        console.warn(`Nimony topic search (${topic}, page ${page}): ${result.failure._tag}`);
+        incomplete = true;
+        break;
+      }
+      const { items, incomplete_results } = result.success;
       projects.push(...items);
+      if (incomplete_results || (page === 10 && items.length === 100)) incomplete = true;
       if (items.length < 100) break;
     }
   }
-  return projects;
+  return { projects, incomplete };
 });
 
 // Batching avoids thousands of REST calls and stays within the Actions token
@@ -266,11 +274,12 @@ function blobQuery(pending: Pending[]) {
 function readBlobs(pending: Pending[], data: GitHubData) {
   for (const [i, { pkg, missing }] of pending.entries()) {
     const value = data[`pfile${i}`];
-    if (value == null || decodeVisibility(value).visibility !== 'PUBLIC') continue;
+    if (value === null || decodeVisibility(value).visibility !== 'PUBLIC') continue;
     const repo = decodeBlobs(value);
     if (repo.databaseId !== pkg.github?.id) continue;
     for (const key of missing) {
       const value = repo[key];
+      if (value === undefined) throw Error('Missing GitHub blob field: ' + key);
       const file = pkg[key];
       if (file && value && value.oid === file.oid && value.text && !value.isTruncated && Buffer.byteLength(value.text) <= maxBytes) {
         file.text = value.text;
@@ -377,22 +386,23 @@ export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage
     description: pkg.description, tags: pkg.tags, author: pkg.author, license: pkg.license,
     web: pkg.web ?? undefined, docs: pkg.docs, doc: pkg.doc,
   }));
-  const discovery = yield* Effect.result(discover());
-  if (Result.isSuccess(discovery)) {
-    addNimony(packages, discovery.success);
-  } else {
-    console.warn(`Nimony topic search: ${discovery.failure._tag}`);
+  const { projects, incomplete } = yield* discover();
+  addNimony(packages, projects);
+  if (incomplete) {
+    // Even an inactive project is an authoritative observation for its repo.
+    const seen = new Set(projects.map(p => repository({ url: p.html_url }).repo?.toLowerCase()));
+    const missing = previous.filter(p => !seen.has(repository(p).repo?.toLowerCase()));
     // Only carry over the topic match for registered repositories. An old
     // registry entry must never override a fresh one or resurrect a removal.
-    const known = new Set(previous.filter(p => p.nimony && !p.unlisted)
+    const known = new Set(missing.filter(p => p.nimony && !p.unlisted)
       .map(p => repository(p).repo?.toLowerCase()).filter(Boolean));
     for (const pkg of packages) {
       if (known.has(pkg.source?.repo?.toLowerCase())) pkg.nimony = true;
     }
     // Recover discovery fields only; counters and blob IDs need a fresh lookup.
-    const projects = previous.filter(p => p.unlisted).map(({ name, url, description, license, tags, web }) =>
+    const fallback = missing.filter(p => p.unlisted).map(({ name, url, description, license, tags, web }) =>
       ({ name, url, description, license, tags, web }));
-    mergeProjects(packages, projects);
+    mergeProjects(packages, fallback);
   }
   return packages;
 });
