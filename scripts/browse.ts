@@ -74,7 +74,7 @@ export function browse({ packages, stats }: { packages: AnalyticsPackage[]; stat
         · <a href="/compare.html?packages=${p.id}${match ? ',' + match.id : ''}">Compare with Nim</a></small></li>`;
       })
       .join('')}</ul></article>`,
-    { markdown: true, style: '/css/insights.css', image: '/previews/nimony.jpg' },
+    { markdown: true, style: '/css/insights.css' },
   );
 
   page(

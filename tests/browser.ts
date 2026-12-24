@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { verifyMarkdown } from '../scripts/verify-markdown.ts';
 import { chromium } from 'playwright';
 import { execFileSync, spawn } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { once } from 'node:events';
 
 declare global {
@@ -13,6 +13,7 @@ declare global {
 }
 
 verifyMarkdown();
+assert(!existsSync('dist/previews'), 'Unexpected link preview files');
 
 // Run against built HTML, including our actual CSP, Pagefind WASM and local assets.
 const server = spawn('python3', ['-u', '-m', 'http.server', '0', '-b', '127.0.0.1', '-d', 'dist'], {
@@ -215,24 +216,25 @@ try {
     assert(await $('.readme pre').evaluate((pre) => pre.scrollWidth > pre.clientWidth));
   }
   assert(await $('.readme table').evaluate((el) => el.scrollWidth > el.clientWidth));
-  assert.equal(await $('link[rel=canonical]').getAttribute('href'), 'https://nimble.eu.org/pkg/canvas.html');
-  assert.equal(
-    await $('meta[property="og:description"]').getAttribute('content'),
+  async function checkMetadata(id: string, title: string, description: string) {
+    const url = `https://nimble.eu.org/pkg/${id}.html`;
+    assert.equal(await page.title(), title);
+    assert.equal(await $('meta[name="description"]').getAttribute('content'), description);
+    assert.equal(await $('link[rel=canonical]').getAttribute('href'), url);
+    assert.equal(await $('meta[property="og:url"]').getAttribute('content'), url);
+    assert.equal(await $('meta[property="og:type"]').getAttribute('content'), 'website');
+    assert.equal(await $('meta[property="og:title"]').getAttribute('content'), title);
+    assert.equal(await $('meta[property="og:description"]').getAttribute('content'), description);
+    assert.equal(await $('meta[name="twitter:card"]').getAttribute('content'), 'summary');
+    assert.equal(await $('meta[name="twitter:title"]').getAttribute('content'), title);
+    assert.equal(await $('meta[name="twitter:description"]').getAttribute('content'), description);
+    assert.equal(await $('meta[property^="og:image"], meta[name^="twitter:image"]').count(), 0);
+    assert.doesNotMatch(await page.content(), /\/previews\//);
+  }
+  await checkMetadata(
+    'canvas',
+    'canvas · Nim Package Directory',
     'A lightweight 2D drawing library for the web & desktop.',
-  );
-  assert.equal(await $('meta[name="twitter:card"]').getAttribute('content'), 'summary_large_image');
-  assert.equal(
-    await $('meta[property="og:image"]').getAttribute('content'),
-    'https://nimble.eu.org/previews/pkg/canvas.jpg',
-  );
-  assert.deepEqual(
-    await page.evaluate(async () => {
-      const image = new Image();
-      image.src = '/previews/pkg/canvas.jpg';
-      await image.decode();
-      return [image.naturalWidth, image.naturalHeight];
-    }),
-    [1200, 630],
   );
   await $('.package-nav a[href="#activity"]').tap();
   await $('#activity').waitFor();
@@ -287,9 +289,10 @@ try {
   assert(await $('#pnak-cmd').isVisible());
   assert.equal(await $('.install-choice, #atlas-cmd').count(), 0);
   assert.equal(await $('#requirement').textContent(), 'requires "https://github.com/other/canvas#v1.8.0"');
-  assert.equal(
-    await $('meta[property="og:image"]').getAttribute('content'),
-    'https://nimble.eu.org/previews/pkg/nimony~other~canvas.jpg',
+  await checkMetadata(
+    'nimony~other~canvas',
+    'canvas by other · Nimony · Nim Package Directory',
+    'Vector graphics for Nim 3',
   );
   assert.equal(await $('#activity .repo-metrics').count(), 0);
   assert.equal(await $('#activity h2').filter({ hasText: 'Adoption' }).count(), 1);
