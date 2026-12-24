@@ -1,3 +1,4 @@
+import { Effect } from 'effect';
 import { copyFileSync, cpSync, mkdirSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { browse, sitemap } from './browse.ts';
@@ -16,7 +17,7 @@ import { renderPreviews } from './previews.ts';
 import { packagePage } from '../src/templates/package.ts';
 import { homePage, aboutPage, ecosystemPage } from '../src/templates/directory.ts';
 
-const catalog = await prepareCatalog(day);
+const catalog = await Effect.runPromise(prepareCatalog(day));
 const { stats } = catalog;
 rmSync('dist', { recursive: true, force: true });
 cpSync('static', 'dist', { recursive: true });

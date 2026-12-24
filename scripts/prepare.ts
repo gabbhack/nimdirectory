@@ -1,3 +1,4 @@
+import { Effect } from 'effect';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { statistics } from './statistics.ts';
 import { collect, repository, resolveRepos, webUrl } from './sources.ts';
@@ -157,21 +158,22 @@ export async function checkDependencies<T extends PackageRecord>(packages: T[], 
   return packages.map(p => missing.has(p) ? { ...p, missingRepo: missing.get(p) } : p);
 }
 
-export async function prepareCatalog(day: string) {
+export const prepareCatalog = Effect.fnUntraced(function* (day: string) {
   const file = process.env.NIMDIR_SOURCE;
   const previous = readHistory();
   if (!file) mkdirSync('.cache', { recursive: true });
-  const rows: SourcePackage[] = file ? JSON.parse(readFileSync(file, 'utf8')) : await collect();
+  const rows: SourcePackage[] = file ? JSON.parse(readFileSync(file, 'utf8')) : yield* collect();
   if (!Array.isArray(rows) || !rows.length) throw Error('Empty or invalid package source');
-  const { activities, stats } = await statistics(rows, day, previous);
+  const { activities, stats } = yield* Effect.promise(() => statistics(rows, day, previous));
   console.log(`Preparing ${rows.length} records…`);
   let packages = parsePackages(rows.map(pkg => prepare({
     ...pkg, activity: (pkg.github && activities.get(pkg.github.id)) ?? pkg.activity,
   })));
   if (!packages.length) throw Error('No packages to publish');
   if (process.env.NIMDIR_GITHUB === '1' && !file) {
-    try { packages = await checkDependencies(packages); }
-    catch (error) { console.warn(`Optional dependency check: ${error}`); }
+    const checked = yield* Effect.result(Effect.tryPromise(() => checkDependencies(packages)));
+    if (checked._tag === 'Success') packages = checked.success;
+    else console.warn('Optional dependency check:', checked.failure);
   }
   // Pagefind uses canonical ASCII ID positions, independently of registry order.
   packages.sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
@@ -179,11 +181,11 @@ export async function prepareCatalog(day: string) {
   const result = updatePackageHistory({ packages, byId, stats, day });
   validateHistory(previous, result.stats, day);
   return { packages: result.packages, stats: result.stats };
-}
+});
 
 if (import.meta.main) {
   const { day } = await import('./time.ts');
-  const catalog = await prepareCatalog(day);
+  const catalog = await Effect.runPromise(prepareCatalog(day));
   mkdirSync('.build', { recursive: true });
   writeFileSync('.build/catalog.json', JSON.stringify(catalog));
 }
