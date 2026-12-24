@@ -1,7 +1,7 @@
 import type { Package } from './search/catalog.ts';
+import { identifier } from './package-id.ts';
 
 const lower = (value?: string) => (value || '').toLowerCase();
-export const identifier = (name?: string) => lower(name).replaceAll('_', '');
 export const nimVersion = /^\d{1,6}(?:\.\d{1,6}){0,2}$/;
 
 function compare(a: string, b: string) {
@@ -171,7 +171,9 @@ export function rankPackages(
   }
   for (const p of packages) {
     const tags = p.tags.map(lower);
-    if (identifier(p.name) === exact) add(p, 0);
+    if (p.id === text) add(p, -2);
+    else if (p.aliases?.includes(text)) add(p, -1);
+    else if (identifier(p.name) === exact) add(p, 0);
     else if (p.aliases?.some((a) => identifier(a) === exact)) add(p, 1);
     else if (tags.includes(term) || words.every((w) => tags.includes(w))) add(p, 2);
     else if (lower(p.license) === term || p.depends?.some((d) => identifier(d) === exact)) add(p, 4);
