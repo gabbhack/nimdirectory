@@ -11,6 +11,7 @@ import {
   decodeRegistry,
   decodeTopics,
   decodeGraph,
+  githubFailure,
   decodeVisibility,
   decodeMetadata,
   decodeBlobs,
@@ -265,11 +266,7 @@ export async function githubData(fields: string[], signal?: AbortSignal): Promis
     request.stdin.on('error', reject);
     request.stdin.end(JSON.stringify({ query: `query { ${fields.join('\n')} }` }));
   });
-  const response = decodeGraph(stdout);
-  if (!response.data || response.errors?.some((e) => e.type !== 'NOT_FOUND')) {
-    throw new Error(response.errors?.[0]?.message || 'No data from GitHub GraphQL');
-  }
-  return response.data;
+  return decodeGraph(stdout);
 }
 
 export function query(pkg: Pick<SourcePackage, 'source'>, i: number | string, fields: string) {
@@ -361,9 +358,11 @@ function blobQuery(pending: Pending[]) {
 function readBlobs(pending: Pending[], data: GitHubData) {
   for (const [i, { pkg, missing }] of pending.entries()) {
     const value = data[`pfile${i}`];
-    if (value === null || decodeVisibility(value).visibility !== 'PUBLIC') continue;
-    const repo = decodeBlobs(value);
-    if (repo.databaseId !== pkg.github?.id) continue;
+    const repo = value !== null && decodeVisibility(value).visibility === 'PUBLIC' ? decodeBlobs(value) : undefined;
+    if (!repo || repo.databaseId !== pkg.github?.id) {
+      if (pkg.unlisted) delete pkg.manifest;
+      continue;
+    }
     for (const key of missing) {
       const value = repo[key];
       if (value === undefined) throw Error('Missing GitHub blob field: ' + key);
@@ -372,7 +371,7 @@ function readBlobs(pending: Pending[], data: GitHubData) {
         file &&
         value &&
         value.oid === file.oid &&
-        value.text &&
+        value.text != null &&
         !value.isTruncated &&
         Buffer.byteLength(value.text) <= maxBytes
       ) {
@@ -415,7 +414,7 @@ async function enrichGithub(packages: SourcePackage[], previous: SourceCache, si
       return await fetchFields(fields);
     } catch (error) {
       console.warn(`GitHub request ${requests}: ${String(error)}`);
-      if (/rate limit|quota/i.test(String(error))) throw error;
+      if (githubFailure(error) === 'limit') throw error;
       await sleep(2000, undefined, { signal });
       // Retry transient failures once, splitting an oversized combined query.
       // Never silently publish an empty catalogue.
@@ -538,6 +537,9 @@ export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage
 
 class CollectorError extends Data.TaggedError('CollectorError')<{ cause: unknown }> {}
 
+// A public listing identifies the manifest even if its body is temporarily unavailable.
+export const includeSource = (p: SourcePackage) => !p.unlisted || !!p.manifest?.name;
+
 export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
   let previous: SourcePackage[] = [];
   if (existsSync(cache)) {
@@ -569,7 +571,7 @@ export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
     ],
     { concurrency: 2 },
   );
-  const result = packages.filter((p) => !p.unlisted || p.manifest?.text);
+  const result = packages.filter(includeSource);
   for (const pkg of result) {
     const prior = sources.get(pkg);
     for (const key of ['manifest', 'readme'] as const) {

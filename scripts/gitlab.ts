@@ -123,9 +123,9 @@ function readFile(pkg: GitlabPackage, key: FileKey, file: SourceFile, repo?: Rep
   const path = pkg.source.path + file.name;
   const match = repo?.blobs?.nodes.find((b) => b?.path === path && b.oid === file.oid);
   if (!match || (repo?.partial && match.rawTextBlob == null)) return false;
-  if (match.rawTextBlob && Buffer.byteLength(match.rawTextBlob) <= maxBytes) {
+  if (match.rawTextBlob != null && Buffer.byteLength(match.rawTextBlob) <= maxBytes) {
     pkg[key] = { ...file, text: match.rawTextBlob };
-  }
+  } else if (key === 'manifest') pkg.manifest = file;
   return true;
 }
 
@@ -191,7 +191,10 @@ const collectBatch = Effect.fnUntraced(function* (batch: GitlabPackage[], previo
       for (const { key, file } of files) {
         if (readFile(pkg, key, file, repo)) continue;
         // The tree confirmed this file. Only a confirmed unavailable repository supersedes it.
-        if (repo !== null) cachedFiles(pkg, previous.get(pkg), [key]);
+        if (repo !== null) {
+          cachedFiles(pkg, previous.get(pkg), [key]);
+          if (key === 'manifest') pkg.manifest ??= file;
+        }
       }
     }
   }
@@ -308,8 +311,9 @@ export const enrichGitlab = Effect.fnUntraced(function* (
     if (Result.isFailure(response)) {
       const error = response.failure;
       const splittable =
-        (error._tag === 'HttpError' && error.status === 413) ||
-        /complexity|query too long|too large|timed? out|TimeoutError/i.test(error.message);
+        error._tag === 'HttpError' && error.status != null
+          ? [408, 413, 504].includes(error.status)
+          : /complexity|query too long|too large|timed? out|TimeoutError/i.test(error.message);
       if (batch.length > 1 && splittable) return yield* split(batch, options, auth);
       if (error._tag === 'HttpError' && error.status === 429) rateLimited = true;
       console.warn(`GitLab: ${error.message}; using cached files where available`);

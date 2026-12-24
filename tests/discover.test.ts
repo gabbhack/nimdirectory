@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import type { Package } from '../src/browser/search/catalog.ts';
 import { parsePackages } from '../scripts/packages.ts';
+import { catalogId, initialCatalog } from '../scripts/catalog.ts';
 import { extractExamples, searchFields } from '../scripts/discover.ts';
 import { compatibility, parseQuery, rankPackages, searchSymbols } from '../src/browser/discover-search.ts';
 import {
@@ -19,6 +20,29 @@ const modulePkg = (
   name: string,
   data: Partial<ImportPackage> & { aliases?: string[]; examples?: { imports: string[] }[] } = {},
 ) => ({ id: name, name, examples: [], ...data });
+
+test('the first search page ranks each catalogue separately and keeps Pagefind IDs in input order', () => {
+  const rows = [
+    pkg('unknown', { nimony: true }),
+    pkg('zero', { stars: 0, nimony: true }),
+    ...Array.from({ length: 26 }, (_, i) => pkg('pkg' + i, { stars: 1 })),
+  ];
+  const ids = rows.map((p) => p.id);
+  const initial = initialCatalog(rows);
+  assert.deepEqual(
+    initial.all.map((p) => p.id),
+    ids.slice(2, 27),
+  );
+  assert.deepEqual(
+    initial.nimony.map((p) => p.id),
+    ['zero', 'unknown'],
+  );
+  assert.equal(initial.catalogId, catalogId(ids));
+  assert.deepEqual(
+    rows.map((p) => p.id),
+    ids,
+  );
+});
 
 test('an exact name, alias and tags beat substrings, API, README and typo matches', () => {
   const gui = pkg('gui'),
