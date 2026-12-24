@@ -1,4 +1,3 @@
-import { Component, h, render, type ComponentChildren } from './preact.js';
 import { maxPackages, selectedPackages, saveSelection } from './compare.ts';
 import { footprint, metrics, trend, type GraphNode, type Series } from './compare-data.ts';
 import { compatibility, identifier, nimVersion } from './discover-search.ts';
@@ -178,40 +177,6 @@ function overview() {
         `<td>${esc(value(p) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 }
 
-type Direction = 'requires' | 'usedBy';
-interface EdgeProps {
-  id: string;
-  text: string;
-  direction: Direction;
-  ancestors: string[];
-}
-
-// Only materialize a subtree the first time the reader opens it.
-class Edge extends Component<EdgeProps, { loaded: boolean }> {
-  state = { loaded: false };
-
-  render({ id, text, direction, ancestors }: EdgeProps): ComponentChildren {
-    const node = graph.get(id);
-    if (!node) return h('li', null, h('code', null, text), ' · Unresolved');
-    const cycle = ancestors.includes(id);
-    const constraint = direction === 'requires' && text.split(/[\s<>=#@~^]/, 1)[0] === id ? text.slice(id.length).trim() : text;
-    const line = [
-      h('a', { href: '/pkg/' + encodeURIComponent(id) + '.html' }, node.label),
-      constraint && ' ', constraint && h('code', null, constraint),
-      cycle && ' · Cycle', node.archived && ' · Archived', node.missing && ' · Unavailable repository',
-      !node.manifest && ' · No manifest',
-    ];
-    if (cycle || !node[direction].length) return h('li', null, line);
-    return h('li', null, h('details', {
-      onToggle: () => { if (!this.state.loaded) this.setState({ loaded: true }); },
-    }, h('summary', null, line), this.state.loaded && branch(node, direction, [...ancestors, id])));
-  }
-}
-
-function branch(node: GraphNode, direction: Direction, ancestors: string[]) {
-  return h('ul', null, node[direction].map(([id, text], key) => h(Edge, { key, id, text, direction, ancestors })));
-}
-
 function explorer() {
   const reverse = direction.value === 'usedBy';
   const info = selected.map(p => reverse ? p.impact : p.deps);
@@ -238,7 +203,12 @@ function explorer() {
     root.innerHTML = `<h3>${link(id)}</h3>${counts}
       ${warnings.map(w => `<p>${w}</p>`).join('')}`;
     const holder = document.createElement('div');
-    render(branch(graph.get(id)!, reverse ? 'usedBy' : 'requires', [id]), holder);
+    holder.textContent = 'Loading dependency tree…';
+    import('./dependency-tree.ts').then(({ renderTree }) => {
+      if (!holder.isConnected) return;
+      holder.replaceChildren();
+      renderTree(holder, graph, id, reverse ? 'usedBy' : 'requires');
+    }).catch(() => { holder.textContent = 'Could not load dependency tree. Reload to retry.'; });
     root.append(holder);
     tree.append(root);
   }
@@ -335,7 +305,7 @@ async function select(next: string[], message = '') {
         get<Details>('/js/compare~' + encodeURIComponent(id) + '.json'),
         get<Statistics>(api(id) + 'statistics.json'),
       ]);
-      if (p.id !== id) throw Error(id);
+      if (next !== ids || p.id !== id) throw Error(id);
       data.set(id, {
         ...p, deps: footprint(graph, id), impact: footprint(graph, id, 'usedBy'),
         points: stats.points, monthly: stats.monthly, weekly: stats.package?.weekly || [],
