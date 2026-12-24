@@ -45,11 +45,12 @@ let api: Promise<ApiSymbol[]>;
 let indexed = false;
 let snippets: Promise<Example[]>;
 
-export const initialCatalog = () => initial ??= load('initial');
-export const fullCatalog = () => catalog ??= load('packages');
-export const symbols = () => api ??= load<ApiSymbol[]>('symbols').then(rows => {
-  indexed = true;
-  return rows;
-});
-export const examples = () => snippets ??= load('examples');
+export const initialCatalog = () => (initial ??= load('initial'));
+export const fullCatalog = () => (catalog ??= load('packages'));
+export const symbols = () =>
+  (api ??= load<ApiSymbol[]>('symbols').then((rows) => {
+    indexed = true;
+    return rows;
+  }));
+export const examples = () => (snippets ??= load('examples'));
 export const hasSymbols = () => indexed;

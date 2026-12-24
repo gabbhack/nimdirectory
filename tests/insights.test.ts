@@ -6,9 +6,24 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { updatePackageHistory, type Stats } from '../scripts/history.ts';
 import { buildInsights, ownerKey, slug } from '../scripts/insights.ts';
-import { compilers, delta, dependencyChanges, growth, impact, indexRegistry, releaseStats, revivalDates } from '../scripts/insights-data.ts';
+import {
+  compilers,
+  delta,
+  dependencyChanges,
+  growth,
+  impact,
+  indexRegistry,
+  releaseStats,
+  revivalDates,
+} from '../scripts/insights-data.ts';
 import { decodeRegistry, registryEvents } from '../scripts/insights-registry.ts';
-import { buildSummary, calculateInsights, groupStatistics, monthlyReleases, reportData } from '../scripts/insights-model.ts';
+import {
+  buildSummary,
+  calculateInsights,
+  groupStatistics,
+  monthlyReleases,
+  reportData,
+} from '../scripts/insights-model.ts';
 import { mergeReleases } from '../scripts/releases.ts';
 import { beginPages, previews } from '../scripts/site.ts';
 import { parsePackages, type PackageRecord, type Activity } from '../scripts/packages.ts';
@@ -18,22 +33,51 @@ const day = '2026-03-01';
 const lib = { name: 'lib', url: 'https://github.com/Team/lib.git', tags: ['old'] };
 
 function fixture(record: PackageRecord): FeaturedPackage {
-  return { ...parsePackages([record])[0], docUrl: '', docStatus: 'unavailable', documented: 0, coverage: null,
-    builds: [], symbols: [], docVersions: [], examples: [], examplesUrl: '', alternatives: [], transitive: 0 };
+  return {
+    ...parsePackages([record])[0],
+    docUrl: '',
+    docStatus: 'unavailable',
+    documented: 0,
+    coverage: null,
+    builds: [],
+    symbols: [],
+    docVersions: [],
+    examples: [],
+    examplesUrl: '',
+    alternatives: [],
+    transitive: 0,
+  };
 }
 
 function development(days: [string, number][]): Activity['development'] {
-  return { days, commits30: 0, commits90: 0, commits365: 0, sinceRelease: null, contributors: null, newContributors: null };
+  return {
+    days,
+    commits30: 0,
+    commits90: 0,
+    commits365: 0,
+    sinceRelease: null,
+    contributors: null,
+    newContributors: null,
+  };
 }
 
 test('registry history distinguishes alias renames, retagging, owner changes, removals and empty months', () => {
   const events = registryEvents([
     ['2025-12-01', [lib, { ...lib, name: 'extra' }]],
-    ['2026-02-01', [{ name: 'lib', alias: 'renamed' }, { ...lib, name: 'renamed', url: 'https://github.com/B/lib', tags: ['Web', 'web'] }]],
+    [
+      '2026-02-01',
+      [
+        { name: 'lib', alias: 'renamed' },
+        { ...lib, name: 'renamed', url: 'https://github.com/B/lib', tags: ['Web', 'web'] },
+      ],
+    ],
     ['2026-02-02', [{ ...lib, name: 'renamed', url: 'https://github.com/B/lib', tags: ['web', 'cli'] }]],
   ]);
   const registry = indexRegistry({ events }, day);
-  assert.deepEqual(registry.summary.monthly.map(m => m.size), [2, 2, 1, 1]);
+  assert.deepEqual(
+    registry.summary.monthly.map((m) => m.size),
+    [2, 2, 1, 1],
+  );
   assert.equal(registry.names.get('renamed')?.date, '2025-12-01');
   assert.equal(registry.names.has('lib'), false);
   assert.equal(registry.names.get('renamed')?.history.length, 2);
@@ -48,40 +92,86 @@ test('registry history distinguishes alias renames, retagging, owner changes, re
 });
 
 test('release intervals stay within repositories and numeric upgrades ignore pre-releases', () => {
-  const a = fixture({ name: 'a', activity: { repoId: 1, releases: [
-    { date: '2026-02-20', tag: '2.0.0' }, { date: '2026-02-02', tag: 'v1.1.0' },
-    { date: '2026-02-04', tag: '1.1.1' }, { date: '2026-02-03', tag: '2.0.0-beta', prerelease: true },
-    { date: '2026-04-01', tag: '3.0.0' },
-  ] } });
+  const a = fixture({
+    name: 'a',
+    activity: {
+      repoId: 1,
+      releases: [
+        { date: '2026-02-20', tag: '2.0.0' },
+        { date: '2026-02-02', tag: 'v1.1.0' },
+        { date: '2026-02-04', tag: '1.1.1' },
+        { date: '2026-02-03', tag: '2.0.0-beta', prerelease: true },
+        { date: '2026-04-01', tag: '3.0.0' },
+      ],
+    },
+  });
   const b = fixture({ name: 'b', activity: { repoId: 2, releases: [{ date: '2026-02-25', tag: '2.0.0' }] } });
   const history = { 1: { releases: [{ date: '2026-02-01', tag: 'v1.0.0' }, a.activity.releases[1]] } };
   a.activity.releases = mergeReleases(a.activity.releases, history[1].releases);
   const packages = [a, a, b];
-  const { events: rows } = calculateInsights({ packages, byId: new Map(packages.map(p => [p.id, p])), day,
-    stats: { history: {}, observed: 2 } }, indexRegistry(undefined, day));
+  const { events: rows } = calculateInsights(
+    { packages, byId: new Map(packages.map((p) => [p.id, p])), day, stats: { history: {}, observed: 2 } },
+    indexRegistry(undefined, day),
+  );
   const result = releaseStats(rows);
-  assert.deepEqual(result, { releases: 6, publishers: 2, stable: 5, prerelease: 1, median: 3,
-    top: 'a', peak: 5, medianDays: 1, meanDays: 4.75, major: 1, minor: 1, patch: 1 });
+  assert.deepEqual(result, {
+    releases: 6,
+    publishers: 2,
+    stable: 5,
+    prerelease: 1,
+    median: 3,
+    top: 'a',
+    peak: 5,
+    medianDays: 1,
+    meanDays: 4.75,
+    major: 1,
+    minor: 1,
+    patch: 1,
+  });
   assert.equal(releaseStats([rows[0], rows[rows.length - 1]]).medianDays, null);
   const months = monthlyReleases(rows, day);
-  assert.deepEqual(months.map(m => m.month).slice(-3), ['2025-12', '2026-01', '2026-02']);
-  assert.deepEqual(months.map(m => m.releases).slice(-3), [0, 0, 5]);
+  assert.deepEqual(months.map((m) => m.month).slice(-3), ['2025-12', '2026-01', '2026-02']);
+  assert.deepEqual(months.map((m) => m.releases).slice(-3), [0, 0, 5]);
 });
 
 test('graph changes require a shared methodology, impact is cycle safe, and missing baselines stay unknown', () => {
-  const graph: [string, string[], number][] = [['2026-02-01', ['a'], 1], ['2026-02-02', ['b'], 2], ['2026-02-04', ['c'], 2]];
+  const graph: [string, string[], number][] = [
+    ['2026-02-01', ['a'], 1],
+    ['2026-02-02', ['b'], 2],
+    ['2026-02-04', ['c'], 2],
+  ];
   const changes = dependencyChanges({ packages: { app: { graph } } });
   assert.equal(changes.has('a'), false);
   assert.equal(changes.get('b')?.[0].added, false);
   assert.equal(changes.get('c')?.[0].added, true);
-  const [a, b] = parsePackages([{ name: 'a', requires: ['b'] }, { name: 'b', requires: ['a'] }]);
-  assert.deepEqual([...impact(a, new Map([['a', a], ['b', b]]))], ['b']);
-  const points: [string, number, number][] = [['2026-02-16', 12, 2], ['2026-02-23', 17, 3]];
+  const [a, b] = parsePackages([
+    { name: 'a', requires: ['b'] },
+    { name: 'b', requires: ['a'] },
+  ]);
+  assert.deepEqual(
+    [
+      ...impact(
+        a,
+        new Map([
+          ['a', a],
+          ['b', b],
+        ]),
+      ),
+    ],
+    ['b'],
+  );
+  const points: [string, number, number][] = [
+    ['2026-02-16', 12, 2],
+    ['2026-02-23', 17, 3],
+  ];
   assert.equal(delta(points, '2026-02-23', day, 1, true), null);
   points[0][2] = 3;
   assert.equal(delta(points, '2026-02-23', day, 1, true), 5);
   assert.equal(delta(points, '2026-02-23', day, 1), null);
-  a.activity.development = development([['2025-11-01', 1], ['2026-02-01', 2]]);
+  a.activity.development = development([
+    ['2025-11-01', 1],
+    ['2026-02-01', 2],
+  ]);
   assert.deepEqual(revivalDates(a), ['2026-02-01']);
 });
 
@@ -106,24 +196,64 @@ function prepareSite(t: TestContext, snapshots: Parameters<typeof registryEvents
   return decodeRegistry({ commit: 'a'.repeat(40), events: registryEvents(snapshots), skipped: 0 });
 }
 
-test('the offline build separates declared requirements from builds and renders escaped, linked reports', t => {
+test('the offline build separates declared requirements from builds and renders escaped, linked reports', (t) => {
   const registry = prepareSite(t, [['2026-02-01', [lib]]]);
-  const p = fixture({ ...lib, tags: ['<img>', 'web', 'node.js'], owner: 'Team', nimMin: '2.0', updated: day, stars: 45,
-    manifestName: 'lib.nimble', hasManifest: true,
-    activity: { repoId: 1, releases: mergeReleases([{ date: '2026-02-01', tag: '<script>', downloads: 5 }],
-      [{ date: '2026-02-01', tag: '<script>' }, { date: '2026-02-02', tag: 'old' }]) } });
-  p.builds = ['devel', '1.0'].map((version): FeaturedPackage['builds'][number] => ({ version, commit: 'a', compiler: 'Nim 2', platform: 'Linux', docs: 'full',
-    compiled: false, tests: null, coverage: null }));
-  const packages = [p, fixture({ ...p, name: 'other', nimMin: '', archived: true, activity: { repoId: 2, releases: [] } })];
-  const context = updatePackageHistory({ packages, day, byId: new Map(packages.map(p => [p.id, p])), stats: { history: {}, observed: 2 } });
-  assert.deepEqual(compilers(packages, day).map(c => c.counts), [[0, 0, 1, 1], [0, 0, 1, 0], [0, 0, 1, 0]]);
+  const p = fixture({
+    ...lib,
+    tags: ['<img>', 'web', 'node.js'],
+    owner: 'Team',
+    nimMin: '2.0',
+    updated: day,
+    stars: 45,
+    manifestName: 'lib.nimble',
+    hasManifest: true,
+    activity: {
+      repoId: 1,
+      releases: mergeReleases(
+        [{ date: '2026-02-01', tag: '<script>', downloads: 5 }],
+        [
+          { date: '2026-02-01', tag: '<script>' },
+          { date: '2026-02-02', tag: 'old' },
+        ],
+      ),
+    },
+  });
+  p.builds = ['devel', '1.0'].map((version): FeaturedPackage['builds'][number] => ({
+    version,
+    commit: 'a',
+    compiler: 'Nim 2',
+    platform: 'Linux',
+    docs: 'full',
+    compiled: false,
+    tests: null,
+    coverage: null,
+  }));
+  const packages = [
+    p,
+    fixture({ ...p, name: 'other', nimMin: '', archived: true, activity: { repoId: 2, releases: [] } }),
+  ];
+  const context = updatePackageHistory({
+    packages,
+    day,
+    byId: new Map(packages.map((p) => [p.id, p])),
+    stats: { history: {}, observed: 2 },
+  });
+  assert.deepEqual(
+    compilers(packages, day).map((c) => c.counts),
+    [
+      [0, 0, 1, 1],
+      [0, 0, 1, 0],
+      [0, 0, 1, 0],
+    ],
+  );
   context.packages.forEach(Object.freeze);
   const result = buildInsights(context, registry);
   assert.equal(Object.hasOwn(context.packages[0], 'adoption'), false);
   assert.equal(result.packages[0].registered, '2026-02-01');
   assert.equal(result.packages[0].builds.length, 2);
-  assert.deepEqual(result.analytics.builds, [{ compiler: 'Nim 2', jobs: 1, full: 1,
-    compiled: { attempted: 1, passed: 0 }, tests: { attempted: 0, passed: 0 } }]);
+  assert.deepEqual(result.analytics.builds, [
+    { compiler: 'Nim 2', jobs: 1, full: 1, compiled: { attempted: 1, passed: 0 }, tests: { attempted: 0, passed: 0 } },
+  ]);
   assert.ok(previews.has('/previews/categories/node.js.jpg'));
   assert.match(readPage('/categories/node.js.html').image, /node\.js\.jpg/);
   assert.equal(result.analytics.periods[0].added, 0);
@@ -135,7 +265,13 @@ test('the offline build separates declared requirements from builds and renders 
   assert.match(readPage('/compilers.html').content, /<td>Nim 2<\/td><td>1<\/td><td>1<\/td><td>0%<\/td><td>—<\/td>/);
   const { dashboards } = result;
   assert.equal(result.analytics.months.at(-1)?.releases, 2);
-  for (const path of ['/analytics.html', '/analytics/7d.html', '/analytics/30d.html', '/analytics/1y.html', '/analytics/all.html']) {
+  for (const path of [
+    '/analytics.html',
+    '/analytics/7d.html',
+    '/analytics/30d.html',
+    '/analytics/1y.html',
+    '/analytics/all.html',
+  ]) {
     assert.match(dashboards[path], /data-month="2026-02" data-releases="2"><b>2<\/b>/);
     assert(dashboards[path].includes(`href="${path}" aria-current="page"`));
     const base = path === '/analytics.html' ? '' : '/analytics.html';
@@ -148,19 +284,41 @@ test('the offline build separates declared requirements from builds and renders 
   assert.equal(offline.packages[0].registered, null);
 });
 
-test('reports preserve registration identity, category membership and historical revivals', t => {
+test('reports preserve registration identity, category membership and historical revivals', (t) => {
   const registry = prepareSite(t, [
     ['2025-08-03', [{ ...lib, url: 'https://github.com/original/project' }]],
     ['2025-08-04', []],
     ['2026-02-01', [lib]],
   ]);
   const activity = {
-    repoId: 1, asOf: day, development: development([['2025-07-01', 1], ['2025-10-10', 1], ['2026-02-03', 1]]),
-    releases: [{ date: '2026-02-02', tag: '1.0.2' }, { date: '2026-02-02', tag: '1.0.1' }],
+    repoId: 1,
+    asOf: day,
+    development: development([
+      ['2025-07-01', 1],
+      ['2025-10-10', 1],
+      ['2026-02-03', 1],
+    ]),
+    releases: [
+      { date: '2026-02-02', tag: '1.0.2' },
+      { date: '2026-02-02', tag: '1.0.1' },
+    ],
   };
-  const p = fixture({ ...lib, owner: 'Team', updated: day, stars: 45, manifestName: 'lib.nimble', hasManifest: true, activity });
+  const p = fixture({
+    ...lib,
+    owner: 'Team',
+    updated: day,
+    stars: 45,
+    manifestName: 'lib.nimble',
+    hasManifest: true,
+    activity,
+  });
   const packages = [p, { ...p, id: 'other', name: 'other', tags: ['other'] }];
-  const context = updatePackageHistory({ packages, day, byId: new Map(packages.map(p => [p.id, p])), stats: { history: {}, observed: 2 } });
+  const context = updatePackageHistory({
+    packages,
+    day,
+    byId: new Map(packages.map((p) => [p.id, p])),
+    stats: { history: {}, observed: 2 },
+  });
   context.packages.forEach(Object.freeze);
   const { dashboards } = buildInsights(context, registry);
   const html = (path: string) => readPage('/' + path + '.html').content;
@@ -180,11 +338,30 @@ test('reports preserve registration identity, category membership and historical
 });
 
 test('compiler outcomes deduplicate package, commit, compiler and platform, ignoring absent results', () => {
-  const b: FeaturedPackage['builds'][number] = { version: 'devel', compiler: '2.4.4', commit: 'a', platform: 'Linux',
-    docs: 'full', compiled: true, tests: true, coverage: null };
+  const b: FeaturedPackage['builds'][number] = {
+    version: 'devel',
+    compiler: '2.4.4',
+    commit: 'a',
+    platform: 'Linux',
+    docs: 'full',
+    compiled: true,
+    tests: true,
+    coverage: null,
+  };
   const skipped: typeof b = { ...b, platform: 'macOS', docs: 'failed', compiled: false, tests: null };
-  const packages = [{ id: 'a', builds: [{ ...b, version: 'devel' }, { ...b, version: '1.0' }, skipped,
-    { ...b, commit: 'b', tests: false }, { ...b, compiler: '2.2.4' }] }, { id: 'b', builds: [b] }];
+  const packages = [
+    {
+      id: 'a',
+      builds: [
+        { ...b, version: 'devel' },
+        { ...b, version: '1.0' },
+        skipped,
+        { ...b, commit: 'b', tests: false },
+        { ...b, compiler: '2.2.4' },
+      ],
+    },
+    { id: 'b', builds: [b] },
+  ];
   const rates = buildSummary(packages);
   assert.deepEqual(rates, [
     { compiler: '2.4.4', jobs: 4, full: 3, compiled: { passed: 3, attempted: 4 }, tests: { passed: 2, attempted: 3 } },
@@ -193,11 +370,20 @@ test('compiler outcomes deduplicate package, commit, compiler and platform, igno
 });
 
 test('group and report calculations share releases without reading or rendering site files', () => {
-  const p = fixture({ ...lib, tags: ['web'], owner: 'Team', stars: 45, manifestName: 'lib.nimble',
-    activity: { repoId: 1, releases: mergeReleases([], [{ tag: '1.0.0', date: '2026-02-10' }]) } });
+  const p = fixture({
+    ...lib,
+    tags: ['web'],
+    owner: 'Team',
+    stars: 45,
+    manifestName: 'lib.nimble',
+    activity: { repoId: 1, releases: mergeReleases([], [{ tag: '1.0.0', date: '2026-02-10' }]) },
+  });
   const packages = [p, { ...p, id: 'sibling', name: 'sibling' }];
   const stats: Stats = { history: {}, packages: {}, registry: [], observed: 1 };
-  const context = calculateInsights({ packages, byId: new Map(packages.map(p => [p.id, p])), stats, day }, indexRegistry(undefined, day));
+  const context = calculateInsights(
+    { packages, byId: new Map(packages.map((p) => [p.id, p])), stats, day },
+    indexRegistry(undefined, day),
+  );
   const [category] = groupStatistics(context, false);
   assert.equal(category.group.repositories, 1);
   assert.equal(category.group.stars, 45);
@@ -207,10 +393,13 @@ test('group and report calculations share releases without reading or rendering 
 });
 
 test('registry replay validates change records and UTC dates before indexing', () => {
-  const events = registryEvents([['2026-02-01', [lib]], ['2026-02-03', [{ ...lib, tags: ['new'] }]]]);
+  const events = registryEvents([
+    ['2026-02-01', [lib]],
+    ['2026-02-03', [{ ...lib, tags: ['new'] }]],
+  ]);
   const registry = { commit: 'a'.repeat(40), skipped: 0, events };
   assert.deepEqual(decodeRegistry(registry), registry);
   assert.throws(() => decodeRegistry({ ...registry, skipped: -1 }));
-  assert.throws(() => decodeRegistry({ ...registry, events: [{...events[0], day: '2026-02-29'}] }));
-  assert.throws(() => decodeRegistry({ ...registry, events: [{...events[0], changed: [{}]}] }));
+  assert.throws(() => decodeRegistry({ ...registry, events: [{ ...events[0], day: '2026-02-29' }] }));
+  assert.throws(() => decodeRegistry({ ...registry, events: [{ ...events[0], changed: [{}] }] }));
 });

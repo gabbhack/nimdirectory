@@ -33,5 +33,7 @@ if (copy) {
       copy.disabled = false;
     }
   };
-  copy.addEventListener('click', () => { load().catch(console.error); });
+  copy.addEventListener('click', () => {
+    load().catch(console.error);
+  });
 }

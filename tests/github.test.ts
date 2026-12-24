@@ -2,30 +2,47 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { type SourcePackage, enrichBatch, repository, sourceCache } from '../scripts/sources.ts';
 
-const packages = (n: number): SourcePackage[] => Array.from({ length: n }, (_, i) => {
-  const url = `https://github.com/team/lib${i}`;
-  return { name: `lib${i}`, url, source: repository({ url }) };
-});
+const packages = (n: number): SourcePackage[] =>
+  Array.from({ length: n }, (_, i) => {
+    const url = `https://github.com/team/lib${i}`;
+    return { name: `lib${i}`, url, source: repository({ url }) };
+  });
 const file = (id: number) => ({ name: 'README.md', type: 'blob', oid: id.toString(16).padStart(40, '0') });
 const meta = (id: number) => ({
-  visibility: 'PUBLIC', databaseId: id, nameWithOwner: `team/lib${id}`, createdAt: '2026-01-01',
-  issues: { totalCount: 0 }, pullRequests: { totalCount: 0 }, stargazerCount: id, forkCount: 0, isArchived: false,
+  visibility: 'PUBLIC',
+  databaseId: id,
+  nameWithOwner: `team/lib${id}`,
+  createdAt: '2026-01-01',
+  issues: { totalCount: 0 },
+  pullRequests: { totalCount: 0 },
+  stargazerCount: id,
+  forkCount: 0,
+  isArchived: false,
   releases: { nodes: [], totalCount: 0, pageInfo: { hasNextPage: false, endCursor: '' } },
   tree: { entries: [file(id)] },
 });
-const contents = (id: number) => ({ visibility: 'PUBLIC', databaseId: id, readme: { oid: file(id).oid, text: `# lib${id}` } });
+const contents = (id: number) => ({
+  visibility: 'PUBLIC',
+  databaseId: id,
+  readme: { oid: file(id).oid, text: `# lib${id}` },
+});
 
 test('GitHub reads a few changed blobs in the next metadata query, keeping fresh stats and flushing the final batch', async () => {
   const pkgs = packages(31);
-  const previous = sourceCache(pkgs.slice(1, 30).map((p, i) => ({ ...p, stars: 500, readme: { ...file(i + 1), text: 'cached' } })));
+  const previous = sourceCache(
+    pkgs.slice(1, 30).map((p, i) => ({ ...p, stars: 500, readme: { ...file(i + 1), text: 'cached' } })),
+  );
   const calls: string[][] = [];
-  await enrichBatch(pkgs, previous, async fields => {
+  await enrichBatch(pkgs, previous, async (fields) => {
     calls.push(fields);
     if (calls.length === 1) return Object.fromEntries(fields.map((_, i) => [`p${i}`, meta(i)]));
     if (calls.length === 2) return { pfile0: contents(0), p0: meta(30) };
     return { pfile0: contents(30) };
   });
-  assert.deepEqual(calls.map(c => c.length), [30, 2, 1]);
+  assert.deepEqual(
+    calls.map((c) => c.length),
+    [30, 2, 1],
+  );
   assert.match(calls[1][0], /p0:repository\(owner:"team",name:"lib30"\)/);
   assert.match(calls[1][1], /pfile0:repository\(owner:"team",name:"lib0"\)/);
   assert(calls[2][0].includes(`object(oid:"${file(30).oid}")`));
@@ -38,7 +55,7 @@ test('GitHub reads a few changed blobs in the next metadata query, keeping fresh
 test('GitHub isolates a cold file batch and rejects private, moved, mismatched and truncated results', async () => {
   const pkgs = packages(31);
   const calls: number[] = [];
-  await enrichBatch(pkgs, new Map(), async fields => {
+  await enrichBatch(pkgs, new Map(), async (fields) => {
     calls.push(fields.length);
     if (calls.length === 1) return Object.fromEntries(fields.map((_, i) => [`p${i}`, meta(i)]));
     if (calls.length === 3) return { p0: null };
@@ -52,7 +69,7 @@ test('GitHub isolates a cold file batch and rejects private, moved, mismatched a
     };
   });
   assert.deepEqual(calls, [30, 30, 1]);
-  assert(pkgs.slice(0, 4).every(p => p.readme && p.readme.text === undefined));
+  assert(pkgs.slice(0, 4).every((p) => p.readme && p.readme.text === undefined));
   assert.equal(pkgs[4].readme?.text, '# lib4');
 });
 
@@ -70,9 +87,11 @@ test('GitHub rejects malformed counters and missing aliases without turning them
 test('GitHub ignores unrelated tree names and accepts both Git object hash lengths', async () => {
   const pkg = packages(1);
   const object = { ...file(7), oid: '0'.repeat(64) };
-  await enrichBatch(pkg, new Map(), async fields => fields[0].startsWith('p0:')
-    ? { p0: { ...meta(7), tree: { entries: [{ ...file(3), name: 'other файл' }, object] } } }
-    : { pfile0: { ...contents(7), readme: { oid: object.oid, text: '# New' } } });
+  await enrichBatch(pkg, new Map(), async (fields) =>
+    fields[0].startsWith('p0:')
+      ? { p0: { ...meta(7), tree: { entries: [{ ...file(3), name: 'other файл' }, object] } } }
+      : { pfile0: { ...contents(7), readme: { oid: object.oid, text: '# New' } } },
+  );
   assert.equal(pkg[0].readme?.text, '# New');
 });
 
@@ -80,11 +99,15 @@ test('GitHub distinguishes omitted tree and requested blob fields from confirmed
   await assert.rejects(enrichBatch(packages(1), new Map(), async () => ({ p0: { ...meta(1), tree: undefined } })));
   await enrichBatch(packages(1), new Map(), async () => ({ p0: { ...meta(1), tree: null } }));
   for (const pfile0 of [undefined, { ...contents(1), readme: undefined }]) {
-    await assert.rejects(enrichBatch(packages(1), new Map(), async fields => fields[0].startsWith('p0:')
-      ? { p0: meta(1) } : { pfile0 }));
+    await assert.rejects(
+      enrichBatch(packages(1), new Map(), async (fields) =>
+        fields[0].startsWith('p0:') ? { p0: meta(1) } : { pfile0 },
+      ),
+    );
   }
   for (const pfile0 of [null, { ...contents(1), readme: null }]) {
-    await enrichBatch(packages(1), new Map(), async fields => fields[0].startsWith('p0:')
-      ? { p0: meta(1) } : { pfile0 });
+    await enrichBatch(packages(1), new Map(), async (fields) =>
+      fields[0].startsWith('p0:') ? { p0: meta(1) } : { pfile0 },
+    );
   }
 });

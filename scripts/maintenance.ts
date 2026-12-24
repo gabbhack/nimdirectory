@@ -6,7 +6,7 @@ import type { Stats } from './history.ts';
 type Repository = ReturnType<typeof decodeMaintenance>;
 type Thread = Repository['issues']['nodes'][number];
 type Target = NonNullable<Repository['defaultBranchRef']>['target'];
-type ObservedPackage = SourcePackage & { github: GitHubRepository, stars: number };
+type ObservedPackage = SourcePackage & { github: GitHubRepository; stars: number };
 
 const dayMs = 86400000;
 const start = (day: string, length: number) => new Date(Date.parse(day) - (length - 1) * dayMs).toISOString();
@@ -54,18 +54,22 @@ function fields(day: string, release?: string) {
 function reply(thread: Thread): number | undefined | null {
   const author = thread.author;
   if (!author) return undefined;
-  const replies = [thread.comments, thread.reviews].filter(r => r != null);
-  const first = replies.flatMap(r => r.nodes).filter(r => r.author && r.author.login !== author.login)
-    .map(r => hours(thread.createdAt, r.createdAt));
+  const replies = [thread.comments, thread.reviews].filter((r) => r != null);
+  const first = replies
+    .flatMap((r) => r.nodes)
+    .filter((r) => r.author && r.author.login !== author.login)
+    .map((r) => hours(thread.createdAt, r.createdAt));
   if (first.length) return Math.min(...first);
-  if (!replies.some(r => r.pageInfo.hasNextPage || r.nodes.some(n => !n.author))) return null;
+  if (!replies.some((r) => r.pageInfo.hasNextPage || r.nodes.some((n) => !n.author))) return null;
 }
 
 function development(target: Target, since: string) {
   const { nodes, pageInfo } = target.history;
-  const commits = nodes.filter(c => c.committedDate >= since);
+  const commits = nodes.filter((c) => c.committedDate >= since);
   const complete = commits.length === target.year.totalCount;
-  const days = new Map<string, number>(), current = new Set<string>(), previous = new Set<string>();
+  const days = new Map<string, number>(),
+    current = new Set<string>(),
+    previous = new Set<string>();
   for (const commit of nodes) {
     const day = commit.committedDate.slice(0, 10);
     if (commit.committedDate >= since) days.set(day, (days.get(day) || 0) + 1);
@@ -73,35 +77,42 @@ function development(target: Target, since: string) {
     if (id) (commit.committedDate >= since ? current : previous).add(id);
   }
   return {
-    commits30: target.month.totalCount, commits90: target.quarter.totalCount, commits365: target.year.totalCount,
+    commits30: target.month.totalCount,
+    commits90: target.quarter.totalCount,
+    commits365: target.year.totalCount,
     sinceRelease: target.released?.totalCount ?? null,
     days: complete ? [...days].sort(([a], [b]) => a.localeCompare(b)) : [],
     contributors: complete ? current.size : null,
-    newContributors: complete && !pageInfo.hasNextPage ? [...current].filter(id => !previous.has(id)).length : null,
+    newContributors: complete && !pageInfo.hasNextPage ? [...current].filter((id) => !previous.has(id)).length : null,
   };
 }
 
 export function summarize(repo: Repository, day: string) {
   const since = start(day, 365);
-  const issues = repo.issues.nodes.filter(i => i.createdAt >= since);
-  const closed = repo.closed.nodes.filter(i => i.closedAt >= since);
-  const merged = repo.merged.nodes.filter(p => p.mergedAt >= since);
-  const pulls = repo.pullRequests.nodes.filter(p => p.createdAt >= since);
+  const issues = repo.issues.nodes.filter((i) => i.createdAt >= since);
+  const closed = repo.closed.nodes.filter((i) => i.closedAt >= since);
+  const merged = repo.merged.nodes.filter((p) => p.mergedAt >= since);
+  const pulls = repo.pullRequests.nodes.filter((p) => p.createdAt >= since);
   const replies = pulls.map(reply);
   const oldest = repo.oldest.nodes[0]?.createdAt;
   const target = repo.defaultBranchRef?.target;
   return {
-    asOf: day, development: target && development(target, since),
+    asOf: day,
+    development: target && development(target, since),
     maintenance: {
-      sampled: [repo.issues, repo.closed, repo.pullRequests, repo.merged].some(list => {
+      sampled: [repo.issues, repo.closed, repo.pullRequests, repo.merged].some((list) => {
         const last = list.nodes.at(-1);
         return list.pageInfo.hasNextPage && (!last || ('updatedAt' in last ? last.updatedAt : last.createdAt) >= since);
       }),
-      opened: issues.length, closed: closed.length,
+      opened: issues.length,
+      closed: closed.length,
       firstReplyHours: median(issues.map(reply)),
-      closeHours: median(closed.map(i => hours(i.createdAt, i.closedAt))),
-      mergeHours: median(merged.map(p => hours(p.createdAt, p.mergedAt))),
-      replyRate: replies.length && !replies.includes(undefined) ? replies.filter(h => h != null).length / replies.length : null,
+      closeHours: median(closed.map((i) => hours(i.createdAt, i.closedAt))),
+      mergeHours: median(merged.map((p) => hours(p.createdAt, p.mergedAt))),
+      replyRate:
+        replies.length && !replies.includes(undefined)
+          ? replies.filter((h) => h != null).length / replies.length
+          : null,
       oldestOpenDays: oldest ? (Date.parse(day) - Date.parse(oldest.slice(0, 10))) / dayMs : null,
     },
   };
@@ -109,9 +120,15 @@ export function summarize(repo: Repository, day: string) {
 
 // Rotate a small set of public repositories through the expensive queries.
 // The last successful aggregate and its date survive quota or service errors.
-export async function collectDetails(packages: ObservedPackage[], history: Stats['history'], day: string,
-    lookup: typeof githubData = githubData, signal?: AbortSignal) {
-  const earliest = Date.parse(start(day, 730)), tomorrow = Date.parse(day) + dayMs;
+export async function collectDetails(
+  packages: ObservedPackage[],
+  history: Stats['history'],
+  day: string,
+  lookup: typeof githubData = githubData,
+  signal?: AbortSignal,
+) {
+  const earliest = Date.parse(start(day, 730)),
+    tomorrow = Date.parse(day) + dayMs;
   const pending = new Map<number, ObservedPackage>();
   for (const pkg of packages) {
     const id = pkg.github.id;
@@ -124,7 +141,11 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
     signal?.throwIfAborted();
     const batch = ordered.slice(i, i + 4);
     const queries = batch.map((pkg, j) => {
-      const latest = pkg.github.releases.map(r => r.publishedAt).filter((date): date is string => !!date).sort().at(-1);
+      const latest = pkg.github.releases
+        .map((r) => r.publishedAt)
+        .filter((date): date is string => !!date)
+        .sort()
+        .at(-1);
       return query(pkg, j, fields(day, latest));
     });
     try {
@@ -138,13 +159,25 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
           if (!value) continue;
           const first = page === 1 ? decodeMaintenance(value) : undefined;
           const repo = first ?? decodeCommitPage(value);
-          if (repo.visibility !== 'PUBLIC' || repo.databaseId !== pkg.github.id ||
-              repo.defaultBranchRef?.target.oid !== pkg.github.commit) continue;
+          if (
+            repo.visibility !== 'PUBLIC' ||
+            repo.databaseId !== pkg.github.id ||
+            repo.defaultBranchRef?.target.oid !== pkg.github.commit
+          )
+            continue;
           const rows = repo.defaultBranchRef?.target.history;
-          if (rows && !rows.nodes.every(({ committedDate }) => {
-            const time = Date.parse(committedDate);
-            return time >= earliest && time < tomorrow && committedDate.slice(0, 10) === new Date(time).toISOString().slice(0, 10);
-          })) continue;
+          if (
+            rows &&
+            !rows.nodes.every(({ committedDate }) => {
+              const time = Date.parse(committedDate);
+              return (
+                time >= earliest &&
+                time < tomorrow &&
+                committedDate.slice(0, 10) === new Date(time).toISOString().slice(0, 10)
+              );
+            })
+          )
+            continue;
           if (first) results.set(pkg, first);
           else {
             const previous = results.get(pkg)?.defaultBranchRef?.target.history;
@@ -153,8 +186,14 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
             previous.pageInfo = rows.pageInfo;
           }
           if (rows?.pageInfo.hasNextPage && page < 10) {
-            next.push(query(pkg, j, `databaseId defaultBranchRef{target{
-              ... on Commit{oid ${commits(day, rows.pageInfo.endCursor)}}}}`));
+            next.push(
+              query(
+                pkg,
+                j,
+                `databaseId defaultBranchRef{target{
+              ... on Commit{oid ${commits(day, rows.pageInfo.endCursor)}}}}`,
+              ),
+            );
           } else {
             // Publish only at the end of the scan, never after a quota interruption.
             const complete = results.get(pkg);

@@ -3,11 +3,15 @@ import assert from 'node:assert/strict';
 
 export async function testAnalyticsHeader(page: Page) {
   const $ = (selector: string) => page.locator(selector);
-  const mainLinks = () => $('#nav a').evaluateAll(links => links.map(link => {
-    if (!(link instanceof HTMLAnchorElement)) throw Error('Expected a navigation link');
-    return link.pathname;
-  }));
-  const heading = () => $('main h1').evaluate(el => [getComputedStyle(el).fontSize, el.getBoundingClientRect().top + scrollY]);
+  const mainLinks = () =>
+    $('#nav a').evaluateAll((links) =>
+      links.map((link) => {
+        if (!(link instanceof HTMLAnchorElement)) throw Error('Expected a navigation link');
+        return link.pathname;
+      }),
+    );
+  const heading = () =>
+    $('main h1').evaluate((el) => [getComputedStyle(el).fontSize, el.getBoundingClientRect().top + scrollY]);
   await page.goto('/examples/');
   const titleStyle = await heading();
   const navigation = await mainLinks();
@@ -16,7 +20,13 @@ export async function testAnalyticsHeader(page: Page) {
   const text = await header.innerText();
   assert.match(text, /The Nim ecosystem/);
   assert.match(text, /distinct GitHub repositories/);
-  for (const path of ['/analytics.html', '/analytics/7d.html', '/analytics/30d.html', '/analytics/1y.html', '/analytics/all.html']) {
+  for (const path of [
+    '/analytics.html',
+    '/analytics/7d.html',
+    '/analytics/30d.html',
+    '/analytics/1y.html',
+    '/analytics/all.html',
+  ]) {
     if (path !== '/analytics.html') await $(`.ix-range a[href="${path}"]`).click();
     await page.waitForURL('**' + path);
     assert.deepEqual(await mainLinks(), navigation);

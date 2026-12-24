@@ -34,6 +34,7 @@ New projects (7–180 days old) are ranked by net stars gained in a week, fallin
 - History uses GitHub repository IDs for counters and directory IDs for packages. Daily star, fork and asset observations are kept for two years, then condensed by UTC month. Monthly downloads require an uninterrupted series of daily increments. Registry size is daily. Issue/PR counts, adoption and tag sizes are weekly. Compiler minimums are monthly. The resolved graph is recorded monthly and on changes. Release events are retained by repository and tag. Schema 2 marks the second dependency extraction method, so growth calculations can exclude methodology changes. `stats.coverage` records completeness as of the build date. The workflow restores the last published `stats.json.gz` (or legacy `stats.json`). Use an uncompressed snapshot with `NIMDIR_HISTORY`. Consecutive published UTC dates enable asset download deltas. Missing days stay blank and same-day builds replace the latest point. A temporarily unavailable repository keeps its unexpired history but does not count towards current collection coverage. Set `NIMDIR_HISTORY` to a previous snapshot file to reproduce this locally. The workflow loads the last published file from `gh-pages`, never a PR or test fixture.
 
 For detailed development and maintenance statistics each online build visits up to 160 public repositories, starting with the least recently observed. Report dates can differ. The collector requests 30/90/365-day default-branch commit totals and up to 1,000 commits from two years, within a shared 20-page extension budget. Active days and distinct linked GitHub contributor counts require complete annual data. New contributors are compared to the preceding year. Issue and pull request activity samples up to 20 items per list. Replies from someone other than the opener are checked in the first five comments and first five PR reviews. Unknown responses do not count as silence. Only aggregates persist.
+
 - Every package has a canonical URL, Open Graph and Twitter Card tags and a generated 1200×630 JPEG. `static/CNAME` determines the public origin. Preview images and the history file are not loaded by the UI. The default listing needs only `initial.json`; the full catalogue, Fuse and Pagefind load on demand.
 
 ## Run locally
@@ -49,12 +50,12 @@ npm run dev
 Open <http://127.0.0.1:8000/>. Serve `dist/` at the site root over HTTP. The preview
 replays the prepared snapshot locally and never contacts package hosts.
 
-| Command | Data |
-| --- | --- |
-| `NIMDIR_GITHUB=1 npm run collect` | Collect the registries and public repository metadata with authenticated GitHub CLI. Save the validated snapshot. |
-| `npm run collect` | Use public GitLab GraphQL and raw files on other hosts. Statistics and README coverage are limited. |
-| `npm run prepare:data` | Prepare an offline snapshot from `NIMDIR_SOURCE` or `.cache/sources.json`. |
-| `npm run build` | Render `.build/snapshot.json` offline, including search indexes. With `NIMDIR_SOURCE`, prepare and render in one command. |
+| Command                           | Data                                                                                                                      |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `NIMDIR_GITHUB=1 npm run collect` | Collect the registries and public repository metadata with authenticated GitHub CLI. Save the validated snapshot.         |
+| `npm run collect`                 | Use public GitLab GraphQL and raw files on other hosts. Statistics and README coverage are limited.                       |
+| `npm run prepare:data`            | Prepare an offline snapshot from `NIMDIR_SOURCE` or `.cache/sources.json`.                                                |
+| `npm run build`                   | Render `.build/snapshot.json` offline, including search indexes. With `NIMDIR_SOURCE`, prepare and render in one command. |
 
 For a repeatable preparation, set `NIMDIR_AS_OF` to an ISO UTC timestamp,
 `NIMDIR_HISTORY` to an uncompressed published history file, `NIMDIR_REGISTRY_HISTORY`

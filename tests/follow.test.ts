@@ -19,10 +19,16 @@ test('following index keeps exact package identities and only update fields', ()
 test('updates distinguish development, published versions, tags and same-day commits', () => {
   const seen = { stable: 'v1', version: '2', commit: 'a', updated: '2026-03-01' };
   assert.deepEqual(changes(seen, seen), []);
-  assert.deepEqual(changes(seen, { stable: 'v2', latestTag: 'v2', version: '3', commit: 'b', updated: seen.updated }),
-    ['Release v1 → v2', 'Dev 2 → 3', 'New commits']);
-  assert.deepEqual(changes(seen, { prerelease: 'v2-rc', latestTag: 'head', updated: '2026-03-02' }),
-    ['Pre-release v2-rc', 'Tag head', 'New commits']);
+  assert.deepEqual(changes(seen, { stable: 'v2', latestTag: 'v2', version: '3', commit: 'b', updated: seen.updated }), [
+    'Release v1 → v2',
+    'Dev 2 → 3',
+    'New commits',
+  ]);
+  assert.deepEqual(changes(seen, { prerelease: 'v2-rc', latestTag: 'head', updated: '2026-03-02' }), [
+    'Pre-release v2-rc',
+    'Tag head',
+    'New commits',
+  ]);
   assert.deepEqual(changes(seen, {}), []);
   assert.deepEqual(changes(seen, undefined), []);
   assert.deepEqual(changes({}, { commit: 'a' }), ['Commit data available']);
@@ -30,11 +36,16 @@ test('updates distinguish development, published versions, tags and same-day com
 
 test('import merges memberships without resetting local snapshots or browsing history', () => {
   const local = readLibrary({
-    version: 1, following: { canvas: { stable: 'v1' } }, collections: { Web: ['canvas'] }, recent: ['canvas'],
+    version: 1,
+    following: { canvas: { stable: 'v1' } },
+    collections: { Web: ['canvas'] },
+    recent: ['canvas'],
   });
   const backup = readLibrary({
-    version: 1, following: { canvas: { stable: 'v2' }, jsony: {} },
-    collections: { Web: ['canvas', 'jsony'], Other: ['jsony'] }, recent: ['jsony'],
+    version: 1,
+    following: { canvas: { stable: 'v2' }, jsony: {} },
+    collections: { Web: ['canvas', 'jsony'], Other: ['jsony'] },
+    recent: ['jsony'],
   });
   mergeLibrary(local, backup);
   mergeLibrary(local, backup);
@@ -50,16 +61,29 @@ test('import merges memberships without resetting local snapshots or browsing hi
 test('unsafe links, partial backups, dangling memberships and invalid metadata are rejected', () => {
   const valid = { version: 1, following: { canvas: {} }, collections: {} };
   for (const patch of [
-    { version: 2 }, { following: null }, { following: [] }, { collections: null },
-    { following: { '../x': {} } }, { following: { 'nimony~x~': {} } }, { following: { 'x?': {} } },
-    { following: { canvas: { url: 'https://other.invalid' } } }, { following: { canvas: { stable: [] } } },
-    { collections: { Web: ['missing'] } }, { collections: { Web: ['canvas', 'canvas'] } },
-    { collections: { ' ': [] } }, { recent: ['../x'] },
-  ]) assert.throws(() => readLibrary({ ...valid, ...patch }));
+    { version: 2 },
+    { following: null },
+    { following: [] },
+    { collections: null },
+    { following: { '../x': {} } },
+    { following: { 'nimony~x~': {} } },
+    { following: { 'x?': {} } },
+    { following: { canvas: { url: 'https://other.invalid' } } },
+    { following: { canvas: { stable: [] } } },
+    { collections: { Web: ['missing'] } },
+    { collections: { Web: ['canvas', 'canvas'] } },
+    { collections: { ' ': [] } },
+    { recent: ['../x'] },
+  ])
+    assert.throws(() => readLibrary({ ...valid, ...patch }));
 });
 
 test('prototype names round trip without shadowing package IDs or collection names', () => {
-  const data = readLibrary(JSON.parse('{"version":1,"following":{"__proto__":{},"constructor":{}},"collections":{"__proto__":["constructor"]}}'));
+  const data = readLibrary(
+    JSON.parse(
+      '{"version":1,"following":{"__proto__":{},"constructor":{}},"collections":{"__proto__":["constructor"]}}',
+    ),
+  );
   const empty = readLibrary({ version: 1, following: {}, collections: {} });
   mergeLibrary(empty, data);
   assert.deepEqual(readLibrary(JSON.parse(JSON.stringify(empty))), data);
