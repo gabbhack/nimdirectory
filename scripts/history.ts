@@ -159,19 +159,26 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   const previous: Record<string, string[]> = Object.assign(Object.create(null), context.stats.hiddenDependencies);
   const hidden: Record<string, string[]> = Object.create(null);
   const uncertain = new Set<string>();
-  const known = (id: string) => [...(packageHistory[id]?.graph?.at(-1)?.[1] ?? []), ...(previous[id] ?? [])];
-  function deferChanges(consumer: string) {
-    if (previous[consumer]) hidden[consumer] = previous[consumer];
-    for (const id of known(consumer)) uncertain.add(id);
+  // A cached requirement may resolve for the first time after its library is registered.
+  function deferChanges(consumer: string, pending = new Set<string>()) {
+    for (const id of previous[consumer] ?? []) pending.add(id);
+    for (const id of packageHistory[consumer]?.graph?.at(-1)?.[1] ?? []) {
+      uncertain.add(id);
+      pending.delete(id);
+    }
+    for (const id of pending) uncertain.add(id);
+    if (pending.size) hidden[consumer] = [...pending].sort();
   }
   for (const id of context.unlistedFailures ?? []) deferChanges(id);
   for (const pkg of context.packages) {
-    for (const id of pkg.uncertainDependencies ?? []) uncertain.add(id);
     const unreadable = (pkg.manifestName || pkg.manifestLookupFailed) && !pkg.hasManifest;
     if (unreadable || pkg.cachedManifestAt !== undefined) {
-      deferChanges(pkg.id);
       // Even a matching cache can predate a confirmed deletion, which has no graph row.
-      for (const id of dependencyIds(pkg)) uncertain.add(id);
+      const cached = dependencyIds(pkg);
+      for (const id of pkg.uncertainDependencies ?? []) cached.add(id);
+      deferChanges(pkg.id, cached);
+    } else {
+      for (const id of pkg.uncertainDependencies ?? []) uncertain.add(id);
     }
   }
   let nimony = 0,
@@ -212,11 +219,10 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       coverage.dependencies += pkg.declaredDirect;
       coverage.resolved += pkg.resolvedDirect;
       const resolved = dependencyIds(pkg);
-      // A same-day graph replacement can erase the only record of an unavailable sibling.
-      const candidates = pkg.uncertainDependencies;
-      if (candidates) {
-        const missing = known(pkg.id).filter((id) => !resolved.has(id) && candidates.includes(id));
-        if (missing.length) hidden[pkg.id] = missing;
+      if (pkg.uncertainDependencies) {
+        // A new consumer can name a library before its first successful resolution.
+        const missing = [...new Set(pkg.uncertainDependencies)].filter((id) => !resolved.has(id));
+        if (missing.length) hidden[pkg.id] = missing.sort();
       }
       const ids = [...resolved].sort();
       const last = saved.graph?.at(-1);
