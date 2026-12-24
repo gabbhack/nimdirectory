@@ -27,18 +27,21 @@ async function start() {
   let index: Index | null = null,
     request: Promise<Index | void> | null;
 
-  function load() {
-    const raw = localStorage.getItem(key);
+  let lastWrite: { before: string | null; after: string } | undefined;
+
+  function load(raw = localStorage.getItem(key)) {
     return readLibrary(raw === null ? { version: 1, following: {}, collections: {} } : JSON.parse(raw));
   }
 
   // Re-read inside the lock so visits, imports and clicks in other tabs compose.
   async function save(edit: Edit, message = '') {
     function commit() {
-      const data = load();
+      const before = localStorage.getItem(key);
+      const data = load(before);
       if (edit(data) === false) return false;
       const json = JSON.stringify(readLibrary(data));
       localStorage.setItem(key, json);
+      if (before !== json) lastWrite = { before, after: json };
       report(message);
       return true;
     }
@@ -127,7 +130,26 @@ async function start() {
     };
   }
   addEventListener('storage', (event) => {
-    if (!event.key || event.key === key) refresh();
+    if (event.key && event.key !== key) return;
+    const pending = lastWrite;
+    lastWrite = undefined;
+    // A renderer can acquire the lock before it sees the preceding tab's storage event.
+    // Recover only new subscriptions from that same base, never a later removal.
+    if (pending && event.key === key && event.oldValue === pending.before && event.newValue) {
+      const incoming = event.newValue;
+      void save((data) => {
+        if (JSON.stringify(data) !== pending.after) return false;
+        const previous = load(pending.before);
+        let changed = false;
+        for (const [id, seen] of Object.entries(load(incoming).following)) {
+          if (previous.following[id] || data.following[id]) continue;
+          data.following[id] = seen;
+          changed = true;
+        }
+        if (!changed) return false;
+      });
+    }
+    refresh();
   });
   function show() {
     index = request = null;
