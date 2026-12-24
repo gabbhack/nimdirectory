@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { marked } from 'marked';
 import { importsIn, moduleIndex, resolveImport } from '../public/js/discover-imports.js';
 import { page, write } from './site.mjs';
@@ -84,6 +84,7 @@ export function buildDiscovery({ packages, byId }) {
   const initial = read('initial');
   for (const group of ['all', 'nimony']) initial[group] = initial[group].map(row => records.get(row.id));
   write('/js/initial.json', initial);
+  rmSync('public/examples', { recursive: true, force: true });
   page('/examples/index.html', 'Nim examples', 'Search Nim code examples by package, function or import.', `
     <div class="discover-heading">
       <h1>Nim examples</h1>
