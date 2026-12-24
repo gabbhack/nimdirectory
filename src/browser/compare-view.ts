@@ -177,34 +177,6 @@ function overview() {
         `<td>${esc(value(p) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 }
 
-function branch(root: string, ancestors: string[]) {
-  const edges = direction.value === 'usedBy' ? 'usedBy' : 'requires';
-  const list = document.createElement('ul');
-  for (const [id, text] of graph.get(root)![edges]) {
-    const li = document.createElement('li');
-    list.append(li);
-    if (!id) {
-      li.innerHTML = `<code>${esc(text)}</code> · Unresolved`;
-      continue;
-    }
-    const node = graph.get(id)!;
-    const cycle = ancestors.includes(id);
-    const requirement = direction.value === 'requires' && text.split(/[\s<>=#@~^]/, 1)[0] === id ? text.slice(id.length).trim() : text;
-    const constraint = requirement ? ` <code>${esc(requirement)}</code>` : '';
-    const line = link(id) + constraint + (cycle ? ' · Cycle' : '') + (node.archived ? ' · Archived' : '') +
-      (node.missing ? ' · Unavailable repository' : '') + (!node.manifest ? ' · No manifest' : '');
-    if (cycle || !node[edges].length) {
-      li.innerHTML = line;
-      continue;
-    }
-    const details = document.createElement('details');
-    details.innerHTML = `<summary>${line}</summary>`;
-    details.addEventListener('toggle', () => details.append(branch(id, [...ancestors, id])), { once: true });
-    li.append(details);
-  }
-  return list;
-}
-
 function explorer() {
   const reverse = direction.value === 'usedBy';
   const info = selected.map(p => reverse ? p.impact : p.deps);
@@ -230,7 +202,14 @@ function explorer() {
       `<p>${row.all.size} unique · ${row.direct} direct · ${row.transitive} transitive · Maximum depth ${row.depth ?? 'undefined (cycle)'}</p>` : '';
     root.innerHTML = `<h3>${link(id)}</h3>${counts}
       ${warnings.map(w => `<p>${w}</p>`).join('')}`;
-    root.append(branch(id, [id]));
+    const holder = document.createElement('div');
+    holder.textContent = 'Loading dependency tree…';
+    import('./dependency-tree.ts').then(({ renderTree }) => {
+      if (!holder.isConnected) return;
+      holder.replaceChildren();
+      renderTree(holder, graph, id, reverse ? 'usedBy' : 'requires');
+    }).catch(() => { holder.textContent = 'Could not load dependency tree. Reload to retry.'; });
+    root.append(holder);
     tree.append(root);
   }
 }
@@ -326,7 +305,7 @@ async function select(next: string[], message = '') {
         get<Details>('/js/compare~' + encodeURIComponent(id) + '.json'),
         get<Statistics>(api(id) + 'statistics.json'),
       ]);
-      if (p.id !== id) throw Error(id);
+      if (next !== ids || p.id !== id) throw Error(id);
       data.set(id, {
         ...p, deps: footprint(graph, id), impact: footprint(graph, id, 'usedBy'),
         points: stats.points, monthly: stats.monthly, weekly: stats.package?.weekly || [],
