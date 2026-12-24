@@ -24,13 +24,14 @@ function installation(p) {
 function alternatives({ origin, byId }, p) {
   if (!p.alternatives.length) return '';
   const candidates = [p, ...p.alternatives.map(a => byId.get(a.id))];
+  const requirement = q => [q.nimony && 'Nimony', q.nimRequirement].filter(Boolean).join(' ');
   const url = `${origin}/compare.html?packages=${candidates.map(q => q.id).join(',')}`;
   return document(['## Alternatives',
     'Discovery hints only, not drop-in replacements. ' + link('Compare packages', url),
     lines(['Package | Match | Stable release | Requires Nim | License | Last commit | Used by',
       '--- | --- | --- | --- | --- | --- | ---',
       ...candidates.map((q, i) => [packageLink(origin, q.id), inline(i ? p.alternatives[i - 1].reason : 'Selected'),
-        ...[q.stable, q.nimony ? 'Nimony' : q.nimRequirement, q.license, q.updated].map(s => inline(s || '—')), q.dependents.length].join(' | '))])]).trimEnd();
+        ...[q.stable, requirement(q), q.license, q.updated].map(s => inline(s || '—')), q.dependents.length].join(' | '))])]).trimEnd();
 }
 
 export function packageMarkdown(context, p) {
