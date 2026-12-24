@@ -141,6 +141,7 @@ export function prepare(pkg: SourcePackage, asOfUtc?: string): PackageRecord {
   const hasManifest = pkg.manifest?.text != null;
   const observedAt = pkg.manifest?.observedAt;
   const cached = pkg.manifestLookupFailed || (observedAt !== undefined && observedAt !== asOfUtc);
+  const nimony = pkg.nimony || tags.some((tag) => /^(nimony|nim[ -]?3)$/.test(tag));
   const tag = manifestName.endsWith('.nimk') && /^v?\d+(?:\.\d+){1,3}$/.test(pkg.pnakTag ?? '') ? pkg.pnakTag : '';
   const pnakUrl =
     source.repo && !source.path && (manifestName.endsWith('.nimble') || tag) ? url + (tag ? `#${tag}` : '') : '';
@@ -158,10 +159,8 @@ export function prepare(pkg: SourcePackage, asOfUtc?: string): PackageRecord {
     kind,
     nimRequirement,
     nimMin,
-    nimony:
-      pkg.nimony ||
-      manifest.compiler?.toLowerCase() === 'nimony' ||
-      tags.some((tag) => /^(nimony|nim[ -]?3)$/.test(tag)),
+    nimony: nimony || manifest.compiler?.toLowerCase() === 'nimony',
+    cachedCompiler: hasManifest && cached && !nimony,
     dependencies,
     tags,
     description: pkg.description || manifest.description,

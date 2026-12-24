@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { isLegacy, isSnapshot } from './history-schema.ts';
 import { readFileSync } from 'node:fs';
-import type { Package, Release } from './packages.ts';
+import { type Package, type Release, uncertainManifest } from './packages.ts';
 import type { summarize } from './maintenance.ts';
 import type { StarArchive } from './star-events.ts';
 
@@ -162,6 +162,17 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   // A cached requirement may resolve for the first time after its library is registered.
   function deferChanges(consumer: string, pending = new Set<string>()) {
     for (const id of previous[consumer] ?? []) pending.add(id);
+    // Registration can change an ID during an outage. Only defer sampling, never merge histories.
+    const pkg = byId.get(consumer);
+    const former = [...(pkg?.aliases ?? [])];
+    const repo = /^https:\/\/github\.com\/([^/]+)\/([^/]+)$/.exec(pkg?.url ?? '');
+    if (consumer.startsWith('nimony~')) former.push(consumer.split('~')[2]);
+    else if (repo && !pkg?.subdir) former.push(`nimony~${repo[1]}~${repo[2]}`);
+    for (const id of former) {
+      if (byId.has(id)) continue;
+      for (const target of previous[id] ?? []) pending.add(target);
+      for (const target of packageHistory[id]?.graph?.at(-1)?.[1] ?? []) pending.add(target);
+    }
     for (const id of packageHistory[consumer]?.graph?.at(-1)?.[1] ?? []) {
       uncertain.add(id);
       pending.delete(id);
@@ -171,8 +182,7 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   }
   for (const id of context.unlistedFailures ?? []) deferChanges(id);
   for (const pkg of context.packages) {
-    const unreadable = (pkg.manifestName || pkg.manifestLookupFailed) && !pkg.hasManifest;
-    if (unreadable || pkg.cachedManifestAt !== undefined) {
+    if (uncertainManifest(pkg)) {
       // Even a matching cache can predate a confirmed deletion, which has no graph row.
       const cached = dependencyIds(pkg);
       for (const id of pkg.uncertainDependencies ?? []) cached.add(id);
