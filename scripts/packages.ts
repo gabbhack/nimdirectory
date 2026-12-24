@@ -96,7 +96,7 @@ export interface Package {
   nimony: boolean;
   unlisted: boolean;
   hasManifest: boolean;
-  uncertainAdoption?: boolean;
+  uncertainDependencies?: string[];
   activeDependents?: number;
   externalDependents?: number | null;
   externalOwners?: number | null;
@@ -218,6 +218,15 @@ function indexUnique<T>(map: Map<string, T | null>, key: string, value: T) {
   map.set(key, map.has(key) && map.get(key) !== value ? null : value);
 }
 
+function indexUrls<T>(map: Map<string, T | null>, pkg: PackageRecord, value: T) {
+  for (const url of [pkg.url, pkg.registryUrl]) {
+    if (!url) continue;
+    const address = repositoryKey(url + (pkg.subdir ? '?subdir=' + pkg.subdir : ''));
+    // A repository with multiple packages at this path cannot identify one of them.
+    indexUnique(map, address, value);
+  }
+}
+
 export function directDependencies(dependencies: Dependency[]) {
   const resolved = new Set<string>();
   const unresolved = new Set<string>();
@@ -234,9 +243,13 @@ export function directDependencies(dependencies: Dependency[]) {
 
 export function parsePackages(records: PackageRecord[], unavailable: PackageRecord[] = []) {
   const packages = records.filter((row) => row.alias == null).map(normalize);
-  const failedSiblings = new Map<string, Package | null>(
-    unavailable.map((p) => [sibling(p.owner ?? '', p.name), null]),
-  );
+  const failedSiblings = new Map<string, string>();
+  const failedUrls = new Map<string, string | null>();
+  for (const p of unavailable) {
+    const id = packageId(p);
+    failedSiblings.set(sibling(p.owner ?? '', p.name), id);
+    indexUrls(failedUrls, p, id);
+  }
   const byName = new Map<string, Package>(),
     byUrl = new Map<string, Package | null>(),
     byOwner = new Map<string, Package | null>();
@@ -252,14 +265,9 @@ export function parsePackages(records: PackageRecord[], unavailable: PackageReco
     if (p.nimony) {
       const localKey = sibling(p.owner, p.name);
       if (p.pnakUrl) indexUnique(byOwner, localKey, p);
-      if (p.manifestLookupFailed || p.cachedManifestAt !== undefined) failedSiblings.set(localKey, p);
+      if (p.manifestLookupFailed || p.cachedManifestAt !== undefined) failedSiblings.set(localKey, p.id);
     }
-    for (const url of [p.url, p.registryUrl]) {
-      if (!url) continue;
-      const address = repositoryKey(url + (p.subdir ? '?subdir=' + p.subdir : ''));
-      // A repository with multiple packages at this path cannot identify one of them.
-      indexUnique(byUrl, address, p);
-    }
+    indexUrls(byUrl, p, p);
   }
 
   const aliases = new Map<string, string | null>();
@@ -300,20 +308,23 @@ export function parsePackages(records: PackageRecord[], unavailable: PackageReco
 
     for (const dep of p.dependencies) {
       const url = dependencyUrl(dep);
-      const localKey = p.nimony && sibling(p.owner, dep.name);
+      const address = url && repositoryKey(url);
+      const localKey = !address && p.nimony && sibling(p.owner, dep.name);
       const local = localKey && byOwner.get(localKey);
-      const target = url ? byUrl.get(repositoryKey(url)) : local || lookup(dep.name);
+      const target = address ? byUrl.get(address) : local || lookup(dep.name);
+      // Check the declared name before a registry alias can reclassify it as the compiler.
+      const failed = address
+        ? !target && failedUrls.get(address)
+        : localKey && dep.kind === 'package' && failedSiblings.get(localKey);
       if (target && target !== p) {
         dep.id = dep.resolvedId = target.id;
         if (target.id.toLowerCase() === 'nim') dep.kind = 'compiler';
       }
-      // A stale manifest extension can switch the edge between a sibling and the registry.
-      const failed = localKey ? failedSiblings.get(localKey) : undefined;
-      if (dep.kind === 'package' && failed !== undefined) {
-        const registered = local ? lookup(dep.name) : target;
+      if (failed) {
+        const registered = (local ? lookup(dep.name) : target)?.id;
         if (failed === registered) continue;
-        for (const candidate of [failed, registered]) {
-          if (candidate && candidate !== p && candidate.id.toLowerCase() !== 'nim') candidate.uncertainAdoption = true;
+        for (const id of [failed, registered]) {
+          if (id && id !== p.id && id.toLowerCase() !== 'nim') (p.uncertainDependencies ??= []).push(id);
         }
       }
     }
