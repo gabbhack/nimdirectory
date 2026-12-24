@@ -1,6 +1,7 @@
+import { readPage } from '../src/templates/page.ts';
 import assert from 'node:assert/strict';
 import test, { type TestContext } from 'node:test';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { updatePackageHistory, type Stats } from '../scripts/history.ts';
@@ -9,7 +10,7 @@ import { compilers, delta, dependencyChanges, growth, impact, indexRegistry, rel
 import { decodeRegistry, registryEvents } from '../scripts/insights-registry.ts';
 import { buildSummary, calculateInsights, groupStatistics, monthlyReleases, reportData } from '../scripts/insights-model.ts';
 import { mergeReleases } from '../scripts/releases.ts';
-import { previews } from '../scripts/site.ts';
+import { beginPages, previews } from '../scripts/site.ts';
 import { parsePackages, type PackageRecord, type Activity } from '../scripts/packages.ts';
 import type { FeaturedPackage } from '../scripts/compare.ts';
 
@@ -97,6 +98,7 @@ function prepareSite(t: TestContext, snapshots: Parameters<typeof registryEvents
   const root = mkdtempSync(join(tmpdir(), 'nim-insights-'));
   const cwd = process.cwd();
   process.chdir(root);
+  beginPages();
   t.after(() => {
     process.chdir(cwd);
     rmSync(root, { force: true, recursive: true });
@@ -123,14 +125,14 @@ test('the offline build separates declared requirements from builds and renders 
   assert.deepEqual(result.analytics.builds, [{ compiler: 'Nim 2', jobs: 1, full: 1,
     compiled: { attempted: 1, passed: 0 }, tests: { attempted: 0, passed: 0 } }]);
   assert.ok(previews.has('/previews/categories/node.js.jpg'));
-  assert.match(readFileSync('dist/categories/node.js.html', 'utf8'), /node\.js\.jpg/);
+  assert.match(readPage('/categories/node.js.html').image, /node\.js\.jpg/);
   assert.equal(result.analytics.periods[0].added, 0);
   assert.equal(result.weekly[0].date, '2026-02-22');
   assert.equal(result.authors[0].stars, 90);
   assert.equal(result.authors[0].active90, 1);
-  assert.match(readFileSync('dist/categories/web.html', 'utf8'), /&lt;img&gt;/);
-  assert.match(readFileSync('dist/years/2026.html', 'utf8'), /&lt;script&gt;/);
-  assert.match(readFileSync('dist/compilers.html', 'utf8'), /<td>Nim 2<\/td><td>1<\/td><td>1<\/td><td>0%<\/td><td>—<\/td>/);
+  assert.match(readPage('/categories/web.html').content, /&lt;img&gt;/);
+  assert.match(readPage('/years/2026.html').content, /&lt;script&gt;/);
+  assert.match(readPage('/compilers.html').content, /<td>Nim 2<\/td><td>1<\/td><td>1<\/td><td>0%<\/td><td>—<\/td>/);
   const { dashboards } = result;
   assert.equal(result.analytics.months.at(-1)?.releases, 2);
   for (const path of ['/analytics.html', '/analytics/7d.html', '/analytics/30d.html', '/analytics/1y.html', '/analytics/all.html']) {
@@ -140,6 +142,7 @@ test('the offline build separates declared requirements from builds and renders 
     assert(dashboards[path].includes(`href="${base}#network"`));
     assert(dashboards[path].includes(`href="${base}#method"`));
   }
+  beginPages();
   const offline = buildInsights(context);
   assert.equal(offline.analytics.periods[0].added, null);
   assert.equal(offline.packages[0].registered, null);
@@ -160,7 +163,7 @@ test('reports preserve registration identity, category membership and historical
   const context = updatePackageHistory({ packages, day, byId: new Map(packages.map(p => [p.id, p])), stats: { history: {}, observed: 2 } });
   context.packages.forEach(Object.freeze);
   const { dashboards } = buildInsights(context, registry);
-  const html = (path: string) => readFileSync('dist/' + path + '.html', 'utf8');
+  const html = (path: string) => readPage('/' + path + '.html').content;
 
   const category = html('categories/old');
   assert.match(category, /Recently released.*lib\.html">lib<\/a> 1\.0\.2.*lib\.html">lib<\/a> 1\.0\.1/);
