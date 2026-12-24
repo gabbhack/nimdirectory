@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [siwin](https://nimble.eu.org/pkg/siwin.md) | Selected | 1.1.3 | >= 2.0 | MIT | 2026-12-14 | 1
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [uing](https://nimble.eu.org/pkg/uing.md) | #windows | 0.8.2 | >= 1.2.0 | MIT | 2026-07-08 | 0
 [fidget2](https://nimble.eu.org/pkg/fidget2.md) | #windows | 0.1.2 | >= 2.2.4 | MIT | 2026-11-15 | 0
 

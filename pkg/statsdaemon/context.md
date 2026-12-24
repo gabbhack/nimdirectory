@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [statsdaemon](https://nimble.eu.org/pkg/statsdaemon.md) | Selected | — | >= 2.0.0 | MIT | 2026-04-23 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #native | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #native | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [rmq\_statsd](https://nimble.eu.org/pkg/rmq_statsd.md) | #statsd | — | >= 2.0.0 | MIT | 2024-11-25 | 0
 [happyx-native](https://nimble.eu.org/pkg/happyx-native.md) | #native | v0.3.1 | >= 1.6.14 | MIT | 2024-12-31 | 0
 

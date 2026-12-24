@@ -2,7 +2,7 @@
 
 Reference: [moe](https://nimble.eu.org/docs/moe/devel/) · failed · 0 indexed declarations
 
-Commit: 5c07ebb7d1019fe71a651e559824bddeb9979a26 · Compiler: unknown · Coverage: unknown
+Commit: 9c45926cfc109a1c0a6f6b204a57b6968f042d12 · Compiler: unknown · Coverage: unknown
 
 Build diagnostic:
 
@@ -15,7 +15,7 @@ Documentation exceeds the per-version publishing limit.
 ```text
 nim >= 2.2.4
 results >= 0.5.1
-celina >= 0.18.0
+celina >= 0.19.0
 parsetoml >= 0.7.1
 chronos >= 4.2.2
 stew >= 0.2.0

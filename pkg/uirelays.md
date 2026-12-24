@@ -19,7 +19,7 @@ Nimble: `nimble install uirelays` · Atlas: `atlas use uirelays`
 - Development manifest: 0.11.0
 - Pre-release: nightly-0.8.0-a3d31e179
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-14
+- Last commit date: 2026-12-24
 - Stars: 72
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [merenda](https://nimble.eu.org/pkg/merenda.md) | #ui | v0.40.0 | >= 2.4.4 | BSD-3-Clause | 2026-12-24 | 0
 [fidget2](https://nimble.eu.org/pkg/fidget2.md) | #ui | 0.1.2 | >= 2.2.4 | MIT | 2026-11-15 | 0
 [windy](https://nimble.eu.org/pkg/windy.md) | #x11 | 0.5.0 | >= 1.4.8 | MIT | 2026-12-22 | 6

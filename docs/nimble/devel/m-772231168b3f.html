@@ -90,135 +90,135 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>10</small></li><li><a href="#kind-const">Constants</a><small>5</small></li><li><a href="#kind-proc">Procedures</a><small>10</small></li><li><a href="#kind-template">Templates</a><small>4</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/common</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/common</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>10</small></h2>
       <div class="docs-entry" id="s-6c412cff8777">
-        <div><a href="#s-6c412cff8777">NimbleError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L12">Source ↗</a></div>
+        <div><a href="#s-6c412cff8777">NimbleError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L12">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span>
   hint*: <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-745327a5f8b6">
-        <div><a href="#s-745327a5f8b6">BuildFailed</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L15">Source ↗</a></div>
+        <div><a href="#s-745327a5f8b6">BuildFailed</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L15">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BuildFailed</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">NimbleError</span></code></pre>
         
       </div><div class="docs-entry" id="s-76656285f23c">
-        <div><a href="#s-76656285f23c">NimbleGitError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L17">Source ↗</a></div>
+        <div><a href="#s-76656285f23c">NimbleGitError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L17">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleGitError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">NimbleError</span></code></pre>
         <div class="docs-description">Raised when a git operation fails (exit code 128 - could be network, auth, or other issues)</div>
       </div><div class="docs-entry" id="s-6c2f1210cdc8">
-        <div><a href="#s-6c2f1210cdc8">PackageNotFoundError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L20">Source ↗</a></div>
+        <div><a href="#s-6c2f1210cdc8">PackageNotFoundError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PackageNotFoundError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">NimbleError</span></code></pre>
         <div class="docs-description">Raised when a package cannot be found in any repository</div>
       </div><div class="docs-entry" id="s-cc186a36bf55">
-        <div><a href="#s-cc186a36bf55">ResolutionFailureError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L23">Source ↗</a></div>
+        <div><a href="#s-cc186a36bf55">ResolutionFailureError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ResolutionFailureError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">NimbleError</span></code></pre>
         <div class="docs-description">Raised when dependency or Nim selection has no usable solution.</div>
       </div><div class="docs-entry" id="s-b74a5a0cbd95">
-        <div><a href="#s-b74a5a0cbd95">NimNotBuiltError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L26">Source ↗</a></div>
+        <div><a href="#s-b74a5a0cbd95">NimNotBuiltError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimNotBuiltError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">NimbleError</span></code></pre>
         <div class="docs-description">Raised when the selected Nim is a source tree without its binary, such
 as a develop Nim, and the action must not build it (<code>nimble dump</code>).</div>
       </div><div class="docs-entry" id="s-06fa47d45b61">
-        <div><a href="#s-06fa47d45b61">NeedsNimBinError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L30">Source ↗</a></div>
+        <div><a href="#s-06fa47d45b61">NeedsNimBinError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L30">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NeedsNimBinError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">NimbleError</span></code></pre>
         <div class="docs-description">Raised when a Nim binary is needed but nimBin is not yet resolved.
 Callers catch this and retry after bootstrap resolution.</div>
       </div><div class="docs-entry" id="s-eb71e7d6229b">
-        <div><a href="#s-eb71e7d6229b">BabelPackageError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L34">Source ↗</a></div>
+        <div><a href="#s-eb71e7d6229b">BabelPackageError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L34">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BabelPackageError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">NimbleError</span></code></pre>
         <div class="docs-description">Raised when a .babel package is encountered (unsupported format)</div>
       </div><div class="docs-entry" id="s-6a571cdd1dbc">
-        <div><a href="#s-6a571cdd1dbc">NimbleQuit</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L40">Source ↗</a></div>
+        <div><a href="#s-6a571cdd1dbc">NimbleQuit</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L40">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleQuit</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Defect</span>
   exitCode*: <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-75bd05fc38b5">
-        <div><a href="#s-75bd05fc38b5">ProcessOutput</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L43">Source ↗</a></div>
+        <div><a href="#s-75bd05fc38b5">ProcessOutput</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L43">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ProcessOutput</span> = <span class="hljs-keyword">tuple</span>[output: <span class="hljs-type">string</span>, exitCode: <span class="hljs-type">int</span>]</code></pre>
         
       </div></section><section id="kind-const"><h2>Constants <small>5</small></h2>
       <div class="docs-entry" id="s-d5657ce1da71">
-        <div><a href="#s-d5657ce1da71">nimbleVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L53">Source ↗</a></div>
+        <div><a href="#s-d5657ce1da71">nimbleVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> nimbleVersion = getVersionFromNimble()</code></pre>
         
       </div><div class="docs-entry" id="s-0500809e9bf3">
-        <div><a href="#s-0500809e9bf3">nimbleUserAgent</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L54">Source ↗</a></div>
+        <div><a href="#s-0500809e9bf3">nimbleUserAgent</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L54">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> nimbleUserAgent = <span class="hljs-string">&quot;nimble/&quot;</span> &amp; nimbleVersion</code></pre>
         
       </div><div class="docs-entry" id="s-ea2e734354c6">
-        <div><a href="#s-ea2e734354c6">nimbleMaxResponseHeadersSize</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L55">Source ↗</a></div>
+        <div><a href="#s-ea2e734354c6">nimbleMaxResponseHeadersSize</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L55">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> nimbleMaxResponseHeadersSize = <span class="hljs-number">64</span> * <span class="hljs-number">1024</span></code></pre>
         <div class="docs-description">chronos&#39;s HTTP client fails on response headers over 8 KB, its default.
 GitHub sends about 5 KB and was briefly over (#1903).</div>
       </div><div class="docs-entry" id="s-4bcc56a0687c">
-        <div><a href="#s-4bcc56a0687c">nimblePackagesDirName</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L58">Source ↗</a></div>
+        <div><a href="#s-4bcc56a0687c">nimblePackagesDirName</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L58">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> nimblePackagesDirName = <span class="hljs-string">&quot;pkgs2&quot;</span></code></pre>
         
       </div><div class="docs-entry" id="s-cf5dcf091621">
-        <div><a href="#s-cf5dcf091621">nimbleBinariesDirName</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L59">Source ↗</a></div>
+        <div><a href="#s-cf5dcf091621">nimbleBinariesDirName</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L59">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> nimbleBinariesDirName = <span class="hljs-string">&quot;bin&quot;</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>10</small></h2>
       <div class="docs-entry" id="s-84c260f0125e">
-        <div><a href="#s-84c260f0125e">newNimbleError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L61">Source ↗</a></div>
+        <div><a href="#s-84c260f0125e">newNimbleError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L61">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newNimbleError[<span class="hljs-type">ErrorType</span>](msg: <span class="hljs-type">string</span>, hint = <span class="hljs-string">&quot;&quot;</span>, details: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span> = <span class="hljs-keyword">nil</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-c3461e9ee819">
-        <div><a href="#s-c3461e9ee819">nimbleError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L67">Source ↗</a></div>
+        <div><a href="#s-c3461e9ee819">nimbleError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L67">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> nimbleError(msg: <span class="hljs-type">string</span>, hint = <span class="hljs-string">&quot;&quot;</span>, details: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span> = <span class="hljs-keyword">nil</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-8c4d6b7b3464">
-        <div><a href="#s-8c4d6b7b3464">resolutionFailureError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L71">Source ↗</a></div>
+        <div><a href="#s-8c4d6b7b3464">resolutionFailureError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L71">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> resolutionFailureError(msg: <span class="hljs-type">string</span>, hint = <span class="hljs-string">&quot;&quot;</span>, details: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span> = <span class="hljs-keyword">nil</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-6370a621f161">
-        <div><a href="#s-6370a621f161">buildFailed</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L76">Source ↗</a></div>
+        <div><a href="#s-6370a621f161">buildFailed</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L76">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> buildFailed(msg: <span class="hljs-type">string</span>, details: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span> = <span class="hljs-keyword">nil</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-c5803b4df589">
-        <div><a href="#s-c5803b4df589">nimbleGitError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L80">Source ↗</a></div>
+        <div><a href="#s-c5803b4df589">nimbleGitError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L80">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> nimbleGitError(msg: <span class="hljs-type">string</span>, hint = <span class="hljs-string">&quot;&quot;</span>, details: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span> = <span class="hljs-keyword">nil</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-694890632e72">
-        <div><a href="#s-694890632e72">nimbleQuit</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L84">Source ↗</a></div>
+        <div><a href="#s-694890632e72">nimbleQuit</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L84">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> nimbleQuit(exitCode = <span class="hljs-type">QuitSuccess</span>): <span class="hljs-keyword">ref</span> <span class="hljs-type">NimbleQuit</span></code></pre>
         
       </div><div class="docs-entry" id="s-6520ef53b7b1">
-        <div><a href="#s-6520ef53b7b1">getNimBin</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L88">Source ↗</a></div>
+        <div><a href="#s-6520ef53b7b1">getNimBin</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L88">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getNimBin(nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">string</span> <span class="hljs-meta">{.raises: [NeedsNimBinError].}</span></code></pre>
         <div class="docs-description">Safe extraction of nimBin from Option[string]. Raises NeedsNimBinError
 (a CatchableError) instead of UnpackDefect (a Defect), so callers —
 including async procs — can catch and lazily resolve bootstrap nim.</div>
       </div><div class="docs-entry" id="s-9826908abde0">
-        <div><a href="#s-9826908abde0">dup</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L104">Source ↗</a></div>
+        <div><a href="#s-9826908abde0">dup</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L104">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dup[T](obj: T): T</code></pre>
         
       </div><div class="docs-entry" id="s-0e3cc2e3f774">
-        <div><a href="#s-0e3cc2e3f774">$</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L106">Source ↗</a></div>
+        <div><a href="#s-0e3cc2e3f774">$</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L106">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `$`(p: <span class="hljs-keyword">ptr</span> | <span class="hljs-keyword">ref</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Converts the pointer <code>p</code> to its hex string representation.</div>
       </div><div class="docs-entry" id="s-3ae7b4e9dc32">
-        <div><a href="#s-3ae7b4e9dc32">hash</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L109">Source ↗</a></div>
+        <div><a href="#s-3ae7b4e9dc32">hash</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L109">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> hash(p: <span class="hljs-keyword">ptr</span> | <span class="hljs-keyword">ref</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">Calculates the has value of the pointer <code>p</code>.</div>
       </div></section><section id="kind-template"><h2>Templates <small>4</small></h2>
       <div class="docs-entry" id="s-dc2b043c550b">
-        <div><a href="#s-dc2b043c550b">newClone</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L96">Source ↗</a></div>
+        <div><a href="#s-dc2b043c550b">newClone</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L96">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> newClone[T: <span class="hljs-keyword">not</span> <span class="hljs-keyword">ref</span>](obj: T): <span class="hljs-keyword">ref</span> T</code></pre>
         <div class="docs-description">Creates a garbage collected heap copy of not a reference object.</div>
       </div><div class="docs-entry" id="s-8980cfa8a0c0">
-        <div><a href="#s-8980cfa8a0c0">cd</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L112">Source ↗</a></div>
+        <div><a href="#s-8980cfa8a0c0">cd</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L112">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> cd(dir: <span class="hljs-type">string</span>, body: untyped)</code></pre>
         <div class="docs-description">Sets the current dir to <code>dir</code>, executes <code>body</code> and restores the
 previous working dir.</div>
       </div><div class="docs-entry" id="s-34a8ff2f8eeb">
-        <div><a href="#s-34a8ff2f8eeb">createNewDir</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L121">Source ↗</a></div>
+        <div><a href="#s-34a8ff2f8eeb">createNewDir</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L121">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> createNewDir(dir: <span class="hljs-type">string</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-43f6b74ed81e">
-        <div><a href="#s-43f6b74ed81e">cdNewDir</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/common.nim#L125">Source ↗</a></div>
+        <div><a href="#s-43f6b74ed81e">cdNewDir</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/common.nim#L125">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> cdNewDir(dir: <span class="hljs-type">string</span>, body: untyped)</code></pre>
         
       </div></section>
@@ -226,7 +226,7 @@ previous working dir.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [retroui](https://nimble.eu.org/pkg/retroui.md) | Selected | v0.99.48 | >= 2.4.4 | MIT | 2026-12-24 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #ui | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #ui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [merenda](https://nimble.eu.org/pkg/merenda.md) | #ui | v0.40.0 | >= 2.4.4 | BSD-3-Clause | 2026-12-24 | 0
 [nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | #ui | — | >= 2.4.0 | MIT | 2026-12-24 | 1
 

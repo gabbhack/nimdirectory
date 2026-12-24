@@ -90,21 +90,21 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>2</small></li><li><a href="#kind-template">Templates</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>4</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimble</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimble.nim">View source ↗</a></p>
+    <article><h1>nimble</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimble.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>2</small></h2>
       <div class="docs-entry" id="s-2250220586ec">
-        <div><a href="#s-2250220586ec">nimblePathsFileName</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimble.nim#L32">Source ↗</a></div>
+        <div><a href="#s-2250220586ec">nimblePathsFileName</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimble.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> nimblePathsFileName = <span class="hljs-string">&quot;nimble.paths&quot;</span></code></pre>
         
       </div><div class="docs-entry" id="s-7f587f89c3cb">
-        <div><a href="#s-7f587f89c3cb">nimbleConfigFileName</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimble.nim#L33">Source ↗</a></div>
+        <div><a href="#s-7f587f89c3cb">nimbleConfigFileName</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimble.nim#L33">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> nimbleConfigFileName = <span class="hljs-string">&quot;config.nims&quot;</span></code></pre>
         
       </div></section><section id="kind-template"><h2>Templates <small>1</small></h2>
       <div class="docs-entry" id="s-b45cb45b6aa6">
-        <div><a href="#s-b45cb45b6aa6">withNimBinFallback</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimble.nim#L43">Source ↗</a></div>
+        <div><a href="#s-b45cb45b6aa6">withNimBinFallback</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimble.nim#L43">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> withNimBinFallback(nimBin: <span class="hljs-keyword">var</span> <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], options: <span class="hljs-type">Options</span>, body: untyped)</code></pre>
         <div class="docs-description">Catch NeedsNimBinError, resolve bootstrap nim lazily, and retry.
 Use around any call that may trigger VM-parser fallback with nimBin=none.
@@ -119,22 +119,22 @@ Linux release binaries, built with 2.2.4, crashed this way after
 downloading nim.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>4</small></h2>
       <div class="docs-entry" id="s-bbbcc238820a">
-        <div><a href="#s-bbbcc238820a">installNimToPkgs2</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimble.nim#L158">Source ↗</a></div>
+        <div><a href="#s-bbbcc238820a">installNimToPkgs2</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimble.nim#L158">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> installNimToPkgs2(nimPkgInfo: <span class="hljs-type">PackageInfo</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">PackageInfo</span></code></pre>
         <div class="docs-description">Installs nim to pkgs2 directory by copying from nimbinaries.
 This ensures nim is available like other packages for dependency resolution.
 Only applies to nim installed via nimbinaries, not system nim.
 Returns the updated PackageInfo pointing to pkgs2.</div>
       </div><div class="docs-entry" id="s-e158093846f2">
-        <div><a href="#s-e158093846f2">notInRequiredRangeMsg</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimble.nim#L1222">Source ↗</a></div>
+        <div><a href="#s-e158093846f2">notInRequiredRangeMsg</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimble.nim#L1222">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> notInRequiredRangeMsg(dependentPkg, dependencyPkg: <span class="hljs-type">PackageInfo</span>, versionRange: <span class="hljs-type">VersionRange</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-117ae453447d">
-        <div><a href="#s-117ae453447d">loadFilePathPkgs</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimble.nim#L1923">Source ↗</a></div>
+        <div><a href="#s-117ae453447d">loadFilePathPkgs</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimble.nim#L1923">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> loadFilePathPkgs(entryPkg: <span class="hljs-type">PackageInfo</span>, options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-5d3acce6fdee">
-        <div><a href="#s-5d3acce6fdee">run</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimble.nim#L2304">Source ↗</a></div>
+        <div><a href="#s-5d3acce6fdee">run</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimble.nim#L2304">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> run(options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, nimBin: <span class="hljs-keyword">var</span> <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]) <span class="hljs-meta">{.instrument.}</span></code></pre>
         <div class="docs-description">Main pipeline entry. Dispatches to the appropriate branch helper and
 runs the shared post-solve install/reverse-deps tail for branches that
@@ -144,7 +144,7 @@ fall through.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

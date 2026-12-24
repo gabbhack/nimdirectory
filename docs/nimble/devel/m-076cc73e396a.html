@@ -90,55 +90,55 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-proc">Procedures</a><small>11</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/nimresolution</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/nimresolution</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim">View source ↗</a></p>
     
     
     <section id="kind-proc"><h2>Procedures <small>11</small></h2>
       <div class="docs-entry" id="s-363f6acc0e18">
-        <div><a href="#s-363f6acc0e18">getNimFromSystem</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L12">Source ↗</a></div>
+        <div><a href="#s-363f6acc0e18">getNimFromSystem</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L12">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getNimFromSystem(options: <span class="hljs-type">Options</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">PackageInfo</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-d4958ea51810">
-        <div><a href="#s-d4958ea51810">isSystemNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L78">Source ↗</a></div>
+        <div><a href="#s-d4958ea51810">isSystemNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L78">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isSystemNim(resolvedNim: <span class="hljs-type">NimResolved</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-e6bbabf36327">
-        <div><a href="#s-e6bbabf36327">solvePackagesWithSystemNimFallback</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L85">Source ↗</a></div>
+        <div><a href="#s-e6bbabf36327">solvePackagesWithSystemNimFallback</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L85">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> solvePackagesWithSystemNimFallback( rootPackage: <span class="hljs-type">PackageInfo</span>, pkgList: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, resolvedNim: <span class="hljs-type">Option</span>[<span class="hljs-type">NimResolved</span>], nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">HashSet</span>[<span class="hljs-type">PackageInfo</span>] <span class="hljs-meta">{.instrument.}</span></code></pre>
         <div class="docs-description">Solves packages with system Nim as a hard requirement, falling back to
 solving without it if the first attempt fails due to unsatisfiable dependencies.
 Under <code>--solver:pubgrub</code> the system Nim is a preference instead, so a
 single solve both tries it first and gives it up when nothing works with it.</div>
       </div><div class="docs-entry" id="s-4f9757bfc93d">
-        <div><a href="#s-4f9757bfc93d">compPkgListByVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L133">Source ↗</a></div>
+        <div><a href="#s-4f9757bfc93d">compPkgListByVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L133">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> compPkgListByVersion(a, b: <span class="hljs-type">PackageInfo</span>): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-a3c8d7f13e76">
-        <div><a href="#s-a3c8d7f13e76">resolveNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L138">Source ↗</a></div>
+        <div><a href="#s-a3c8d7f13e76">resolveNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L138">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> resolveNim(rootPackage: <span class="hljs-type">PackageInfo</span>, pkgListDecl: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], systemNimPkg: <span class="hljs-type">Option</span>[<span class="hljs-type">PackageInfo</span>], options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>): <span class="hljs-type">NimResolved</span> <span class="hljs-meta">{.instrument.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-8472cb516bfb">
-        <div><a href="#s-8472cb516bfb">setBootstrapNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L253">Source ↗</a></div>
+        <div><a href="#s-8472cb516bfb">setBootstrapNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L253">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> setBootstrapNim(systemNimPkg: <span class="hljs-type">Option</span>[<span class="hljs-type">PackageInfo</span>], pkgList: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], options: <span class="hljs-type">Options</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-72bb56d51330">
-        <div><a href="#s-72bb56d51330">getNimBinariesPackages</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L281">Source ↗</a></div>
+        <div><a href="#s-72bb56d51330">getNimBinariesPackages</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L281">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getNimBinariesPackages(options: <span class="hljs-type">Options</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-473fcf406855">
-        <div><a href="#s-473fcf406855">getBootstrapNimResolved</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L300">Source ↗</a></div>
+        <div><a href="#s-473fcf406855">getBootstrapNimResolved</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L300">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getBootstrapNimResolved(options: <span class="hljs-type">Options</span>): <span class="hljs-type">NimResolved</span></code></pre>
         
       </div><div class="docs-entry" id="s-8a26d842c8a5">
-        <div><a href="#s-8a26d842c8a5">ensureBootstrapNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L320">Source ↗</a></div>
+        <div><a href="#s-8a26d842c8a5">ensureBootstrapNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L320">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> ensureBootstrapNim(options: <span class="hljs-type">Options</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-4f408306122b">
-        <div><a href="#s-4f408306122b">resolveAndConfigureNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L326">Source ↗</a></div>
+        <div><a href="#s-4f408306122b">resolveAndConfigureNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L326">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> resolveAndConfigureNim(rootPackage: <span class="hljs-type">PackageInfo</span>, pkgList: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">NimResolved</span> <span class="hljs-meta">{.instrument.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-a747a109df1d">
-        <div><a href="#s-a747a109df1d">createBinSymlinkForNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimresolution.nim#L425">Source ↗</a></div>
+        <div><a href="#s-a747a109df1d">createBinSymlinkForNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimresolution.nim#L425">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> createBinSymlinkForNim(pkgInfo: <span class="hljs-type">PackageInfo</span>, options: <span class="hljs-type">Options</span>)</code></pre>
         
       </div></section>
@@ -146,7 +146,7 @@ single solve both tries it first and gives it up when nothing works with it.</di
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

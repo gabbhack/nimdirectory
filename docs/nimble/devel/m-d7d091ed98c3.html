@@ -90,32 +90,32 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>6</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/refresh</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/refresh</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-2f5e53413277">
-        <div><a href="#s-2f5e53413277">RefreshOutcome</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim#L20">Source ↗</a></div>
+        <div><a href="#s-2f5e53413277">RefreshOutcome</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">RefreshOutcome</span> = <span class="hljs-keyword">object</span>
   failed*: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
   unknown*: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">What a global refresh could not do, split by cause so the two never get
 conflated in the summary.</div>
       </div><div class="docs-entry" id="s-f1912f47327d">
-        <div><a href="#s-f1912f47327d">SolveProjectDeps</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim#L26">Source ↗</a></div>
+        <div><a href="#s-f1912f47327d">SolveProjectDeps</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SolveProjectDeps</span> = <span class="hljs-keyword">proc</span> (options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, nimBin: <span class="hljs-keyword">var</span> <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]):</code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>6</small></h2>
       <div class="docs-entry" id="s-44658274e69b">
-        <div><a href="#s-44658274e69b">installedVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim#L81">Source ↗</a></div>
+        <div><a href="#s-44658274e69b">installedVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim#L81">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> installedVersions(options: <span class="hljs-type">Options</span>): <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>]</code></pre>
         <div class="docs-description">Newest installed version of each package in the package dir.</div>
       </div><div class="docs-entry" id="s-9b9e016a6f17">
-        <div><a href="#s-9b9e016a6f17">versionsInUse</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim#L89">Source ↗</a></div>
+        <div><a href="#s-9b9e016a6f17">versionsInUse</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim#L89">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> versionsInUse(rootPkg: <span class="hljs-type">PackageInfo</span>, options: <span class="hljs-type">Options</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-0721824888c8">
-        <div><a href="#s-0721824888c8">newerVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim#L100">Source ↗</a></div>
+        <div><a href="#s-0721824888c8">newerVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim#L100">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newerVersions(names: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>], inUse: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>], cache: <span class="hljs-type">TaggedVersionsCache</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">Lines for the dependencies the project is behind on, as
 <code>name <span class="hljs-keyword">in</span>-use -&gt; newest</code>. The comparison is against the version in use, not
@@ -123,20 +123,20 @@ against what the cache knew a moment ago: diffing the cache with itself
 only ever reports the one refresh that first learned of a version, and
 every refresh after it claims everything is up to date.</div>
       </div><div class="docs-entry" id="s-817ed4e362dc">
-        <div><a href="#s-817ed4e362dc">displayAvailableUpgrades</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim#L138">Source ↗</a></div>
+        <div><a href="#s-817ed4e362dc">displayAvailableUpgrades</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim#L138">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> displayAvailableUpgrades(options: <span class="hljs-type">Options</span>)</code></pre>
         <div class="docs-description">After a command that reused what was already installed or locked, name the
 dependencies with something newer waiting and the command that takes it.
 Reads the cache only - this never goes to the network.</div>
       </div><div class="docs-entry" id="s-423db2a74eea">
-        <div><a href="#s-423db2a74eea">refreshProjectDeps</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim#L163">Source ↗</a></div>
+        <div><a href="#s-423db2a74eea">refreshProjectDeps</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim#L163">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> refreshProjectDeps(options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, nimBin: <span class="hljs-keyword">var</span> <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], solveProject: <span class="hljs-type">SolveProjectDeps</span>)</code></pre>
         <div class="docs-description">The clone half of <code>nimble refresh</code>: git-fetch every repo backing a
 (transitive) dependency of the current project, repopulate version
 discovery, and report what newer versions that made visible. Picks no
 version, writes no lock file, installs nothing.</div>
       </div><div class="docs-entry" id="s-f37b9744f95c">
-        <div><a href="#s-f37b9744f95c">refreshGlobalDeps</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/refresh.nim#L276">Source ↗</a></div>
+        <div><a href="#s-f37b9744f95c">refreshGlobalDeps</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/refresh.nim#L276">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> refreshGlobalDeps(options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>])</code></pre>
         <div class="docs-description">The global half of <code>nimble refresh</code>: re-run version discovery against the
 network for every globally known package and report what newer versions
@@ -147,7 +147,7 @@ nothing - it only updates what nimble knows is out there.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

@@ -90,86 +90,86 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-converter">Converters</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>17</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/paths</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/paths</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>1</small></h2>
       <div class="docs-entry" id="s-feb206802cf2">
-        <div><a href="#s-feb206802cf2">Path</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L11">Source ↗</a></div>
+        <div><a href="#s-feb206802cf2">Path</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L11">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Path</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">string</span></code></pre>
         
       </div></section><section id="kind-converter"><h2>Converters <small>1</small></h2>
       <div class="docs-entry" id="s-2cffd86cd0ec">
-        <div><a href="#s-2cffd86cd0ec">toPath</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L13">Source ↗</a></div>
+        <div><a href="#s-2cffd86cd0ec">toPath</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L13">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">converter</span> toPath(path: <span class="hljs-type">string</span>): <span class="hljs-type">Path</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>17</small></h2>
       <div class="docs-entry" id="s-f78c87cc5f6e">
-        <div><a href="#s-f78c87cc5f6e">%</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L15">Source ↗</a></div>
+        <div><a href="#s-f78c87cc5f6e">%</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L15">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `%`(path: <span class="hljs-type">Path</span>): <span class="hljs-type">JsonNode</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-c636dda97e9c">
-        <div><a href="#s-c636dda97e9c">$</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L16">Source ↗</a></div>
+        <div><a href="#s-c636dda97e9c">$</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L16">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `$`(path: <span class="hljs-type">Path</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-78fa3182a433">
-        <div><a href="#s-78fa3182a433">isAbsolute</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L18">Source ↗</a></div>
+        <div><a href="#s-78fa3182a433">isAbsolute</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L18">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isAbsolute(path: <span class="hljs-type">Path</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-f5d62fe5046f">
-        <div><a href="#s-f5d62fe5046f">splitFile</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L19">Source ↗</a></div>
+        <div><a href="#s-f5d62fe5046f">splitFile</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L19">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> splitFile(path: <span class="hljs-type">Path</span>): <span class="hljs-keyword">tuple</span>[dir, name, ext: <span class="hljs-type">Path</span>] <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-0a9931256545">
-        <div><a href="#s-0a9931256545">splitPath</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L20">Source ↗</a></div>
+        <div><a href="#s-0a9931256545">splitPath</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> splitPath(path: <span class="hljs-type">Path</span>): <span class="hljs-keyword">tuple</span>[head, tail: <span class="hljs-type">Path</span>] <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-fad8fa9ffbf3">
-        <div><a href="#s-fad8fa9ffbf3">normalizedPath</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L21">Source ↗</a></div>
+        <div><a href="#s-fad8fa9ffbf3">normalizedPath</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L21">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> normalizedPath(path: <span class="hljs-type">Path</span>): <span class="hljs-type">Path</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-b78659b597a5">
-        <div><a href="#s-b78659b597a5">dirExists</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L22">Source ↗</a></div>
+        <div><a href="#s-b78659b597a5">dirExists</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L22">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dirExists(dirname: <span class="hljs-type">Path</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-9a2834b49748">
-        <div><a href="#s-9a2834b49748">fileExists</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L23">Source ↗</a></div>
+        <div><a href="#s-9a2834b49748">fileExists</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fileExists(filename: <span class="hljs-type">Path</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-73f325743691">
-        <div><a href="#s-73f325743691">parseFile</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L24">Source ↗</a></div>
+        <div><a href="#s-73f325743691">parseFile</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L24">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseFile(filename: <span class="hljs-type">Path</span>): <span class="hljs-type">JsonNode</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-8ac3bf33b70c">
-        <div><a href="#s-8ac3bf33b70c">/</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L25">Source ↗</a></div>
+        <div><a href="#s-8ac3bf33b70c">/</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L25">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `/`(head, tail: <span class="hljs-type">Path</span>): <span class="hljs-type">Path</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-937ce1e67ee0">
-        <div><a href="#s-937ce1e67ee0">writeFile</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L26">Source ↗</a></div>
+        <div><a href="#s-937ce1e67ee0">writeFile</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> writeFile(filename: <span class="hljs-type">Path</span>, content: <span class="hljs-type">string</span>) <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-96ddff0ff5cf">
-        <div><a href="#s-96ddff0ff5cf">len</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L27">Source ↗</a></div>
+        <div><a href="#s-96ddff0ff5cf">len</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> len(path: <span class="hljs-type">Path</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-ef47ae8a5707">
-        <div><a href="#s-ef47ae8a5707">isRootDir</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L28">Source ↗</a></div>
+        <div><a href="#s-ef47ae8a5707">isRootDir</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L28">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isRootDir(path: <span class="hljs-type">Path</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-1513c9c9a65c">
-        <div><a href="#s-1513c9c9a65c">parentDir</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L29">Source ↗</a></div>
+        <div><a href="#s-1513c9c9a65c">parentDir</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L29">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parentDir(path: <span class="hljs-type">Path</span>): <span class="hljs-type">Path</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-4e7708b5df99">
-        <div><a href="#s-4e7708b5df99">quoteShell</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L30">Source ↗</a></div>
+        <div><a href="#s-4e7708b5df99">quoteShell</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L30">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> quoteShell(s: <span class="hljs-type">Path</span>): <span class="hljs-type">Path</span> <span class="hljs-meta">{.borrow.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-d5bae2bdfbec">
-        <div><a href="#s-d5bae2bdfbec">hash</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L32">Source ↗</a></div>
+        <div><a href="#s-d5bae2bdfbec">hash</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> hash(path: <span class="hljs-type">Path</span>): <span class="hljs-type">Hash</span></code></pre>
         
       </div><div class="docs-entry" id="s-7e626e1d7f42">
-        <div><a href="#s-7e626e1d7f42">==</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/paths.nim#L34">Source ↗</a></div>
+        <div><a href="#s-7e626e1d7f42">==</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/paths.nim#L34">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `==`(lhs, rhs: <span class="hljs-type">Path</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div></section>
@@ -177,7 +177,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

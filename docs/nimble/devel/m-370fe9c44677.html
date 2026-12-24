@@ -90,19 +90,19 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-proc">Procedures</a><small>26</small></li><li><a href="#kind-type">Types</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/nimblesolver</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/nimblesolver</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim">View source ↗</a></p>
     
     
     <section id="kind-proc"><h2>Procedures <small>26</small></h2>
       <div class="docs-entry" id="s-9d088fb08520">
-        <div><a href="#s-9d088fb08520">resolutionFailureMessage</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L11">Source ↗</a></div>
+        <div><a href="#s-9d088fb08520">resolutionFailureMessage</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L11">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> resolutionFailureMessage(options: <span class="hljs-type">Options</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">The single user-facing message for a failed resolution. The solver output
 already carries the explanation (PubGrub&#39;s, when it could produce one), so
 that output *is* the error - appending a generic sentence after it only
 repeats &quot;it failed&quot; in vaguer words.</div>
       </div><div class="docs-entry" id="s-3574b0526e5d">
-        <div><a href="#s-3574b0526e5d">getSolvedPackages</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L26">Source ↗</a></div>
+        <div><a href="#s-3574b0526e5d">getSolvedPackages</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getSolvedPackages(pkgVersionTable: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], output: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, preferred = initTable[<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>]()): <span class="hljs-type">seq</span>[<span class="hljs-type">SolvedPackage</span>] <span class="hljs-meta">{.instrument.}</span></code></pre>
         <div class="docs-description">The solution for <code>pkgVersionTable</code> from the solver <code>--solver</code> selects:
 each chosen package with what it requires and what requires it, or
@@ -110,32 +110,32 @@ nothing, with the reason in <code>output</code>. Only PubGrub reads <code>prefer
 the versions to try first; SAT prefers a version by solving again
 (<code>solvePackagesWithSystemNimFallback</code>).</div>
       </div><div class="docs-entry" id="s-b649545a782b">
-        <div><a href="#s-b649545a782b">topologicalSort</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L41">Source ↗</a></div>
+        <div><a href="#s-b649545a782b">topologicalSort</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L41">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> topologicalSort(solvedPkgs: <span class="hljs-type">seq</span>[<span class="hljs-type">SolvedPackage</span>]): <span class="hljs-type">seq</span>[<span class="hljs-type">SolvedPackage</span>] <span class="hljs-meta">{.instrument.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-72f38d2f7aca">
-        <div><a href="#s-72f38d2f7aca">isSystemNimCompatible</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L77">Source ↗</a></div>
+        <div><a href="#s-72f38d2f7aca">isSystemNimCompatible</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L77">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isSystemNimCompatible(solvedPkgs: <span class="hljs-type">seq</span>[<span class="hljs-type">SolvedPackage</span>], options: <span class="hljs-type">Options</span>, nimVersion: <span class="hljs-type">Option</span>[<span class="hljs-type">Version</span>]): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-145402415e2c">
-        <div><a href="#s-145402415e2c">normalizeGitUrl</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L98">Source ↗</a></div>
+        <div><a href="#s-145402415e2c">normalizeGitUrl</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L98">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> normalizeGitUrl(url: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Normalize a git URL for comparison: strip trailing &quot;.git&quot; and &quot;/&quot;, lowercase.
 e.g. &quot;https://github.com/user/repo.git&quot; == &quot;https://github.com/user/repo&quot;</div>
       </div><div class="docs-entry" id="s-5ade2de39330">
-        <div><a href="#s-5ade2de39330">getPackageNameFromUrl</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L106">Source ↗</a></div>
+        <div><a href="#s-5ade2de39330">getPackageNameFromUrl</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L106">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getPackageNameFromUrl(pv: <span class="hljs-type">PkgTuple</span>, pkgVersionTable: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], options: <span class="hljs-type">Options</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-33ba8d82308f">
-        <div><a href="#s-33ba8d82308f">getUrlFromPkgName</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L123">Source ↗</a></div>
+        <div><a href="#s-33ba8d82308f">getUrlFromPkgName</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L123">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getUrlFromPkgName(pkgName: <span class="hljs-type">string</span>, pkgVersionTable: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], options: <span class="hljs-type">Options</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-6fab3d988634">
-        <div><a href="#s-6fab3d988634">normalizeRequirements</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L130">Source ↗</a></div>
+        <div><a href="#s-6fab3d988634">normalizeRequirements</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L130">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> normalizeRequirements(pkgVersionTable: <span class="hljs-keyword">var</span> <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], options: <span class="hljs-type">Options</span>) <span class="hljs-meta">{.instrument.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-4bf41eb425c2">
-        <div><a href="#s-4bf41eb425c2">normalizeSpecialVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L174">Source ↗</a></div>
+        <div><a href="#s-4bf41eb425c2">normalizeSpecialVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L174">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> normalizeSpecialVersions(pkgVersionTable: <span class="hljs-keyword">var</span> <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], options: <span class="hljs-type">Options</span>, warn = <span class="hljs-literal">true</span>) <span class="hljs-meta">{.instrument.}</span></code></pre>
         <div class="docs-description">First-#-wins: when multiple special versions exist for the same package
 (e.g. asynctools#commit_a from jester, asynctools#commit_b from httpbeast),
@@ -144,21 +144,21 @@ processRequirements traverses depth-first from root). Rewrite all other
 special requirements for that package to use the winner. <code>warn</code> says so
 for each package rewritten.</div>
       </div><div class="docs-entry" id="s-747327f6f49b">
-        <div><a href="#s-747327f6f49b">postProcessSolvedPkgs</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L255">Source ↗</a></div>
+        <div><a href="#s-747327f6f49b">postProcessSolvedPkgs</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L255">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> postProcessSolvedPkgs(solvedPkgs: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">SolvedPackage</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]) <span class="hljs-meta">{.instrument.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-baee68b9f914">
-        <div><a href="#s-baee68b9f914">discoverLazily</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L322">Source ↗</a></div>
+        <div><a href="#s-baee68b9f914">discoverLazily</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L322">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> discoverLazily(root: <span class="hljs-type">PackageMinimalInfo</span>, discovery: <span class="hljs-type">LazyDiscovery</span>, options: <span class="hljs-type">Options</span>, preferred = initTable[<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>]()):</code></pre>
         
       </div><div class="docs-entry" id="s-bbb37231c538">
-        <div><a href="#s-bbb37231c538">solvePackages</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L520">Source ↗</a></div>
+        <div><a href="#s-bbb37231c538">solvePackages</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L520">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> solvePackages(rootPkg: <span class="hljs-type">PackageInfo</span>, pkgList: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], pkgsToInstall: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[(<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>)], options: <span class="hljs-type">Options</span>, output: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, solvedPkgs: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">SolvedPackage</span>], nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], preferred = initTable[<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>]()): <span class="hljs-type">HashSet</span>[<span class="hljs-type">PackageInfo</span>] <span class="hljs-meta">{.instrument.}</span></code></pre>
         <div class="docs-description"><code>preferred</code> (PubGrub only, see <code>getSolvedPackages</code>) also outranks the
 installed packages: a local solution without the preferred versions is
 kept only until discovery shows no solution has them either.</div>
       </div><div class="docs-entry" id="s-97306811110e">
-        <div><a href="#s-97306811110e">warnAboutOtherSources</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L618">Source ↗</a></div>
+        <div><a href="#s-97306811110e">warnAboutOtherSources</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L618">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> warnAboutOtherSources(satResult: <span class="hljs-type">SATResult</span>, options: <span class="hljs-type">Options</span>)</code></pre>
         <div class="docs-description">Warns about each package of the solution that comes from another
 repository than the one the package lists have for its name: through a
@@ -166,43 +166,43 @@ dependency&#39;s URL requirement, or because it was installed that way. The
 root package may ask for another repository itself, and its lock file is
 its own too. A warning for now; it will become an error.</div>
       </div><div class="docs-entry" id="s-ffe63c1361fc">
-        <div><a href="#s-ffe63c1361fc">getPackageInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L734">Source ↗</a></div>
+        <div><a href="#s-ffe63c1361fc">getPackageInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L734">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getPackageInfo(name: <span class="hljs-type">string</span>, pkgs: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], version: <span class="hljs-type">Option</span>[<span class="hljs-type">Version</span>] = none(<span class="hljs-type">Version</span>)): <span class="hljs-type">Option</span>[<span class="hljs-type">PackageInfo</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-d2ba309fe5d0">
-        <div><a href="#s-d2ba309fe5d0">getPkgVersionTable</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L743">Source ↗</a></div>
+        <div><a href="#s-d2ba309fe5d0">getPkgVersionTable</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L743">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getPkgVersionTable(pkgInfo: <span class="hljs-type">PackageInfo</span>, pkgList: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-3fd892f39c3d">
-        <div><a href="#s-3fd892f39c3d">dumpSolvedPackages</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L774">Source ↗</a></div>
+        <div><a href="#s-3fd892f39c3d">dumpSolvedPackages</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L774">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dumpSolvedPackages(pkgInfo: <span class="hljs-type">PackageInfo</span>, pkgList: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-dea03ec2ed8b">
-        <div><a href="#s-dea03ec2ed8b">dumpPackageVersionTable</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L892">Source ↗</a></div>
+        <div><a href="#s-dea03ec2ed8b">dumpPackageVersionTable</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L892">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dumpPackageVersionTable(pkg: <span class="hljs-type">PackageInfo</span>, pkgVersionTable: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-9c1a0f17ee6c">
-        <div><a href="#s-9c1a0f17ee6c">dumpPackageVersionTable</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L961">Source ↗</a></div>
+        <div><a href="#s-9c1a0f17ee6c">dumpPackageVersionTable</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L961">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dumpPackageVersionTable(pkg: <span class="hljs-type">PackageInfo</span>, pkgList: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-ac7061026552">
-        <div><a href="#s-ac7061026552">debugSATResult</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L965">Source ↗</a></div>
+        <div><a href="#s-ac7061026552">debugSATResult</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L965">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> debugSATResult(options: <span class="hljs-type">Options</span>, calledFrom: <span class="hljs-type">string</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-300bb57f3e72">
-        <div><a href="#s-300bb57f3e72">getSolvedPkg</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L1014">Source ↗</a></div>
+        <div><a href="#s-300bb57f3e72">getSolvedPkg</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L1014">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getSolvedPkg(satResult: <span class="hljs-type">SATResult</span>, pkgInfo: <span class="hljs-type">PackageInfo</span>): <span class="hljs-type">SolvedPackage</span></code></pre>
         
       </div><div class="docs-entry" id="s-3fced2fe4a97">
-        <div><a href="#s-3fced2fe4a97">enableFeatures</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L1020">Source ↗</a></div>
+        <div><a href="#s-3fced2fe4a97">enableFeatures</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L1020">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> enableFeatures(rootPackage: <span class="hljs-keyword">var</span> <span class="hljs-type">PackageInfo</span>, options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-4e8399ba2dc8">
-        <div><a href="#s-4e8399ba2dc8">getSolvedPkgFromInstalledPkgs</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L1047">Source ↗</a></div>
+        <div><a href="#s-4e8399ba2dc8">getSolvedPkgFromInstalledPkgs</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L1047">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getSolvedPkgFromInstalledPkgs(satResult: <span class="hljs-type">SATResult</span>, solvedPkg: <span class="hljs-type">SolvedPackage</span>, options: <span class="hljs-type">Options</span>, vcsRevision: <span class="hljs-type">Sha1Hash</span> = notSetSha1Hash): <span class="hljs-type">Option</span>[<span class="hljs-type">PackageInfo</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-c4cb67831e42">
-        <div><a href="#s-c4cb67831e42">preferLockedVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L1062">Source ↗</a></div>
+        <div><a href="#s-c4cb67831e42">preferLockedVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L1062">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> preferLockedVersions(versions: <span class="hljs-keyword">var</span> <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], locked: <span class="hljs-type">LockFileDeps</span>, targets: <span class="hljs-type">HashSet</span>[<span class="hljs-type">string</span>], options: <span class="hljs-type">Options</span>, output: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">SolvedPackage</span>]</code></pre>
         <div class="docs-description">Select the requested upgrades first, then retain every compatible pin.
 Pins restrict a package&#39;s candidates, rather than adding root requirements:
@@ -210,27 +210,27 @@ dependencies removed by an upgrade must still be able to leave the graph.
 Under SAT, keeping them takes a solve with all of them and, if one is in
 the way, a solve per pin; PubGrub prefers them within a single solve.</div>
       </div><div class="docs-entry" id="s-1fda4184ecd9">
-        <div><a href="#s-1fda4184ecd9">solveLockFileDeps</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L1239">Source ↗</a></div>
+        <div><a href="#s-1fda4184ecd9">solveLockFileDeps</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L1239">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> solveLockFileDeps(satResult: <span class="hljs-keyword">var</span> <span class="hljs-type">SATResult</span>, pkgList: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageInfo</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-528d4fb329fb">
-        <div><a href="#s-528d4fb329fb">warnAboutLockChecksums</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L1354">Source ↗</a></div>
+        <div><a href="#s-528d4fb329fb">warnAboutLockChecksums</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L1354">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> warnAboutLockChecksums(satResult: <span class="hljs-type">SATResult</span>)</code></pre>
         <div class="docs-description">Warns when an installed copy used for a locked package has another
 checksum than the lock file.</div>
       </div><div class="docs-entry" id="s-bccc0e7ccc6b">
-        <div><a href="#s-bccc0e7ccc6b">solutionToFullInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L1365">Source ↗</a></div>
+        <div><a href="#s-bccc0e7ccc6b">solutionToFullInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L1365">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> solutionToFullInfo(satResult: <span class="hljs-type">SATResult</span>, options: <span class="hljs-keyword">var</span> <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]) <span class="hljs-meta">{.instrument.}</span></code></pre>
         
       </div></section><section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-391365df1fb0">
-        <div><a href="#s-391365df1fb0">Fetched</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L299">Source ↗</a></div>
+        <div><a href="#s-391365df1fb0">Fetched</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L299">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Fetched</span> = <span class="hljs-keyword">tuple</span>[req: <span class="hljs-type">PkgTuple</span>, versions: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>]]</code></pre>
         <div class="docs-description">The versions that can meet a requirement, filed the way discovery
 files them (<code>discoverRequirement</code>). A version may come unread: listed,
 its requirements not read yet.</div>
       </div><div class="docs-entry" id="s-22db23ca7aec">
-        <div><a href="#s-22db23ca7aec">LazyDiscovery</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblesolver.nim#L304">Source ↗</a></div>
+        <div><a href="#s-22db23ca7aec">LazyDiscovery</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblesolver.nim#L304">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LazyDiscovery</span> = <span class="hljs-keyword">object</span>
   fetch*: <span class="hljs-keyword">proc</span> (reqs: <span class="hljs-type">seq</span>[<span class="hljs-type">PkgTuple</span>])
   fetched*: <span class="hljs-keyword">proc</span> (wait: <span class="hljs-type">bool</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Fetched</span>]
@@ -242,7 +242,7 @@ its requirements not read yet.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

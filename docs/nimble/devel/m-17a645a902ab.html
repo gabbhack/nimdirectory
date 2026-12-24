@@ -90,18 +90,18 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>3</small></li><li><a href="#kind-proc">Procedures</a><small>23</small></li><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-iterator">Iterators</a><small>1</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/declarativeparser</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/declarativeparser</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>3</small></h2>
       <div class="docs-entry" id="s-e8522e650314">
-        <div><a href="#s-e8522e650314">NimbleFileIssue</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L18">Source ↗</a></div>
+        <div><a href="#s-e8522e650314">NimbleFileIssue</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L18">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleFileIssue</span> = <span class="hljs-keyword">enum</span></code></pre>
         <div class="docs-description">Conditions the declarative parser detected that prevent fully static
 parsing. Most route the nimble file to the VM parser fallback so the
 value can be evaluated; a parse error is a genuine failure instead.</div>
       </div><div class="docs-entry" id="s-65c3e3b13d79">
-        <div><a href="#s-65c3e3b13d79">NimbleFileInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L42">Source ↗</a></div>
+        <div><a href="#s-65c3e3b13d79">NimbleFileInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L42">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleFileInfo</span> = <span class="hljs-keyword">object</span>
   nimbleFile*: <span class="hljs-type">string</span>
   requires*: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
@@ -132,49 +132,49 @@ value can be evaluated; a parse error is a genuine failure instead.</div>
   declarativeParserErrorLines*: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-e78e3c371c93">
-        <div><a href="#s-e78e3c371c93">PluginInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L680">Source ↗</a></div>
+        <div><a href="#s-e78e3c371c93">PluginInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L680">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PluginInfo</span> = <span class="hljs-keyword">object</span>
   builderPatterns*: <span class="hljs-type">seq</span>[(<span class="hljs-type">string</span>, <span class="hljs-type">string</span>)]</code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>23</small></h2>
       <div class="docs-entry" id="s-2f45c7276ea6">
-        <div><a href="#s-2f45c7276ea6">hasErrors</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L73">Source ↗</a></div>
+        <div><a href="#s-2f45c7276ea6">hasErrors</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L73">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> hasErrors(info: <span class="hljs-type">NimbleFileInfo</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-bf4efa91097f">
-        <div><a href="#s-bf4efa91097f">nestedRequires</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L76">Source ↗</a></div>
+        <div><a href="#s-bf4efa91097f">nestedRequires</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L76">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> nestedRequires(info: <span class="hljs-type">NimbleFileInfo</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-8dfe2ab6ceb5">
-        <div><a href="#s-8dfe2ab6ceb5">requiresVmFallback</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L79">Source ↗</a></div>
+        <div><a href="#s-8dfe2ab6ceb5">requiresVmFallback</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L79">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> requiresVmFallback(info: <span class="hljs-type">NimbleFileInfo</span>, readTaskRequires = <span class="hljs-literal">false</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description"><code>readTaskRequires</code> is for the root package, the only one whose task
 requirements are used.</div>
       </div><div class="docs-entry" id="s-897ee2a9df62">
-        <div><a href="#s-897ee2a9df62">contentHasStateModifyingOps</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L383">Source ↗</a></div>
+        <div><a href="#s-897ee2a9df62">contentHasStateModifyingOps</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L383">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> contentHasStateModifyingOps(content: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Parses nimble file content and checks if it contains state-modifying operations.</div>
       </div><div class="docs-entry" id="s-ef3eb0eecb48">
-        <div><a href="#s-ef3eb0eecb48">getNimCompilationPath</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L508">Source ↗</a></div>
+        <div><a href="#s-ef3eb0eecb48">getNimCompilationPath</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L508">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getNimCompilationPath(nimbleFile: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Extracts the path to the Nim compilation.nim file from the nimble file</div>
       </div><div class="docs-entry" id="s-0a03b3489b09">
-        <div><a href="#s-0a03b3489b09">extractNimVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L538">Source ↗</a></div>
+        <div><a href="#s-0a03b3489b09">extractNimVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L538">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> extractNimVersion(nimbleFile: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Extracts Nim version numbers from the system&#39;s compilation.nim file
 using the compiler API.</div>
       </div><div class="docs-entry" id="s-36f8601403a5">
-        <div><a href="#s-36f8601403a5">parseRequiresFile</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L599">Source ↗</a></div>
+        <div><a href="#s-36f8601403a5">parseRequiresFile</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L599">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseRequiresFile(requiresFile: <span class="hljs-type">string</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">Parse a plain text requires file.
 Each line should contain a requirement (like &quot;nim &gt;= 1.6.0&quot;, &quot;stew&quot;, &quot;file:///path/to/package&quot;, etc.)
 Empty lines and lines starting with # are ignored.</div>
       </div><div class="docs-entry" id="s-eeade367ea5a">
-        <div><a href="#s-eeade367ea5a">extractRequiresFromFile</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L611">Source ↗</a></div>
+        <div><a href="#s-eeade367ea5a">extractRequiresFromFile</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L611">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> extractRequiresFromFile(nimbleFileDir: <span class="hljs-type">string</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">Extract requires from a &quot;requires&quot; file in the same directory as the nimble file.</div>
       </div><div class="docs-entry" id="s-c3d95d037147">
-        <div><a href="#s-c3d95d037147">extractRequiresInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L618">Source ↗</a></div>
+        <div><a href="#s-c3d95d037147">extractRequiresInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L618">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> extractRequiresInfo(nimbleFile: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">NimbleFileInfo</span></code></pre>
         <div class="docs-description">Extract the <code>requires</code> information from a Nimble file. This does **not**
 evaluate the Nimble file. Errors are produced on stderr/stdout and are
@@ -182,13 +182,13 @@ formatted as the Nim compiler does it. The parser uses the Nim compiler
 as an API. The result can be empty, this is not an error, only parsing
 errors are reported.</div>
       </div><div class="docs-entry" id="s-8767bdcafaad">
-        <div><a href="#s-8767bdcafaad">extractRequiresInfoFromContent</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L649">Source ↗</a></div>
+        <div><a href="#s-8767bdcafaad">extractRequiresInfoFromContent</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L649">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> extractRequiresInfoFromContent(content: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">NimbleFileInfo</span></code></pre>
         <div class="docs-description">Extract requires information from nimble file content (as a string).
 This is useful for parsing content obtained via <code>git show</code> without
 needing to write to a temp file.</div>
       </div><div class="docs-entry" id="s-b8799e7a2677">
-        <div><a href="#s-b8799e7a2677">isParsableByDeclarative</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L670">Source ↗</a></div>
+        <div><a href="#s-b8799e7a2677">isParsableByDeclarative</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L670">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isParsableByDeclarative(content: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Check if nimble file content can be fully parsed by the declarative parser.
 Returns true if the content has no errors and no nested requires
@@ -197,31 +197,31 @@ Returns true if the content has no errors and no nested requires
 never the metadata fields that flag it (#1857). So is <code>nfiTaskRequires</code>:
 these are dependencies, whose task requirements are never used.</div>
       </div><div class="docs-entry" id="s-7ae3bd53d274">
-        <div><a href="#s-7ae3bd53d274">extractPluginInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L701">Source ↗</a></div>
+        <div><a href="#s-7ae3bd53d274">extractPluginInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L701">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> extractPluginInfo(nimscriptFile: <span class="hljs-type">string</span>, info: <span class="hljs-keyword">var</span> <span class="hljs-type">PluginInfo</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-eac790f347ce">
-        <div><a href="#s-eac790f347ce">getRequires</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L793">Source ↗</a></div>
+        <div><a href="#s-eac790f347ce">getRequires</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L793">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getRequires(nimbleFileInfo: <span class="hljs-type">NimbleFileInfo</span>, pkgActiveFeatures: <span class="hljs-keyword">var</span> <span class="hljs-type">Table</span>[<span class="hljs-type">PkgTuple</span>, <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]]): <span class="hljs-type">seq</span>[<span class="hljs-type">PkgTuple</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-358be4fc8c52">
-        <div><a href="#s-358be4fc8c52">getFeatures</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L802">Source ↗</a></div>
+        <div><a href="#s-358be4fc8c52">getFeatures</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L802">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getFeatures(nimbleFileInfo: <span class="hljs-type">NimbleFileInfo</span>): <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">seq</span>[<span class="hljs-type">PkgTuple</span>]]</code></pre>
         
       </div><div class="docs-entry" id="s-ebf18521d90c">
-        <div><a href="#s-ebf18521d90c">fileHasStateModifyingOps</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L824">Source ↗</a></div>
+        <div><a href="#s-ebf18521d90c">fileHasStateModifyingOps</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L824">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fileHasStateModifyingOps(nimbleFile: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Parses a nimble file and checks if it contains state-modifying operations.</div>
       </div><div class="docs-entry" id="s-6c824a5f7db6">
-        <div><a href="#s-6c824a5f7db6">toRequiresInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L858">Source ↗</a></div>
+        <div><a href="#s-6c824a5f7db6">toRequiresInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L858">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toRequiresInfo(pkgInfo: <span class="hljs-type">PackageInfo</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], nimbleFileInfo: <span class="hljs-type">Option</span>[<span class="hljs-type">NimbleFileInfo</span>] = none(<span class="hljs-type">NimbleFileInfo</span>), readTaskRequires = <span class="hljs-literal">false</span>): <span class="hljs-type">PackageInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-b8ad6a0f8922">
-        <div><a href="#s-b8ad6a0f8922">getNimPkgInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L949">Source ↗</a></div>
+        <div><a href="#s-b8ad6a0f8922">getNimPkgInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L949">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getNimPkgInfo(dir: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">PackageInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-6848744212a8">
-        <div><a href="#s-6848744212a8">tryGetPkgInfoFullDeclarativeFromFile</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L1022">Source ↗</a></div>
+        <div><a href="#s-6848744212a8">tryGetPkgInfoFullDeclarativeFromFile</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L1022">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> tryGetPkgInfoFullDeclarativeFromFile(nimbleFile: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Option</span>[<span class="hljs-type">PackageInfo</span>]</code></pre>
         <div class="docs-description">Full package metadata read straight from the .nimble AST, so read-only
 consumers (<code>nimble dump</code>) neither need a Nim binary nor install one just to
@@ -232,20 +232,20 @@ cleanly — a non-literal value, old-style call metadata, <code>namedBin</code>,
 <code>taskRequires</code>, nested requires, a syntax error. The caller must then fall
 back to the VM parser, which is the only way those files can be read.</div>
       </div><div class="docs-entry" id="s-cb42c53a7e19">
-        <div><a href="#s-cb42c53a7e19">convertNimAliasToNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L1045">Source ↗</a></div>
+        <div><a href="#s-cb42c53a7e19">convertNimAliasToNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L1045">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> convertNimAliasToNim(pv: <span class="hljs-type">PkgTuple</span>): <span class="hljs-type">PkgTuple</span></code></pre>
         
       </div><div class="docs-entry" id="s-8d3f86651672">
-        <div><a href="#s-8d3f86651672">getMinimalInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L1051">Source ↗</a></div>
+        <div><a href="#s-8d3f86651672">getMinimalInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L1051">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getMinimalInfo(pkg: <span class="hljs-type">PackageInfo</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">PackageMinimalInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-45cdcd50f680">
-        <div><a href="#s-45cdcd50f680">getMinimalInfoFromContent</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L1058">Source ↗</a></div>
+        <div><a href="#s-45cdcd50f680">getMinimalInfoFromContent</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L1058">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getMinimalInfoFromContent(content: <span class="hljs-type">string</span>, name: <span class="hljs-type">string</span>, version: <span class="hljs-type">Version</span>, url: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">PackageMinimalInfo</span>]</code></pre>
         <div class="docs-description">Try to get minimal package info by parsing nimble file content with declarative parser.
 Returns none if content is not parseable by declarative parser (has errors or nested requires).</div>
       </div><div class="docs-entry" id="s-2ded3a494c78">
-        <div><a href="#s-2ded3a494c78">getPkgInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L1078">Source ↗</a></div>
+        <div><a href="#s-2ded3a494c78">getPkgInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L1078">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getPkgInfo(dir: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], level: <span class="hljs-type">PackageInfoKind</span> = pikFull, forValidation = <span class="hljs-literal">false</span>, shouldError = <span class="hljs-literal">true</span>, readTaskRequires = <span class="hljs-literal">false</span>): <span class="hljs-type">PackageInfo</span></code></pre>
         <div class="docs-description">Unified entry point for package parsing. Tries declarative parser first,
 falls back to VM parser.
@@ -257,17 +257,17 @@ Read-only callers that must work without a Nim binary use
 <code>readTaskRequires</code> (pikRequires only): the caller is loading the root
 package and needs its task requirements, which only the VM reads.</div>
       </div><div class="docs-entry" id="s-918627755026">
-        <div><a href="#s-918627755026">getMinimalInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L1098">Source ↗</a></div>
+        <div><a href="#s-918627755026">getMinimalInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L1098">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getMinimalInfo(nimbleFile: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">PackageMinimalInfo</span></code></pre>
         
       </div></section><section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-5b5d3e6d0091">
-        <div><a href="#s-5b5d3e6d0091">Operators</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L710">Source ↗</a></div>
+        <div><a href="#s-5b5d3e6d0091">Operators</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L710">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Operators</span> = {&#x27;&lt;&#x27;, &#x27;&gt;&#x27;, &#x27;=&#x27;, &#x27;&amp;&#x27;, &#x27;@&#x27;, &#x27;!&#x27;, &#x27;^&#x27;}</code></pre>
         
       </div></section><section id="kind-iterator"><h2>Iterators <small>1</small></h2>
       <div class="docs-entry" id="s-899de80e511f">
-        <div><a href="#s-899de80e511f">tokenizeRequires</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/declarativeparser.nim#L744">Source ↗</a></div>
+        <div><a href="#s-899de80e511f">tokenizeRequires</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/declarativeparser.nim#L744">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> tokenizeRequires(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         
       </div></section>
@@ -275,7 +275,7 @@ package and needs its task requirements, which only the VM reads.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

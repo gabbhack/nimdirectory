@@ -90,16 +90,16 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>9</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/reversedeps</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/reversedeps</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-e3497af74424">
-        <div><a href="#s-e3497af74424">ReverseDependencyKind</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L10">Source ↗</a></div>
+        <div><a href="#s-e3497af74424">ReverseDependencyKind</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L10">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ReverseDependencyKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-2b59b41a1c7d">
-        <div><a href="#s-2b59b41a1c7d">ReverseDependency</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L14">Source ↗</a></div>
+        <div><a href="#s-2b59b41a1c7d">ReverseDependency</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L14">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ReverseDependency</span> = <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">ReverseDependencyKind</span>
   pkgInfo*: <span class="hljs-type">PackageBasicInfo</span>
@@ -109,39 +109,39 @@ checksum for the installed packages or the path to the package directory
 for the reverse dependencies.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>9</small></h2>
       <div class="docs-entry" id="s-e775b04bb484">
-        <div><a href="#s-e775b04bb484">hash</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L24">Source ↗</a></div>
+        <div><a href="#s-e775b04bb484">hash</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L24">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> hash(revDep: <span class="hljs-type">ReverseDependency</span>): <span class="hljs-type">Hash</span></code></pre>
         
       </div><div class="docs-entry" id="s-fc9ee8ec96d4">
-        <div><a href="#s-fc9ee8ec96d4">==</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L31">Source ↗</a></div>
+        <div><a href="#s-fc9ee8ec96d4">==</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `==`(lhs, rhs: <span class="hljs-type">ReverseDependency</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-5b3654a2d872">
-        <div><a href="#s-5b3654a2d872">$</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L40">Source ↗</a></div>
+        <div><a href="#s-5b3654a2d872">$</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L40">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `$`(revDep: <span class="hljs-type">ReverseDependency</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-3a0ecba1577c">
-        <div><a href="#s-3a0ecba1577c">addRevDep</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L47">Source ↗</a></div>
+        <div><a href="#s-3a0ecba1577c">addRevDep</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L47">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addRevDep(nimbleData: <span class="hljs-type">JsonNode</span>, dep: <span class="hljs-type">PackageBasicInfo</span>, pkg: <span class="hljs-type">PackageInfo</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-d01ce0a3de85">
-        <div><a href="#s-d01ce0a3de85">removeRevDep</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L71">Source ↗</a></div>
+        <div><a href="#s-d01ce0a3de85">removeRevDep</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L71">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> removeRevDep(nimbleData: <span class="hljs-type">JsonNode</span>, pkg: <span class="hljs-type">PackageInfo</span>)</code></pre>
         <div class="docs-description">Removes <code>pkg</code> from the reverse dependencies of every package.</div>
       </div><div class="docs-entry" id="s-cecc445140dd">
-        <div><a href="#s-cecc445140dd">getRevDeps</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L108">Source ↗</a></div>
+        <div><a href="#s-cecc445140dd">getRevDeps</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L108">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getRevDeps(nimbleData: <span class="hljs-type">JsonNode</span>, pkg: <span class="hljs-type">ReverseDependency</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-fd5b1de9e3d5">
-        <div><a href="#s-fd5b1de9e3d5">toPkgInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L135">Source ↗</a></div>
+        <div><a href="#s-fd5b1de9e3d5">toPkgInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L135">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toPkgInfo(revDep: <span class="hljs-type">ReverseDependency</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">PackageInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-181e610c4263">
-        <div><a href="#s-181e610c4263">toRevDep</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L143">Source ↗</a></div>
+        <div><a href="#s-181e610c4263">toRevDep</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L143">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toRevDep(pkg: <span class="hljs-type">PackageInfo</span>): <span class="hljs-type">ReverseDependency</span></code></pre>
         
       </div><div class="docs-entry" id="s-460117f9413f">
-        <div><a href="#s-460117f9413f">getAllRevDeps</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/reversedeps.nim#L153">Source ↗</a></div>
+        <div><a href="#s-460117f9413f">getAllRevDeps</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/reversedeps.nim#L153">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getAllRevDeps(nimbleData: <span class="hljs-type">JsonNode</span>, pkg: <span class="hljs-type">ReverseDependency</span>, <span class="hljs-built_in">result</span>: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[<span class="hljs-type">ReverseDependency</span>])</code></pre>
         
       </div></section>
@@ -149,7 +149,7 @@ for the reverse dependencies.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

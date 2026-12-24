@@ -90,47 +90,47 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-proc">Procedures</a><small>7</small></li><li><a href="#kind-template">Templates</a><small>1</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/publish</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/publish</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim">View source ↗</a></p>
     
     
     <section id="kind-proc"><h2>Procedures <small>7</small></h2>
       <div class="docs-entry" id="s-60adbe762dc0">
-        <div><a href="#s-60adbe762dc0">saveToken</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim#L31">Source ↗</a></div>
+        <div><a href="#s-60adbe762dc0">saveToken</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> saveToken(path, token: <span class="hljs-type">string</span>)</code></pre>
         <div class="docs-description">Writes <code>token</code> to <code>path</code>, readable and writable by the user only.</div>
       </div><div class="docs-entry" id="s-c78249b0bcd2">
-        <div><a href="#s-c78249b0bcd2">loadToken</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim#L37">Source ↗</a></div>
+        <div><a href="#s-c78249b0bcd2">loadToken</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim#L37">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> loadToken(path: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Reads the token in <code>path</code>. The file is made the user&#39;s only, as
 <code>saveToken</code> writes it.</div>
       </div><div class="docs-entry" id="s-4f0f31a7f499">
-        <div><a href="#s-4f0f31a7f499">gitWithPushToken</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim#L51">Source ↗</a></div>
+        <div><a href="#s-4f0f31a7f499">gitWithPushToken</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim#L51">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> gitWithPushToken(args: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">A git command that gets its password from the token in <code><span class="hljs-type">PushTokenVar</span></code>
 (see <code>withPushToken</code>). The empty <code>credential.helper</code> drops the helpers
 the user has set up, so the one after it is the only one asked.</div>
       </div><div class="docs-entry" id="s-b8c7b8beedda">
-        <div><a href="#s-b8c7b8beedda">pushCmd</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim#L66">Source ↗</a></div>
+        <div><a href="#s-b8c7b8beedda">pushCmd</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim#L66">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> pushCmd(user, branch: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Pushes <code>branch</code> to <code>user</code>&#39;s fork of the packages repository.</div>
       </div><div class="docs-entry" id="s-1fc05dce9f1d">
-        <div><a href="#s-1fc05dce9f1d">addPackage</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim#L229">Source ↗</a></div>
+        <div><a href="#s-1fc05dce9f1d">addPackage</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim#L229">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addPackage(packages: <span class="hljs-type">string</span>; entry: <span class="hljs-type">JsonNode</span>; r: <span class="hljs-keyword">var</span> <span class="hljs-type">Rand</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Puts <code>entry</code> before a random package of the JSON array <code>packages</code>,
 never at the end: packages waiting to be merged that were all added at
 the same place conflict with each other. The rest of <code>packages</code> stays
 as it is, so the change is only the new entry.</div>
       </div><div class="docs-entry" id="s-85b12dfd7967">
-        <div><a href="#s-85b12dfd7967">gatherPublishData</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim#L266">Source ↗</a></div>
+        <div><a href="#s-85b12dfd7967">gatherPublishData</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim#L266">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> gatherPublishData(p: <span class="hljs-type">PackageInfo</span>, o: <span class="hljs-type">Options</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-3710bc2d7f3d">
-        <div><a href="#s-3710bc2d7f3d">publish</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim#L312">Source ↗</a></div>
+        <div><a href="#s-3710bc2d7f3d">publish</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim#L312">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> publish(p: <span class="hljs-type">PackageInfo</span>, o: <span class="hljs-type">Options</span>)</code></pre>
         <div class="docs-description">Publishes the package p.</div>
       </div></section><section id="kind-template"><h2>Templates <small>1</small></h2>
       <div class="docs-entry" id="s-464152276c9e">
-        <div><a href="#s-464152276c9e">withPushToken</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/publish.nim#L58">Source ↗</a></div>
+        <div><a href="#s-464152276c9e">withPushToken</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/publish.nim#L58">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> withPushToken(token: <span class="hljs-type">string</span>, body: untyped)</code></pre>
         <div class="docs-description">Runs <code>body</code> with <code>token</code> available to <code>gitWithPushToken</code> commands.</div>
       </div></section>
@@ -138,7 +138,7 @@ as it is, so the change is only the new entry.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

@@ -90,12 +90,12 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>4</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/nimenv</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimenv.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/nimenv</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimenv.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>1</small></h2>
       <div class="docs-entry" id="s-38cf9c9f3003">
-        <div><a href="#s-38cf9c9f3003">CsourcesInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimenv.nim#L11">Source ↗</a></div>
+        <div><a href="#s-38cf9c9f3003">CsourcesInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimenv.nim#L11">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CsourcesInfo</span> = <span class="hljs-keyword">object</span>
   dir*: <span class="hljs-type">string</span>
   url*: <span class="hljs-type">string</span>
@@ -106,7 +106,7 @@ at the matching version tag. Mirrors the four fields Nim&#39;s own
 <code>build_all.sh</code> reads to bootstrap reproducibly.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>4</small></h2>
       <div class="docs-entry" id="s-d7aa52c6921b">
-        <div><a href="#s-d7aa52c6921b">getCsourcesInfoForNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimenv.nim#L20">Source ↗</a></div>
+        <div><a href="#s-d7aa52c6921b">getCsourcesInfoForNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimenv.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getCsourcesInfoForNim(version: <span class="hljs-type">Version</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Option</span>[<span class="hljs-type">CsourcesInfo</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Fetches the pinned csources info for the given Nim version from
 Nim&#39;s <code>config/build_config.txt</code> (the same file Nim&#39;s own
@@ -119,15 +119,15 @@ tagged Nim release pins the csources commit it was built against.
 Using csources HEAD instead drifts and breaks the bootstrap with
 errors like <code>system module needs: raiseIndexError2</code>.</div>
       </div><div class="docs-entry" id="s-47feb093e0a4">
-        <div><a href="#s-47feb093e0a4">ensureNimBootstrapSupported</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimenv.nim#L55">Source ↗</a></div>
+        <div><a href="#s-47feb093e0a4">ensureNimBootstrapSupported</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimenv.nim#L55">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> ensureNimBootstrapSupported()</code></pre>
         <div class="docs-description">Revisit once an illumos-capable release and its csources chain are available.</div>
       </div><div class="docs-entry" id="s-a5a1d4b44bf3">
-        <div><a href="#s-a5a1d4b44bf3">getCsourcesBuildCommand</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimenv.nim#L63">Source ↗</a></div>
+        <div><a href="#s-a5a1d4b44bf3">getCsourcesBuildCommand</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimenv.nim#L63">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getCsourcesBuildCommand(): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-b727e5e60386">
-        <div><a href="#s-b727e5e60386">compileNim</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimenv.nim#L73">Source ↗</a></div>
+        <div><a href="#s-b727e5e60386">compileNim</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimenv.nim#L73">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> compileNim(options: <span class="hljs-type">Options</span>, nimDest: <span class="hljs-type">string</span>, v: <span class="hljs-type">VersionRange</span>) <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div></section>
@@ -135,7 +135,7 @@ errors like <code>system module needs: raiseIndexError2</code>.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

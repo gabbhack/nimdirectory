@@ -79,7 +79,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [parselicense](https://nimble.eu.org/pkg/parselicense.md): Parse Standard SPDX Licenses from string to Enum · Nim >= 1.2.0
 - [rconv](https://nimble.eu.org/pkg/rconv.md): Universal Rhythm-Game File parser and converter · stable v0.1.0 · Nim >= 1.6.0
 - [urlon](https://nimble.eu.org/pkg/urlon.md): URL Object Notation implemented in Nim · stable v0.1 · Nim >= 1.6.6
-- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.0 · Nim >= 1.6.0
+- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.1 · Nim >= 1.6.0
 - [abif](https://nimble.eu.org/pkg/abif.md): Parser for ABIF traces (output of capillary DNA sequencing machines) · stable 0.3.0 · Nim >= 2.2.0
 - [emailparser](https://nimble.eu.org/pkg/emailparser.md): Email parser to JsonNode based on Cyrus JMAP parser · Nim >= 1.9.3
 - [getopty](https://nimble.eu.org/pkg/getopty.md): POSIX compliant command line parser · stable v1.0.0

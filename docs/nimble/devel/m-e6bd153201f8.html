@@ -90,12 +90,12 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>8</small></li><li><a href="#kind-proc">Procedures</a><small>19</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/nimblepubgrub</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/nimblepubgrub</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>8</small></h2>
       <div class="docs-entry" id="s-cd8eabaad24b">
-        <div><a href="#s-cd8eabaad24b">NimbleTag</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L45">Source ↗</a></div>
+        <div><a href="#s-cd8eabaad24b">NimbleTag</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L45">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleTag</span> = <span class="hljs-keyword">object</span>
   spelling*: <span class="hljs-type">string</span>
   semver*: <span class="hljs-type">string</span></code></pre>
@@ -104,32 +104,32 @@ spelling only - <code>semver</code> (the <code>speSemanticVersion</code>, when k
 along purely so reports can say <code><span class="hljs-comment">#b71392a (4.4.0)</span></code> and make a pin&#39;s
 conflict with an ordinary range self-evident.</div>
       </div><div class="docs-entry" id="s-30cc062f57be">
-        <div><a href="#s-30cc062f57be">LineVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L53">Source ↗</a></div>
+        <div><a href="#s-30cc062f57be">LineVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LineVersion</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">An ordinary version as the solver keeps it on its ordered line: the
 <code><span class="hljs-type">Version</span></code> with its semantic-version parts parsed once. The range
 algebra compares bounds constantly, and <code><span class="hljs-type">Version</span>.&lt;</code>/<code>==</code> re-parse both
 strings on every call. A <code><span class="hljs-keyword">ref</span></code>, so the algebra&#39;s copies are cheap.</div>
       </div><div class="docs-entry" id="s-ceebf0151fb1">
-        <div><a href="#s-ceebf0151fb1">NimbleTaggedVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L61">Source ↗</a></div>
+        <div><a href="#s-ceebf0151fb1">NimbleTaggedVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L61">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleTaggedVersion</span> = <span class="hljs-type">TaggedVersion</span>[<span class="hljs-type">LineVersion</span>, <span class="hljs-type">NimbleTag</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-56b19bec1da0">
-        <div><a href="#s-56b19bec1da0">NimbleVersionSet</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L62">Source ↗</a></div>
+        <div><a href="#s-56b19bec1da0">NimbleVersionSet</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L62">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleVersionSet</span> = <span class="hljs-type">TaggedRanges</span>[<span class="hljs-type">LineVersion</span>, <span class="hljs-type">NimbleTag</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-4aa21cb05f2a">
-        <div><a href="#s-4aa21cb05f2a">NimbleDependency</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L63">Source ↗</a></div>
+        <div><a href="#s-4aa21cb05f2a">NimbleDependency</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L63">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">NimbleDependency</span> = <span class="hljs-type">Dependency</span>[<span class="hljs-type">string</span>, <span class="hljs-type">NimbleVersionSet</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-7bdfa45beecc">
-        <div><a href="#s-7bdfa45beecc">Unfetched</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L173">Source ↗</a></div>
+        <div><a href="#s-7bdfa45beecc">Unfetched</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L173">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Unfetched</span> = <span class="hljs-keyword">proc</span> (req: <span class="hljs-type">PkgTuple</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Whether a requirement&#39;s package is still to be fetched. The search
 goes on as if a version did not have such a requirement, and reports
 it, so whoever fetches can fetch it and search again.</div>
       </div><div class="docs-entry" id="s-d92902a219cd">
-        <div><a href="#s-d92902a219cd">PubGrubUniverse</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L178">Source ↗</a></div>
+        <div><a href="#s-d92902a219cd">PubGrubUniverse</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L178">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PubGrubUniverse</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description"><code>pkgVersionTable</code> prepared for the search - re-keyed by lowercased
 name, every version parsed once, requirements translated once - plus
@@ -137,7 +137,7 @@ the root&#39;s identity and the version preferences to search with. The
 preparation sits behind a <code><span class="hljs-keyword">ref</span></code> so the provider procs can fill it in
 as the search reaches each package.</div>
       </div><div class="docs-entry" id="s-3d30579dab95">
-        <div><a href="#s-3d30579dab95">PubGrubAnswer</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L458">Source ↗</a></div>
+        <div><a href="#s-3d30579dab95">PubGrubAnswer</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L458">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PubGrubAnswer</span> = <span class="hljs-keyword">object</span>
   solved*: <span class="hljs-type">bool</span>
   packages*: <span class="hljs-type">seq</span>[<span class="hljs-keyword">tuple</span>[package: <span class="hljs-type">string</span>, version: <span class="hljs-type">Version</span>]]
@@ -147,36 +147,36 @@ as the search reaches each package.</div>
         <div class="docs-description">PubGrub&#39;s answer for a universe.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>19</small></h2>
       <div class="docs-entry" id="s-39437a6814c3">
-        <div><a href="#s-39437a6814c3">==</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L65">Source ↗</a></div>
+        <div><a href="#s-39437a6814c3">==</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L65">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `==`(a, b: <span class="hljs-type">NimbleTag</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-6880efe928ff">
-        <div><a href="#s-6880efe928ff">$</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L67">Source ↗</a></div>
+        <div><a href="#s-6880efe928ff">$</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L67">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `$`(t: <span class="hljs-type">NimbleTag</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-579242cc2865">
-        <div><a href="#s-579242cc2865">toLineVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L71">Source ↗</a></div>
+        <div><a href="#s-579242cc2865">toLineVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L71">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toLineVersion(v: <span class="hljs-type">Version</span>): <span class="hljs-type">LineVersion</span></code></pre>
         <div class="docs-description"><code>v</code> placed on the ordered line. Only for ordinary versions: a special
 version is a tag (<code>toTaggedVersion</code>).</div>
       </div><div class="docs-entry" id="s-5f235180e84c">
-        <div><a href="#s-5f235180e84c">&lt;</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L76">Source ↗</a></div>
+        <div><a href="#s-5f235180e84c">&lt;</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L76">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `&lt;`(a, b: <span class="hljs-type">LineVersion</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-65b2b94758a9">
-        <div><a href="#s-65b2b94758a9">==</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L77">Source ↗</a></div>
+        <div><a href="#s-65b2b94758a9">==</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L77">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `==`(a, b: <span class="hljs-type">LineVersion</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-52bd8f2f3d61">
-        <div><a href="#s-52bd8f2f3d61">$</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L78">Source ↗</a></div>
+        <div><a href="#s-52bd8f2f3d61">$</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L78">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `$`(v: <span class="hljs-type">LineVersion</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-136c9644500e">
-        <div><a href="#s-136c9644500e">toTaggedVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L84">Source ↗</a></div>
+        <div><a href="#s-136c9644500e">toTaggedVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L84">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toTaggedVersion(v: <span class="hljs-type">Version</span>): <span class="hljs-type">NimbleTaggedVersion</span></code></pre>
         
       </div><div class="docs-entry" id="s-d440f37b8508">
-        <div><a href="#s-d440f37b8508">toVersionSet</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L106">Source ↗</a></div>
+        <div><a href="#s-d440f37b8508">toVersionSet</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L106">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toVersionSet(ran: <span class="hljs-type">VersionRange</span>, universe: openArray[<span class="hljs-type">Version</span>] = []): <span class="hljs-type">NimbleVersionSet</span></code></pre>
         <div class="docs-description">Translates one requirement into a version set. <code>universe</code> is the list of
 versions actually available for the required package; it is what decides
@@ -184,24 +184,24 @@ which special versions an ordinary range admits (via their
 <code>speSemanticVersion</code>). A special version not in the universe is not in
 the set - which is all a solver over that universe can observe.</div>
       </div><div class="docs-entry" id="s-9a7495bd9852">
-        <div><a href="#s-9a7495bd9852">singleton</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L136">Source ↗</a></div>
+        <div><a href="#s-9a7495bd9852">singleton</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L136">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> singleton(v: <span class="hljs-type">Version</span>): <span class="hljs-type">NimbleVersionSet</span></code></pre>
         <div class="docs-description"><code>V → <span class="hljs-type">VS</span></code> for the solver&#39;s <code><span class="hljs-keyword">mixin</span> singleton</code>: the set holding exactly
 this version, on whichever dimension it lives.</div>
       </div><div class="docs-entry" id="s-5a23d1e83445">
-        <div><a href="#s-5a23d1e83445">initPubGrubUniverse</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L190">Source ↗</a></div>
+        <div><a href="#s-5a23d1e83445">initPubGrubUniverse</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L190">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> initPubGrubUniverse(pkgVersionTable: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], algorithm = raMaxVer, preferred = initTable[<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>](), unfetched: <span class="hljs-type">Unfetched</span> = <span class="hljs-keyword">nil</span>):</code></pre>
         
       </div><div class="docs-entry" id="s-89097260166e">
-        <div><a href="#s-89097260166e">chooseVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L273">Source ↗</a></div>
+        <div><a href="#s-89097260166e">chooseVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L273">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> chooseVersion(u: <span class="hljs-type">PubGrubUniverse</span>, package: <span class="hljs-type">string</span>, allowed: <span class="hljs-type">NimbleVersionSet</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">Version</span>]</code></pre>
         <div class="docs-description">The preferred version while it is allowed, else the best by <code>prefers</code>.</div>
       </div><div class="docs-entry" id="s-1364b57def60">
-        <div><a href="#s-1364b57def60">dependencies</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L288">Source ↗</a></div>
+        <div><a href="#s-1364b57def60">dependencies</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L288">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dependencies(u: <span class="hljs-type">PubGrubUniverse</span>, package: <span class="hljs-type">string</span>, version: <span class="hljs-type">Version</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">NimbleDependency</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-13c216a38791">
-        <div><a href="#s-13c216a38791">dependencyRangeHook</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L313">Source ↗</a></div>
+        <div><a href="#s-13c216a38791">dependencyRangeHook</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L313">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dependencyRangeHook(u: <span class="hljs-type">PubGrubUniverse</span>, package: <span class="hljs-type">string</span>, version: <span class="hljs-type">Version</span>, dependency: <span class="hljs-type">NimbleDependency</span>): <span class="hljs-type">NimbleVersionSet</span></code></pre>
         <div class="docs-description">The versions of <code>package</code> the solver states this dependency for at once.
 Of the ordinary versions, the run around <code>version</code> that declares exactly
@@ -217,20 +217,20 @@ Only what the search sees counts. A version not read yet requires nothing
 (<code>discoverLazily</code>), so it ends a run, and so does a version whose
 requirement waits on a fetch.</div>
       </div><div class="docs-entry" id="s-d2a9ca6ee001">
-        <div><a href="#s-d2a9ca6ee001">packageExistsHook</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L368">Source ↗</a></div>
+        <div><a href="#s-d2a9ca6ee001">packageExistsHook</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L368">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> packageExistsHook(u: <span class="hljs-type">PubGrubUniverse</span>, package: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Whether the universe knows the package at all. Lets the report say
 &quot;foo couldn&#39;t be found&quot; instead of &quot;no versions of foo match ...&quot; - the
 difference between a typo or an unreachable repository and an
 unsatisfiable constraint.</div>
       </div><div class="docs-entry" id="s-ead295f9ef7d">
-        <div><a href="#s-ead295f9ef7d">versionCountHook</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L375">Source ↗</a></div>
+        <div><a href="#s-ead295f9ef7d">versionCountHook</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L375">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> versionCountHook(u: <span class="hljs-type">PubGrubUniverse</span>, package: <span class="hljs-type">string</span>, allowed: <span class="hljs-type">NimbleVersionSet</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">A preferred version still allowed counts as the only one, so its package
 is decided early, before the choices that could rule it out - the way
 Dart&#39;s pub treats a locked version.</div>
       </div><div class="docs-entry" id="s-d7d0e11df389">
-        <div><a href="#s-d7d0e11df389">versionsTextHook</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L420">Source ↗</a></div>
+        <div><a href="#s-d7d0e11df389">versionsTextHook</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L420">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> versionsTextHook(u: <span class="hljs-type">PubGrubUniverse</span>, package: <span class="hljs-type">string</span>, versions: <span class="hljs-type">NimbleVersionSet</span>, positive: <span class="hljs-type">bool</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">How PubGrub&#39;s report writes versions. What a dependency allows is
 written as a requirement is (<code>requirementText</code>). The versions a package
@@ -238,7 +238,7 @@ is at are the listed ones the set holds - <code><span class="hljs-number">1</spa
 rather than the bounds the solver widened it to, and nothing at all when
 it holds every one; a set holding none is written as a requirement.</div>
       </div><div class="docs-entry" id="s-170fe53e7338">
-        <div><a href="#s-170fe53e7338">solveWithPubGrub</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L472">Source ↗</a></div>
+        <div><a href="#s-170fe53e7338">solveWithPubGrub</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L472">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> solveWithPubGrub(pkgVersionTable: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], algorithm = raMaxVer, preferred = initTable[<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>](), unfetched: <span class="hljs-type">Unfetched</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">PubGrubAnswer</span></code></pre>
         <div class="docs-description">Resolves the universe with PubGrub, trying the <code>preferred</code> versions
 first. Both uses go through here - the solver under <code>--solver:pubgrub</code>
@@ -246,11 +246,11 @@ and the explanation of a SAT failure - so the generic solver is
 instantiated once, next to the provider hooks it looks up by <code>compiles</code>,
 and searches the same way for both.</div>
       </div><div class="docs-entry" id="s-8c5256a2adaf">
-        <div><a href="#s-8c5256a2adaf">pubGrubPackages</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L494">Source ↗</a></div>
+        <div><a href="#s-8c5256a2adaf">pubGrubPackages</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L494">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> pubGrubPackages(pkgVersionTable: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], output: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, preferred = initTable[<span class="hljs-type">string</span>, <span class="hljs-type">Version</span>]()):</code></pre>
         
       </div><div class="docs-entry" id="s-3392e7962e5d">
-        <div><a href="#s-3392e7962e5d">explainSolveFailure</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimblepubgrub.nim#L520">Source ↗</a></div>
+        <div><a href="#s-3392e7962e5d">explainSolveFailure</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimblepubgrub.nim#L520">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> explainSolveFailure(pkgVersionTable: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>]):</code></pre>
         
       </div></section>
@@ -258,7 +258,7 @@ and searches the same way for both.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

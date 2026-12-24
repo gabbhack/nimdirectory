@@ -2,7 +2,7 @@
 
 Reference: [nimble](https://nimble.eu.org/docs/nimble/devel/) · source · 800 indexed declarations
 
-Commit: da6634517746686eab43f15922c8581144dba060 · Compiler: unknown · Coverage: 36%
+Commit: c6c3607cf1c2fd8bfad175d489360d31cd684b73 · Compiler: unknown · Coverage: 36%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 
