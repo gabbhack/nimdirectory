@@ -2,7 +2,7 @@
 
 [![Build](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml/badge.svg)](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml)
 
-A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/nimony/)**. Built in Nim with Nimja, hosted on GitHub Pages. No database or search backend.
+A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/nimony/)**. TypeScript and Effect prepare the catalog. Astro renders static pages for GitHub Pages. No database or search backend.
 
 - Press `/` to search packages, aliases, tags, authors, dependencies and READMEs (including code) together. Use ↑ / ↓ and Enter to complete a package, tag or identifier, or Esc to dismiss.
 - Search packages, symbols, examples and READMEs from the same field. Use the result links to switch views. Package relevance favors exact names and aliases, then matching tags, metadata, API symbols, README text and typo matches. Archived packages are ranked lower. Pagefind only indexes the README. A mismatched catalogue fingerprint disables its results while metadata remains searchable.
@@ -19,7 +19,7 @@ The [Nimble registry](https://github.com/nim-lang/packages/blob/master/packages.
 
 The builder reads public files, never runs package scripts. The catalogue reads literal top-level fields and complete `requires` calls, including comma-separated continuations, comments and parentheses. Computed or conditional calls are omitted. Resolution follows aliases, current and former repository URLs and explicit monorepo subdirectories. An ambiguous URL stays unresolved. Nim requirements link to the compiler when possible and do not count as third-party adoption. Missing repositories still get a registry page. Markdown is converted to sanitised HTML at build time, with syntax highlighting, local anchors and links resolved against the original repository.
 
-The development version comes from the default-branch manifest. GitHub's latest stable release, the newest observed pre-release, the tag with the newest commit and any verified pnak tag are separate values. No installer version is inferred from the development branch. The current public GitHub owner can differ from the registry URL. Platform and library tags are declarations, while a literal `bin` list identifies applications. Tooling markers are `atlas.config`, `nimble.lock` and `pnak.nif`.
+The development version comes from the default-branch manifest. The newest observed stable release, the newest observed pre-release, the tag with the newest commit and any verified pnak tag are separate values. No installer version is inferred from the development branch. The current public GitHub owner can differ from the registry URL. Platform and library tags are declarations, while a literal `bin` list identifies applications. Tooling markers are `atlas.config`, `nimble.lock` and `pnak.nif`.
 
 For Nimony projects with a verified root `.nimble` manifest, **pnak** is available in addition to any registry installers. Put the suggested `requires` lines into your project’s `.nimble` and run `pnak fetch`. The directory qualifies bare dependencies from the same GitHub owner to disambiguate names. For `.nimk` projects it looks for a recent version tag that still contains a `.nimble` manifest. The tag and the default-branch version can differ.
 
@@ -31,7 +31,7 @@ New projects (7–180 days old) are ranked by net stars gained in a week, fallin
 
 - **Activity** combines public GitHub counts (stars, forks, issues and pull requests) and optional annual [GH Archive](https://www.gharchive.org/) `WatchEvent` aggregates via [ClickHouse](https://clickhouse.com/docs/getting-started/example-datasets/github). The latter count star additions, not net growth. Only completed years are shown, and previous repository names may be missing.
 - **Releases** shows published GitHub releases and uploaded file downloads. These are **not Nimble, Atlas or pnak installs**, clones, unique users or automatic source archives. Incomplete totals are suppressed. At most 166 releases and 40 assets per release are fetched per repository.
-- History uses GitHub repository IDs for counters and directory IDs for packages. Daily star, fork and asset observations are kept for two years, then condensed by UTC month. Monthly downloads require an uninterrupted series of daily increments. Registry size is daily. Issue/PR counts, adoption and tag sizes are weekly. Compiler minimums are monthly. The resolved graph is recorded monthly and on changes. Release events are retained by repository and tag. Schema 2 marks the second dependency extraction method, so growth calculations can exclude methodology changes. `stats.coverage` records completeness as of the build date. The workflow restores the last published `stats.json.gz` (or legacy `stats.json`). Use an uncompressed snapshot with `NIMDIR_HISTORY`. Consecutive published UTC dates enable asset download deltas. Missing days stay blank and same-day builds replace the latest point. A temporarily unavailable repository keeps its unexpired history but does not count towards current collection coverage. Set `NIMDIR_HISTORY` to a previous snapshot file to reproduce this locally. The workflow loads the last published file from `gh-pages`, never a PR or test fixture.
+- History uses GitHub repository IDs for counters and directory IDs for packages. Daily star, fork and asset observations are kept for two years, then condensed by UTC month. Monthly downloads require an uninterrupted series of daily increments. Registry size is daily. Issue/PR counts, adoption and tag sizes are weekly. Compiler minimums are monthly. The resolved graph is recorded monthly and on changes. Release events are retained by repository and tag. Schema 2 describes the saved history format. Dependency method 3 resolves unambiguous `gh:` references. Growth calculations require matching methods. `stats.coverage` records completeness as of the build date. The workflow restores the last published `stats.json.gz` (or legacy `stats.json`). Use an uncompressed snapshot with `NIMDIR_HISTORY`. Consecutive published UTC dates enable asset download deltas. Missing days stay blank and same-day builds replace the latest point. A temporarily unavailable repository keeps its unexpired history but does not count towards current collection coverage. Set `NIMDIR_HISTORY` to a previous snapshot file to reproduce this locally. The workflow loads the last published file from `gh-pages`, never a PR or test fixture.
 
 For detailed development and maintenance statistics each online build visits up to 160 public repositories, starting with the least recently observed. Report dates can differ. The collector requests 30/90/365-day default-branch commit totals and up to 1,000 commits from two years, within a shared 20-page extension budget. Active days and distinct linked GitHub contributor counts require complete annual data. New contributors are compared to the preceding year. Issue and pull request activity samples up to 20 items per list. Replies from someone other than the opener are checked in the first five comments and first five PR reviews. Unknown responses do not count as silence. Only aggregates persist.
 
@@ -89,7 +89,16 @@ checks formatting without modifying files. All checks run as part of `npm run ch
 
 Browser tests use Python 3, Chromium and the public Nim client. Run `npm run verify`
 only after a full build, before compressing history. Pull requests use offline checks.
-Only the [master workflow](.github/workflows/build.yml) publishes to GitHub Pages.
+Only [Build on master](.github/workflows/build.yml) can publish to GitHub Pages.
+A manual run builds and verifies the entire site on master with publishing off by default.
+The scheduled run and pushes to master publish automatically after all checks pass.
+
+The build restores uncompressed history to `.build/restored-stats.json` from the last published
+`gh-pages` revision and receives the worker's `docs.json` for the same run and attempt.
+The deployment job checks the archive checksum and both branch revisions. To retry a failed
+full build, rerun **all jobs** so every artifact belongs to the new attempt.
+The verified `directory-<run>-<attempt>` archive includes both compressed snapshots and is
+retained for five days. Keep a separate copy before a major change. See [rollback](MIGRATION.md#rollback).
 
 ## Documentation and API search
 

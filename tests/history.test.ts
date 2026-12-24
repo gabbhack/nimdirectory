@@ -548,10 +548,18 @@ test('production cannot use missing, fixture or stale cached history', (t) => {
     day,
     packages,
     byId: new Map(packages.map((p) => [p.id, p])),
-    stats: { observed: 1, history: { 1: { day, points: [[day, 1, null]], releases: [] } } },
+    stats: {
+      observed: 1,
+      history: { 1: { day, points: [[day, 1, null]], weekly: [[day, 0, 0]], files: null, releases: [] } },
+    },
   });
   writeFileSync(path, JSON.stringify(stats));
   assert.equal(readHistory()?.observed, 1);
+  for (const field of ['releases', 'weekly', 'files']) {
+    const repo = { ...stats.history[1], [field]: undefined };
+    writeFileSync(path, JSON.stringify({ ...stats, history: { 1: repo } }));
+    assert.throws(() => readHistory(), /deployment history/);
+  }
   writeFileSync(path, JSON.stringify({ ...stats, synthetic: true }));
   assert.throws(() => readHistory(), /deployment history/);
   writeFileSync(path, JSON.stringify({ ...stats, observed: 0, coverage: { ...stats.coverage, repositories: 0 } }));

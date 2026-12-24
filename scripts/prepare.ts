@@ -90,7 +90,7 @@ function licenseName(license = '') {
   return name;
 }
 
-export function prepare(pkg: SourcePackage): PackageRecord {
+export function prepare(pkg: SourcePackage, asOfUtc?: string): PackageRecord {
   if (pkg.alias) return { name: pkg.name, alias: pkg.alias };
   const registered = pkg.source || repository(pkg);
   const canonical = pkg.github?.name ? repository({ url: 'https://github.com/' + pkg.github.name }) : undefined;
@@ -152,6 +152,7 @@ export function prepare(pkg: SourcePackage): PackageRecord {
     requires: manifest.requires,
     manifest: fileUrl(pkg.manifest),
     manifestName: pkg.manifest?.name,
+    cachedManifestAt: pkg.manifest?.observedAt === asOfUtc ? undefined : pkg.manifest?.observedAt,
     hasManifest: pkg.manifest?.text != null,
     summary: summary.length > 200 ? summary.slice(0, 199).join('') + '…' : summary.join(''),
     pnakUrl,
@@ -207,19 +208,15 @@ export async function checkDependencies<T extends PackageRecord>(packages: T[], 
 
 export const prepareCatalog = Effect.fnUntraced(function* (
   rows: SourcePackage[],
-  day: string,
+  asOfUtc: string,
   previous: Stats | undefined,
   online: boolean,
 ) {
+  const day = asOfUtc.slice(0, 10);
   const { activities, stats } = yield* Effect.tryPromise((signal) => statistics(rows, day, previous, online, signal));
   console.log(`Preparing ${rows.length} records…`);
   let packages = parsePackages(
-    rows.map((pkg) =>
-      prepare({
-        ...pkg,
-        activity: pkg.github && activities.get(pkg.github.id),
-      }),
-    ),
+    rows.map((pkg) => prepare({ ...pkg, activity: pkg.github && activities.get(pkg.github.id) }, asOfUtc)),
   );
   if (!packages.length) throw Error('No packages to publish');
   if (online) {

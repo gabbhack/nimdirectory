@@ -11,10 +11,11 @@ const kindPrefix = /^(proc|func|type|method|iterator|template|macro|converter|co
 export const apiQuery = (text: string) => text.includes('::') || text.includes('->') || kindPrefix.test(text);
 
 const fold = (input: string) => input.toLowerCase().replaceAll('_', '');
+export type SymbolLink = Pick<ApiSymbol, 'id' | 'name' | 'kind' | 'url'>;
 
 // Rank style-insensitive Nim matches before broader text matches.
 // The first character remains significant under Nim's identifier rules.
-export function searchSymbols<T extends Omit<ApiSymbol, 'url'>>(symbols: T[], text: string) {
+export function searchSymbols<T extends Omit<ApiSymbol, 'url'> | SymbolLink>(symbols: T[], text: string) {
   const [scope, query] = text.includes('::') ? text.split('::', 2) : ['', text];
   const kind = kindPrefix.exec(query);
   const field = kind?.[1].toLowerCase();
@@ -26,8 +27,13 @@ export function searchSymbols<T extends Omit<ApiSymbol, 'url'>>(symbols: T[], te
   for (const sym of symbols) {
     if (scope && fold(sym.id) !== fold(scope)) continue;
     if (field && field !== 'module' && sym.kind !== field) continue;
-    const value = field === 'module' ? sym.module : sym.name;
+    let value = sym.name;
+    if (field === 'module') {
+      if (!('module' in sym)) continue;
+      value = sym.module;
+    }
     if (arrow.length === 2) {
+      if (!('signature' in sym)) continue;
       const signature = fold(sym.signature).match(/\((.*)\)\s*:\s*([^{}]+)/);
       if (
         signature &&

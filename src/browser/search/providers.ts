@@ -1,6 +1,6 @@
 import type Fuse from '../fuse.js';
-import { examples, hasSymbols, symbols, type Package } from './catalog.ts';
-import { type ApiSymbol, apiQuery, searchSymbols } from '../docs-search.ts';
+import { examples, symbolLinks, symbols, type Package } from './catalog.ts';
+import { type ApiSymbol, type SymbolLink, apiQuery, searchSymbols } from '../docs-search.ts';
 import { searchExamples, type Example } from '../discover-examples.ts';
 import { rankPackages, type parseQuery } from '../discover-search.ts';
 
@@ -82,6 +82,7 @@ export interface SearchResults {
   readme: Package[];
   textHits: Map<Package, Hit>;
   api?: ApiSymbol[];
+  links?: SymbolLink[];
   examples?: Example[];
   warnings: string[];
 }
@@ -122,17 +123,19 @@ export async function search(
         q,
         available,
         fuzzy,
-        result.api?.map((s) => allowed.get(s.id)),
+        (result.api ?? result.links)?.map((s) => allowed.get(s.id)),
         result.readme,
       );
-      if (!pending && !result.packages.length && !apiRequested) return requestApi();
     }
     paint(result, pending > 0);
   }
-  let apiRequested = false;
   function requestApi() {
-    apiRequested = true;
     return request('API search unavailable', async () => {
+      if (view === 'packages' && !apiQuery(q)) {
+        const index = await symbolLinks();
+        if (current()) result.links = searchSymbols(index, q);
+        return;
+      }
       const index = await symbols();
       if (current())
         result.api = searchSymbols(index, q).filter((s) => allowed.has(s.id) || (!filtered && s.id === 'std'));
@@ -153,7 +156,7 @@ export async function search(
           fuzzy = (await metadata(q, packages)).filter(include);
         }),
       );
-      if (hasSymbols() || apiQuery(q)) tasks.push(requestApi());
+      tasks.push(requestApi());
     }
     tasks.push(
       request('README search unavailable', async () => {
