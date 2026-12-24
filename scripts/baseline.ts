@@ -19,7 +19,8 @@ export function inventory(root: string) {
     files++;
     const section = file.includes('/') ? file.split('/')[0] : '/';
     bytes[section] = (bytes[section] ?? 0) + stat.size;
-    if (section === 'pagefind' || section === '_astro') continue; // Content-hashed assets.
+    if (section === '_astro') continue;
+    if (section === 'pagefind' && file !== 'pagefind/pagefind.js' && file !== 'pagefind/pagefind-entry.json') continue;
     const url = ('/' + file).replace(/\/index\.html$/, '/');
     facts[url] = 'file';
     if (file.endsWith('.html')) {
