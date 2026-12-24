@@ -11,4 +11,3 @@ export function buildTime(timestamp = process.env.NIMDIR_AS_OF) {
 }
 
 export const asOf = buildTime();
-export const day = asOf.slice(0, 10);
