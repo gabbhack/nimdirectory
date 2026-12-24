@@ -25,8 +25,8 @@ export async function testCompare(page: Page) {
     await $('#compare-table tr').filter({ hasText: 'Resolved direct dependencies' }).locator('td').first().innerText(),
     '1',
   );
-  await $('#compare-tree li').first().waitFor();
-  assert.match(await $('#compare-tree').innerText(), /colour >= 0\.2\.0/);
+  assert.equal(await $('#compare-tree li').innerText(), 'colors colour >= 0.2.0 · No manifest');
+  assert.equal(await $('#compare-tree details').count(), 0);
   assert.match(await $('#compare-code pre').first().innerText(), /<test> &/);
   assert.equal(await $('#compare-code pre .hljs-keyword').first().textContent(), 'import');
   assert.equal(await $('#compare-code test').count(), 0);
@@ -74,7 +74,7 @@ export async function testCompare(page: Page) {
   assert(await $('#compare-tray').isHidden());
   await page.setViewportSize({ width: 1280, height: 800 });
 
-  // Exercise an actual cycle and a literal unresolved constraint without changing the catalog fixture.
+  // Exercise a cycle, a leaf and literal package text without changing the catalog fixture.
   await page.route(
     '**/js/compare.json',
     (route) =>
@@ -86,18 +86,28 @@ export async function testCompare(page: Page) {
               id: 'canvas',
               label: 'canvas',
               manifest: true,
-              requires: [['colors', 'colors']],
+              requires: [['colors', 'colors < 2']],
               usedBy: [['colors', 'canvas']],
             },
             {
               id: 'colors',
-              label: 'colors',
+              label: 'colors <em>',
               manifest: true,
               requires: [
                 ['canvas', 'canvas'],
+                ['streams', 'streams'],
                 ['', '<script>'],
               ],
-              usedBy: [['canvas', 'colors']],
+              usedBy: [['canvas', 'colors < 2']],
+            },
+            {
+              id: 'streams',
+              label: 'streams',
+              manifest: false,
+              archived: true,
+              missing: 'org/streams',
+              requires: [],
+              usedBy: [['colors', 'streams']],
             },
           ],
         },
@@ -106,20 +116,28 @@ export async function testCompare(page: Page) {
   );
   await page.goto('/compare.html?packages=canvas');
   const summary = $('#compare-tree summary');
-  await summary.waitFor();
-  assert.equal(await $('#compare-tree details li').count(), 0);
+  const children = $('#compare-tree details li');
+  assert.equal(await summary.textContent(), 'colors <em> < 2');
+  assert.equal(await children.count(), 0);
   await summary.focus();
   await summary.press('Enter');
-  await $('#compare-tree details li').first().waitFor();
-  assert.match(await $('#compare-tree details').innerText(), /canvas · Cycle/);
-  assert.match(await $('#compare-tree details').innerText(), /<script> · Unresolved/);
-  assert.equal(await $('#compare-tree script').count(), 0);
-  await summary.press('Enter');
-  await summary.press('Enter');
-  assert.equal(await $('#compare-tree details li').count(), 2);
+  await children.first().waitFor();
+  assert.deepEqual(await children.allTextContents(), [
+    'canvas · Cycle',
+    'streams · Archived · Unavailable repository · No manifest',
+    '<script> · Unresolved',
+  ]);
+  assert.equal(await $('#compare-tree details details, #compare-tree em, #compare-tree script').count(), 0);
+  await page.keyboard.press('Space');
+  assert(await children.first().isHidden());
+  await page.keyboard.press('Space');
+  await children.first().waitFor();
+  assert.equal(await children.count(), 3);
   await $('#compare-direction').selectOption('usedBy');
-  await $('#compare-tree summary').waitFor();
-  assert.equal(await $('#compare-tree details li').count(), 0);
+  assert.equal(await summary.textContent(), 'colors <em> canvas');
+  assert.equal(await children.count(), 0);
+  await summary.press('Enter');
+  assert.equal(await children.innerText(), 'canvas colors < 2 · Cycle');
 
   const first = Promise.withResolvers<void>();
   const pending = page.waitForRequest('**/js/compare~canvas.json');
@@ -137,7 +155,7 @@ export async function testCompare(page: Page) {
     { times: 2 },
   );
   await page.route(
-    '**/js/preact.js',
+    '**/js/dependency-tree.js',
     (route) =>
       route.fulfill({
         contentType: 'text/javascript',
@@ -163,4 +181,8 @@ export async function testCompare(page: Page) {
   await (await stale).finished();
   await add('colors');
   assert.equal(await stars.innerText(), '987');
+  assert.equal(await $('#compare-table thead a').count(), 2);
+  await $('#compare-direction').selectOption('usedBy');
+  assert.match(await $('#compare-tree').innerText(), /Shared consumers/);
+  assert.equal(new URL(page.url()).searchParams.get('direction'), 'usedBy');
 }

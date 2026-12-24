@@ -59,7 +59,7 @@ try {
   assert(homeFiles.includes('/js/initial.json'));
   assert(
     !homeFiles.some((path) =>
-      /(packages|symbols|symbolLinks|examples|stats)\.json|previews\/|pagefind\/|preact\.js|fuse\.js|highlight-nim\.js/.test(
+      /(packages|symbols|symbolLinks|examples|stats)\.json|previews\/|pagefind\/|dependency-tree\.js|fuse\.js|highlight-nim\.js/.test(
         path,
       ),
     ),
