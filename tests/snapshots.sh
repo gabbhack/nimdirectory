@@ -5,12 +5,17 @@ work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 cd "$work"
 export GITHUB_REPOSITORY=example/directory
+unset NIMDIR_RESET_HISTORY
+export tree='{"tree":[{"path":"docs-snapshot.json.gz","sha":"docs"},{"path":"stats.json.gz","sha":"stats"}]}'
+export stats='{"history":{"7":{"points":[]}}}'
 
 gh() {
   case "$2" in
-    */matching-refs/*) echo pages ;;
-    */trees/pages) echo '{"tree":[{"path":"docs-snapshot.json.gz","sha":"docs"},{"path":"stats.json.gz","sha":"stats"}]}' ;;
-    */blobs/*) printf '%s' "${2##*/}" | gzip -c | base64 ;;
+    */matching-refs/*) echo "${pages_ref-pages}" ;;
+    */trees/pages) echo "$tree" ;;
+    */blobs/docs) echo docs | gzip -c | base64 ;;
+    */blobs/stats) echo "$stats" | gzip -c | base64 ;;
+    */blobs/legacy) echo "$stats" | base64 ;;
     *) return 1 ;;
   esac
 }
@@ -19,4 +24,22 @@ bash "$script" --docs-only
 [[ $(cat .cache/docs.json) == docs && ! -e .cache/stats.json ]]
 echo newer > .cache/docs.json
 bash "$script"
-[[ $(cat .cache/docs.json) == newer && $(cat .cache/stats.json) == stats ]]
+[[ $(cat .cache/docs.json) == newer && $(cat .cache/stats.json) == "$stats" ]]
+
+tree='{"tree":[{"path":"stats.json","sha":"legacy"}]}'
+stats='{"history":{"8":{"points":[]}}}'
+bash "$script"
+[[ $(cat .cache/stats.json) == "$stats" ]]
+
+# Neither a stale local copy, a missing blob nor an invalid snapshot may bootstrap.
+if stats='{"history":{}}' bash "$script"; then exit 1; fi
+tree='{"tree":[]}'
+bash "$script" --docs-only
+if bash "$script" 2> error.log; then exit 1; fi
+grep -q 'Missing published history' error.log
+[[ $(cat .cache/stats.json) == "$stats" ]]
+
+NIMDIR_RESET_HISTORY=1 bash "$script"
+jq -e '.initialize=="reset"' .cache/stats.json >/dev/null
+pages_ref='' bash "$script"
+jq -e '.initialize=="bootstrap"' .cache/stats.json >/dev/null

@@ -12,21 +12,21 @@ Search the current index by symbol (`parseJson`), package (`pixie::newImage`), d
 - **Builds** separates compiler documentation, compilation of the library entry point, and running one detected test entry point. The worker uses Nim 2.4.4 and 2.2.4 on Linux amd64. It does not install dependencies, native resources or build hooks. A failed operation may indicate a missing dependency. “Not run” means there is no evidence for that operation. Nimony support is currently indexed from source only.
 - **API diff** compares a version to the previous captured version with declarations, pairing unchanged overloads first. For the oldest available reference, both HTML and Markdown show changes from that version to the newest captured revision if the latter has declarations. This may be a forward comparison to `devel` even on `latest`. The diff includes manifest requirements and flags possible incompatibilities. Changes of compiler or extraction method can affect signatures.
 
-`/docs/<id>/latest/` selects the highest available numeric tag with a usable reference, falling back to the default branch. The version picker links to exact versions and `devel`. Compare the displayed commit with the package metadata if the repository has changed recently. `/js/symbols.json` contains the resulting current API index with `id`, `module`, `kind`, `name`, `signature` and `url` per declaration.
+`/docs/<id>/latest/` selects the highest available numeric tag with a usable reference, falling back to the default branch. The version picker links to exact versions and `devel`. The version index lists every module. Expanding **All modules** on a declaration page fetches the list from that index. The index link also works with JavaScript disabled. Compare the displayed commit with the package metadata if the repository has changed recently. `/js/symbols.json` contains the resulting current API index with `id`, `module`, `kind`, `name`, `signature` and `url` per declaration.
 
 ## Building the index
 
 The regular directory build scans the installed Nim standard library and renders an optional `.cache/docs.json` snapshot. It never invokes a compiler on downloaded code. Static HTML works without a JavaScript runtime. Interactive searches load the index on demand.
 
-On master, **Build** calls the separate **Package documentation** workflow before rendering the site. Run **Build** to refresh and publish both. Pull requests only read an existing documentation snapshot. The worker collects public metadata on a cold start and restores published versions from `docs-snapshot.json.gz` if the Actions cache expires.
+On master, **Build** runs the unit tests, sample build and browser checks before starting **Package documentation**. The worker restores published versions from `docs-snapshot.json.gz` and collects metadata on a cold start. Its artifact supplies the documentation snapshot for this workflow run. Caches speed up later runs. Pull requests only read an existing snapshot.
 
-The worker verifies each public GitHub repository’s identity and visibility before retrieving blobs. It selects up to 45 libraries by direct requirements and stars plus five popular Nimony projects. It checks their default branches and two recent numeric tags, retaining earlier versions. A failed revision keeps the last usable reference. Packages with diagnostics alone appear separately in the directory. A full build must include package APIs and follow a symbol link to an actual declaration for every indexed package.
+The worker verifies each public GitHub repository’s identity and visibility before retrieving blobs. It selects up to 45 libraries by resolved direct dependents and stars plus five popular Nimony projects. It checks their default branches and two recent numeric tags. The three-revision limit applies to work per run. Earlier numeric versions stay published for as long as the package and repository identity match, so links to those versions continue to work. Review growth in the publication size report before changing this policy. A failed update keeps the last usable reference. The warning belongs to the affected version and clears when it returns to the cached commit or updates successfully. Packages with diagnostics alone appear separately in the directory. A full build must include package APIs and follow a symbol link to an actual declaration for every indexed package.
 
-Run these commands on a disposable Linux amd64 machine with Docker, Node 24, authenticated `gh`, installed npm dependencies and a populated source cache.
+Run these commands on a disposable Linux amd64 machine with Docker, Node 24, Nim 2.4.4 for the local standard library, authenticated `gh`, installed npm dependencies and a populated source cache.
 
 ```sh
-node scripts/docs-worker.mjs
-NIMDIR_SOURCE=.cache/sources.json nimble make
+node scripts/docs-worker.ts
+NIMDIR_SOURCE=.cache/sources.json npm run build
 ```
 
 The scheduler runs on the host. Each compile, documentation or test command gets a separate non-root container with a digest-pinned image, no network, no credentials, no extra capabilities and no writable host mount. The worker mounts only regular Nim source files read-only. Scratch space is a 96 MiB tmpfs. Each command has one CPU, 512 MiB of memory, 64 processes and a 45-second timeout. The host bounds the child process output and validates JSON records before rendering. Keep this workflow on ephemeral runners. Compile-time code can execute even with runnable examples disabled.
