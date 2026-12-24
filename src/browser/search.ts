@@ -230,7 +230,7 @@ async function render(typing = false) {
     });
   } catch (error) {
     if (!valid()) return;
-    status.textContent = 'Could not load packages. Reload the page to try again.';
+    status.textContent = 'Could not load packages. Press Enter in the search box to retry.';
     console.error(error);
   }
 }
@@ -377,8 +377,10 @@ async function loadMore() {
       }
       matches = rows;
       showingInitial = false;
+      status.textContent = '';
     } catch {
-      if (current === revision) status.textContent = 'Could not load more packages. Reload the page to try again.';
+      if (current === revision)
+        status.textContent = 'Could not load more packages. Select “Show more packages” to retry.';
       return;
     } finally {
       more.disabled = false;
