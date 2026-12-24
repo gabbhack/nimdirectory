@@ -22,7 +22,7 @@ test('RSS and Atom share the newest dated entries and stable identifiers', () =>
   const cwd = process.cwd();
   try {
     process.chdir(dir);
-    beginPages();
+    beginPages('2026-02-02T00:00:00Z');
     const item = {
       date: '2026-02-01',
       title: '<release>',
@@ -53,13 +53,13 @@ test('versions, feeds and analytics share merged releases and keep the latest de
   const cwd = process.cwd(),
     dir = mkdtempSync(join(tmpdir(), 'nim-publish-'));
   process.chdir(dir);
-  beginPages();
+  const day = '2026-03-01';
+  beginPages(day + 'T00:00:00Z');
   t.after(() => {
     process.chdir(cwd);
     rmSync(dir, { recursive: true, force: true });
   });
 
-  const day = '2026-03-01';
   const releases = [
     { date: '2026-02-04', tag: 'V1.0.0', downloads: 0 },
     { date: '2026-02-01', tag: 'old' },
