@@ -115,6 +115,7 @@ export const decodeTopics = Schema.decodeUnknownEffect(
 const graphResponse = Schema.decodeUnknownSync(
   Schema.fromJsonString(
     Schema.Struct({
+      message: text,
       data: Schema.optional(Schema.NullOr(Schema.Record(Schema.String, Schema.Unknown))),
       errors: Schema.optional(Schema.Array(Schema.Struct({ type: text, message: Schema.String }))),
     }),
@@ -124,12 +125,17 @@ const graphResponse = Schema.decodeUnknownSync(
 class GitHubError extends Data.TaggedError('GitHubError')<{ type?: string; message: string }> {}
 
 export function decodeGraph(stdout: string) {
-  const { data, errors = [] } = graphResponse(stdout);
+  const { data, errors = [], message } = graphResponse(stdout);
   const error =
     errors.find((e) => e.type === 'RATE_LIMITED') ??
     errors.find((e) => e.type === 'MAX_NODE_LIMIT_EXCEEDED') ??
-    errors.find((e) => e.type !== 'NOT_FOUND');
-  if (error || !data) throw new GitHubError(error ?? { message: 'No data from GitHub GraphQL' });
+    errors.find((e) => e.type && e.type !== 'NOT_FOUND');
+  if (error) throw new GitHubError(error);
+  const untyped = errors.filter((e) => !e.type);
+  if (!data || untyped.length) {
+    const reason = [message, ...untyped.map((e) => e.message)].filter(Boolean).join('\n');
+    throw new GitHubError({ message: reason || 'No data from GitHub GraphQL' });
+  }
   return data;
 }
 
