@@ -1,6 +1,29 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { type SourcePackage, enrichBatch, repository, sourceCache } from '../scripts/sources.ts';
+import { decodeGraph, githubFailure } from '../scripts/source-schema.ts';
+
+test('GitHub keeps partial lookups and classifies actionable errors before falling back to CLI text', () => {
+  const data = { p0: { name: 'live' }, p1: null };
+  const missing = { type: 'NOT_FOUND', message: 'deleted' };
+  assert.deepEqual(decodeGraph(JSON.stringify({ data, errors: [missing] })), data);
+  for (const [type, message, action] of [
+    ['RATE_LIMITED', 'try again later', 'limit'],
+    ['MAX_NODE_LIMIT_EXCEEDED', 'quota exceeded', 'split'],
+    ['FORBIDDEN', 'resource limits', undefined],
+    [undefined, 'query timed out', 'split'],
+  ]) {
+    assert.throws(
+      () => decodeGraph(JSON.stringify({ data, errors: [missing, { type, message }] })),
+      (error) => {
+        assert.equal(githubFailure(error), action);
+        return true;
+      },
+    );
+  }
+  assert.equal(githubFailure(new Error('API rate limit exceeded')), 'limit');
+  assert.equal(githubFailure(new Error('unexpected CLI failure')), undefined);
+});
 
 const packages = (n: number): SourcePackage[] =>
   Array.from({ length: n }, (_, i) => {

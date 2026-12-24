@@ -11,6 +11,7 @@ import {
   decodeRegistry,
   decodeTopics,
   decodeGraph,
+  githubFailure,
   decodeVisibility,
   decodeMetadata,
   decodeBlobs,
@@ -265,11 +266,7 @@ export async function githubData(fields: string[], signal?: AbortSignal): Promis
     request.stdin.on('error', reject);
     request.stdin.end(JSON.stringify({ query: `query { ${fields.join('\n')} }` }));
   });
-  const response = decodeGraph(stdout);
-  if (!response.data || response.errors?.some((e) => e.type !== 'NOT_FOUND')) {
-    throw new Error(response.errors?.[0]?.message || 'No data from GitHub GraphQL');
-  }
-  return response.data;
+  return decodeGraph(stdout);
 }
 
 export function query(pkg: Pick<SourcePackage, 'source'>, i: number | string, fields: string) {
@@ -415,7 +412,7 @@ async function enrichGithub(packages: SourcePackage[], previous: SourceCache, si
       return await fetchFields(fields);
     } catch (error) {
       console.warn(`GitHub request ${requests}: ${String(error)}`);
-      if (/rate limit|quota/i.test(String(error))) throw error;
+      if (githubFailure(error) === 'limit') throw error;
       await sleep(2000, undefined, { signal });
       // Retry transient failures once, splitting an oversized combined query.
       // Never silently publish an empty catalogue.
