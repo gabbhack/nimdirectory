@@ -55,6 +55,8 @@ export async function testFollowing(page: Page) {
   await page.evaluate(() => {
     const data = JSON.parse(localStorage.getItem('nimdirectory.following')!);
     data.following.canvas.stable = 'v1.1.0';
+    data.following.canvas.updated = '2026-02-13';
+    data.following.canvas.commit = 'old';
     localStorage.setItem('nimdirectory.following', JSON.stringify(data));
   });
   await page.goto('/');
@@ -65,6 +67,8 @@ export async function testFollowing(page: Page) {
   await $('#follow-mark-all').click();
   await $('#follow-mark-all').waitFor({ state: 'hidden' });
   assert.equal((await saved()).following.canvas.stable, 'v1.2.0');
+  assert.equal((await saved()).following.canvas.updated, '2026-02-14');
+  assert.equal((await saved()).following.canvas.commit, undefined);
   assert.equal(await $('#follow-recent a').first().textContent(), 'canvas');
   await $('#follow-clear').click();
   await $('#follow-clear').waitFor({ state: 'hidden' });
