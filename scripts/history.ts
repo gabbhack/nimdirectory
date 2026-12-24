@@ -157,7 +157,7 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   // An unreadable or stale manifest must not lock a spurious change into the first sample of the week.
   const uncertain = new Set<string>();
   for (const pkg of context.packages) {
-    const unreadable = pkg.manifestName && !pkg.hasManifest;
+    const unreadable = (pkg.manifestName || pkg.manifestLookupFailed) && !pkg.hasManifest;
     if (!unreadable && pkg.cachedManifestAt === undefined) continue;
     const previous = packageHistory[pkg.id]?.graph?.at(-1)?.[1] ?? [];
     const cached = dependencyIds(pkg);

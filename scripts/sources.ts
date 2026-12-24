@@ -75,6 +75,7 @@ export interface SourcePackage {
   nimony?: boolean;
   readme?: SourceFile;
   manifest?: SourceFile;
+  manifestLookupFailed?: boolean;
   github?: GitHubRepository;
   release?: { tagName: string; url: string };
   pnakTag?: string;
@@ -476,14 +477,13 @@ export const enrichRaw = Effect.fnUntraced(function* (
         for (const name of names[key]) {
           const response = yield* Effect.result(http.get(raw + path + name, maxBytes));
           if (Result.isFailure(response)) {
+            if (response.failure.status === 404) continue;
             console.warn(`Unavailable source for ${pkg.name}: ${response.failure.message}`);
             cachedFiles(pkg, previous.get(pkg), [key]);
-            break;
-          }
-          if (response.success) {
+          } else {
             pkg[key] = { name, text: response.success };
-            break;
           }
+          break;
         }
       }
     }),

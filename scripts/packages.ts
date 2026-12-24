@@ -57,6 +57,7 @@ export interface Package {
   updated: string;
   manifest: string;
   manifestName: string;
+  manifestLookupFailed?: boolean;
   cachedManifestAt?: string | null;
   release: string;
   readmeName: string;
@@ -158,6 +159,7 @@ function normalize(row: PackageRecord): Package {
     updated: row.updated ?? '',
     manifest: row.manifest ?? '',
     manifestName: row.manifestName ?? '',
+    manifestLookupFailed: row.manifestLookupFailed,
     cachedManifestAt: row.cachedManifestAt,
     release: row.release ?? '',
     readmeName: row.readmeName ?? '',

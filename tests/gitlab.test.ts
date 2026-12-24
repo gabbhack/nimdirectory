@@ -274,7 +274,10 @@ test('GitLab fallback separates packages by repository, directory and name', asy
     member('first', 'lib/a', 'another'),
   ];
   await run(packages, previous, noWait);
-  assert.deepEqual(packages.slice(0, 3), old);
+  assert.deepEqual(
+    packages.slice(0, 3),
+    old.map((p) => ({ ...p, manifestLookupFailed: true })),
+  );
   for (const pkg of packages.slice(3)) {
     assert.equal(pkg.readme, undefined);
     assert.equal(pkg.manifest, undefined);
@@ -482,7 +485,7 @@ test('GitLab keeps a verified file when another blob fails in a follow-up reques
   assert.equal(pkg.readme?.text, '# Old');
 });
 
-test('a listed GitLab manifest survives a failed cold lookup without recording a weekly dependency loss', async (t) => {
+test('a failed GitLab tree or manifest lookup cannot record a weekly dependency loss', async (t) => {
   const app = project('app');
   const current = [{ name: 'lib' }, { ...app, manifest: { name: 'app.nimble', text: 'requires "lib"' } }];
   const sunday = await Effect.runPromise(prepareCatalog(current, '2026-12-27T00:00:00Z', undefined, false));
@@ -499,6 +502,13 @@ test('a listed GitLab manifest survives a failed cold lookup without recording a
     prepareCatalog([{ name: 'lib' }, app], '2026-12-28T00:00:00Z', sunday.stats, false),
   );
   assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+  const unknown = project('app');
+  await run([unknown], new Map(), noWait);
+  assert.equal(unknown.manifest, undefined);
+  const outage = await Effect.runPromise(
+    prepareCatalog([{ name: 'lib' }, unknown], '2026-12-28T00:00:00Z', sunday.stats, false),
+  );
+  assert.deepEqual(outage.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
 });
 
 test('GitLab distinguishes empty manifests from unavailable and oversized bodies', async (t) => {
