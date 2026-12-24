@@ -92,4 +92,57 @@ export async function testProgressiveSearch(page: Page) {
   await page.locator('.symbol').first().waitFor();
   await page.locator('a[data-view=packages]').click();
   await order();
+
+  // Keep the expected HTTP 503 out of the main tab's console checks.
+  const retry = await page.context().newPage();
+  try {
+    let reads = 0;
+    const retryStatus = retry.locator('#status');
+    const retryInput = retry.locator('#search');
+    const jester = { id: 'jsonlite', kind: 'type', name: 'Jester', url: '/docs/jsonlite/latest/#jester' };
+    await retry.route('**/js/symbolLinks.json', (route) =>
+      route.fulfill(++reads === 1 ? { status: 503 } : { json: [jester] }),
+    );
+    await retry.goto('/?q=canvas');
+    await retryStatus.filter({ hasText: '3 results · API search unavailable' }).waitFor();
+    assert.deepEqual(await retry.locator('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
+    assert.equal(reads, 1);
+    await retryInput.fill('jester');
+    await retry.waitForURL(/q=jester/);
+    await retryStatus.filter({ hasText: /result|No packages/ }).waitFor();
+    assert.equal(reads, 2);
+    assert.equal(await retryStatus.textContent(), '1 result');
+    assert.equal(await retry.locator('.card-footer a[href^="/docs/"]').textContent(), 'type Jester');
+    await retryInput.fill('canvas');
+    await retryStatus.filter({ hasText: '3 results' }).waitFor();
+    assert.equal(reads, 2);
+  } finally {
+    await retry.close();
+  }
+
+  // Only the second catalog lookup may succeed. Later queries must reuse it.
+  await page.route(
+    '**/pagefind/pagefind.js',
+    (route) =>
+      route.fulfill({
+        contentType: 'text/javascript',
+        body: `import { search as run } from './pagefind.js?real';
+          let reads = 0;
+          export function search(q, options) {
+            if (q === null && ++reads !== 2) throw Error('Unavailable');
+            return run(q, options);
+          }`,
+      }),
+    { times: 1 },
+  );
+  await page.goto('/?q=canvas');
+  await status.filter({ hasText: '2 results · README search unavailable' }).waitFor();
+  await input.fill('intentionally');
+  await page.waitForURL(/q=intentionally/);
+  await status.filter({ hasText: /result|No packages/ }).waitFor();
+  assert.equal(await status.textContent(), '1 result');
+  await page.locator('.excerpt mark').first().waitFor();
+  assert.equal(await links.first().getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
+  await input.fill('canvas');
+  await status.filter({ hasText: '3 results' }).waitFor();
 }
