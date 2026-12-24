@@ -1,4 +1,5 @@
 import type { Release } from './packages.ts';
+import { githubFailure } from './source-schema.ts';
 import type { GitHubRepository, SourcePackage, query as githubQuery } from './sources.ts';
 
 interface GitHubReleases {
@@ -67,41 +68,42 @@ export async function collectReleases(
   signal?: AbortSignal,
 ) {
   type Source = SourcePackage & { github: GitHubRepository };
-  async function fetchPage(batch: Source[]) {
+  async function fetchPage(batch: Source[], next: Source[]): Promise<boolean> {
+    signal?.throwIfAborted();
     try {
       const data = await graphql(
         batch.map((pkg, i) => query(pkg, i, `databaseId ${releasesQuery(20, pkg.github.cursor)}`)),
       );
+      signal?.throwIfAborted();
       for (const [i, pkg] of batch.entries()) {
         const repo = data[`p${i}`];
         if (repo?.visibility !== 'PUBLIC' || repo.databaseId !== pkg.github.id) continue;
         const { releases, cursor } = readReleases(repo);
         pkg.github.releases.push(...releases);
+        if (cursor && cursor !== pkg.github.cursor) next.push(pkg);
         pkg.github.cursor = cursor;
       }
+      return true;
     } catch (error) {
       signal?.throwIfAborted();
+      const failure = githubFailure(error);
       // GitHub sometimes caps the cost of nested connections before the
       // regular quota is reached. Split that page, not the entire crawl.
-      if (batch.length > 1 && /resource limits|timed? out/i.test(String(error))) {
+      if (batch.length > 1 && failure === 'split') {
         const half = Math.floor(batch.length / 2);
-        await fetchPage(batch.slice(0, half));
-        await fetchPage(batch.slice(half));
-      } else throw error;
+        return (await fetchPage(batch.slice(0, half), next)) && fetchPage(batch.slice(half), next);
+      }
+      console.warn(`Additional releases: ${String(error)}`);
+      return failure !== 'limit';
     }
   }
   let queue = packages.filter((p): p is Source => !!p.github?.cursor);
   for (let page = 0; queue.length && page < 8; page++) {
     console.log(`More releases: ${queue.length} repositories, page ${page + 2}`);
+    const next: Source[] = [];
     for (let start = 0; start < queue.length; start += 8) {
-      try {
-        await fetchPage(queue.slice(start, start + 8));
-      } catch (error) {
-        signal?.throwIfAborted();
-        console.warn(`Additional releases: ${String(error)}`);
-        if (/rate limit/i.test(String(error))) return;
-      }
+      if (!(await fetchPage(queue.slice(start, start + 8), next))) return;
     }
-    queue = queue.filter((p) => p.github.cursor);
+    queue = next;
   }
 }

@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Clock, Effect, Fiber, Layer } from 'effect';
 import { TestClock } from 'effect/testing';
-import { Http, HttpError, httpLive } from '../scripts/files.ts';
+import { Http, HttpError, httpLive, maxBytes } from '../scripts/files.ts';
+import { prepareCatalog } from '../scripts/prepare.ts';
 import { type SourcePackage, enrichRaw, repository, sourceCache } from '../scripts/sources.ts';
 
 const run = (...args: Parameters<typeof enrichRaw>) => Effect.runPromise(Effect.provide(enrichRaw(...args), httpLive));
@@ -481,6 +482,41 @@ test('GitLab keeps a verified file when another blob fails in a follow-up reques
   assert.equal(pkg.readme?.text, '# Old');
 });
 
+test('a listed GitLab manifest survives a failed cold lookup without recording a weekly dependency loss', async (t) => {
+  const app = project('app');
+  const current = [{ name: 'lib' }, { ...app, manifest: { name: 'app.nimble', text: 'requires "lib"' } }];
+  const sunday = await Effect.runPromise(prepareCatalog(current, '2026-12-27T00:00:00Z', undefined, false));
+  t.mock.method(console, 'warn', () => {});
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async () =>
+    ++calls === 1 ? reply(node(app, [blob('app.nimble', 'a')])) : new Response(null, { status: 504 }),
+  );
+  await run([app], new Map(), noWait);
+  assert.equal(calls, 2);
+  assert.equal(app.manifest?.name, 'app.nimble');
+  assert.equal(app.manifest?.text, undefined);
+  const monday = await Effect.runPromise(
+    prepareCatalog([{ name: 'lib' }, app], '2026-12-28T00:00:00Z', sunday.stats, false),
+  );
+  assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+});
+
+test('GitLab distinguishes empty manifests from unavailable and oversized bodies', async (t) => {
+  const projects = [project('missing'), project('big'), project('empty')];
+  t.mock.method(globalThis, 'fetch', async () =>
+    reply(
+      node(projects[0], [blob('missing.nimble', 'a', null)]),
+      node(projects[1], [blob('big.nimble', 'b', 'x'.repeat(maxBytes + 1))]),
+      node(projects[2], [blob('empty.nimble', 'c', '')]),
+    ),
+  );
+  await run(projects, new Map(), noWait);
+  for (const p of projects) {
+    assert.equal(p.manifest?.name, p.name + '.nimble');
+    assert.equal(p.manifest?.text, p.name === 'empty' ? '' : undefined);
+  }
+});
+
 test('a missing or mismatched GitLab blob cannot erase a known manifest or restore a deleted README', async (t) => {
   const missing = project('missing'),
     changed = project('changed'),
@@ -602,20 +638,22 @@ test('malformed GitLab data cannot erase a cached README or invalidate verified 
   assert.deepEqual([one.readme?.text, two.readme?.text], ['# Old', '# New']);
 });
 
-test('GitLab splits HTTP 413 responses even when the response has no explanatory text', async (t) => {
-  const one = project('one'),
-    two = project('two');
-  let calls = 0;
-  t.mock.method(globalThis, 'fetch', async (_: string, opts: Options) => {
-    calls++;
-    if (calls === 1) return new Response(null, { status: 413 });
-    const pkg = query(opts).includes('group/one') ? one : two;
-    return reply(node(pkg, [blob('README.md', 'a', pkg.name)]));
+for (const status of [408, 413, 504]) {
+  test(`GitLab splits HTTP ${status} responses even without explanatory text`, async (t) => {
+    const one = project('one'),
+      two = project('two');
+    let calls = 0;
+    t.mock.method(globalThis, 'fetch', async (_: string, opts: Options) => {
+      calls++;
+      if (calls === 1) return new Response(null, { status });
+      const pkg = query(opts).includes('group/one') ? one : two;
+      return reply(node(pkg, [blob('README.md', 'a', pkg.name)]));
+    });
+    await run([one, two], new Map(), noWait);
+    assert.equal(calls, 3);
+    assert.deepEqual([one.readme?.text, two.readme?.text], ['one', 'two']);
   });
-  await run([one, two], new Map(), noWait);
-  assert.equal(calls, 3);
-  assert.deepEqual([one.readme?.text, two.readme?.text], ['one', 'two']);
-});
+}
 
 test('GitLab falls back for an omitted requested tree while preserving confirmed deletions and fresh siblings', async (t) => {
   const missing = project('missing'),
