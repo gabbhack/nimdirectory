@@ -14,6 +14,17 @@ export async function testProgressiveSearch(page: Page) {
   const links = page.locator('.package-link');
   const input = page.locator('#search');
   const status = page.locator('#status');
+  const symbols = Promise.withResolvers<void>();
+  const canvas = { id: 'canvas', kind: 'type', name: 'CanvasError', url: '/docs/canvas/latest/#error' };
+  const colors = { id: 'colors', kind: 'type', name: 'CanvasColor', url: '/docs/colors/latest/#color' };
+  await page.route(
+    '**/js/symbolLinks.json',
+    async (route) => {
+      await symbols.promise;
+      await route.fulfill({ json: [canvas, colors] });
+    },
+    { times: 1 },
+  );
   const gate = Promise.withResolvers<void>();
   for (const path of ['/pagefind/pagefind.js', '/js/fuse.js']) {
     await page.route(
@@ -32,12 +43,25 @@ export async function testProgressiveSearch(page: Page) {
     assert.deepEqual(await page.locator('.card:visible h2').allTextContents(), ['canvas', 'canvas']);
     assert.equal(await status.textContent(), 'Searching…');
     assert.deepEqual(indexes, packageIndexes);
+    symbols.resolve();
+    await page.locator('[data-package=colors]').waitFor();
+    assert(await links.first().evaluate((link) => document.activeElement === link));
+    assert.deepEqual(await page.locator('.card-footer a[href^="/docs/"]').allTextContents(), [
+      'type CanvasError',
+      'type CanvasColor',
+    ]);
+    await page.keyboard.press('Tab');
+    assert.equal(await page.locator(':focus').getAttribute('href'), canvas.url);
+    await links.last().focus();
   } finally {
+    symbols.resolve();
     gate.resolve();
   }
   await status.filter({ hasText: '3 results' }).waitFor();
   assert.deepEqual(await page.locator('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
-  assert(await links.first().evaluate((link) => document.activeElement === link));
+  await page.locator('[data-package=colors] .excerpt mark').first().waitFor();
+  assert.equal(await page.locator(':focus').getAttribute('href'), '/pkg/colors.html#readme-usage');
+  assert.equal(await page.locator('.card-footer a[href^="/docs/"]').count(), 2);
   assert.deepEqual(indexes, packageIndexes);
 
   const api = Promise.withResolvers<void>();

@@ -36,10 +36,9 @@ interface Options {
   version: string;
   nimony: boolean;
   textHits: Map<Package, Hit>;
-  apiHits: Map<string, SymbolLink>;
 }
 
-export function card(pkg: Package, { term, readme, version, nimony, textHits, apiHits }: Options) {
+export function card(pkg: Package, { term, readme, version, nimony, textHits }: Options) {
   const el = template.content.firstElementChild?.cloneNode(true);
   if (!(el instanceof HTMLElement)) throw Error('Invalid package card template');
   el.dataset.package = pkg.id;
@@ -63,13 +62,6 @@ export function card(pkg: Package, { term, readme, version, nimony, textHits, ap
     description.append(' · #', mark);
   }
   if (readme) link.href = link.getAttribute('href') + '#readme';
-  const symbol = apiHits.get(pkg.id);
-  if (symbol && !readme) {
-    const api = document.createElement('a');
-    api.textContent = symbol.kind + ' ' + symbol.name;
-    api.href = symbol.url;
-    find('.card-footer').prepend(api);
-  }
   if (nimVersion.test(version)) {
     const badge = find('.compatibility');
     const state = compatibility(pkg, version);
@@ -121,6 +113,15 @@ export function card(pkg: Package, { term, readme, version, nimony, textHits, ap
     date.title = `Last commit: ${pkg.updated}`;
   } else find('time').remove();
   return el;
+}
+
+export function addSymbol(row: HTMLElement, symbol: SymbolLink) {
+  if (row.querySelector('.api-link')) return;
+  const api = document.createElement('a');
+  api.className = 'api-link';
+  api.textContent = symbol.kind + ' ' + symbol.name;
+  api.href = symbol.url;
+  row.querySelector('.card-footer')!.prepend(api);
 }
 
 // Paint links immediately. Only fetch excerpts for the first few suggestions
