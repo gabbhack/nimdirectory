@@ -1,0 +1,61 @@
+# server packages
+
+55 packages · 17 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [httpbeast](https://nimble.eu.org/pkg/httpbeast.md): A performant and scalable HTTP server. · Nim >= 0.18.0
+- [mummy](https://nimble.eu.org/pkg/mummy.md): Multithreaded HTTP + WebSocket server · stable 0.4.8 · Nim >= 1.6.8
+- [rosencrantz](https://nimble.eu.org/pkg/rosencrantz.md): A web DSL for Nim · Nim >= 0.19.0
+- [json\_rpc](https://nimble.eu.org/pkg/json_rpc.md): Nim library for implementing JSON-RPC clients and servers · stable v0.8.0 · Nim >= 2.2.14
+- [nimongo](https://nimble.eu.org/pkg/nimongo.md): MongoDB driver in pure Nim language with synchronous and asynchronous I/O support · stable v0.2.0
+- [websocket](https://nimble.eu.org/pkg/websocket.md): websockets for nim · stable v0.5.2 · Nim >= 0.13.0
+- [httpx](https://nimble.eu.org/pkg/httpx.md): A super-fast epoll-backed and parallel HTTP server. · stable v0.3.8 · Nim >= 1.6.12
+- [guildenstern](https://nimble.eu.org/pkg/guildenstern.md): Modular multithreading Linux HTTP server · stable 10.0.0 · Nim >= 2.2.0
+- [whip](https://nimble.eu.org/pkg/whip.md): Whip is high performance web application server based on httpbeast a nest for redix tree based routing with some extra opmtizations.
+- [presto](https://nimble.eu.org/pkg/presto.md): REST API framework for Nim language · stable v0.1.3 · Nim >= 1.6.18
+- [jazzy](https://nimble.eu.org/pkg/jazzy.md): Productive, developer-friendly web framework for Nim. Write less code, build more features. · stable v0.5.0 · Nim >= 2.2.4
+- [nimSocks](https://nimble.eu.org/pkg/nimSocks.md): A filtering SOCKS proxy server and client library written in nim. · Nim >= 0.17.3
+- [geminim](https://nimble.eu.org/pkg/geminim.md): Simple async Gemini server · Nim >= 1.4.0
+- [hyperx](https://nimble.eu.org/pkg/hyperx.md): Pure Nim http2 client and server · stable v0.1.60 · Nim >= 2.0.14
+- [microasynchttpserver](https://nimble.eu.org/pkg/microasynchttpserver.md): A thin asynchronous HTTP server library, API compatible with Nim's built-in asynchttpserver. · stable 0.11.0 · Nim >= 1.6.12
+- [pharao](https://nimble.eu.org/pkg/pharao.md): Quick 'n easy Nim web programming, auto compile & run .nim from the web root · Nim >= 2.0.0
+- [grpc](https://nimble.eu.org/pkg/grpc.md): Pure Nim gRPC client and server · stable v0.1.22 · Nim >= 2.0.14
+- [zfblast](https://nimble.eu.org/pkg/zfblast.md): High performance http server (https&#58;//tools.ietf.org/html/rfc2616) with persistent connection for nim language. · stable abandoned · Nim >= 2.0.0
+- [powpow](https://nimble.eu.org/pkg/powpow.md): High-performance event notification library for Nim · Nim >= 2.2.0
+- [mummy\_utils](https://nimble.eu.org/pkg/mummy_utils.md): Utility package for mummy multithreaded server · Nim >= 1.6.8
+- [broly](https://nimble.eu.org/pkg/broly.md): High Performance Stub Server · stable v1.0.0 · Nim >= 1.6.10
+- [host](https://nimble.eu.org/pkg/host.md): A program to staticlly host files or directories over HTTP · Nim >= 1.4.2
+- [lodns](https://nimble.eu.org/pkg/lodns.md): Simple DNS server for local development. · stable 0.1.9 · Nim >= 1.6.6
+- [nserve](https://nimble.eu.org/pkg/nserve.md): A lightweight zero-deps, async HTTP file server with uploads · stable v1.0.4 · Nim >= 2.0.0
+- [nimctx](https://nimble.eu.org/pkg/nimctx.md): Nim Context MCP Server - Provides Nim stdlib and project dependencies context for AI assistants · Nim >= 1.6.0
+- [shio](https://nimble.eu.org/pkg/shio.md): A quick media server in nim · Nim >= 1.4.8
+- [tsundoku](https://nimble.eu.org/pkg/tsundoku.md): Simple and lightweight OPDS ebook server · Nim >= 0.15.2
+- [kairos](https://nimble.eu.org/pkg/kairos.md): Multi-threaded chronos HTTP server with httpx-compatible API · stable v0.1.1 · Nim >= 2.2.0
+- [NimpleHTTPServer](https://nimble.eu.org/pkg/NimpleHTTPServer.md): SimpleHTTPServer module based on net sockets · Nim >= 1.0.0
+- [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
+- [serverly](https://nimble.eu.org/pkg/serverly.md): HTTP serving made eazy · stable v1.0.0 · Nim >= 2.2.0
+- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.0.2 · Nim >= 2.0.0
+- [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
+- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.0 · Nim >= 2.4.2
+- [rtmp](https://nimble.eu.org/pkg/rtmp.md): Real-Time Messaging Protocol for Nim · Nim >= 2.2.0
+- [Kinto](https://nimble.eu.org/pkg/Kinto.md): Kinto Client for Nim · stable 0.2.2
+- [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0
+- [nimgrpc](https://nimble.eu.org/pkg/nimgrpc.md): gRPC for Nim on top of nghttp2: client and server, unary and streaming, TLS and mutual TLS, blocking and chronos APIs, protoc plugin · stable v0.10.1 · Nim >= 2.2.12
+- [nssh](https://nimble.eu.org/pkg/nssh.md): Pure Nim SSH client and server · Nim >= 2.2.10
+- [stagecoach](https://nimble.eu.org/pkg/stagecoach.md): HTTP/1.1 server on the stagelane M:N async runtime (HTTP only on this branch) · Nim >= 2.2.0
+- [vortex](https://nimble.eu.org/pkg/vortex.md): A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets · stable v0.5.0 · Nim >= 2.2.10
+- [webrod](https://nimble.eu.org/pkg/webrod.md): webrod · stable 0.5.0 · Nim >= 1.0.6
+- [shorten](https://nimble.eu.org/pkg/shorten.md): Minimal secure URL shortener with CLI · Nim >= 2.0.0
+- [duquack](https://nimble.eu.org/pkg/duquack.md): Nim interface to DuckDB / Quack and samples, including duQuack server. · Nim >= 2.2.10
+- [ndav](https://nimble.eu.org/pkg/ndav.md): WebDAV, CalDAV/CardDAV server and client. Powered by PowPow · Nim >= 2.2.0
+- [nimony\~aoughwl\~ws](https://nimble.eu.org/pkg/nimony~aoughwl~ws.md): Pure-nimony WebSocket (RFC 6455), server and client, over net / net-tls — framing, masking, ping/pong, close handshake, ws:// and wss://. (Nimony)
+- [promlite](https://nimble.eu.org/pkg/promlite.md): Snapshot-oriented library for small long-running Prometheus exporters · stable v0.3.1 · Nim >= 2.2.12
+- [servclip](https://nimble.eu.org/pkg/servclip.md): Manage your clipboard remotely · stable 0.4.0 · Nim >= 1.5.1
+- [artemis](https://nimble.eu.org/pkg/artemis.md): A simple Nim server for the Gemini protocol. Forked from geminim
+- [dan\_magaji](https://nimble.eu.org/pkg/dan_magaji.md): extensible performant http and web socket proxy server
+- [envmw](https://nimble.eu.org/pkg/envmw.md): InMemory Key-Value-Store
+- [nimhttpd](https://nimble.eu.org/pkg/nimhttpd.md): A tiny static file web server. · Nim >= 1.6.12
+- [nimwire](https://nimble.eu.org/pkg/nimwire.md): MCP server framework for Nim
+- [lodev](https://nimble.eu.org/pkg/lodev.md): Simple reverse proxy server for local development. (archived) · stable 0.1.4 · Nim >= 1.6.6
+- [respite](https://nimble.eu.org/pkg/respite.md): Redis protocol backed by SQLite (archived) · stable 0.1.0 · Nim >= 1.6.10

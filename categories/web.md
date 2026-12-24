@@ -1,0 +1,141 @@
+# web packages
+
+135 packages · 19 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [jester](https://nimble.eu.org/pkg/jester.md): A sinatra-like web framework for Nim. · stable v0.6.0 · Nim >= 1.0.0
+- [prologue](https://nimble.eu.org/pkg/prologue.md): Another micro web framework. · stable v0.6.8 · Nim >= 2.0.0
+- [happyx](https://nimble.eu.org/pkg/happyx.md): Macro-oriented full-stack web-framework written with ♥ · stable v4.7.4 · Nim >= 1.6.14
+- [mummy](https://nimble.eu.org/pkg/mummy.md): Multithreaded HTTP + WebSocket server · stable 0.4.8 · Nim >= 1.6.8
+- [nimja](https://nimble.eu.org/pkg/nimja.md): typed and compiled template engine inspired by jinja2, twig and onionhammer/nim-templates for Nim · Nim >= 1.4.8
+- [puppy](https://nimble.eu.org/pkg/puppy.md): Fetch url resources via HTTP and HTTPS. · stable 2.1.2 · Nim >= 1.2.2
+- [rosencrantz](https://nimble.eu.org/pkg/rosencrantz.md): A web DSL for Nim · Nim >= 0.19.0
+- [nimview](https://nimble.eu.org/pkg/nimview.md): Nim / Python / C library to run webview with HTML/JS as UI · stable 0.4.2 · Nim >= 1.4.8
+- [webui](https://nimble.eu.org/pkg/webui.md): Nim wrapper for WebUI · stable 2.4.2 · Nim >= 1.2.0
+- [webgui](https://nimble.eu.org/pkg/webgui.md): Web Technologies based Crossplatform GUI, modified wrapper for modified webview.h · stable 0.9.0 · Nim >= 1.6.0
+- [nimquery](https://nimble.eu.org/pkg/nimquery.md): Library for querying HTML using CSS-selectors, like JavaScripts document.querySelector · Nim >= 0.20.0
+- [nexus](https://nimble.eu.org/pkg/nexus.md): Nexus provides a high-level web framework for Nim, with batteries included. · stable v2.0.1 · Nim >= 1.6.0
+- [webview](https://nimble.eu.org/pkg/webview.md): Nim bindings for https&#58;//github.com/zserge/webview, a cross platform single header webview library · Nim >= 0.17.2
+- [httpx](https://nimble.eu.org/pkg/httpx.md): A super-fast epoll-backed and parallel HTTP server. · stable v0.3.8 · Nim >= 1.6.12
+- [templates](https://nimble.eu.org/pkg/templates.md): A simple string templating library for Nim.
+- [caprese](https://nimble.eu.org/pkg/caprese.md): A front-end web server specialized for real-time message exchange · Nim >= 1.6.4
+- [scorper](https://nimble.eu.org/pkg/scorper.md): micro and elegant web framework · Nim >= 2.2.12
+- [halonium](https://nimble.eu.org/pkg/halonium.md): A browser automation library written in Nim · stable 0.2.7 · Nim >= 1.0.6
+- [moustachu](https://nimble.eu.org/pkg/moustachu.md): Mustache templating for Nim. · Nim >= 0.19.0
+- [jazzy](https://nimble.eu.org/pkg/jazzy.md): Productive, developer-friendly web framework for Nim. Write less code, build more features. · stable v0.5.0 · Nim >= 2.2.4
+- [akane](https://nimble.eu.org/pkg/akane.md): The Nim asynchronous web framework. · stable 0.2.0
+- [supranim](https://nimble.eu.org/pkg/supranim.md): A fast Hyper Server & Web Framework · Nim >= 2.2.10
+- [webby](https://nimble.eu.org/pkg/webby.md): Web utilities - http headers and query parsing. · stable 0.2.1 · Nim >= 2.0.0
+- [mike](https://nimble.eu.org/pkg/mike.md): A very simple micro web framework · Nim >= 2.2.4
+- [hyperx](https://nimble.eu.org/pkg/hyperx.md): Pure Nim http2 client and server · stable v0.1.60 · Nim >= 2.0.14
+- [nerve](https://nimble.eu.org/pkg/nerve.md): A RPC framework for building web APIs · stable 0.3.0 · Nim >= 0.19.6
+- [happyx-native](https://nimble.eu.org/pkg/happyx-native.md): Macro-oriented web-framework compiles to native written with ♥ · stable v0.3.1 · Nim >= 1.6.14
+- [html2karax](https://nimble.eu.org/pkg/html2karax.md): Converts html to karax. · Nim >= 1.6.4
+- [microasynchttpserver](https://nimble.eu.org/pkg/microasynchttpserver.md): A thin asynchronous HTTP server library, API compatible with Nim's built-in asynchttpserver. · stable 0.11.0 · Nim >= 1.6.12
+- [libcurl](https://nimble.eu.org/pkg/libcurl.md): Nim wrapper for libcurl. · Nim >= 0.10.0
+- [Rakta](https://nimble.eu.org/pkg/Rakta.md): Powerfull, Fast, and Minimalist web Framework for Nim. Focus on your Backend. · stable v0.2.1 · Nim >= 2.2.4
+- [palladian](https://nimble.eu.org/pkg/palladian.md): A Frontend Web Framework for Nim based on Preact · stable v0.2.0 · Nim >= 1.6.10
+- [snorlogue](https://nimble.eu.org/pkg/snorlogue.md): A Prologue extension. Provides an admin environment for your prologue server making use of norm. · Nim >= 1.6.8
+- [pharao](https://nimble.eu.org/pkg/pharao.md): Quick 'n easy Nim web programming, auto compile & run .nim from the web root · Nim >= 2.0.0
+- [grpc](https://nimble.eu.org/pkg/grpc.md): Pure Nim gRPC client and server · stable v0.1.22 · Nim >= 2.0.14
+- [zfblast](https://nimble.eu.org/pkg/zfblast.md): High performance http server (https&#58;//tools.ietf.org/html/rfc2616) with persistent connection for nim language. · stable abandoned · Nim >= 2.0.0
+- [zfcore](https://nimble.eu.org/pkg/zfcore.md): zfcore is high performance asynchttpserver and web framework for nim lang · stable abandoned · Nim >= 2.0.0
+- [denim\_ui](https://nimble.eu.org/pkg/denim_ui.md): The Denim UI library · Nim >= 1.4.0
+- [FastKiss](https://nimble.eu.org/pkg/FastKiss.md): FastCGI Web Framework for Nim. · Nim >= 1.4.6
+- [katalis](https://nimble.eu.org/pkg/katalis.md): Katalis is nim lang micro web framework · stable v0.6.28 · Nim >= 2.0.0
+- [jesterwithplugins](https://nimble.eu.org/pkg/jesterwithplugins.md): A sinatra-like web framework for Nim with plugins. · stable v0.5.2 · Nim >= 1.2.0
+- [mummy\_utils](https://nimble.eu.org/pkg/mummy_utils.md): Utility package for mummy multithreaded server · Nim >= 1.6.8
+- [nimatic](https://nimble.eu.org/pkg/nimatic.md): A static site generator written in Nim · Nim >= 1.0.4
+- [websocketx](https://nimble.eu.org/pkg/websocketx.md): Websocket for httpx. · stable v0.1.2 · Nim >= 1.2.6
+- [crown](https://nimble.eu.org/pkg/crown.md): Next generation meta-framework for Nim, powered by Basolato and HTMX · stable 0.6.2 · Nim >= 2.2.0
+- [happyx-ui](https://nimble.eu.org/pkg/happyx-ui.md): UI library for HappyX web framework · Nim >= 1.6.14
+- [nexum](https://nimble.eu.org/pkg/nexum.md): Compile-time reactive web framework for Nim with SSR & Islands · Nim >= 2.2.0
+- [webaudio](https://nimble.eu.org/pkg/webaudio.md): API for Web Audio (JS) · Nim >= 1.0.0
+- [sauer](https://nimble.eu.org/pkg/sauer.md): Scaffolder for Karax. · Nim >= 2.0.8
+- [host](https://nimble.eu.org/pkg/host.md): A program to staticlly host files or directories over HTTP · Nim >= 1.4.2
+- [sass](https://nimble.eu.org/pkg/sass.md): A wrapper for the libsass library. · Nim >= 0.18.0
+- [selenimum](https://nimble.eu.org/pkg/selenimum.md): WebDriver for Selenium(selenium-hub). · stable v0.2.0 · Nim >= 1.2.0
+- [asciitext](https://nimble.eu.org/pkg/asciitext.md): Ascii Text allows you to print large ASCII fonts for the console and for the web · Nim >= 1.2.6
+- [cookiejar](https://nimble.eu.org/pkg/cookiejar.md): HTTP Cookies for Nim. · stable v0.3.1 · Nim >= 1.2.6
+- [kview](https://nimble.eu.org/pkg/kview.md): For karax html preview. · stable v0.1.2 · Nim >= 1.0.0
+- [logue](https://nimble.eu.org/pkg/logue.md): Command line tools for Prologue. · stable v0.2.4 · Nim >= 1.2.6
+- [webidl2nim](https://nimble.eu.org/pkg/webidl2nim.md): webidl to Nim bindings generator · Nim >= 1.9.1
+- [gcplat](https://nimble.eu.org/pkg/gcplat.md): Google Cloud Platform (GCP) APIs · stable 3.0.0 · Nim >= 0.20.0
+- [jade-nim](https://nimble.eu.org/pkg/jade-nim.md): Compiles jade templates to Nim procedures.
+- [htmlparser](https://nimble.eu.org/pkg/htmlparser.md): Parse a HTML document in Nim. · stable v0.1.0 · Nim >= 1.6.0
+- [rowdy](https://nimble.eu.org/pkg/rowdy.md): Automatically bind procs to the mummy web server · Nim >= 1.6.8
+- [shio](https://nimble.eu.org/pkg/shio.md): A quick media server in nim · Nim >= 1.4.8
+- [ago](https://nimble.eu.org/pkg/ago.md): Time ago in words in Nim · Nim >= 1.4.2
+- [kairos](https://nimble.eu.org/pkg/kairos.md): Multi-threaded chronos HTTP server with httpx-compatible API · stable v0.1.1 · Nim >= 2.2.0
+- [nimpath](https://nimble.eu.org/pkg/nimpath.md): Interface to libxml2's XPath parser · stable v0.1.10 · Nim >= 1.6.10
+- [picohttpparser](https://nimble.eu.org/pkg/picohttpparser.md): Bindings for picohttpparser. · stable 0.11.0 · Nim >= 1.6.12
+- [static\_server](https://nimble.eu.org/pkg/static_server.md): A tiny static file web server. · Nim >= 1.2.0
+- [gungnir](https://nimble.eu.org/pkg/gungnir.md): Cryptographic signing for Nim. · Nim >= 1.0.0
+- [hackpad](https://nimble.eu.org/pkg/hackpad.md): Hackathon Web Scratchpad for teaching Nim on events using Wifi with limited or no Internet · Nim >= 1.0.4
+- [jestercookiemsgs](https://nimble.eu.org/pkg/jestercookiemsgs.md): A Jester web plugin that allows easy message passing between pages using a browser cookie. · stable v1.0.1 · Nim >= 1.2.0
+- [jestermongopool](https://nimble.eu.org/pkg/jestermongopool.md): A Jester web plugin that gets a pooled MongoDB connection for each web query. · stable v1.0.1 · Nim >= 1.2.0
+- [nimwin](https://nimble.eu.org/pkg/nimwin.md): Platform Agnostic Windowing Library for Nim · Nim >= 1.6.6
+- [tiara](https://nimble.eu.org/pkg/tiara.md): Pure Nim UI component library for SSR-first applications · Nim >= 2.2.0
+- [hyps](https://nimble.eu.org/pkg/hyps.md): An async pub/sub client and server · stable v0.1.1 · Nim >= 2.2.0
+- [kxrouter](https://nimble.eu.org/pkg/kxrouter.md): A karax router with life-time events · stable v0.1.1 · Nim >= 2.2.0
+- [libevent](https://nimble.eu.org/pkg/libevent.md): Bindings for Libevent · Nim >= 2.0.0
+- [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
+- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
+- [tencil](https://nimble.eu.org/pkg/tencil.md): Tencil is a mustache-compatible JSON based template engine for Nim. · Nim >= 1.4.1
+- [zfplugs](https://nimble.eu.org/pkg/zfplugs.md): This is the plugins for the zfcore framework https&#58;//github.com/zendbit/nim\_zfcore · stable v0.5.5 · Nim >= 1.4.0
+- [activitypub](https://nimble.eu.org/pkg/activitypub.md): ActivityPub library in Nim · Nim >= 2.0.0
+- [flowbrigade\_prologue](https://nimble.eu.org/pkg/flowbrigade_prologue.md): Prologue middleware bridge for FlowBrigade. · stable v0.5.0 · Nim >= 2.2.0
+- [highlightjs](https://nimble.eu.org/pkg/highlightjs.md): highlight.js bindings for Nim · Nim >= 2.0.0
+- [jesterjson](https://nimble.eu.org/pkg/jesterjson.md): A Jester web plugin that embeds key information into a JSON object. · stable v1.0.1 · Nim >= 1.0.0
+- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.0 · Nim >= 2.4.2
+- [squeezy](https://nimble.eu.org/pkg/squeezy.md): JS & CSS validator, bundler and minifier · Nim >= 2.0.0
+- [templater](https://nimble.eu.org/pkg/templater.md): HTML Template Engine · Nim >= 2.1.1
+- [zuhyo](https://nimble.eu.org/pkg/zuhyo.md): The easiest way to interact with a graphql api · Nim >= 2.0.0
+- [datastar](https://nimble.eu.org/pkg/datastar.md): A Nim SDK for https&#58;//data-star.dev · Nim >= 2.2.6
+- [denim\_ui\_canvas](https://nimble.eu.org/pkg/denim_ui_canvas.md): HTML Canvas backend for the denim ui engine · Nim >= 1.4.0
+- [gh\_nimrod\_doc\_pages](https://nimble.eu.org/pkg/gh_nimrod_doc_pages.md): Generates a GitHub documentation website for Nim projects.
+- [jestergeoip](https://nimble.eu.org/pkg/jestergeoip.md): A Jester web plugin that determines geographic information for each web request via API. Uses sqlite3 for a cache. · stable v1.0.1 · Nim >= 1.2.0
+- [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0
+- [nim\_exodus](https://nimble.eu.org/pkg/nim_exodus.md): Template generator for gester · Nim >= 0.15.2
+- [nshout](https://nimble.eu.org/pkg/nshout.md): Nim bindings for libshout
+- [parsesql](https://nimble.eu.org/pkg/parsesql.md): a high performance SQL file parser · stable v0.1.0 · Nim >= 2.0.0
+- [stagecoach](https://nimble.eu.org/pkg/stagecoach.md): HTTP/1.1 server on the stagelane M:N async runtime (HTTP only on this branch) · Nim >= 2.2.0
+- [tailwindcss](https://nimble.eu.org/pkg/tailwindcss.md): Tailwind CSS bindings for Nim · Nim >= 2.0.0
+- [web](https://nimble.eu.org/pkg/web.md): Macro-based HTML generation/templating with CSS validation · Nim >= 1.0.0
+- [webpage\_extractors](https://nimble.eu.org/pkg/webpage_extractors.md): webpage information extractor · Nim >= 2.1.1
+- [webrod](https://nimble.eu.org/pkg/webrod.md): webrod · stable 0.5.0 · Nim >= 1.0.6
+- [bluu](https://nimble.eu.org/pkg/bluu.md): Microsoft Azure Cloud Computing Platform and Services (MAC) APIs · stable 0.0.5 · Nim >= 0.20.0
+- [netTest](https://nimble.eu.org/pkg/netTest.md): Connection Test for Nim Web Applications · Nim >= 1.2.6
+- [nimbler](https://nimble.eu.org/pkg/nimbler.md): A library to help you write rest APIs · Nim >= 1.0
+- [shorten](https://nimble.eu.org/pkg/shorten.md): Minimal secure URL shortener with CLI · Nim >= 2.0.0
+- [supra](https://nimble.eu.org/pkg/supra.md): CLI tool for managing Supranim projects · Nim >= 2.0.0
+- [tejina](https://nimble.eu.org/pkg/tejina.md): Minimal web framework for Nim · Nim >= 2.0.8
+- [unifetch](https://nimble.eu.org/pkg/unifetch.md): Multi backend HTTP fetching · Nim >= 1.6.4
+- [barometreweb](https://nimble.eu.org/pkg/barometreweb.md): French website-creation price barometer 2026 (103 public prices, CC BY 4.0): load, filter and summarize the open dataset · Nim >= 2.0.0
+- [chopchop](https://nimble.eu.org/pkg/chopchop.md): High-level browser automation library around Chrome DevTools Protocol · Nim >= 2.2.0
+- [duckduckgo](https://nimble.eu.org/pkg/duckduckgo.md): Duckduckgo search · Nim >= 1.5.1
+- [html](https://nimble.eu.org/pkg/html.md): Typed HTML5 element data and builder for structured HTML · Nim >= 1.0.0
+- [httpquery](https://nimble.eu.org/pkg/httpquery.md): A Nim library for creating and parsing RFC 3986 URL query strings · Nim >= 1.4.0
+- [jsFetchMock](https://nimble.eu.org/pkg/jsFetchMock.md): A simple lib to intercept Javascript fetch to capture or edit the data · Nim >= 1.6.4
+- [mccache](https://nimble.eu.org/pkg/mccache.md): mccache package: in-memory caching · Nim >= 1.6.4
+- [mcresponse](https://nimble.eu.org/pkg/mcresponse.md): mConnect Standardised Response Package · Nim >= 1.6.4
+- [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md): The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren… (Nimony)
+- [nimony\~aoughwl\~web](https://nimble.eu.org/pkg/nimony~aoughwl~web.md): HTML + validated CSS in one nimony block: a declarative DSL that builds a typed HTML tree and inline-validates every style declaration against the MDN grammar, lowering each style block to a single s… (Nimony)
+- [scraper](https://nimble.eu.org/pkg/scraper.md): Scraping tools · Nim >= 1.0.0
+- [server\_sent\_events](https://nimble.eu.org/pkg/server_sent_events.md): A dedicated Server-Sent Events (SSE) library for Nim - framework agnostic, production-ready. · Nim >= 2.0.0
+- [Alchemist](https://nimble.eu.org/pkg/Alchemist.md): Fully async web microframework for Nim. Epoll on Linux. ExpressJS style of coding · Nim >= 2.0.0
+- [blackvas\_cli](https://nimble.eu.org/pkg/blackvas_cli.md): The Blackvas CLI
+- [invoker](https://nimble.eu.org/pkg/invoker.md): An extremely fast, ExpressJS-style web microframework for Nim · Nim >= 1.6.0
+- [note](https://nimble.eu.org/pkg/note.md): A simple pastebin, inspired by w4/bin · Nim >= 2.0.0
+- [temple](https://nimble.eu.org/pkg/temple.md): A templating library for run-time templating with support for simple conditionals and attributes. · Nim >= 1.6.8
+- [mofuw](https://nimble.eu.org/pkg/mofuw.md): mofuw is \*MO\*re \*F\*aster, \*U\*ltra \*W\*ebserver (archived) · Nim >= 0.18.0
+- [emerald](https://nimble.eu.org/pkg/emerald.md): macro-based HTML templating engine (archived) · stable v0.2.2 · Nim >= 0.20.0
+- [phoon](https://nimble.eu.org/pkg/phoon.md): A web framework inspired by ExpressJS 🐇⚡ (archived) · stable 0.4.0 · Nim >= 1.6
+- [nest](https://nimble.eu.org/pkg/nest.md): RESTful URI router (archived) · Nim >= 0.13.0
+- [gerbil](https://nimble.eu.org/pkg/gerbil.md): A dynamic website generator (archived) · Nim >= 1.6.10
+- [Blackvas](https://nimble.eu.org/pkg/Blackvas.md): declarative UI framework for building Canvas (archived) · Nim >= 1.0.6
+- [jeknil](https://nimble.eu.org/pkg/jeknil.md): A blog post generator for people with priorities. (archived) · Nim >= 1.2.0
+- [nimaterial](https://nimble.eu.org/pkg/nimaterial.md): nimaterial is a CSS output library based on material design. (archived) · Nim >= 1.0.6
+- [xom](https://nimble.eu.org/pkg/xom.md): Transform XML trees into performant JavaScript DOM calls at compile-time. (archived) · Nim >= 1.4.0
+- [htmlToVdom](https://nimble.eu.org/pkg/htmlToVdom.md): Karax extension to convert html in string form to embeddable Karax vdom (archived) · Nim >= 1.0.0

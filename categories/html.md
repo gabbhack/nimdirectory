@@ -1,0 +1,69 @@
+# html packages
+
+63 packages · 8 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [nimib](https://nimble.eu.org/pkg/nimib.md): nimib 🐳 - nim 👑 driven ⛵ publishing ✍ · stable v0.4.3 · Nim >= 1.4.0
+- [nimview](https://nimble.eu.org/pkg/nimview.md): Nim / Python / C library to run webview with HTML/JS as UI · stable 0.4.2 · Nim >= 1.4.8
+- [markdown](https://nimble.eu.org/pkg/markdown.md): A Beautiful Markdown Parser in the Nim World. · Nim >= 0.19.0
+- [nimquery](https://nimble.eu.org/pkg/nimquery.md): Library for querying HTML using CSS-selectors, like JavaScripts document.querySelector · Nim >= 0.20.0
+- [templates](https://nimble.eu.org/pkg/templates.md): A simple string templating library for Nim.
+- [moustachu](https://nimble.eu.org/pkg/moustachu.md): Mustache templating for Nim. · Nim >= 0.19.0
+- [q](https://nimble.eu.org/pkg/q.md): Simple package for query HTML/XML elements using a CSS3 or jQuery-like selector syntax · stable 0.0.8
+- [xidoc](https://nimble.eu.org/pkg/xidoc.md): A consistent markup language · Nim >= 2.0.0
+- [taggy](https://nimble.eu.org/pkg/taggy.md): Everything to do with HTML and XML · stable 0.0.3 · Nim >= 1.2.2
+- [html2karax](https://nimble.eu.org/pkg/html2karax.md): Converts html to karax. · Nim >= 1.6.4
+- [treesitter\_html](https://nimble.eu.org/pkg/treesitter_html.md): Nim wrapper for HTML language support within tree-sitter
+- [dekao](https://nimble.eu.org/pkg/dekao.md): Write HTML templates easily · stable 0.0.4 · Nim >= 1.2.2
+- [xml](https://nimble.eu.org/pkg/xml.md): Pure Nim XML parser · stable 0.1.5 · Nim >= 1.0.4
+- [niml](https://nimble.eu.org/pkg/niml.md): html dsl · Nim >= 1.4.4
+- [html\_tools](https://nimble.eu.org/pkg/html_tools.md): HTML5 Tools for Nim, all Templates, No CSS, No Libs, No JS Framework · Nim >= 0.20.2
+- [beautifulparser](https://nimble.eu.org/pkg/beautifulparser.md): Simple parser for HTML · stable 0.1.6 · Nim >= 1.0.0
+- [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
+- [baker](https://nimble.eu.org/pkg/baker.md): Static website generation · Nim >= 1.0.0
+- [hunim](https://nimble.eu.org/pkg/hunim.md): Awesome static site generator for humans · stable 0.6.3 · Nim >= 2.2.0
+- [nimitheme](https://nimble.eu.org/pkg/nimitheme.md): make nimib look beautiful with nimitheme · stable 0.3.0 · Nim >= 1.4.0
+- [tokarax](https://nimble.eu.org/pkg/tokarax.md): Converts HTML to Karax representation · Nim >= 1.0.0
+- [margrave](https://nimble.eu.org/pkg/margrave.md): dialect of Markdown in pure Nim with focus on HTML output · stable v0.4.0 · Nim >= 1.0.4
+- [css\_html\_minify](https://nimble.eu.org/pkg/css_html_minify.md): HTML & CSS Minify Lib & App based on Regexes & parallel MultiReplaces · Nim >= 0.19.4
+- [jade-nim](https://nimble.eu.org/pkg/jade-nim.md): Compiles jade templates to Nim procedures.
+- [tagger](https://nimble.eu.org/pkg/tagger.md): A library to generate xml and html tags · stable v0.2.0 · Nim >= 0.20.2
+- [htmlparser](https://nimble.eu.org/pkg/htmlparser.md): Parse a HTML document in Nim. · stable v0.1.0 · Nim >= 1.6.0
+- [nimwkhtmltox](https://nimble.eu.org/pkg/nimwkhtmltox.md): Nim bindings for wkhtmltox · stable 0.2.0 · Nim >= 1.0.0
+- [htmlAntiCopy](https://nimble.eu.org/pkg/htmlAntiCopy.md): Block copy of any text in HTML · Nim >= 1.5.1
+- [tiara](https://nimble.eu.org/pkg/tiara.md): Pure Nim UI component library for SSR-first applications · Nim >= 2.2.0
+- [htest](https://nimble.eu.org/pkg/htest.md): Simple library to make tests on html string using css query selectors · Nim >= 0.20.0
+- [lazy\_rest](https://nimble.eu.org/pkg/lazy_rest.md): Simple reST HTML generation with some extras.
+- [tencil](https://nimble.eu.org/pkg/tencil.md): Tencil is a mustache-compatible JSON based template engine for Nim. · Nim >= 1.4.1
+- [ansitohtml](https://nimble.eu.org/pkg/ansitohtml.md): Converts ANSI colour codes to HTML span tags with style tags · Nim >= 0.20.0
+- [htmlgenerator](https://nimble.eu.org/pkg/htmlgenerator.md): Generate HTML string by nim object · Nim >= 1.2.0
+- [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0
+- [nextract](https://nimble.eu.org/pkg/nextract.md): A Mozilla Readability-like content extraction library for Nim · Nim >= 1.6.18
+- [nim\_exodus](https://nimble.eu.org/pkg/nim_exodus.md): Template generator for gester · Nim >= 0.15.2
+- [util](https://nimble.eu.org/pkg/util.md): Small utilities that isn't large enough to have a individual modules · Nim >= 1.0.0
+- [web](https://nimble.eu.org/pkg/web.md): Macro-based HTML generation/templating with CSS validation · Nim >= 1.0.0
+- [webpage\_extractors](https://nimble.eu.org/pkg/webpage_extractors.md): webpage information extractor · Nim >= 2.1.1
+- [websitegenerator](https://nimble.eu.org/pkg/websitegenerator.md): Static html and css generator. · stable 2.5.3 · Nim >= 2.0.0
+- [bbcodim](https://nimble.eu.org/pkg/bbcodim.md): BBCode parser and renderer · Nim >= 2.0.0
+- [marky](https://nimble.eu.org/pkg/marky.md): A Markdown subset parser with a node tree and HTML renderer. · Nim >= 2.2.4
+- [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md): Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies. · stable v0.5.4 · Nim >= 2.4.2
+- [cattag](https://nimble.eu.org/pkg/cattag.md): A static HTML/XML and CSS generator from Nim code. · Nim >= 2.2.2
+- [html](https://nimble.eu.org/pkg/html.md): Typed HTML5 element data and builder for structured HTML · Nim >= 1.0.0
+- [midnight\_dynamite](https://nimble.eu.org/pkg/midnight_dynamite.md): Wrapper for the markdown rendering hoedown library
+- [nimlist](https://nimble.eu.org/pkg/nimlist.md): View nim packages in your browser. · stable v0.1.5 · Nim >= 1.6.12
+- [nimony\~aoughwl\~html](https://nimble.eu.org/pkg/nimony~aoughwl~html.md): Typed HTML5 for nimony: a registry of every HTML5 element and its attributes (void/deprecated/experimental), a document-tree builder, and a correct escaping, void-aware renderer. Pure stdlib, no deps. (Nimony)
+- [nimony\~aoughwl\~web](https://nimble.eu.org/pkg/nimony~aoughwl~web.md): HTML + validated CSS in one nimony block: a declarative DSL that builds a typed HTML tree and inline-validates every style declaration against the MDN grammar, lowering each style block to a single s… (Nimony)
+- [parsepage](https://nimble.eu.org/pkg/parsepage.md): Automatically extracts the data of sites · Nim >= 1.6.4
+- [chame](https://nimble.eu.org/pkg/chame.md): Standards-compliant HTML5 parser in Nim · Nim >= 1.6.10
+- [hastyscribe](https://nimble.eu.org/pkg/hastyscribe.md): Self-contained markdown compiler generating self-contained HTML documents · Nim >= 2.0.0
+- [hastysite](https://nimble.eu.org/pkg/hastysite.md): A small but powerful static site generator powered by HastyScribe and min · Nim >= 2.2.0 & <= 3.0.0
+- [htmlview](https://nimble.eu.org/pkg/htmlview.md): View the offline or online html page in browser
+- [htmly](https://nimble.eu.org/pkg/htmly.md): Dead-simple, easy-to-use HTML generation macros. · Nim >= 2.0.0
+- [emerald](https://nimble.eu.org/pkg/emerald.md): macro-based HTML templating engine (archived) · stable v0.2.2 · Nim >= 0.20.0
+- [nwt](https://nimble.eu.org/pkg/nwt.md): experiment to build a jinja like template parser (archived) · Nim >= 0.17.0
+- [hasts](https://nimble.eu.org/pkg/hasts.md): AST for various languages (archived) · Nim >= 1.4.0
+- [Blackvas](https://nimble.eu.org/pkg/Blackvas.md): declarative UI framework for building Canvas (archived) · Nim >= 1.0.6
+- [jeknil](https://nimble.eu.org/pkg/jeknil.md): A blog post generator for people with priorities. (archived) · Nim >= 1.2.0
+- [htmlunescape](https://nimble.eu.org/pkg/htmlunescape.md): Port of Python's html.escape and html.unescape to Nim (archived) · stable v0.2 · Nim >= 1.0.0
+- [fushin](https://nimble.eu.org/pkg/fushin.md): Fetch fushinsha serif data and save as csv files (archived) · stable v0.0.0 · Nim >= 1.6.6

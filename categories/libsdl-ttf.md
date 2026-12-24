@@ -1,0 +1,7 @@
+# libsdl-ttf packages
+
+1 packages · 1 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [wdgui](https://nimble.eu.org/pkg/wdgui.md): Nim GUI library on top of SDL3 modelled on WD-style controls and API · Nim >= 2.0.0

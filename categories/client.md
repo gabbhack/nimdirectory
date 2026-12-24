@@ -1,0 +1,74 @@
+# client packages
+
+68 packages · 13 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [dimscord](https://nimble.eu.org/pkg/dimscord.md): A Discord Bot & REST Library. · stable v1.8.0 · Nim >= 2.0.6
+- [telebot](https://nimble.eu.org/pkg/telebot.md): Async Telegram Bot API Client · stable 2025.02.22 · Nim >= 1.6.2
+- [redis](https://nimble.eu.org/pkg/redis.md): official redis client for Nim · stable v0.5.0 · Nim >= 0.11.0
+- [json\_rpc](https://nimble.eu.org/pkg/json_rpc.md): Nim library for implementing JSON-RPC clients and servers · stable v0.8.0 · Nim >= 2.2.14
+- [websocket](https://nimble.eu.org/pkg/websocket.md): websockets for nim · stable v0.5.2 · Nim >= 0.13.0
+- [presto](https://nimble.eu.org/pkg/presto.md): REST API framework for Nim language · stable v0.1.3 · Nim >= 1.6.18
+- [nimSocks](https://nimble.eu.org/pkg/nimSocks.md): A filtering SOCKS proxy server and client library written in nim. · Nim >= 0.17.3
+- [harpoon](https://nimble.eu.org/pkg/harpoon.md): HTTP Client · Nim >= 1.4.0
+- [hyperx](https://nimble.eu.org/pkg/hyperx.md): Pure Nim http2 client and server · stable v0.1.60 · Nim >= 2.0.14
+- [libssh2](https://nimble.eu.org/pkg/libssh2.md): Nim wrapper for libssh2 · stable 0.1.9
+- [amysql](https://nimble.eu.org/pkg/amysql.md): Async MySQL Connector write in pure Nim. · stable v0.8.0 · Nim >= 1.3.1
+- [ndns](https://nimble.eu.org/pkg/ndns.md): A pure Nim Domain Name System (DNS) client · stable v0.1.4 · Nim >= 1.4.0
+- [grpc](https://nimble.eu.org/pkg/grpc.md): Pure Nim gRPC client and server · stable v0.1.22 · Nim >= 2.0.14
+- [mpdclient](https://nimble.eu.org/pkg/mpdclient.md): MPD client library · Nim >= 1.0.0
+- [redisclient](https://nimble.eu.org/pkg/redisclient.md): Redis client for Nim · Nim >= 0.18.0
+- [github](https://nimble.eu.org/pkg/github.md): github api · stable 3.0.0
+- [github\_api](https://nimble.eu.org/pkg/github_api.md): Nim wrapper for the GitHub API · Nim >= 0.17.2
+- [sonic](https://nimble.eu.org/pkg/sonic.md): client for sonic search backend · Nim >= 0.19.4
+- [mongopool](https://nimble.eu.org/pkg/mongopool.md): MongoDb pooled driver · stable v1.0.1 · Nim >= 1.0.0
+- [aur](https://nimble.eu.org/pkg/aur.md): A client for the Arch Linux User Repository (AUR) · Nim >= 1.4.0
+- [gptcli](https://nimble.eu.org/pkg/gptcli.md): chatgpt cli client written in nim · stable 4.0.0 · Nim ^= 2.0.0
+- [joubako](https://nimble.eu.org/pkg/joubako.md): Async HTTP, WebSocket, and IPC client for Nim with native await, typed errors, retries, streaming, and TLS. · stable v0.2.6 · Nim >= 2.2.0
+- [monerorpc](https://nimble.eu.org/pkg/monerorpc.md): Library for interacting with Monero wallets via RPC. · Nim >= 1.4.2
+- [statsd\_client](https://nimble.eu.org/pkg/statsd_client.md): A simple, stateless StatsD client library · Nim >= 0.15.2
+- [chat\_openai](https://nimble.eu.org/pkg/chat_openai.md): A CLI for the Chat series of models provided by OpenAI · stable v1.0.0 · Nim >= 1.6.12
+- [chatgptclient](https://nimble.eu.org/pkg/chatgptclient.md): Native gui client for OpenAI chatgpt · stable 0.1.2 · Nim ^= 2.0.0
+- [mailclient](https://nimble.eu.org/pkg/mailclient.md): IMAP and POP3 client library with sync and async API support · Nim >= 2.0.0
+- [witai](https://nimble.eu.org/pkg/witai.md): wit.ai client · Nim >= 0.19.0
+- [rtmp](https://nimble.eu.org/pkg/rtmp.md): Real-Time Messaging Protocol for Nim · Nim >= 2.2.0
+- [Kinto](https://nimble.eu.org/pkg/Kinto.md): Kinto Client for Nim · stable 0.2.2
+- [nimflux](https://nimble.eu.org/pkg/nimflux.md): InfluxDB API client library · stable v1.0.3 · Nim >= 1.4.2
+- [nimgrpc](https://nimble.eu.org/pkg/nimgrpc.md): gRPC for Nim on top of nghttp2: client and server, unary and streaming, TLS and mutual TLS, blocking and chronos APIs, protoc plugin · stable v0.10.1 · Nim >= 2.2.12
+- [nssh](https://nimble.eu.org/pkg/nssh.md): Pure Nim SSH client and server · Nim >= 2.2.10
+- [opencode](https://nimble.eu.org/pkg/opencode.md): opencode api · Nim >= 2.0.0
+- [pexels](https://nimble.eu.org/pkg/pexels.md): Nim library for the Pexels API · Nim >= 2.0.0
+- [bale](https://nimble.eu.org/pkg/bale.md): Bale.ai bot API · stable 1.0.0 · Nim >= 1.6.14
+- [engineio](https://nimble.eu.org/pkg/engineio.md): An Engine.IO client library for Nim · Nim >= 1.0.0
+- [navi](https://nimble.eu.org/pkg/navi.md): An HTTP client with HTTP/1.1, HTTP/2, TLS and WebSocket support · stable v0.11.0 · Nim >= 2.2.10
+- [nimrcon](https://nimble.eu.org/pkg/nimrcon.md): Simple RCON client in Nim lang. · Nim >= 1.0.0
+- [paypal](https://nimble.eu.org/pkg/paypal.md): Auto-generated Nim clients for the PayPal REST APIs · Nim >= 2.2.10
+- [resolv](https://nimble.eu.org/pkg/resolv.md): DNS resolution nimble making use of the native glibc resolv library · Nim >= 1.4.8
+- [streamhttp](https://nimble.eu.org/pkg/streamhttp.md): Tiny synchronous streaming HTTP/1.1 client. Reads chunked bodies as they arrive. · Nim >= 2.0.0
+- [telenim](https://nimble.eu.org/pkg/telenim.md): A high-level async TDLib wrapper for Nim · Nim >= 1.2.0
+- [todoist](https://nimble.eu.org/pkg/todoist.md): A Nim client for Todoist's REST API · Nim >= 1.6.6
+- [agify](https://nimble.eu.org/pkg/agify.md): Nim wrapper for the Agify.io API · Nim >= 1.6
+- [firebird](https://nimble.eu.org/pkg/firebird.md): firebird/fbclient is a Nim binding for Firebird database (available for Linux, macOS and Windows) · Nim >= 2.0.0
+- [genderize](https://nimble.eu.org/pkg/genderize.md): Nim wrapper for the Genderize.io API · Nim >= 1.6
+- [gumroad](https://nimble.eu.org/pkg/gumroad.md): API client for Gumroad.com · Nim >= 2.0.0
+- [myip](https://nimble.eu.org/pkg/myip.md): Nim client for the MyIP (https&#58;//my-ip.io) API · Nim >= 1.6
+- [nationalize](https://nimble.eu.org/pkg/nationalize.md): Nim wrapper for the Nationalize.io API · Nim >= 1.6
+- [ndav](https://nimble.eu.org/pkg/ndav.md): WebDAV, CalDAV/CardDAV server and client. Powered by PowPow · Nim >= 2.2.0
+- [newsapi\_client](https://nimble.eu.org/pkg/newsapi_client.md): A NewsAPI client, to retrieve market news · Nim >= 2.2.4
+- [nimony\~aoughwl\~ws](https://nimble.eu.org/pkg/nimony~aoughwl~ws.md): Pure-nimony WebSocket (RFC 6455), server and client, over net / net-tls — framing, masking, ping/pong, close handshake, ws:// and wss://. (Nimony)
+- [paddle](https://nimble.eu.org/pkg/paddle.md): Paddle API client · Nim >= 2.2.0
+- [realdentalcosts](https://nimble.eu.org/pkg/realdentalcosts.md): Client for the Real Dental Costs open data API: U.S. dental price bands by state and what Medicaid paid dentists per CDT code (HHS T-MSIS 2018-2024) · Nim >= 1.6.0
+- [rethinkdb](https://nimble.eu.org/pkg/rethinkdb.md): RethinkDB driver for Nim
+- [simplestatsdclient](https://nimble.eu.org/pkg/simplestatsdclient.md): Pure nim interface library to send data to any StatsD compatible daemon · Nim >= 2.0.0
+- [smsgora](https://nimble.eu.org/pkg/smsgora.md): Client for the SMS Gora SMS Gateway API: send and receive SMS through your own Android phones · stable v1.0.0 · Nim >= 1.6.0
+- [tpdne](https://nimble.eu.org/pkg/tpdne.md): Fetch and optionally save AI-generated faces from thispersondoesnotexist.com · Nim >= 1.6
+- [vikunja](https://nimble.eu.org/pkg/vikunja.md): Nim REST client to Vikunja · Nim >= 1.6.10
+- [waservix](https://nimble.eu.org/pkg/waservix.md): Client for the WAservix WhatsApp API Gateway: send WhatsApp messages from your own number · stable v1.0.0 · Nim >= 1.6.0
+- [aigifmaker](https://nimble.eu.org/pkg/aigifmaker.md): Nim SDK for AI GIF Maker (aigifmaker.ai) — native AI GIF generation from text without video conversion.
+- [emaki](https://nimble.eu.org/pkg/emaki.md): Nim SDK for Emaki (emaki.ai) — Japanese-language Seedance 2.5 & 2.0 AI video generator.
+- [turso-nim](https://nimble.eu.org/pkg/turso-nim.md): A new awesome nimble client for libsql and turso
+- [wayland\_native](https://nimble.eu.org/pkg/wayland_native.md): Native Wayland client library
+- [circleci\_client](https://nimble.eu.org/pkg/circleci_client.md): CircleCI API client (archived) · Nim >= 0.14.2
+- [nimhq](https://nimble.eu.org/pkg/nimhq.md): HQ Trivia API wrapper for Nim (archived) · Nim >= 0.19.2
+- [tm\_client](https://nimble.eu.org/pkg/tm_client.md): TwineMedia API client library for Nim (archived) · Nim >= 1.4.6

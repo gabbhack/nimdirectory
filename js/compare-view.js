@@ -1,6 +1,7 @@
 import { maxPackages, selectedPackages, saveSelection } from './compare.js';
 import { footprint, metrics, trend } from './compare-data.js';
 import { compatibility, identifier, nimVersion } from './discover-search.js';
+import { copyContext } from './context.js';
 import { nimCode } from './nim-code.js';
 
 const $ = id => document.getElementById('compare-' + id);
@@ -101,6 +102,17 @@ function overview() {
     ['Documented symbols', p => p.coverage == null ? '—' : number(p.coverage) + '%'],
     ['Examples', p => number(p.examples.length)],
   ];
+  $('copy').onclick = () => {
+    const origin = new URL(document.querySelector('link[rel=canonical]').href).origin;
+    const cell = value => String(value || '—').replace(/\s+/gu, ' ').replace(/[\\|`*_~\[\]<>]/g, '\\$&');
+    const markdown = [
+      '# Nim package comparison', '', `Nim Directory · ${day} UTC. Declared requirements do not prove compatibility.`, '',
+      ['Package', ...selected.map(p => `[${cell(p.id)}](${origin}/pkg/${p.id}.md)`)].join(' | '),
+      ['---', ...selected.map(() => '---')].join(' | '),
+      ...rows.map(([name, value]) => [name, ...selected.map(p => cell(value(p)))].join(' | ')),
+    ];
+    copyContext(markdown.join('\n'), status);
+  };
   $('table').innerHTML = `<table><thead><tr><th scope="col">Package</th>${selected.map(p =>
     `<th scope="col">${link(p.id)}</th>`).join('')}</tr></thead><tbody>${rows.map(([name, value]) =>
       `<tr><th scope="row">${esc(name)}</th>${selected.map(p =>
@@ -246,6 +258,7 @@ async function select(next, message = '') {
     <button type="button" data-remove="${esc(id)}" aria-label="Remove ${label(id)}">×</button></span>`).join('');
   $('demo').hidden = !!ids.length;
   $('share').hidden = !ids.length;
+  $('copy').hidden = true;
   status.textContent = ids.length ? 'Loading comparison…' : message;
   suggestions();
   const results = await Promise.allSettled(ids.map(async id => {
@@ -261,6 +274,7 @@ async function select(next, message = '') {
   if (next !== ids) return;
   selected = results.filter(r => r.status === 'fulfilled').map(r => r.value);
   $('content').hidden = !selected.length;
+  $('copy').hidden = !selected.length || selected.length !== ids.length;
   status.textContent = selected.length < ids.length ? 'Some package data could not be loaded. Reload to retry.' : message;
   if (!selected.length) return;
   chart();

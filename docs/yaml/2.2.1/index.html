@@ -8,6 +8,7 @@
   <title>yaml 2.2.1 API · Nim Directory</title>
   <meta name="description" content="yaml 2.2.1 API reference. 19 modules and 430 exported symbols. Source index.">
   <link rel="canonical" href="https://nimble.eu.org/docs/yaml/2.2.1/">
+  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/yaml/2.2.1/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="yaml 2.2.1 API · Nim Directory">
@@ -26,7 +27,7 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -89,11 +90,11 @@
   refs*: <span class="hljs-type">Table</span>[<span class="hljs-type">Anchor</span>, <span class="hljs-keyword">tuple</span>[tag: <span class="hljs-type">Tag</span>, p: <span class="hljs-type">pointer</span>]]</code></li><li><code>+ yaml/native.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">ConstructionContext</span> = <span class="hljs-keyword">object</span>
   input*: <span class="hljs-type">YamlStream</span>
   refs*: <span class="hljs-type">Table</span>[<span class="hljs-type">Anchor</span>, <span class="hljs-keyword">tuple</span>[tag: <span class="hljs-type">Tag</span>, p: <span class="hljs-type">RefPtr</span>]]</code></li><li><code>− yaml/parser.nim · <span class="hljs-keyword">proc</span> init(p: <span class="hljs-keyword">var</span> <span class="hljs-type">YamlParser</span>, issueWarnings: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>)</code></li><li><code>+ yaml/parser.nim · <span class="hljs-keyword">proc</span> init(p: <span class="hljs-keyword">var</span> <span class="hljs-type">YamlParser</span>, issueWarnings: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>, maxDepth: <span class="hljs-type">Natural</span> = defaultMaxDepth)</code></li><li><code>− yaml/parser.nim · <span class="hljs-keyword">proc</span> initYamlParser(issueWarnings: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>): <span class="hljs-type">YamlParser</span></code></li><li><code>+ yaml/parser.nim · <span class="hljs-keyword">proc</span> initYamlParser(issueWarnings: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>, maxDepth: <span class="hljs-type">Natural</span> = defaultMaxDepth): <span class="hljs-type">YamlParser</span></code></li><li><code>− yaml/private/internal.nim · <span class="hljs-keyword">proc</span> process(context: <span class="hljs-keyword">var</span> <span class="hljs-type">AnchorContext</span>, target: <span class="hljs-keyword">var</span> <span class="hljs-type">Properties</span>, refs: <span class="hljs-type">Table</span>[<span class="hljs-type">pointer</span>, <span class="hljs-keyword">tuple</span>[a: <span class="hljs-type">Anchor</span>, referenced: <span class="hljs-type">bool</span>]])</code></li><li><code>+ yaml/private/internal.nim · <span class="hljs-keyword">proc</span> process(context: <span class="hljs-keyword">var</span> <span class="hljs-type">AnchorContext</span>, target: <span class="hljs-keyword">var</span> <span class="hljs-type">Properties</span>, refs: <span class="hljs-type">RefTable</span>[<span class="hljs-keyword">tuple</span>[a: <span class="hljs-type">Anchor</span>, referenced: <span class="hljs-type">bool</span>]])</code></li><li><code>+ yaml/parser.nim · <span class="hljs-keyword">const</span> defaultMaxDepth = <span class="hljs-number">1024</span></code></li></ul></details></section>
-    </div></div></div>
+    </div></div></div><p class="md-link"><a href="/docs/yaml/2.2.1/index.md">View Markdown</a></p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -101,6 +102,7 @@
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

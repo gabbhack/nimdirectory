@@ -1,0 +1,8 @@
+# mpc packages
+
+2 packages · 0 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [NiMPC](https://nimble.eu.org/pkg/NiMPC.md): Secure multi-party computation · Nim >= 1.2.0 & < 1.3.0
+- [simpleot](https://nimble.eu.org/pkg/simpleot.md): Simple OT wrapper · Nim >= 1.2.0 & < 2.0.0

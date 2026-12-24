@@ -1,0 +1,269 @@
+# wrapper packages
+
+263 packages · 24 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [metacall](https://nimble.eu.org/pkg/metacall.md): A library for interoperability between Nim and multiple programming languages · stable v0.9.24 · Nim >= 1.6.0
+- [sdl2](https://nimble.eu.org/pkg/sdl2.md): Wrapper for SDL 2.x · stable v2.0.6 · Nim >= 0.12.0
+- [pymod](https://nimble.eu.org/pkg/pymod.md): Auto-generate a Python module that wraps a Nim module.
+- [uing](https://nimble.eu.org/pkg/uing.md): Bindings for the libui-ng C library. Fork of ui. · stable 0.8.2 · Nim >= 1.2.0
+- [webui](https://nimble.eu.org/pkg/webui.md): Nim wrapper for WebUI · stable 2.4.2 · Nim >= 1.2.0
+- [sdl2\_nim](https://nimble.eu.org/pkg/sdl2_nim.md): Wrapper of the SDL 2 library for the Nim language. · Nim >= 0.12.0
+- [opengl](https://nimble.eu.org/pkg/opengl.md): High-level and low-level wrapper for OpenGL · stable 1.2.9
+- [nimgen](https://nimble.eu.org/pkg/nimgen.md): C2nim helper to simplify and automate wrapping C libraries · Nim >= 0.19.0
+- [wxnim](https://nimble.eu.org/pkg/wxnim.md): Nim wrapper for wxWidgets. Also contains high-level genui macro · Nim >= 0.17.0
+- [golib](https://nimble.eu.org/pkg/golib.md): Bindings for golib - a library that (ab)uses gccgo to bring Go's channels and goroutines to the rest of the world
+- [playdate](https://nimble.eu.org/pkg/playdate.md): Playdate Nim bindings with extra features. · stable v0.26.0 · Nim >= 2.0.0
+- [zmq](https://nimble.eu.org/pkg/zmq.md): ZeroMQ 4 wrapper · stable v1.5.3 · Nim >= 2.0.0
+- [opencv](https://nimble.eu.org/pkg/opencv.md): OpenCV wrapper
+- [zip](https://nimble.eu.org/pkg/zip.md): A wrapper for the zip library · Nim >= 0.10.0
+- [NimBorg](https://nimble.eu.org/pkg/NimBorg.md): High-level and low-level interfaces to python and lua
+- [bgfx](https://nimble.eu.org/pkg/bgfx.md): BGFX wrapper for the nim programming language. · Nim >= 0.16.1
+- [x11](https://nimble.eu.org/pkg/x11.md): Wrapper for X11 · stable 1.2 · Nim > 0.9.2
+- [zigcc](https://nimble.eu.org/pkg/zigcc.md): wraps \`zig cc\` to be able to be called by the nim compiler · Nim >= 1.6.4
+- [ffmpeg](https://nimble.eu.org/pkg/ffmpeg.md): ffmpeg.nim is the Nim binding for FFMpeg(4.3.2). · stable 0.5.4 · Nim >= 1.4.4
+- [cairo](https://nimble.eu.org/pkg/cairo.md): Wrapper for cairo, a vector graphics library with display and print output · Nim >= 1.0.0
+- [rocksdb](https://nimble.eu.org/pkg/rocksdb.md): A wrapper for Facebook's RocksDB, an embeddable, persistent key-value store for fast storage · Nim >= 2.0
+- [lua](https://nimble.eu.org/pkg/lua.md): Wrapper to interface with the Lua interpreter · Nim >= 1.0.0
+- [wiringPiNim](https://nimble.eu.org/pkg/wiringPiNim.md): Wrapper that implements some of wiringPi's function for controlling a Raspberry Pi · Nim >= 0.17.0
+- [hcparse](https://nimble.eu.org/pkg/hcparse.md): High-level nim wrapper for C/C++ parsing · Nim >= 1.6.0
+- [nimtesseract](https://nimble.eu.org/pkg/nimtesseract.md): A wrapper to Tesseract OCR library for Nim · stable v0.3.0
+- [seaqt](https://nimble.eu.org/pkg/seaqt.md): Generator-based bindings for Qt/QML
+- [euwren](https://nimble.eu.org/pkg/euwren.md): High-level Wren wrapper · stable 0.13.3 · Nim >= 1.0.0
+- [python](https://nimble.eu.org/pkg/python.md): Wrapper to interface with Python interpreter · Nim >= 0.13.0
+- [gtk2](https://nimble.eu.org/pkg/gtk2.md): Wrapper for gtk2, a feature rich toolkit for creating graphical user interfaces · stable v1.3 · Nim > 0.9.2
+- [nephyr](https://nimble.eu.org/pkg/nephyr.md): Nim wrapper for Zephyr RTOS · Nim >= 1.6.5
+- [aglet](https://nimble.eu.org/pkg/aglet.md): A safe, high-level, optimized OpenGL wrapper · stable 0.4.4 · Nim >= 1.2.6
+- [nimbox](https://nimble.eu.org/pkg/nimbox.md): A Rustbox-inspired termbox wrapper · Nim >= 0.14.3
+- [nimhdf5](https://nimble.eu.org/pkg/nimhdf5.md): Bindings for the HDF5 data format C library · Nim >= 1.6.0
+- [nanovg](https://nimble.eu.org/pkg/nanovg.md): Nim wrapper for the C NanoVG antialiased vector graphics rendering library for OpenGL · Nim >= 1.6.4
+- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Nim wrapper for the Chromium Embedded Framework
+- [nimbluez](https://nimble.eu.org/pkg/nimbluez.md): Nim modules for access to system Bluetooth resources. · stable v0.1.2 · Nim >= 1.0.0
+- [voicepeaky](https://nimble.eu.org/pkg/voicepeaky.md): Voicepeak Server · stable v1.0.5 · Nim >= 1.6.10
+- [thorvg](https://nimble.eu.org/pkg/thorvg.md): ThorVG Nim Wrapper
+- [libbacktrace](https://nimble.eu.org/pkg/libbacktrace.md): Nim wrapper for libbacktrace · stable v0.2.1 · Nim >= 2.0.2
+- [nsdl3](https://nimble.eu.org/pkg/nsdl3.md): High level SDL 3.0 shared library wrapper · stable 0.9.12
+- [wepoll](https://nimble.eu.org/pkg/wepoll.md): Windows epoll wrapper. · stable v0.1.2 · Nim >= 1.2.0
+- [WebGL](https://nimble.eu.org/pkg/WebGL.md): Experimental wrapper to webgl for Nim
+- [fuse](https://nimble.eu.org/pkg/fuse.md): A FUSE binding for Nim
+- [matplotnim](https://nimble.eu.org/pkg/matplotnim.md): A Nim wrapper for Python's matplotlib · Nim >= 0.19.4
+- [pythonize](https://nimble.eu.org/pkg/pythonize.md): A higher-level wrapper for the Python Programing Language
+- [nanomsg](https://nimble.eu.org/pkg/nanomsg.md): Wrapper for the nanomsg socket library that provides several common communication patterns · Nim >= 0.10.0
+- [openal](https://nimble.eu.org/pkg/openal.md): An OpenAL wrapper. · stable 0.2.0 · Nim >= 1.0.0
+- [db\_clickhouse](https://nimble.eu.org/pkg/db_clickhouse.md): ClickHouse Nim interface · Nim >= 0.19.0
+- [nimodpi](https://nimble.eu.org/pkg/nimodpi.md): oracle odpi-c wrapper for Nim · Nim >= 1.2.6
+- [norx](https://nimble.eu.org/pkg/norx.md): A wrapper of the ORX 2.5D game engine · stable 0.8.1 · Nim >= 2.2.4
+- [mpfit](https://nimble.eu.org/pkg/mpfit.md): A wrapper for the cMPFIT non-linear least squares fitting library · Nim >= 0.18.1
+- [nayland](https://nimble.eu.org/pkg/nayland.md): High-level wrappers for various Wayland protocols (core, fractional scale, etc.) · stable 0.3.3 · Nim >= 2.2.0
+- [nimclipboard](https://nimble.eu.org/pkg/nimclipboard.md): Nim wrapper for libclipboard
+- [twitter](https://nimble.eu.org/pkg/twitter.md): Low-level twitter API wrapper library for Nim. · stable 2.0.0
+- [voicepeaky4gpt](https://nimble.eu.org/pkg/voicepeaky4gpt.md): Voicepeak Server With GPT · stable v1.0.0 · Nim >= 1.6.10
+- [d3](https://nimble.eu.org/pkg/d3.md): A D3.js wrapper for Nim · Nim >= 0.20.0
+- [ngxcmod](https://nimble.eu.org/pkg/ngxcmod.md): High level wrapper for build nginx module w/ nginx-c-function · Nim >= 0.20.0
+- [nimgit2](https://nimble.eu.org/pkg/nimgit2.md): libgit2 wrapper for Nim
+- [nimtk](https://nimble.eu.org/pkg/nimtk.md): High-level Tk wrapper for Nim · Nim >= 2.0.0
+- [tcl](https://nimble.eu.org/pkg/tcl.md): Wrapper for the TCL programming language
+- [fltk](https://nimble.eu.org/pkg/fltk.md): The Fast-Light Tool Kit · Nim >= 0.18.0
+- [gemmaJSON](https://nimble.eu.org/pkg/gemmaJSON.md): json parsing library based on bindings of simdjson · Nim >= 2.0.0
+- [box2d](https://nimble.eu.org/pkg/box2d.md): Nim bindings for Erin Catto's Box2D physics engine. · Nim >= 2.0.4
+- [libtray](https://nimble.eu.org/pkg/libtray.md): Wrapper for dmikushin/tray · Nim >= 2.0.0
+- [LLVM](https://nimble.eu.org/pkg/LLVM.md): LLVM bindings for the Nim language.
+- [cassandra](https://nimble.eu.org/pkg/cassandra.md): Bindings to Cassandra DB driver
+- [clap](https://nimble.eu.org/pkg/clap.md): Clap audio plugin bindings · Nim >= 2.0.2
+- [evmc](https://nimble.eu.org/pkg/evmc.md): A wrapper for the The Ethereum EVMC library · Nim >= 1.6.0
+- [htsparse](https://nimble.eu.org/pkg/htsparse.md): Nim wrappers for tree-sitter parser grammars · Nim >= 1.6.0
+- [dlutils](https://nimble.eu.org/pkg/dlutils.md): Nim package for easy shared library loading. · stable v2.1.4
+- [nlopt](https://nimble.eu.org/pkg/nlopt.md): A wrapper for the non-linear optimization C library Nlopt · Nim >= 0.18.0
+- [ruby](https://nimble.eu.org/pkg/ruby.md): Bindings for libruby and high-level Ruby embedding framework · Nim >= 1.6.0
+- [QuickJS4nim](https://nimble.eu.org/pkg/QuickJS4nim.md): A QuickJS wrapper for Nim · Nim >= 0.19.2
+- [miniz](https://nimble.eu.org/pkg/miniz.md): Bindings for Miniz lib. · stable 0.2.0 · Nim >= 1.0
+- [sass](https://nimble.eu.org/pkg/sass.md): A wrapper for the libsass library. · Nim >= 0.18.0
+- [libclip](https://nimble.eu.org/pkg/libclip.md): A cross-platform Nim library for reading/writing text from/to the clipboard · Nim >= 2.2.0
+- [mapm](https://nimble.eu.org/pkg/mapm.md): Nim wrapper for MAPM, an arbitrary maths library with support for trig functions · Nim >= 2.0.0
+- [mvb](https://nimble.eu.org/pkg/mvb.md): Minimum viable bindings for OpenCV · Nim >= 1.6.12
+- [nats](https://nimble.eu.org/pkg/nats.md): Nim wrapper for the nats.c - NATS client library · stable v3.0.0 · Nim >= 0.19.0
+- [nimtcl](https://nimble.eu.org/pkg/nimtcl.md): Low-level Tcl & Tk bindings for Nim · Nim >= 1.6.0
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.10 · Nim >= 2.2.12
+- [integers](https://nimble.eu.org/pkg/integers.md): Ergonomic arbitrary precision integers wrapping GMP · Nim >= 1.6
+- [nat\_traversal](https://nimble.eu.org/pkg/nat_traversal.md): miniupnpc and libnatpmp wrapper · Nim >= 1.6.16
+- [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md): ONNX Runtime wrapper for Nim - High-level interface for loading and running ONNX models · Nim >= 2.2.0
+- [sophia](https://nimble.eu.org/pkg/sophia.md): Nim wrapper of the Sophia key/value store
+- [soundio](https://nimble.eu.org/pkg/soundio.md): Bindings for libsoundio · Nim >= 0.18.0
+- [tinyfiledialogs](https://nimble.eu.org/pkg/tinyfiledialogs.md): TinyFileDialogs for Nim. · Nim >= 1.6.0
+- [cdecl](https://nimble.eu.org/pkg/cdecl.md): Nim helper for using C Macros · Nim >= 1.6
+- [mongo](https://nimble.eu.org/pkg/mongo.md): Bindings and a high-level interface for MongoDB
+- [nebble](https://nimble.eu.org/pkg/nebble.md): Nim wrapper for the Pebble smartwatch SDK · stable v1.1.0 · Nim >= 2.2.0
+- [nimrdkafka](https://nimble.eu.org/pkg/nimrdkafka.md): Nim wrapper for librdkafka · Nim >= 1.6.2
+- [orient](https://nimble.eu.org/pkg/orient.md): OrientDB driver written in pure Nim, uses the OrientDB 2.0 Binary Protocol with Binary Serialization.
+- [qt5\_qtsql](https://nimble.eu.org/pkg/qt5_qtsql.md): Binding for Qt 5's Qt SQL library that integrates with the features of the Nim language. Uses one API for multiple database engines.
+- [sensors](https://nimble.eu.org/pkg/sensors.md): libsensors wrapper · Nim >= 1.6.8
+- [argon2](https://nimble.eu.org/pkg/argon2.md): A nim wrapper for the Argon2 hashing library · Nim >= 0.18.0
+- [libGTK4](https://nimble.eu.org/pkg/libGTK4.md): A full-featured wrapper for the GTK4 library in the Nim programming language · stable v1.4 · Nim >= 2.2.6
+- [luigi](https://nimble.eu.org/pkg/luigi.md): Nim bindings for the barebones single-header GUI library for Win32, X11, and Essence: Luigi. · Nim >= 1.2.0
+- [xlsxio](https://nimble.eu.org/pkg/xlsxio.md): This is a xlsxio wrapper done Nim in mind. · Nim >= 1.6.0
+- [bignum](https://nimble.eu.org/pkg/bignum.md): Wrapper around the GMP bindings for the Nim language. · Nim >= 0.20.0
+- [coap](https://nimble.eu.org/pkg/coap.md): libcoap C library wrapped in Nim with full async integration · Nim >= 1.6.6
+- [jacket](https://nimble.eu.org/pkg/jacket.md): A Nim wrapper for the JACK client-side C API aka libjack · stable v0.2.0 · Nim >= 1.6.0
+- [libpe](https://nimble.eu.org/pkg/libpe.md): Nim wrapper for libpe library · Nim >= 1.6.6
+- [nimsnappyc](https://nimble.eu.org/pkg/nimsnappyc.md): Wrapper for the Snappy-C compression library · Nim >= 0.18.0
+- [slacklib](https://nimble.eu.org/pkg/slacklib.md): Library for working with a slack app or sending messages to a slack channel (slack.com) · Nim >= 0.17.0
+- [sphinx](https://nimble.eu.org/pkg/sphinx.md): Sphinx wrapper for Nim
+- [vmprotect](https://nimble.eu.org/pkg/vmprotect.md): Wrapper for VMProtect SDK · stable 0.1.1 · Nim >= 1.2.0
+- [xcb](https://nimble.eu.org/pkg/xcb.md): xcb bindings · Nim >= 1.0.0
+- [assimp](https://nimble.eu.org/pkg/assimp.md): Wrapper for the assimp library
+- [clblast](https://nimble.eu.org/pkg/clblast.md): Wrapper for CLBlast, an OpenCL BLAS library · Nim >= 0.17.2
+- [libnetfilter\_queue](https://nimble.eu.org/pkg/libnetfilter_queue.md): libnetfilter\_queue wrapper for Nim · Nim >= 1.2.4
+- [nimbass](https://nimble.eu.org/pkg/nimbass.md): Bass wrapper for Nim
+- [nimwkhtmltox](https://nimble.eu.org/pkg/nimwkhtmltox.md): Nim bindings for wkhtmltox · stable 0.2.0 · Nim >= 1.0.0
+- [pastebin](https://nimble.eu.org/pkg/pastebin.md): Pastebin API wrapper
+- [sndfile](https://nimble.eu.org/pkg/sndfile.md): A wrapper of libsndfile · stable v0.2.6 · Nim >= 2.0
+- [youtubescraper](https://nimble.eu.org/pkg/youtubescraper.md): Very fast and lightweight YouTube scraper for Nim. · stable v1.0 · Nim >= 1.6.10
+- [cglm](https://nimble.eu.org/pkg/cglm.md): Nim wrapper for cglm, an optimized 3D math library written in C99 · Nim >= 2.0.0
+- [chipmunk7](https://nimble.eu.org/pkg/chipmunk7.md): Bindings for Chipmunk, a fast and lightweight 2D game physics library. · Nim >= 1.4.6
+- [db](https://nimble.eu.org/pkg/db.md): Unified db access module, providing a single library module to access the db\_sqlite, db\_mysql and db\_postgres modules. · stable 1.1.0
+- [freeimage](https://nimble.eu.org/pkg/freeimage.md): Wrapper for the FreeImage library
+- [libvips](https://nimble.eu.org/pkg/libvips.md): Libvips - image processing library with low memory needs · Nim >= 2.0.0
+- [linenoise](https://nimble.eu.org/pkg/linenoise.md): Wrapper for linenoise, a free, self-contained alternative to GNU readline.
+- [ncurses](https://nimble.eu.org/pkg/ncurses.md): A wrapper for NCurses · Nim >= 0.19.0
+- [nimlibxlsxwriter](https://nimble.eu.org/pkg/nimlibxlsxwriter.md): libxslxwriter wrapper for Nim · Nim >= 1.2.0
+- [sequoia](https://nimble.eu.org/pkg/sequoia.md): Sequoia PGP wrapper for Nim · Nim >= 0.18.0
+- [brotli](https://nimble.eu.org/pkg/brotli.md): Brotli compression & decompression for Nim · stable 0.1.0 · Nim >= 2.0.0
+- [gnutls](https://nimble.eu.org/pkg/gnutls.md): GnuTLS wrapper · Nim >= 0.19.4
+- [libcapstone](https://nimble.eu.org/pkg/libcapstone.md): Futhark generated wrapper around libcapstone · Nim >= 2.0.0
+- [libdatachannel](https://nimble.eu.org/pkg/libdatachannel.md): Standalone WebRTC Data Channels, WebRTC Media Transport, and WebSockets · Nim >= 2.0.0
+- [libgcrypt](https://nimble.eu.org/pkg/libgcrypt.md): libgcrypt wrapper · Nim >= 0.19.6
+- [libgit2](https://nimble.eu.org/pkg/libgit2.md): Libgit2 low level wrapper · Nim >= 0.17.1
+- [lxc](https://nimble.eu.org/pkg/lxc.md): Nim bindings for liblxc · Nim >= 2.2.10
+- [nim-libgd](https://nimble.eu.org/pkg/nim-libgd.md): Nim Wrapper for LibGD 2.x · Nim >= 0.19.4
+- [nimlz4](https://nimble.eu.org/pkg/nimlz4.md): Nim wrapper for the LZ4 library. There is also a high-level API for easy use
+- [nimmonocypher](https://nimble.eu.org/pkg/nimmonocypher.md): monocypher wrapper for Nim
+- [nimrtlsdr](https://nimble.eu.org/pkg/nimrtlsdr.md): A Nim wrapper for librtlsdr · stable v0.1.4
+- [nordaudio](https://nimble.eu.org/pkg/nordaudio.md): A small wrapper around PortAudio for cross-platform audio IO. · Nim >= 1.0.0
+- [oldgtk3](https://nimble.eu.org/pkg/oldgtk3.md): Low level bindings for GTK3 related libraries · Nim >= 0.17.0
+- [rcedit](https://nimble.eu.org/pkg/rcedit.md): A new awesome nimble package · Nim >= 1.0.0
+- [stdarg](https://nimble.eu.org/pkg/stdarg.md): A wrapper for &lt;stdarg.h>
+- [allegro5](https://nimble.eu.org/pkg/allegro5.md): Wrapper for Allegro version 5.X · stable v1.0
+- [bpg](https://nimble.eu.org/pkg/bpg.md): BPG (Better Portable Graphics) for Nim · Nim > 0.10
+- [capstone](https://nimble.eu.org/pkg/capstone.md): Capstone3 high-level wrapper · Nim >= 1.6.4
+- [cmark](https://nimble.eu.org/pkg/cmark.md): libcmark wrapper for Nim · Nim >= 1.0.0
+- [imlib2](https://nimble.eu.org/pkg/imlib2.md): Simple wrapper of the Imlib2 library · stable v0.2.0 · Nim >= 1.2.6
+- [jack](https://nimble.eu.org/pkg/jack.md): Shiny bindings to the JACK Audio Connection Kit. · Nim >= 0.16.0
+- [ladybug](https://nimble.eu.org/pkg/ladybug.md): A wrapper for LadybugDB: an embedded graph database built for query speed and scalability. · Nim >= 2.2.10
+- [libevent](https://nimble.eu.org/pkg/libevent.md): Bindings for Libevent · Nim >= 2.0.0
+- [libvlc](https://nimble.eu.org/pkg/libvlc.md): libvlc bindings for Nim · Nim >= 1.0.0
+- [linuxfb](https://nimble.eu.org/pkg/linuxfb.md): Wrapper around the Linux framebuffer driver ioctl API · Nim >= 0.15.3
+- [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
+- [nimfastText](https://nimble.eu.org/pkg/nimfastText.md): fastText wrapper for Nim · Nim >= 0.19.0
+- [nimphea](https://nimble.eu.org/pkg/nimphea.md): Nimphea - Elegant Nim bindings for libDaisy Hardware Abstraction Library (Daisy Audio Platform: Seed, Patch, Pod, Field, Petal, Versio) · stable v1.1.0 · Nim >= 2.0.0
+- [nsdl2](https://nimble.eu.org/pkg/nsdl2.md): High level SDL 2.0 shared library wrapper · stable 0.9.10
+- [opussum](https://nimble.eu.org/pkg/opussum.md): Wrapper around libopus · Nim >= 1.4.0
+- [pantry](https://nimble.eu.org/pkg/pantry.md): Client library for https&#58;//getpantry.cloud/ · Nim >= 1.4.0
+- [png](https://nimble.eu.org/pkg/png.md): Nim wrapper for the libpng library · Nim >= 0.17.2
+- [rtmidi](https://nimble.eu.org/pkg/rtmidi.md): Nim bindings for RtMidi, a cross-platform realtime MIDI input/output library. · Nim >= 1.4.0
+- [spacenimtraders](https://nimble.eu.org/pkg/spacenimtraders.md): A new awesome nimble package · Nim >= 1.2.0
+- [clang](https://nimble.eu.org/pkg/clang.md): Wrapper for libclang C headers · stable v0.59 · Nim >= 1.0.0
+- [hannah](https://nimble.eu.org/pkg/hannah.md): xxhash wrapper library for Nim
+- [libclang](https://nimble.eu.org/pkg/libclang.md): wrapper for libclang (the C-interface of the clang LLVM frontend)
+- [mersal](https://nimble.eu.org/pkg/mersal.md): Send SMS and Otp in nim, a wrapper for TextBelt's public API · stable v0.1.0 · Nim >= 1.6.2
+- [nclip](https://nimble.eu.org/pkg/nclip.md): A simple wrapper around the winapi to control the clipboard · Nim >= 1.4.0
+- [nimbase](https://nimble.eu.org/pkg/nimbase.md): Nim Codegen – OAPI 3.x, C wrappers, FFI bindings & native extensions · Nim >= 2.2.10
+- [nimbooru](https://nimble.eu.org/pkg/nimbooru.md): Basic wrapper for APIs of various Boorus · Nim >= 1.6.0
+- [nimgeos](https://nimble.eu.org/pkg/nimgeos.md): Nim wrapper for the GEOS geometry engine (\`libgeos\_c\`). · stable v1.0.0 · Nim >= 2.0.0
+- [nimosc](https://nimble.eu.org/pkg/nimosc.md): A wrapper around liblo for the Open Sound Control (OSC) protocol · Nim >= 1.0
+- [opentdb](https://nimble.eu.org/pkg/opentdb.md): Wrapper around the open trivia db api · Nim >= 1.2.0
+- [rsvg](https://nimble.eu.org/pkg/rsvg.md): Wrapper for librsvg, a Scalable Vector Graphics (SVG) rendering library
+- [taglib](https://nimble.eu.org/pkg/taglib.md): TagLib Audio Meta-Data Library wrapper
+- [argon2\_highlevel](https://nimble.eu.org/pkg/argon2_highlevel.md): A high-level Nim Argon2 password hashing library · stable 1.0.0 · Nim >= 1.6.2
+- [avbin](https://nimble.eu.org/pkg/avbin.md): Wrapper of the AVbin library for the Nim language. · Nim >= 0.17.0
+- [boringssl](https://nimble.eu.org/pkg/boringssl.md): Nim ffi bindings for boringssl · stable v0.0.18 · Nim >= 2.0.0
+- [ftd2xx](https://nimble.eu.org/pkg/ftd2xx.md): Nim wrapper for FTDI ftd2xx library · Nim >= 1.2.6
+- [gdbmc](https://nimble.eu.org/pkg/gdbmc.md): This library is a wrapper to C GDBM library · Nim >= 1.2
+- [h3](https://nimble.eu.org/pkg/h3.md): Nim wrapper for H3 (v4) hierarchical hexagonal geospatial indexing. · Nim >= 2.0.0
+- [hypixel](https://nimble.eu.org/pkg/hypixel.md): The Hypixel API, in Nim. · Nim >= 1.4.6
+- [javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md): Nim bindings to JavaScriptCore · Nim >= 2.2.10
+- [joyent\_http\_parser](https://nimble.eu.org/pkg/joyent_http_parser.md): Wrapper for high performance HTTP parsing library. · Nim >= 0.17.2
+- [kmod](https://nimble.eu.org/pkg/kmod.md): High-level wrapper for Linux's kmod library · Nim >= 0.20.0
+- [libevdev](https://nimble.eu.org/pkg/libevdev.md): Wrapper for libevdev, Linux input device processing library · Nim >= 0.15.3
+- [netpbm](https://nimble.eu.org/pkg/netpbm.md): Wrapper for libnetpbm · Nim >= 0.17.2
+- [nimsnappy](https://nimble.eu.org/pkg/nimsnappy.md): Nim wrapper for the snappy compression library. there is also a high-level API for easy use
+- [nimvisa](https://nimble.eu.org/pkg/nimvisa.md): nimvisa is C wrapper for NI-VISA instrument control library · Nim >= 1.2.6
+- [nshout](https://nimble.eu.org/pkg/nshout.md): Nim bindings for libshout
+- [openvino](https://nimble.eu.org/pkg/openvino.md): Community-maintained Nim bindings for the OpenVINO Runtime C API. Not an official Intel or OpenVINO project. · stable v0.2.2 · Nim >= 2.0.0
+- [skia](https://nimble.eu.org/pkg/skia.md): Idiomatic Nim bindings for the Skia 2D graphics library · Nim >= 2.2.10
+- [uuid](https://nimble.eu.org/pkg/uuid.md): UUID wrapper
+- [wilayahindonesia](https://nimble.eu.org/pkg/wilayahindonesia.md): Library data wilayah indonesia · Nim >= 1.6.10
+- [z3nim](https://nimble.eu.org/pkg/z3nim.md): Z3 binding for Nim · Nim >= 0.20.2
+- [DevIL](https://nimble.eu.org/pkg/DevIL.md): Wrapper for the DevIL image library
+- [audius](https://nimble.eu.org/pkg/audius.md): Audius is a simple client library for interacting with the Audius free API. · stable v0.1.2 · Nim >= 1.0.0
+- [gccjit](https://nimble.eu.org/pkg/gccjit.md): Nim bindings for libgccjit · Nim >= 2.0.0
+- [gintro](https://nimble.eu.org/pkg/gintro.md): High level GObject-Introspection based GTK4/GTK3 bindings (Nim 2.x compatible) · Nim >= 2.0.0
+- [libXapian](https://nimble.eu.org/pkg/libXapian.md): Nim wrapper and high-level indexing/search API for Xapian >= 2.0 · Nim >= 2.2.8
+- [libsndfile](https://nimble.eu.org/pkg/libsndfile.md): A C-style wrapper of libsndfile for Nim · Nim >= 2.0.8
+- [libsvm\_legacy](https://nimble.eu.org/pkg/libsvm_legacy.md): Wrapper for libsvm. · Nim >= 0.17.2
+- [nimalpm](https://nimble.eu.org/pkg/nimalpm.md): A nimrod wrapper for libalpm
+- [nimproj](https://nimble.eu.org/pkg/nimproj.md): Nim wrapper for the PROJ (libproj) coordinate transformation library. · stable v0.2.0 · Nim >= 2.0.0
+- [nimssh2](https://nimble.eu.org/pkg/nimssh2.md): libssh2 wrapper for Nim
+- [nimviz](https://nimble.eu.org/pkg/nimviz.md): A wrapper for the graphviz c api. · Nim >= 1.0.0
+- [nsdl1](https://nimble.eu.org/pkg/nsdl1.md): High level SDL 1.2 shared library wrapper · stable 0.9.6
+- [oshostname](https://nimble.eu.org/pkg/oshostname.md): Get the current hostname with gethostname(2) · Nim >= 1.4.0
+- [physfs](https://nimble.eu.org/pkg/physfs.md): A library to provide abstract access to various archives.
+- [saucenao-nim](https://nimble.eu.org/pkg/saucenao-nim.md): Asynchronous Nim wrapper for SauceNAO's API · Nim >= 1.6.10
+- [ukpolice](https://nimble.eu.org/pkg/ukpolice.md): Nim wrapper for the UK Police Data API · Nim >= 1.6
+- [woocommerce-api-nim](https://nimble.eu.org/pkg/woocommerce-api-nim.md): A Nim wrapper for the WooCommerce REST API · Nim >= 1.0.4
+- [Nim\_for\_AviUtl](https://nimble.eu.org/pkg/Nim_for_AviUtl.md): This is a tool to make AviUtl's dll script. · stable 1.1.0 · Nim >= 2.2.2
+- [Remotery](https://nimble.eu.org/pkg/Remotery.md): Nim wrapper for (and with) Celtoys's Remotery · Nim >= 0.14.2
+- [agify](https://nimble.eu.org/pkg/agify.md): Nim wrapper for the Agify.io API · Nim >= 1.6
+- [blosc](https://nimble.eu.org/pkg/blosc.md): Bit Shuffling Block Compressor (C-Blosc) · Nim >= 1.0.0
+- [cmake](https://nimble.eu.org/pkg/cmake.md): CMake for Nimble · Nim >= 0.19.2
+- [genderize](https://nimble.eu.org/pkg/genderize.md): Nim wrapper for the Genderize.io API · Nim >= 1.6
+- [glew](https://nimble.eu.org/pkg/glew.md): Autogenerated glew bindings for Nim · Nim >= 1.0.6
+- [govee](https://nimble.eu.org/pkg/govee.md): A Nim wrapper for the Govee API. · stable 1.0.3 · Nim >= 1.0.0
+- [horde3d](https://nimble.eu.org/pkg/horde3d.md): Wrapper for Horde3D, a small open source 3D rendering engine.
+- [leveldbstatic](https://nimble.eu.org/pkg/leveldbstatic.md): Statically linked LevelDB wrapper for Nim · stable 0.2.3 · Nim >= 1.4.0
+- [libfuzzy](https://nimble.eu.org/pkg/libfuzzy.md): libfuzzy/ssdeep wrapper · stable v0.1.1 · Nim >= 1.6.6
+- [libunicorn](https://nimble.eu.org/pkg/libunicorn.md): Futhark generated wrapper around unicorn-engine · Nim >= 2.0.0
+- [macosutils](https://nimble.eu.org/pkg/macosutils.md): MacOS/OSX system util wrappers for CFCore and the like · Nim >= 2.0
+- [midnight\_dynamite](https://nimble.eu.org/pkg/midnight_dynamite.md): Wrapper for the markdown rendering hoedown library
+- [myip](https://nimble.eu.org/pkg/myip.md): Nim client for the MyIP (https&#58;//my-ip.io) API · Nim >= 1.6
+- [nationalize](https://nimble.eu.org/pkg/nationalize.md): Nim wrapper for the Nationalize.io API · Nim >= 1.6
+- [nim\_opentui](https://nimble.eu.org/pkg/nim_opentui.md): Nim bindings for OpenTUI native Zig core · Nim >= 2.0.0
+- [nimvss](https://nimble.eu.org/pkg/nimvss.md): Minimal Nim library that provides simple access to Windows Volume Shadow Copy Service (VSS) · Nim >= 2.0.0
+- [notmuch](https://nimble.eu.org/pkg/notmuch.md): wrapper for the notmuch mail library · Nim >= 0.16.0
+- [strophe](https://nimble.eu.org/pkg/strophe.md): Libstrophe wrapper · Nim >= 1.6.12
+- [vkapi](https://nimble.eu.org/pkg/vkapi.md): A wrapper for the vk.com API (russian social network) · Nim >= 0.19.0
+- [yyjson](https://nimble.eu.org/pkg/yyjson.md): Thin Nim bindings for yyjson with a small idiomatic high-level API · Nim >= 2.0.0
+- [bcryptrocks](https://nimble.eu.org/pkg/bcryptrocks.md): bcrypt wrapper using Solar Designer's crypt\_blowfish (Windows-compatible) · Nim >= 2.0.0
+- [coverartarchive](https://nimble.eu.org/pkg/coverartarchive.md): Cover Art Archive API wrapper
+- [directnimrod](https://nimble.eu.org/pkg/directnimrod.md): Wrapper for microsoft's DirectX libraries
+- [geonames](https://nimble.eu.org/pkg/geonames.md): GeoNames API wrapper
+- [gravatar](https://nimble.eu.org/pkg/gravatar.md): Gravatar API wrapper
+- [libuv](https://nimble.eu.org/pkg/libuv.md): libuv bindings for Nim
+- [minicoro](https://nimble.eu.org/pkg/minicoro.md): Lua-like asymmetric coroutine. Nim wrapper of minicoro in C
+- [monoucha](https://nimble.eu.org/pkg/monoucha.md): High-level wrapper for QuickJS · Nim >= 1.6.14
+- [nimQBittorrent](https://nimble.eu.org/pkg/nimQBittorrent.md): a wrapper for the QBittorrent WebAPI for NIM.
+- [nim\_miniz](https://nimble.eu.org/pkg/nim_miniz.md): Nim wrapper for miniz
+- [noaa](https://nimble.eu.org/pkg/noaa.md): NOAA weather API wrapper
+- [pdba](https://nimble.eu.org/pkg/pdba.md): A postgres DB adapter for nim.
+- [portaudio](https://nimble.eu.org/pkg/portaudio.md): Binding to portaudio
+- [scrypt.nim](https://nimble.eu.org/pkg/scrypt.nim.md): Binding and utilities for scrypt
+- [stb\_image](https://nimble.eu.org/pkg/stb_image.md): A wrapper for stb\_image and stb\_image\_write. · Nim >= 0.15.0
+- [tkrzw](https://nimble.eu.org/pkg/tkrzw.md): Wrappers over the Tkrzw Database Manager C++ library. · Nim >= 1.4.2
+- [toxcore](https://nimble.eu.org/pkg/toxcore.md): C Tox core wrapper · Nim >= 1.2.0
+- [vorbis](https://nimble.eu.org/pkg/vorbis.md): Binding to libvorbis
+- [webrtcvad](https://nimble.eu.org/pkg/webrtcvad.md): Nim bindings for the WEBRTC VAD(voice actitvity Detection) · Nim >= 1.0.0
+- [wlroots](https://nimble.eu.org/pkg/wlroots.md): Nim bindings for wlroots
+- [yahooweather](https://nimble.eu.org/pkg/yahooweather.md): Yahoo! Weather API wrapper
+- [naylib](https://nimble.eu.org/pkg/naylib.md): Yet another raylib Nim wrapper (archived) · stable release-20260217133352 · Nim >= 2.0.0
+- [nimraylib\_now](https://nimble.eu.org/pkg/nimraylib_now.md): The Ultimate Raylib gaming library wrapper (archived) · stable v0.15.0 · Nim >= 1.4.2
+- [libsodium](https://nimble.eu.org/pkg/libsodium.md): libsodium wrapper (archived) · stable 0.3.0 · Nim >= 0.13.0
+- [lmdb](https://nimble.eu.org/pkg/lmdb.md): A wrapper for LMDB the Lightning Memory-Mapped Database (archived) · stable 0.1.1 · Nim >= 0.18.0
+- [db\_wrapper](https://nimble.eu.org/pkg/db_wrapper.md): this libraly able to use database/sql of Go (archived) · Nim >= 1.0.0
+- [python3](https://nimble.eu.org/pkg/python3.md): Wrapper to interface with the Python 3 interpreter (archived)
+- [wayland](https://nimble.eu.org/pkg/wayland.md): Nim bindings for Wayland (archived)
+- [hasts](https://nimble.eu.org/pkg/hasts.md): AST for various languages (archived) · Nim >= 1.4.0
+- [libnotify](https://nimble.eu.org/pkg/libnotify.md): Minimalistic libnotify wrapper for desktop notifications (archived) · Nim >= 0.12
+- [objc\_runtime](https://nimble.eu.org/pkg/objc_runtime.md): objective-c runtime bindings (archived) · Nim >= 1.4.4
+- [ada](https://nimble.eu.org/pkg/ada.md): High-level Nim wrapper over ada-url, a high-performance, spec-compliant WHATWG URL parser written in C++. (archived) · stable 1.0.0 · Nim >= 2.0.0
+- [nimpari](https://nimble.eu.org/pkg/nimpari.md): Nim wrapper for the PARI library (archived) · stable v0.2.0 · Nim >= 1.2.0
+- [xkb](https://nimble.eu.org/pkg/xkb.md): A light wrapper over xkbcommon (archived) · Nim >= 1.6.6

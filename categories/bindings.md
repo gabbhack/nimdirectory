@@ -1,0 +1,66 @@
+# bindings packages
+
+60 packages · 19 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [metacall](https://nimble.eu.org/pkg/metacall.md): A library for interoperability between Nim and multiple programming languages · stable v0.9.24 · Nim >= 1.6.0
+- [nimgl](https://nimble.eu.org/pkg/nimgl.md): Nim Game Library · stable 1.3.2 · Nim >= 1.0.0
+- [jnim](https://nimble.eu.org/pkg/jnim.md): Nim - Java bridge · stable v0.5.3 · Nim >= 0.19
+- [webui](https://nimble.eu.org/pkg/webui.md): Nim wrapper for WebUI · stable 2.4.2 · Nim >= 1.2.0
+- [playdate](https://nimble.eu.org/pkg/playdate.md): Playdate Nim bindings with extra features. · stable v0.26.0 · Nim >= 2.0.0
+- [cppstl](https://nimble.eu.org/pkg/cppstl.md): Bindings for the C++ Standard Template Library (STL) · stable v0.7.0 · Nim >= 2.0.0
+- [jsbind](https://nimble.eu.org/pkg/jsbind.md): Define bindings to JavaScript and Emscripten
+- [kdb](https://nimble.eu.org/pkg/kdb.md): Nim structs to work with Kdb in type-safe manner and low-level Nim to Kdb bindings · Nim >= 1.2.0
+- [libtray](https://nimble.eu.org/pkg/libtray.md): Wrapper for dmikushin/tray · Nim >= 2.0.0
+- [LLVM](https://nimble.eu.org/pkg/LLVM.md): LLVM bindings for the Nim language.
+- [cassandra](https://nimble.eu.org/pkg/cassandra.md): Bindings to Cassandra DB driver
+- [mvb](https://nimble.eu.org/pkg/mvb.md): Minimum viable bindings for OpenCV · Nim >= 1.6.12
+- [nimldap](https://nimble.eu.org/pkg/nimldap.md): LDAP client bindings · Nim >= 1.6.8
+- [nimtcl](https://nimble.eu.org/pkg/nimtcl.md): Low-level Tcl & Tk bindings for Nim · Nim >= 1.6.0
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.10 · Nim >= 2.2.12
+- [llvnim](https://nimble.eu.org/pkg/llvnim.md): Nim bindings for the LLVM-C API 23.1.1 · Nim >= 2.2.10
+- [vk14](https://nimble.eu.org/pkg/vk14.md): Vulkan 1.4 wrapper for Nim. · stable 0.1.0 · Nim >= 2.2.4
+- [metalx](https://nimble.eu.org/pkg/metalx.md): metal bindings · Nim >= 2.0.10
+- [xcb](https://nimble.eu.org/pkg/xcb.md): xcb bindings · Nim >= 1.0.0
+- [harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md): Idiomatic HarfBuzz wrappers with automatic handle management, bidirectional text shaping, font fallback, and subsetting. · stable v0.8.5 · Nim >= 2.2.10
+- [nimwkhtmltox](https://nimble.eu.org/pkg/nimwkhtmltox.md): Nim bindings for wkhtmltox · stable 0.2.0 · Nim >= 1.0.0
+- [joltnim](https://nimble.eu.org/pkg/joltnim.md): Native Nim bindings for Jolt Physics with raw and ownership-safe high-level APIs. · stable v0.2.0 · Nim >= 2.0.0
+- [triplets](https://nimble.eu.org/pkg/triplets.md): The Nim bindings for linksplatform/Data.Triplets.Kernel. · stable csharp\_0.1.1
+- [brotli](https://nimble.eu.org/pkg/brotli.md): Brotli compression & decompression for Nim · stable 0.1.0 · Nim >= 2.0.0
+- [libdatachannel](https://nimble.eu.org/pkg/libdatachannel.md): Standalone WebRTC Data Channels, WebRTC Media Transport, and WebSockets · Nim >= 2.0.0
+- [libvirt](https://nimble.eu.org/pkg/libvirt.md): Bindings for Libvirt · Nim >= 2.0.0
+- [lxc](https://nimble.eu.org/pkg/lxc.md): Nim bindings for liblxc · Nim >= 2.2.10
+- [metal4](https://nimble.eu.org/pkg/metal4.md): Metal 4 bindings for Nim. · stable 0.1.0 · Nim >= 2.2.4
+- [nimrtlsdr](https://nimble.eu.org/pkg/nimrtlsdr.md): A Nim wrapper for librtlsdr · stable v0.1.4
+- [tic80](https://nimble.eu.org/pkg/tic80.md): TIC-80 bindings · Nim >= 1.5.1
+- [ogl46](https://nimble.eu.org/pkg/ogl46.md): OpenGL 4.6 DSA wrapper for Nim. · stable 0.1.0 · Nim >= 2.2.4
+- [whisper](https://nimble.eu.org/pkg/whisper.md): Bindings for Whisper.cpp · Nim >= 2.0.0
+- [win32\_abi](https://nimble.eu.org/pkg/win32_abi.md): Nim bindings for the full Win32 API, generated from WinMD metadata and headers · Nim >= 2.0.10
+- [wstp](https://nimble.eu.org/pkg/wstp.md): Nim bindings for WSTP · Nim >= 0.18.0
+- [bgfxim](https://nimble.eu.org/pkg/bgfxim.md): Complete Nim bindings for the bgfx C99 API. · stable v0.4.1 · Nim >= 2.0.0
+- [highlightjs](https://nimble.eu.org/pkg/highlightjs.md): highlight.js bindings for Nim · Nim >= 2.0.0
+- [libclang](https://nimble.eu.org/pkg/libclang.md): wrapper for libclang (the C-interface of the clang LLVM frontend)
+- [mpv](https://nimble.eu.org/pkg/mpv.md): Nim bindings for libmpv · stable v0.3.0 · Nim >= 2.2.4
+- [nimbase](https://nimble.eu.org/pkg/nimbase.md): Nim Codegen – OAPI 3.x, C wrappers, FFI bindings & native extensions · Nim >= 2.2.10
+- [dx12](https://nimble.eu.org/pkg/dx12.md): DirectX 12 wrapper for Nim on Windows. · stable 0.1.0 · Nim >= 2.2.4
+- [javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md): Nim bindings to JavaScriptCore · Nim >= 2.2.10
+- [nshout](https://nimble.eu.org/pkg/nshout.md): Nim bindings for libshout
+- [openvino](https://nimble.eu.org/pkg/openvino.md): Community-maintained Nim bindings for the OpenVINO Runtime C API. Not an official Intel or OpenVINO project. · stable v0.2.2 · Nim >= 2.0.0
+- [skia](https://nimble.eu.org/pkg/skia.md): Idiomatic Nim bindings for the Skia 2D graphics library · Nim >= 2.2.10
+- [tailwindcss](https://nimble.eu.org/pkg/tailwindcss.md): Tailwind CSS bindings for Nim · Nim >= 2.0.0
+- [ffi](https://nimble.eu.org/pkg/ffi.md): FFI framework with custom header generation · Nim >= 2.2.6
+- [harfbuzz](https://nimble.eu.org/pkg/harfbuzz.md): Nim bindings to HarfBuzz text shaping engine · Nim >= 2.2.10
+- [nimts](https://nimble.eu.org/pkg/nimts.md): Seamless TypeScript & WebAssembly bridge for Nim with Vite integration, sync/async loaders, and Future<->Promise bridge · stable v0.4.0 · Nim >= 2.0.0
+- [webgeolocation](https://nimble.eu.org/pkg/webgeolocation.md): Bindings to the Webgeolocation Web API · Nim >= 1.6.0
+- [winmd](https://nimble.eu.org/pkg/winmd.md): Library and tools for WinMD/ECMA-335 metadata, including a Win32 API binding generator for Nim · Nim >= 2.2.10
+- [DxLib](https://nimble.eu.org/pkg/DxLib.md): A Nim binding for DX Library · stable 3.24.4\_1 · Nim >= 1.6.12
+- [libs3](https://nimble.eu.org/pkg/libs3.md): Nim bindings and synchronous client for bji/libs3 4.1 · stable v0.1.1 · Nim >= 1.6.0
+- [nim\_opentui](https://nimble.eu.org/pkg/nim_opentui.md): Nim bindings for OpenTUI native Zig core · Nim >= 2.0.0
+- [yyjson](https://nimble.eu.org/pkg/yyjson.md): Thin Nim bindings for yyjson with a small idiomatic high-level API · Nim >= 2.0.0
+- [alsa](https://nimble.eu.org/pkg/alsa.md): NIM bindings for ALSA-LIB c library · Nim >= 1.0.0
+- [deepspeech](https://nimble.eu.org/pkg/deepspeech.md): Nim bindings for mozilla's DeepSpeech model. · Nim >= 1.0.0
+- [lv2](https://nimble.eu.org/pkg/lv2.md): Nim bindings for LV2
+- [monoucha](https://nimble.eu.org/pkg/monoucha.md): High-level wrapper for QuickJS · Nim >= 1.6.14
+- [opusenc](https://nimble.eu.org/pkg/opusenc.md): Bindings to libopusenc · Nim >= 1.2.0
+- [NimDBX](https://nimble.eu.org/pkg/NimDBX.md): Fast persistent key-value store, based on libmdbx (archived) · Nim >= 1.4.2

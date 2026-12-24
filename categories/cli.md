@@ -1,0 +1,185 @@
+# cli packages
+
+179 packages · 43 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.4.0 · Nim >= 2.2.4
+- [cligen](https://nimble.eu.org/pkg/cligen.md): Infer & generate command-line interface/option/argument parsers · stable 1.13.2 · Nim >= 1.4.0
+- [ttop](https://nimble.eu.org/pkg/ttop.md): Monitoring tool with historical snapshots · stable v1.8.1 · Nim >= 2.4.4
+- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.3 · Nim >= 2.0.0
+- [argparse](https://nimble.eu.org/pkg/argparse.md): WIP strongly-typed argument parser with sub command support · Nim >= 1.0.10
+- [cliche](https://nimble.eu.org/pkg/cliche.md): AutoMagic CLI argument parsing is Cliche · Nim >= 1.6.0
+- [lc](https://nimble.eu.org/pkg/lc.md): A post-modern, "multi-dimensional" configurable ls/file lister · stable 0.21.5 · Nim >= 1.6.0
+- [nimjson](https://nimble.eu.org/pkg/nimjson.md): nimjson generates nim object definitions from json documents. · stable v3.3.0 · Nim >= 1.4.0
+- [climate](https://nimble.eu.org/pkg/climate.md): Library to build command-line interfaces. · Nim >= 1.6.2
+- [faker](https://nimble.eu.org/pkg/faker.md): faker is a Nim package that generates fake data for you. · stable v0.16.0 · Nim >= 1.0.0
+- [nimalyzer](https://nimble.eu.org/pkg/nimalyzer.md): A static code analyzer for Nim · Nim >= 1.6.10
+- [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.18.0 · Nim >= 2.0.6
+- [kapsis](https://nimble.eu.org/pkg/kapsis.md): Build delightful command line interfaces in seconds. · Nim >= 2.0.0
+- [notcurses](https://nimble.eu.org/pkg/notcurses.md): A low-level Nim wrapper for Notcurses: blingful TUIs and character graphics · Nim >= 1.6.0
+- [loki](https://nimble.eu.org/pkg/loki.md): A small library for writing cli programs in Nim. · stable 0.4.0 · Nim >= 1.0.0
+- [monit](https://nimble.eu.org/pkg/monit.md): A simple task runner. Run tasks and watch file changes with custom paths. · stable v1.3.2 · Nim >= 1.4.0 & < 2.2.0
+- [dye](https://nimble.eu.org/pkg/dye.md): An image colorizer · stable 0.1.0 · Nim >= 2.0.0
+- [fugitive](https://nimble.eu.org/pkg/fugitive.md): Simple command line tool to make git more intuitive, along with useful GitHub addons. · Nim >= 1.0.0
+- [snip](https://nimble.eu.org/pkg/snip.md): Text editor to speed up testing code snippets · stable v0.2.2 · Nim >= 0.17.3
+- [rainbow](https://nimble.eu.org/pkg/rainbow.md): 256 colors for shell · stable v0.2.3 · Nim >= 1.0.0
+- [procs](https://nimble.eu.org/pkg/procs.md): Unix process&system query&formatting library&multi-command CLI in Nim · stable 0.8.15 · Nim >= 1.6.0
+- [forge](https://nimble.eu.org/pkg/forge.md): basic toolchain to forge (cross-compile) your multi-platform nim binaries · stable v2025.1012 · Nim >= 2.0.0
+- [koutendb](https://nimble.eu.org/pkg/koutendb.md): Locality-aware NoSQL document/vector database built around rings and orbit-inspired retrieval. · stable v0.15.2 · Nim >= 2.0.0
+- [nimp](https://nimble.eu.org/pkg/nimp.md): A package manager that delegates to package authors · stable 0.3.3 · Nim >= 1.4.0
+- [clapfn](https://nimble.eu.org/pkg/clapfn.md): A fast and simple command line argument parser inspired by Python's argparse. · Nim >= 1.2.0
+- [kiwifyDownload](https://nimble.eu.org/pkg/kiwifyDownload.md): Downloads the kiwify videos from course JSON · Nim >= 1.6.4
+- [ccal](https://nimble.eu.org/pkg/ccal.md): calendar with local holidays via ip location · stable v0.4.6 · Nim >= 2.0.0
+- [sauer](https://nimble.eu.org/pkg/sauer.md): Scaffolder for Karax. · Nim >= 2.0.8
+- [nmi](https://nimble.eu.org/pkg/nmi.md): nmi display animations aimed to correct users who accidentally enter nmi instead of nim. · stable v1.1.0 · Nim >= 1.0.6
+- [nimux](https://nimble.eu.org/pkg/nimux.md): Pure-Nim network enumeration and remote execution toolkit for authorized security assessments. · stable v1.0.9 · Nim >= 1.6.10
+- [nserve](https://nimble.eu.org/pkg/nserve.md): A lightweight zero-deps, async HTTP file server with uploads · stable v1.0.4 · Nim >= 2.0.0
+- [asciitext](https://nimble.eu.org/pkg/asciitext.md): Ascii Text allows you to print large ASCII fonts for the console and for the web · Nim >= 1.2.6
+- [hunim](https://nimble.eu.org/pkg/hunim.md): Awesome static site generator for humans · stable 0.6.3 · Nim >= 2.2.0
+- [nimf](https://nimble.eu.org/pkg/nimf.md): Search for files in a directory hierarchy. · Nim >= 2.0.0
+- [commandant](https://nimble.eu.org/pkg/commandant.md): Commandant is a simple to use library for parsing command line arguments. Commandant is ideal for writing terminal applications, with support for flags, options, subcommands, and custom exit options. · stable 0.15.0 · Nim >= 1.0.0
+- [metar](https://nimble.eu.org/pkg/metar.md): Read metadata from jpeg and tiff images. · stable v0.1.26 · Nim >= 2.2.4
+- [nimppt](https://nimble.eu.org/pkg/nimppt.md): A simple and elegant presentation generator · stable main · Nim >= 1.6.12
+- [termnovel](https://nimble.eu.org/pkg/termnovel.md): A command that to read novel on terminal · stable 1.0.0 · Nim >= 0.20.2
+- [figures](https://nimble.eu.org/pkg/figures.md): unicode symbols · stable v1.2.0 · Nim >= 1.0.0
+- [gigi](https://nimble.eu.org/pkg/gigi.md): GitIgnore Generation Interface · stable v0.2.1 · Nim >= 2.0.0
+- [logue](https://nimble.eu.org/pkg/logue.md): Command line tools for Prologue. · stable v0.2.4 · Nim >= 1.2.6
+- [sayhissatsuwaza](https://nimble.eu.org/pkg/sayhissatsuwaza.md): Say hissatsuwaza (special attack) on your terminal. · stable v0.8.0 · Nim >= 1.4.8
+- [age](https://nimble.eu.org/pkg/age.md): Version bumping tool. · stable v0.12.0 · Nim >= 2.0.0
+- [gptcli](https://nimble.eu.org/pkg/gptcli.md): chatgpt cli client written in nim · stable 4.0.0 · Nim ^= 2.0.0
+- [highlight](https://nimble.eu.org/pkg/highlight.md): Tool/Lib to highlight text in CLI by using regular expressions. · Nim >= 1.2.0
+- [oblivion](https://nimble.eu.org/pkg/oblivion.md): Shell command manager
+- [rena](https://nimble.eu.org/pkg/rena.md): rena is a tiny fire/directory renaming command. · stable v1.0.1 · Nim >= 1.0.6
+- [autotyper](https://nimble.eu.org/pkg/autotyper.md): Keyboard typing emulator · Nim >= 1.0.2
+- [codestats](https://nimble.eu.org/pkg/codestats.md): TUI code line statistics tool · Nim >= 2.0.0
+- [shark](https://nimble.eu.org/pkg/shark.md): Convert nim source file content from camel to snake case and vice versa · Nim >= 2.2.2
+- [clim](https://nimble.eu.org/pkg/clim.md): Yet another CLI option parser generator for Nim. · Nim >= 2.0.0
+- [cliprompts](https://nimble.eu.org/pkg/cliprompts.md): Interactive CLI prompt library for Nim. Simple, typed, cross-platform, still cozy. · Nim >= 2.0.0
+- [nimpretty\_t](https://nimble.eu.org/pkg/nimpretty_t.md): Use nimpretty with tab indentation. · stable v0.4.0 · Nim >= 2.0.4
+- [nimrm](https://nimble.eu.org/pkg/nimrm.md): Native WinRM shell client with NTLM, Kerberos, file transfers, in-memory operations, and multi-session support · stable v1.2.0 · Nim >= 1.6.0
+- [update\_nimble\_version](https://nimble.eu.org/pkg/update_nimble_version.md): Cli tool to update the nimble version of a package. · Nim >= 1.6.6
+- [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md): CLI argument parser, featureful wrapper over std/parseopt · stable v0.3.3 · Nim >= 2.2.10
+- [jtr](https://nimble.eu.org/pkg/jtr.md): jtr is a commmand of JSON tree viewer with type · stable v0.2.8 · Nim >= 1.6.6
+- [maze](https://nimble.eu.org/pkg/maze.md): A command and library to generate mazes · stable 1.0.0 · Nim >= 1.0.2
+- [npg](https://nimble.eu.org/pkg/npg.md): Password generator in Nim · Nim >= 1.4.2
+- [svgo](https://nimble.eu.org/pkg/svgo.md): SVG output from a shell. · stable v0.3.1 · Nim >= 1.0.6
+- [til](https://nimble.eu.org/pkg/til.md): til-tool: Today I Learned tool · stable v0.0.3
+- [about](https://nimble.eu.org/pkg/about.md): Executable for finding information about programs in PATH · stable v0.1.0 · Nim >= 0.18.0
+- [brainimfuck](https://nimble.eu.org/pkg/brainimfuck.md): Brainfuck interpreter with some advanced features, such as syntax checking and highlighting errors. · stable 1.0.0 · Nim >= 1.6.0
+- [chat\_openai](https://nimble.eu.org/pkg/chat_openai.md): A CLI for the Chat series of models provided by OpenAI · stable v1.0.0 · Nim >= 1.6.12
+- [cli\_menu](https://nimble.eu.org/pkg/cli_menu.md): A library to create interactive commandline menus without writing boilerplate code. · Nim >= 1.0.0
+- [climinesweeper](https://nimble.eu.org/pkg/climinesweeper.md): Play MineSweeper on CLI · stable v1.2.2 · Nim >= 1.6.8
+- [jsonfmt](https://nimble.eu.org/pkg/jsonfmt.md): Ridiculously simple and effective JSON formatter. · Nim >= 1.6.10
+- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.3 · Nim >= 2.2.0
+- [nimagehide](https://nimble.eu.org/pkg/nimagehide.md): A library to hide data in images. Usable as library or cli tool. · Nim >= 1.0.0
+- [nimo](https://nimble.eu.org/pkg/nimo.md): nano-inspired terminal text editor written in pure Nim. · stable v0.2.0 · Nim >= 2.0.0
+- [nimver](https://nimble.eu.org/pkg/nimver.md): A package to manage semantic versioning from commit messages · stable v5.7.1 · Nim >= 2.2.12
+- [rconv](https://nimble.eu.org/pkg/rconv.md): Universal Rhythm-Game File parser and converter · stable v0.1.0 · Nim >= 1.6.0
+- [shellopt](https://nimble.eu.org/pkg/shellopt.md): Command line argument parser in the form commonly used in ordinary shell. · Nim >= 1.6.6
+- [striptease](https://nimble.eu.org/pkg/striptease.md): Strip metadata tags from audio, image, raw and video files (WAV, JPEG, PNG, GIF, WebP, TIFF RAW, CR3, HEIC, MP4/MOV, AVI, MKV) · stable 0.2.0 · Nim >= 2.2.10
+- [wdgui](https://nimble.eu.org/pkg/wdgui.md): Nim GUI library on top of SDL3 modelled on WD-style controls and API · Nim >= 2.0.0
+- [argumint](https://nimble.eu.org/pkg/argumint.md): A fresh command-line argument parsing library · stable 1.3.1 · Nim >= 2.2.4
+- [bz](https://nimble.eu.org/pkg/bz.md): A few CLI utilities · Nim >= 2.0.0
+- [dataUrl](https://nimble.eu.org/pkg/dataUrl.md): Easily create data urls! CLI included · Nim >= 1.0.0
+- [eachdo](https://nimble.eu.org/pkg/eachdo.md): eachdo executes commands with each multidimensional values · stable v0.1.1 · Nim >= 1.4.0
+- [getopty](https://nimble.eu.org/pkg/getopty.md): POSIX compliant command line parser · stable v1.0.0
+- [goldie](https://nimble.eu.org/pkg/goldie.md): Fast, multi-threaded recursive text and regex file searcher · stable 0.8.0 · Nim >= 2.0.0
+- [krantz](https://nimble.eu.org/pkg/krantz.md): A fast ZSH alternative · Nim >= 2.2.10
+- [markx](https://nimble.eu.org/pkg/markx.md): markx selects execution targets with editor and executes commands. · stable v1.0.2 · Nim >= 1.0.6
+- [nclap](https://nimble.eu.org/pkg/nclap.md): A simple clap-like command line argument parser written in Nim · Nim >= 2.0.4
+- [nimtra](https://nimble.eu.org/pkg/nimtra.md): Async-first ORM and libSQL client for Nim · Nim >= 2.0.0
+- [xpath](https://nimble.eu.org/pkg/xpath.md): Advanced XPath injection scanner for authorized security testing · stable v1.0.0 · Nim >= 2.0.0
+- [bau](https://nimble.eu.org/pkg/bau.md): A modern build tool for Nim · stable v0.5.3 · Nim >=2.2
+- [checkif](https://nimble.eu.org/pkg/checkif.md): A CLI tool to check files (and registry in Windows) · stable 1.2.0 · Nim >= 1.6.4
+- [chronopipe](https://nimble.eu.org/pkg/chronopipe.md): Show start/end datetime and duration of a command-line process using pipe. · Nim >= 1.0
+- [gyaric](https://nimble.eu.org/pkg/gyaric.md): gyaric is a module to encode/decode text to unreadable gyaru's text. · stable v1.0.2 · Nim >= 1.0.4
+- [nimblex](https://nimble.eu.org/pkg/nimblex.md): Run command line tools directly from the Nimble Directory · stable v0.1.0 · Nim >= 1.6.10
+- [nimbra](https://nimble.eu.org/pkg/nimbra.md): A CLI framework inspired by Go-Cobra · Nim >= 2.2.10
+- [nimcat](https://nimble.eu.org/pkg/nimcat.md): An implementation of cat in Nim
+- [nimvault](https://nimble.eu.org/pkg/nimvault.md): GPG-encrypted opaque-blob vault with hidden filenames · stable v0.5.6 · Nim >= 2.0.0
+- [pricecsv](https://nimble.eu.org/pkg/pricecsv.md): Easily calculate the total of all products in csv · stable 0.7.1 · Nim >= 1.5.1
+- [rect](https://nimble.eu.org/pkg/rect.md): rect is a command to crop/paste rectangle text. · stable v1.0.1 · Nim >= 0.19.4
+- [rodcli](https://nimble.eu.org/pkg/rodcli.md): making Nim development easier in the command-line · Nim >= 2.2.0
+- [shobiz](https://nimble.eu.org/pkg/shobiz.md): Simple structured console messages for Nim applications. · Nim >= 2.0.4
+- [tinyfetch](https://nimble.eu.org/pkg/tinyfetch.md): A minimal system fetch tool · stable 0.1.2 · Nim >= 1.6.14
+- [urlshortener](https://nimble.eu.org/pkg/urlshortener.md): A URL shortener cli app. using bit.ly · Nim >= 0.19.0
+- [wttrin](https://nimble.eu.org/pkg/wttrin.md): A library with functions to fetch weather data from wttr.in · Nim >= 1.4.8
+- [argsbarg](https://nimble.eu.org/pkg/argsbarg.md): argsbarg: schema based cli framework with zsh completions · stable v2.1.2 · Nim >= 2.0.0
+- [canary](https://nimble.eu.org/pkg/canary.md): A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux. · stable v0.1.5 · Nim >= 2.0.0
+- [cligpt](https://nimble.eu.org/pkg/cligpt.md): Command line interface for ChatGPT · Nim >= 1.6.0
+- [dogapi\_cli](https://nimble.eu.org/pkg/dogapi_cli.md): Tool to download dogs images · stable v1.0.0 · Nim >= 1.6.0
+- [easyargs](https://nimble.eu.org/pkg/easyargs.md): Dead simple data-oriented argument parsing for Nim. · Nim >= 1.16.0
+- [edens](https://nimble.eu.org/pkg/edens.md): A command to encode / decode text with your dictionary · stable 1.0.0 · Nim >= 1.0.2
+- [hwylterm](https://nimble.eu.org/pkg/hwylterm.md): bringing some fun (hwyl) to the terminal · Nim >= 2.0.8
+- [ista](https://nimble.eu.org/pkg/ista.md): Ista - A versatile command line speed reader to enhance your reading efficiency · Nim >= 2.2.0
+- [ngum](https://nimble.eu.org/pkg/ngum.md): Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI. · stable v0.4.0 · Nim >= 2.0.0
+- [nimfcuk](https://nimble.eu.org/pkg/nimfcuk.md): A brainfuck interpreter & compiler implemented in nim · Nim >= 1.4.2
+- [nimpsort](https://nimble.eu.org/pkg/nimpsort.md): Sort imports in Nim source files · stable v0.2.0 · Nim >= 2.2.2
+- [njo](https://nimble.eu.org/pkg/njo.md): A small utility to create JSON objects written in Nim. This is inspired by jpmens/jo. · Nim >= 1.6.6
+- [nmgr](https://nimble.eu.org/pkg/nmgr.md): Programmatically manage jobs in a Nomad cluster · stable v2.0.1 · Nim >= 2.2.2
+- [pomTimer](https://nimble.eu.org/pkg/pomTimer.md): A simple pomodoro timer for the comandline with cli-output and notifications. · Nim >= 1.0.6
+- [rin](https://nimble.eu.org/pkg/rin.md): Tiny CLI timer with desktop notification and alarm sound · Nim >= 2.0.0
+- [shorten](https://nimble.eu.org/pkg/shorten.md): Minimal secure URL shortener with CLI · Nim >= 2.0.0
+- [subnet](https://nimble.eu.org/pkg/subnet.md): subnet prints subnet mask in human readable. · stable v1.0.1 · Nim >= 1.6.0
+- [terminal\_screen](https://nimble.eu.org/pkg/terminal_screen.md): Pure-Nim Terminal screen and cursor manipulation library providing alternate screen buffers, raw mode toggling, and terminal geometry detection. · stable v0.1.2 · Nim >= 2.0.0
+- [umriss](https://nimble.eu.org/pkg/umriss.md): Extract syscall stats from strace output files · Nim >= 2.0.2
+- [unimcli](https://nimble.eu.org/pkg/unimcli.md): User-friendly nimcli. · Nim >= 1.4.0
+- [args](https://nimble.eu.org/pkg/args.md): argv and argc for command line arguments · Nim >= 1.4.0
+- [atem](https://nimble.eu.org/pkg/atem.md): Facebook Page management CLI via Meta Graph API · Nim >= 2.0.0
+- [cliSeqSelector](https://nimble.eu.org/pkg/cliSeqSelector.md): Seq selector in CLI · Nim >= 1.6.0
+- [diskclean](https://nimble.eu.org/pkg/diskclean.md): Declarative disk cleanup for development projects · Nim >= 2.2.6
+- [dotenvrun](https://nimble.eu.org/pkg/dotenvrun.md): Run commands with environment variables loaded from .env files · stable v0.1.0 · Nim >= 2.2.0
+- [duquack](https://nimble.eu.org/pkg/duquack.md): Nim interface to DuckDB / Quack and samples, including duQuack server. · Nim >= 2.2.10
+- [firebird](https://nimble.eu.org/pkg/firebird.md): firebird/fbclient is a Nim binding for Firebird database (available for Linux, macOS and Windows) · Nim >= 2.0.0
+- [gitty](https://nimble.eu.org/pkg/gitty.md): Easily create .gitignore files from your terminal · Nim >= 2.0.4
+- [lxprs](https://nimble.eu.org/pkg/lxprs.md): LetterXpress client for sending German postal letters from PDF · stable 0.1.1 · Nim >= 2.0.0
+- [meta](https://nimble.eu.org/pkg/meta.md): View and set the metadata for audio files · Nim >= 1.4.4
+- [mini\_nim\_agent](https://nimble.eu.org/pkg/mini_nim_agent.md): A minimal terminal-based software engineering agent for interactive use and CI workflows · Nim >= 2.2.10
+- [nifoy](https://nimble.eu.org/pkg/nifoy.md): Frontend build tool for NIF templates and Nim application logic using Vite. · stable v0.2.1 · Nim >= 2.2.0
+- [nimlist](https://nimble.eu.org/pkg/nimlist.md): View nim packages in your browser. · stable v0.1.5 · Nim >= 1.6.12
+- [nimlm](https://nimble.eu.org/pkg/nimlm.md): Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library. · Nim >= 2.0.0
+- [nimprompt](https://nimble.eu.org/pkg/nimprompt.md): Terminal UI utilities: pretty tables, progress bars, spinners and user prompts · Nim >= 2.0.0
+- [nimql](https://nimble.eu.org/pkg/nimql.md): A declarative logic interpreter written in Nim, very similar in spirit to Prolog: it is an SLD resolution engine (unification + backtracking) featuring a knowledge base of facts and rules. · stable v1.0.1 · Nim >= 2.2.4
+- [nimtop](https://nimble.eu.org/pkg/nimtop.md): Fast and multiplatform htop-like system-monitor with Vi-keybindings · Nim >= 2.2.0
+- [papr](https://nimble.eu.org/pkg/papr.md): Paperless-ngx CLI for listing, inspecting and downloading documents · Nim >= 2.0.0
+- [parsepage](https://nimble.eu.org/pkg/parsepage.md): Automatically extracts the data of sites · Nim >= 1.6.4
+- [payf](https://nimble.eu.org/pkg/payf.md): SEPA instant transfer CLI via FinTS 3.0 · stable 0.1.2 · Nim >= 2.0.0
+- [promptmx](https://nimble.eu.org/pkg/promptmx.md): Automates batch image generation in Draw Things using structured prompts, variable substitution, and unified settings for fast, repeatable creative workflows. · Nim >= 2.2.10
+- [sawk](https://nimble.eu.org/pkg/sawk.md): Nim implementation of AWK, as formalized by the POSIX standard IEEE Std 1003.2 (in 1992). · Nim >= 2.2.0
+- [servclip](https://nimble.eu.org/pkg/servclip.md): Manage your clipboard remotely · stable 0.4.0 · Nim >= 1.5.1
+- [sfax](https://nimble.eu.org/pkg/sfax.md): simple-fax.de CLI client · Nim >= 2.0.0
+- [shirabe](https://nimble.eu.org/pkg/shirabe.md): Gitignore-aware recursive file listing and grep · stable v0.3.0 · Nim >= 2.0.10
+- [sonaliwan](https://nimble.eu.org/pkg/sonaliwan.md): Parser is a syntaxtic analyzer based on a formal grammar. It verifies that a string adheres to defined rules and generates its syntax tree. It is lightweight, extensible, and suitable for analyzing t… · Nim >= 2.2.10
+- [studiobacklottv](https://nimble.eu.org/pkg/studiobacklottv.md): Studio Backlot TV video extractor · Nim >= 1.6.4
+- [td](https://nimble.eu.org/pkg/td.md): Task manager for ICS files synced by vdirsyncer · Nim >= 2.0.0
+- [terminal\_deck](https://nimble.eu.org/pkg/terminal_deck.md): Meta package for eight pure-Nim terminal libraries: styling, screen control, status displays, tables, layouts, graphs, prompts, and widgets. · stable v0.1.0 · Nim >= 2.2.0
+- [terminal\_prompt](https://nimble.eu.org/pkg/terminal_prompt.md): Pure-Nim terminal input boxes, password masking, single-select, multi-select, and confirm prompts. · stable v0.1.3 · Nim >= 2.0.0
+- [terminal\_status](https://nimble.eu.org/pkg/terminal_status.md): Pure-Nim terminal spinners, single and multi-progress bars, and task step-trackers. · stable v0.1.2 · Nim >= 2.0.0
+- [terminal\_widgets](https://nimble.eu.org/pkg/terminal_widgets.md): Pure-Nim persistent, composable terminal controls and focus handling · stable v0.2.0 · Nim >= 2.0.0
+- [uctl](https://nimble.eu.org/pkg/uctl.md): a small UNIX control & query cli, for battery status, screen brightness, console font, etc. · Nim >= 2.0.0
+- [versicles](https://nimble.eu.org/pkg/versicles.md): Lib and CLI tool to manipulate biblical verses! · Nim >= 1.6.4
+- [ytcc](https://nimble.eu.org/pkg/ytcc.md): CLI tool to get Youtube video captions (with chapters) · Nim >= 1.6.4
+- [bestfetch](https://nimble.eu.org/pkg/bestfetch.md): a customizable, beautiful, and blazing fast system fetch · Nim >= 2.0.8
+- [blackvas\_cli](https://nimble.eu.org/pkg/blackvas_cli.md): The Blackvas CLI
+- [commodore](https://nimble.eu.org/pkg/commodore.md): Commodore is a simple CLI parsing library.
+- [envmw](https://nimble.eu.org/pkg/envmw.md): InMemory Key-Value-Store
+- [fae](https://nimble.eu.org/pkg/fae.md): Find and Edit Utility · Nim >= 1.4.0
+- [ffmpeg\_cli](https://nimble.eu.org/pkg/ffmpeg_cli.md): Nim library for interfacing with the FFmpeg CLI to start, observe and terminate encode jobs with an intuitive API
+- [miter](https://nimble.eu.org/pkg/miter.md): Ratio calculator on your terminal
+- [nage](https://nimble.eu.org/pkg/nage.md): Not Another Game Engine; CLI text adventure engine
+- [nimcoon](https://nimble.eu.org/pkg/nimcoon.md): A command-line YouTube player and more
+- [nimterm](https://nimble.eu.org/pkg/nimterm.md): Terminal UI primitives for Nim applications
+- [pls](https://nimble.eu.org/pkg/pls.md): A simple but powerful task runner that lets you define your own commands by editing a YAML configuration file. · Nim >= 0.19.0
+- [psy](https://nimble.eu.org/pkg/psy.md): A fast, multi-threading and disk space efficient package manager for PHP development and production environments
+- [sparc](https://nimble.eu.org/pkg/sparc.md): Schema Parser for Arguments and Commands.
+- [spectra](https://nimble.eu.org/pkg/spectra.md): Spectra is a simple text coloring, styling and formatting library(terminal coloring).
+- [uap](https://nimble.eu.org/pkg/uap.md): Nim implementation of user-agent parser · Nim >= 1.6.2
+- [yaclap](https://nimble.eu.org/pkg/yaclap.md): Yet another command line argument parser for Nim. · Nim >= 2.0.4
+- [pkgit](https://nimble.eu.org/pkg/pkgit.md): unconventional package manager (archived) · Nim >= 2.2.4
+- [asciitables](https://nimble.eu.org/pkg/asciitables.md): terminal ascii tables for nim (archived) · Nim >= 0.19.0
+- [bossy](https://nimble.eu.org/pkg/bossy.md): Makes supporting command line arguments easier (archived) · stable 0.1.0 · Nim >= 1.6.10
+- [zws](https://nimble.eu.org/pkg/zws.md): A command line interface for shortening URLs with ZWS instances (archived) · stable v1.5.0 · Nim >= 1.4.2
+- [clibard](https://nimble.eu.org/pkg/clibard.md): Command line interface for Google Bard (archived) · Nim >= 1.6.0
+- [surfing](https://nimble.eu.org/pkg/surfing.md): Surfing is a highly functional CLI for Base64. (archived) · Nim >= 1.4.8
+- [fushin](https://nimble.eu.org/pkg/fushin.md): Fetch fushinsha serif data and save as csv files (archived) · stable v0.0.0 · Nim >= 1.6.6

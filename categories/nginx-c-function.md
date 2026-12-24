@@ -1,0 +1,7 @@
+# nginx-c-function packages
+
+1 packages · 0 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [ngxcmod](https://nimble.eu.org/pkg/ngxcmod.md): High level wrapper for build nginx module w/ nginx-c-function · Nim >= 0.20.0

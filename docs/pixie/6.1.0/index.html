@@ -8,6 +8,7 @@
   <title>pixie 6.1.0 API · Nim Directory</title>
   <meta name="description" content="pixie 6.1.0 API reference. 25 modules and 411 exported symbols. Source index.">
   <link rel="canonical" href="https://nimble.eu.org/docs/pixie/6.1.0/">
+  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/pixie/6.1.0/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="pixie 6.1.0 API · Nim Directory">
@@ -26,7 +27,7 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -99,11 +100,11 @@
   dataGray16*: <span class="hljs-type">seq</span>[<span class="hljs-type">uint16</span>]
   dataGrayInt16*: <span class="hljs-type">seq</span>[<span class="hljs-type">int16</span>]</code></li><li><code>− src/pixie/fileformats/tiff.nim · <span class="hljs-keyword">proc</span> convertToImage(tiff: <span class="hljs-type">Tiff</span>): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [].}</span></code></li><li><code>+ src/pixie/fileformats/tiff.nim · <span class="hljs-keyword">proc</span> convertToImage(tiff: <span class="hljs-type">Tiff</span>, min = <span class="hljs-number">0</span>.<span class="hljs-number">0</span>f, max = <span class="hljs-number">1</span>.<span class="hljs-number">0</span>f): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [].}</span></code></li><li><code>+ src/pixie/fileformats/png.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">ColorRGBA16</span> = <span class="hljs-keyword">object</span>
   r*, g*, b*, a*: <span class="hljs-type">uint16</span></code></li><li><code>+ src/pixie/fileformats/png.nim · <span class="hljs-keyword">proc</span> rgba16(r, g, b, a: <span class="hljs-type">uint16</span>): <span class="hljs-type">ColorRGBA16</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ src/pixie/fileformats/tiff.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">TiffDataFormat</span> = <span class="hljs-keyword">enum</span></code></li><li><code>+ src/pixie/fileformats/tiff.nim · <span class="hljs-keyword">proc</span> decodeTiffDimensions(data: <span class="hljs-type">string</span>): <span class="hljs-type">ImageDimensions</span></code></li><li><code>+ src/pixie/fileformats/tiff.nim · <span class="hljs-keyword">proc</span> readTiffDimensions(filePath: <span class="hljs-type">string</span>): <span class="hljs-type">ImageDimensions</span></code></li><li><code>+ src/pixie/imagebase64.nim · <span class="hljs-keyword">proc</span> encodeBase64(image: <span class="hljs-type">Image</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></li><li><code>+ src/pixie/imagebase64.nim · <span class="hljs-keyword">proc</span> decodeBase64(data: <span class="hljs-type">string</span>): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></li></ul></details></section>
-    </div></div></div>
+    </div></div></div><p class="md-link"><a href="/docs/pixie/6.1.0/index.md">View Markdown</a></p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -111,6 +112,7 @@
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

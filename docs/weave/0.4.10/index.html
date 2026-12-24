@@ -8,6 +8,7 @@
   <title>weave 0.4.10 API · Nim Directory</title>
   <meta name="description" content="weave 0.4.10 API reference. 50 modules and 318 exported symbols. Source index.">
   <link rel="canonical" href="https://nimble.eu.org/docs/weave/0.4.10/">
+  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/weave/0.4.10/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="weave 0.4.10 API · Nim Directory">
@@ -26,7 +27,7 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -199,11 +200,11 @@
   isLoop*: <span class="hljs-type">bool</span>
   isInitialIter*: <span class="hljs-type">bool</span>
   victim*: <span class="hljs-type">WorkerID</span></code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> waitUntilReady(_: typedesc[<span class="hljs-type">Weave</span>])</code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> setupSubmitterThread(_: typedesc[<span class="hljs-type">Weave</span>])</code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> teardownSubmitterThread(_: typedesc[<span class="hljs-type">Weave</span>])</code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> processAllandTryPark(_: typedesc[<span class="hljs-type">Weave</span>])</code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> runForever(_: typedesc[<span class="hljs-type">Weave</span>])</code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> runUntil(_: typedesc[<span class="hljs-type">Weave</span>], signal: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Atomic</span>[<span class="hljs-type">bool</span>])</code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> runInBackground( thr: <span class="hljs-keyword">var</span> <span class="hljs-type">Thread</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">Atomic</span>[<span class="hljs-type">bool</span>]], _: typedesc[<span class="hljs-type">Weave</span>], signalShutdown: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Atomic</span>[<span class="hljs-type">bool</span>]</code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> runInBackground(thr: <span class="hljs-keyword">var</span> <span class="hljs-type">Thread</span>[<span class="hljs-type">void</span>], _: typedesc[<span class="hljs-type">Weave</span>])</code></li><li><code>+ weave/executor.nim · <span class="hljs-keyword">proc</span> submitJob(job: sink <span class="hljs-type">Job</span>)</code></li><li><code>+ weave/memory/lookaside_lists.nim · <span class="hljs-keyword">func</span> pop0[T](lal: <span class="hljs-keyword">var</span> <span class="hljs-type">LookAsideList</span>[T]): T <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ weave/memory/memory_pools.nim · <span class="hljs-keyword">proc</span> borrow0(pool: <span class="hljs-keyword">var</span> <span class="hljs-type">TLPoolAllocator</span>, T: typedesc): <span class="hljs-keyword">ptr</span> T <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ weave/parallel_jobs.nim · <span class="hljs-keyword">macro</span> submit(fnCall: typed): untyped</code></li><li><code>+ weave/parallel_jobs.nim · <span class="hljs-keyword">macro</span> submitOnEvents(events: <span class="hljs-type">varargs</span>[typed], fnCall: typed): untyped</code></li><li><code>+ weave/parallel_jobs.nim · <span class="hljs-keyword">macro</span> submitOnEvent(event: <span class="hljs-type">FlowEvent</span>, fnCall: typed): untyped</code></li><li><code>+ weave/parallel_macros.nim · <span class="hljs-keyword">proc</span> extractEvents(body: <span class="hljs-type">NimNode</span>): <span class="hljs-type">NimNode</span></code></li><li><code>+ weave/parallel_tasks.nim · <span class="hljs-keyword">macro</span> spawnOnEvents(events: <span class="hljs-type">varargs</span>[typed], fnCall: typed): untyped</code></li><li><code>+ weave/parallel_tasks.nim · <span class="hljs-keyword">macro</span> spawnOnEvent(event: <span class="hljs-type">FlowEvent</span>, fnCall: typed): untyped</code></li><li><code>+ weave/runtime.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">AuxiliaryProc</span> = <span class="hljs-keyword">proc</span>() <span class="hljs-meta">{.nimcall, gcsafe.}</span> | <span class="hljs-keyword">proc</span>() <span class="hljs-meta">{.cdecl, gcsafe.}</span></code></li><li><code>+ weave/runtime.nim · <span class="hljs-keyword">proc</span> exit(W: <span class="hljs-keyword">type</span> <span class="hljs-type">Weave</span>, auxiliary: <span class="hljs-type">AuxiliaryProc</span> = <span class="hljs-type">WV_NoAuxiliary</span>)</code></li><li><code>+ weave/scheduler.nim · <span class="hljs-keyword">proc</span> setupWorker()</code></li><li><code>+ weave/scheduler.nim · <span class="hljs-keyword">proc</span> teardownWorker()</code></li><li><code>+ weave/state_machines/dispatch_events.nim · <span class="hljs-keyword">proc</span> nextTask(childTask: <span class="hljs-keyword">static</span> <span class="hljs-type">bool</span>): <span class="hljs-type">Task</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>+ weave/state_machines/dispatch_events.nim · <span class="hljs-keyword">proc</span> declineAll()</code></li><li><code>+ weave/state_machines/dispatch_events.nim · <span class="hljs-keyword">proc</span> dispatchToChildrenAndThieves()</code></li><li><code>+ weave/state_machines/sync.nim · <span class="hljs-keyword">proc</span> sync[T](fv: <span class="hljs-type">FlowVar</span>[T]): T <span class="hljs-meta">{.inline, gcsafe.}</span></code></li><li><code>+ weave/state_machines/sync_scope.nim · <span class="hljs-keyword">template</span> syncScope(body: untyped): untyped</code></li><li><code>+ weave/workers.nim · <span class="hljs-keyword">proc</span> execute(task: <span class="hljs-type">Task</span>) <span class="hljs-meta">{.inline.}</span></code></li></ul></details></section>
-    </div></div></div>
+    </div></div></div><p class="md-link"><a href="/docs/weave/0.4.10/index.md">View Markdown</a></p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -211,6 +212,7 @@
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

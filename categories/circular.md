@@ -1,0 +1,8 @@
+# circular packages
+
+2 packages · 0 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [RingBuffer](https://nimble.eu.org/pkg/RingBuffer.md): Circular buffer implementation
+- [BipBuffer](https://nimble.eu.org/pkg/BipBuffer.md): A Nim implementation of Simon Cooke's Bip Buffer. A type of circular buffer ensuring contiguous blocks of memory · Nim >= 0.19.2

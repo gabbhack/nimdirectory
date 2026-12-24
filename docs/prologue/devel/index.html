@@ -8,6 +8,7 @@
   <title>prologue devel API · Nim Directory</title>
   <meta name="description" content="prologue devel API reference. 50 modules and 525 exported symbols. Source index.">
   <link rel="canonical" href="https://nimble.eu.org/docs/prologue/devel/">
+  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/prologue/devel/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="prologue devel API · Nim Directory">
@@ -26,7 +27,7 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -85,11 +86,11 @@
     <p>Review possible incompatibilities in signatures or manifest requirements.</p>
     
     <details><summary>Inspect changes</summary><ul><li><code>− src/prologue/core/beast/server.nim · <span class="hljs-keyword">proc</span> serveAsync(app: <span class="hljs-type">Prologue</span>, callback: <span class="hljs-keyword">proc</span> (request: <span class="hljs-type">NativeRequest</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.closure, gcsafe.}</span>, ) <span class="hljs-meta">{.inline, async.}</span></code></li><li><code>+ src/prologue/core/beast/server.nim · <span class="hljs-keyword">proc</span> serveAsync(app: <span class="hljs-type">Prologue</span>, callback: <span class="hljs-keyword">proc</span> (request: <span class="hljs-type">NativeRequest</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.closure, gcsafe.}</span>, ) <span class="hljs-meta">{.async.}</span></code></li><li><code>− src/prologue/core/constants.nim · <span class="hljs-keyword">const</span> <span class="hljs-type">PrologueVersion</span> = <span class="hljs-string">&quot;0.6.8&quot;</span></code></li><li><code>+ src/prologue/core/constants.nim · <span class="hljs-keyword">const</span> <span class="hljs-type">PrologueVersion</span> = <span class="hljs-string">&quot;0.6.10&quot;</span></code></li><li><code>− src/prologue/core/context.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">HandlerAsync</span> = <span class="hljs-keyword">proc</span>(ctx: <span class="hljs-type">Context</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.closure, gcsafe.}</span></code></li><li><code>+ src/prologue/core/context.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">HandlerAsync</span> = <span class="hljs-keyword">proc</span>(ctx: <span class="hljs-type">Context</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.closure, gcsafe, asyncRaises.}</span></code></li><li><code>− src/prologue/core/context.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">ErrorHandler</span> = <span class="hljs-keyword">proc</span>(ctx: <span class="hljs-type">Context</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.nimcall, gcsafe.}</span></code></li><li><code>+ src/prologue/core/context.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">ErrorHandler</span> = <span class="hljs-keyword">proc</span>(ctx: <span class="hljs-type">Context</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.nimcall, gcsafe, asyncRaises.}</span></code></li><li><code>− src/prologue/core/context.nim · <span class="hljs-keyword">proc</span> newErrorHandlerTable(initialSize = defaultInitialSize): <span class="hljs-type">ErrorHandlerTable</span></code></li><li><code>+ src/prologue/core/context.nim · <span class="hljs-keyword">proc</span> newErrorHandlerTable(initialSize = tables.defaultInitialSize): <span class="hljs-type">ErrorHandlerTable</span></code></li><li><code>− src/prologue/core/beast/request.nim · <span class="hljs-keyword">type</span> <span class="hljs-type">NativeRequest</span> = httpx.<span class="hljs-type">Request</span></code></li><li><code>− src/prologue/core/beast/request.nim · <span class="hljs-keyword">func</span> hostName(request: <span class="hljs-type">Request</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></li><li><code>− src/prologue/websocket/websocket.nim · <span class="hljs-keyword">proc</span> newWebSocket(ctx: <span class="hljs-type">Context</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">WebSocket</span>]</code></li><li><code>+ src/prologue/core/asyncbackend.nim · <span class="hljs-keyword">const</span> useKairos = asyncBackend == <span class="hljs-string">&quot;chronos&quot;</span> <span class="hljs-keyword">or</span> defined(features.prologue.kairos)</code></li><li><code>+ src/prologue/core/beast/request.nim · <span class="hljs-keyword">proc</span> hostName(request: <span class="hljs-type">Request</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></li></ul></details></section>
-    </div></div></div>
+    </div></div></div><p class="md-link"><a href="/docs/prologue/devel/index.md">View Markdown</a></p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -97,6 +98,7 @@
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

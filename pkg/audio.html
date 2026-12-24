@@ -8,6 +8,7 @@
   <title>audio · Nim Package Directory</title>
   <meta name="description" content="Pure Nim audio encoders and decoders: WAV, FLAC, Vorbis, MP3, AAC, ALAC, AIFF, CAF">
   <link rel="canonical" href="https://nimble.eu.org/pkg/audio.html">
+  <link rel="describedby" href="/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="audio · Nim Package Directory">
@@ -26,7 +27,11 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  
   <link rel="stylesheet" href="/css/insights.css">
+  <link rel="alternate" type="text/markdown" href="/pkg/audio.md">
+  <script type="module" src="/js/context.js"></script>
+
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -63,7 +68,7 @@
     
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:audio"
-           data-pagefind-sort="catalog:165" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+           data-pagefind-sort="catalog:165" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
     <div class="title-line">
       <h1 itemprop="name">audio</h1>
       <meta itemprop="programmingLanguage" content="Nim">
@@ -141,13 +146,21 @@
           
         </div>
       </section>
+      <section class="ai-context" aria-label="Package context">
+        <button type="button" id="copy-context" hidden><svg class="icon"><use href="/img/icons.svg#copy"/></svg>Copy for AI</button>
+        <a id="view-markdown" href="/pkg/audio.md">View Markdown</a>
+        <a href="/pkg/audio/context.md" download="audio-context.md">Download context</a>
+        <a href="/examples/audio.md">Examples.md</a>
+        <small>Copy the package summary or download the available README and indexed API in one file.</small>
+        <span role="status" id="context-status"></span>
+      </section>
       <details class="metadata" open>
         <summary>Package details</summary>
         <dl>
           <dt>Author</dt> <dd>George Lemon</dd>
           <dt>Owner</dt> <dd><a href="/author/nimbase.html">nimbase</a></dd>
           <dt>License</dt> <dd>MPL-2.0</dd>
-          <dt>Last commit</dt> <dd>2026-12-03</dd>
+          <dt>Last commit</dt> <dd>2026-12-23</dd>
           <dt>Stars</dt> <dd>1</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -215,8 +228,42 @@
   <p>Repository created 2026-11-25. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+    <figure class="chart">
+      <figcaption>Stars over time <span>Peak: 1</span></figcaption>
+      <p>Observed GitHub star count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars over time. Peak: 1. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-23: 1</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2026-12-24: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-23</dt><dd>1</dd><dt>2026-12-24</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+    <figure class="chart">
+      <figcaption>Forks over time <span>Peak: 0</span></figcaption>
+      <p>Observed GitHub fork count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Forks over time. Peak: 0. Values below.">
+        
+          <rect x="1" y="100" width="8" height="0"><title>2026-12-23: 0</title></rect>
+        
+          <rect x="11" y="100" width="8" height="0"><title>2026-12-24: 0</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-23</dt><dd>0</dd><dt>2026-12-24</dt><dd>0</dd></dl>
+      </details>
+    </figure>
+  
   <div class="ix"><p>Registered in Nimble on 2026-12-03.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>12</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
-  <p>No historical observations available yet.</p>
+  
 </section>
 
 
@@ -492,6 +539,15 @@ mirrors it too: <code>openMkvMapped</code> plus the per-codec <code>decodePacket
   <span class="hljs-keyword">let</span> at = reader.seek(to)        <span class="hljs-comment"># aligned down to packet boundary</span>
   echo reader.nextPacket().get.pts.get == at.actualTs.get</code></pre>
 <h2 id="readme-roadmap">Roadmap</h2>
+<blockquote>
+<p>[!NOTE]
+Checkpoint: Opus CELT-only decode and AAC encoder Steps D1-D3
+(rate loop, M/S <code>common_window</code>, TNS) have landed — see the
+checked-off entries below and the "Later" notes on what remains.
+Next up: Opus Hybrid decode, AAC encoder Step E (block
+switching), and the smaller completeness items (WavPack stub,
+AIFF/CAF streaming + muxers).</p>
+</blockquote>
 <ul>
 <li><input checked disabled="disabled" type="checkbox" /> Repo, MPL-2.0 license, core (<code>errors</code>, <code>units</code>, <code>audio</code>, <code>io</code>, <code>packet</code>, <code>codecs</code>, <code>formats</code>, <code>metadata</code>)</li>
 <li><input checked disabled="disabled" type="checkbox" /> PCM (20 variants + A-law/mu-law) and WAV (demuxer + muxer)</li>
@@ -505,7 +561,7 @@ intensity-stereo (is-only/MS+IS/auto+IS, long/short/mixed,
 MPEG-1/LSF), short/mixed blocks, VBR, Xing/Info, CRC, all MPEG rates</li>
 <li><input checked disabled="disabled" type="checkbox" /> AAC-LC decoder + ISOMP4 demuxer</li>
 <li><input checked disabled="disabled" type="checkbox" /> ALAC decoder + AIFF/CAF demuxers</li>
-<li><input checked disabled="disabled" type="checkbox" /> MKV/WebM demuxer (Vorbis/FLAC/MP3/AAC/ALAC/PCM decode, Opus demux-only)</li>
+<li><input checked disabled="disabled" type="checkbox" /> MKV/WebM demuxer (Vorbis/FLAC/MP3/AAC/ALAC/PCM/Opus decode)</li>
 <li><input checked disabled="disabled" type="checkbox" /> Streaming WAV: mmap source + 1 MiB byte pool, zero-copy views</li>
 <li><input checked disabled="disabled" type="checkbox" /> MP3 encoder/decoder fuzz harness (<code>tests/tfuzzmp3.nim</code>):
 hostile headers/side-info/Huffman-count/reservoir/configs/bytes,
@@ -516,7 +572,9 @@ SIMD window kernels (SSE2 via <code>nimsimd</code>, scalar fallback,
 <li><input disabled="disabled" type="checkbox" /> Later:<ul>
 <li><input disabled="disabled" type="checkbox" /> WavPack unsupported stub (tested + documented)</li>
 <li><input disabled="disabled" type="checkbox" /> Vorbis encoder</li>
-<li><input disabled="disabled" type="checkbox" /> AAC encoder</li>
+<li><input disabled="disabled" type="checkbox" /> AAC encoder (Steps C-D3 landed: long-only signal path,
+rate loop, M/S common_window, TNS; block switching, PNS,
+intensity pending)</li>
 <li><input disabled="disabled" type="checkbox" /> ALAC encoder</li>
 <li><input disabled="disabled" type="checkbox" /> AIFF muxer</li>
 <li><input disabled="disabled" type="checkbox" /> CAF muxer</li>
@@ -530,9 +588,13 @@ expansion, §4.2.7.6 LTP params, §4.2.7.7–8 LCG + excitation,
 §4.2.7.9 synthesis core, Table-5 frame walker, §4.2.8 stereo
 unmix, §4.2.9 resampler, RFC 7845 §5 Ogg-Opus demux, SILK-only
 end-to-end decode bit-exact vs the reference crate with SNR
-floors vs ffmpeg (resampler is non-normative); AudioError-only
-hostile gates in <code>tests/topus*.nim</code> (17 suites);
-CELT-only decode next) + HE-AAC port
+floors vs ffmpeg (resampler is non-normative); CELT band decode
+(§4.3 energies/TF/spread/dynalloc/PVQ/anti-collapse) and
+CELT-only end-to-end decode (§4.3.6 denormalise, §4.3.7 IMDCT +
+overlap-add, §4.3.7.1 post-filter, §4.3.7.2 de-emphasis;
+77/72 dB SNR vs ffmpeg on the WebM fixture); AudioError-only
+hostile gates in <code>tests/topus*.nim</code> (22 suites);
+Hybrid decode next) + HE-AAC port
 (fixture/matrix validation). Spec:
 <a href="https://tools.ietf.org/rfc/rfc6716.txt">RFC 6716</a>,
 <a href="https://tools.ietf.org/rfc/rfc7845.txt">RFC 7845</a>,
@@ -577,7 +639,7 @@ the Opus decoder (TOC/framing, OpusHead, range coder, SILK/CELT).</li>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -585,6 +647,7 @@ the Opus decoder (TOC/framing, OpusHead, range coder, SILK/CELT).</li>
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

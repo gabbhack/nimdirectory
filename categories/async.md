@@ -1,0 +1,92 @@
+# async packages
+
+86 packages · 17 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [happyx](https://nimble.eu.org/pkg/happyx.md): Macro-oriented full-stack web-framework written with ♥ · stable v4.7.4 · Nim >= 1.6.14
+- [chronos](https://nimble.eu.org/pkg/chronos.md): An efficient library for asynchronous programming · Nim >= 1.6.16
+- [telebot](https://nimble.eu.org/pkg/telebot.md): Async Telegram Bot API Client · stable 2025.02.22 · Nim >= 1.6.2
+- [asynctools](https://nimble.eu.org/pkg/asynctools.md): Various asynchronous tools for Nim · Nim >= 0.19.4
+- [reactor](https://nimble.eu.org/pkg/reactor.md): Asynchronous networking engine for Nim · Nim >= 0.17.0
+- [websocket](https://nimble.eu.org/pkg/websocket.md): websockets for nim · stable v0.5.2 · Nim >= 0.13.0
+- [nimgram](https://nimble.eu.org/pkg/nimgram.md): MTProto client written in Nim · Nim >= 1.6.6
+- [asyncpg](https://nimble.eu.org/pkg/asyncpg.md): Asynchronous PostgreSQL driver for Nim Language. · Nim >= 0.16.0
+- [akane](https://nimble.eu.org/pkg/akane.md): The Nim asynchronous web framework. · stable 0.2.0
+- [asyncthreadpool](https://nimble.eu.org/pkg/asyncthreadpool.md): Awaitable threadpool · Nim >= 1.4.2
+- [yasync](https://nimble.eu.org/pkg/yasync.md): Yet another async/await for Nim · Nim >= 2.2
+- [geminim](https://nimble.eu.org/pkg/geminim.md): Simple async Gemini server · Nim >= 1.4.0
+- [nimgo](https://nimble.eu.org/pkg/nimgo.md): Asynchronous Library Inspired by Go's goroutines, for Nim · stable v0.0.8 · Nim >= 2.0.2
+- [nimsync](https://nimble.eu.org/pkg/nimsync.md): Production-ready async runtime with lock-free SPSC channels (615M ops/sec, 31ns P99) · stable v1.1.0 · Nim >= 2.0.0
+- [asyncdocker](https://nimble.eu.org/pkg/asyncdocker.md): Asynchronous docker client written by Nim-lang
+- [amysql](https://nimble.eu.org/pkg/amysql.md): Async MySQL Connector write in pure Nim. · stable v0.8.0 · Nim >= 1.3.1
+- [microasynchttpserver](https://nimble.eu.org/pkg/microasynchttpserver.md): A thin asynchronous HTTP server library, API compatible with Nim's built-in asynchttpserver. · stable 0.11.0 · Nim >= 1.6.12
+- [servy](https://nimble.eu.org/pkg/servy.md): a down to earth webframework in nim · Nim >= 1.0.0
+- [nim\_telegram\_bot](https://nimble.eu.org/pkg/nim_telegram_bot.md): Generic Configurable Telegram Bot for Nim, with builtin basic functionality and Plugins · stable 0.4.5 · Nim >= 0.18.0
+- [httpkit](https://nimble.eu.org/pkg/httpkit.md): An efficient HTTP tool suite written in pure nim. Help you to write HTTP services or clients via TCP, UDP, or even Unix Domain socket, etc. · Nim >= 0.17.0
+- [sunk](https://nimble.eu.org/pkg/sunk.md): Few async tools for nim (then, catch, finally, and more) · stable v0.1.2 · Nim >= 1.6.8
+- [asyncIters](https://nimble.eu.org/pkg/asyncIters.md): Async iterators. Able to both await futures and yield values · stable v1.3.0 · Nim >= 1.4.0
+- [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.0.2 · Nim >= 2.0.0
+- [asyncredis](https://nimble.eu.org/pkg/asyncredis.md): Pure Nim asyncronous driver for Redis DB · Nim >= 2.0
+- [asynctest](https://nimble.eu.org/pkg/asynctest.md): Test asynchronous code
+- [at](https://nimble.eu.org/pkg/at.md): A powerful, lightweight tool to execute code later
+- [openstreetmap](https://nimble.eu.org/pkg/openstreetmap.md): OpenStreetMap API Lib for Nim · stable 0.2.0 · Nim >= 0.20.0
+- [asyncmysql](https://nimble.eu.org/pkg/asyncmysql.md): Asynchronous MySQL connector written in pure Nim · stable 0.4.3 · Nim >= 0.17.0
+- [downit](https://nimble.eu.org/pkg/downit.md): An asynchronous donwload system. · stable 0.3.3 · Nim >= 1.6.4
+- [nserve](https://nimble.eu.org/pkg/nserve.md): A lightweight zero-deps, async HTTP file server with uploads · stable v1.0.4 · Nim >= 2.0.0
+- [osrm](https://nimble.eu.org/pkg/osrm.md): Open Source Routing Machine for OpenStreetMap API Lib and App · stable 0.1.5 · Nim >= 0.20.0
+- [webdavclient](https://nimble.eu.org/pkg/webdavclient.md): WebDAV Client for Nim · stable 0.2.0 · Nim >= 2.0.0
+- [iori](https://nimble.eu.org/pkg/iori.md): Async file I/O through io\_uring · Nim >= 2.0.16
+- [node](https://nimble.eu.org/pkg/node.md): Library for async programming and communication. This Library uses a future/promise, non-blocking I/O model based on libuv. · Nim >= 0.17.1
+- [async\_postgres](https://nimble.eu.org/pkg/async_postgres.md): Async PostgreSQL client · stable v0.6.1 · Nim >= 2.2.4
+- [joubako](https://nimble.eu.org/pkg/joubako.md): Async HTTP, WebSocket, and IPC client for Nim with native await, typed errors, retries, streaming, and TLS. · stable v0.2.6 · Nim >= 2.2.0
+- [asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md): Thread-safe channels for chronos · Nim >= 2.0.14
+- [kairos](https://nimble.eu.org/pkg/kairos.md): Multi-threaded chronos HTTP server with httpx-compatible API · stable v0.1.1 · Nim >= 2.2.0
+- [steam](https://nimble.eu.org/pkg/steam.md): Steam API Client for Nim · Nim >= 0.20.0
+- [gemini](https://nimble.eu.org/pkg/gemini.md): Building blocks for making async Gemini servers · Nim >= 1.4.2
+- [georefar](https://nimble.eu.org/pkg/georefar.md): GeoRef Argentina Government MultiSync API Client for Nim · stable 0.1.5 · Nim >= 1.4.8
+- [hyps](https://nimble.eu.org/pkg/hyps.md): An async pub/sub client and server · stable v0.1.1 · Nim >= 2.2.0
+- [itchio](https://nimble.eu.org/pkg/itchio.md): itch.io API Client for Nim · Nim >= 0.20.0
+- [mailclient](https://nimble.eu.org/pkg/mailclient.md): IMAP and POP3 client library with sync and async API support · Nim >= 2.0.0
+- [amqpstats](https://nimble.eu.org/pkg/amqpstats.md): Pure Nim library to read AMQP stats via management plugin API · Nim >= 2.0.0
+- [asyncpythonfile](https://nimble.eu.org/pkg/asyncpythonfile.md): High level, asynchronous file API mimicking Python's file interface.
+- [brokers](https://nimble.eu.org/pkg/brokers.md): Type-safe, thread-local, decoupled messaging patterns for Nim · Nim >= 2.2.4
+- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.0.2 · Nim >= 2.0.0
+- [networkutils](https://nimble.eu.org/pkg/networkutils.md): Various networking utils · Nim >= 2.0
+- [nimbooru](https://nimble.eu.org/pkg/nimbooru.md): Basic wrapper for APIs of various Boorus · Nim >= 1.6.0
+- [nominatim](https://nimble.eu.org/pkg/nominatim.md): OpenStreetMap Nominatim API Lib for Nim · stable 0.1.5 · Nim >= 0.20.0
+- [overpass](https://nimble.eu.org/pkg/overpass.md): OpenStreetMap Overpass API Lib · stable 0.2.5 · Nim >= 0.20.0
+- [unsplash](https://nimble.eu.org/pkg/unsplash.md): Unsplash API Client for Nim · stable 0.1.0 · Nim >= 0.19.0
+- [valkey](https://nimble.eu.org/pkg/valkey.md): Pure Nim async client for Valkey (Redis-compatible database), forked from nim-lang/redis · Nim >= 2.0.0
+- [argon2\_highlevel](https://nimble.eu.org/pkg/argon2_highlevel.md): A high-level Nim Argon2 password hashing library · stable 1.0.0 · Nim >= 1.6.2
+- [chronos\_file](https://nimble.eu.org/pkg/chronos_file.md): Asynchronous file I/O for chronos · stable v0.3.0 · Nim >= 2.0.16
+- [metronome](https://nimble.eu.org/pkg/metronome.md): Metronome is a Nim library for time-based job scheduling supporting cron jobs, systemd-style timers, interval-based timers, and one-shot tasks. · stable v0.5.2 · Nim >= 2.2.10
+- [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0
+- [nimflux](https://nimble.eu.org/pkg/nimflux.md): InfluxDB API client library · stable v1.0.3 · Nim >= 1.4.2
+- [stagecoach](https://nimble.eu.org/pkg/stagecoach.md): HTTP/1.1 server on the stagelane M:N async runtime (HTTP only on this branch) · Nim >= 2.2.0
+- [usigar](https://nimble.eu.org/pkg/usigar.md): USIG Argentina Government MultiSync API Client for Nim · stable 0.1.5 · Nim >= 0.19.0
+- [chronos\_dnsc](https://nimble.eu.org/pkg/chronos_dnsc.md): DNS client implementation using chronos · stable v0.2.0 · Nim >= 1.6.16
+- [chronos\_smtp](https://nimble.eu.org/pkg/chronos_smtp.md): SMTP client implementation using chronos in Nim · stable v0.8.0 · Nim >= 2.0.16
+- [nimdtp](https://nimble.eu.org/pkg/nimdtp.md): Modern networking interfaces for Nim. · Nim >= 2.0.0
+- [saucenao-nim](https://nimble.eu.org/pkg/saucenao-nim.md): Asynchronous Nim wrapper for SauceNAO's API · Nim >= 1.6.10
+- [telenim](https://nimble.eu.org/pkg/telenim.md): A high-level async TDLib wrapper for Nim · Nim >= 1.2.0
+- [async\_kafka](https://nimble.eu.org/pkg/async_kafka.md): Async Kafka client · Nim >= 2.2.8
+- [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md): IRC client, protocol, SASL, DCC and XDCC support for the CPS Nim runtime · Nim >= 2.0.0
+- [cps\_quic](https://nimble.eu.org/pkg/cps_quic.md): QUIC transport implementation for the CPS Nim runtime · stable v2.0.2 · Nim >= 2.0.0
+- [cps\_tls](https://nimble.eu.org/pkg/cps_tls.md): Async TLS client and server streams for the CPS Nim runtime · stable v2.0.2 · Nim >= 2.0.0
+- [illview](https://nimble.eu.org/pkg/illview.md): Retained-mode, Turbo Vision-inspired TUI widget framework on chronos, with a declarative DSL and typed nim-brokers events · Nim >= 2.2.4
+- [open\_elevation](https://nimble.eu.org/pkg/open_elevation.md): OpenStreetMap Elevation API MultiSync Client for Nim · stable 0.1.5 · Nim >= 0.20.0
+- [seriesdetiempoar](https://nimble.eu.org/pkg/seriesdetiempoar.md): Series de Tiempo de Argentina Government MultiSync API Client for Nim · Nim >= 0.19.0
+- [simplestatsdclient](https://nimble.eu.org/pkg/simplestatsdclient.md): Pure nim interface library to send data to any StatsD compatible daemon · Nim >= 2.0.0
+- [Radiance](https://nimble.eu.org/pkg/Radiance.md): A fully asynchronous PostgreSQL, MySQL and MariaDB driver for Nim 2 · Nim >= 2.0.0
+- [artemis](https://nimble.eu.org/pkg/artemis.md): A simple Nim server for the Gemini protocol. Forked from geminim
+- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.
+- [prx](https://nimble.eu.org/pkg/prx.md): universal proxy client and server library for Nim · Nim >= 2.0.0
+- [tonalli](https://nimble.eu.org/pkg/tonalli.md): Asynchronous I/O framework for Nim with deterministic simulation testing
+- [yukiko](https://nimble.eu.org/pkg/yukiko.md): The Nim GUI asynchronous framework based on SDL2.
+- [asyncproc](https://nimble.eu.org/pkg/asyncproc.md): Flexible child process spawner with strong async features (archived) · stable v0.4.4 · Nim >= 2.0.2
+- [shellcmd](https://nimble.eu.org/pkg/shellcmd.md): Collection of Terminal commands to be used inside nim (archived) · stable v0.2.1 · Nim >= 2.0.2
+- [asyncanything](https://nimble.eu.org/pkg/asyncanything.md): make anything async \[to be honest, fake async\] (archived) · Nim >= 1.5.1
+- [asyncsync](https://nimble.eu.org/pkg/asyncsync.md): Async primitives working on std/asyncdispatch (archived) · stable v0.5.0 · Nim >= 2.0.2
+- [asyncio](https://nimble.eu.org/pkg/asyncio.md): Async files and streams tools (archived) · stable v0.6.1 · Nim >= 2.0.2
+- [tm\_client](https://nimble.eu.org/pkg/tm_client.md): TwineMedia API client library for Nim (archived) · Nim >= 1.4.6

@@ -1,0 +1,121 @@
+# parser packages
+
+115 packages · 22 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [cligen](https://nimble.eu.org/pkg/cligen.md): Infer & generate command-line interface/option/argument parsers · stable 1.13.2 · Nim >= 1.4.0
+- [nimterop](https://nimble.eu.org/pkg/nimterop.md): Nimterop makes C/C++ interop within Nim seamless · Nim >= 0.20.2
+- [npeg](https://nimble.eu.org/pkg/npeg.md): PEG (Parsing Expression Grammars) string matching library for Nim · Nim >= 0.19.0
+- [nimly](https://nimble.eu.org/pkg/nimly.md): Lexer Generator and Parser Generator as a Macro Library in Nim. · Nim >= 1.4.0
+- [bali](https://nimble.eu.org/pkg/bali.md): Bali is an embeddable JavaScript engine written in Nim from scratch. · stable 0.8.3 · Nim >= 2.2.0
+- [jsmn](https://nimble.eu.org/pkg/jsmn.md): Jsmn - a world fastest JSON parser - in pure Nim · stable 0.2 · Nim >= 0.19.4
+- [toml\_serialization](https://nimble.eu.org/pkg/toml_serialization.md): Flexible TOML serialization \[not\] relying on run-time type information · stable v0.2.20 · Nim >= 2.2.14
+- [nmark](https://nimble.eu.org/pkg/nmark.md): fast markdown parser · Nim >= 1.4.4
+- [treesitter](https://nimble.eu.org/pkg/treesitter.md): Nim wrapper of the tree-sitter incremental parsing library
+- [treesitter\_agda](https://nimble.eu.org/pkg/treesitter_agda.md): Nim wrapper for Agda language support within tree-sitter
+- [treesitter\_bash](https://nimble.eu.org/pkg/treesitter_bash.md): Nim wrapper for Bash language support within tree-sitter
+- [treesitter\_c](https://nimble.eu.org/pkg/treesitter_c.md): Nim wrapper for C language support within tree-sitter
+- [treesitter\_c\_sharp](https://nimble.eu.org/pkg/treesitter_c_sharp.md): Nim wrapper for C# language support within tree-sitter
+- [treesitter\_cpp](https://nimble.eu.org/pkg/treesitter_cpp.md): Nim wrapper for C++ language support within tree-sitter
+- [treesitter\_css](https://nimble.eu.org/pkg/treesitter_css.md): Nim wrapper for CSS language support within tree-sitter
+- [treesitter\_go](https://nimble.eu.org/pkg/treesitter_go.md): Nim wrapper for Go language support within tree-sitter
+- [treesitter\_haskell](https://nimble.eu.org/pkg/treesitter_haskell.md): Nim wrapper for Haskell language support within tree-sitter
+- [treesitter\_html](https://nimble.eu.org/pkg/treesitter_html.md): Nim wrapper for HTML language support within tree-sitter
+- [treesitter\_java](https://nimble.eu.org/pkg/treesitter_java.md): Nim wrapper for Java language support within tree-sitter
+- [treesitter\_javascript](https://nimble.eu.org/pkg/treesitter_javascript.md): Nim wrapper for Javascript language support within tree-sitter
+- [treesitter\_ocaml](https://nimble.eu.org/pkg/treesitter_ocaml.md): Nim wrapper for OCaml language support within tree-sitter
+- [treesitter\_php](https://nimble.eu.org/pkg/treesitter_php.md): Nim wrapper for PHP language support within tree-sitter
+- [treesitter\_python](https://nimble.eu.org/pkg/treesitter_python.md): Nim wrapper for Python language support within tree-sitter
+- [treesitter\_ruby](https://nimble.eu.org/pkg/treesitter_ruby.md): Nim wrapper for Ruby language support within tree-sitter
+- [treesitter\_rust](https://nimble.eu.org/pkg/treesitter_rust.md): Nim wrapper for Rust language support within tree-sitter
+- [treesitter\_scala](https://nimble.eu.org/pkg/treesitter_scala.md): Nim wrapper for Scala language support within tree-sitter
+- [treesitter\_typescript](https://nimble.eu.org/pkg/treesitter_typescript.md): Nim wrapper for Typescript language support within tree-sitter
+- [xml](https://nimble.eu.org/pkg/xml.md): Pure Nim XML parser · stable 0.1.5 · Nim >= 1.0.4
+- [bowdy](https://nimble.eu.org/pkg/bowdy.md): A CSS preprocessor. Alternative to SassC and DartSass · stable 0.3.0 · Nim >= 2.0.0
+- [kdl](https://nimble.eu.org/pkg/kdl.md): KDL document language Nim implementation · stable 2.0.3 · Nim >= 1.6.0
+- [wave](https://nimble.eu.org/pkg/wave.md): wave is a tiny WAV sound module · stable v1.0.0 · Nim >= 1.0.4
+- [parlexgen](https://nimble.eu.org/pkg/parlexgen.md): A Parser/Lexer Generator. · Nim >= 1.6.6
+- [semver](https://nimble.eu.org/pkg/semver.md): Semantic versioning parser for Nim. Allows the parsing of version strings into objects and the comparing of version objects. · stable v1.2.3 · Nim >= 1.0.0
+- [redisparser](https://nimble.eu.org/pkg/redisparser.md): RESP(REdis Serialization Protocol) Serialization for Nim · Nim >= 0.18.0
+- [clapfn](https://nimble.eu.org/pkg/clapfn.md): A fast and simple command line argument parser inspired by Python's argparse. · Nim >= 1.2.0
+- [combparser](https://nimble.eu.org/pkg/combparser.md): A parser combinator library for easy generation of complex parsers · Nim >= 0.19.0
+- [gemmaJSON](https://nimble.eu.org/pkg/gemmaJSON.md): json parsing library based on bindings of simdjson · Nim >= 2.0.0
+- [beautifulparser](https://nimble.eu.org/pkg/beautifulparser.md): Simple parser for HTML · stable 0.1.6 · Nim >= 1.0.0
+- [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
+- [readfq](https://nimble.eu.org/pkg/readfq.md): Wrapper for Heng Li's kseq · Nim >= 0.19
+- [glossolalia](https://nimble.eu.org/pkg/glossolalia.md): A DSL for quickly writing parsers
+- [htsparse](https://nimble.eu.org/pkg/htsparse.md): Nim wrappers for tree-sitter parser grammars · Nim >= 1.6.0
+- [marvdown](https://nimble.eu.org/pkg/marvdown.md): A stupid simple Markdown library · stable 0.2.7 · Nim >= 2.0.0
+- [sim](https://nimble.eu.org/pkg/sim.md): Parse config by defining an object · stable 0.2.2 · Nim >= 1.6.0
+- [bson](https://nimble.eu.org/pkg/bson.md): BSON Binary JSON Serialization · stable v1.1.2 · Nim >= 1.0.0
+- [jq](https://nimble.eu.org/pkg/jq.md): Fast JSON parser · Nim >= 1.6.6
+- [nimhuml](https://nimble.eu.org/pkg/nimhuml.md): A Nim implementation of HUML (Human-Oriented Markup Language) parser and serializer · stable v0.2.0 · Nim >= 2.0.0
+- [datetime\_parse](https://nimble.eu.org/pkg/datetime_parse.md): parse datetime from various resources · Nim >= 1.2.0
+- [nimkdl](https://nimble.eu.org/pkg/nimkdl.md): KDL 2.0 document parser with 100% spec compliance (670/670 tests) · stable v2.2.0 · Nim >= 2.0.0
+- [treestand](https://nimble.eu.org/pkg/treestand.md): A full tree-sitter (parser generator) clone/re-implementation for nim with powerful macros. · stable 0.4.1 · Nim >= 2.0.0
+- [commandant](https://nimble.eu.org/pkg/commandant.md): Commandant is a simple to use library for parsing command line arguments. Commandant is ideal for writing terminal applications, with support for flags, options, subcommands, and custom exit options. · stable 0.15.0 · Nim >= 1.0.0
+- [opendocs](https://nimble.eu.org/pkg/opendocs.md): Document readers and writers: DOCX, PDF, RTF, ODT, TXT, XLSX, PPTX · Nim >= 2.0.0
+- [slimdown](https://nimble.eu.org/pkg/slimdown.md): Nim module that converts Markdown text to HTML using only regular expressions. Based on jbroadway's Slimdown. · Nim >= 0.14.3
+- [configparser](https://nimble.eu.org/pkg/configparser.md): pure Ini configurations parser · Nim >= 0.18.0
+- [margrave](https://nimble.eu.org/pkg/margrave.md): dialect of Markdown in pure Nim with focus on HTML output · stable v0.4.0 · Nim >= 1.0.4
+- [sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md): A generic syntax highlighter, tokenizer, parser and AST explorer · Nim >= 2.0.0
+- [htmlparser](https://nimble.eu.org/pkg/htmlparser.md): Parse a HTML document in Nim. · stable v0.1.0 · Nim >= 1.6.0
+- [pape](https://nimble.eu.org/pkg/pape.md): Pure Nim PE parsing library · Nim >= 1.6.6
+- [url](https://nimble.eu.org/pkg/url.md): A high-performance, SIMD-accelerated URL parser based on the WHATWG standard. · stable 0.1.9 · Nim >= 2.2.0
+- [dfkup](https://nimble.eu.org/pkg/dfkup.md): A scripting language with VM + JIT compiler · Nim >= 2.2.0
+- [nimpath](https://nimble.eu.org/pkg/nimpath.md): Interface to libxml2's XPath parser · stable v0.1.10 · Nim >= 1.6.10
+- [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md): CLI argument parser, featureful wrapper over std/parseopt · stable v0.3.3 · Nim >= 2.2.10
+- [geecode](https://nimble.eu.org/pkg/geecode.md): G-Code parser · Nim >= 1.6.0
+- [xmldomparser](https://nimble.eu.org/pkg/xmldomparser.md): Parses an XML Document into a XML DOM Document representation. · Nim >= 0.19.0
+- [antlr4nim](https://nimble.eu.org/pkg/antlr4nim.md): Nim interface to ANTLR4 listener/visitor via jsffi · stable v0.1.0 · Nim >= 1.4.2
+- [etf](https://nimble.eu.org/pkg/etf.md): ETF (Erlang Term Format) library for nim · Nim >= 1.0.0
+- [fastpnm](https://nimble.eu.org/pkg/fastpnm.md): fast PNM (.pbm .pgm .ppm) parser · stable 0.4.0 · Nim >= 1.6.14
+- [holst](https://nimble.eu.org/pkg/holst.md): A parser for Jupyter notebooks. · Nim >= 1.4.4
+- [mcmurry](https://nimble.eu.org/pkg/mcmurry.md): A module for generating lexer/parser. · Nim >= 1.0.4
+- [nap](https://nimble.eu.org/pkg/nap.md): Argument parser · stable v5.2.0 · Nim >= 2.0.0
+- [newfix](https://nimble.eu.org/pkg/newfix.md): FIX Protocol optimized parser (Financial Information eXchange) · Nim >= 1.4.4
+- [parsegemini](https://nimble.eu.org/pkg/parsegemini.md): Library for parsing text/gemini · Nim >= 1.2.0
+- [parselicense](https://nimble.eu.org/pkg/parselicense.md): Parse Standard SPDX Licenses from string to Enum · Nim >= 1.2.0
+- [rconv](https://nimble.eu.org/pkg/rconv.md): Universal Rhythm-Game File parser and converter · stable v0.1.0 · Nim >= 1.6.0
+- [urlon](https://nimble.eu.org/pkg/urlon.md): URL Object Notation implemented in Nim · stable v0.1 · Nim >= 1.6.6
+- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.0 · Nim >= 1.6.0
+- [abif](https://nimble.eu.org/pkg/abif.md): Parser for ABIF traces (output of capillary DNA sequencing machines) · stable 0.3.0 · Nim >= 2.2.0
+- [emailparser](https://nimble.eu.org/pkg/emailparser.md): Email parser to JsonNode based on Cyrus JMAP parser · Nim >= 1.9.3
+- [getopty](https://nimble.eu.org/pkg/getopty.md): POSIX compliant command line parser · stable v1.0.0
+- [multipart](https://nimble.eu.org/pkg/multipart.md): A simple multipart parser · Nim >= 2.0.0
+- [mysqlparser](https://nimble.eu.org/pkg/mysqlparser.md): An efficient packet parser for MySQL Client/Server Protocol. Help you to write Mysql communication in either BLOCKIONG-IO or NON-BLOCKING-IO. · stable 0.2.0 · Nim >= 0.19
+- [nclap](https://nimble.eu.org/pkg/nclap.md): A simple clap-like command line argument parser written in Nim · Nim >= 2.0.4
+- [cirru\_parser](https://nimble.eu.org/pkg/cirru_parser.md): Parser for Cirru syntax · stable v0.3.0 · Nim >= 0.20.0
+- [css](https://nimble.eu.org/pkg/css.md): CSS parser and validator · Nim >= 1.0.0
+- [lrparser](https://nimble.eu.org/pkg/lrparser.md): A SLR parser written in Nim with compile-time and run-time grammar generation. · Nim >= 1.4.0
+- [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md): A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti… (Nimony)
+- [Espirit](https://nimble.eu.org/pkg/Espirit.md): Parser for Morrowind's .esp/.esm modding files · stable v1.0.0 · Nim >= 1.4.0
+- [cozywavparser](https://nimble.eu.org/pkg/cozywavparser.md): Basic WAV file header parser · stable v0.1.0 · Nim >= 2.0.0
+- [easyargs](https://nimble.eu.org/pkg/easyargs.md): Dead simple data-oriented argument parsing for Nim. · Nim >= 1.16.0
+- [editorconfig](https://nimble.eu.org/pkg/editorconfig.md): A parser for EditorConfig · stable v0.1.1 · Nim >= 2.0.0
+- [holo\_json](https://nimble.eu.org/pkg/holo_json.md): fork of jsony for use in applications · Nim >= 2.0.0
+- [marky](https://nimble.eu.org/pkg/marky.md): A Markdown subset parser with a node tree and HTML renderer. · Nim >= 2.2.4
+- [streamfix](https://nimble.eu.org/pkg/streamfix.md): FIX Protocol streaming parser (Financial Information eXchange) · Nim >= 1.4.2
+- [NimMarc](https://nimble.eu.org/pkg/NimMarc.md): Marc21 parser for Nimlang · Nim >= 1.0.0
+- [narser](https://nimble.eu.org/pkg/narser.md): A small lightweight combinational parsing library in nim · Nim >= 2.2.10
+- [niMIDI](https://nimble.eu.org/pkg/niMIDI.md): MIDI file parser in Nim, for Nim · Nim >= 2.0.0
+- [nimAdif](https://nimble.eu.org/pkg/nimAdif.md): An Amateur Data Interchange Format (ADIF) formatter and parser. · stable 0.1.2 · Nim >= 2.0.2
+- [nimony\~aoughwl\~http](https://nimble.eu.org/pkg/nimony~aoughwl~http.md): Transport-free HTTP helpers for nimony: headers, URL/query/form codecs, request parsing, typed methods and status codes, response building, chunked-transfer codec. No socket loop — backs any transpor… (Nimony)
+- [osureplay](https://nimble.eu.org/pkg/osureplay.md): osu! replay parser · Nim >= 0.16.0
+- [parseFixed](https://nimble.eu.org/pkg/parseFixed.md): Parse fixed-width fields within lines of text (complementary to parsecsv) · stable 0.1.2
+- [readfx](https://nimble.eu.org/pkg/readfx.md): FASTX parser for SeqFu (klib) · stable v0.9.0 · Nim >= 2.2.0
+- [sonaliwan](https://nimble.eu.org/pkg/sonaliwan.md): Parser is a syntaxtic analyzer based on a formal grammar. It verifies that a string adheres to defined rules and generates its syntax tree. It is lightweight, extensible, and suitable for analyzing t… · Nim >= 2.2.10
+- [toon](https://nimble.eu.org/pkg/toon.md): Nim implementation of TOON (Token-Oriented Object Notation): compact, human-readable JSON serialization and parsing for AI and LLM prompt workflows. · Nim >= 2.2.0
+- [usu](https://nimble.eu.org/pkg/usu.md): usu stores usu · Nim >= 2.0.0
+- [yyjson](https://nimble.eu.org/pkg/yyjson.md): Thin Nim bindings for yyjson with a small idiomatic high-level API · Nim >= 2.0.0
+- [chame](https://nimble.eu.org/pkg/chame.md): Standards-compliant HTML5 parser in Nim · Nim >= 1.6.10
+- [gemf](https://nimble.eu.org/pkg/gemf.md): Library for reading GEMF map tile stores
+- [iniplus](https://nimble.eu.org/pkg/iniplus.md): An extended INI parser for Nim. · Nim >= 2.0.0
+- [nesm](https://nimble.eu.org/pkg/nesm.md): A macro for generating \[de\]serializers for given objects · Nim >= 1.4.8
+- [scfg](https://nimble.eu.org/pkg/scfg.md): Simple configuration file format (scfg) parser
+- [sparc](https://nimble.eu.org/pkg/sparc.md): Schema Parser for Arguments and Commands.
+- [honeycomb](https://nimble.eu.org/pkg/honeycomb.md): A dead simple, no-nonsense parser combinator library written in pure Nim. (archived) · stable v0.1.2 · Nim >= 1.6.0
+- [lilt](https://nimble.eu.org/pkg/lilt.md): Parsing language (archived) · Nim >= 0.17.2
+- [ada](https://nimble.eu.org/pkg/ada.md): High-level Nim wrapper over ada-url, a high-performance, spec-compliant WHATWG URL parser written in C++. (archived) · stable 1.0.0 · Nim >= 2.0.0
+- [fushin](https://nimble.eu.org/pkg/fushin.md): Fetch fushinsha serif data and save as csv files (archived) · stable v0.0.0 · Nim >= 1.6.6

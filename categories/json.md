@@ -1,0 +1,65 @@
+# json packages
+
+59 packages · 8 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [jsony](https://nimble.eu.org/pkg/jsony.md): A loose, direct to object json parser with hooks. · stable 1.1.6 · Nim >= 1.4.0
+- [chronicles](https://nimble.eu.org/pkg/chronicles.md): A crafty implementation of structured logging for Nim · stable v0.12.4 · Nim >= 2.0.16
+- [json\_rpc](https://nimble.eu.org/pkg/json_rpc.md): Nim library for implementing JSON-RPC clients and servers · stable v0.8.0 · Nim >= 2.2.14
+- [packedjson](https://nimble.eu.org/pkg/packedjson.md): packedjson is an alternative Nim implementation for JSON. The JSON is essentially kept as a single string in order to save memory over a more traditional tree representation. · Nim >= 0.18.1
+- [jsmn](https://nimble.eu.org/pkg/jsmn.md): Jsmn - a world fastest JSON parser - in pure Nim · stable 0.2 · Nim >= 0.19.4
+- [nimjson](https://nimble.eu.org/pkg/nimjson.md): nimjson generates nim object definitions from json documents. · stable v3.3.0 · Nim >= 1.4.0
+- [json\_serialization](https://nimble.eu.org/pkg/json_serialization.md): Flexible JSON serialization not relying on run-time type information · stable v0.5.1 · Nim >= 2.0.16
+- [jsonschema](https://nimble.eu.org/pkg/jsonschema.md): JSON schema validation and creation. · Nim >= 0.18.0
+- [flatdb](https://nimble.eu.org/pkg/flatdb.md): small/tiny, flatfile, jsonl based, inprogress database for nim · Nim >= 0.17.0
+- [nerve](https://nimble.eu.org/pkg/nerve.md): A RPC framework for building web APIs · stable 0.3.0 · Nim >= 0.19.6
+- [samson](https://nimble.eu.org/pkg/samson.md): Implementation of JSON5. · Nim >= 0.20.0
+- [sunny](https://nimble.eu.org/pkg/sunny.md): JSON in Nim with Go-like field tags · stable 0.1.10 · Nim >= 2.0.0
+- [gemmaJSON](https://nimble.eu.org/pkg/gemmaJSON.md): json parsing library based on bindings of simdjson · Nim >= 2.0.0
+- [sam](https://nimble.eu.org/pkg/sam.md): Fast and just works JSON-Binding for Nim · stable 0.1.17 · Nim >= 0.20
+- [serde](https://nimble.eu.org/pkg/serde.md): Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json. · stable v1.2.3
+- [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
+- [simpledb](https://nimble.eu.org/pkg/simpledb.md): A simple NoSQL JSON document database · stable v0.1.2 · Nim >= 2.0.0
+- [bson](https://nimble.eu.org/pkg/bson.md): BSON Binary JSON Serialization · stable v1.1.2 · Nim >= 1.0.0
+- [jq](https://nimble.eu.org/pkg/jq.md): Fast JSON parser · Nim >= 1.6.6
+- [nimhuml](https://nimble.eu.org/pkg/nimhuml.md): A Nim implementation of HUML (Human-Oriented Markup Language) parser and serializer · stable v0.2.0 · Nim >= 2.0.0
+- [json\_schema\_import](https://nimble.eu.org/pkg/json_schema_import.md): Converts JSON schema definitions to nim types · stable 0.7.0 · Nim >= 2.0.0
+- [jsonob](https://nimble.eu.org/pkg/jsonob.md): JSON / Object mapper · Nim >= 0.14.2
+- [duckdb](https://nimble.eu.org/pkg/duckdb.md): Bindings for DuckDB analytical database · Nim >= 2.2.0
+- [jschema](https://nimble.eu.org/pkg/jschema.md): spec-compliant JSON Schema (draft 2020-12) validator and builder for Nim · Nim >= 2.2.10
+- [jstin](https://nimble.eu.org/pkg/jstin.md): JS {de,}serialization as it says on the tin · Nim >= 0.19.2
+- [jtr](https://nimble.eu.org/pkg/jtr.md): jtr is a commmand of JSON tree viewer with type · stable v0.2.8 · Nim >= 1.6.6
+- [deser\_json](https://nimble.eu.org/pkg/deser_json.md): JSON-Binding for deser · stable v0.2.0 · Nim >= 1.6.0
+- [jdec](https://nimble.eu.org/pkg/jdec.md): Flexible JSON manshal/unmarshal library for nim · Nim >= 0.18.0
+- [jser](https://nimble.eu.org/pkg/jser.md): json de/serializer for tuples and more · Nim >= 0.18.0
+- [jsonfmt](https://nimble.eu.org/pkg/jsonfmt.md): Ridiculously simple and effective JSON formatter. · Nim >= 1.6.10
+- [pantry](https://nimble.eu.org/pkg/pantry.md): Client library for https&#58;//getpantry.cloud/ · Nim >= 1.4.0
+- [urlon](https://nimble.eu.org/pkg/urlon.md): URL Object Notation implemented in Nim · stable v0.1 · Nim >= 1.6.6
+- [couchdbapi](https://nimble.eu.org/pkg/couchdbapi.md): Apache CouchDb driver (REST API) for nim lang. · stable v0.3.1 · Nim >= 2.0.0
+- [jesterjson](https://nimble.eu.org/pkg/jesterjson.md): A Jester web plugin that embeds key information into a JSON object. · stable v1.0.1 · Nim >= 1.0.0
+- [webtokens](https://nimble.eu.org/pkg/webtokens.md): JSON Web Token Library · Nim >= 2.0.0
+- [Kinto](https://nimble.eu.org/pkg/Kinto.md): Kinto Client for Nim · stable 0.2.2
+- [json2xml](https://nimble.eu.org/pkg/json2xml.md): Convert json to xml : JsonNode( comapatible with module json ) To XmlNode (comapatible with module xmltree) · Nim >= 0.10.0
+- [nim\_cjson](https://nimble.eu.org/pkg/nim_cjson.md): cjson wrapper for Nim
+- [p4ztag\_to\_json](https://nimble.eu.org/pkg/p4ztag_to_json.md): Convert Helix Version Control / Perforce (p4) -ztag output to JSON · stable v0.11.1 · Nim >= 0.19.9
+- [shobiz](https://nimble.eu.org/pkg/shobiz.md): Simple structured console messages for Nim applications. · Nim >= 2.0.4
+- [holo\_json](https://nimble.eu.org/pkg/holo_json.md): fork of jsony for use in applications · Nim >= 2.0.0
+- [json\_builder](https://nimble.eu.org/pkg/json_builder.md): Easy and fast generator for valid json in nim · Nim >= 0.13.0
+- [jsony\_plus](https://nimble.eu.org/pkg/jsony_plus.md): An extension of \`jsony\` supporting better hooks, and type creation from schemas · Nim >= 1.0.0
+- [lumber](https://nimble.eu.org/pkg/lumber.md): A JSON logger and prettifier CLI · Nim >= 2.2.10
+- [bouncer](https://nimble.eu.org/pkg/bouncer.md): Zod-style schema validation and parsing for untrusted data · Nim >= 2.0.0
+- [camelize](https://nimble.eu.org/pkg/camelize.md): Convert json node to camelcase · Nim >= 1.2.0
+- [canonicaljson](https://nimble.eu.org/pkg/canonicaljson.md): Canonical JSON according to RFC8785 · stable 1.1.2 · Nim >= 1.0.0
+- [cueconfig](https://nimble.eu.org/pkg/cueconfig.md): Cue configuration with JSON fallback for Nim projects · stable v2.6.0 · Nim >= 2.2.4
+- [flowgarage](https://nimble.eu.org/pkg/flowgarage.md): Artifact and report assembly primitives for FlowBrigade Toolkit workflows. · stable v0.1.1 · Nim >= 2.2.0
+- [json2schema](https://nimble.eu.org/pkg/json2schema.md): Infer a JSON Schema (draft 2020-12) from any JSON value. No real data values are ever copied into the output — only structural and type information. · Nim >= 1.6.0
+- [realdentalcosts](https://nimble.eu.org/pkg/realdentalcosts.md): Client for the Real Dental Costs open data API: U.S. dental price bands by state and what Medicaid paid dentists per CDT code (HHS T-MSIS 2018-2024) · Nim >= 1.6.0
+- [rethinkdb](https://nimble.eu.org/pkg/rethinkdb.md): RethinkDB driver for Nim
+- [toon](https://nimble.eu.org/pkg/toon.md): Nim implementation of TOON (Token-Oriented Object Notation): compact, human-readable JSON serialization and parsing for AI and LLM prompt workflows. · Nim >= 2.2.0
+- [tsv2json](https://nimble.eu.org/pkg/tsv2json.md): Turn TSV file or stream into JSON file or stream · Nim >= 1.0.2
+- [yyjson](https://nimble.eu.org/pkg/yyjson.md): Thin Nim bindings for yyjson with a small idiomatic high-level API · Nim >= 2.0.0
+- [Midas](https://nimble.eu.org/pkg/Midas.md): A friendly JSON library in the spirit of Newtonsoft.Json: a mutable document model, path queries, typed (de)serialization, and errors you can actually debug · Nim >= 1.6.0
+- [csv2json](https://nimble.eu.org/pkg/csv2json.md): Convert CSV files to JSON
+- [eminim](https://nimble.eu.org/pkg/eminim.md): JSON serialization framework (archived) · Nim >= 1.4.0
+- [jsonpak](https://nimble.eu.org/pkg/jsonpak.md): Packed ASTs for compact and efficient JSON representation, with JSON Pointer, JSON Patch support. (archived) · Nim >= 1.9.3

@@ -1,0 +1,8 @@
+# voronoi packages
+
+2 packages · 0 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [delaunator](https://nimble.eu.org/pkg/delaunator.md): Fast 2D Delaunay triangulation. A Nim port of Mapbox/Delaunator. · Nim >= 1.6.12
+- [pixienator](https://nimble.eu.org/pkg/pixienator.md): Helpers for visualizing delaunator with pixie. · Nim >= 1.6.12

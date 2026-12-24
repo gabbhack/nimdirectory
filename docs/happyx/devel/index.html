@@ -8,6 +8,7 @@
   <title>happyx devel API · Nim Directory</title>
   <meta name="description" content="happyx devel API reference. 54 modules and 565 exported symbols. Source index.">
   <link rel="canonical" href="https://nimble.eu.org/docs/happyx/devel/">
+  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/happyx/devel/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nim Directory">
   <meta property="og:title" content="happyx devel API · Nim Directory">
@@ -26,7 +27,7 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  
   <script src="/js/app.js"></script>
   <script type="module" src="/js/compare.js"></script>
   <link rel="stylesheet" href="/css/compare.css">
@@ -85,11 +86,11 @@
     <p>Review possible incompatibilities in signatures or manifest requirements.</p>
     
     <details><summary>Inspect changes</summary><ul><li><code>− src/happyx/bindings/java_types.nim · <span class="hljs-keyword">proc</span> hasHttpMethod(self: <span class="hljs-type">Route</span>, httpMethod: <span class="hljs-type">string</span> | <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] | <span class="hljs-type">openarray</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">bool</span></code></li><li><code>+ src/happyx/bindings/java_types.nim · <span class="hljs-keyword">proc</span> hasHttpMethod(self: <span class="hljs-type">Route</span>, httpMethod: <span class="hljs-type">string</span> | <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] | openArray[<span class="hljs-type">string</span>]): <span class="hljs-type">bool</span></code></li><li><code>− src/happyx/bindings/java_types.nim · <span class="hljs-keyword">proc</span> newHandlerParams(args: <span class="hljs-type">openarray</span>[<span class="hljs-type">string</span>], annotations: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">HandlerParam</span>]</code></li><li><code>+ src/happyx/bindings/java_types.nim · <span class="hljs-keyword">proc</span> newHandlerParams(args: openArray[<span class="hljs-type">string</span>], annotations: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">HandlerParam</span>]</code></li><li><code>− src/happyx/bindings/node_types.nim · <span class="hljs-keyword">proc</span> hasHttpMethod(self: <span class="hljs-type">Route</span>, httpMethod: <span class="hljs-type">string</span> | <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] | <span class="hljs-type">openarray</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">bool</span></code></li><li><code>+ src/happyx/bindings/node_types.nim · <span class="hljs-keyword">proc</span> hasHttpMethod(self: <span class="hljs-type">Route</span>, httpMethod: <span class="hljs-type">string</span> | <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] | openArray[<span class="hljs-type">string</span>]): <span class="hljs-type">bool</span></code></li><li><code>− src/happyx/bindings/node_types.nim · <span class="hljs-keyword">proc</span> newHandlerParams(args: <span class="hljs-type">openarray</span>[<span class="hljs-type">string</span>], annotations: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">HandlerParam</span>]</code></li><li><code>+ src/happyx/bindings/node_types.nim · <span class="hljs-keyword">proc</span> newHandlerParams(args: openArray[<span class="hljs-type">string</span>], annotations: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">HandlerParam</span>]</code></li><li><code>− src/happyx/bindings/python_types.nim · <span class="hljs-keyword">proc</span> newHandlerParams(args: <span class="hljs-type">openarray</span>[<span class="hljs-type">string</span>], annotations: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">HandlerParam</span>]</code></li><li><code>+ src/happyx/bindings/python_types.nim · <span class="hljs-keyword">proc</span> newHandlerParams(args: openArray[<span class="hljs-type">string</span>], annotations: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">HandlerParam</span>]</code></li><li><code>− src/happyx/bindings/python_types.nim · <span class="hljs-keyword">proc</span> hasHttpMethod(self: <span class="hljs-type">Route</span>, httpMethod: <span class="hljs-type">string</span> | <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] | <span class="hljs-type">openarray</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">bool</span></code></li><li><code>+ src/happyx/bindings/python_types.nim · <span class="hljs-keyword">proc</span> hasHttpMethod(self: <span class="hljs-type">Route</span>, httpMethod: <span class="hljs-type">string</span> | <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] | openArray[<span class="hljs-type">string</span>]): <span class="hljs-type">bool</span></code></li><li><code>− src/happyx/spa/state.nim · <span class="hljs-keyword">iterator</span> items[T](self: <span class="hljs-type">State</span>[<span class="hljs-type">openarray</span>[T]]): T</code></li><li><code>+ src/happyx/spa/state.nim · <span class="hljs-keyword">iterator</span> items[T](self: <span class="hljs-type">State</span>[openArray[T]]): T</code></li></ul></details></section>
-    </div></div></div>
+    </div></div></div><p class="md-link"><a href="/docs/happyx/devel/index.md">View Markdown</a></p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <span>Index updated 2026-12-24 05:46 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>
@@ -97,6 +98,7 @@
       <a href="/years/">State of Nim</a>
       <a href="/imports/">Find by import</a>
       <a href="/developers/">API &amp; feeds</a>
+      <a href="/llms.txt">llms.txt</a>
       <a href="/about.html">About</a>
       <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>

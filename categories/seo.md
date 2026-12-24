@@ -1,0 +1,8 @@
+# seo packages
+
+2 packages · 1 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [dataforseo](https://nimble.eu.org/pkg/dataforseo.md): Nim client for the DataForSEO API (v3). Zero dependencies, supports both sync and async requests. · Nim >= 2.2.0
+- [seowebchecker](https://nimble.eu.org/pkg/seowebchecker.md): Technical SEO audit library and CLI for on-page performance, tags, and content health · stable 1.0.1 · Nim >= 1.6.0

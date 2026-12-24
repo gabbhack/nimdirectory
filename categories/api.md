@@ -1,0 +1,91 @@
+# api packages
+
+85 packages · 5 active GitHub repositories in 90 days · 2026-12-24 UTC
+
+A declared compiler requirement is not evidence that a package builds or passes tests.
+
+- [winim](https://nimble.eu.org/pkg/winim.md): Nim's Windows API and COM Library · Nim >= 2.0.0
+- [dimscord](https://nimble.eu.org/pkg/dimscord.md): A Discord Bot & REST Library. · stable v1.8.0 · Nim >= 2.0.6
+- [telebot](https://nimble.eu.org/pkg/telebot.md): Async Telegram Bot API Client · stable 2025.02.22 · Nim >= 1.6.2
+- [openapi](https://nimble.eu.org/pkg/openapi.md): OpenAPI Code Generator · stable 5.0.0 · Nim >= 2.0.0
+- [jazzy](https://nimble.eu.org/pkg/jazzy.md): Productive, developer-friendly web framework for Nim. Write less code, build more features. · stable v0.5.0 · Nim >= 2.2.4
+- [sqliteral](https://nimble.eu.org/pkg/sqliteral.md): A high level SQLite API for Nim · stable 6.0.0 · Nim >= 2.0
+- [atoz](https://nimble.eu.org/pkg/atoz.md): Amazon Web Services (AWS) APIs · stable 2.803.0
+- [nerve](https://nimble.eu.org/pkg/nerve.md): A RPC framework for building web APIs · stable 0.3.0 · Nim >= 0.19.6
+- [newt](https://nimble.eu.org/pkg/newt.md): Youtube downloader library and CLI. · stable v1.0.4 · Nim >= 2.0.8
+- [shizuka](https://nimble.eu.org/pkg/shizuka.md): The Nim framework for VK API. · stable stable-1.0.0
+- [zfcore](https://nimble.eu.org/pkg/zfcore.md): zfcore is high performance asynchttpserver and web framework for nim lang · stable abandoned · Nim >= 2.0.0
+- [github](https://nimble.eu.org/pkg/github.md): github api · stable 3.0.0
+- [openaiClient](https://nimble.eu.org/pkg/openaiClient.md): Openai API client For Nim · Nim >= 2.0.0
+- [translation](https://nimble.eu.org/pkg/translation.md): Text string translation from free online crowdsourced API. Tinyslation a tiny translation. · stable 0.3.1 · Nim >= 0.20.0
+- [digitalocean](https://nimble.eu.org/pkg/digitalocean.md): Wrapper for DigitalOcean HTTP API. · stable 0.1.1 · Nim >= 0.19.0
+- [github\_api](https://nimble.eu.org/pkg/github_api.md): Nim wrapper for the GitHub API · Nim >= 0.17.2
+- [texttospeech](https://nimble.eu.org/pkg/texttospeech.md): A client for the Google Cloud Text to Speech API. · Nim >= 0.18.0
+- [ipfshttpclient](https://nimble.eu.org/pkg/ipfshttpclient.md): ipfs http client · Nim >= 1.6.0
+- [gcplat](https://nimble.eu.org/pkg/gcplat.md): Google Cloud Platform (GCP) APIs · stable 3.0.0 · Nim >= 0.20.0
+- [limiter](https://nimble.eu.org/pkg/limiter.md): A simple to use HTTP rate limiting library to limit any action during a specific period of time. · Nim >= 1.4.0
+- [oldwinapi](https://nimble.eu.org/pkg/oldwinapi.md): Old Win API library for Nim
+- [slacklib](https://nimble.eu.org/pkg/slacklib.md): Library for working with a slack app or sending messages to a slack channel (slack.com) · Nim >= 0.17.0
+- [winimx](https://nimble.eu.org/pkg/winimx.md): Winim minified code generator · Nim >= 1.4.0
+- [smnar](https://nimble.eu.org/pkg/smnar.md): Servicio Meteorologico Nacional Argentina API Client · Nim >= 1.2.0
+- [youtubescraper](https://nimble.eu.org/pkg/youtubescraper.md): Very fast and lightweight YouTube scraper for Nim. · stable v1.0 · Nim >= 1.6.10
+- [couchdb](https://nimble.eu.org/pkg/couchdb.md): A library for managing your CouchDB. Easy & comfortably to use. · Nim >= 1.4.0
+- [dataforseo](https://nimble.eu.org/pkg/dataforseo.md): Nim client for the DataForSEO API (v3). Zero dependencies, supports both sync and async requests. · Nim >= 2.2.0
+- [claude\_code\_sdk](https://nimble.eu.org/pkg/claude_code_sdk.md): Nim SDK for Claude Code - provides seamless integration with Claude Code functionality through a native Nim interface · Nim >= 2.2.4
+- [nkit](https://nimble.eu.org/pkg/nkit.md): Unified APIs for Android, iOS, Linux, macOS and Windows · Nim >= 2.2.10
+- [pantry](https://nimble.eu.org/pkg/pantry.md): Client library for https&#58;//getpantry.cloud/ · Nim >= 1.4.0
+- [pyopenai](https://nimble.eu.org/pkg/pyopenai.md): An attempt to reimplement python OpenAI API bindings in nim · stable 0.2.0 · Nim ^=2.0.0
+- [spacenimtraders](https://nimble.eu.org/pkg/spacenimtraders.md): A new awesome nimble package · Nim >= 1.2.0
+- [zfplugs](https://nimble.eu.org/pkg/zfplugs.md): This is the plugins for the zfcore framework https&#58;//github.com/zendbit/nim\_zfcore · stable v0.5.5 · Nim >= 1.4.0
+- [eloverblik](https://nimble.eu.org/pkg/eloverblik.md): API for www&#46;eloverblik.dk · Nim >= 1.2.0
+- [nimbooru](https://nimble.eu.org/pkg/nimbooru.md): Basic wrapper for APIs of various Boorus · Nim >= 1.6.0
+- [nostr](https://nimble.eu.org/pkg/nostr.md): NOSTR Protocol implementation. · Nim >= 2.0.0
+- [opentdb](https://nimble.eu.org/pkg/opentdb.md): Wrapper around the open trivia db api · Nim >= 1.2.0
+- [zuhyo](https://nimble.eu.org/pkg/zuhyo.md): The easiest way to interact with a graphql api · Nim >= 2.0.0
+- [Nimduvo](https://nimble.eu.org/pkg/Nimduvo.md): An asynchronous Nim wrapper for the Luduvo API. · Nim >= 2.2.8
+- [ffpass](https://nimble.eu.org/pkg/ffpass.md): Api Calls for Ford vehicles equipped with the fordpass app.
+- [holidapi](https://nimble.eu.org/pkg/holidapi.md): Collection of Holiday APIs - get holidays, their dates and additional information. · stable 1.0.2 · Nim >= 2.0.0
+- [hypixel](https://nimble.eu.org/pkg/hypixel.md): The Hypixel API, in Nim. · Nim >= 1.4.6
+- [nasp](https://nimble.eu.org/pkg/nasp.md): Nasp is a CLI tool for developing Apps Script projects on your local machine using the Nim programming language. · Nim >= 2.0.0
+- [nimcatapi](https://nimble.eu.org/pkg/nimcatapi.md): nimcatapi is a library that lets you easily request images from thecatapi and/or thedogapi. · stable 2.0.0 · Nim >= 1.1.0
+- [nimflux](https://nimble.eu.org/pkg/nimflux.md): InfluxDB API client library · stable v1.0.3 · Nim >= 1.4.2
+- [opencode](https://nimble.eu.org/pkg/opencode.md): opencode api · Nim >= 2.0.0
+- [pexels](https://nimble.eu.org/pkg/pexels.md): Nim library for the Pexels API · Nim >= 2.0.0
+- [wilayahindonesia](https://nimble.eu.org/pkg/wilayahindonesia.md): Library data wilayah indonesia · Nim >= 1.6.10
+- [zoominvitr](https://nimble.eu.org/pkg/zoominvitr.md): Automatically send invitations regarding planned Zoom meetings. · Nim >= 2.0.0
+- [audius](https://nimble.eu.org/pkg/audius.md): Audius is a simple client library for interacting with the Audius free API. · stable v0.1.2 · Nim >= 1.0.0
+- [bale](https://nimble.eu.org/pkg/bale.md): Bale.ai bot API · stable 1.0.0 · Nim >= 1.6.14
+- [bcra](https://nimble.eu.org/pkg/bcra.md): Central Bank of Argentina Gov API Client with debtor corporations info · Nim >= 1.0.4
+- [bluu](https://nimble.eu.org/pkg/bluu.md): Microsoft Azure Cloud Computing Platform and Services (MAC) APIs · stable 0.0.5 · Nim >= 0.20.0
+- [fastcomments](https://nimble.eu.org/pkg/fastcomments.md): FastComments Nim SDK - A SDK for interacting with the FastComments API · stable v4.0.0 · Nim >= 1.6.0
+- [nimbler](https://nimble.eu.org/pkg/nimbler.md): A library to help you write rest APIs · Nim >= 1.0
+- [nimsrvstat](https://nimble.eu.org/pkg/nimsrvstat.md): A nim wrapper around mcsrvstat · stable v0.1.2 · Nim >= 1.6.14
+- [paypal](https://nimble.eu.org/pkg/paypal.md): Auto-generated Nim clients for the PayPal REST APIs · Nim >= 2.2.10
+- [saucenao-nim](https://nimble.eu.org/pkg/saucenao-nim.md): Asynchronous Nim wrapper for SauceNAO's API · Nim >= 1.6.10
+- [telenim](https://nimble.eu.org/pkg/telenim.md): A high-level async TDLib wrapper for Nim · Nim >= 1.2.0
+- [todoist](https://nimble.eu.org/pkg/todoist.md): A Nim client for Todoist's REST API · Nim >= 1.6.6
+- [govee](https://nimble.eu.org/pkg/govee.md): A Nim wrapper for the Govee API. · stable 1.0.3 · Nim >= 1.0.0
+- [gumroad](https://nimble.eu.org/pkg/gumroad.md): API client for Gumroad.com · Nim >= 2.0.0
+- [jev\_nim\_client](https://nimble.eu.org/pkg/jev_nim_client.md): Nim client library for TypeSafe.ai System-One (JEV) API · Nim >= 2.2.12
+- [mailcow](https://nimble.eu.org/pkg/mailcow.md): Simple API wrapper for Mailcow · Nim >= 1.4
+- [mcresponse](https://nimble.eu.org/pkg/mcresponse.md): mConnect Standardised Response Package · Nim >= 1.6.4
+- [paddle](https://nimble.eu.org/pkg/paddle.md): Paddle API client · Nim >= 2.2.0
+- [realdentalcosts](https://nimble.eu.org/pkg/realdentalcosts.md): Client for the Real Dental Costs open data API: U.S. dental price bands by state and what Medicaid paid dentists per CDT code (HHS T-MSIS 2018-2024) · Nim >= 1.6.0
+- [smsgora](https://nimble.eu.org/pkg/smsgora.md): Client for the SMS Gora SMS Gateway API: send and receive SMS through your own Android phones · stable v1.0.0 · Nim >= 1.6.0
+- [vkapi](https://nimble.eu.org/pkg/vkapi.md): A wrapper for the vk.com API (russian social network) · Nim >= 0.19.0
+- [aigifmaker](https://nimble.eu.org/pkg/aigifmaker.md): Nim SDK for AI GIF Maker (aigifmaker.ai) — native AI GIF generation from text without video conversion.
+- [binance](https://nimble.eu.org/pkg/binance.md): A Nim library to access the Binance API.
+- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.
+- [emaki](https://nimble.eu.org/pkg/emaki.md): Nim SDK for Emaki (emaki.ai) — Japanese-language Seedance 2.5 & 2.0 AI video generator.
+- [freeimagetovideo](https://nimble.eu.org/pkg/freeimagetovideo.md): Official Nim SDK for Free Image to Video (freeimagetovideo.ai), AI text-to-video and image-to-video with sound.
+- [lastfm](https://nimble.eu.org/pkg/lastfm.md): Last.FM API bindings
+- [listenbrainz](https://nimble.eu.org/pkg/listenbrainz.md): Low-level multisync bindings to the ListenBrainz web API. · Nim >= 1.5.0
+- [movoa](https://nimble.eu.org/pkg/movoa.md): Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Official Nim SDK for Movoa (movoa.ai).
+- [nimQBittorrent](https://nimble.eu.org/pkg/nimQBittorrent.md): a wrapper for the QBittorrent WebAPI for NIM.
+- [pigeon](https://nimble.eu.org/pkg/pigeon.md): Define procedures on the server, call them from the browser.
+- [qrcode](https://nimble.eu.org/pkg/qrcode.md): module for creating and reading QR codes using https&#58;//goqr.me/
+- [veida](https://nimble.eu.org/pkg/veida.md): Official Nim SDK for Veida AI (veida.ai), unlimited free AI image generator.
+- [nest](https://nimble.eu.org/pkg/nest.md): RESTful URI router (archived) · Nim >= 0.13.0
+- [nimbomb](https://nimble.eu.org/pkg/nimbomb.md): A GiantBomb-wiki wrapper for nim (archived) · Nim >= 0.17.1
+- [nimhq](https://nimble.eu.org/pkg/nimhq.md): HQ Trivia API wrapper for Nim (archived) · Nim >= 0.19.2
+- [tm\_client](https://nimble.eu.org/pkg/tm_client.md): TwineMedia API client library for Nim (archived) · Nim >= 1.4.6
