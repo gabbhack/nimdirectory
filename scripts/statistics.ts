@@ -132,13 +132,12 @@ export function updateHistory(packages: SourcePackage[], day: string, previous: 
   return { repos, releases, history, observed };
 }
 
-export async function statistics(packages: SourcePackage[], day: string, saved?: Stats) {
+export async function statistics(packages: SourcePackage[], day: string, saved?: Stats, online = false, signal?: AbortSignal) {
   const { repos, releases, history, observed } = updateHistory(packages, day, saved?.history);
   const year = Number(day.slice(0, 4)) - 1;
-  const online = process.env.NIMDIR_GITHUB === '1' && !process.env.NIMDIR_SOURCE;
-  if (online) await collectDetails(repos, history, day);
+  if (online) await collectDetails(repos, history, day, undefined, signal);
   const archive = online
-    ? await starEvents(repos.map(p => p.github), year, saved?.archive) : saved?.archive;
+    ? await starEvents(repos.map(p => p.github), year, saved?.archive, signal) : saved?.archive;
   const activities = new Map<number, Activity>();
   for (const { github } of repos) {
     const years = archive?.years[github.id] ?? github.years;

@@ -9,7 +9,7 @@ export type FeaturedPackage = DiscoveryPackage & {
 };
 
 type Project = Pick<Package, 'id' | 'name' | 'tags'> & Partial<Pick<Package,
-  'url' | 'owner' | 'author' | 'readme' | 'kind' | 'activeDependents' | 'description' |
+  'url' | 'owner' | 'author' | 'kind' | 'activeDependents' | 'description' |
   'archived' | 'missingRepo' | 'stars' | 'updated' | 'unlisted'>> & {symbols?: {name: string}[]};
 interface Term {
   kind: 'tag' | 'description' | 'topic' | 'API' | 'dependency' | 'author' | 'owner';
@@ -32,7 +32,7 @@ const uniqueIds = (edges: [string, string][]) => new Set(edges.map(([id]) => id)
 
 // Index each feature once per package. A rare shared term is stronger evidence
 // than a broad tag or a utility that most of the ecosystem depends on.
-export function recommendations(packages: Project[], graph: ReturnType<typeof dependencyGraph>, byId: ReadonlyMap<string, Project>, day: string) {
+export function recommendations(packages: Project[], graph: ReturnType<typeof dependencyGraph>, byId: ReadonlyMap<string, Project>, day: string, readmes: ReadonlyMap<string, string> = new Map()) {
   const recent = Date.parse(day) - 365 * 86400000;
   const index = new Map<string, Project[]>(), features = new Map<string, Term[]>();
   for (const p of packages) {
@@ -47,7 +47,7 @@ export function recommendations(packages: Project[], graph: ReturnType<typeof de
         terms.push({ kind, value, weight, matches });
       }
     }
-    const headings = [...(p.readme || '').matchAll(/<h[1-6][^>]*>(.*?)<\/h[1-6]>/gi)]
+    const headings = [...(readmes.get(p.id) || '').matchAll(/<h[1-6][^>]*>(.*?)<\/h[1-6]>/gi)]
       .map(m => m[1].replace(/<[^>]+>/g, ' '));
     add('tag', p.tags.filter(t => !generic.has(t)), 8);
     add('description', words(p.description || ''), 3);
@@ -166,9 +166,9 @@ function details(p: DiscoveryPackage, day: string) {
   };
 }
 
-export function buildCompare({ packages, day }: {packages: DiscoveryPackage[], day: string}) {
+export function buildCompare({ packages, day, readmes }: {packages: DiscoveryPackage[], day: string, readmes: ReadonlyMap<string, string>}) {
   const graph = dependencyGraph(packages);
-  const related = recommendations(packages, graph, new Map(packages.map(p => [p.id, p])), day);
+  const related = recommendations(packages, graph, new Map(packages.map(p => [p.id, p])), day, readmes);
   const panels = new Map<string, string>();
   const featured = packages.map((p): FeaturedPackage => {
     const { alternatives, html } = related(p);

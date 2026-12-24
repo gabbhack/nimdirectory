@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { projects, sourceBlobs, updateDocumentation } from '../scripts/docs-worker.ts';
+import { Effect, Layer } from 'effect';
+import { projects, sourceBlobs, Worker, updateDocumentation as update } from '../scripts/docs-worker.ts';
 import { fromSource, type DocSnapshot, type Revision } from '../scripts/docs-data.ts';
 
 const pkg = { id: 'demo', name: 'demo', repo: 'owner/demo', stars: 0 };
@@ -8,6 +9,15 @@ const head = { version: 'devel', commit: 'a'.repeat(40) };
 const module = fromSource('demo.nim', 'proc hello*() = discard');
 const success: Revision = { ...head, status: 'source', modules: [module], requires: [], builds: [] };
 const failed: Revision = { ...success, status: 'failed', modules: [], diagnostic: 'No exports' };
+
+function updateDocumentation(cache: DocSnapshot, scheduled: (typeof pkg)[], lookup: () => (typeof head)[],
+    build: (project: typeof pkg, revision: typeof head) => Revision) {
+  const testWorker = Layer.succeed(Worker, {
+    revisions: () => Effect.sync(lookup),
+    build: (project, revision) => Effect.sync(() => build(project, revision)),
+  });
+  return Effect.runSync(Effect.provide(update(cache, scheduled), testWorker));
+}
 
 test('source collection accepts regular Nim blobs regardless of executable mode', () => {
   const file = { mode: '100755', size: 12, path: 'src/nigui.nim', sha: head.commit };

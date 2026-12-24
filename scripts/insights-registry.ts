@@ -1,9 +1,35 @@
+import { Schema } from 'effect';
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
 
 interface Entry { name: string; url?: string; alias?: string; tags?: string[] }
 export interface Registration { name: string; repo: string; owner?: string; tags: string[] }
 type Snapshot = [day: string, entries: Entry[]];
+
+const count = Schema.Int.check(Schema.isGreaterThanOrEqualTo(0));
+const list = <S extends Schema.Top>(row: S) => Schema.mutable(Schema.Array(row));
+const registration = Schema.Struct({
+  name: Schema.NonEmptyString, repo: Schema.String, owner: Schema.optional(Schema.String), tags: list(Schema.String),
+});
+const registrySnapshot = Schema.Struct({
+  commit: Schema.NonEmptyString, skipped: count,
+  events: list(Schema.Struct({
+    day: Schema.String.check(Schema.makeFilter(day => /^\d{4}-\d\d-\d\d$/.test(day) &&
+      Number.isFinite(Date.parse(day)) && new Date(day).toISOString().slice(0, 10) === day)),
+    size: count, added: list(registration), removed: list(registration),
+    changed: list(Schema.Struct({ from: registration, to: registration })),
+  })),
+});
+
+export function decodeRegistry(value: unknown): ReturnType<typeof registryHistory> {
+  const snapshot = Schema.decodeUnknownSync(registrySnapshot)(value);
+  let size = 0;
+  for (const event of snapshot.events) {
+    size += event.added.length - event.removed.length;
+    if (event.size !== size) throw Error('Inconsistent registry size at ' + event.day);
+  }
+  return snapshot;
+}
 
 function registry(entries: Entry[]) {
   const packages = new Map<string, Registration>(), aliases = new Map<string, string>();
@@ -85,7 +111,7 @@ export function registryHistory(cwd: string) {
 }
 
 if (import.meta.main) {
-  const history = registryHistory(process.argv[2]);
+  const history = decodeRegistry(registryHistory(process.argv[2]));
   mkdirSync('.cache', { recursive: true });
   writeFileSync('.cache/registry-history.json', JSON.stringify(history));
   console.log(`Read ${history.events.length} registry changes (${history.skipped} unreadable snapshots)`);

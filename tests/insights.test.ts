@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
 import test, { type TestContext } from 'node:test';
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { updatePackageHistory, type Stats } from '../scripts/history.ts';
 import { buildInsights, ownerKey, slug } from '../scripts/insights.ts';
 import { compilers, delta, dependencyChanges, growth, impact, indexRegistry, releaseStats, revivalDates } from '../scripts/insights-data.ts';
-import { registryEvents } from '../scripts/insights-registry.ts';
+import { decodeRegistry, registryEvents } from '../scripts/insights-registry.ts';
 import { buildSummary, calculateInsights, groupStatistics, monthlyReleases, reportData } from '../scripts/insights-model.ts';
 import { mergeReleases } from '../scripts/releases.ts';
 import { previews } from '../scripts/site.ts';
@@ -95,21 +95,17 @@ test('owner identity includes the forge and category names cannot overwrite an i
 
 function prepareSite(t: TestContext, snapshots: Parameters<typeof registryEvents>[0]) {
   const root = mkdtempSync(join(tmpdir(), 'nim-insights-'));
-  const cwd = process.cwd(), source = process.env.NIMDIR_REGISTRY_HISTORY;
+  const cwd = process.cwd();
   process.chdir(root);
   t.after(() => {
     process.chdir(cwd);
-    if (source === undefined) delete process.env.NIMDIR_REGISTRY_HISTORY;
-    else process.env.NIMDIR_REGISTRY_HISTORY = source;
     rmSync(root, { force: true, recursive: true });
   });
-  mkdirSync('.cache');
-  writeFileSync('.cache/registry.json', JSON.stringify({ events: registryEvents(snapshots), skipped: 0 }));
-  process.env.NIMDIR_REGISTRY_HISTORY = '.cache/registry.json';
+  return decodeRegistry({ commit: 'a'.repeat(40), events: registryEvents(snapshots), skipped: 0 });
 }
 
 test('the offline build separates declared requirements from builds and renders escaped, linked reports', t => {
-  prepareSite(t, [['2026-02-01', [lib]]]);
+  const registry = prepareSite(t, [['2026-02-01', [lib]]]);
   const p = fixture({ ...lib, tags: ['<img>', 'web', 'node.js'], owner: 'Team', nimMin: '2.0', updated: day, stars: 45,
     manifestName: 'lib.nimble', hasManifest: true,
     activity: { repoId: 1, releases: mergeReleases([{ date: '2026-02-01', tag: '<script>', downloads: 5 }],
@@ -120,7 +116,7 @@ test('the offline build separates declared requirements from builds and renders 
   const context = updatePackageHistory({ packages, day, byId: new Map(packages.map(p => [p.id, p])), stats: { history: {}, observed: 2 } });
   assert.deepEqual(compilers(packages, day).map(c => c.counts), [[0, 0, 1, 1], [0, 0, 1, 0], [0, 0, 1, 0]]);
   context.packages.forEach(Object.freeze);
-  const result = buildInsights(context);
+  const result = buildInsights(context, registry);
   assert.equal(Object.hasOwn(context.packages[0], 'adoption'), false);
   assert.equal(result.packages[0].registered, '2026-02-01');
   assert.equal(result.packages[0].builds.length, 2);
@@ -144,14 +140,13 @@ test('the offline build separates declared requirements from builds and renders 
     assert(dashboards[path].includes(`href="${base}#network"`));
     assert(dashboards[path].includes(`href="${base}#method"`));
   }
-  delete process.env.NIMDIR_REGISTRY_HISTORY;
   const offline = buildInsights(context);
   assert.equal(offline.analytics.periods[0].added, null);
   assert.equal(offline.packages[0].registered, null);
 });
 
 test('reports preserve registration identity, category membership and historical revivals', t => {
-  prepareSite(t, [
+  const registry = prepareSite(t, [
     ['2025-08-03', [{ ...lib, url: 'https://github.com/original/project' }]],
     ['2025-08-04', []],
     ['2026-02-01', [lib]],
@@ -164,7 +159,7 @@ test('reports preserve registration identity, category membership and historical
   const packages = [p, { ...p, id: 'other', name: 'other', tags: ['other'] }];
   const context = updatePackageHistory({ packages, day, byId: new Map(packages.map(p => [p.id, p])), stats: { history: {}, observed: 2 } });
   context.packages.forEach(Object.freeze);
-  const { dashboards } = buildInsights(context);
+  const { dashboards } = buildInsights(context, registry);
   const html = (path: string) => readFileSync('dist/' + path + '.html', 'utf8');
 
   const category = html('categories/old');
@@ -206,4 +201,13 @@ test('group and report calculations share releases without reading or rendering 
   assert.deepEqual(category.history, [['2026', 1]]);
   assert.equal(reportData(context, '2026-02-09', '2026-02-15', null).summary.stable, 1);
   assert.equal(context.months.at(-1)?.stable, 1);
+});
+
+test('registry replay validates change records and UTC dates before indexing', () => {
+  const events = registryEvents([['2026-02-01', [lib]], ['2026-02-03', [{ ...lib, tags: ['new'] }]]]);
+  const registry = { commit: 'a'.repeat(40), skipped: 0, events };
+  assert.deepEqual(decodeRegistry(registry), registry);
+  assert.throws(() => decodeRegistry({ ...registry, skipped: -1 }));
+  assert.throws(() => decodeRegistry({ ...registry, events: [{...events[0], day: '2026-02-29'}] }));
+  assert.throws(() => decodeRegistry({ ...registry, events: [{...events[0], changed: [{}]}] }));
 });

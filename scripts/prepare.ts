@@ -1,10 +1,8 @@
 import { Effect } from 'effect';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { statistics } from './statistics.ts';
-import { collect, repository, resolveRepos, webUrl } from './sources.ts';
-import { renderReadme } from './readme.ts';
+import { repository, resolveRepos, webUrl } from './sources.ts';
 import { dependencyUrl, parseDependency, parsePackages } from './packages.ts';
-import { readHistory, updatePackageHistory, validateHistory } from './history.ts';
+import { type Stats, updatePackageHistory, validateHistory } from './history.ts';
 import type { SourcePackage } from './sources.ts';
 import type { SourceFile } from './files.ts';
 import type { PackageRecord } from './packages.ts';
@@ -96,17 +94,11 @@ export function prepare(pkg: SourcePackage): PackageRecord {
   const releases = pkg.activity?.releases || [];
   const stable = releases.find(r => !r.prerelease);
   const preview = releases.find(r => r.prerelease);
-  let readme = '';
-  try {
-    readme = renderReadme(pkg.readme, source);
-  } catch (error) {
-    console.warn(`Can't render ${pkg.name}: ${error}`);
-  }
   const summary = [...(pkg.description || manifest.description || `Read the documentation and installation instructions for ${pkg.name}.`).replace(/\s+/g, ' ').trim()];
   const manifestName = pkg.manifest?.name || '';
   const tag = manifestName.endsWith('.nimk') && /^v?\d+(?:\.\d+){1,3}$/.test(pkg.pnakTag ?? '') ? pkg.pnakTag : '';
   const pnakUrl = source.repo && !source.path && (manifestName.endsWith('.nimble') || tag) ? url + (tag ? `#${tag}` : '') : '';
-  const fileUrl = (file?: SourceFile) => file && source.blob ? source.blob + source.path + file.name : '';
+  const fileUrl = (file?: SourceFile) => file && source.blob ? source.blob + (source.path ?? '') + file.name : '';
   return {
     name: pkg.name, url, owner, unlisted: pkg.unlisted, subdir: source.path,
     registryUrl: registered.url !== url ? webUrl(registered.url) : '',
@@ -125,7 +117,7 @@ export function prepare(pkg: SourcePackage): PackageRecord {
     stable: stable?.tag || pkg.release?.tagName, stableUrl: webUrl(stable ? stable.url : pkg.release?.url),
     prerelease: preview?.tag, prereleaseUrl: webUrl(preview?.url),
     latestTag: pkg.github?.latestTag, pnakTag: tag, markdown: pkg.readme?.text || '',
-    readmeUrl: fileUrl(pkg.readme), readme,
+    readmeUrl: fileUrl(pkg.readme), readmeName: pkg.readme?.name,
   };
 }
 
@@ -158,20 +150,18 @@ export async function checkDependencies<T extends PackageRecord>(packages: T[], 
   return packages.map(p => missing.has(p) ? { ...p, missingRepo: missing.get(p) } : p);
 }
 
-export const prepareCatalog = Effect.fnUntraced(function* (day: string) {
-  const file = process.env.NIMDIR_SOURCE;
-  const previous = readHistory();
-  if (!file) mkdirSync('.cache', { recursive: true });
-  const rows: SourcePackage[] = file ? JSON.parse(readFileSync(file, 'utf8')) : yield* collect();
-  if (!Array.isArray(rows) || !rows.length) throw Error('Empty or invalid package source');
-  const { activities, stats } = yield* Effect.promise(() => statistics(rows, day, previous));
+export const prepareCatalog = Effect.fnUntraced(function* (
+  rows: SourcePackage[], day: string, previous: Stats | undefined, online: boolean,
+) {
+  const { activities, stats } = yield* Effect.tryPromise(signal => statistics(rows, day, previous, online, signal));
   console.log(`Preparing ${rows.length} records…`);
   let packages = parsePackages(rows.map(pkg => prepare({
-    ...pkg, activity: (pkg.github && activities.get(pkg.github.id)) ?? pkg.activity,
+    ...pkg, activity: pkg.github && activities.get(pkg.github.id),
   })));
   if (!packages.length) throw Error('No packages to publish');
-  if (process.env.NIMDIR_GITHUB === '1' && !file) {
-    const checked = yield* Effect.result(Effect.tryPromise(() => checkDependencies(packages)));
+  if (online) {
+    const checked = yield* Effect.result(Effect.tryPromise(signal =>
+      checkDependencies(packages, names => resolveRepos(names, signal))));
     if (checked._tag === 'Success') packages = checked.success;
     else console.warn('Optional dependency check:', checked.failure);
   }
@@ -182,10 +172,3 @@ export const prepareCatalog = Effect.fnUntraced(function* (day: string) {
   validateHistory(previous, result.stats, day);
   return { packages: result.packages, stats: result.stats };
 });
-
-if (import.meta.main) {
-  const { day } = await import('./time.ts');
-  const catalog = await Effect.runPromise(prepareCatalog(day));
-  mkdirSync('.build', { recursive: true });
-  writeFileSync('.build/catalog.json', JSON.stringify(catalog));
-}
