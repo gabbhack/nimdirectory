@@ -83,6 +83,10 @@ NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run buil
 CHROMIUM=$(command -v chromium) npm run test:browser
 ```
 
+Run `npm run lint` for type-aware TypeScript and CSS checks. Warnings fail the check.
+Use `npm run format` to apply Prettier, including Astro templates. `npm run format:check`
+checks formatting without modifying files. All checks run as part of `npm run check`.
+
 Browser tests use Python 3, Chromium and the public Nim client. Run `npm run verify`
 only after a full build, before compressing history. Pull requests use offline checks.
 Only the [master workflow](.github/workflows/build.yml) publishes to GitHub Pages.
