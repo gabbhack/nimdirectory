@@ -118,6 +118,8 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
       version, commit: 'a'.repeat(40), modules: [fromSource(path, code.replace('Public type', '<img onerror=bad>'))],
       status: 'source', requires: [], builds: [],
     }));
+    versions[1].requires = ['nim >= 2'];
+    versions[1].builds = [{ compiler: '2.4.4', docs: 'source', compiled: true }];
     const std = { ...versions[0], version: '2.2.4', compiler: '2.2.4' };
     const failed = { ...versions[0], status: 'failed', modules: [], diagnostic: 'No exports' };
     writeFileSync('.cache/docs.json', JSON.stringify({ schema: 1, std, projects: [
@@ -127,7 +129,7 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     const pkg = { id: 'demo', name: 'demo', url: 'https://github.com/owner/test' };
     const external = { id: 'unrelated', url: 'https://github.com/other/test', docs: 'https://example.org/' };
     const packages = [pkg, external, { id: 'empty', name: 'empty', url: 'https://github.com/owner/empty' }];
-    await buildDocs({ packages, byId: new Map(packages.map(p => [p.id, p])) });
+    await buildDocs({ origin: 'https://directory.example', packages, byId: new Map(packages.map(p => [p.id, p])) });
     assert.equal(pkg.docUrl, '/docs/demo/latest/');
     assert.equal(pkg.coverage, 67);
     assert.equal(external.docStatus, 'external');
@@ -141,6 +143,20 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     assert.match(latest, /\/docs\/demo\/devel\//);
     const [page, anchor] = pkg.symbols[0].url.split('#');
     assert.match(page, /^\/docs\/demo\/2\.0\.0\//);
+    const read = path => readFileSync('public' + path, 'utf8');
+    const markdown = read('/docs/demo/latest/index.md');
+    assert.equal(markdown, read('/docs/demo/2.0.0/index.md'));
+    assert.ok(markdown.includes('https://directory.example' + page.replace('.html', '.md')));
+    assert.match(markdown, /compile passed, tests not run/);
+    assert.match(markdown, /1\.0\.0 → 2\.0\.0[\s\S]*\+ requires nim >= 2/);
+    assert.doesNotMatch(markdown, /devel/);
+    const moduleText = read(page.replace('.html', '.md'));
+    assert.ok(moduleText.includes('blob/' + 'a'.repeat(40) + '/src/util.nim#L3'));
+    assert.match(moduleText, /```nim\nimport util/);
+    assert.match(moduleText, /proc readValue.*[\s\S]*The public overload\./);
+    assert.ok(pkg.reference.includes(moduleText));
+    assert.match(read('/docs/empty/latest/index.md'), /No exports/);
+    assert.doesNotMatch(read('/docs/llms.txt'), /unrelated/);
     const html = readFileSync('public' + page, 'utf8');
     assert.ok(html.includes('id="' + anchor + '"'));
     assert.ok(html.includes('blob/' + 'a'.repeat(40) + '/src/util.nim#L3'));

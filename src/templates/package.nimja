@@ -1,5 +1,9 @@
 {% extends templates/base.nimja %}
-{% block styles %}<link rel="stylesheet" href="/css/insights.css">{% endblock %}
+{% block styles %}
+  <link rel="stylesheet" href="/css/insights.css">
+  <link rel="alternate" type="text/markdown" href="/pkg/{{ pkg.id }}.md">
+  <script type="module" src="/js/context.js"></script>
+{% endblock %}
 {% block content %}
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:{{ pkg.id }}"
@@ -89,6 +93,14 @@
           {% if pkg.docs.len > 0 %}<a href="{{ pkg.docs }}">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>{% endif %}
           {% if pkg.web.len > 0 %}<a href="{{ pkg.web }}">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>{% endif %}
         </div>
+      </section>
+      <section class="ai-context" aria-label="Package context">
+        <button type="button" id="copy-context" hidden><svg class="icon"><use href="/img/icons.svg#copy"/></svg>Copy for AI</button>
+        <a id="view-markdown" href="/pkg/{{ pkg.id }}.md">View Markdown</a>
+        <a href="/pkg/{{ pkg.id }}/context.md" download="{{ pkg.id }}-context.md">Download context</a>
+        {% if panel["count"].getInt > 0 %}<a href="/examples/{{ pkg.id }}.md">Examples.md</a>{% endif %}
+        <small>Copy the package summary or download the available README and indexed API in one file.</small>
+        <span role="status" id="context-status"></span>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>

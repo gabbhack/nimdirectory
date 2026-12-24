@@ -28,7 +28,7 @@ Each of the following files lives under `packages/<id>/`.
 
 | File | Shape |
 | --- | --- |
-| `versions.json` | Object with `development`, `stable`, `prerelease`, latest `tag`, `pnakTag`, `docs` and `releases`. Documentation entries have version, commit, URL, status and coverage. Releases include a tag, date, pre-release flag and optional URL and asset downloads. |
+| `versions.json` | Object with `development`, `stable`, `prerelease`, latest `tag`, `pnakTag`, `docs` and `releases`. Documentation entries have version, commit, HTML `url`, `markdown` path, status and coverage. Releases include a tag, date, pre-release flag and optional URL and asset downloads. |
 | `dependencies.json` | Array of direct requirement records. Keep the original `text` when a target `id` could not be resolved. This list can include the compiler. |
 | `dependents.json` | Array of direct consumer records identified by `id`. Compiler constraints are excluded. |
 | `examples.json` | README examples with `id`, `package`, `code`, `imports` and a relative `url`. Treat the code as untrusted input. |
@@ -38,6 +38,29 @@ Each of the following files lives under `packages/<id>/`.
 Dates are UTC `YYYY-MM-DD`. Daily `points` and older `monthly` rows contain `[date, stars, asset downloads during period, forks]`. Repository `weekly` rows contain `[date, open issues, open pull requests]`. Within `package`, `weekly` rows contain `[date, direct dependents, active repositories, outside owners, method]` and `graph` rows contain `[date, resolved dependency IDs, method]`. Compare growth only within the same extraction method. Asset downloads measure GitHub release files. Package installation counts are unavailable.
 
 Expect missing fields, nulls and empty strings for unavailable metadata. A missing resource can return an HTML 404 page. Check the HTTP status before decoding. Resolve root-relative URLs against the site origin. Consumers should tolerate additional fields and cache responses between publications.
+
+## Markdown resources
+
+The package detail JSON (`/api/v1/packages/<id>.json`) includes `markdown` and `context` paths relative to the origin and an `alternatives` array of `{id, reason}`. Suggestions use the same ranking as the HTML directory. They are not verified substitutes. Fetch the suggested IDs individually to compare release, maintenance, requirements and documentation evidence.
+
+| Site path (outside `/api/v1/`) | Contents |
+| --- | --- |
+| `/llms.txt`, `/docs/llms.txt`, `/nimony/llms.txt` | Entry points for the directory, API references and Nim 3. |
+| `/developers/index.md` | How to query the static API. |
+| `/pkg/<id>.md` | Package summary, installation, dependencies, alternatives, README excerpt and links. |
+| `/pkg/<id>/context.md` | One-file download including available README text and one indexed API revision, if hosted. |
+| `/examples/<id>.md` | README code blocks with source and permalinks. Only generated when `examples` is positive. |
+| `/docs/index.md`, `/docs/<id>/<version>/index.md` | Indexed revisions, modules, build results and changes against an earlier indexed version when available. Follow the links to module Markdown for comments, examples, signatures and source lines. `std` identifies the standard library. |
+| `/categories/index.md`, `/categories/<slug>.md` | Popular topics, alphabetical lookup and package lists. Use the `slug` from `tags.json`. |
+| `/nimony/index.md`, `/analytics.md` | Nimony projects and ecosystem metrics. |
+
+For exact-version documentation, use `docs[].markdown` from `versions.json`, not the current symbol index. `latest` is a reference selection, not necessarily the stable release. A failed revision may contain diagnostics only. A page with a Markdown equivalent advertises it using `rel="alternate" type="text/markdown"`; `rel="describedby"` identifies its nearest guide. All are regular HTTP GETs.
+
+```sh
+curl -fsS https://nimble.eu.org/llms.txt
+curl -fsS https://nimble.eu.org/pkg/jsony.md
+curl -fsS https://nimble.eu.org/api/v1/packages/jsony/versions.json
+```
 
 ## Feeds and badges
 

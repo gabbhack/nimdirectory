@@ -22,7 +22,7 @@ export function registrationLink(ctx, record) {
 export function insightsPage(url, title, description, body, image) {
   page(url, title, description, `<article class="ix">
     <a class="back" href="/analytics.html">← Ecosystem</a><h1>${esc(title)}</h1><p>${esc(description)}</p>
-    ${body}</article>`, { style, script, image });
+    ${body}</article>`, { style, script, image, markdown: url.startsWith('/categories/') });
 }
 
 export function table(head, rows, filter = '') {
