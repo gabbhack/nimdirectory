@@ -129,11 +129,12 @@ export function trackKeyboardFocus() {
   const active = document.activeElement;
   if (!active?.matches('.card :focus-visible')) return;
   const before = active.getBoundingClientRect();
-  if (before.top < 0 || before.bottom > innerHeight) return;
+  const limit = document.querySelector('#compare-tray:not([hidden])')?.getBoundingClientRect().top ?? innerHeight;
+  if (before.top < 0 || before.bottom > limit) return;
   return () => {
     const { top, bottom } = active.getBoundingClientRect();
     if (top < 0) scrollBy(0, Math.floor(top));
-    else if (bottom > innerHeight) scrollBy(0, Math.ceil(bottom - innerHeight));
+    else if (bottom > limit) scrollBy(0, Math.ceil(bottom - limit));
   };
 }
 
