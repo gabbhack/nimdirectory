@@ -7,7 +7,7 @@ interface GitHubReleases {
   nodes: {
     tagName: string;
     url: string;
-    publishedAt: string;
+    publishedAt: string | null;
     isDraft: boolean;
     isPrerelease: boolean;
     releaseAssets: {totalCount: number, nodes: {id: string, downloadCount: number}[]};
@@ -58,7 +58,8 @@ export function readReleases(repo: {releases: GitHubReleases}) {
 // A ceiling bounds the query cost even for monorepos with thousands of tags.
 // Retain individual releases but never claim an incomplete total.
 export async function collectReleases(packages: SourcePackage[],
-    graphql: (fields: string[]) => Promise<Record<string, RepositoryPage>>, query: typeof import('./sources.ts').query) {
+    graphql: (fields: string[]) => Promise<Record<string, RepositoryPage>>, query: typeof import('./sources.ts').query,
+    signal?: AbortSignal) {
   type Source = SourcePackage & {github: GitHubRepository};
   async function fetchPage(batch: Source[]) {
     try {
@@ -72,6 +73,7 @@ export async function collectReleases(packages: SourcePackage[],
         pkg.github.cursor = cursor;
       }
     } catch (error) {
+      signal?.throwIfAborted();
       // GitHub sometimes caps the cost of nested connections before the
       // regular quota is reached. Split that page, not the entire crawl.
       if (batch.length > 1 && /resource limits|timed? out/i.test(String(error))) {
@@ -87,6 +89,7 @@ export async function collectReleases(packages: SourcePackage[],
     for (let start = 0; start < queue.length; start += 8) {
       try { await fetchPage(queue.slice(start, start + 8)); }
       catch (error) {
+        signal?.throwIfAborted();
         console.warn(`Additional releases: ${String(error)}`);
         if (/rate limit/i.test(String(error))) return;
       }

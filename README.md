@@ -34,27 +34,35 @@ New projects (7–180 days old) are ranked by net stars gained in a week, fallin
 - History uses GitHub repository IDs for counters and directory IDs for packages. Daily star, fork and asset observations are kept for two years, then condensed by UTC month. Monthly downloads require an uninterrupted series of daily increments. Registry size is daily. Issue/PR counts, adoption and tag sizes are weekly. Compiler minimums are monthly. The resolved graph is recorded monthly and on changes. Release events are retained by repository and tag. Schema 2 marks the second dependency extraction method, so growth calculations can exclude methodology changes. `stats.coverage` records completeness as of the build date. The workflow restores the last published `stats.json.gz` (or legacy `stats.json`). Use an uncompressed snapshot with `NIMDIR_HISTORY`. Consecutive published UTC dates enable asset download deltas. Missing days stay blank and same-day builds replace the latest point. A temporarily unavailable repository keeps its unexpired history but does not count towards current collection coverage. Set `NIMDIR_HISTORY` to a previous snapshot file to reproduce this locally. The workflow loads the last published file from `gh-pages`, never a PR or test fixture.
 
 For detailed development and maintenance statistics each online build visits up to 160 public repositories, starting with the least recently observed. Report dates can differ. The collector requests 30/90/365-day default-branch commit totals and up to 1,000 commits from two years, within a shared 20-page extension budget. Active days and distinct linked GitHub contributor counts require complete annual data. New contributors are compared to the preceding year. Issue and pull request activity samples up to 20 items per list. Replies from someone other than the opener are checked in the first five comments and first five PR reviews. Unknown responses do not count as silence. Only aggregates persist.
-- Every package has a canonical URL, Open Graph and Twitter Card tags and a generated 1200×630 JPEG. `public/CNAME` determines the public origin. Preview images and the history file are not loaded by the UI. The default listing needs only `initial.json`; the full catalogue, Fuse and Pagefind load on demand.
+- Every package has a canonical URL, Open Graph and Twitter Card tags and a generated 1200×630 JPEG. `static/CNAME` determines the public origin. Preview images and the history file are not loaded by the UI. The default listing needs only `initial.json`; the full catalogue, Fuse and Pagefind load on demand.
 
 ## Run locally
 
-Use **Nim 2.4.4**, Nimble and **Node.js 24 LTS** (24.2+). From the repository root:
+Use Node.js 24 LTS (24.2+), Nim 2.4.4 for its standard library and Python 3 to serve a preview.
 
 ```sh
 npm ci --ignore-scripts
-nimble install -dy
-nimble setup -y
-NIMDIR_SOURCE=tests/packages.json nimble make
-python3 -m http.server 8000 --directory public
+NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
+npm run dev
 ```
 
-Open <http://localhost:8000/>. Serve `public/` at the site root over HTTP, not `file://`. Generated pages, fonts, search bundles and data are ignored by Git. The sample build needs no network after dependency installation.
+Open <http://127.0.0.1:8000/>. Serve `dist/` at the site root over HTTP. The preview
+replays the prepared snapshot locally and never contacts package hosts.
 
 | Command | Data |
 | --- | --- |
-| `NIMDIR_GITHUB=1 nimble make` | Full catalogue and stats via authenticated [GitHub CLI](https://cli.github.com/) (`gh auth login` or `GH_TOKEN`). Reuses cached source blobs by ID. |
-| `nimble make` | Token-free fallback using GitLab GraphQL and raw files on other hosts; fewer stats and README previews, subject to rate limits. |
-| `NIMDIR_SOURCE=.cache/sources.json nimble make` | Rebuild offline from the last successful download. |
+| `NIMDIR_GITHUB=1 npm run collect` | Collect the registries and public repository metadata with authenticated GitHub CLI. Save the validated snapshot. |
+| `npm run collect` | Use public GitLab GraphQL and raw files on other hosts. Statistics and README coverage are limited. |
+| `npm run prepare:data` | Prepare an offline snapshot from `NIMDIR_SOURCE` or `.cache/sources.json`. |
+| `npm run build` | Render `.build/snapshot.json` offline, including search indexes. With `NIMDIR_SOURCE`, prepare and render in one command. |
+
+For a repeatable preparation, set `NIMDIR_AS_OF` to an ISO UTC timestamp,
+`NIMDIR_HISTORY` to an uncompressed published history file, `NIMDIR_REGISTRY_HISTORY`
+to a registry events file and `NIMDIR_DOCS` to a documentation snapshot.
+An explicitly named input must exist. Without an explicit documentation file the
+builder uses `.cache/docs.json` when available. Start with an empty cache for fixture tests.
+A failed preparation leaves the last validated snapshot in place. Renders use the snapshot's
+timestamp, compiler documentation and registry, even after the input files are removed.
 
 ## Source requests and rate limits
 
@@ -67,16 +75,16 @@ GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small se
 ## Checks and deployment
 
 ```sh
+npm run check
+bash tests/snapshots.sh
 npm test
-nim r tests/test_rankings.nim
-NIMDIR_SOURCE=tests/packages.json nimble make
-npx playwright install chromium --only-shell
-npm run test:browser
+NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
+CHROMIUM=$(command -v chromium) npm run test:browser
 ```
 
-Alternatively, set `CHROMIUM` to the path of a local Chrome/Chromium executable and skip the browser download. Browser tests require Python 3 and the sample build. Use `node scripts/verify.mjs` **after a full build** to check coverage before publishing.
-
-[Build](.github/workflows/build.yml) runs checks on pull requests, builds the full site for same-repository PRs, and publishes **only from `master`** on push, manual dispatch or daily at 00:17 UTC. The verified site is attached to the run as `directory`. Only the separate deploy job can write `gh-pages`; it retains `public/CNAME`. GitHub may disable schedules after 60 days without repository activity; re-enable Build under Actions and select **Run workflow** to refresh immediately.
+Browser tests use Python 3, Chromium and the public Nim client. Run `npm run verify`
+only after a full build, before compressing history. Pull requests use offline checks.
+Only the [master workflow](.github/workflows/build.yml) publishes to GitHub Pages.
 
 ## Documentation and API search
 
@@ -91,7 +99,7 @@ Start at [llms.txt](https://nimble.eu.org/llms.txt) for the catalogue, [docs/llm
 - **Copy for AI** on Compare exports the selected overview as a Markdown table with package links and the current compiler filter. It does not send the comparison to a model.
 - [Browse categories](https://nimble.eu.org/categories/index.md) by popularity or first letter, then follow a package to its examples and API. See the [API guide](API.md#markdown-resources) for paths and coverage.
 
-`nimble make` generates these files in `public/`. After a sample or full build, `node scripts/verify-markdown.mjs` checks internal links and HTML discovery metadata. It also runs during the browser tests and full publication checks.
+`npm run build` generates these files in `dist/`. After a sample or full build, `node scripts/verify-markdown.ts` checks internal links and HTML discovery metadata. It also runs during the browser tests and full publication checks.
 
 ## Compare, Nim Trends and Dependency Explorer
 

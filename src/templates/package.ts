@@ -6,6 +6,7 @@ import type { AnalyticsPackage } from '../../scripts/insights-data.ts';
 export interface PackagePanels {
   community: string;
   versions: string[];
+  readme: string;
   insights: string;
   related: string;
 }
@@ -243,8 +244,8 @@ export function packagePage(pkg: AnalyticsPackage, position: number, catalogId: 
       `}
       <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages">${panel.related}</section>
       <article id="readme" class="readme" data-pagefind-body>
-        ${pkg.readme ? `
-          ${pkg.readme}
+        ${panel.readme ? `
+          ${panel.readme}
         ` : `
           <p>No README preview available.${pkg.url ? ` <a href="${esc(pkg.url)}">Browse the repository</a>.` : ''}</p>
         `}

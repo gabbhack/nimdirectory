@@ -1,7 +1,7 @@
 import { Context, Data, Effect, Layer } from 'effect';
 import type { SourcePackage } from './sources.ts';
 
-export interface SourceFile { name: string; type?: string; oid?: string; text?: string }
+export interface SourceFile { name: string; type?: string; oid?: string; text?: string; observedAt?: string }
 export type FileKey = 'manifest' | 'readme';
 
 export const maxBytes = 512 * 1024;
@@ -23,14 +23,14 @@ export const httpLive = Layer.succeed(Http, {
   }),
 });
 
-export async function get(url: string, limit: number, options: RequestOptions = {}, signal?: AbortSignal) {
+export async function get(url: string, limit: number, options: RequestOptions = {}, signal: AbortSignal) {
   const headers = { ...options.headers };
   const timeout = AbortSignal.timeout(15000);
   if (url.startsWith('https://api.github.com/') && process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
   }
   const res = await fetch(url, {
-    ...options, headers, signal: signal ? AbortSignal.any([signal, timeout]) : timeout, redirect: 'error',
+    ...options, headers, signal: AbortSignal.any([signal, timeout]), redirect: 'error',
   });
   if (!res.ok) {
     await res.body?.cancel();

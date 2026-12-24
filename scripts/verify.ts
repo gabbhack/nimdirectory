@@ -4,7 +4,7 @@ import { verifyMarkdown } from './verify-markdown.ts';
 import type { Package } from '../src/browser/search/catalog.ts';
 import type { packageData } from './publish.ts';
 import { readHistory, validateHistory } from './history.ts';
-import { day } from './time.ts';
+import { readJson, snapshotFile, decodeSnapshot } from './snapshot.ts';
 import { catalogId } from './catalog.ts';
 
 const origin = 'https://' + readFileSync('dist/CNAME', 'utf8').trim();
@@ -79,9 +79,12 @@ const readmes = packages.filter(p => {
 }).length;
 const nimony = packages.filter(p => p.nimony).length;
 const stats = packages.filter(p => p.stars != null).length;
+const snapshot = decodeSnapshot(readJson(snapshotFile), origin);
+const day = snapshot.asOfUtc.slice(0, 10);
 const published = readHistory('dist/stats.json');
 assert(published, 'Missing history in the generated site');
 validateHistory(readHistory(), published, day);
+assert(JSON.stringify(published) === JSON.stringify(snapshot.stats), 'Published history differs from prepared snapshot');
 const { history, observed, coverage } = published;
 assert.equal(coverage?.day, day, 'History was generated for a different date');
 console.log(`Verifying ${packages.length} packages, ${nimony} Nimony, ${stats} GitHub stats, ${observed} observed repositories, ${readmes} READMEs`);

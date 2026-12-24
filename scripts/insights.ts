@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import type { registryHistory } from './insights-registry.ts';
 import { esc, packageLink } from './site.ts';
 import { delta, growth, indexRegistry, inside, revivedDuring, shift, type AnalyticsPackage } from './insights-data.ts';
 import { calculateInsights, periodMetrics, periods, type InsightsContext, type InsightsInput, type PeriodMetrics } from './insights-model.ts';
@@ -122,10 +122,9 @@ function dashboard(ctx: InsightsContext, metrics: PeriodMetrics, charts: string)
     ${overview(metrics)}${releases(ctx, total, charts)}${adoption(metrics.adoption)}${registryGrowth(ctx, start)}${rankings(ctx, start, period)}</div>`;
 }
 
-export function buildInsights(context: InsightsInput) {
+export function buildInsights(context: InsightsInput, history?: ReturnType<typeof registryHistory>) {
   const { stats, day } = context;
-  const file = process.env.NIMDIR_REGISTRY_HISTORY;
-  const registry = indexRegistry(file ? JSON.parse(readFileSync(file, 'utf8')) : undefined, day);
+  const registry = indexRegistry(history, day);
   const ctx = calculateInsights(context, registry);
   const windows = periodMetrics(ctx);
   const analytics = { day, coverage: stats.coverage, periods: windows.map(({ period, total }) => ({ period, ...total })),

@@ -1,3 +1,5 @@
+import { Schema } from 'effect';
+import { validId } from '../src/browser/package-id.ts';
 import { DomUtils, parseDocument } from 'htmlparser2';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -7,40 +9,56 @@ import type { AnyNode } from 'domhandler';
 import type { Package } from './packages.ts';
 import type { ApiSymbol } from '../src/browser/docs-search.ts';
 
-export interface DocEntry {
-  name: string;
-  kind: string;
-  signature: string;
-  description: string;
-  line: number;
-}
-export interface DocModule {
-  path: string;
-  example: string;
-  description?: string;
-  entries: DocEntry[];
-}
-export type DocStatus = 'full' | 'source' | 'failed';
-export interface BuildResult {
-  compiler: string;
-  platform: string;
-  docs: DocStatus;
-  compiled: boolean | null;
-  tests: boolean | null;
-  test?: string;
-}
-export interface Revision {
-  version: string;
-  commit: string;
-  extractionVersion?: number;
-  compiler?: string;
-  status: DocStatus;
-  diagnostic?: string;
-  requires: string[];
-  modules: DocModule[];
-  builds: BuildResult[];
-}
-interface Failure { commit: string; diagnostic: string }
+export const modulePath = /^(?:[\w][\w.-]*\/)*[\w][\w.-]*\.nim$/;
+const kinds = /^(proc|func|method|iterator|template|macro|converter|type|var|let|const)$/;
+const entry = Schema.Struct({
+  name: Schema.NonEmptyString, kind: Schema.String.check(Schema.isPattern(kinds)),
+  signature: Schema.NonEmptyString, description: Schema.String, line: Schema.Int.check(Schema.isGreaterThan(0)),
+});
+const docModule = Schema.Struct({
+  path: Schema.String.check(Schema.isPattern(modulePath)), example: Schema.String,
+  description: Schema.optional(Schema.String), entries: Schema.mutable(Schema.Array(entry)),
+});
+const status = Schema.Literals(['full', 'source', 'failed']);
+const build = Schema.Struct({
+  compiler: Schema.NonEmptyString, platform: Schema.String, docs: status,
+  compiled: Schema.NullOr(Schema.Boolean), tests: Schema.NullOr(Schema.Boolean), test: Schema.optional(Schema.String),
+});
+const commit = Schema.String.check(Schema.isPattern(/^[0-9a-f]{40}$/));
+const failure = Schema.Struct({ commit, diagnostic: Schema.String });
+const version = Schema.String.check(Schema.isPattern(/^(?:devel|\d+(?:\.\d+){1,3})$/));
+const revisionFields = {
+  version, status, extractionVersion: Schema.optional(Schema.Int),
+  compiler: Schema.optional(Schema.String), diagnostic: Schema.optional(Schema.String),
+  requires: Schema.mutable(Schema.Array(Schema.String)), builds: Schema.mutable(Schema.Array(build)),
+  modules: Schema.mutable(Schema.Array(docModule)).check(Schema.makeFilter(rows =>
+    new Set(rows.map(m => m.path)).size === rows.length || 'Duplicate documentation module')),
+  failure: Schema.mutableKey(Schema.optional(failure)),
+};
+const revision = Schema.Struct({ ...revisionFields, commit });
+// Some local Nim distributions omit the git hash. Their source links use the release tag.
+const localStd = Schema.Struct({ ...revisionFields, commit: Schema.Union([commit, Schema.Literal('')]) })
+  .check(Schema.makeFilter(r => r.version !== 'devel' && r.status === 'source' && r.modules.length > 0));
+const project = Schema.Struct({
+  id: Schema.String.check(Schema.makeFilter(validId)), repo: Schema.String.check(Schema.isPattern(/^[\w.-]+\/[\w.-]+$/)),
+  name: Schema.optional(Schema.String), stars: Schema.optional(Schema.Number),
+  versions: Schema.mutable(Schema.Array(revision)).check(Schema.makeFilter(rows =>
+    new Set(rows.map(v => v.version)).size === rows.length || 'Duplicate documentation version')),
+  failures: Schema.optional(Schema.Record(version, failure)),
+});
+const snapshot = Schema.Struct({
+  schema: Schema.Literal(1), std: Schema.optional(revision), projects: Schema.mutable(Schema.Array(project)),
+});
+export const documentationSchema = Schema.Struct({ snapshot, std: localStd });
+export const decodeDocumentation = Schema.decodeUnknownSync(documentationSchema);
+export type DocumentationInput = typeof documentationSchema.Type;
+export type DocEntry = typeof entry.Type;
+export type DocModule = typeof docModule.Type;
+export type DocStatus = typeof status.Type;
+export type BuildResult = typeof build.Type;
+export type Revision = typeof revision.Type;
+type Failure = typeof failure.Type;
+
 export interface DocSnapshot {
   schema: 1;
   std?: Revision;
@@ -53,8 +71,6 @@ export interface DocSnapshot {
 }
 export type DocPackage = Pick<Package, 'id' | 'name' | 'url'> & Partial<Pick<Package, 'docs' | 'nimony'>>;
 
-export const modulePath = /^(?:[\w][\w.-]*\/)*[\w][\w.-]*\.nim$/;
-const kinds = /^(proc|func|method|iterator|template|macro|converter|type|var|let|const)$/;
 const text = (value: unknown, max = 4096) => typeof value === 'string' ? value.slice(0, max).trim() : '';
 const key = (name: string) => name.charAt(0) + name.slice(1).replaceAll('_', '').toLowerCase();
 
@@ -161,16 +177,26 @@ export function fromSource(path: string, source: string): DocModule {
   return { path, example: example(lines), entries };
 }
 
+const isJsondoc = Schema.is(Schema.Struct({
+  orig: Schema.String, moduleDescription: Schema.optional(Schema.Unknown), entries: Schema.Array(Schema.Unknown),
+}));
+const isDeclaration = Schema.is(Schema.Struct({
+  type: Schema.String, name: Schema.String, code: Schema.String, line: Schema.Int.check(Schema.isGreaterThan(0)),
+  description: Schema.optional(Schema.Unknown),
+}));
+
 // Compiler output is untrusted. Only keep known source files and plain text.
-export function fromJsondoc(record: { orig?: unknown; moduleDescription?: unknown; entries?: unknown }, files: Map<string, string>): DocModule | undefined {
-  const path = typeof record?.orig === 'string' && record.orig.startsWith('/src/') ? record.orig.slice(5) : '';
+export function fromJsondoc(record: unknown, files: Map<string, string>): DocModule | undefined {
+  if (!isJsondoc(record) || !record.orig.startsWith('/src/')) return;
+  const path = record.orig.slice(5);
   const source = files.get(path);
-  if (!modulePath.test(path) || source === undefined || !Array.isArray(record.entries)) return;
+  if (!modulePath.test(path) || source === undefined) return;
   const entries = [];
   for (const entry of record.entries) {
-    const kind = text(entry?.type).replace(/^sk/, '').toLowerCase();
-    const name = text(entry?.name, 128), signature = text(entry?.code);
-    if (!kinds.test(kind) || !name || !signature || !(Number.isSafeInteger(entry.line) && entry.line > 0)) continue;
+    if (!isDeclaration(entry)) continue;
+    const kind = text(entry.type).replace(/^sk/, '').toLowerCase();
+    const name = text(entry.name, 128), signature = text(entry.code);
+    if (!kinds.test(kind) || !name || !signature) continue;
     entries.push({ kind, name, signature, line: entry.line, description: plain(entry.description) });
   }
   return { path, example: example(source.split(/\r?\n/)), description: plain(record.moduleDescription), entries };
@@ -179,9 +205,13 @@ export function fromJsondoc(record: { orig?: unknown; moduleDescription?: unknow
 export const publicStd = (file: string) => /^(?:system\.nim$|(?:std|pure|core|impure|posix|js|wrappers)\/)/.test(file) &&
   !file.includes('/private/') && modulePath.test(file);
 
+const decodeNim = Schema.decodeUnknownSync(Schema.fromJsonString(Schema.Struct({
+  version: Schema.Literal('2.4.4'), libpath: Schema.NonEmptyString,
+})));
+
 export function standardLibrary(): Revision {
-  const dump = JSON.parse(execFileSync('nim', ['dump', '--dump.format:json', '--skipParentCfg', '--skipUserCfg',
-    '--skipProjCfg', '-'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }));
+  const dump = decodeNim(execFileSync('nim', ['dump', '--dump.format:json', '--skipParentCfg', '--skipUserCfg',
+    '--skipProjCfg', '-'], { encoding: 'utf8', timeout: 30_000, stdio: ['ignore', 'pipe', 'pipe'] }));
   const version = dump.version;
   const modules = readdirSync(dump.libpath, { recursive: true, withFileTypes: true })
     .filter(file => file.isFile() && file.name.endsWith('.nim'))
@@ -189,7 +219,8 @@ export function standardLibrary(): Revision {
     .filter(publicStd)
     .sort().map(file => fromSource('lib/' + file, readFileSync(join(dump.libpath, file), 'utf8')))
     .filter(mod => mod.entries.length);
-  const commit = /git hash: ([0-9a-f]{40})/.exec(execFileSync('nim', ['--version'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }))?.[1] || '';
+  const commit = /git hash: ([0-9a-f]{40})/.exec(execFileSync('nim', ['--version'], { encoding: 'utf8', timeout: 30_000, stdio: ['ignore', 'pipe', 'pipe'] }))?.[1] || '';
+  if (!modules.length) throw Error('Missing standard library');
   return { version, commit, compiler: version, status: 'source', modules, requires: [], builds: [] };
 }
 
@@ -226,32 +257,27 @@ export function apiDiff(before: Api, after: Api) {
 
 export const snapshotPath = '.cache/docs.json';
 
-export function readSnapshot(): DocSnapshot {
-  if (!existsSync(snapshotPath)) return { schema: 1, projects: [] };
-  const cache: DocSnapshot = JSON.parse(readFileSync(snapshotPath, 'utf8'));
-  if (cache?.schema !== 1 || !Array.isArray(cache.projects)) throw Error('Unsupported docs snapshot');
-  function validate(v: Revision) {
-    if (!/^(?:devel|\d+(?:\.\d+){1,3})$/.test(v.version) || !/^[0-9a-f]{40}$/.test(v.commit) ||
-        !['full', 'source', 'failed'].includes(v.status) || !Array.isArray(v.requires) || !Array.isArray(v.builds) ||
-        !Array.isArray(v.modules) || v.modules.some(m => !modulePath.test(m.path) || !Array.isArray(m.entries) ||
-          m.entries.some(e => !kinds.test(e.kind) || !e.name || !e.signature || !Number.isSafeInteger(e.line) || e.line < 1))) {
-      throw Error('Invalid documentation revision: ' + v.version);
-    }
-  }
-  if (cache.std) validate(cache.std);
+const decodeSnapshot = Schema.decodeUnknownSync(Schema.fromJsonString(snapshot));
+
+export function readSnapshot(file?: string): DocSnapshot {
+  if (!file && !existsSync(snapshotPath)) return { schema: 1, projects: [] };
+  const json = readFileSync(file ?? snapshotPath, 'utf8');
+  let cache: DocSnapshot;
+  try { cache = decodeSnapshot(json); }
+  catch (cause) { throw Error('Invalid documentation revision or snapshot', { cause }); }
+  // Old snapshots attached the failure of a branch to its last successful commit.
   for (const project of cache.projects) {
-    if (!project.id || !project.repo || !Array.isArray(project.versions)) throw Error('Invalid documentation project');
     for (const v of project.versions) {
-      validate(v);
-      // Older snapshots stored the failure of a branch on a previously successful commit.
-      const legacy = v as Revision & { failure?: Failure };
-      if (legacy.failure) {
-        (project.failures ??= {})[v.version] = legacy.failure;
-        delete legacy.failure;
-      }
+      if (!v.failure) continue;
+      (project.failures ??= {})[v.version] = v.failure;
+      delete v.failure;
     }
   }
   return cache;
+}
+
+export function loadDocumentation(file?: string): DocumentationInput {
+  return { snapshot: readSnapshot(file), std: standardLibrary() };
 }
 
 export function coverage(entries: DocEntry[]) {

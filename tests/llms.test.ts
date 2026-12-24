@@ -17,7 +17,7 @@ const pkg: FeaturedPackage = {
 
 test('brief context bounds the README; download includes the complete text and one indexed revision', () => {
   const p = { ...pkg, reference: '# one 1.0 API\n', readme: '<p>' + 'example '.repeat(2000) + 'END</p>' };
-  const { brief, full, contextUrl } = packageMarkdown(context, p);
+  const { brief, full, contextUrl } = packageMarkdown(context, p, p.readme);
   assert.match(brief, /nimble install one/);
   assert.match(brief, /Stable release: v1\n- Development manifest: 2\n- Requires Nim: >= 2.0/);
   assert.match(brief, /https:\/\/directory.example\/categories\/x~[a-f0-9]+\.md/);
@@ -71,7 +71,7 @@ test('README exports preserve blank lines inside Nim literals and indentation at
   assert.equal(readmeText(readme), code);
   assert.equal(readmeText(`<p>Intro</p>\n\n\n<p>Usage</p>${readme}<pre>  end  </pre>`),
     `Intro\n\nUsage\n\n${code}\n\n  end  `);
-  const { full } = packageMarkdown(context, { ...pkg, readme });
+  const { full } = packageMarkdown(context, pkg, readme);
   const snippet = marked.lexer(full).find((t): t is Tokens.Code => t.type === 'code');
   assert.equal(snippet?.text, code);
 });

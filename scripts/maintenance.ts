@@ -1,35 +1,12 @@
-import { graphql, query } from './sources.ts';
+import { githubData, query } from './sources.ts';
+import { decodeCommitPage, decodeMaintenance, decodeQuota } from './source-schema.ts';
 import type { GitHubRepository, SourcePackage } from './sources.ts';
 import type { Stats } from './history.ts';
 
-type Page<T> = {nodes: T[], pageInfo: {hasNextPage: boolean, endCursor?: string}};
-type Comment = {createdAt: string, author?: {login: string}};
-type Thread = Comment & {comments: Page<Comment>, reviews?: Page<Comment>, updatedAt?: string};
-type Count = {totalCount: number};
-
-interface Target {
-  oid: string;
-  month: Count;
-  quarter: Count;
-  year: Count;
-  released?: Count;
-  history: Page<{committedDate: string, author?: {user?: {id: string}}}>;
-}
-
-interface Repository {
-  visibility: string;
-  databaseId: number;
-  oldest: Page<Comment>;
-  issues: Page<Thread>;
-  closed: Page<Comment & {closedAt: string, updatedAt: string}>;
-  merged: Page<Comment & {mergedAt: string, updatedAt: string}>;
-  pullRequests: Page<Thread>;
-  defaultBranchRef?: {target: Target};
-}
-
+type Repository = ReturnType<typeof decodeMaintenance>;
+type Thread = Repository['issues']['nodes'][number];
+type Target = NonNullable<Repository['defaultBranchRef']>['target'];
 type ObservedPackage = SourcePackage & { github: GitHubRepository, stars: number };
-type MaintenanceResponse = { [key: `p${number}`]: Repository, rateLimit: {remaining: number} };
-
 
 const dayMs = 86400000;
 const start = (day: string, length: number) => new Date(Date.parse(day) - (length - 1) * dayMs).toISOString();
@@ -42,8 +19,12 @@ function median(values: (number | null | undefined)[]) {
   return Math.round((sorted[mid] + sorted[sorted.length - 1 - mid]) * 5) / 10;
 }
 
+function historyRange(day: string, since: string) {
+  return `since:${JSON.stringify(since)},until:"${day}T23:59:59.999Z"`;
+}
+
 function commits(day: string, cursor: string | null = null) {
-  return `history(first:100,after:${JSON.stringify(cursor)},since:"${start(day, 730)}"){
+  return `history(first:100,after:${JSON.stringify(cursor)},${historyRange(day, start(day, 730))}){
     pageInfo{hasNextPage endCursor} nodes{committedDate author{user{id}}}}`;
 }
 
@@ -54,10 +35,10 @@ function fields(day: string, release?: string) {
   return `databaseId
     defaultBranchRef{target{... on Commit{
       oid
-      month:history(since:"${start(day, 30)}"){totalCount}
-      quarter:history(since:"${start(day, 90)}"){totalCount}
-      year:history(since:"${start(day, 365)}"){totalCount}
-      ${release ? `released:history(since:${JSON.stringify(release)}){totalCount}` : ''}
+      month:history(${historyRange(day, start(day, 30))}){totalCount}
+      quarter:history(${historyRange(day, start(day, 90))}){totalCount}
+      year:history(${historyRange(day, start(day, 365))}){totalCount}
+      ${release ? `released:history(${historyRange(day, release)}){totalCount}` : ''}
       ${commits(day)}
     }}}
     oldest:issues(first:1,states:OPEN,orderBy:{field:CREATED_AT,direction:ASC}){nodes{createdAt}}
@@ -114,7 +95,7 @@ export function summarize(repo: Repository, day: string) {
     maintenance: {
       sampled: [repo.issues, repo.closed, repo.pullRequests, repo.merged].some(list => {
         const last = list.nodes.at(-1);
-        return list.pageInfo.hasNextPage && (!last || (last.updatedAt || last.createdAt) >= since);
+        return list.pageInfo.hasNextPage && (!last || ('updatedAt' in last ? last.updatedAt : last.createdAt) >= since);
       }),
       opened: issues.length, closed: closed.length,
       firstReplyHours: median(issues.map(reply)),
@@ -129,7 +110,8 @@ export function summarize(repo: Repository, day: string) {
 // Rotate a small set of public repositories through the expensive queries.
 // The last successful aggregate and its date survive quota or service errors.
 export async function collectDetails(packages: ObservedPackage[], history: Stats['history'], day: string,
-    lookup: (fields: string[]) => Promise<MaintenanceResponse> = graphql) {
+    lookup: typeof githubData = githubData, signal?: AbortSignal) {
+  const earliest = Date.parse(start(day, 730)), tomorrow = Date.parse(day) + dayMs;
   const pending = new Map<number, ObservedPackage>();
   for (const pkg of packages) {
     const id = pkg.github.id;
@@ -139,22 +121,31 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
   const ordered = [...pending.values()].sort((a, b) => last(a).localeCompare(last(b)) || b.stars - a.stars);
   let extra = 20;
   for (let i = 0; i < Math.min(ordered.length, 160); i += 4) {
+    signal?.throwIfAborted();
     const batch = ordered.slice(i, i + 4);
     const queries = batch.map((pkg, j) => {
       const latest = pkg.github.releases.map(r => r.publishedAt).filter(Boolean).sort().at(-1);
       return query(pkg, j, fields(day, latest));
     });
     try {
-      let data = await lookup([...queries, 'rateLimit{remaining}']);
+      let data = await lookup([...queries, 'rateLimit{remaining}'], signal);
       const results = new Map<SourcePackage, Repository>();
       for (let page = 1; ; page++) {
+        signal?.throwIfAborted();
         const next = [];
         for (const [j, pkg] of batch.entries()) {
-          const repo = data[`p${j}`];
-          if (repo?.visibility !== 'PUBLIC' || repo.databaseId !== pkg.github.id ||
+          const value = data[`p${j}`];
+          if (!value) continue;
+          const first = page === 1 ? decodeMaintenance(value) : undefined;
+          const repo = first ?? decodeCommitPage(value);
+          if (repo.visibility !== 'PUBLIC' || repo.databaseId !== pkg.github.id ||
               repo.defaultBranchRef?.target.oid !== pkg.github.commit) continue;
           const rows = repo.defaultBranchRef?.target.history;
-          if (page === 1) results.set(pkg, repo);
+          if (rows && !rows.nodes.every(({ committedDate }) => {
+            const time = Date.parse(committedDate);
+            return time >= earliest && time < tomorrow && committedDate.slice(0, 10) === new Date(time).toISOString().slice(0, 10);
+          })) continue;
+          if (first) results.set(pkg, first);
           else {
             const previous = results.get(pkg)?.defaultBranchRef?.target.history;
             if (!previous || !rows) continue;
@@ -170,12 +161,13 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
             if (complete) history[pkg.github.id].details = summarize(complete, day);
           }
         }
-        if (data.rateLimit.remaining < 150) return;
+        if (decodeQuota(data.rateLimit).remaining < 150) return;
         if (!next.length || !extra) break;
         extra--;
-        data = await lookup([...next, 'rateLimit{remaining}']);
+        data = await lookup([...next, 'rateLimit{remaining}'], signal);
       }
     } catch (error) {
+      signal?.throwIfAborted();
       console.warn(`Optional maintenance statistics: ${String(error)}`);
       break;
     }
