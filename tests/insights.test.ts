@@ -10,7 +10,6 @@ import {
   delta,
   dependencyChanges,
   growth,
-  impact,
   indexRegistry,
   releaseStats,
   revivalDates,
@@ -26,7 +25,8 @@ import {
 import { mergeReleases } from '../scripts/releases.ts';
 import { beginPages, previews } from '../scripts/site.ts';
 import { parsePackages, type PackageRecord, type Activity } from '../scripts/packages.ts';
-import type { FeaturedPackage } from '../scripts/compare.ts';
+import { buildCompare, type FeaturedPackage } from '../scripts/compare.ts';
+import { buildDiscovery } from '../scripts/discover.ts';
 
 const day = '2026-03-01';
 const lib = { name: 'lib', url: 'https://github.com/Team/lib.git', tags: ['old'] };
@@ -44,7 +44,7 @@ function fixture(record: PackageRecord): FeaturedPackage {
     examples: [],
     examplesUrl: '',
     alternatives: [],
-    transitive: 0,
+    consumerIds: new Set(),
   };
 }
 
@@ -138,7 +138,7 @@ test('release intervals stay within repositories and numeric upgrades ignore pre
   a.activity.releases = mergeReleases(a.activity.releases, history[1].releases);
   const packages = [a, a, b];
   const { events: rows } = calculateInsights(
-    { packages, byId: new Map(packages.map((p) => [p.id, p])), day, stats: { history: {}, observed: 2 } },
+    { packages, day, stats: { history: {}, observed: 2 } },
     indexRegistry(undefined, day),
   );
   const result = releaseStats(rows);
@@ -162,7 +162,7 @@ test('release intervals stay within repositories and numeric upgrades ignore pre
   assert.deepEqual(months.map((m) => m.releases).slice(-3), [0, 0, 5]);
 });
 
-test('graph changes require a shared methodology, impact is cycle safe, and missing baselines stay unknown', () => {
+test('graph changes require a shared methodology and missing baselines stay unknown', () => {
   const graph: [string, string[], number][] = [
     ['2026-02-01', ['a'], 1],
     ['2026-02-02', ['b'], 2],
@@ -172,22 +172,6 @@ test('graph changes require a shared methodology, impact is cycle safe, and miss
   assert.equal(changes.has('a'), false);
   assert.equal(changes.get('b')?.[0].added, false);
   assert.equal(changes.get('c')?.[0].added, true);
-  const [a, b] = parsePackages([
-    { name: 'a', requires: ['b'] },
-    { name: 'b', requires: ['a'] },
-  ]);
-  assert.deepEqual(
-    [
-      ...impact(
-        a,
-        new Map([
-          ['a', a],
-          ['b', b],
-        ]),
-      ),
-    ],
-    ['b'],
-  );
   const points: [string, number, number][] = [
     ['2026-02-16', 12, 2],
     ['2026-02-23', 17, 3],
@@ -196,6 +180,7 @@ test('graph changes require a shared methodology, impact is cycle safe, and miss
   points[0][2] = 3;
   assert.equal(delta(points, '2026-02-23', day, 1, true), 5);
   assert.equal(delta(points, '2026-02-23', day, 1), null);
+  const a = fixture(lib);
   a.activity.development = development([
     ['2025-11-01', 1],
     ['2026-02-01', 2],
@@ -223,6 +208,32 @@ function prepareSite(t: TestContext, snapshots: Parameters<typeof registryEvents
   });
   return decodeRegistry({ commit: 'a'.repeat(40), events: registryEvents(snapshots), skipped: 0 });
 }
+
+test('comparison and analytics exclude the root of a cycle and count shared external consumers once', (t) => {
+  prepareSite(t, []);
+  const member = { ...lib, owner: 'Team' };
+  const defaults = fixture(member);
+  const packages = parsePackages([
+    { ...member, requires: ['sibling'] },
+    { ...member, name: 'sibling', requires: ['lib'] },
+    { ...member, name: 'third' },
+    { name: 'app', requires: ['lib >= 1', 'lib < 3', 'sibling', 'third', 'nim'] },
+    { name: 'client', requires: ['app'] },
+    { name: 'other', requires: ['third'] },
+    { name: 'nim' },
+  ]).map((p) => ({ ...defaults, ...p }));
+  const discovery = buildDiscovery({ packages, symbols: [] });
+  const comparison = buildCompare({ ...discovery, day, readmes: new Map() });
+  assert.match(readFileSync('dist/js/compare~lib.json', 'utf8'), /"coverage":null/);
+  const { byId, categories, authors } = buildInsights({ ...comparison, day, stats: { history: {}, observed: 0 } });
+  assert.deepEqual(byId.get('lib')?.consumerIds, new Set(['sibling', 'app', 'client']));
+  assert.equal(byId.get('lib')?.adoption.transitive, 3);
+  assert.equal(byId.get('nim')?.adoption.transitive, 0);
+  for (const group of [categories[0], authors[0]]) {
+    assert.equal(group.dependents, 2);
+    assert.equal(group.influence, 3);
+  }
+});
 
 test('the offline build separates declared requirements from builds and renders escaped, linked reports', (t) => {
   const registry = prepareSite(t, [['2026-02-01', [lib]]]);
@@ -412,10 +423,7 @@ test('group and report calculations share releases without reading or rendering 
   });
   const packages = [p, { ...p, id: 'sibling', name: 'sibling' }];
   const stats: Stats = { history: {}, packages: {}, registry: [], observed: 1 };
-  const context = calculateInsights(
-    { packages, byId: new Map(packages.map((p) => [p.id, p])), stats, day },
-    indexRegistry(undefined, day),
-  );
+  const context = calculateInsights({ packages, stats, day }, indexRegistry(undefined, day));
   const [category] = groupStatistics(context, false);
   assert.equal(category.group.repositories, 1);
   assert.equal(category.group.stars, 45);

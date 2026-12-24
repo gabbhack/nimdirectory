@@ -39,10 +39,9 @@ export async function render(catalog: Snapshot) {
   );
   const docs = buildDocs({ packages: catalog.packages, origin }, documentation);
   const discovery = buildDiscovery(docs);
-  const comparison = buildCompare({ packages: discovery.packages, day, readmes });
+  const comparison = buildCompare({ ...discovery, day, readmes });
   const insights = buildInsights({ ...comparison, stats, day, feeds: true }, registry);
-  const { packages } = insights;
-  const byId = new Map(packages.map((p) => [p.id, p]));
+  const { packages, byId } = insights;
   const context = { packages, byId, stats, day, origin };
   buildLlms(context, insights, readmes);
   const panels = publish(context, insights);
