@@ -41,7 +41,7 @@ Expect missing fields, nulls and empty strings for unavailable metadata. A missi
 
 An empty manifest counts as read (`hasManifest=true`, `declaredDirect=0`). A 404 for every candidate filename confirms absence. With no readable copy, both absence and lookup failure yield `hasManifest=false` and null dependency counts.
 
-After a lookup failure the package may show the last available manifest. For a cached copy, `cachedManifestAt` gives its last successful lookup in UTC, or `null` if the old cache has no timestamp. The field is absent for a fresh manifest. Only fresh manifests contribute to manifest coverage and new graph observations. If a failed lookup would change the known dependencies, affected libraries with existing history defer their next weekly sample even when no filename or cached copy is available.
+After a lookup failure the package may show the last available manifest. For a cached copy, `cachedManifestAt` gives its last successful lookup in UTC, or `null` if the old cache has no timestamp. The field is absent for a fresh manifest. Only fresh manifests contribute to manifest coverage and new graph observations. When a consumer's manifest lookup fails, affected libraries with existing history defer their next weekly sample. These include dependencies from past observations and any cached copy, even if the two agree.
 
 ## Markdown resources
 
