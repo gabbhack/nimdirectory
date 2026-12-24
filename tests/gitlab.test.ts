@@ -451,3 +451,29 @@ test('malformed GitLab data cannot erase a cached README or invalidate verified 
   await run([one, two], previous, noWait);
   assert.deepEqual([one.readme?.text, two.readme?.text], ['# Old', '# New']);
 });
+
+test('GitLab splits HTTP 413 responses even when the response has no explanatory text', async t => {
+  const one = project('one'), two = project('two');
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async (_: string, opts: Options) => {
+    calls++;
+    if (calls === 1) return new Response(null, { status: 413 });
+    const pkg = query(opts).includes('group/one') ? one : two;
+    return reply(node(pkg, [blob('README.md', 'a', pkg.name)]));
+  });
+  await run([one, two], new Map(), noWait);
+  assert.equal(calls, 3);
+  assert.deepEqual([one.readme?.text, two.readme?.text], ['one', 'two']);
+});
+
+test('GitLab falls back for an omitted requested tree while preserving confirmed deletions and fresh siblings', async t => {
+  const missing = project('missing'), gone = project('gone'), empty = project('empty'), fresh = project('fresh');
+  const previous = sourceCache([missing, gone, empty].map(p => ({ ...p, readme: { name: 'README.md', text: 'cached' } })));
+  t.mock.method(globalThis, 'fetch', async () => reply(
+    node(missing, [], { repository: {} }), node(gone, [], { repository: null }),
+    node(empty, []), node(fresh, [blob('README.md', 'a', 'fresh')]),
+  ));
+  const packages = [missing, gone, empty, fresh];
+  await run(packages, previous, noWait);
+  assert.deepEqual(packages.map(p => p.readme?.text), ['cached', undefined, undefined, 'fresh']);
+});

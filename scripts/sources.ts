@@ -369,8 +369,8 @@ export const enrichRaw = Effect.fnUntraced(function* (
         const response = yield* Effect.result(http.get(raw + path + name, maxBytes));
         if (Result.isFailure(response)) {
           console.warn(`Unavailable source for ${pkg.name}: ${response.failure.message}`);
-          cachedFiles(pkg, previous.get(pkg));
-          return;
+          cachedFiles(pkg, previous.get(pkg), [key]);
+          break;
         }
         if (response.success) { pkg[key] = { name, text: response.success }; break; }
       }

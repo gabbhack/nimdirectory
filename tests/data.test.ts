@@ -224,3 +224,14 @@ test('separate Nimble dependencies inside a single literal, preserving dependenc
   assert.equal(item.nimMin, '1.6.0');
   assert.deepEqual(item.requires, ['nim >= 1.6.0', 'deser >= 0.3.2', 'gh:elcritch/sigils == 0.43.1 [binny, closures]', 'zippy']);
 });
+
+test('a failed raw README lookup cannot restore a manifest confirmed missing', async t => {
+  const url = 'https://codeberg.org/owner/demo';
+  const pkg: SourcePackage = { name: 'demo', url, source: repository({ url }), method: 'git' };
+  const old = { ...pkg, manifest: { name: 'demo.nimble', text: 'deleted' }, readme: { name: 'README.md', text: 'cached' } };
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) => new Response(null, { status: url.endsWith('.nimble') ? 404 : 503 }));
+  await Effect.runPromise(Effect.provide(enrichRaw([pkg], sourceCache([old])), httpLive));
+  assert.equal(pkg.manifest, undefined);
+  assert.deepEqual(pkg.readme, old.readme);
+});
