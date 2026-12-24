@@ -7,6 +7,16 @@ test('GitHub keeps partial lookups and classifies actionable errors before falli
   const data = { p0: { name: 'live' }, p1: null };
   const missing = { type: 'NOT_FOUND', message: 'deleted' };
   assert.deepEqual(decodeGraph(JSON.stringify({ data, errors: [missing] })), data);
+  const mixed = [{ message: 'failed' }, { type: 'MAX_NODE_LIMIT_EXCEEDED', message: 'too many nodes' }];
+  assert.throws(
+    () => decodeGraph(JSON.stringify({ data, errors: mixed })),
+    (e) => githubFailure(e) === 'split',
+  );
+  const limited = [...mixed, { type: 'RATE_LIMITED', message: 'wait' }];
+  assert.throws(
+    () => decodeGraph(JSON.stringify({ data, errors: limited })),
+    (e) => githubFailure(e) === 'limit',
+  );
   for (const [type, message, action] of [
     ['RATE_LIMITED', 'try again later', 'limit'],
     ['MAX_NODE_LIMIT_EXCEEDED', 'quota exceeded', 'split'],

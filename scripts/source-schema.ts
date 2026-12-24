@@ -125,7 +125,10 @@ class GitHubError extends Data.TaggedError('GitHubError')<{ type?: string; messa
 
 export function decodeGraph(stdout: string) {
   const { data, errors = [] } = graphResponse(stdout);
-  const error = errors.find((e) => e.type === 'RATE_LIMITED') ?? errors.find((e) => e.type !== 'NOT_FOUND');
+  const error =
+    errors.find((e) => e.type === 'RATE_LIMITED') ??
+    errors.find((e) => e.type === 'MAX_NODE_LIMIT_EXCEEDED') ??
+    errors.find((e) => e.type !== 'NOT_FOUND');
   if (error || !data) throw new GitHubError(error ?? { message: 'No data from GitHub GraphQL' });
   return data;
 }
