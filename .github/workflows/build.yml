@@ -109,7 +109,7 @@ jobs:
         run: |
           /usr/bin/time -v npm run build
           npm run verify
-          node scripts/baseline.ts dist .build/sizes.json
+          node scripts/baseline.ts dist .build/sizes.json --sizes
       - name: Package the verified site and its recovery snapshots
         id: pack
         run: |
