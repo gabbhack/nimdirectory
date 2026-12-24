@@ -15,7 +15,7 @@ Static Nim/Nimony directory on GitHub Pages. The offline generator uses TypeScri
 - Compute each fact once. Return typed results, not mutations of shared packages. Render HTML, JSON, Markdown, feeds, badges, and search indexes from the same validated snapshot.
 - Use Effect 4 for orchestration and I/O. Decode external data with Schema. Model expected failures as tagged errors. Provide live, offline, and test services via Layer. Run effects at entry points only.
 - Bound concurrency, retries, deadlines, and output per source. Honor `Retry-After`. Preserve valid partial results. Distinguish confirmed absence from failed lookup. Scope resource cleanup; propagate cancellation to I/O. Never swallow a required-stage failure.
-- Astro renders static HTML offline. Use Preact islands only for stateful interaction; use plain TS for small controls. Keep server dependencies out of browser bundles. No SPA, server, or database requirement.
+- Astro renders static HTML offline. Use native HTML controls and plain TypeScript for interaction. Load optional modules on demand. Keep server dependencies out of browser bundles. No SPA, server, or database requirement.
 - `static/` holds source assets; `.cache/` holds reusable inputs; `.build/` holds intermediates; `dist/` is disposable output. Never use a previous build as input. Do not commit generated files.
 
 ## Contracts
