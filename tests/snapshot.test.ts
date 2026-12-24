@@ -36,6 +36,19 @@ test('cached manifests remain readable without inventing graph changes or fresh 
     assert.deepEqual(next.stats.packages?.lib.graph, first.stats.packages?.lib.graph);
     assert.equal(dependencyChanges(next.stats).size, 0);
   }
+  const monday = await Effect.runPromise(
+    prepareCatalog(rows('old', '2026-12-22T00:00:00Z'), '2026-12-28T00:00:00Z', first.stats, false),
+  );
+  const tuesday = await Effect.runPromise(
+    prepareCatalog(rows('current', '2026-12-29T00:00:00Z'), '2026-12-29T00:00:00Z', monday.stats, false),
+  );
+  for (const id of ['old', 'current']) {
+    const prior = first.stats.packages?.[id].weekly;
+    assert.deepEqual(monday.stats.packages?.[id].weekly, prior);
+    assert.equal(tuesday.stats.packages?.[id].weekly?.at(-1)?.[0], '2026-12-29');
+    assert.equal(tuesday.stats.packages?.[id].weekly?.at(-1)?.[1], prior?.[0][1]);
+  }
+  assert.equal(monday.stats.packages?.lib.weekly?.at(-1)?.[0], '2026-12-28');
 });
 
 test('snapshot replay needs no source files, compiler or network and failed builds keep the last good input', async (t) => {
