@@ -11,18 +11,23 @@ import type { PackageRecord } from './packages.ts';
 // inside literal URLs and indentation, which determines scope in NimScript.
 function* lines(text: string) {
   let blocks = 0,
-    triple = false;
+    marker = '#',
+    triple = false,
+    pending = '',
+    line = '';
   for (const raw of text.split(/\r?\n/)) {
-    let quoted = false,
+    let start = 0,
+      quoted = false,
       i = 0;
     for (; i < raw.length; i++) {
       if (blocks) {
-        if (raw.startsWith('#[', i)) {
+        if (raw.startsWith(marker + '[', i)) {
           blocks++;
-          i++;
-        } else if (raw.startsWith(']#', i)) {
+          i += marker.length;
+        } else if (raw.startsWith(']' + marker, i)) {
           blocks--;
-          i++;
+          i += marker.length;
+          start = i + 1;
         }
       } else if (!quoted && raw.startsWith('"""', i)) {
         triple = !triple;
@@ -30,15 +35,28 @@ function* lines(text: string) {
       } else if (!triple) {
         if (quoted && raw[i] === '\\') i++;
         else if (raw[i] === '"') quoted = !quoted;
-        else if (!quoted && raw.startsWith('#[', i)) {
+        else if (!quoted && raw[i] === '#') {
+          marker = raw.startsWith('##[', i) ? '##' : '#';
+          if (raw[i + marker.length] !== '[') break;
+          line += raw.slice(start, i);
+          if (line) line += ' ';
           blocks++;
-          i++;
-        } else if (!quoted && raw[i] === '#') break;
+          i += marker.length;
+        }
       }
     }
-    const line = raw.slice(0, i).trimEnd();
-    if (line && !blocks && !triple) yield line;
+    if (blocks) continue;
+    line = (line + raw.slice(start, i)).trimEnd();
+    if (line && !triple) {
+      if (/^\s*,/.test(line)) pending += line;
+      else {
+        if (pending) yield pending;
+        pending = line;
+      }
+    }
+    line = '';
   }
+  if (pending) yield pending;
 }
 
 // Parse complete literal calls only. A computed argument must never turn

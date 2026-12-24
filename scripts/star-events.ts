@@ -15,6 +15,7 @@ const decodeRow = Schema.decodeUnknownSync(
 export interface StarArchive {
   through: number;
   years: Record<string, Record<string, number>>;
+  stale?: string[];
 }
 
 // GitHub reports the current star count, not the dates of removed stars.
@@ -27,10 +28,12 @@ export async function starEvents(
   signal: AbortSignal = new AbortController().signal,
 ) {
   const result: StarArchive = { through: year, years: { ...saved?.years } };
+  // A rollover can finish while a previously observed repository is absent.
+  const stale = new Set(saved?.through === year ? saved.stale : Object.keys(result.years));
   const pending = new Map<string, { id: number; created: string }>();
   for (const { id, name, created } of repos) {
     if (!/^[\w.-]+\/[\w.-]+$/.test(name) || Number(created.slice(0, 4)) > year) continue;
-    if (saved?.through === year && saved.years[id]) continue;
+    if (saved?.years[id] && !stale.has(String(id))) continue;
     pending.set(name, { id, created });
   }
   const entries = [...pending.keys()];
@@ -56,14 +59,16 @@ export async function starEvents(
         const id = pending.get(name)?.id;
         if (!id) continue;
         result.years[id] = { ...data[name], ...saved?.years[id] };
+        stale.delete(String(id));
       }
     } catch (error) {
       signal.throwIfAborted();
       console.warn(`Optional GitHub events archive: ${String(error)}`);
       // Do not mark last year's fallback as current. Retry on the next build.
-      if (saved && saved.through < year) result.through = saved.through;
+      if (saved && saved.through < year) return { ...saved, years: result.years };
       break;
     }
   }
+  if (stale.size) result.stale = [...stale];
   return result;
 }

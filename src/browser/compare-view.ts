@@ -1,6 +1,7 @@
 import { maxPackages, selectedPackages, saveSelection } from './compare.ts';
 import { footprint, metrics, trend, type GraphNode, type Series } from './compare-data.ts';
-import { compatibility, identifier, nimVersion } from './discover-search.ts';
+import { compatibility, nimVersion } from './discover-search.ts';
+import { identifier, resolvePackageId } from './package-id.ts';
 import { copyContext } from './context.ts';
 import { nimCode } from './nim-code.ts';
 
@@ -383,11 +384,7 @@ async function get<T>(path: string): Promise<T> {
 }
 
 function lookup(value: string) {
-  if (graph.has(value)) return value;
-  const key = identifier(value);
-  return [...graph.values()].find(
-    (p) => identifier(p.label) === key || p.aliases?.some((alias) => identifier(alias) === key),
-  )?.id;
+  return graph.has(value) ? value : resolvePackageId(value, graph.values());
 }
 
 function suggestions() {

@@ -250,6 +250,30 @@ requires(
   "results",
   "bearssl >= 0.2.14",
 )
+requires "one", #[ outer #[ nested ]# ]# "two" #[ trailing ]#
+requires "three", #[ multi
+  requires "ignored"
+]#
+  "four"
+requires "not-literal" #[ multi
+]# & dep
+requires "five" #[ multi
+]#, "six"
+requires #[ multi
+]# "seven"
+#[ top-level ]#requires "eight"
+#[ outer #[ inner ]#
+]#requires "nine"
+##[ Documentation #[ example ]#
+##[ nested ]##
+requires "not-a-dependency"
+]##
+requires "ten" #[ before a leading comma ]#
+  , "eleven"
+requires "computed-prefix" #[ before an expression ]#
+, getDependency()
+requires "https://github.com/x/a#[pin]"
+requi#[ split token ]#res "discard"
 requires "computed",
   getDependency()
 when defined(windows):
@@ -268,6 +292,18 @@ requires "final"`;
     'https://github.com/x/a#branch',
     'stew >= 0.5.0',
     'results',
+    'one',
+    'two',
+    'three',
+    'four',
+    'five',
+    'six',
+    'seven',
+    'eight',
+    'nine',
+    'ten',
+    'eleven',
+    'https://github.com/x/a#[pin]',
     'final',
   ]);
 });
