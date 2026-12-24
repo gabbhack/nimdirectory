@@ -139,3 +139,9 @@ Updates compare published releases, pre-releases, Git tags, manifest versions an
 The browser stores your library and recent views in local storage. **Clear history** leaves subscriptions intact. **Export JSON** saves followed packages, their update snapshots and collections without browsing history. **Import JSON** merges packages and collection memberships while keeping local read positions. Export a copy before clearing site data or changing browsers.
 
 The browser requests one shared update index (`/js/follow.json`) when needed. It sends no subscription list. With no subscriptions, the home page requests neither the index nor any additional Following modules.
+
+## License
+
+The [MIT License](LICENSE) covers Nim Directory’s own code and documentation.
+
+Content from third-party repositories, including READMEs, code examples and API documentation, remains subject to each repository’s own license and copyright notices. Check the original repository for the terms that apply before reusing its content.
