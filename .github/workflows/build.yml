@@ -40,9 +40,10 @@ jobs:
       - run: npm run check
       - run: bash tests/snapshots.sh
       - run: npm test
-      - name: Build the offline fixture and test it in Chromium
+      - name: Build the offline fixture, check public contracts and test in Chromium
         run: |
           NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
+          node scripts/baseline.ts dist .build/fixture.json tests/baseline.json
           CHROMIUM=$(command -v google-chrome) npm run test:browser
 
   documentation:
