@@ -58,12 +58,19 @@ export async function testProgressiveSearch(page: Page) {
     await links.last().focus();
     const bottom = await links.last().evaluate((a) => a.getBoundingClientRect().bottom);
     await page.setViewportSize({ width: 285, height: Math.ceil(bottom) + 1 });
+    await page.locator('[data-package=colors] p').evaluate((p) => {
+      const text = p.firstChild!;
+      getSelection()!.setBaseAndExtent(text, 0, text, 'Utilities'.length);
+    });
   } finally {
     symbols.resolve();
     gate.resolve();
   }
   await status.filter({ hasText: '3 results' }).waitFor();
   assert.deepEqual(await page.locator('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
+  await page.locator('a[href="/pkg/colors.html#readme-usage"]').waitFor();
+  assert.equal(await page.evaluate(() => getSelection()?.toString()), 'Utilities');
+  await page.evaluate(() => getSelection()?.removeAllRanges());
   await page.locator('[data-package=colors] .excerpt mark').first().waitFor();
   assert.equal(await page.locator(':focus').getAttribute('href'), '/pkg/colors.html#readme-usage');
   assert(
