@@ -65,6 +65,22 @@ test('exact package IDs and aliases survive normalized collisions in either cata
     );
     assert.deepEqual(searchExamples(examples, { package: 'LIB' }), []);
     assert.deepEqual(searchSymbols(symbols, 'LIB::draw'), []);
+    assert.deepEqual(
+      searchExamples(
+        examples.filter((e) => e.package === 'lib'),
+        { package: 'Lib' },
+        packages,
+      ),
+      [],
+    );
+    assert.deepEqual(
+      searchSymbols(
+        symbols.filter((s) => s.id === 'lib'),
+        'Lib::draw',
+        packages,
+      ),
+      [],
+    );
   }
   assert.equal(resolvePackageId('OLD', [lower]), 'lib');
   assert.equal(resolvePackageId('team/lib', [{ ...extra, label: 'team/lib' }]), extra.id);
