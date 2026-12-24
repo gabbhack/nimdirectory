@@ -7,7 +7,7 @@ import { Effect } from 'effect';
 import { httpLive } from '../scripts/files.ts';
 import { parsePackages } from '../scripts/packages.ts';
 import { prepareCatalog } from '../scripts/prepare.ts';
-import { decodeSources, enrichRaw, sourceCache } from '../scripts/sources.ts';
+import { decodeSources, enrichRaw, sourceCache, type SourcePackage } from '../scripts/sources.ts';
 import {
   type Point,
   type Stats,
@@ -205,14 +205,47 @@ test('a failed raw lookup across Monday leaves adoption open for the first succe
   assert.deepEqual(confirmed.stats.packages?.lib.weekly, absent.stats.packages?.lib.weekly);
 });
 
+const topic = (name: string) => ({
+  name,
+  method: 'git',
+  url: 'https://github.com/team/' + name,
+  nimony: true,
+  unlisted: true,
+});
+
+test('a compiler alias or direct URL can hide a Nimony sibling during an outage', async () => {
+  const id = 'nimony~team~compiler';
+  const registry = [{ name: 'nim' }, { name: 'compiler', alias: 'nim' }, { name: 'other' }];
+  const compiler = { ...topic('compiler'), manifest: { name: 'compiler.nimble', text: '' } };
+  const failed = { ...topic('compiler'), manifestLookupFailed: true };
+  const app = (text: string) => ({ ...topic('app'), manifest: { name: 'app.nimble', text } });
+  const missingApp = { ...topic('app'), manifestLookupFailed: true };
+  const observe = (day: number, lib: SourcePackage, project: SourcePackage, previous?: Stats) =>
+    Effect.runPromise(prepareCatalog([...registry, lib, project], `2026-12-${day}T00:00:00Z`, previous, false));
+  for (const name of ['compiler', 'gh:team/compiler', compiler.url]) {
+    const consumer = app(`requires "${name}"`);
+    const sunday = await observe(27, compiler, consumer);
+    const evening = await observe(27, failed, consumer, sunday.stats);
+    const monday = await observe(28, compiler, missingApp, evening.stats);
+    assert.deepEqual(monday.stats.packages?.[id].weekly, sunday.stats.packages?.[id].weekly);
+    const recovered = await observe(29, compiler, consumer, monday.stats);
+    assert.deepEqual(recovered.stats.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+    const removed = await observe(28, failed, app('requires "nim >= 2", "other"'), evening.stats);
+    assert.equal(removed.stats.hiddenDependencies, undefined);
+  }
+  const consumer = app('requires "compiler"');
+  const sunday = await observe(27, compiler, consumer);
+  const stale = { ...failed, manifest: { name: 'compiler.nimk', text: '' } };
+  const monday = await observe(28, stale, consumer, sunday.stats);
+  const current = monday.packages.find((p) => p.name === 'app');
+  assert.equal(current?.dependencies[0].id, 'nim');
+  assert.equal(current?.dependencies[0].kind, 'compiler');
+  assert.equal(current?.declaredDirect, 0);
+  assert.deepEqual(monday.stats.packages?.['nimony~team~app'].graph?.at(-1)?.[1], []);
+  assert.deepEqual(monday.stats.packages?.[id].weekly, sunday.stats.packages?.[id].weekly);
+});
+
 test('a failed Nimony sibling lookup defers weekly adoption with or without a cached manifest', async (t) => {
-  const topic = (name: string) => ({
-    name,
-    method: 'git',
-    url: 'https://github.com/team/' + name,
-    nimony: true,
-    unlisted: true,
-  });
   const siblings = [topic('lib'), topic('helper')];
   let response: 'nimble' | 'nimk' | 503 | 404;
   let appStatus: number;
