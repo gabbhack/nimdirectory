@@ -36,6 +36,19 @@ test('unlisted Nimony projects never suggest the registry package with the same 
   assert.doesNotMatch(verified, /nimk add|nimble install/);
 });
 
+test('alternatives preserve compiler requirements alongside Nimony support', () => {
+  const candidates = [
+    { ...pkg, id: 'nimony~author~two', nimony: true, nimRequirement: '>= 0.6.5' },
+    { ...pkg, id: 'nimony~author~three', nimony: true, nimRequirement: '' },
+    { ...pkg, id: 'four', nimRequirement: '' },
+  ];
+  const byId = new Map(candidates.map(p => [p.id, p]));
+  const alternatives = candidates.map(({ id }) => ({ id, reason: 'Shared tag' }));
+  const { brief } = packageMarkdown({ ...context, byId }, { ...pkg, alternatives });
+  const table = marked.lexer(brief).find(t => t.type === 'table');
+  assert.deepEqual(table.rows.map(row => row[3].text), ['>= 2.0', 'Nimony >= 0.6.5', 'Nimony', '—']);
+});
+
 test('GFM preserves Nimony IDs in headings and link labels without changing their destinations', () => {
   const id = 'nimony~other~canvas';
   const p = { ...pkg, id, nimony: true, unlisted: true, pnakRequirements: [], dependencies: [{ id, text: id }] };
