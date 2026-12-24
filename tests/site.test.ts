@@ -7,11 +7,14 @@ import { beginPages, copyAssets, origin, page, write } from '../scripts/site.ts'
 import { renderPreviews } from '../scripts/previews.ts';
 import { readPage } from '../src/templates/page.ts';
 
-test('page inputs retain exact URLs and cannot replace static files or exports', t => {
+test('page inputs retain exact URLs and cannot replace static files or exports', (t) => {
   const cwd = process.cwd();
   const root = mkdtempSync(join(tmpdir(), 'nim-pages-'));
   process.chdir(root);
-  t.after(() => { process.chdir(cwd); rmSync(root, { force: true, recursive: true }); });
+  t.after(() => {
+    process.chdir(cwd);
+    rmSync(root, { force: true, recursive: true });
+  });
   beginPages('2026-12-24T00:00:00Z');
   mkdirSync('static');
   writeFileSync('static/CNAME', 'example.com');
@@ -34,11 +37,14 @@ test('page inputs retain exact URLs and cannot replace static files or exports',
   assert.equal(readPage(path).buildTime, '2026-12-25 00:00 UTC');
 });
 
-test('a generated JPEG cannot replace an existing preview', async t => {
+test('a generated JPEG cannot replace an existing preview', async (t) => {
   const cwd = process.cwd();
   const root = mkdtempSync(join(tmpdir(), 'nim-previews-'));
   process.chdir(root);
-  t.after(() => { process.chdir(cwd); rmSync(root, { force: true, recursive: true }); });
+  t.after(() => {
+    process.chdir(cwd);
+    rmSync(root, { force: true, recursive: true });
+  });
   beginPages();
   cpSync(join(cwd, 'static'), 'dist', { recursive: true });
   mkdirSync('dist/previews', { recursive: true });
@@ -46,11 +52,14 @@ test('a generated JPEG cannot replace an existing preview', async t => {
   await assert.rejects(renderPreviews([]), /Duplicate site path/);
 });
 
-test('Astro assets can share an existing directory but never overwrite an export', t => {
+test('Astro assets can share an existing directory but never overwrite an export', (t) => {
   const cwd = process.cwd();
   const root = mkdtempSync(join(tmpdir(), 'nim-assets-'));
   process.chdir(root);
-  t.after(() => { process.chdir(cwd); rmSync(root, { force: true, recursive: true }); });
+  t.after(() => {
+    process.chdir(cwd);
+    rmSync(root, { force: true, recursive: true });
+  });
   mkdirSync('dist/js', { recursive: true });
   mkdirSync('.build/html/js', { recursive: true });
   writeFileSync('dist/js/index.json', 'export');

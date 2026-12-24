@@ -9,16 +9,23 @@ export async function renderPreviews(packages: Package[]) {
   const domain = readFileSync('dist/CNAME', 'utf8').trim();
   const canvas = createCanvas(1200, 630);
   const ctx = canvas.getContext('2d');
-  const logo = await loadImage(Buffer.from(readFileSync('dist/img/crown.svg', 'utf8')
-    .replace('<svg ', '<svg width="88" height="88" ')));
+  const logo = await loadImage(
+    Buffer.from(readFileSync('dist/img/crown.svg', 'utf8').replace('<svg ', '<svg width="88" height="88" ')),
+  );
   for (const subset of ['latin', 'latin-ext', 'cyrillic', 'greek']) {
-    GlobalFonts.registerFromPath(`node_modules/@fontsource-variable/inter/files/inter-${subset}-wght-normal.woff2`, 'Inter');
+    GlobalFonts.registerFromPath(
+      `node_modules/@fontsource-variable/inter/files/inter-${subset}-wght-normal.woff2`,
+      'Inter',
+    );
   }
-  function font(size: number, weight = 400) { ctx.font = `${weight} ${size}px Inter, sans-serif`; }
+  function font(size: number, weight = 400) {
+    ctx.font = `${weight} ${size}px Inter, sans-serif`;
+  }
   function shorten(text: string, width: number) {
     if (ctx.measureText(text).width <= width) return text;
-    const chars = [...text];
-    let lo = 0, hi = chars.length;
+    const chars = Array.from(text);
+    let lo = 0,
+      hi = chars.length;
     while (lo < hi) {
       const mid = Math.ceil((lo + hi) / 2);
       if (ctx.measureText(chars.slice(0, mid).join('') + '…').width <= width) lo = mid;
@@ -26,7 +33,10 @@ export async function renderPreviews(packages: Package[]) {
     }
     return chars.slice(0, lo).join('').trimEnd() + '…';
   }
-  function draw(pkg: { name: string, description: string, owner?: string, version?: string, license?: string, nimony?: boolean }, file: string) {
+  function draw(
+    pkg: { name: string; description: string; owner?: string; version?: string; license?: string; nimony?: boolean },
+    file: string,
+  ) {
     ctx.fillStyle = '#f9fafb';
     ctx.fillRect(0, 0, 1200, 630);
     ctx.fillStyle = '#232629';
@@ -42,12 +52,13 @@ export async function renderPreviews(packages: Package[]) {
     ctx.textAlign = 'left';
     let size = 94;
     font(size, 700);
-    while (size > 48 && ctx.measureText(pkg.name).width > 1050) font(size -= 2, 700);
+    while (size > 48 && ctx.measureText(pkg.name).width > 1050) font((size -= 2), 700);
     ctx.fillStyle = '#135c98';
     ctx.fillText(shorten(pkg.name, 1050), 68, 265);
     ctx.fillStyle = '#262b30';
     font(39);
-    let line = '', y = 342;
+    let line = '',
+      y = 342;
     for (const word of (pkg.description || '').trim().split(/\s+/)) {
       if (line && ctx.measureText(`${line} ${word}`).width > 1050 && y < 446) {
         ctx.fillText(shorten(line, 1050), 70, y);
@@ -69,7 +80,10 @@ export async function renderPreviews(packages: Package[]) {
     write(`/previews/${file}.jpg`, canvas.toBuffer('image/jpeg', 85));
   }
 
-  draw({ name: 'Nim packages', description: 'Search libraries, tools and documentation for Nim and Nimony.' }, 'directory');
+  draw(
+    { name: 'Nim packages', description: 'Search libraries, tools and documentation for Nim and Nimony.' },
+    'directory',
+  );
   for (const pkg of packages) draw(pkg, `pkg/${pkg.id}`);
   for (const [image, info] of previews) {
     if (!/^\/previews\/(?:[\w~-]+\/)*[\w~-][\w~.-]*\.jpg$/.test(image)) throw Error('Invalid preview path ' + image);

@@ -3,50 +3,74 @@ import { cachedFiles, Http, maxBytes, sourceFiles } from './files.ts';
 import type { FileKey, SourceFile } from './files.ts';
 import type { SourceCache, SourcePackage } from './sources.ts';
 
-type GitlabPackage = SourcePackage & {source: {path: string, gitlab: string}};
+type GitlabPackage = SourcePackage & { source: { path: string; gitlab: string } };
 
-type Options = {directory?: string, cursor?: string | null, paths: string[]};
+type Options = { directory?: string; cursor?: string | null; paths: string[] };
 type Selections = (group: GitlabPackage[]) => Options;
 const treeNode = Schema.Struct({ name: Schema.String, sha: Schema.String });
 const project = Schema.Struct({
-  fullPath: Schema.String, visibility: Schema.String,
+  fullPath: Schema.String,
+  visibility: Schema.String,
   maxAccessLevel: Schema.optional(Schema.NullOr(Schema.Struct({ integerValue: Schema.Number }))),
-  repository: Schema.NullOr(Schema.Struct({
-    tree: Schema.optional(Schema.NullOr(Schema.Struct({
-      blobs: Schema.Struct({
-        nodes: Schema.Array(treeNode),
-        pageInfo: Schema.Struct({ hasNextPage: Schema.Boolean, endCursor: Schema.NullOr(Schema.String) }),
-      }),
-    }))),
-    blobs: Schema.optional(Schema.NullOr(Schema.Struct({
-      nodes: Schema.Array(Schema.NullOr(Schema.Struct({
-        path: Schema.String, oid: Schema.String, rawTextBlob: Schema.NullOr(Schema.String),
-      }))),
-    }))),
-  })),
+  repository: Schema.NullOr(
+    Schema.Struct({
+      tree: Schema.optional(
+        Schema.NullOr(
+          Schema.Struct({
+            blobs: Schema.Struct({
+              nodes: Schema.Array(treeNode),
+              pageInfo: Schema.Struct({ hasNextPage: Schema.Boolean, endCursor: Schema.NullOr(Schema.String) }),
+            }),
+          }),
+        ),
+      ),
+      blobs: Schema.optional(
+        Schema.NullOr(
+          Schema.Struct({
+            nodes: Schema.Array(
+              Schema.NullOr(
+                Schema.Struct({
+                  path: Schema.String,
+                  oid: Schema.String,
+                  rawTextBlob: Schema.NullOr(Schema.String),
+                }),
+              ),
+            ),
+          }),
+        ),
+      ),
+    }),
+  ),
 });
 const requestError = Schema.Struct({
-  message: Schema.String, path: Schema.optional(Schema.Array(Schema.Union([Schema.String, Schema.Number]))),
+  message: Schema.String,
+  path: Schema.optional(Schema.Array(Schema.Union([Schema.String, Schema.Number]))),
 });
-const decodeResponse = Schema.decodeUnknownEffect(Schema.fromJsonString(Schema.Struct({
-  data: Schema.optional(Schema.NullOr(Schema.Record(Schema.String, Schema.Unknown))),
-  errors: Schema.optional(Schema.Array(requestError)),
-})));
+const decodeResponse = Schema.decodeUnknownEffect(
+  Schema.fromJsonString(
+    Schema.Struct({
+      data: Schema.optional(Schema.NullOr(Schema.Record(Schema.String, Schema.Unknown))),
+      errors: Schema.optional(Schema.Array(requestError)),
+    }),
+  ),
+);
 const decodeGroup = Schema.decodeUnknownResult(Schema.Struct({ nodes: Schema.Array(Schema.Unknown) }));
 const decodeProject = Schema.decodeUnknownResult(project);
 type Project = typeof project.Type;
-type Repository = NonNullable<Project['repository']> & {partial?: boolean};
+type Repository = NonNullable<Project['repository']> & { partial?: boolean };
 type Results = Map<GitlabPackage, Repository | null>;
 type Lookup = (batch: GitlabPackage[], options: Selections, auth?: boolean) => Effect.Effect<Results>;
 
-class GitlabError extends Data.TaggedError('GitlabError')<{message: string}> {}
+class GitlabError extends Data.TaggedError('GitlabError')<{ message: string }> {}
 
 // Retry-After can be a number of seconds or an HTTP date. GitLab also
 // publishes the window reset as a Unix timestamp on some responses.
 function retryDelay(headers: Headers, attempt: number, now: number) {
   const after = headers.get('retry-after') ?? '';
   if (/^\d+$/.test(after)) return Number(after) * 1000;
-  const reset = Date.parse(after) || Date.parse(headers.get('ratelimit-resettime') ?? '') ||
+  const reset =
+    Date.parse(after) ||
+    Date.parse(headers.get('ratelimit-resettime') ?? '') ||
     Number(headers.get('ratelimit-reset')) * 1000;
   if (reset > now) return reset - now + 1000;
   return 5000 * 2 ** attempt;
@@ -59,11 +83,16 @@ const batchSize = groupSize * 3;
 const endpoint = 'https://gitlab.com/api/graphql';
 
 function selection(group: GitlabPackage[], i: number, { directory, cursor = null, paths }: Options) {
-  const repos = [...new Set(group.map(p => p.source.gitlab))];
-  const tree = directory == null ? '' : `tree(path:${JSON.stringify(directory)}){
+  const repos = [...new Set(group.map((p) => p.source.gitlab))];
+  const tree =
+    directory == null
+      ? ''
+      : `tree(path:${JSON.stringify(directory)}){
     blobs(first:100,after:${JSON.stringify(cursor)}){nodes{name sha} pageInfo{hasNextPage endCursor}}
   }`;
-  const files = paths.length ? `blobs(paths:${JSON.stringify(paths)},first:${paths.length}){nodes{path oid rawTextBlob}}` : '';
+  const files = paths.length
+    ? `blobs(paths:${JSON.stringify(paths)},first:${paths.length}){nodes{path oid rawTextBlob}}`
+    : '';
   return `p${i}:projects(visibilityLevel:public,fullPaths:${JSON.stringify(repos)},first:${repos.length}){
     nodes{fullPath visibility maxAccessLevel{integerValue} repository{${tree} ${files}}}
   }`;
@@ -75,7 +104,14 @@ function prefetch(group: GitlabPackage[], previous: SourceCache) {
   const paths = new Set<string>();
   for (const pkg of group) {
     if (previous.get(pkg)?.source?.gitlab) continue;
-    for (const name of ['README.md', 'readme.md', 'README.rst', '.nimble', `${pkg.name}.nimble`, `${pkg.name.toLowerCase()}.nimble`]) {
+    for (const name of [
+      'README.md',
+      'readme.md',
+      'README.rst',
+      '.nimble',
+      `${pkg.name}.nimble`,
+      `${pkg.name.toLowerCase()}.nimble`,
+    ]) {
       paths.add(pkg.source.path + name);
     }
   }
@@ -84,7 +120,7 @@ function prefetch(group: GitlabPackage[], previous: SourceCache) {
 
 function readFile(pkg: GitlabPackage, key: FileKey, file: SourceFile, repo?: Repository | null) {
   const path = pkg.source.path + file.name;
-  const match = repo?.blobs?.nodes.find(b => b?.path === path && b.oid === file.oid);
+  const match = repo?.blobs?.nodes.find((b) => b?.path === path && b.oid === file.oid);
   if (!match || (repo?.partial && match.rawTextBlob == null)) return false;
   if (match.rawTextBlob && Buffer.byteLength(match.rawTextBlob) <= maxBytes) {
     pkg[key] = { ...file, text: match.rawTextBlob };
@@ -94,8 +130,8 @@ function readFile(pkg: GitlabPackage, key: FileKey, file: SourceFile, repo?: Rep
 
 const collectBatch = Effect.fnUntraced(function* (batch: GitlabPackage[], previous: SourceCache, lookup: Lookup) {
   const directory = batch[0].source.path.slice(0, -1);
-  const repos = yield* lookup(batch, group => ({ directory, paths: prefetch(group, previous) }));
-  const missing = new Map<GitlabPackage, {key: FileKey, file: SourceFile}[]>();
+  const repos = yield* lookup(batch, (group) => ({ directory, paths: prefetch(group, previous) }));
+  const missing = new Map<GitlabPackage, { key: FileKey; file: SourceFile }[]>();
   const paged = [];
   let reused = 0;
 
@@ -146,8 +182,8 @@ const collectBatch = Effect.fnUntraced(function* (batch: GitlabPackage[], previo
   }
 
   if (missing.size) {
-    const extra = yield* lookup([...missing.keys()], group => ({
-      paths: [...new Set(group.flatMap(p => (missing.get(p) ?? []).map(({ file }) => p.source.path + file.name)))],
+    const extra = yield* lookup([...missing.keys()], (group) => ({
+      paths: [...new Set(group.flatMap((p) => (missing.get(p) ?? []).map(({ file }) => p.source.path + file.name)))],
     }));
     for (const [pkg, files] of missing) {
       const repo = extra.get(pkg);
@@ -166,11 +202,19 @@ function indexGroup(value: unknown, errors: (typeof requestError.Type)[]) {
   const decoded = decodeGroup(value);
   if (Result.isFailure(decoded)) return;
   const nodes = decoded.success.nodes.map(decodeProjectValue);
-  const failed = new Set<Project>(), partial = new Set<Project>();
+  const failed = new Set<Project>(),
+    partial = new Set<Project>();
   for (const { path } of errors) {
     if (!path) return;
     const [, field, index] = path;
-    if (field !== 'nodes' || typeof index !== 'number' || !Number.isInteger(index) || index < 0 || index >= nodes.length) return;
+    if (
+      field !== 'nodes' ||
+      typeof index !== 'number' ||
+      !Number.isInteger(index) ||
+      index < 0 ||
+      index >= nodes.length
+    )
+      return;
     const item = nodes[index];
     if (!item) continue;
     if (path[3] === 'repository' && path[4] === 'blobs' && item.repository) partial.add(item);
@@ -189,11 +233,15 @@ function decodeProjectValue(value: unknown) {
 // Retry limits are per request. GitLab's cooldown budget spans the whole
 // queue, including anonymous retries, splits and pagination.
 export const enrichGitlab = Effect.fnUntraced(function* (
-  packages: GitlabPackage[], previous: SourceCache, wait?: (ms: number) => Promise<unknown>,
+  packages: GitlabPackage[],
+  previous: SourceCache,
+  wait?: (ms: number) => Promise<unknown>,
 ) {
   if (!packages.length) return;
   const http = yield* Http;
-  let requests = 0, reused = 0, budget = 120_000;
+  let requests = 0,
+    reused = 0,
+    budget = 120_000;
   let token = process.env.GITLAB_TOKEN;
   let rateLimited = false;
   const request = Effect.fnUntraced(function* (query: string, auth: boolean) {
@@ -208,9 +256,13 @@ export const enrichGitlab = Effect.fnUntraced(function* (
       requests++;
       const headers: Record<string, string> = { 'Content-Type': 'application/json' };
       if (auth && token) headers.Authorization = `Bearer ${token}`;
-      const response = yield* Effect.result(http.get(endpoint, 16 * 1024 * 1024, {
-        method: 'POST', headers, body: JSON.stringify({ query }),
-      }));
+      const response = yield* Effect.result(
+        http.get(endpoint, 16 * 1024 * 1024, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({ query }),
+        }),
+      );
       if (Result.isSuccess(response)) {
         const { data, errors = [] } = yield* decodeResponse(response.success).pipe(
           Effect.mapError(() => new GitlabError({ message: 'Malformed GitLab response' })),
@@ -246,14 +298,15 @@ export const enrichGitlab = Effect.fnUntraced(function* (
     if (rateLimited) return new Map();
     const groups = [];
     for (let i = 0; i < batch.length; i += groupSize) groups.push(batch.slice(i, i + groupSize));
-    const selections = groups.map(group => options(group));
+    const selections = groups.map((group) => options(group));
     const fields = groups.map((group, i) => selection(group, i, selections[i]));
     const query = `query { ${fields.join('\n')} }`;
     if (query.length > 10_000) return yield* split(batch, options, auth);
     const response = yield* Effect.result(request(query, auth));
     if (Result.isFailure(response)) {
       const error = response.failure;
-      const splittable = (error._tag === 'HttpError' && error.status === 413) ||
+      const splittable =
+        (error._tag === 'HttpError' && error.status === 413) ||
         /complexity|query too long|too large|timed? out|TimeoutError/i.test(error.message);
       if (batch.length > 1 && splittable) return yield* split(batch, options, auth);
       if (error._tag === 'HttpError' && error.status === 429) rateLimited = true;
@@ -262,15 +315,19 @@ export const enrichGitlab = Effect.fnUntraced(function* (
     }
     const { data, errors } = response.success;
     const aliases = groups.map((_, i) => `p${i}`);
-    if (errors.some(e => typeof e.path?.[0] !== 'string' || !aliases.includes(e.path[0]))) {
+    if (errors.some((e) => typeof e.path?.[0] !== 'string' || !aliases.includes(e.path[0]))) {
       return yield* split(batch, options, auth);
     }
 
     const projects: Results = new Map();
-    const retry = [], anonymous = [];
+    const retry = [],
+      anonymous = [];
     for (const [i, group] of groups.entries()) {
       const alias = aliases[i];
-      const result = indexGroup(data[alias], errors.filter(e => e.path?.[0] === alias));
+      const result = indexGroup(
+        data[alias],
+        errors.filter((e) => e.path?.[0] === alias),
+      );
       if (!result) {
         retry.push(...group);
         continue;
@@ -305,7 +362,7 @@ export const enrichGitlab = Effect.fnUntraced(function* (
     return projects;
   });
 
-  for (const group of Map.groupBy(packages, pkg => pkg.source.path).values()) {
+  for (const group of Map.groupBy(packages, (pkg) => pkg.source.path).values()) {
     for (let i = 0; i < group.length; i += batchSize) {
       reused += yield* collectBatch(group.slice(i, i + batchSize), previous, lookup);
     }

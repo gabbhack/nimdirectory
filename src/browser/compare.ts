@@ -5,11 +5,17 @@ export const maxPackages = 6;
 export function selectedPackages() {
   try {
     return (sessionStorage.getItem('compare') || '').split(',').filter(validId).slice(0, maxPackages);
-  } catch { return []; }
+  } catch {
+    return [];
+  }
 }
 
 export function saveSelection(ids: string[]) {
-  try { sessionStorage.setItem('compare', ids.join(',')); } catch { /* Links work without storage. */ }
+  try {
+    sessionStorage.setItem('compare', ids.join(','));
+  } catch {
+    /* Links work without storage. */
+  }
 }
 
 if (!document.querySelector('#compare')) {
@@ -17,7 +23,9 @@ if (!document.querySelector('#compare')) {
   tray.id = 'compare-tray';
   tray.hidden = true;
   tray.innerHTML = '<span role="status"></span><a></a><button type="button">Clear</button>';
-  const notice = tray.querySelector('span')!, link = tray.querySelector('a')!, clear = tray.querySelector('button')!;
+  const notice = tray.querySelector('span')!,
+    link = tray.querySelector('a')!,
+    clear = tray.querySelector('button')!;
   document.body.append(tray);
   let ids = selectedPackages();
 
@@ -35,13 +43,13 @@ if (!document.querySelector('#compare')) {
     syncButtons();
   }
 
-  document.addEventListener('click', event => {
-    const button = (event.target as Element).closest<HTMLElement>('[data-compare]');
-    if (!button && event.target !== clear) return;
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    const id = event.target.closest<HTMLElement>('[data-compare]')?.dataset.compare;
+    if (!id && event.target !== clear) return;
     event.preventDefault();
-    const id = button?.dataset.compare!;
-    if (!button) ids = [];
-    else if (ids.includes(id)) ids = ids.filter(value => value !== id);
+    if (!id) ids = [];
+    else if (ids.includes(id)) ids = ids.filter((value) => value !== id);
     else if (ids.length === maxPackages) {
       notice.textContent = 'Remove a package to add another.';
       return;
@@ -51,7 +59,7 @@ if (!document.querySelector('#compare')) {
   });
   const results = document.querySelector('#results');
   if (results) new MutationObserver(syncButtons).observe(results, { childList: true });
-  addEventListener('pageshow', event => {
+  addEventListener('pageshow', (event) => {
     if (event.persisted) {
       ids = selectedPackages();
       refresh();

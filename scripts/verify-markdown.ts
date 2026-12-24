@@ -4,7 +4,8 @@ import { DomUtils, parseDocument } from 'htmlparser2';
 import { marked } from 'marked';
 
 const read = (path: string) => readFileSync('dist' + path, 'utf8');
-const title = (text: string) => DomUtils.textContent(parseDocument(marked.parseInline(text.slice(2, text.indexOf('\n')), { async: false })));
+const title = (text: string) =>
+  DomUtils.textContent(parseDocument(marked.parseInline(text.slice(2, text.indexOf('\n')), { async: false })));
 
 // Runs on the small offline fixture as well as the production snapshot. Parse
 // Markdown rather than matching apparent links inside third-party code fences.
@@ -19,14 +20,14 @@ export function verifyMarkdown() {
       const page = read(html);
       const head = page.split('</head>', 1)[0];
       if (path.startsWith('/docs/') && path.endsWith('/index.md')) {
-        const diff = tokens.some(t => t.type === 'heading' && t.depth === 2 && t.text === 'API diff');
+        const diff = tokens.some((t) => t.type === 'heading' && t.depth === 2 && t.text === 'API diff');
         assert.equal(diff, page.includes('id="diff"'), `Mismatched API diff: ${path}`);
       }
       const scope = path.match(/^\/(docs|nimony)\//)?.[0] || '/';
       assert(head.includes(`<link rel="describedby" href="${scope}llms.txt">`), html);
       assert(head.includes(`<link rel="alternate" type="text/markdown" href="${path}">`), html);
     }
-    marked.walkTokens(tokens, token => {
+    void marked.walkTokens(tokens, (token): undefined => {
       // Ignore GFM auto-links such as an email address in a description.
       if (token.type !== 'link' || !token.raw.startsWith('[')) return;
       const url = new URL(token.href);
@@ -66,7 +67,8 @@ export function verifyMarkdown() {
       assert.equal(rev.markdown, rev.url + 'index.md');
       assert(card.includes(rev.markdown), `Missing API revision: ${id} ${rev.version}`);
     }
-    for (const alt of info.alternatives) assert(card.includes(`/pkg/${alt.id}.md`), `Missing alternative: ${id} -> ${alt.id}`);
+    for (const alt of info.alternatives)
+      assert(card.includes(`/pkg/${alt.id}.md`), `Missing alternative: ${id} -> ${alt.id}`);
   }
   console.log(`Verified Markdown and ${checked.size} distinct local link targets.`);
 }

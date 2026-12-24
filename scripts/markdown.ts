@@ -3,10 +3,14 @@ import { DomUtils, parseDocument } from 'htmlparser2';
 import { webUrl } from './sources.ts';
 
 // Package metadata must not create new sections, links or HTML in an index.
-export function inline(value: unknown) {
-  return String(value ?? '').replace(/\s+/gu, ' ').trim()
-    .replace(/(https?|ftp):\/\//gi, '$1&#58;//').replace(/(www)\./gi, '$1&#46;')
-    .replace(/<(?=[\w/!?])/g, '&lt;').replace(/[\\`*_~\[\]|]/g, '\\$&');
+export function inline(value: string | number | null | undefined) {
+  return String(value ?? '')
+    .replace(/\s+/gu, ' ')
+    .trim()
+    .replace(/(https?|ftp):\/\//gi, '$1&#58;//')
+    .replace(/(www)\./gi, '$1&#46;')
+    .replace(/<(?=[\w/!?])/g, '&lt;')
+    .replace(/[\\`*_~[\]|]/g, '\\$&');
 }
 
 export function link(label: string, url: string) {
@@ -44,7 +48,7 @@ export function readmeText(html: string) {
     }
     if (name === 'tr') {
       prose += '\n';
-      const cells = node.children.filter(n => 'name' in n && (n.name === 'td' || n.name === 'th'));
+      const cells = node.children.filter((n) => 'name' in n && (n.name === 'td' || n.name === 'th'));
       for (const [i, cell] of cells.entries()) {
         if (i) prose += ' | ';
         visit(cell);

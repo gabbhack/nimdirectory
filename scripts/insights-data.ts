@@ -19,15 +19,19 @@ export type Registry = ReturnType<typeof indexRegistry>;
 export type ReleaseEvent = Release & { pkg: AnalyticsPackage; kind?: string };
 
 const ms = 86_400_000;
-export const shift = (day: string, offset: number) => new Date(Date.parse(day) + offset * ms).toISOString().slice(0, 10);
+export const shift = (day: string, offset: number) =>
+  new Date(Date.parse(day) + offset * ms).toISOString().slice(0, 10);
 export const days = (from: string, to: string) => (Date.parse(to) - Date.parse(from)) / ms;
 export const inside = (date: string, start: string, end: string) => date >= start && date <= end;
-export const active = (p: Package, start: string, end: string) => !p.archived && p.activity.repoId && inside(p.updated, start, end);
+export const active = (p: Package, start: string, end: string) =>
+  !p.archived && p.activity.repoId && inside(p.updated, start, end);
 export const sum = (values: number[]) => values.reduce((a, b) => a + b, 0);
 export const unique = (values: string[]) => [...new Set(values)];
 export const normal = (value: string) => value.trim().toLowerCase();
 export const topics = (p: Package) => unique(p.tags.map(normal).filter(Boolean));
-export const repositories = <T extends Package>(packages: T[]) => [...new Map(packages.filter(p => p.activity.repoId).map(p => [p.activity.repoId, p])).values()];
+export const repositories = <T extends Package>(packages: T[]) => [
+  ...new Map(packages.filter((p) => p.activity.repoId).map((p) => [p.activity.repoId, p])).values(),
+];
 
 export function ownerKey(p: Pick<Package, 'owner' | 'url'>) {
   if (!p.owner || !p.url) return '';
@@ -47,10 +51,14 @@ export function median(values: number[]) {
   return (sorted[Math.floor((values.length - 1) / 2)] + sorted[Math.floor(values.length / 2)]) / 2;
 }
 
-export function indexRegistry({ events = [], commit, skipped }: Partial<ReturnType<typeof registryHistory>> = {}, day: string) {
-  const records = events.filter(e => e.day <= day);
+export function indexRegistry(
+  { events = [], commit, skipped }: Partial<ReturnType<typeof registryHistory>> = {},
+  day: string,
+) {
+  const records = events.filter((e) => e.day <= day);
   const names = new Map<string, { date: string; registration: Registration; history: RegistryChange[] }>();
-  const owners = new Map<string, string>(), changes: RegistryChange[] = [];
+  const owners = new Map<string, string>(),
+    changes: RegistryChange[] = [];
   for (const event of records) {
     for (const p of event.removed) names.delete(p.name);
     for (const p of event.added) {
@@ -62,8 +70,13 @@ export function indexRegistry({ events = [], commit, skipped }: Partial<ReturnTy
       const entry = names.get(from.name);
       if (!entry) throw Error('Unknown registration: ' + from.name);
       names.delete(from.name);
-      const change = { day: event.day, from: from.name, to: to.name,
-        added: to.tags.filter(t => !from.tags.includes(t)), removed: from.tags.filter(t => !to.tags.includes(t)) };
+      const change = {
+        day: event.day,
+        from: from.name,
+        to: to.name,
+        added: to.tags.filter((t) => !from.tags.includes(t)),
+        removed: from.tags.filter((t) => !to.tags.includes(t)),
+      };
       if (change.from !== change.to || change.added.length || change.removed.length) {
         changes.push(change);
         entry.history.push(change);
@@ -73,9 +86,15 @@ export function indexRegistry({ events = [], commit, skipped }: Partial<ReturnTy
   }
   const monthly = [];
   if (records.length) {
-    let i = 0, size = 0;
-    for (let month = records[0].day.slice(0, 7); month <= day.slice(0, 7); month = shift(month + '-01', 32).slice(0, 7)) {
-      let added = 0, removed = 0;
+    let i = 0,
+      size = 0;
+    for (
+      let month = records[0].day.slice(0, 7);
+      month <= day.slice(0, 7);
+      month = shift(month + '-01', 32).slice(0, 7)
+    ) {
+      let added = 0,
+        removed = 0;
       while (records[i]?.day.slice(0, 7) === month) {
         const event = records[i++];
         added += event.added.length;
@@ -85,16 +104,23 @@ export function indexRegistry({ events = [], commit, skipped }: Partial<ReturnTy
       monthly.push({ month, size, added, removed, net: added - removed });
     }
   }
-  return { records, names, owners, changes, summary: { commit, skipped, since: records[0]?.day, through: records.at(-1)?.day, monthly } };
+  return {
+    records,
+    names,
+    owners,
+    changes,
+    summary: { commit, skipped, since: records[0]?.day, through: records.at(-1)?.day, monthly },
+  };
 }
 
 export function growth(registry: Registry, start: string, end: string) {
   if (!registry.records.length || registry.summary.since > end) return {};
-  const records = registry.records.filter(e => inside(e.day, start, end));
-  const size = registry.records.findLast(e => e.day <= end)?.size;
-  const added = records.flatMap(e => e.added), removed = records.flatMap(e => e.removed);
+  const records = registry.records.filter((e) => inside(e.day, start, end));
+  const size = registry.records.findLast((e) => e.day <= end)?.size;
+  const added = records.flatMap((e) => e.added),
+    removed = records.flatMap((e) => e.removed);
   const owners = [...registry.owners].filter(([, date]) => inside(date, start, end)).map(([owner]) => owner);
-  const changes = registry.changes.filter(e => inside(e.day, start, end));
+  const changes = registry.changes.filter((e) => inside(e.day, start, end));
   const tags = new Map<string, number>();
   function count(topics: string[], n: number) {
     for (const tag of topics) tags.set(tag, (tags.get(tag) || 0) + n);
@@ -111,7 +137,8 @@ export function growth(registry: Registry, start: string, end: string) {
 // Classify only an increase between two consecutive, numeric stable tags.
 function increment(previous: string, tag: string) {
   const version = (value: string) => /^v?(\d+)\.(\d+)\.(\d+)$/i.exec(value)?.slice(1).map(Number);
-  const a = version(previous), b = version(tag);
+  const a = version(previous),
+    b = version(tag);
   if (!a || !b) return;
   const i = a.findIndex((n, i) => n !== b[i]);
   if (a[i] < b[i]) return ['major', 'minor', 'patch'][i];
@@ -133,9 +160,10 @@ export function releaseEvents(repos: AnalyticsPackage[], day: string) {
 }
 
 export function releaseStats(events: ReleaseEvent[]) {
-  const perRepo = Map.groupBy(events, r => r.pkg.activity.repoId);
+  const perRepo = Map.groupBy(events, (r) => r.pkg.activity.repoId);
   const intervals = [];
-  let top, peak = 0;
+  let top,
+    peak = 0;
   for (const rows of perRepo.values()) {
     if (rows.length > peak) {
       top = rows[0].pkg;
@@ -143,13 +171,21 @@ export function releaseStats(events: ReleaseEvent[]) {
     }
     for (let i = 1; i < rows.length; i++) intervals.push(days(rows[i - 1].date, rows[i].date));
   }
-  const stable = events.filter(r => !r.prerelease).length;
-  const count = (kind: string) => events.filter(r => r.kind === kind).length;
+  const stable = events.filter((r) => !r.prerelease).length;
+  const count = (kind: string) => events.filter((r) => r.kind === kind).length;
   return {
-    releases: events.length, publishers: perRepo.size, stable, prerelease: events.length - stable,
-    median: median([...perRepo.values()].map(rows => rows.length)), top: top?.id, peak,
-    medianDays: median(intervals), meanDays: intervals.length ? sum(intervals) / intervals.length : null,
-    major: count('major'), minor: count('minor'), patch: count('patch'),
+    releases: events.length,
+    publishers: perRepo.size,
+    stable,
+    prerelease: events.length - stable,
+    median: median([...perRepo.values()].map((rows) => rows.length)),
+    top: top?.id,
+    peak,
+    medianDays: median(intervals),
+    meanDays: intervals.length ? sum(intervals) / intervals.length : null,
+    major: count('major'),
+    minor: count('minor'),
+    patch: count('patch'),
   };
 }
 
@@ -180,9 +216,15 @@ export function dependencyChanges(stats: Pick<Stats, 'packages'>) {
   return changes;
 }
 
-export function delta(points: [string, ...(number | null | undefined)[]][] | undefined, start: string, end: string, column: number, versioned = false) {
-  const first = points?.findLast(p => p[0] < start);
-  const last = points?.findLast(p => p[0] <= end);
+export function delta(
+  points: [string, ...(number | null | undefined)[]][] | undefined,
+  start: string,
+  end: string,
+  column: number,
+  versioned = false,
+) {
+  const first = points?.findLast((p) => p[0] < start);
+  const last = points?.findLast((p) => p[0] <= end);
   if (!first || !last || first[column] == null || last[column] == null) return null;
   const tolerance = versioned ? 7 : 1;
   if (days(first[0], start) > tolerance || days(last[0], end) >= tolerance || last[0] < start) return null;
@@ -205,9 +247,9 @@ export function compilerMajor(minimum: string) {
 }
 
 export function compilers(packages: Package[], day: string) {
-  return [null, 365, 90].map(window => {
+  return [null, 365, 90].map((window) => {
     const start = window ? shift(day, 1 - window) : undefined;
-    const group = start ? packages.filter(p => active(p, start, day)) : packages;
+    const group = start ? packages.filter((p) => active(p, start, day)) : packages;
     const counts = [0, 0, 0, 0];
     for (const p of group) {
       counts[compilerMajor(p.nimMin)]++;

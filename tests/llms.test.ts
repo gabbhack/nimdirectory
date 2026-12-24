@@ -9,10 +9,28 @@ import { renderReadme } from '../scripts/readme.ts';
 
 const context = { origin: 'https://directory.example', day: '2026-03-01', byId: new Map<string, FeaturedPackage>() };
 const pkg: FeaturedPackage = {
-  ...parsePackages([{ name: 'one', summary: 'A Nim package', tags: ['C++'], url: 'https://example.org/one',
-    stable: 'v1', version: '2', nimRequirement: '>= 2.0' }])[0],
-  docUrl: '', docStatus: 'unavailable', documented: 0, coverage: null, builds: [], symbols: [],
-  docVersions: [], alternatives: [], examples: [], examplesUrl: '', transitive: 0,
+  ...parsePackages([
+    {
+      name: 'one',
+      summary: 'A Nim package',
+      tags: ['C++'],
+      url: 'https://example.org/one',
+      stable: 'v1',
+      version: '2',
+      nimRequirement: '>= 2.0',
+    },
+  ])[0],
+  docUrl: '',
+  docStatus: 'unavailable',
+  documented: 0,
+  coverage: null,
+  builds: [],
+  symbols: [],
+  docVersions: [],
+  alternatives: [],
+  examples: [],
+  examplesUrl: '',
+  transitive: 0,
 };
 
 test('brief context bounds the README; download includes the complete text and one indexed revision', () => {
@@ -45,17 +63,27 @@ test('alternatives preserve compiler requirements alongside Nimony support', () 
     { ...pkg, id: 'nimony~author~three', nimony: true, nimRequirement: '' },
     { ...pkg, id: 'four', nimRequirement: '' },
   ];
-  const byId = new Map(candidates.map(p => [p.id, p]));
+  const byId = new Map(candidates.map((p) => [p.id, p]));
   const alternatives = candidates.map(({ id }) => ({ id, reason: 'Shared tag' }));
   const { brief } = packageMarkdown({ ...context, byId }, { ...pkg, alternatives });
   const table = marked.lexer(brief).find((t): t is Tokens.Table => t.type === 'table');
   assert.ok(table);
-  assert.deepEqual(table.rows.map(row => row[3].text), ['>= 2.0', 'Nimony >= 0.6.5', 'Nimony', '—']);
+  assert.deepEqual(
+    table.rows.map((row) => row[3].text),
+    ['>= 2.0', 'Nimony >= 0.6.5', 'Nimony', '—'],
+  );
 });
 
 test('GFM preserves Nimony IDs in headings and link labels without changing their destinations', () => {
   const id = 'nimony~other~canvas';
-  const p = { ...pkg, id, nimony: true, unlisted: true, pnakRequirements: [], dependencies: [{ ...parseDependency(id), id }] };
+  const p = {
+    ...pkg,
+    id,
+    nimony: true,
+    unlisted: true,
+    pnakRequirements: [],
+    dependencies: [{ ...parseDependency(id), id }],
+  };
   const { brief, full } = packageMarkdown(context, p);
   for (const text of [brief, full]) {
     const html = marked.parse(text, { async: false });
@@ -69,8 +97,10 @@ test('README exports preserve blank lines inside Nim literals and indentation at
   const code = '  let s = """a\n\n\nb"""\n  doAssert s.len == 5';
   const readme = renderReadme({ name: 'README.md', text: '```nim\n' + code + '\n```' }, {});
   assert.equal(readmeText(readme), code);
-  assert.equal(readmeText(`<p>Intro</p>\n\n\n<p>Usage</p>${readme}<pre>  end  </pre>`),
-    `Intro\n\nUsage\n\n${code}\n\n  end  `);
+  assert.equal(
+    readmeText(`<p>Intro</p>\n\n\n<p>Usage</p>${readme}<pre>  end  </pre>`),
+    `Intro\n\nUsage\n\n${code}\n\n  end  `,
+  );
   const { full } = packageMarkdown(context, pkg, readme);
   const snippet = marked.lexer(full).find((t): t is Tokens.Code => t.type === 'code');
   assert.equal(snippet?.text, code);
@@ -90,7 +120,10 @@ test('inline text cannot inject headings or Markdown links and nested fences rem
 });
 
 test('package text omits active HTML and highlight spans but keeps code, indentation and special characters', () => {
-  const html = renderReadme({ name: 'README.md', text: '## Example\n\n```nim\nif true:\n  echo "<&>"\n```\n\n<script>bad()</script>' }, {});
+  const html = renderReadme(
+    { name: 'README.md', text: '## Example\n\n```nim\nif true:\n  echo "<&>"\n```\n\n<script>bad()</script>' },
+    {},
+  );
   const text = readmeText(html);
   assert.match(text, /Example\n+if true:\n  echo "<&>"/);
   assert.doesNotMatch(text, /script|bad\(\)|<span/);

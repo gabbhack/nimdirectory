@@ -2,14 +2,23 @@ import { page, write } from './site.ts';
 import { updateFields } from '../src/browser/follow-data.ts';
 
 export function followIndex(packages: { id: string }[]) {
-  return Object.fromEntries(packages.map(p => [
-    p.id, Object.fromEntries(Object.entries(p).filter(([key, value]) => typeof value === 'string' && value && updateFields.includes(key))),
-  ]));
+  return Object.fromEntries(
+    packages.map((p) => [
+      p.id,
+      Object.fromEntries(
+        Object.entries(p).filter(([key, value]) => typeof value === 'string' && value && updateFields.includes(key)),
+      ),
+    ]),
+  );
 }
 
 export function buildFollowing({ packages }: { packages: { id: string }[] }) {
   write('/js/follow.json', followIndex(packages));
-  page('/following/index.html', 'Following', 'Track package updates, organise collections and revisit recent packages.', `
+  page(
+    '/following/index.html',
+    'Following',
+    'Track package updates, organise collections and revisit recent packages.',
+    `
 <section id="following">
   <div class="follow-line">
     <h1>Following</h1>
@@ -54,5 +63,6 @@ export function buildFollowing({ packages }: { packages: { id: string }[] }) {
       </section>
     </div>
   </div>
-</section>`);
+</section>`,
+  );
 }
