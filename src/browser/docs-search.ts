@@ -22,7 +22,8 @@ export function searchSymbols<T extends Omit<ApiSymbol, 'url'> | SymbolLink>(
   packages?: { id: string; aliases?: string[] }[],
 ) {
   const [scope, query] = text.includes('::') ? text.split('::', 2) : ['', text];
-  const packageId = scope && (fold(scope) === 'std' ? 'std' : resolvePackageId(scope, packages ?? symbols));
+  const candidates = packages && fold(scope) === 'std' ? [{ id: 'std' }, ...packages] : (packages ?? symbols);
+  const packageId = scope && resolvePackageId(scope, candidates);
   const kind = kindPrefix.exec(query);
   const field = kind?.[1].toLowerCase();
   const term = kind?.[2] ?? query;
