@@ -260,7 +260,7 @@ try {
   await fits();
   await $('.card p').tap();
   await page.waitForURL('**/pkg/nimony~other~canvas.html');
-  assert.equal(await $('.metadata').evaluate((el) => el instanceof HTMLDetailsElement && el.open), false);
+  assert(await $('.metadata').evaluate((el) => el instanceof HTMLDetailsElement && !el.open));
   await $('.metadata summary').tap();
   assert(await $('.metadata dl').isVisible());
   assert.equal(await $('#pnak-cmd').inputValue(), 'pnak fetch');
