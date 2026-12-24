@@ -1,7 +1,7 @@
 import { Effect } from 'effect';
 import { statistics } from './statistics.ts';
-import { repository, resolveRepos, webUrl } from './sources.ts';
-import { dependencyUrl, parseDependency, parsePackages } from './packages.ts';
+import { includeSource, repository, resolveRepos, webUrl } from './sources.ts';
+import { dependencyUrl, packageId, parseDependency, parsePackages } from './packages.ts';
 import { type Stats, updatePackageHistory, validateHistory } from './history.ts';
 import type { SourcePackage } from './sources.ts';
 import type { SourceFile } from './files.ts';
@@ -229,12 +229,16 @@ export async function checkDependencies<T extends PackageRecord>(packages: T[], 
 }
 
 export const prepareCatalog = Effect.fnUntraced(function* (
-  rows: SourcePackage[],
+  sources: SourcePackage[],
   asOfUtc: string,
   previous: Stats | undefined,
   online: boolean,
 ) {
   const day = asOfUtc.slice(0, 10);
+  const rows = sources.filter(includeSource);
+  const unlistedFailures = sources
+    .filter((p) => p.manifestLookupFailed && !includeSource(p))
+    .map((p) => packageId(prepare(p)));
   const { activities, stats } = yield* Effect.tryPromise((signal) => statistics(rows, day, previous, online, signal));
   console.log(`Preparing ${rows.length} records…`);
   let packages = parsePackages(
@@ -251,7 +255,7 @@ export const prepareCatalog = Effect.fnUntraced(function* (
   // Pagefind uses canonical ASCII ID positions, independently of registry order.
   packages.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   const byId = new Map(packages.map((p) => [p.id, p]));
-  const result = updatePackageHistory({ packages, byId, stats, day });
+  const result = updatePackageHistory({ packages, byId, stats, day, unlistedFailures });
   validateHistory(previous, result.stats, day);
   return { packages: result.packages, stats: result.stats };
 });
