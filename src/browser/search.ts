@@ -221,6 +221,11 @@ function restore() {
   clearTimeout(timer);
   params = new URLSearchParams(location.search);
   input.value = params.get('q') || '';
+  const legacyMinimum = params.get('minDependencies');
+  if (legacyMinimum && !params.has('minDeclaredDirect')) {
+    params.set('minDeclaredDirect', legacyMinimum);
+    params.delete('minDependencies');
+  }
   // Old shared URLs used ?full=1 to opt into README search.
   params.delete('full');
   version.value = params.get('nim') || '';

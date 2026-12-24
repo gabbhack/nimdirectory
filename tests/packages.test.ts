@@ -49,3 +49,20 @@ test('pnak keeps transitive unpinned same-owner siblings separate from registere
   assert.throws(() => packageId({name: 'good', unlisted: true, owner: '../bad'}), /Invalid owner/);
   assert.throws(() => parsePackages([{name: 'dup'}, {name: 'dup'}]), /Duplicate/);
 });
+
+test('exact names, alias targets and subdirectories survive normalized collisions in either order', () => {
+  const url = 'https://github.com/org/shared';
+  const records = [
+    {name: 'Lib', url, subdir: 'Foo/'}, {name: 'lib', url, subdir: 'foo/'},
+    {name: 'Old', alias: 'Lib'}, {name: 'old', alias: 'lib'}, {name: 'chain', alias: 'Old'},
+    {name: 'app', requires: ['Lib', 'lib', 'LIB', 'Old', 'old', 'OLD', 'chain',
+      url + '?subdir=Foo', url + '?subdir=foo', url + '?subdir=FOO']},
+  ];
+  for (const input of [records, records.toReversed()]) {
+    const packages = parsePackages(input);
+    assert.deepEqual(packages.find(p => p.id === 'app')?.dependencies.map(dep => dep.id),
+      ['Lib', 'lib', '', 'Lib', 'lib', '', 'Lib', 'Lib', 'lib', '']);
+    assert.deepEqual(packages.find(p => p.id === 'Lib')?.aliases.sort(), ['Old', 'chain']);
+    assert.deepEqual(packages.find(p => p.id === 'lib')?.aliases, ['old']);
+  }
+});

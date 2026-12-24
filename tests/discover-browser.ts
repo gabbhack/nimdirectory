@@ -2,6 +2,14 @@ import type { Page } from 'playwright';
 import assert from 'node:assert/strict';
 
 export async function testDiscovery(page: Page) {
+  await page.goto('/?minResolvedDirect=1');
+  const resolved = page.getByLabel('Minimum resolved dependencies');
+  await page.locator('#status').filter({ hasText: '1 result' }).waitFor();
+  assert.equal(await resolved.inputValue(), '1');
+  await page.goto('/?minDependencies=1');
+  await page.locator('#status').filter({ hasText: '1 result' }).waitFor();
+  assert.equal(await page.getByLabel('Minimum declared dependencies').inputValue(), '1');
+  assert.equal(await resolved.inputValue(), '');
   const api = page.locator('#result-types [data-view=api]');
   let count;
   for (const view of ['examples', 'readme', 'api']) {

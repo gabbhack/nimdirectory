@@ -36,7 +36,7 @@ export function homePage(count: number, data: Rankings, symbols: number) {
         <label>Minimum stars<input name="minStars" type="number" min="0"></label>
         <label>Last commit since<input name="since" type="date"></label>
         <label>Depends on<input name="depends" placeholder="chronos"></label>
-        <label>Minimum resolved dependencies<input name="minDependencies" type="number" min="0"></label>
+        <label>Minimum resolved dependencies<input name="minResolvedDirect" type="number" min="0"></label>
         <label>Minimum declared dependencies<input name="minDeclaredDirect" type="number" min="0"></label>
         <label>Minimum unresolved requirements<input name="minUnresolvedDirect" type="number" min="0"></label>
         <label>Minimum dependents<input name="minDependents" type="number" min="0"></label>
