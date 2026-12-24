@@ -501,18 +501,19 @@ test('a listed GitLab manifest survives a failed cold lookup without recording a
   assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
 });
 
-test('null and oversized manifest bodies retain the verified filename but no text', async (t) => {
-  const projects = [project('empty'), project('big')];
+test('GitLab distinguishes empty manifests from unavailable and oversized bodies', async (t) => {
+  const projects = [project('missing'), project('big'), project('empty')];
   t.mock.method(globalThis, 'fetch', async () =>
     reply(
-      node(projects[0], [blob('empty.nimble', 'a', null)]),
+      node(projects[0], [blob('missing.nimble', 'a', null)]),
       node(projects[1], [blob('big.nimble', 'b', 'x'.repeat(maxBytes + 1))]),
+      node(projects[2], [blob('empty.nimble', 'c', '')]),
     ),
   );
   await run(projects, new Map(), noWait);
   for (const p of projects) {
     assert.equal(p.manifest?.name, p.name + '.nimble');
-    assert.equal(p.manifest?.text, undefined);
+    assert.equal(p.manifest?.text, p.name === 'empty' ? '' : undefined);
   }
 });
 

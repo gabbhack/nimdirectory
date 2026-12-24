@@ -123,7 +123,7 @@ function readFile(pkg: GitlabPackage, key: FileKey, file: SourceFile, repo?: Rep
   const path = pkg.source.path + file.name;
   const match = repo?.blobs?.nodes.find((b) => b?.path === path && b.oid === file.oid);
   if (!match || (repo?.partial && match.rawTextBlob == null)) return false;
-  if (match.rawTextBlob && Buffer.byteLength(match.rawTextBlob) <= maxBytes) {
+  if (match.rawTextBlob != null && Buffer.byteLength(match.rawTextBlob) <= maxBytes) {
     pkg[key] = { ...file, text: match.rawTextBlob };
   } else if (key === 'manifest') pkg.manifest = file;
   return true;

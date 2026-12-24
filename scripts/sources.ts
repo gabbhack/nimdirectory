@@ -371,7 +371,7 @@ function readBlobs(pending: Pending[], data: GitHubData) {
         file &&
         value &&
         value.oid === file.oid &&
-        value.text &&
+        value.text != null &&
         !value.isTruncated &&
         Buffer.byteLength(value.text) <= maxBytes
       ) {
