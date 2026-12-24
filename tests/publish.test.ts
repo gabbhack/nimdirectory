@@ -1,4 +1,3 @@
-import { readPage } from '../src/templates/page.ts';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
@@ -130,8 +129,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
   const result = buildInsights({ day, stats, packages, byId: new Map(packages.map((p) => [p.id, p])) });
   result.packages.forEach(Object.freeze);
   const panels = publish({ day, stats, origin: 'https://directory.example', packages: result.packages }, result);
-  const read = (file: string) =>
-    file.endsWith('.html') ? readPage('/' + file).content : readFileSync('dist/' + file, 'utf8');
+  const read = (file: string) => readFileSync('dist/' + file, 'utf8');
   assert.deepEqual(JSON.parse(read('api/v1/packages/demo/versions.json')).releases, releases);
   assert.deepEqual(panels.get('demo')?.versions, ['/versions/demo/V1.0.0.html', '/versions/demo/old.html']);
   assert.match(read('versions/demo/V1.0.0.html'), />0 release asset downloads</);
