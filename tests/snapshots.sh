@@ -21,25 +21,29 @@ gh() {
 }
 export -f gh
 bash "$script" --docs-only
-[[ $(cat .cache/docs.json) == docs && ! -e .cache/stats.json ]]
+[[ $(cat .cache/docs.json) == docs && ! -e .build/restored-stats.json ]]
 echo newer > .cache/docs.json
 bash "$script"
-[[ $(cat .cache/docs.json) == newer && $(cat .cache/stats.json) == "$stats" ]]
+[[ $(cat .cache/docs.json) == newer && $(cat .build/restored-stats.json) == "$stats" ]]
+
+bash "$script" --docs-only
+[[ $(cat .cache/docs.json) == docs && $(cat .build/restored-stats.json) == "$stats" ]]
 
 tree='{"tree":[{"path":"stats.json","sha":"legacy"}]}'
 stats='{"history":{"8":{"points":[]}}}'
 bash "$script"
-[[ $(cat .cache/stats.json) == "$stats" ]]
+[[ $(cat .build/restored-stats.json) == "$stats" ]]
 
 # Neither a stale local copy, a missing blob nor an invalid snapshot may bootstrap.
 if stats='{"history":{}}' bash "$script"; then exit 1; fi
 tree='{"tree":[]}'
 bash "$script" --docs-only
+jq -e '.schema == 1 and .projects == []' .cache/docs.json >/dev/null
 if bash "$script" 2> error.log; then exit 1; fi
 grep -q 'Missing published history' error.log
-[[ $(cat .cache/stats.json) == "$stats" ]]
+[[ $(cat .build/restored-stats.json) == "$stats" ]]
 
 NIMDIR_RESET_HISTORY=1 bash "$script"
-jq -e '.initialize=="reset"' .cache/stats.json >/dev/null
+jq -e '.initialize=="reset"' .build/restored-stats.json >/dev/null
 pages_ref='' bash "$script"
-jq -e '.initialize=="bootstrap"' .cache/stats.json >/dev/null
+jq -e '.initialize=="bootstrap"' .build/restored-stats.json >/dev/null

@@ -3,7 +3,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import { verifyMarkdown } from './verify-markdown.ts';
 import type { Package } from '../src/browser/search/catalog.ts';
 import type { packageData } from './publish.ts';
-import type { Stats } from './history.ts';
+import { readHistory, validateHistory } from './history.ts';
+import { day } from './time.ts';
 import { catalogId } from './catalog.ts';
 
 const origin = 'https://' + readFileSync('dist/CNAME', 'utf8').trim();
@@ -78,7 +79,11 @@ const readmes = packages.filter(p => {
 }).length;
 const nimony = packages.filter(p => p.nimony).length;
 const stats = packages.filter(p => p.stars != null).length;
-const { history, observed, coverage }: Stats = JSON.parse(readFileSync('dist/stats.json', 'utf8'));
+const published = readHistory('dist/stats.json');
+assert(published, 'Missing history in the generated site');
+validateHistory(readHistory(), published, day);
+const { history, observed, coverage } = published;
+assert.equal(coverage?.day, day, 'History was generated for a different date');
 console.log(`Verifying ${packages.length} packages, ${nimony} Nimony, ${stats} GitHub stats, ${observed} observed repositories, ${readmes} READMEs`);
 // Keep the last published site if a source failed or returned partial data.
 assert(packages.length >= 2000, 'Registry is incomplete');
