@@ -255,6 +255,12 @@ requires "three", #[ multi
   requires "ignored"
 ]#
   "four"
+requires "not-literal" #[ multi
+]# & dep
+requires "five" #[ multi
+]#, "six"
+requires #[ multi
+]# "seven"
 requires "https://github.com/x/a#[pin]"
 requi#[ split token ]#res "discard"
 requires "computed",
@@ -279,6 +285,9 @@ requires "final"`;
     'two',
     'three',
     'four',
+    'five',
+    'six',
+    'seven',
     'https://github.com/x/a#[pin]',
     'final',
   ]);
