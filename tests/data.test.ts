@@ -250,6 +250,13 @@ requires(
   "results",
   "bearssl >= 0.2.14",
 )
+requires "one", #[ outer #[ nested ]# ]# "two" #[ trailing ]#
+requires "three", #[ multi
+  requires "ignored"
+]#
+  "four"
+requires "https://github.com/x/a#[pin]"
+requi#[ split token ]#res "discard"
 requires "computed",
   getDependency()
 when defined(windows):
@@ -268,6 +275,11 @@ requires "final"`;
     'https://github.com/x/a#branch',
     'stew >= 0.5.0',
     'results',
+    'one',
+    'two',
+    'three',
+    'four',
+    'https://github.com/x/a#[pin]',
     'final',
   ]);
 });

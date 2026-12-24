@@ -13,7 +13,9 @@ function* lines(text: string) {
   let blocks = 0,
     triple = false;
   for (const raw of text.split(/\r?\n/)) {
-    let quoted = false,
+    let line = '',
+      start = 0,
+      quoted = false,
       i = 0;
     for (; i < raw.length; i++) {
       if (blocks) {
@@ -23,6 +25,7 @@ function* lines(text: string) {
         } else if (raw.startsWith(']#', i)) {
           blocks--;
           i++;
+          start = i + 1;
         }
       } else if (!quoted && raw.startsWith('"""', i)) {
         triple = !triple;
@@ -31,13 +34,15 @@ function* lines(text: string) {
         if (quoted && raw[i] === '\\') i++;
         else if (raw[i] === '"') quoted = !quoted;
         else if (!quoted && raw.startsWith('#[', i)) {
+          line += raw.slice(start, i) + ' ';
           blocks++;
           i++;
         } else if (!quoted && raw[i] === '#') break;
       }
     }
-    const line = raw.slice(0, i).trimEnd();
-    if (line && !blocks && !triple) yield line;
+    if (!blocks) line += raw.slice(start, i);
+    line = line.trimEnd();
+    if (line && !triple) yield line;
   }
 }
 
