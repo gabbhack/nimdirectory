@@ -39,6 +39,8 @@ Dates are UTC `YYYY-MM-DD`. Daily `points` and older `monthly` rows contain `[da
 
 Expect missing fields, nulls and empty strings for unavailable metadata. A missing resource can return an HTML 404 page. Check the HTTP status before decoding. Resolve root-relative URLs against the site origin. Consumers should tolerate additional fields and cache responses between publications.
 
+If a lookup fails, a package may still show the last available manifest. In that case `cachedManifestAt` gives its last successful lookup in UTC, or `null` if the old cache has no timestamp. The field is absent for a fresh manifest. A cached fallback does not create a new dependency graph observation or count toward fresh manifest coverage.
+
 ## Markdown resources
 
 The package detail JSON (`/api/v1/packages/<id>.json`) includes `markdown` and `context` paths relative to the origin and an `alternatives` array of `{id, reason}`. Suggestions use the same ranking as the HTML directory. They are not verified substitutes. Fetch the suggested IDs individually to compare release, maintenance, requirements and documentation evidence.

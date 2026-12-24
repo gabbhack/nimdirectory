@@ -264,6 +264,7 @@ export function packagePage(pkg: AnalyticsPackage, position: number, catalogId: 
           ${pkg.latestTag ? `<dt>Latest Git tag</dt> <dd>${esc(pkg.latestTag)}</dd>` : ''}
           ${pkg.pnakTag ? `<dt>pnak tag</dt> <dd>${esc(pkg.pnakTag)}</dd>` : ''}
           ${pkg.manifest ? `<dt>Manifest</dt> <dd><a href="${esc(pkg.manifest)}">${esc(pkg.manifestName)}</a></dd>` : ''}
+          ${pkg.cachedManifestAt !== undefined ? `<dt>Cached manifest</dt> <dd>${esc(pkg.cachedManifestAt ?? 'Date unknown')}</dd>` : ''}
           ${pkg.aliases ? `<dt>Aliases</dt> <dd>${esc(pkg.aliases.join(', '))}</dd>` : ''}
         </dl>
       </details>

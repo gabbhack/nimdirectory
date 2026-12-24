@@ -148,6 +148,7 @@ export function packageData(p: AnalyticsPackage) {
     examples: p.examples.length,
     dependents: p.dependents.length,
     hasManifest: p.hasManifest,
+    cachedManifestAt: p.cachedManifestAt,
     declaredDirect: p.hasManifest ? p.declaredDirect : null,
     resolvedDirect: p.hasManifest ? p.resolvedDirect : null,
     unresolvedDirect: p.hasManifest ? p.unresolvedDirect : null,
