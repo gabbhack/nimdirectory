@@ -135,10 +135,27 @@ export async function testProgressiveSearch(page: Page) {
   );
   await page.goto('/?q=intentionally');
   await links.first().focus();
+  await page.keyboard.press('Tab');
+  const repo = page.locator('[data-package=canvas] .repo');
+  const visibleFocus = () =>
+    repo.evaluate((a) => {
+      const { top, bottom } = a.getBoundingClientRect();
+      return a.matches(':focus-visible') && top >= 0 && bottom <= innerHeight;
+    });
+  // Place the focused link at the bottom before another card and then the excerpt arrive.
+  const viewport = await page.evaluate(() => ({ width: innerWidth, height: innerHeight }));
+  const bottom = await repo.evaluate((a) => a.getBoundingClientRect().bottom);
+  await page.setViewportSize({ width: viewport.width, height: Math.ceil(bottom) + 1 });
+  assert(await visibleFocus());
   lateLinks.resolve();
   await page.locator('[data-package=jsonlite]').waitFor();
+  assert(await visibleFocus());
   assert.equal(await page.locator('body').getAttribute('data-reads'), '1');
   await page.evaluate(() => dispatchEvent(new Event('show-excerpt')));
+  await page.locator('.excerpt').waitFor();
+  assert(await visibleFocus());
+  await page.keyboard.press('Shift+Tab');
+  await page.setViewportSize(viewport);
   const selected = await page.locator('.excerpt').evaluate((p) => {
     const selection = getSelection()!;
     selection.selectAllChildren(p);

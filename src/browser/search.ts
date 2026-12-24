@@ -5,7 +5,7 @@ import type { Example } from './discover-examples.ts';
 import type * as Discovery from './discover.ts';
 import { fullCatalog, initialCatalog, type Package } from './search/catalog.ts';
 import { search, type Hit, type View } from './search/providers.ts';
-import { addSymbol, card, deferExcerpt, excerpt, number, visible } from './search/render.ts';
+import { addSymbol, card, deferExcerpt, excerpt, number, trackKeyboardFocus, visible } from './search/render.ts';
 import { completions } from './search/suggestions.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
@@ -36,6 +36,7 @@ let showSuggestions = false;
 
 async function appendBatch(size = batchSize, repaint = false) {
   const focused = repaint && document.activeElement?.closest<HTMLElement>('.card');
+  const keepVisible = focused ? trackKeyboardFocus() : undefined;
   const start = repaint ? 0 : results.childElementCount;
   if (repaint) {
     visible.disconnect();
@@ -76,6 +77,7 @@ async function appendBatch(size = batchSize, repaint = false) {
     const index = cards.indexOf(focused);
     focused.before(...cards.slice(0, index));
     focused.after(...cards.slice(index + 1));
+    keepVisible?.();
   } else {
     if (focused) focused.remove();
     results.append(...cards);
