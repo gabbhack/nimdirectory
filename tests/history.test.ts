@@ -208,9 +208,11 @@ test('a failed Nimony sibling lookup defers weekly adoption with or without a ca
   });
   const siblings = [topic('lib'), topic('helper')];
   let response: 'nimble' | 'nimk' | 503 | 404;
+  let appStatus: number;
   t.mock.method(console, 'warn', () => {});
   t.mock.method(globalThis, 'fetch', async (url: string) => {
-    if (url.endsWith('app.nimble')) return new Response('requires "lib", "helper", "other"');
+    if (url.endsWith('app.nimble')) return new Response('requires "lib", "helper", "other"', { status: appStatus });
+    if (url.endsWith('app.nimk')) return new Response(null, { status: 404 });
     if (typeof response === 'number') return new Response(null, { status: response });
     if (url.endsWith('.' + response)) return new Response('version = "1"');
     return new Response(null, { status: 404 });
@@ -225,8 +227,9 @@ test('a failed Nimony sibling lookup defers weekly adoption with or without a ca
         manifest: { name: p.name + '.' + cached, text: '', observedAt: '2026-12-20T00:00:00Z' },
       })),
     );
-    const observe = async (day: string, result: typeof response, previous?: Stats) => {
+    const observe = async (day: string, result: typeof response, previous?: Stats, status = 200) => {
       response = result;
+      appStatus = status;
       const rows = decodeSources([{ name: 'lib' }, { name: 'other' }, ...siblings, topic('app')]);
       await Effect.runPromise(Effect.provide(enrichRaw(rows, cache), httpLive));
       return (await Effect.runPromise(prepareCatalog(rows, day + 'T00:00:00Z', previous, false))).stats;
@@ -235,16 +238,22 @@ test('a failed Nimony sibling lookup defers weekly adoption with or without a ca
     const monday = await observe('2026-12-28', 503, sunday);
     const repeated = await observe('2026-12-29', 503, monday);
     const recovered = await observe('2026-12-30', fresh, repeated);
+    const alternating = await observe('2026-12-29', fresh, monday, 503);
+    const resumed = await observe('2026-12-30', fresh, alternating);
+    const removed = await observe('2026-12-29', fresh, monday, 404);
     const app = 'nimony~team~app';
     const expected = fresh === 'nimble' ? local : fallback;
     assert.deepEqual(sunday.packages?.[app].graph?.at(-1)?.[1], expected);
     assert.deepEqual(monday.packages?.[app].graph?.at(-1)?.[1], cached === 'nimble' ? local : fallback);
+    assert.deepEqual(alternating.packages?.[app].graph, monday.packages?.[app].graph);
     assert.equal(monday.coverage?.manifests, 1);
     for (const id of ['lib', 'nimony~team~lib', 'nimony~team~helper']) {
-      for (const outage of [monday, repeated])
+      for (const outage of [monday, repeated, alternating])
         assert.deepEqual(outage.packages?.[id].weekly, sunday.packages?.[id].weekly);
       const count = expected.includes(id) ? 1 : 0;
-      assert.deepEqual(recovered.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-30', count]);
+      for (const result of [recovered, resumed])
+        assert.deepEqual(result.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-30', count]);
+      assert.deepEqual(removed.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 0]);
     }
     assert.deepEqual(monday.packages?.other.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 1]);
     const absent = await observe('2026-12-28', 404, sunday);

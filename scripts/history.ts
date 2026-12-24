@@ -156,16 +156,27 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     maintenance: 0,
   };
   // An unreadable or stale manifest must not lock a spurious change into the first sample of the week.
-  const lastDependencies = (id: string) => packageHistory[id]?.graph?.at(-1)?.[1] ?? [];
-  const uncertain = new Set(context.unlistedFailures?.flatMap(lastDependencies));
+  const uncertain = new Set<string>();
+  function deferChanges(consumer: string, cached = new Set<string>()) {
+    const graph = packageHistory[consumer]?.graph ?? [];
+    const latest = graph.at(-1)?.[1] ?? [];
+    for (const id of cached) if (!latest.includes(id)) uncertain.add(id);
+    // A sibling outage may have hidden an edge since the library's last weekly sample.
+    for (const [i, [start, ids, version]] of graph.entries()) {
+      const end = graph[i + 1]?.[0];
+      for (const id of ids) {
+        if (cached.has(id)) continue;
+        const sample = packageHistory[id]?.weekly?.at(-1);
+        if (!end || (sample?.[4] === version && sample[1] > 0 && start <= sample[0] && sample[0] < end))
+          uncertain.add(id);
+      }
+    }
+  }
+  for (const id of context.unlistedFailures ?? []) deferChanges(id);
   for (const pkg of context.packages) {
     if (pkg.uncertainAdoption) uncertain.add(pkg.id);
     const unreadable = (pkg.manifestName || pkg.manifestLookupFailed) && !pkg.hasManifest;
-    if (!unreadable && pkg.cachedManifestAt === undefined) continue;
-    const previous = lastDependencies(pkg.id);
-    const cached = dependencyIds(pkg);
-    for (const id of previous) if (!cached.has(id)) uncertain.add(id);
-    for (const id of cached) if (!previous.includes(id)) uncertain.add(id);
+    if (unreadable || pkg.cachedManifestAt !== undefined) deferChanges(pkg.id, dependencyIds(pkg));
   }
   let nimony = 0,
     registered = 0;
