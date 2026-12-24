@@ -78,6 +78,8 @@ test('catalogue fields resolve aliases and exclude the compiler and duplicate co
     documented: 0, builds: [], symbols: [], docVersions: [], examples: [], examplesUrl: '' }, new Map([['colors', colors]]));
   assert.equal(fields.host, 'gitlab');
   assert.equal(fields.dependencies, 2);
+  assert(parseQuery('', new URLSearchParams('minDependencies=2')).include(pkg(demo.id, fields)));
+  assert(!parseQuery('', new URLSearchParams('minResolvedDirect=2')).include(pkg(demo.id, fields)));
   assert.equal(fields.dependents, 1);
   assert(parseQuery('depends:colors depends:colour depends:absent has:releases has:docs').include(pkg(demo.id, fields)));
   assert(!parseQuery('depends:nim').include(pkg(demo.id, fields)));
