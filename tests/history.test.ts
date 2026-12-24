@@ -241,6 +241,7 @@ test('reject invalid, future or truncated baselines and invalid initial outputs'
     s => { s.history[1].releases = [{date: '2026-03-03', tag: 'future'}]; },
     s => { s.history[1].monthly = [['2026-03-03', 1, null]]; },
     s => { delete s.packages?.lib.weekly; },
+    s => { delete s.packages?.lib.graph; },
     s => { s.packages?.lib.graph?.push(['2026-03-03', ['bad'], 3]); },
     s => { s.archive = { through: 2026, years: {} }; },
     s => { delete s.method; },
@@ -279,7 +280,23 @@ test('production cannot use missing, fixture or stale cached history', t => {
   assert.throws(() => readHistory(), /restored/);
   process.env.NIMDIR_HISTORY = '.build/restored-stats.json';
   mkdirSync('.build');
-  writeFileSync('.build/restored-stats.json', JSON.stringify({initialize: 'reset'}));
+  const path = '.build/restored-stats.json';
+  writeFileSync(path, JSON.stringify({history: {621775: {points: []}}}));
+  assert.throws(() => readHistory(), /deployment history/);
+  const day = '2026-03-02';
+  const packages = parsePackages([{ name: 'lib', hasManifest: true }]);
+  const { stats } = updatePackageHistory({ day, packages, byId: new Map(packages.map(p => [p.id, p])),
+    stats: { observed: 1, history: {1: { day, points: [[day, 1, null]], releases: [] }} } });
+  writeFileSync(path, JSON.stringify(stats));
+  assert.equal(readHistory()?.observed, 1);
+  writeFileSync(path, JSON.stringify({ ...stats, synthetic: true }));
+  assert.throws(() => readHistory(), /deployment history/);
+  writeFileSync(path, JSON.stringify({ ...stats, observed: 0, coverage: {...stats.coverage, repositories: 0} }));
+  assert.throws(() => readHistory(), /deployment history/);
+  delete stats.packages?.lib.graph;
+  writeFileSync(path, JSON.stringify(stats));
+  assert.throws(() => readHistory(), /graph/);
+  writeFileSync(path, JSON.stringify({initialize: 'reset'}));
   assert.throws(() => readHistory(), /reset/);
   process.env.NIMDIR_RESET_HISTORY = '1';
   assert.equal(readHistory(), undefined);
