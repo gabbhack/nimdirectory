@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [spry](https://nimble.eu.org/pkg/spry.md) | Selected | — | — | MIT | 2023-11-27 | 0
-[vancode](https://nimble.eu.org/pkg/vancode.md) | #language | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-23 | 3
+[vancode](https://nimble.eu.org/pkg/vancode.md) | #language | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-24 | 3
 [NPython](https://nimble.eu.org/pkg/NPython.md) | #language | v0.2.2 | > 2.0.8 | MIT | 2026-09-20 | 0
 [bali](https://nimble.eu.org/pkg/bali.md) | #scripting | 0.8.3 | >= 2.2.0 | LGPL-3.0 | 2026-03-05 | 0
 

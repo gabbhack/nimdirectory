@@ -1,67 +1,90 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>regex 0.27.0 API · Nim Directory</title>
-  <meta name="description" content="regex 0.27.0 API reference. 19 modules and 214 exported symbols. Source index.">
-  <link rel="canonical" href="https://nimble.eu.org/docs/regex/0.27.0/">
-  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/regex/0.27.0/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="regex 0.27.0 API · Nim Directory">
-  <meta property="og:description" content="regex 0.27.0 API reference. 19 modules and 214 exported symbols. Source index.">
-  <meta property="og:url" content="https://nimble.eu.org/docs/regex/0.27.0/">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="regex 0.27.0 API · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="regex 0.27.0 API · Nim Directory">
-  <meta name="twitter:description" content="regex 0.27.0 API reference. 19 modules and 214 exported symbols. Source index.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="regex 0.27.0 API · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <div class="docs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>regex 0.27.0 API · Nim Directory</title>
+    <meta name="description" content="regex 0.27.0 API reference. 19 modules and 214 exported symbols. Source index.">
+    <link rel="canonical" href="https://nimble.eu.org/docs/regex/0.27.0/">
+    <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/regex/0.27.0/index.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="regex 0.27.0 API · Nim Directory">
+    <meta property="og:description" content="regex 0.27.0 API reference. 19 modules and 214 exported symbols. Source index.">
+    <meta property="og:url" content="https://nimble.eu.org/docs/regex/0.27.0/">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="regex 0.27.0 API · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="regex 0.27.0 API · Nim Directory">
+    <meta name="twitter:description" content="regex 0.27.0 API reference. 19 modules and 214 exported symbols. Source index.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="regex 0.27.0 API · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/pkg/regex.html">regex</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
     <h1>regex</h1><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/regex/devel/">devel</a><strong aria-current="page">0.27.0</strong><a href="/docs/regex/0.26.3/">0.26.3</a></nav>
     <p>Source index · <a href="https://github.com/nitely/nim-regex/tree/a0f1df6a6512340df9ababe59f55140c94a2200f">a0f1df6a65</a></p>
@@ -87,24 +110,24 @@
     
     <details><summary>Inspect changes</summary><ul><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> splitIncl(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">Regex2</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.raises: [].}</span></code></li><li><code>+ src/regex.nim · <span class="hljs-keyword">func</span> splitIncl(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">Regex2</span>, limit = -<span class="hljs-number">1</span>, start = <span class="hljs-number">0</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.raises: [].}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> startsWith( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>+ src/regex.nim · <span class="hljs-keyword">func</span> startsWith( s: openArray[<span class="hljs-type">char</span>], pattern: <span class="hljs-type">Regex2</span>, m: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatch2</span>, start = <span class="hljs-number">0</span></code></li><li><code>− src/regex/common.nim · <span class="hljs-keyword">func</span> bwRuneAt(s: <span class="hljs-type">string</span>, n: <span class="hljs-type">int</span>): <span class="hljs-type">Rune</span></code></li><li><code>+ src/regex/common.nim · <span class="hljs-keyword">func</span> bwRuneAt(s: openArray[<span class="hljs-type">char</span>], n: <span class="hljs-type">int</span>): <span class="hljs-type">Rune</span></code></li><li><code>− src/regex/common.nim · <span class="hljs-keyword">template</span> bwFastRuneAt( s: <span class="hljs-type">string</span>, n: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>, <span class="hljs-built_in">result</span>: <span class="hljs-keyword">var</span> <span class="hljs-type">Rune</span></code></li><li><code>+ src/regex/common.nim · <span class="hljs-keyword">template</span> bwFastRuneAt( s: openArray[<span class="hljs-type">char</span>], n: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>, <span class="hljs-built_in">result</span>: <span class="hljs-keyword">var</span> <span class="hljs-type">Rune</span></code></li><li><code>− src/regex/common.nim · <span class="hljs-keyword">func</span> verifyUtf8(s: <span class="hljs-type">string</span>): <span class="hljs-type">int</span></code></li><li><code>+ src/regex/common.nim · <span class="hljs-keyword">func</span> verifyUtf8(s: openArray[<span class="hljs-type">char</span>]): <span class="hljs-type">int</span></code></li><li><code>− src/regex/nfa.nim · <span class="hljs-keyword">func</span> eNfa(exp: <span class="hljs-type">RpnExp</span>): <span class="hljs-type">Enfa</span> <span class="hljs-meta">{.raises: [RegexError].}</span></code></li><li><code>+ src/regex/nfa.nim · <span class="hljs-keyword">func</span> eNfa( exp: <span class="hljs-type">RpnExp</span>, reverse = <span class="hljs-literal">false</span></code></li><li><code>− src/regex/nfamatch.nim · <span class="hljs-keyword">func</span> reversedMatchImpl( smA, smB: <span class="hljs-keyword">var</span> <span class="hljs-type">Pstates</span>, text: <span class="hljs-type">string</span>, nfa: <span class="hljs-type">Nfa</span>, look: <span class="hljs-keyword">var</span> <span class="hljs-type">Lookaround</span>, start, limit: <span class="hljs-type">int</span></code></li><li><code>+ src/regex/nfamatch.nim · <span class="hljs-keyword">func</span> reversedMatchImpl( smA, smB: <span class="hljs-keyword">var</span> <span class="hljs-type">Pstates</span>, text: <span class="hljs-type">string</span>, nfa: <span class="hljs-type">Nfa</span>, look: <span class="hljs-keyword">var</span> <span class="hljs-type">Lookaround</span>, start, limit: <span class="hljs-type">int</span>, flags: <span class="hljs-type">set</span>[<span class="hljs-type">MatchFlag</span>] = {}</code></li><li><code>− src/regex/nfamatch2.nim · <span class="hljs-keyword">func</span> epsilonMatch( matched: <span class="hljs-keyword">var</span> <span class="hljs-type">bool</span>, captx: <span class="hljs-keyword">var</span> <span class="hljs-type">CaptIdx</span>, capts: <span class="hljs-keyword">var</span> <span class="hljs-type">Capts3</span>, look: <span class="hljs-keyword">var</span> <span class="hljs-type">Lookaround</span>, ntn: <span class="hljs-type">Node</span>, text: <span class="hljs-type">string</span>, i: <span class="hljs-type">int</span>, cPrev: <span class="hljs-type">int32</span>, c: <span class="hljs-type">Rune</span>, flags: <span class="hljs-type">MatchFlags</span>, bwMatch = <span class="hljs-literal">false</span></code></li><li><code>+ src/regex/nfamatch2.nim · <span class="hljs-keyword">func</span> epsilonMatch( matched: <span class="hljs-keyword">var</span> <span class="hljs-type">bool</span>, captx: <span class="hljs-keyword">var</span> <span class="hljs-type">CaptIdx</span>, capts: <span class="hljs-keyword">var</span> <span class="hljs-type">Capts3</span>, look: <span class="hljs-keyword">var</span> <span class="hljs-type">Lookaround</span>, ntn: <span class="hljs-type">Node</span>, text: openArray[<span class="hljs-type">char</span>], i: <span class="hljs-type">int</span>, cPrev: <span class="hljs-type">int32</span>, c: <span class="hljs-type">Rune</span>, flags: <span class="hljs-type">MatchFlags</span>, bwMatch = <span class="hljs-literal">false</span></code></li><li><code>− src/regex/nfamatch2.nim · <span class="hljs-keyword">func</span> matchImpl( text: <span class="hljs-type">string</span>, regex: <span class="hljs-type">Regex</span>, m: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatch2</span>, start = <span class="hljs-number">0</span>, flags: <span class="hljs-type">MatchFlags</span> = {}</code></li><li><code>+ src/regex/nfamatch2.nim · <span class="hljs-keyword">func</span> matchImpl( text: openArray[<span class="hljs-type">char</span>], regex: <span class="hljs-type">Regex</span>, m: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatch2</span>, start = <span class="hljs-number">0</span>, flags: <span class="hljs-type">MatchFlags</span> = {}</code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> group(m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Slice</span>[<span class="hljs-type">int</span>]] <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use group(RegexMatch2, int)&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> group( m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>, text: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> group( m: <span class="hljs-type">RegexMatch</span>, s: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> group( m: <span class="hljs-type">RegexMatch</span>, groupName: <span class="hljs-type">string</span>, text: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> groupsCount(m: <span class="hljs-type">RegexMatch</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use groupsCount(RegexMatch2)&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> groupNames(m: <span class="hljs-type">RegexMatch</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use groupNames(RegexMatch2)&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> match( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, m: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatch</span>, start = <span class="hljs-number">0</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> match(s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.raises: [], deprecated: &quot;use match(string, Regex2) instead&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">iterator</span> findAll( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> findAll( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">iterator</span> findAllBounds( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> findAllBounds( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> find( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, m: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatch</span>, start = <span class="hljs-number">0</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> contains(s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.raises: [], deprecated: &quot;use contains(string, Regex2) instead&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">iterator</span> split(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">Regex</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use split(string, Regex2) instead&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> split(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">Regex</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.raises: [], deprecated: &quot;use split(string, Regex2) instead&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> splitIncl(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">Regex</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.raises: [], deprecated: &quot;use splitIncl(string, Regex2) instead&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> endsWith(s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.raises: [], deprecated: &quot;use endsWith(string, Regex2) instead&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> replace( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, by: <span class="hljs-type">string</span>, limit = <span class="hljs-number">0</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> replace( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, by: <span class="hljs-keyword">proc</span> (m: <span class="hljs-type">RegexMatch</span>, s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span>, limit = <span class="hljs-number">0</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> isInitialized(re: <span class="hljs-type">Regex</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use isInitialized(Regex2) instead&quot;.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> re( s: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> toPattern( s: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">iterator</span> group(m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>): <span class="hljs-type">Slice</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.inline, raises: [], deprecated.}</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">iterator</span> group( m: <span class="hljs-type">RegexMatch</span>, s: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> groupFirstCapture( m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>, text: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> groupFirstCapture( m: <span class="hljs-type">RegexMatch</span>, groupName: <span class="hljs-type">string</span>, text: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> groupLastCapture( m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>, text: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> groupLastCapture( m: <span class="hljs-type">RegexMatch</span>, groupName: <span class="hljs-type">string</span>, text: <span class="hljs-type">string</span></code></li><li><code>− src/regex.nim · <span class="hljs-keyword">func</span> findAndCaptureAll( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span></code></li><li><code>− src/regex/nfafindall.nim · <span class="hljs-keyword">func</span> findSomeOptImpl( text: <span class="hljs-type">string</span>, regex: <span class="hljs-type">Regex</span>, ms: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatches</span>, start: <span class="hljs-type">Natural</span></code></li><li><code>− src/regex/nfafindall2.nim · <span class="hljs-keyword">func</span> findSomeOptImpl( text: <span class="hljs-type">string</span>, regex: <span class="hljs-type">Regex</span>, ms: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatches2</span>, start: <span class="hljs-type">Natural</span>, flags: <span class="hljs-type">MatchFlags</span> = {}</code></li><li><code>+ src/regex/common.nim · <span class="hljs-keyword">const</span> hasRegexOpt = <span class="hljs-keyword">not</span> defined(noRegexOpt)</code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> re( s: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> toPattern( s: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">iterator</span> group(m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>): <span class="hljs-type">Slice</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.inline, raises: [], deprecated.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">iterator</span> group( m: <span class="hljs-type">RegexMatch</span>, s: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> group(m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Slice</span>[<span class="hljs-type">int</span>]] <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use group(RegexMatch2, int)&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> group( m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>, text: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> group( m: <span class="hljs-type">RegexMatch</span>, s: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> group( m: <span class="hljs-type">RegexMatch</span>, groupName: <span class="hljs-type">string</span>, text: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> groupFirstCapture( m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>, text: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> groupFirstCapture( m: <span class="hljs-type">RegexMatch</span>, groupName: <span class="hljs-type">string</span>, text: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> groupLastCapture( m: <span class="hljs-type">RegexMatch</span>, i: <span class="hljs-type">int</span>, text: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> groupLastCapture( m: <span class="hljs-type">RegexMatch</span>, groupName: <span class="hljs-type">string</span>, text: <span class="hljs-type">string</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> groupsCount(m: <span class="hljs-type">RegexMatch</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use groupsCount(RegexMatch2)&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> groupNames(m: <span class="hljs-type">RegexMatch</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use groupNames(RegexMatch2)&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> match( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, m: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatch</span>, start = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> match(s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.raises: [], deprecated: &quot;use match(string, Regex2) instead&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">iterator</span> findAll( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> findAll( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">iterator</span> findAllBounds( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> findAllBounds( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> findAndCaptureAll( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> contains(s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.raises: [], deprecated: &quot;use contains(string, Regex2) instead&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> find( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, m: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexMatch</span>, start = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">iterator</span> split(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">Regex</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use split(string, Regex2) instead&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> split(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">Regex</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.raises: [], deprecated: &quot;use split(string, Regex2) instead&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> splitIncl(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">Regex</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.raises: [], deprecated: &quot;use splitIncl(string, Regex2) instead&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> startsWith( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, start = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> endsWith(s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.raises: [], deprecated: &quot;use endsWith(string, Regex2) instead&quot;.}</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> replace( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, by: <span class="hljs-type">string</span>, limit = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> replace( s: <span class="hljs-type">string</span>, pattern: <span class="hljs-type">Regex</span>, by: <span class="hljs-keyword">proc</span> (m: <span class="hljs-type">RegexMatch</span>, s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span>, limit = <span class="hljs-number">0</span></code></li><li><code>+ src/regex/oldregex.nim · <span class="hljs-keyword">func</span> isInitialized(re: <span class="hljs-type">Regex</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline, raises: [], deprecated: &quot;use isInitialized(Regex2) instead&quot;.}</span></code></li></ul></details></section>
     </div></div></div><p class="md-link"><a href="/docs/regex/0.27.0/index.md">View Markdown</a></p>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

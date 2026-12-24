@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lrparser](https://nimble.eu.org/pkg/lrparser.md) | Selected | — | >= 1.4.0 | MIT | 2022-01-21 | 0
-[matter](https://nimble.eu.org/pkg/matter.md) | #grammar | v0.6.3 | >= 2.0.0 | MIT | 2026-12-04 | 0
+[matter](https://nimble.eu.org/pkg/matter.md) | #grammar | v0.6.3 | >= 2.0.0 | MIT | 2026-12-04 | 1
 [npeg](https://nimble.eu.org/pkg/npeg.md) | #parser | — | >= 0.19.0 | MIT | 2024-08-22 | 16
 [toktok](https://nimble.eu.org/pkg/toktok.md) | #lexer | 0.1.1 | >= 1.4.0 | MIT | 2026-06-12 | 1
 

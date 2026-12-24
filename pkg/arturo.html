@@ -1,74 +1,93 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>arturo · Nim Package Directory</title>
-  <meta name="description" content="Simple, modern and portable interpreted programming language for efficient scripting">
-  <link rel="canonical" href="https://nimble.eu.org/pkg/arturo.html">
-  <link rel="describedby" href="/llms.txt">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="arturo · Nim Package Directory">
-  <meta property="og:description" content="Simple, modern and portable interpreted programming language for efficient scripting">
-  <meta property="og:url" content="https://nimble.eu.org/pkg/arturo.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/arturo.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="arturo · Nim Package Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="arturo · Nim Package Directory">
-  <meta name="twitter:description" content="Simple, modern and portable interpreted programming language for efficient scripting">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/arturo.jpg">
-  <meta name="twitter:image:alt" content="arturo · Nim Package Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <link rel="stylesheet" href="/css/insights.css">
-  <link rel="alternate" type="text/markdown" href="/pkg/arturo.md">
-  <script type="module" src="/js/context.js"></script>
-
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>arturo · Nim Package Directory</title>
+    <meta name="description" content="Simple, modern and portable interpreted programming language for efficient scripting">
+    <link rel="canonical" href="https://nimble.eu.org/pkg/arturo.html">
+    <link rel="describedby" href="/llms.txt"><link rel="alternate" type="text/markdown" href="/pkg/arturo.md"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/context.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="arturo · Nim Package Directory">
+    <meta property="og:description" content="Simple, modern and portable interpreted programming language for efficient scripting">
+    <meta property="og:url" content="https://nimble.eu.org/pkg/arturo.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/pkg/arturo.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="arturo · Nim Package Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="arturo · Nim Package Directory">
+    <meta name="twitter:description" content="Simple, modern and portable interpreted programming language for efficient scripting">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/arturo.jpg">
+    <meta name="twitter:image:alt" content="arturo · Nim Package Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:arturo"
-           data-pagefind-sort="catalog:128" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
+           data-pagefind-sort="catalog:128" data-pagefind-filter="catalogId:f87a86e16d6cbdc9717ee378883e50ece61f2edfc90cec23b2a97dd4e40bd376">
     <div class="title-line">
       <h1 itemprop="name">arturo</h1>
       <meta itemprop="programmingLanguage" content="Nim">
@@ -154,15 +173,16 @@
           
           <dt>Owner</dt> <dd><a href="/author/arturo-lang.html">arturo-lang</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-12-23</dd>
+          <dt>Last commit</dt> <dd>2026-12-24</dd>
           <dt>Stars</dt> <dd>902</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">20,933</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">21,005</a></dd>
           <dt>Forks</dt> <dd>41</dd>
           
           
           <dt>Stable release</dt> <dd><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.1">v0.11.1</a></dd>
           <dt>Pre-release</dt> <dd><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.82-pre2">v0.9.82-pre2</a></dd>
           <dt>Latest Git tag</dt> <dd>v0.11.1</dd>
+          
           
           
           
@@ -204,11 +224,11 @@
     <div><dt>Stars</dt><dd><a href="https://github.com/arturo-lang/arturo/stargazers">902</a></dd></div>
     <div><dt>Forks</dt><dd><a href="https://github.com/arturo-lang/arturo/forks">41</a></dd></div>
     <div><dt>Open issues</dt><dd><a href="https://github.com/arturo-lang/arturo/issues">327</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/arturo-lang/arturo/pulls">16</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/arturo-lang/arturo/pulls">10</a></dd></div>
   </dl>
   <p>Repository created 2019-09-22. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">20,933 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">21,005 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
     <figure class="chart">
@@ -246,17 +266,17 @@
     </figure>
   
     <figure class="chart">
-      <figcaption>Daily asset downloads <span>Peak: 107</span></figcaption>
+      <figcaption>Daily asset downloads <span>Peak: 179</span></figcaption>
       <p>Increases between consecutive daily snapshots. Not installs.</p>
-      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Daily asset downloads. Peak: 107. Values below.">
+      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Daily asset downloads. Peak: 179. Values below.">
         
-          <rect x="1" y="0" width="8" height="100"><title>2026-12-24: 107</title></rect>
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-24: 179</title></rect>
         
       </svg>
       <div class="axis"><span>2026-12-24</span></div>
       <details>
         <summary>Show values</summary>
-        <dl><dt>2026-12-24</dt><dd>107</dd></dl>
+        <dl><dt>2026-12-24</dt><dd>179</dd></dl>
       </details>
     </figure>
   
@@ -287,7 +307,10 @@
       </details>
     </figure>
   
-  <div class="ix"><p>Registered in Nimble on 2020-10-05.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-24 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>1,715</dd></div><div><dt>90d</dt><dd>2,466</dd></div><div><dt>365d</dt><dd>3,527</dd></div><div><dt>Active days</dt><dd>—</dd></div><div><dt>Contributors</dt><dd>—</dd></div><div><dt>New</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-24 · median hours for replies, closes and merges. Sampled from the latest 20 records per list.</p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>20</dd></div><div><dt>Issues closed</dt><dd>20</dd></div><div><dt>First reply · h</dt><dd>0.5</dd></div><div><dt>Issue close · h</dt><dd>642</dd></div><div><dt>PR merge · h</dt><dd>7.8</dd></div><div><dt>PR reply rate</dt><dd>0%</dd></div><div><dt>Oldest open · days</dt><dd>2,065</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>169</dd></div><div><dt>Days since last</dt><dd>5</dd></div><div><dt>Commits since release</dt><dd>51</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · external.</p></section></div>
+  <div class="ix"><p>Registered in Nimble on 2020-10-05.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-24 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>1,715</dd></div><div><dt>90d</dt><dd>2,466</dd></div><div><dt>365d</dt><dd>3,527</dd></div><div><dt>Active days</dt><dd>—</dd></div><div><dt>Contributors</dt><dd>—</dd></div><div><dt>New</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-24 · median hours for replies, closes and merges. Sampled from the latest 20 records per list.</p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>20</dd></div><div><dt>Issues closed</dt><dd>20</dd></div><div><dt>First reply · h</dt><dd>0.5</dd></div><div><dt>Issue close · h</dt><dd>642</dd></div><div><dt>PR merge · h</dt><dd>7.8</dd></div><div><dt>PR reply rate</dt><dd>0%</dd></div><div><dt>Oldest open · days</dt><dd>2,065</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>169</dd></div><div><dt>Days since last</dt><dd>5</dd></div><div><dt>Commits since release</dt><dd>51</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl><details><summary>Adoption history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Direct, Active, Owners, Method">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Direct</th><th scope="col">Active</th><th scope="col">Owners</th><th scope="col">Method</th></tr></thead>
+    <tbody><tr><td>2026-12-23</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>2026-12-24</td><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · external.</p></section></div>
   
 </section>
 
@@ -296,21 +319,21 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>20,933</strong>
+          <strong>21,005</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="39.82706730998901 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="39.70007141156867 100" stroke-dashoffset="0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="34.49577222567238 100" stroke-dashoffset="-39.82706730998901" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="34.38228993096882 100" stroke-dashoffset="-39.70007141156867" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="25.677160464338606 100" stroke-dashoffset="-74.3228395356614" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="25.917638657462508 100" stroke-dashoffset="-74.0823613425375" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
-            <div><dt>v0.10.0</dt><dd>39.8%</dd></div><div><dt>v0.9.83</dt><dd>34.5%</dd></div><div><dt>Other versions</dt><dd>25.7%</dd></div>
+            <div><dt>v0.10.0</dt><dd>39.7%</dd></div><div><dt>v0.9.83</dt><dd>34.4%</dd></div><div><dt>Other versions</dt><dd>25.9%</dd></div>
           </dl>
         
       </div>
@@ -323,29 +346,29 @@
         <tr>
           <td><a href="/versions/arturo/v0.11.1.html">v0.11.1</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.1" aria-label="Release notes for v0.11.1">↗</a><time datetime="2026-12-19">2026-12-19</time></td>
           <td>2026-12-19</td>
-          <td>581</td>
-          <td>2.8%</td>
+          <td>649</td>
+          <td>3.1%</td>
         </tr>
       
         <tr>
           <td><a href="/versions/arturo/v0.11.0.html">v0.11.0</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.0" aria-label="Release notes for v0.11.0">↗</a><time datetime="2026-12-12">2026-12-12</time></td>
           <td>2026-12-12</td>
-          <td>947</td>
+          <td>948</td>
           <td>4.5%</td>
         </tr>
       
         <tr>
           <td><a href="/versions/arturo/v0.10.0.html">v0.10.0</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.10.0" aria-label="Release notes for v0.10.0">↗</a><time datetime="2026-01-15">2026-01-15</time></td>
           <td>2026-01-15</td>
-          <td>8,337</td>
-          <td>39.8%</td>
+          <td>8,339</td>
+          <td>39.7%</td>
         </tr>
       
         <tr>
           <td><a href="/versions/arturo/v0.9.83.html">v0.9.83</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.83" aria-label="Release notes for v0.9.83">↗</a><time datetime="2023-02-10">2023-02-10</time></td>
           <td>2023-02-10</td>
-          <td>7,221</td>
-          <td>34.5%</td>
+          <td>7,222</td>
+          <td>34.4%</td>
         </tr>
       
         <tr>
@@ -408,7 +431,7 @@
           <td><a href="/versions/arturo/v0.9.7.2.html">v0.9.7.2</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7.2" aria-label="Release notes for v0.9.7.2">↗</a><time datetime="2021-03-04">2021-03-04</time></td>
           <td>2021-03-04</td>
           <td>178</td>
-          <td>0.9%</td>
+          <td>0.8%</td>
         </tr>
       
         <tr>
@@ -520,7 +543,6 @@
     </table>
     <p>— No asset count available. <a href="https://github.com/arturo-lang/arturo/releases">All releases on GitHub ↗</a></p>
   </section>
-
 
       <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
     <dl><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
@@ -706,25 +728,24 @@ SOFTWARE.</p>
       </article>
     </section>
   </div>
-
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

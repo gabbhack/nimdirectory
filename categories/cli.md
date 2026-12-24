@@ -15,7 +15,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [climate](https://nimble.eu.org/pkg/climate.md): Library to build command-line interfaces. · Nim >= 1.6.2
 - [faker](https://nimble.eu.org/pkg/faker.md): faker is a Nim package that generates fake data for you. · stable v0.16.0 · Nim >= 1.0.0
 - [nimalyzer](https://nimble.eu.org/pkg/nimalyzer.md): A static code analyzer for Nim · Nim >= 1.6.10
-- [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.18.0 · Nim >= 2.0.6
+- [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.19.0 · Nim >= 2.0.6
 - [kapsis](https://nimble.eu.org/pkg/kapsis.md): Build delightful command line interfaces in seconds. · Nim >= 2.0.0
 - [notcurses](https://nimble.eu.org/pkg/notcurses.md): A low-level Nim wrapper for Notcurses: blingful TUIs and character graphics · Nim >= 1.6.0
 - [loki](https://nimble.eu.org/pkg/loki.md): A small library for writing cli programs in Nim. · stable 0.4.0 · Nim >= 1.0.0

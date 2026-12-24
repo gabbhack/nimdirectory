@@ -1,91 +1,114 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>Nim Weekly · 2024-01-28 · Nim Directory</title>
-  <meta name="description" content="3 registrations · 35 GitHub releases · 22 publishing repositories">
-  <link rel="canonical" href="https://nimble.eu.org/weekly/2024-01-28.html">
-  <link rel="describedby" href="/llms.txt"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/insights.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="Nim Weekly · 2024-01-28 · Nim Directory">
-  <meta property="og:description" content="3 registrations · 35 GitHub releases · 22 publishing repositories">
-  <meta property="og:url" content="https://nimble.eu.org/weekly/2024-01-28.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Nim Weekly · 2024-01-28 · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nim Weekly · 2024-01-28 · Nim Directory">
-  <meta name="twitter:description" content="3 registrations · 35 GitHub releases · 22 publishing repositories">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="Nim Weekly · 2024-01-28 · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <article class="ix">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>Nim Weekly · 2024-01-28 · Nim Directory</title>
+    <meta name="description" content="3 registrations · 35 GitHub releases · 22 publishing repositories">
+    <link rel="canonical" href="https://nimble.eu.org/weekly/2024-01-28.html">
+    <link rel="describedby" href="/llms.txt"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/insights.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="Nim Weekly · 2024-01-28 · Nim Directory">
+    <meta property="og:description" content="3 registrations · 35 GitHub releases · 22 publishing repositories">
+    <meta property="og:url" content="https://nimble.eu.org/weekly/2024-01-28.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Nim Weekly · 2024-01-28 · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nim Weekly · 2024-01-28 · Nim Directory">
+    <meta name="twitter:description" content="3 registrations · 35 GitHub releases · 22 publishing repositories">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="Nim Weekly · 2024-01-28 · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <article class="ix">
     <a class="back" href="/analytics.html">← Ecosystem</a><h1>Nim Weekly · 2024-01-28</h1><p>3 registrations · 35 GitHub releases · 22 publishing repositories</p>
     <p><a href="/weekly/">Archive</a> · 2024-01-22 – 2024-01-28 UTC</p><section class="ix-section"><h2>In numbers</h2><dl class="ix-metrics"><div><dt>Registry size</dt><dd>2,294</dd></div><div><dt>New packages</dt><dd>3</dd></div><div><dt>Removed</dt><dd>0</dd></div><div><dt>New owners</dt><dd>1</dd></div><div><dt>Net growth</dt><dd>+3</dd></div><div><dt>Releases</dt><dd>35</dd></div><div><dt>Publishing repos</dt><dd>22</dd></div><div><dt>Nimony observed</dt><dd>—</dd></div></dl><p>Prior week through 2024-01-21 · 2,291 registry entries, +5 net growth, 27 releases.</p></section><section class="ix-section"><h2>Library activity</h2><p>16 distinct repository owners published releases.</p><section class="ix-board"><h3>Major upgrades</h3><ol><li><a href="/pkg/awsS3.html">awsS3</a> v3.1.0<strong>2024-01-27</strong></li></ol></section></section><section class="ix-section"><h2>Registry changes</h2><h3>New packages</h3><p><a href="/pkg/templater.html">templater</a> · <a href="/pkg/getopty.html">getopty</a> · <a href="/pkg/awsSigV4.html">awsSigV4</a></p><section class="ix-board"><h3>Growing categories · net additions</h3><ol><li><a href="/categories/x~8f94b7570e5b9d0bf0e0.html">template engines</a><strong>+1</strong></li><li><a href="/categories/web.html">web</a><strong>+1</strong></li><li><a href="/categories/cli.html">cli</a><strong>+1</strong></li><li><a href="/categories/getopt.html">getopt</a><strong>+1</strong></li><li><a href="/categories/parser.html">parser</a><strong>+1</strong></li></ol></section></section><section class="ix-section"><h2>Releases</h2><p><a href="/pkg/pon2.html">pon2</a> published 9 releases (25.7%). 1 major upgrades observed.</p><div class="ix-table"><div class="ix-controls" hidden><input type="search" placeholder="Find a release" aria-label="Find a release">
     <button class="ix-before">← Previous</button><span role="status"></span><button class="ix-after">Next →</button></div><div class="ix-scroll" tabindex="0" role="region" aria-label="Package, Version, Published, Channel">
     <table><thead><tr><th scope="col">Package</th><th scope="col">Version</th><th scope="col">Published</th><th scope="col">Channel</th></tr></thead>
     <tbody><tr><td><a href="/pkg/nsdl3.html">nsdl3</a></td><td>v0.9.5</td><td>2024-01-28</td><td>patch</td></tr><tr><td><a href="/pkg/nsdl2.html">nsdl2</a></td><td>v0.9.4</td><td>2024-01-28</td><td>patch</td></tr><tr><td><a href="/pkg/ccal.html">ccal</a></td><td>v0.4.4</td><td>2024-01-28</td><td>patch</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.11.3</td><td>2024-01-27</td><td>patch</td></tr><tr><td><a href="/pkg/nimib.html">nimib</a></td><td>v0.3.10</td><td>2024-01-27</td><td>patch</td></tr><tr><td><a href="/pkg/awsSTS.html">awsSTS</a></td><td>v2.0.0</td><td>2024-01-27</td><td>Stable</td></tr><tr><td><a href="/pkg/awsS3.html">awsS3</a></td><td>v3.1.0</td><td>2024-01-27</td><td>major</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.11.2</td><td>2024-01-26</td><td>patch</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.11.1</td><td>2024-01-26</td><td>patch</td></tr><tr><td><a href="/pkg/nimiSlides.html">nimiSlides</a></td><td>v0.2.5</td><td>2024-01-26</td><td>patch</td></tr><tr><td><a href="/pkg/depot.html">depot</a></td><td>0.2.7</td><td>2024-01-26</td><td>patch</td></tr><tr><td><a href="/pkg/crunchy.html">crunchy</a></td><td>0.1.11</td><td>2024-01-26</td><td>patch</td></tr><tr><td><a href="/pkg/sbttl.html">sbttl</a></td><td>0.0.2</td><td>2024-01-25</td><td>Stable</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.11.0</td><td>2024-01-25</td><td>minor</td></tr><tr><td><a href="/pkg/nsdl3.html">nsdl3</a></td><td>v0.9.4</td><td>2024-01-25</td><td>Stable</td></tr><tr><td><a href="/pkg/nsdl2.html">nsdl2</a></td><td>v0.9.3</td><td>2024-01-25</td><td>Stable</td></tr><tr><td><a href="/pkg/nsdl1.html">nsdl1</a></td><td>v0.9.3</td><td>2024-01-25</td><td>Stable</td></tr><tr><td><a href="/pkg/nimplex.html">nimplex</a></td><td>v0.4.3</td><td>2024-01-25</td><td>patch</td></tr><tr><td><a href="/pkg/nimplex.html">nimplex</a></td><td>v0.4.2</td><td>2024-01-25</td><td>patch</td></tr><tr><td><a href="/pkg/nimplex.html">nimplex</a></td><td>v0.4.1</td><td>2024-01-25</td><td>Stable</td></tr><tr><td><a href="/pkg/nimplex.html">nimplex</a></td><td>v0.4.4</td><td>2024-01-25</td><td>patch</td></tr><tr><td><a href="/pkg/getopty.html">getopty</a></td><td>v1.0.0</td><td>2024-01-25</td><td>Stable</td></tr><tr><td><a href="/pkg/serial.html">serial</a></td><td>v1.2.0</td><td>2024-01-24</td><td>Stable</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.10.3</td><td>2024-01-24</td><td>patch</td></tr><tr><td><a href="/pkg/loony.html">loony</a></td><td>0.1.13</td><td>2024-01-24</td><td>patch</td></tr><tr><td><a href="/pkg/interface_implements.html">interface_implements</a></td><td>v0.2.4</td><td>2024-01-24</td><td>patch</td></tr><tr><td><a href="/pkg/beacon_chain.html">beacon_chain</a></td><td>v24.1.2</td><td>2024-01-24</td><td>patch</td></tr><tr><td><a href="/pkg/anycase.html">anycase</a></td><td>0.3.0</td><td>2024-01-24</td><td>minor</td></tr><tr><td><a href="/pkg/waku.html">waku</a></td><td>v0.24.0</td><td>2024-01-23</td><td>minor</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.10.2</td><td>2024-01-23</td><td>patch</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.10.1</td><td>2024-01-23</td><td>patch</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.10.0</td><td>2024-01-23</td><td>minor</td></tr><tr><td><a href="/pkg/curly.html">curly</a></td><td>1.0.1</td><td>2024-01-23</td><td>patch</td></tr><tr><td><a href="/pkg/chalk.html">chalk</a></td><td>v0.3.1</td><td>2024-01-23</td><td>patch</td></tr><tr><td><a href="/pkg/pon2.html">pon2</a></td><td>v0.9.0</td><td>2024-01-22</td><td>minor</td></tr></tbody></table>
   </div></div></section><p>Reconstructed through 2026-12-24 UTC. Registry changes use readable Nimble commits. Releases cover tracked GitHub projects today, and older publication histories can be incomplete. Growth and adoption require saved observations. — means unavailable.</p></article>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

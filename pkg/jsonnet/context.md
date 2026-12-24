@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jsonnet](https://nimble.eu.org/pkg/jsonnet.md) | Selected | — | >= 1.6.0 | Apache-2.0 | 2023-03-31 | 0
-[arturo](https://nimble.eu.org/pkg/arturo.md) | language | v0.11.1 | — | MIT | 2026-12-23 | 0
+[arturo](https://nimble.eu.org/pkg/arturo.md) | language | v0.11.1 | — | MIT | 2026-12-24 | 0
 [hyper](https://nimble.eu.org/pkg/hyper.md) | binding | — | >= 1.6.0 | Apache-2.0 | 2023-04-02 | 0
 [nimzip](https://nimble.eu.org/pkg/nimzip.md) | binding | — | >= 1.6.0 | MIT | 2023-10-13 | 0
 

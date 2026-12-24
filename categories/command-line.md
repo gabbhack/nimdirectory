@@ -10,7 +10,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [commandeer](https://nimble.eu.org/pkg/commandeer.md): Provides a small command line parsing DSL (domain specific language) · stable 0.11.0 · Nim >= 0.16.0
 - [noise](https://nimble.eu.org/pkg/noise.md): Nim implementation of linenoise command line editor · stable v0.1.10
 - [climate](https://nimble.eu.org/pkg/climate.md): Library to build command-line interfaces. · Nim >= 1.6.2
-- [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.18.0 · Nim >= 2.0.6
+- [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.19.0 · Nim >= 2.0.6
 - [kapsis](https://nimble.eu.org/pkg/kapsis.md): Build delightful command line interfaces in seconds. · Nim >= 2.0.0
 - [nio](https://nimble.eu.org/pkg/nio.md): Low Overhead Numerical/Native IO library & tools · stable 0.8.0 · Nim >= 1.6.12
 - [prompt](https://nimble.eu.org/pkg/prompt.md): Feature-rich readline replacement · Nim >= 0.18.0

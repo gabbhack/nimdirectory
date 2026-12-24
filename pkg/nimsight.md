@@ -32,7 +32,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim >= 2.2.4](https://nimble.eu.org/pkg/nim.md)
 - [anano ^= 0.2.1](https://nimble.eu.org/pkg/anano.md)
 - [threading#c5a39a0](https://nimble.eu.org/pkg/threading.md)
-- gh:status-im/nim-minilru#6dd93fe
+- [gh:status-im/nim-minilru#6dd93fe](https://nimble.eu.org/pkg/minilru.md)
 - gh:ire4ever1190/jaysonrpc >= 0.5.1
 - gh:ire4ever1190/nort >= 0.6.2
 - gh:ire4ever1190/legit >= 0.1.1

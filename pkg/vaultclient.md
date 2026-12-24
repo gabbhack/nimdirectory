@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [vaultclient](https://nimble.eu.org/pkg/vaultclient.md) | Selected | 0.1.1 | >= 1.2.0 | MIT | 2020-11-05 | 0
-[nimvault](https://nimble.eu.org/pkg/nimvault.md) | #vault | v0.5.6 | >= 2.0.0 | MIT | 2026-12-19 | 0
+[nimvault](https://nimble.eu.org/pkg/nimvault.md) | #vault | v0.5.6 | >= 2.0.0 | MIT | 2026-12-24 | 0
 [sss](https://nimble.eu.org/pkg/sss.md) | #secret | — | — | MIT | 2026-05-04 | 0
 [nimagehide](https://nimble.eu.org/pkg/nimagehide.md) | #secret | — | >= 1.0.0 | MIT | 2020-01-14 | 0
 

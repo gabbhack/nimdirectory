@@ -15,11 +15,11 @@ Nimble: `nimble install celina` · Atlas: `atlas use celina`
 - License: MIT
 - Owner: fox0430
 - Author: fox0430
-- Stable release: v0.18.0
-- Latest tag: v0.18.0
-- Development manifest: 0.18.0
+- Stable release: v0.19.0
+- Latest tag: v0.19.0
+- Development manifest: 0.19.0
 - Requires Nim: >= 2.0.6
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 40
 - Documentation: unavailable
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[celina](https://nimble.eu.org/pkg/celina.md) | Selected | v0.18.0 | >= 2.0.6 | MIT | 2026-12-23 | 1
+[celina](https://nimble.eu.org/pkg/celina.md) | Selected | v0.19.0 | >= 2.0.6 | MIT | 2026-12-24 | 1
 [illwill](https://nimble.eu.org/pkg/illwill.md) | #terminal | — | >= 1.6.10 | WTFPL | 2026-05-15 | 15
 [cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
 [cliprompts](https://nimble.eu.org/pkg/cliprompts.md) | #cli | — | >= 2.0.0 | GPL-2.0-or-later | 2026-07-31 | 0

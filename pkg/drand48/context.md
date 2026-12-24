@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [drand48](https://nimble.eu.org/pkg/drand48.md) | Selected | — | >= 1.0.0 | BSD-3-Clause | 2020-12-22 | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #random | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #random | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [booyaka](https://nimble.eu.org/pkg/booyaka.md) | #generator | — | >= 2.0.0 | AGPL-3.0-or-later | 2026-11-21 | 0
 [neoid](https://nimble.eu.org/pkg/neoid.md) | #random | — | >= 1.4.0 | GPL-3.0-or-later | 2021-07-02 | 1
 

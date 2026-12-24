@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lrucache](https://nimble.eu.org/pkg/lrucache.md) | Selected | 1.1.4 | >= 1.0.0 | MIT | 2023-01-27 | 0
-[minilru](https://nimble.eu.org/pkg/minilru.md) | #cache | v0.2.2 | >= 2.0.6 | MIT | 2026-10-19 | 3
+[minilru](https://nimble.eu.org/pkg/minilru.md) | #cache | v0.2.2 | >= 2.0.6 | MIT | 2026-10-19 | 4
 [cache](https://nimble.eu.org/pkg/cache.md) | #cache | — | >= 1.0.0 | MIT | 2020-02-14 | 0
 [kashae](https://nimble.eu.org/pkg/kashae.md) | #cache | — | >= 1.4.0 | MIT | 2026-05-04 | 1
 

@@ -1,67 +1,90 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>Nim Package Directory</title>
-  <meta name="description" content="Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.">
-  <link rel="canonical" href="https://nimble.eu.org/">
-  <link rel="describedby" href="/llms.txt">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="Nim Package Directory">
-  <meta property="og:description" content="Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.">
-  <meta property="og:url" content="https://nimble.eu.org/">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Nim Package Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nim Package Directory">
-  <meta name="twitter:description" content="Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="Nim Package Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/discover.css">
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>Nim Package Directory</title>
+    <meta name="description" content="Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.">
+    <link rel="canonical" href="https://nimble.eu.org/">
+    <link rel="describedby" href="/llms.txt"><link rel="stylesheet" href="/css/discover.css">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="Nim Package Directory">
+    <meta property="og:description" content="Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.">
+    <meta property="og:url" content="https://nimble.eu.org/">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Nim Package Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nim Package Directory">
+    <meta name="twitter:description" content="Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="Nim Package Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      
   <h1 class="visually-hidden">Nim packages</h1>
   <form class="search" role="search" action="/">
     <svg class="icon"><use href="/img/icons.svg#search"/></svg>
@@ -97,7 +120,9 @@
         <label>Minimum stars<input name="minStars" type="number" min="0"></label>
         <label>Last commit since<input name="since" type="date"></label>
         <label>Depends on<input name="depends" placeholder="chronos"></label>
-        <label>Minimum declared dependencies<input name="minDependencies" type="number" min="0"></label>
+        <label>Minimum resolved dependencies<input name="minResolvedDirect" type="number" min="0"></label>
+        <label>Minimum declared dependencies<input name="minDeclaredDirect" type="number" min="0"></label>
+        <label>Minimum unresolved requirements<input name="minUnresolvedDirect" type="number" min="0"></label>
         <label>Minimum dependents<input name="minDependents" type="number" min="0"></label>
         <label>Repository<select name="host"><option value="">All hosts</option><option value="github">GitHub</option><option value="gitlab">GitLab</option><option value="codeberg">Codeberg</option></select></label>
         <label>Package type<select name="kind"><option value="">All types</option><option value="library">Library</option><option value="application">Application</option></select></label>
@@ -144,123 +169,48 @@
       </div>
       <div class="front-boards">
         
-          
             <input id="rank-0" class="visually-hidden" name="ranking" type="radio" checked>
             <label for="rank-0">Downloads</label>
             <section>
               <h3><a href="/analytics.html#recent">Top new releases</a></h3>
               <p>Downloads · releases from the last 90 days</p>
               <ol class="ranking">
-  
-    
-      <li><a href="/pkg/nimble.html#releases"><span class="rank" aria-hidden="true">1</span><span>nimble</span><strong>33,304</strong></a></li>
-    
-  
-    
-      <li><a href="/pkg/atlas.html#releases"><span class="rank" aria-hidden="true">2</span><span>atlas</span><strong>12,123</strong></a></li>
-    
-  
-    
-      <li><a href="/pkg/waku.html#releases"><span class="rank" aria-hidden="true">3</span><span>waku</span><strong>6,842</strong></a></li>
-    
-  
-    
-  
-    
-  
-    
-  
-    
-  
-    
-  
-</ol>
-
+    <li><a href="/pkg/nimble.html#releases"><span class="rank" aria-hidden="true">1</span><span>nimble</span><strong>33,438</strong></a></li>
+    <li><a href="/pkg/atlas.html#releases"><span class="rank" aria-hidden="true">2</span><span>atlas</span><strong>12,128</strong></a></li>
+    <li><a href="/pkg/waku.html#releases"><span class="rank" aria-hidden="true">3</span><span>waku</span><strong>6,932</strong></a></li>
+  </ol>
             </section>
-          
         
-          
             <input id="rank-1" class="visually-hidden" name="ranking" type="radio" >
             <label for="rank-1">Rising</label>
             <section>
               <h3><a href="/analytics.html#rising">Rising projects</a></h3>
               <p>Stars/week since creation · 7–180 days old</p>
               <ol class="ranking">
-  
-    
-      <li><a href="/pkg/nimrad.html#activity"><span class="rank" aria-hidden="true">1</span><span>nimrad</span><strong>8.8</strong></a></li>
-    
-  
-    
-      <li><a href="/pkg/ned.html#activity"><span class="rank" aria-hidden="true">2</span><span>ned</span><strong>4.8</strong></a></li>
-    
-  
-    
-      <li><a href="/pkg/nimvcl.html#activity"><span class="rank" aria-hidden="true">3</span><span>nimvcl</span><strong>4.8</strong></a></li>
-    
-  
-    
-  
-    
-  
-    
-  
-    
-  
-    
-  
-</ol>
-
+    <li><a href="/pkg/nimrad.html#activity"><span class="rank" aria-hidden="true">1</span><span>nimrad</span><strong>8.8</strong></a></li>
+    <li><a href="/pkg/ned.html#activity"><span class="rank" aria-hidden="true">2</span><span>ned</span><strong>4.8</strong></a></li>
+    <li><a href="/pkg/nimvcl.html#activity"><span class="rank" aria-hidden="true">3</span><span>nimvcl</span><strong>4.8</strong></a></li>
+  </ol>
             </section>
-          
         
-          
             <input id="rank-2" class="visually-hidden" name="ranking" type="radio" >
             <label for="rank-2">Used by</label>
             <section>
               <h3><a href="/analytics.html#dependencies">Most depended on</a></h3>
               <p>Direct dependents · packages</p>
               <ol class="ranking">
-  
-    
-      <li><a href="/pkg/cligen.html#used-by"><span class="rank" aria-hidden="true">1</span><span>cligen</span><strong>114</strong></a></li>
-    
-  
-    
-      <li><a href="/pkg/regex.html#used-by"><span class="rank" aria-hidden="true">2</span><span>regex</span><strong>60</strong></a></li>
-    
-  
-    
-      <li><a href="/pkg/results.html#used-by"><span class="rank" aria-hidden="true">3</span><span>results</span><strong>55</strong></a></li>
-    
-  
-    
-  
-    
-  
-    
-  
-    
-  
-    
-  
-</ol>
-
+    <li><a href="/pkg/cligen.html#used-by"><span class="rank" aria-hidden="true">1</span><span>cligen</span><strong>114</strong></a></li>
+    <li><a href="/pkg/regex.html#used-by"><span class="rank" aria-hidden="true">2</span><span>regex</span><strong>60</strong></a></li>
+    <li><a href="/pkg/results.html#used-by"><span class="rank" aria-hidden="true">3</span><span>results</span><strong>55</strong></a></li>
+  </ol>
             </section>
-          
-        
-          
-        
-          
-        
-          
         
       </div>
     </section>
   
   <div class="toolbar">
     <nav class="filters" aria-label="Package collections">
-      <a href="/" id="all" aria-current="page">All packages <span>3058</span></a>
+      <a href="/" id="all" aria-current="page">All packages <span>3059</span></a>
       <a href="/?nimony=1" id="nimony">Nimony <span>37</span></a>
     </nav>
     <label class="sort">
@@ -274,7 +224,7 @@
     </label>
   </div>
   <p id="nimony-note" hidden>Projects tagged for <strong>Nimony (Nim 3)</strong>. Check each README for compatibility and setup.</p>
-  <nav id="result-types" aria-label="Result types" hidden>
+  <nav id="result-types" data-symbols="30767" aria-label="Result types" hidden>
     <a data-view="packages">Packages <span></span></a>
     <a data-view="api">API <span></span></a>
     <a data-view="examples">Examples <span></span></a>
@@ -308,25 +258,24 @@
     </article>
   </template>
   <script type="module" src="/js/search.js"></script>
-
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

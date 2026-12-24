@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gintro](https://nimble.eu.org/pkg/gintro.md) | Selected | — | >= 2.0.0 | MIT | 2026-04-07 | 1
-[libGTK4](https://nimble.eu.org/pkg/libGTK4.md) | #gtk | v1.4 | >= 2.2.6 | MIT | 2026-12-13 | 0
+[libGTK4](https://nimble.eu.org/pkg/libGTK4.md) | #gtk | v1.4 | >= 2.2.6 | MIT | 2026-12-24 | 0
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #gtk | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 [nigui](https://nimble.eu.org/pkg/nigui.md) | #gtk | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
 

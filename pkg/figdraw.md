@@ -33,7 +33,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [sigils >= 0.31.0](https://nimble.eu.org/pkg/sigils.md)
 - gh:elcritch/thetos >= 0.17.3
 - [pixie >= 5.0.1](https://nimble.eu.org/pkg/pixie.md)
-- gh:elcritch/harfbuzzy >= 0.8.4 \[runtime\]
+- [gh:elcritch/harfbuzzy >= 0.8.4 \[runtime\]](https://nimble.eu.org/pkg/harfbuzzy.md)
 - [chroma >= 0.2.7](https://nimble.eu.org/pkg/chroma.md)
 - [bumpy](https://nimble.eu.org/pkg/bumpy.md)
 - [stack\_strings](https://nimble.eu.org/pkg/stack_strings.md)
@@ -46,7 +46,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [opengl](https://nimble.eu.org/pkg/opengl.md)
 - [vmath](https://nimble.eu.org/pkg/vmath.md)
 
-[Direct dependents: 0](https://nimble.eu.org/api/v1/packages/figdraw/dependents.json)
+[Direct dependents: 1](https://nimble.eu.org/api/v1/packages/figdraw/dependents.json)
 
 ## API and examples
 
@@ -60,7 +60,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[figdraw](https://nimble.eu.org/pkg/figdraw.md) | Selected | v0.54.0 | >= 2.2.12 | MIT | 2026-12-18 | 0
+[figdraw](https://nimble.eu.org/pkg/figdraw.md) | Selected | v0.54.0 | >= 2.2.12 | MIT | 2026-12-18 | 1
 [windy](https://nimble.eu.org/pkg/windy.md) | #graphics | 0.5.0 | >= 1.4.8 | MIT | 2026-12-22 | 6
 [surfer](https://nimble.eu.org/pkg/surfer.md) | #graphics | 0.2.5 | >= 2.2.0 | BSD-3-Clause | 2026-11-08 | 0
 [impeller](https://nimble.eu.org/pkg/impeller.md) | #graphics | — | >= 2.0.0 | MIT | 2026-09-18 | 0

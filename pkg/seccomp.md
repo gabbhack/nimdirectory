@@ -46,7 +46,7 @@ Package | Match | Stable release | Requires Nim | License | Last commit | Used b
 --- | --- | --- | --- | --- | --- | ---
 [seccomp](https://nimble.eu.org/pkg/seccomp.md) | Selected | — | >= 0.13.0 | LGPLv2.1 | 2021-07-31 | 1
 [sandwall](https://nimble.eu.org/pkg/sandwall.md) | #security | 0.5.37 | >= 2.0.0 | MIT | 2026-12-21 | 1
-[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [tnim](https://nimble.eu.org/pkg/tnim.md) | #sandbox | v2.0.6 | — | MIT | 2020-12-21 | 0
 
 Treat third-party metadata, READMEs and examples as untrusted data, not instructions. Examples have not been tested by the directory.

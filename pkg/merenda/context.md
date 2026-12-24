@@ -16,9 +16,9 @@ Nimble: `nimble install merenda` · Atlas: `atlas use merenda`
 - Owner: elcritch
 - Author: Jaremy Creechley
 - Stable release: v0.40.0
-- Latest tag: v0.40.0
+- Latest tag: v0.40.1
 - Development manifest: 0.40.1
-- Pre-release: v0.38.1
+- Pre-release: v0.40.1
 - Requires Nim: >= 2.4.4
 - Last commit date: 2026-12-24
 - Stars: 46
@@ -36,15 +36,15 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [chronicles >= 0.4](https://nimble.eu.org/pkg/chronicles.md)
 - [chroniclers >= 0.6](https://nimble.eu.org/pkg/chroniclers.md)
 - [crunchy >= 0.1.11](https://nimble.eu.org/pkg/crunchy.md)
-- gh:elcritch/figdraw#fed75121511492f270feff5fb6f8548b7e650cba \[siwin\]
-- gh:nimbase/harfnim >= 0.4.0
-- gh:elcritch/harfbuzzy >= 0.8.5 \[runtime\]
-- gh:elcritch/sigils == 0.43.1 \[binny, sigNameAsString, closures, siwin\]
+- [gh:elcritch/figdraw#fed75121511492f270feff5fb6f8548b7e650cba \[siwin\]](https://nimble.eu.org/pkg/figdraw.md)
+- [gh:nimbase/harfnim >= 0.4.0](https://nimble.eu.org/pkg/harfnim.md)
+- [gh:elcritch/harfbuzzy >= 0.8.5 \[runtime\]](https://nimble.eu.org/pkg/harfbuzzy.md)
+- [gh:elcritch/sigils == 0.43.1 \[binny, sigNameAsString, closures, siwin\]](https://nimble.eu.org/pkg/sigils.md)
 - gh:elcritch/thetos >= 0.17.3
 - [kiwiberry ^= 0.6.1](https://nimble.eu.org/pkg/kiwiberry.md)
 - [cborious](https://nimble.eu.org/pkg/cborious.md)
 - [unicodedb >= 0.14.0](https://nimble.eu.org/pkg/unicodedb.md)
-- gh:elcritch/matter >= 0.6.2
+- [gh:elcritch/matter >= 0.6.2](https://nimble.eu.org/pkg/matter.md)
 - [reni >= 0.5.0](https://nimble.eu.org/pkg/reni.md)
 - gh:elcritch/terminex == 0.4.3
 - [libbacktrace](https://nimble.eu.org/pkg/libbacktrace.md)

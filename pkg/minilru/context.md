@@ -33,7 +33,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [results >= 0.5.0](https://nimble.eu.org/pkg/results.md)
 - [unittest2 >= 0.3.0](https://nimble.eu.org/pkg/unittest2.md)
 
-[Direct dependents: 3](https://nimble.eu.org/api/v1/packages/minilru/dependents.json)
+[Direct dependents: 4](https://nimble.eu.org/api/v1/packages/minilru/dependents.json)
 
 ## API and examples
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[minilru](https://nimble.eu.org/pkg/minilru.md) | Selected | v0.2.2 | >= 2.0.6 | MIT | 2026-10-19 | 3
+[minilru](https://nimble.eu.org/pkg/minilru.md) | Selected | v0.2.2 | >= 2.0.6 | MIT | 2026-10-19 | 4
 [lrucache](https://nimble.eu.org/pkg/lrucache.md) | #cache | 1.1.4 | >= 1.0.0 | MIT | 2023-01-27 | 0
 [cache](https://nimble.eu.org/pkg/cache.md) | #cache | — | >= 1.0.0 | MIT | 2020-02-14 | 0
 [boogie](https://nimble.eu.org/pkg/boogie.md) | #cache | — | >= 2.0.0 | LGPL-3.0-or-later | 2026-11-09 | 6

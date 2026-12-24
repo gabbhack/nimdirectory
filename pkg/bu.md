@@ -15,11 +15,11 @@ Nimble: `nimble install bu` · Atlas: `atlas use bu`
 - License: MIT/ISC
 - Owner: c-blake
 - Author: Charles Blake
-- Stable release: 0.19.2
-- Latest tag: 0.19.2
-- Development manifest: 0.19.2
+- Stable release: 0.19.3
+- Latest tag: 0.19.3
+- Development manifest: 0.19.3
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 77
 - Documentation: unavailable
 
@@ -32,7 +32,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
 - [cligen >= 1.13.2](https://nimble.eu.org/pkg/cligen.md)
 - [adix >= 0.7.9](https://nimble.eu.org/pkg/adix.md)
-- [nio >= 0.7.12](https://nimble.eu.org/pkg/nio.md)
+- [nio >= 0.8.0](https://nimble.eu.org/pkg/nio.md)
 - [fitl >= 0.6.7](https://nimble.eu.org/pkg/fitl.md)
 - [spfun >= 0.7.7](https://nimble.eu.org/pkg/spfun.md)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[bu](https://nimble.eu.org/pkg/bu.md) | Selected | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | Selected | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [procs](https://nimble.eu.org/pkg/procs.md) | #unix | 0.8.15 | >= 1.6.0 | MIT | 2026-12-08 | 0
 [sue](https://nimble.eu.org/pkg/sue.md) | #posix | — | >= 1.2.6 | GPL-3.0-or-later | 2022-04-26 | 0
 [nife](https://nimble.eu.org/pkg/nife.md) | #unix | v.0.1.2 | >= 1.6.0 | GPL-3.0-only | 2026-12-01 | 0
@@ -103,7 +103,7 @@ File Time Related (When)
 
 cbtm - Back up & restore new Linux b-time stamps (creation/birth)
 
-dirt - Recursively set dir time stamp to oldest of members
+dirt - Recursively set dir time stamp to that of newest entry
 
 fage - file age according to various timestamps/rules
 

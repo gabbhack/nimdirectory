@@ -51,7 +51,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cps\_http](https://nimble.eu.org/pkg/cps_http.md) | Selected | v2.0.2 | >= 2.0.0 | MIT | 2026-12-23 | 0
-[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-10-21 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-24 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-24 | 0
 

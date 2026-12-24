@@ -19,7 +19,7 @@ Nimble: `nimble install libp2p` · Atlas: `atlas use libp2p`
 - Latest tag: v2.5.3
 - Development manifest: 2.5.0
 - Requires Nim: >= 2.2.14
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 330
 - Documentation: unavailable
 
@@ -58,7 +58,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[libp2p](https://nimble.eu.org/pkg/libp2p.md) | Selected | v2.5.3 | >= 2.2.14 | Apache-2.0 | 2026-12-23 | 3
+[libp2p](https://nimble.eu.org/pkg/libp2p.md) | Selected | v2.5.3 | >= 2.2.14 | Apache-2.0 | 2026-12-24 | 3
 [eth](https://nimble.eu.org/pkg/eth.md) | #networking | v0.9.5 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 5
 [web3](https://nimble.eu.org/pkg/web3.md) | #ethereum | v0.9.0 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 2
 [dnsdisc](https://nimble.eu.org/pkg/dnsdisc.md) | #ethereum | — | >= 2.0.10 | Apache-2.0 | 2026-05-06 | 1

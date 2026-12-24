@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>db_connector/db_sqlite · db_connector devel · Nim Directory</title>
+    <meta name="description" content="db_connector/db_sqlite in db_connector devel. 54 API symbols, signatures and source links.">
+    <link rel="canonical" href="https://nimble.eu.org/docs/db_connector/devel/m-a8ab453447d0.html">
+    <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/db_connector/devel/m-a8ab453447d0.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="db_connector/db_sqlite · db_connector devel · Nim Directory">
+    <meta property="og:description" content="db_connector/db_sqlite in db_connector devel. 54 API symbols, signatures and source links.">
+    <meta property="og:url" content="https://nimble.eu.org/docs/db_connector/devel/m-a8ab453447d0.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="db_connector/db_sqlite · db_connector devel · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="db_connector/db_sqlite · db_connector devel · Nim Directory">
+    <meta name="twitter:description" content="db_connector/db_sqlite in db_connector devel. 54 API symbols, signatures and source links.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="db_connector/db_sqlite · db_connector devel · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/db_connector/devel/">db_connector devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>40</small></li><li><a href="#kind-macro">Macros</a><small>1</small></li><li><a href="#kind-template">Templates</a><small>2</small></li><li><a href="#kind-iterator">Iterators</a><small>7</small></li></ul></nav>
+      <details id="docs-modules"><summary>All modules · 10</summary><a href="/docs/db_connector/devel/">Module index</a></details>
+    </aside>
+    <article><h1>db_connector/db_sqlite</h1><p>Source index · <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim">View source ↗</a></p>
+    
+    <details class="docs-example"><summary>Example</summary>
+      <pre><code id="docs-code"><span class="hljs-keyword">import</span> db_connector/db_sqlite
+
+doAssert dbQuote(<span class="hljs-string">&quot;&#x27;&quot;</span>) == <span class="hljs-string">&quot;&#x27;&#x27;&#x27;&#x27;&quot;</span>
+doAssert dbQuote(<span class="hljs-string">&quot;A Foobar&#x27;s pen.&quot;</span>) == <span class="hljs-string">&quot;&#x27;A Foobar&#x27;&#x27;s pen.&#x27;&quot;</span></code></pre>
+      <a hidden id="docs-play" data-package="db_connector" data-commit="29450a2063970712422e1ab857695c12d80112a6" data-compiler="">Open in NimPlay ↗</a></details>
+    <section id="kind-type"><h2>Types <small>4</small></h2>
+      <div class="docs-entry" id="s-072071a62348">
+        <div><a href="#s-072071a62348">DbConn</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L183">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">DbConn</span> = <span class="hljs-type">PSqlite3</span></code></pre>
+        <div class="docs-description">Encapsulates a database connection.</div>
+      </div><div class="docs-entry" id="s-c74c690e3bbb">
+        <div><a href="#s-c74c690e3bbb">Row</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L184">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Row</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
+        <div class="docs-description">A row of a dataset. <code><span class="hljs-type">NULL</span></code> database values will be
+converted to an empty string.</div>
+      </div><div class="docs-entry" id="s-af4b52c7273b">
+        <div><a href="#s-af4b52c7273b">InstantRow</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L186">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">InstantRow</span> = <span class="hljs-type">PStmt</span></code></pre>
+        <div class="docs-description">A handle that can be used to get a row&#39;s column
+text on demand.</div>
+      </div><div class="docs-entry" id="s-05f3211288f8">
+        <div><a href="#s-05f3211288f8">SqlPrepared</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L188">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SqlPrepared</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">PStmt</span></code></pre>
+        <div class="docs-description">a identifier for the prepared queries</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>40</small></h2>
+      <div class="docs-entry" id="s-3ec6dbd65b67">
+        <div><a href="#s-3ec6dbd65b67">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L190">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">int32</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e3755462c8b0">
+        <div><a href="#s-e3755462c8b0">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L191">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">int64</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-524ebb69ba07">
+        <div><a href="#s-524ebb69ba07">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L192">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">int</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9c55f058aa60">
+        <div><a href="#s-9c55f058aa60">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L193">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">float64</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1a089bfbbb48">
+        <div><a href="#s-1a089bfbbb48">bindNull</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L194">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindNull(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ec8da3aac693">
+        <div><a href="#s-ec8da3aac693">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L195">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">string</span>, copy = <span class="hljs-literal">true</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-61326069e9a5">
+        <div><a href="#s-61326069e9a5">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L196">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>,val: openArray[byte], copy = <span class="hljs-literal">true</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fe81abf52315">
+        <div><a href="#s-fe81abf52315">dbError</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L198">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> dbError(db: <span class="hljs-type">DbConn</span>) <span class="hljs-meta">{.noreturn.}</span></code></pre>
+        <div class="docs-description">Raises a <code><span class="hljs-type">DbError</span></code> exception.
+
+**Examples:**
+<pre><code>  <span class="hljs-keyword">let</span> db = open(<span class="hljs-string">&quot;mytest.db&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>)
+  <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> db.tryExec(<span class="hljs-string">sql&quot;SELECT * FROM not_exist_table&quot;</span>):
+    dbError(db)
+  db.close()</code></pre></div>
+      </div><div class="docs-entry" id="s-08113a9bc71f">
+        <div><a href="#s-08113a9bc71f">dbQuote</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L213">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> dbQuote(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Escapes the <code>&#x27;</code> (single quote) char to <code>&#x27;&#x27;</code>.
+Because single quote is used for defining <code><span class="hljs-type">VARCHAR</span></code> in SQL.</div>
+      </div><div class="docs-entry" id="s-37e69b494bfb">
+        <div><a href="#s-37e69b494bfb">prepare</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L229">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> prepare(db: <span class="hljs-type">DbConn</span>; q: <span class="hljs-type">string</span>): <span class="hljs-type">SqlPrepared</span> <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Creates a new <code><span class="hljs-type">SqlPrepared</span></code> statement.</div>
+      </div><div class="docs-entry" id="s-4ca2ed36dc68">
+        <div><a href="#s-4ca2ed36dc68">tryExec</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L235">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> tryExec(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4a384e17637b">
+        <div><a href="#s-4a384e17637b">tryExec</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L258">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> tryExec(db: <span class="hljs-type">DbConn</span>, stmtName: <span class="hljs-type">SqlPrepared</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f0d617413576">
+        <div><a href="#s-f0d617413576">exec</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L267">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> exec(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`])  <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5f56b4e33323">
+        <div><a href="#s-5f56b4e33323">[]</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L499">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]`(row: <span class="hljs-type">InstantRow</span>, col: <span class="hljs-type">int32</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns text for given column of the row.
+
+See also:
+* <code>instantRows <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#instantRows.i,DbConn,SqlQuery,varargs[string,]&gt;</span></code>_
+  example code</div>
+      </div><div class="docs-entry" id="s-7b84fcaac482">
+        <div><a href="#s-7b84fcaac482">unsafeColumnAt</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L507">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> unsafeColumnAt(row: <span class="hljs-type">InstantRow</span>, index: <span class="hljs-type">int32</span>): <span class="hljs-type">cstring</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns cstring for given column of the row.
+
+See also:
+* <code>instantRows <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#instantRows.i,DbConn,SqlQuery,varargs[string,]&gt;</span></code>_
+  example code</div>
+      </div><div class="docs-entry" id="s-7174e35c42aa">
+        <div><a href="#s-7174e35c42aa">len</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L515">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> len(row: <span class="hljs-type">InstantRow</span>): <span class="hljs-type">int32</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns number of columns in a row.
+
+See also:
+* <code>instantRows <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#instantRows.i,DbConn,SqlQuery,varargs[string,]&gt;</span></code>_
+  example code</div>
+      </div><div class="docs-entry" id="s-083c65e07fd6">
+        <div><a href="#s-083c65e07fd6">getRow</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L523">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getRow(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">Row</span> <span class="hljs-meta">{.tags: [ReadDbEffect].}</span></code></pre>
+        <div class="docs-description">Retrieves a single row. If the query doesn&#39;t return any rows, this proc
+will return a <code><span class="hljs-type">Row</span></code> with empty strings for each column.
+
+**Examples:**
+
+<pre><code>  <span class="hljs-keyword">let</span> db = open(<span class="hljs-string">&quot;mytest.db&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>)
+
+  <span class="hljs-comment"># Records of my_table:</span>
+  <span class="hljs-comment"># | id | name     |</span>
+  <span class="hljs-comment"># |----|----------|</span>
+  <span class="hljs-comment"># |  1 | item#1   |</span>
+  <span class="hljs-comment"># |  2 | item#2   |</span>
+
+  doAssert db.getRow(<span class="hljs-string">sql&quot;SELECT id, name FROM my_table&quot;</span>
+                     ) == <span class="hljs-type">Row</span>(@[<span class="hljs-string">&quot;1&quot;</span>, <span class="hljs-string">&quot;item#1&quot;</span>])
+  doAssert db.getRow(<span class="hljs-string">sql&quot;SELECT id, name FROM my_table WHERE id = ?&quot;</span>,
+                     <span class="hljs-number">2</span>) == <span class="hljs-type">Row</span>(@[<span class="hljs-string">&quot;2&quot;</span>, <span class="hljs-string">&quot;item#2&quot;</span>])
+
+  <span class="hljs-comment"># Returns empty.</span>
+  doAssert db.getRow(<span class="hljs-string">sql&quot;INSERT INTO my_table (id, name) VALUES (?, ?)&quot;</span>,
+                     <span class="hljs-number">3</span>, <span class="hljs-string">&quot;item#3&quot;</span>) == @[]
+  doAssert db.getRow(<span class="hljs-string">sql&quot;DELETE FROM my_table WHERE id = ?&quot;</span>, <span class="hljs-number">3</span>) == @[]
+  doAssert db.getRow(<span class="hljs-string">sql&quot;UPDATE my_table SET name = &#x27;ITEM#1&#x27; WHERE id = ?&quot;</span>,
+                     <span class="hljs-number">1</span>) == @[]
+  db.close()</code></pre></div>
+      </div><div class="docs-entry" id="s-53bea49c2b48">
+        <div><a href="#s-53bea49c2b48">getAllRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L559">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getAllRows(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">seq</span>[<span class="hljs-type">Row</span>] <span class="hljs-meta">{.tags: [ReadDbEffect].}</span></code></pre>
+        <div class="docs-description">Executes the query and returns the whole result dataset.
+
+**Examples:**
+
+<pre><code>  <span class="hljs-keyword">let</span> db = open(<span class="hljs-string">&quot;mytest.db&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>)
+
+  <span class="hljs-comment"># Records of my_table:</span>
+  <span class="hljs-comment"># | id | name     |</span>
+  <span class="hljs-comment"># |----|----------|</span>
+  <span class="hljs-comment"># |  1 | item#1   |</span>
+  <span class="hljs-comment"># |  2 | item#2   |</span>
+
+  doAssert db.getAllRows(<span class="hljs-string">sql&quot;SELECT id, name FROM my_table&quot;</span>) == @[<span class="hljs-type">Row</span>(@[<span class="hljs-string">&quot;1&quot;</span>, <span class="hljs-string">&quot;item#1&quot;</span>]), <span class="hljs-type">Row</span>(@[<span class="hljs-string">&quot;2&quot;</span>, <span class="hljs-string">&quot;item#2&quot;</span>])]
+  db.close()</code></pre></div>
+      </div><div class="docs-entry" id="s-1cdd201b797b">
+        <div><a href="#s-1cdd201b797b">getAllRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L581">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getAllRows(db: <span class="hljs-type">DbConn</span>, stmtName: <span class="hljs-type">SqlPrepared</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Row</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-01f8419a798e">
+        <div><a href="#s-01f8419a798e">getValue</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L618">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getValue(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">string</span> <span class="hljs-meta">{.tags: [ReadDbEffect].}</span></code></pre>
+        <div class="docs-description">Executes the query and returns the first column of the first row of the
+result dataset. Returns <code><span class="hljs-string">&quot;&quot;</span></code> if the dataset contains no rows or the database
+value is <code><span class="hljs-type">NULL</span></code>.
+
+**Examples:**
+
+<pre><code>  <span class="hljs-keyword">let</span> db = open(<span class="hljs-string">&quot;mytest.db&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>)
+
+  <span class="hljs-comment"># Records of my_table:</span>
+  <span class="hljs-comment"># | id | name     |</span>
+  <span class="hljs-comment"># |----|----------|</span>
+  <span class="hljs-comment"># |  1 | item#1   |</span>
+  <span class="hljs-comment"># |  2 | item#2   |</span>
+
+  doAssert db.getValue(<span class="hljs-string">sql&quot;SELECT name FROM my_table WHERE id = ?&quot;</span>,
+                       <span class="hljs-number">2</span>) == <span class="hljs-string">&quot;item#2&quot;</span>
+  doAssert db.getValue(<span class="hljs-string">sql&quot;SELECT id, name FROM my_table&quot;</span>) == <span class="hljs-string">&quot;1&quot;</span>
+  doAssert db.getValue(<span class="hljs-string">sql&quot;SELECT name, id FROM my_table&quot;</span>) == <span class="hljs-string">&quot;item#1&quot;</span>
+
+  db.close()</code></pre></div>
+      </div><div class="docs-entry" id="s-5650d4108e6d">
+        <div><a href="#s-5650d4108e6d">getValue</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L658">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getValue(db: <span class="hljs-type">DbConn</span>,  stmtName: <span class="hljs-type">SqlPrepared</span>): <span class="hljs-type">string</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b41ab82a9731">
+        <div><a href="#s-b41ab82a9731">tryInsertID</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L675">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> tryInsertID(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">int64</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-24a70c19220f">
+        <div><a href="#s-24a70c19220f">insertID</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L703">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> insertID(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">int64</span> <span class="hljs-meta">{.tags: [WriteDbEffect].}</span></code></pre>
+        <div class="docs-description">Executes the query (typically &quot;INSERT&quot;) and returns the
+generated ID for the row.
+
+Raises a <code><span class="hljs-type">DbError</span></code> exception when failed to insert row.
+For Postgre this adds <code><span class="hljs-type">RETURNING</span> id</code> to the query, so it only works
+if your primary key is named <code>id</code>.
+
+**Examples:**
+
+<pre><code>  <span class="hljs-keyword">let</span> db = open(<span class="hljs-string">&quot;mytest.db&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>)
+  db.exec(<span class="hljs-string">sql&quot;CREATE TABLE my_table (id INTEGER, name VARCHAR(50) NOT NULL)&quot;</span>)
+
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..<span class="hljs-number">2</span>:
+    <span class="hljs-keyword">let</span> id = db.insertID(<span class="hljs-string">sql&quot;INSERT INTO my_table (id, name) VALUES (?, ?)&quot;</span>, i, <span class="hljs-string">&quot;item#&quot;</span> &amp; $i)
+    echo <span class="hljs-string">&quot;LoopIndex = &quot;</span>, i, <span class="hljs-string">&quot;, InsertID = &quot;</span>, id
+
+  <span class="hljs-comment"># Output:</span>
+  <span class="hljs-comment"># LoopIndex = 0, InsertID = 1</span>
+  <span class="hljs-comment"># LoopIndex = 1, InsertID = 2</span>
+  <span class="hljs-comment"># LoopIndex = 2, InsertID = 3</span>
+
+  db.close()</code></pre></div>
+      </div><div class="docs-entry" id="s-731a109b3a06">
+        <div><a href="#s-731a109b3a06">tryInsert</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L732">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> tryInsert(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, pkName: <span class="hljs-type">string</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">int64</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-dde006594872">
+        <div><a href="#s-dde006594872">insert</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L738">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> insert(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, pkName: <span class="hljs-type">string</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">int64</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-763c1512516b">
+        <div><a href="#s-763c1512516b">execAffectedRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L745">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> execAffectedRows(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">int64</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7e78bb0896ae">
+        <div><a href="#s-7e78bb0896ae">execAffectedRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L769">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> execAffectedRows(db: <span class="hljs-type">DbConn</span>, stmtName: <span class="hljs-type">SqlPrepared</span>): <span class="hljs-type">int64</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8f5d9acac104">
+        <div><a href="#s-8f5d9acac104">close</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L774">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> close(db: <span class="hljs-type">DbConn</span>) <span class="hljs-meta">{.tags: [DbEffect].}</span></code></pre>
+        <div class="docs-description">Closes the database connection.
+
+**Examples:**
+<pre><code>  <span class="hljs-keyword">let</span> db = open(<span class="hljs-string">&quot;mytest.db&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>)
+  db.close()</code></pre></div>
+      </div><div class="docs-entry" id="s-7c4649a735cb">
+        <div><a href="#s-7c4649a735cb">open</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L784">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> open(connection, user, password, database: <span class="hljs-type">string</span>): <span class="hljs-type">DbConn</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b6f74574bafa">
+        <div><a href="#s-b6f74574bafa">setEncoding</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L807">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> setEncoding(connection: <span class="hljs-type">DbConn</span>, encoding: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4151fd90bb94">
+        <div><a href="#s-4151fd90bb94">finalize</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L819">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> finalize(sqlPrepared:<span class="hljs-type">SqlPrepared</span>) <span class="hljs-meta">{.discardable, since: (1, 3).}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-32f1c04451eb">
+        <div><a href="#s-32f1c04451eb">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L829">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">int32</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Binds a int32  to the specified paramIndex.</div>
+      </div><div class="docs-entry" id="s-35d4b6081508">
+        <div><a href="#s-35d4b6081508">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L834">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">int64</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Binds a int64  to the specified paramIndex.</div>
+      </div><div class="docs-entry" id="s-1eab57fe3b29">
+        <div><a href="#s-1eab57fe3b29">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L839">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">int</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Binds a int  to the specified paramIndex.</div>
+      </div><div class="docs-entry" id="s-cd58551d9d3c">
+        <div><a href="#s-cd58551d9d3c">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L846">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">float64</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Binds a 64bit float to the specified paramIndex.</div>
+      </div><div class="docs-entry" id="s-16a4c76a17cc">
+        <div><a href="#s-16a4c76a17cc">bindNull</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L851">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindNull(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Sets the bindparam at the specified paramIndex to null
+(default behaviour by sqlite).</div>
+      </div><div class="docs-entry" id="s-b28ba6300114">
+        <div><a href="#s-b28ba6300114">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L857">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">string</span>, copy = <span class="hljs-literal">true</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Binds a string to the specified paramIndex.
+if copy is true then SQLite makes its own private copy of the data immediately</div>
+      </div><div class="docs-entry" id="s-3b57a73cea77">
+        <div><a href="#s-3b57a73cea77">bindParam</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L863">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> bindParam(ps: <span class="hljs-type">SqlPrepared</span>, paramIdx: <span class="hljs-type">int</span>,val: openArray[byte], copy = <span class="hljs-literal">true</span>) <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">binds a blob to the specified paramIndex.
+if copy is true then SQLite makes its own private copy of the data immediately</div>
+      </div><div class="docs-entry" id="s-af1f849cba73">
+        <div><a href="#s-af1f849cba73">enableLoadExtension</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L870">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> enableLoadExtension(db: <span class="hljs-type">DbConn</span>, onof = <span class="hljs-literal">true</span>)</code></pre>
+        <div class="docs-description">enables extension loading.</div>
+      </div><div class="docs-entry" id="s-84439ae04258">
+        <div><a href="#s-84439ae04258">loadExtension</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L875">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> loadExtension(db: <span class="hljs-type">DbConn</span>, filename: <span class="hljs-type">string</span>, procname = <span class="hljs-string">&quot;&quot;</span>)</code></pre>
+        <div class="docs-description">loads an extension.</div>
+      </div></section><section id="kind-macro"><h2>Macros <small>1</small></h2>
+      <div class="docs-entry" id="s-a67df81bf2b5">
+        <div><a href="#s-a67df81bf2b5">bindParams</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L287">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">macro</span> bindParams(ps: <span class="hljs-type">SqlPrepared</span>, params: <span class="hljs-type">varargs</span>[untyped]): untyped <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        
+      </div></section><section id="kind-template"><h2>Templates <small>2</small></h2>
+      <div class="docs-entry" id="s-b570bacf8a4e">
+        <div><a href="#s-b570bacf8a4e">exec</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L301">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> exec(db: <span class="hljs-type">DbConn</span>, stmtName: <span class="hljs-type">SqlPrepared</span>, args: <span class="hljs-type">varargs</span>[typed]): untyped</code></pre>
+        
+      </div><div class="docs-entry" id="s-6f8f02fc5b7f">
+        <div><a href="#s-6f8f02fc5b7f">dbBindParamError</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L822">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> dbBindParamError(paramIdx: <span class="hljs-type">int</span>, val: <span class="hljs-type">varargs</span>[untyped])</code></pre>
+        <div class="docs-description">Raises a <code><span class="hljs-type">DbError</span></code> exception.</div>
+      </div></section><section id="kind-iterator"><h2>Iterators <small>7</small></h2>
+      <div class="docs-entry" id="s-ba62345398e5">
+        <div><a href="#s-ba62345398e5">fastRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L337">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> fastRows(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">Row</span> <span class="hljs-meta">{.tags: [ReadDbEffect].}</span></code></pre>
+        <div class="docs-description">Executes the query and iterates over the result dataset.
+
+This is very fast, but potentially dangerous. Use this iterator only
+if you require **ALL** the rows.
+
+**Note:** Breaking the <code>fastRows()</code> iterator during a loop will cause the
+next database query to raise a <code><span class="hljs-type">DbError</span></code> exception `unable to close due
+to ...`.
+
+**Examples:**
+
+<pre><code>  <span class="hljs-keyword">let</span> db = open(<span class="hljs-string">&quot;mytest.db&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>)
+
+  <span class="hljs-comment"># Records of my_table:</span>
+  <span class="hljs-comment"># | id | name     |</span>
+  <span class="hljs-comment"># |----|----------|</span>
+  <span class="hljs-comment"># |  1 | item#1   |</span>
+  <span class="hljs-comment"># |  2 | item#2   |</span>
+
+  <span class="hljs-keyword">for</span> row <span class="hljs-keyword">in</span> db.fastRows(<span class="hljs-string">sql&quot;SELECT id, name FROM my_table&quot;</span>):
+    echo row
+
+  <span class="hljs-comment"># Output:</span>
+  <span class="hljs-comment"># @[&quot;1&quot;, &quot;item#1&quot;]</span>
+  <span class="hljs-comment"># @[&quot;2&quot;, &quot;item#2&quot;]</span>
+
+  db.close()</code></pre></div>
+      </div><div class="docs-entry" id="s-37c3c646d234">
+        <div><a href="#s-37c3c646d234">fastRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L378">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> fastRows(db: <span class="hljs-type">DbConn</span>, stmtName: <span class="hljs-type">SqlPrepared</span>): <span class="hljs-type">Row</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6c1b65722471">
+        <div><a href="#s-6c1b65722471">instantRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L390">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> instantRows(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">InstantRow</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-241fd912835e">
+        <div><a href="#s-241fd912835e">instantRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L430">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> instantRows(db: <span class="hljs-type">DbConn</span>, stmtName: <span class="hljs-type">SqlPrepared</span>): <span class="hljs-type">InstantRow</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0ce1ff83256f">
+        <div><a href="#s-0ce1ff83256f">instantRows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L461">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> instantRows(db: <span class="hljs-type">DbConn</span>; columns: <span class="hljs-keyword">var</span> <span class="hljs-type">DbColumns</span>; query: <span class="hljs-type">SqlQuery</span>|<span class="hljs-type">SqlPrepared</span>; args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">InstantRow</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9c3f15340d66">
+        <div><a href="#s-9c3f15340d66">rows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L587">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> rows(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">Row</span> <span class="hljs-meta">{.tags: [ReadDbEffect].}</span></code></pre>
+        <div class="docs-description">Similar to <code>fastRows <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#fastRows.i,DbConn,SqlQuery,varargs[string,]&gt;</span></code>_,
+but slower and safe.
+
+**Examples:**
+
+<pre><code>  <span class="hljs-keyword">let</span> db = open(<span class="hljs-string">&quot;mytest.db&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;&quot;</span>)
+
+  <span class="hljs-comment"># Records of my_table:</span>
+  <span class="hljs-comment"># | id | name     |</span>
+  <span class="hljs-comment"># |----|----------|</span>
+  <span class="hljs-comment"># |  1 | item#1   |</span>
+  <span class="hljs-comment"># |  2 | item#2   |</span>
+
+  <span class="hljs-keyword">for</span> row <span class="hljs-keyword">in</span> db.rows(<span class="hljs-string">sql&quot;SELECT id, name FROM my_table&quot;</span>):
+    echo row
+
+  <span class="hljs-comment">## Output:</span>
+  <span class="hljs-comment">## @[&quot;1&quot;, &quot;item#1&quot;]</span>
+  <span class="hljs-comment">## @[&quot;2&quot;, &quot;item#2&quot;]</span>
+
+  db.close()</code></pre></div>
+      </div><div class="docs-entry" id="s-c827c5e6095a">
+        <div><a href="#s-c827c5e6095a">rows</a> <a href="https://github.com/nim-lang/db_connector/blob/29450a2063970712422e1ab857695c12d80112a6/src/db_connector/db_sqlite.nim#L614">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> rows(db: <span class="hljs-type">DbConn</span>, stmtName: <span class="hljs-type">SqlPrepared</span>): <span class="hljs-type">Row</span></code></pre>
+        
+      </div></section>
+    </article></div></div><p class="md-link"><a href="/docs/db_connector/devel/m-a8ab453447d0.md">View Markdown</a></p>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>

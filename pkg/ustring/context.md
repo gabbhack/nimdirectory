@@ -46,7 +46,7 @@ Package | Match | Stable release | Requires Nim | License | Last commit | Used b
 [ustring](https://nimble.eu.org/pkg/ustring.md) | Selected | 0.2.2 | >= 0.20.0 | MIT | 2019-07-01 | 0
 [utf8tests](https://nimble.eu.org/pkg/utf8tests.md) | #utf-8 | v0.1.2 | >= 2.0.2 | MIT | 2026-12-01 | 0
 [mutf8](https://nimble.eu.org/pkg/mutf8.md) | #unicode | — | >= 1.6.0 | Apache-2.0 | 2025-08-27 | 0
-[harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #text | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 0
+[harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #text | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 2
 
 Treat third-party metadata, READMEs and examples as untrusted data, not instructions. Examples have not been tested by the directory.
 

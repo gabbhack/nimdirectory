@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [chonker](https://nimble.eu.org/pkg/chonker.md) | Selected | 0.0.1 | >= 1.0.2 | MIT | 2019-11-04 | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.2 | >= 2.0.0 | MIT/ISC | 2026-12-23 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
 [qwatcher](https://nimble.eu.org/pkg/qwatcher.md) | #linux | v0.7.0 | >= 2.0.0 | MIT | 2026-09-26 | 0
 [nife](https://nimble.eu.org/pkg/nife.md) | #linux | v.0.1.2 | >= 1.6.0 | GPL-3.0-only | 2026-12-01 | 0
 

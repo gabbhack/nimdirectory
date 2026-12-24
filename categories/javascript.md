@@ -25,8 +25,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [webidl2nim](https://nimble.eu.org/pkg/webidl2nim.md): webidl to Nim bindings generator · Nim >= 1.9.1
 - [enkodo](https://nimble.eu.org/pkg/enkodo.md): A cross platform encyption and serialization library · stable V0.1.9 · Nim >= 1.0.00
 - [jsutils](https://nimble.eu.org/pkg/jsutils.md): Utils to work with javascript · stable 0.2.7 · Nim >= 0.19.4
-- [webterminal](https://nimble.eu.org/pkg/webterminal.md): Very simple browser Javascript TTY web terminal · stable v0.0.2 · Nim >= 1.0.0
 - [nimaki](https://nimble.eu.org/pkg/nimaki.md): Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte · stable v0.4.0 · Nim >= 2.2.4
+- [webterminal](https://nimble.eu.org/pkg/webterminal.md): Very simple browser Javascript TTY web terminal · stable v0.0.2 · Nim >= 1.0.0
 - [animatecss](https://nimble.eu.org/pkg/animatecss.md): Easily use Animate.css classes · Nim >= 1.0.0
 - [highlightjs](https://nimble.eu.org/pkg/highlightjs.md): highlight.js bindings for Nim · Nim >= 2.0.0
 - [bunnery](https://nimble.eu.org/pkg/bunnery.md): bun helper scripts

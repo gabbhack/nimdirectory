@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [desim](https://nimble.eu.org/pkg/desim.md) | Selected | — | >= 1.2.0 | MIT | 2020-08-04 | 0
-[sigils](https://nimble.eu.org/pkg/sigils.md) | #event | v0.43.1 | >= 2.2.12 | MIT | 2026-12-21 | 1
+[sigils](https://nimble.eu.org/pkg/sigils.md) | #event | v0.43.1 | >= 2.2.12 | MIT | 2026-12-21 | 2
 [libevent](https://nimble.eu.org/pkg/libevent.md) | #event | — | >= 2.0.0 | MIT | 2026-08-16 | 1
 [asyncevents](https://nimble.eu.org/pkg/asyncevents.md) | #event | — | — | MIT | — | 0
 

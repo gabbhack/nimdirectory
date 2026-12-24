@@ -20,7 +20,7 @@ Nimble: `nimble install metrics` · Atlas: `atlas use metrics`
 - Development manifest: 0.3.0
 - Requires Nim: >= 2.0.6
 - Last commit date: 2026-12-23
-- Stars: 45
+- Stars: 46
 - Documentation: unavailable
 
 Tags: [library](https://nimble.eu.org/categories/library.md), [metrics](https://nimble.eu.org/categories/metrics.md), [prometheus](https://nimble.eu.org/categories/prometheus.md), [statsd](https://nimble.eu.org/categories/statsd.md)
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [metrics](https://nimble.eu.org/pkg/metrics.md) | Selected | v0.2.3 | >= 2.0.6 | Apache-2.0 | 2026-12-23 | 7
-[promlite](https://nimble.eu.org/pkg/promlite.md) | #metrics | v0.3.1 | >= 2.2.12 | MIT | 2026-12-22 | 0
+[promlite](https://nimble.eu.org/pkg/promlite.md) | #metrics | v0.3.1 | >= 2.2.12 | MIT | 2026-12-24 | 0
 [statsd\_client](https://nimble.eu.org/pkg/statsd_client.md) | #metrics | — | >= 0.15.2 | LGPLv3 | 2019-04-26 | 0
 [prometheus](https://nimble.eu.org/pkg/prometheus.md) | #metrics | — | >= 0.19.4 | MIT | 2020-07-23 | 0
 

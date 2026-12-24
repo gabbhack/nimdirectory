@@ -1,78 +1,97 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>lq · Nim Package Directory</title>
-  <meta name="description" content="Directory listing tool">
-  <link rel="canonical" href="https://nimble.eu.org/pkg/lq.html">
-  <link rel="describedby" href="/llms.txt">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="lq · Nim Package Directory">
-  <meta property="og:description" content="Directory listing tool">
-  <meta property="og:url" content="https://nimble.eu.org/pkg/lq.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/lq.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="lq · Nim Package Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="lq · Nim Package Directory">
-  <meta name="twitter:description" content="Directory listing tool">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/lq.jpg">
-  <meta name="twitter:image:alt" content="lq · Nim Package Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <link rel="stylesheet" href="/css/insights.css">
-  <link rel="alternate" type="text/markdown" href="/pkg/lq.md">
-  <script type="module" src="/js/context.js"></script>
-
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>lq · Nim Package Directory</title>
+    <meta name="description" content="Directory listing tool">
+    <link rel="canonical" href="https://nimble.eu.org/pkg/lq.html">
+    <link rel="describedby" href="/llms.txt"><link rel="alternate" type="text/markdown" href="/pkg/lq.md"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/context.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="lq · Nim Package Directory">
+    <meta property="og:description" content="Directory listing tool">
+    <meta property="og:url" content="https://nimble.eu.org/pkg/lq.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/pkg/lq.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="lq · Nim Package Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="lq · Nim Package Directory">
+    <meta name="twitter:description" content="Directory listing tool">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/lq.jpg">
+    <meta name="twitter:image:alt" content="lq · Nim Package Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:lq"
-           data-pagefind-sort="catalog:1296" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
+           data-pagefind-sort="catalog:1296" data-pagefind-filter="catalogId:f87a86e16d6cbdc9717ee378883e50ece61f2edfc90cec23b2a97dd4e40bd376">
     <div class="title-line">
       <h1 itemprop="name">lq</h1>
       <meta itemprop="programmingLanguage" content="Nim">
-      <link itemprop="codeRepository" href="https://github.com/Merkoba/LQ">
+      <link itemprop="codeRepository" href="https://github.com/Merkoba/lq">
       <span class="version">dev 7.0.0</span>
       
       
@@ -131,7 +150,7 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/Merkoba/LQ">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/Merkoba/lq">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
           <a href="https://github.com/madprops/lq">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
@@ -156,11 +175,12 @@
           <dt>Forks</dt> <dd>1</dd>
           <dt>Requires Nim</dt> <dd>&gt;= 1.6.0</dd>
           <dt>Development</dt> <dd>7.0.0</dd>
-          <dt>Stable release</dt> <dd><a href="https://github.com/Merkoba/LQ/releases/tag/v5_0_1">v5_0_1</a></dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/Merkoba/lq/releases/tag/v5_0_1">v5_0_1</a></dd>
           
           <dt>Latest Git tag</dt> <dd>v7.0.1</dd>
           
-          <dt>Manifest</dt> <dd><a href="https://github.com/Merkoba/LQ/blob/HEAD/lq.nimble">lq.nimble</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/Merkoba/lq/blob/HEAD/lq.nimble">lq.nimble</a></dd>
+          
           
         </dl>
       </details>
@@ -204,14 +224,14 @@
         
           <a href="#releases">Releases <span>9</span></a>
         
-        <a href="https://github.com/Merkoba/LQ/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/Merkoba/lq/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/Merkoba/LQ/stargazers">38</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/Merkoba/LQ/forks">1</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/Merkoba/LQ/issues">0</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/Merkoba/LQ/pulls">0</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/Merkoba/lq/stargazers">38</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/Merkoba/lq/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/Merkoba/lq/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/Merkoba/lq/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2019-11-24. <a href="/about.html#statistics">How stats are collected</a></p>
   
@@ -254,7 +274,10 @@
     <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
     <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
     <tbody><tr><td>2026-04-04</td><td>5</td></tr><tr><td>2026-10-28</td><td>3</td></tr><tr><td>2026-12-03</td><td>2</td></tr><tr><td>2026-12-07</td><td>2</td></tr><tr><td>2026-12-13</td><td>1</td></tr></tbody></table>
-  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-24 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>0</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,351</dd></div><div><dt>Commits since release</dt><dd>14</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-24 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>0</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,351</dd></div><div><dt>Commits since release</dt><dd>14</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl><details><summary>Adoption history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Direct, Active, Owners, Method">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Direct</th><th scope="col">Active</th><th scope="col">Owners</th><th scope="col">Method</th></tr></thead>
+    <tbody><tr><td>2026-12-23</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>2026-12-24</td><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -267,63 +290,63 @@
       <tbody>
       
         <tr>
-          <td><a href="/versions/lq/v5_0_1.html">v5_0_1</a> <a href="https://github.com/Merkoba/LQ/releases/tag/v5_0_1" aria-label="Release notes for v5_0_1">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td><a href="/versions/lq/v5_0_1.html">v5_0_1</a> <a href="https://github.com/Merkoba/lq/releases/tag/v5_0_1" aria-label="Release notes for v5_0_1">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
           <td>2023-04-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="/versions/lq/v5_0_0.html">v5_0_0</a> <a href="https://github.com/Merkoba/LQ/releases/tag/v5_0_0" aria-label="Release notes for v5_0_0">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td><a href="/versions/lq/v5_0_0.html">v5_0_0</a> <a href="https://github.com/Merkoba/lq/releases/tag/v5_0_0" aria-label="Release notes for v5_0_0">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
           <td>2023-04-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="/versions/lq/v4_0_0.html">v4_0_0</a> <a href="https://github.com/Merkoba/LQ/releases/tag/v4_0_0" aria-label="Release notes for v4_0_0">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td><a href="/versions/lq/v4_0_0.html">v4_0_0</a> <a href="https://github.com/Merkoba/lq/releases/tag/v4_0_0" aria-label="Release notes for v4_0_0">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
           <td>2023-04-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="/versions/lq/3.0.0.html">3.0.0</a> <a href="https://github.com/Merkoba/LQ/releases/tag/3.0.0" aria-label="Release notes for 3.0.0">↗</a><time datetime="2022-07-04">2022-07-04</time></td>
+          <td><a href="/versions/lq/3.0.0.html">3.0.0</a> <a href="https://github.com/Merkoba/lq/releases/tag/3.0.0" aria-label="Release notes for 3.0.0">↗</a><time datetime="2022-07-04">2022-07-04</time></td>
           <td>2022-07-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="/versions/lq/2.2.1.html">2.2.1</a> <a href="https://github.com/Merkoba/LQ/releases/tag/2.2.1" aria-label="Release notes for 2.2.1">↗</a><time datetime="2021-10-10">2021-10-10</time></td>
+          <td><a href="/versions/lq/2.2.1.html">2.2.1</a> <a href="https://github.com/Merkoba/lq/releases/tag/2.2.1" aria-label="Release notes for 2.2.1">↗</a><time datetime="2021-10-10">2021-10-10</time></td>
           <td>2021-10-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="/versions/lq/2.2.0.html">2.2.0</a> <a href="https://github.com/Merkoba/LQ/releases/tag/2.2.0" aria-label="Release notes for 2.2.0">↗</a><time datetime="2021-09-01">2021-09-01</time></td>
+          <td><a href="/versions/lq/2.2.0.html">2.2.0</a> <a href="https://github.com/Merkoba/lq/releases/tag/2.2.0" aria-label="Release notes for 2.2.0">↗</a><time datetime="2021-09-01">2021-09-01</time></td>
           <td>2021-09-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="/versions/lq/2.0.0.html">2.0.0</a> <a href="https://github.com/Merkoba/LQ/releases/tag/2.0.0" aria-label="Release notes for 2.0.0">↗</a><time datetime="2020-03-31">2020-03-31</time></td>
+          <td><a href="/versions/lq/2.0.0.html">2.0.0</a> <a href="https://github.com/Merkoba/lq/releases/tag/2.0.0" aria-label="Release notes for 2.0.0">↗</a><time datetime="2020-03-31">2020-03-31</time></td>
           <td>2020-03-31</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="/versions/lq/1.0.1.html">1.0.1</a> <a href="https://github.com/Merkoba/LQ/releases/tag/1.0.1" aria-label="Release notes for 1.0.1">↗</a><time datetime="2020-01-04">2020-01-04</time></td>
+          <td><a href="/versions/lq/1.0.1.html">1.0.1</a> <a href="https://github.com/Merkoba/lq/releases/tag/1.0.1" aria-label="Release notes for 1.0.1">↗</a><time datetime="2020-01-04">2020-01-04</time></td>
           <td>2020-01-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="/versions/lq/1.0.0.html">1.0.0</a> <a href="https://github.com/Merkoba/LQ/releases/tag/1.0.0" aria-label="Release notes for 1.0.0">↗</a><time datetime="2019-12-26">2019-12-26</time></td>
+          <td><a href="/versions/lq/1.0.0.html">1.0.0</a> <a href="https://github.com/Merkoba/lq/releases/tag/1.0.0" aria-label="Release notes for 1.0.0">↗</a><time datetime="2019-12-26">2019-12-26</time></td>
           <td>2019-12-26</td>
           <td>—</td>
           
@@ -331,15 +354,14 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/Merkoba/LQ/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/Merkoba/lq/releases">All releases on GitHub ↗</a></p>
   </section>
-
 
       <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
     <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
     
     
-    <a href="/compare.html?packages=lq#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to lq</h3><ul><li><a href="/pkg/shirabe.html">shirabe</a> <small>#file</small></li><li><a href="/pkg/multipart.html">multipart</a> <small>#file</small></li><li><a href="/pkg/find.html">find</a> <small>#file</small></li></ul><a href="/compare.html?packages=lq,shirabe,multipart,find">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/iori.html">iori</a> <small>#file</small></li><li><a href="/pkg/mpeg.html">mpeg</a> <small>#file</small></li><li><a href="/pkg/rbtree.html">rbtree</a> <small>#tree</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/ttop.html">ttop</a> <small>tool</small></li><li><a href="/pkg/c2nim.html">c2nim</a> <small>tool</small></li><li><a href="/pkg/nasher.html">nasher</a> <small>tool</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/nap.html">nap</a></li></ul></section></div></section>
+    <a href="/compare.html?packages=lq#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to lq</h3><ul><li><a href="/pkg/stablecoin_hot_submit.html">stablecoin_hot_submit</a> <small>#directory</small></li><li><a href="/pkg/shirabe.html">shirabe</a> <small>#file</small></li><li><a href="/pkg/multipart.html">multipart</a> <small>#file</small></li></ul><a href="/compare.html?packages=lq,stablecoin_hot_submit,shirabe,multipart">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/find.html">find</a> <small>#file</small></li><li><a href="/pkg/iori.html">iori</a> <small>#file</small></li><li><a href="/pkg/mpeg.html">mpeg</a> <small>#file</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/ttop.html">ttop</a> <small>tool</small></li><li><a href="/pkg/c2nim.html">c2nim</a> <small>tool</small></li><li><a href="/pkg/nasher.html">nasher</a> <small>tool</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/nap.html">nap</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-lq">lq</h1>
@@ -672,31 +694,30 @@ nimble install</code></pre>
 <p>Available on the AUR as <a href="https://aur.archlinux.org/packages/lq-git"><code>lq-git</code></a>.</p>
 <hr />
 <h2 id="readme-license">License</h2>
-<p>Licensed under the <strong>GNU General Public License v2.0</strong> (<a href="https://github.com/Merkoba/LQ/blob/HEAD/LICENSE">LICENSE</a>).</p>
+<p>Licensed under the <strong>GNU General Public License v2.0</strong> (<a href="https://github.com/Merkoba/lq/blob/HEAD/LICENSE">LICENSE</a>).</p>
 
         
       </article>
     </section>
   </div>
-
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

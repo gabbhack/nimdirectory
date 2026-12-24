@@ -6,7 +6,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [httpbeast](https://nimble.eu.org/pkg/httpbeast.md): A performant and scalable HTTP server. · Nim >= 0.18.0
 - [uing](https://nimble.eu.org/pkg/uing.md): Bindings for the libui-ng C library. Fork of ui. · stable 0.8.2 · Nim >= 1.2.0
-- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.19.2 · Nim >= 2.0.0
+- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.19.3 · Nim >= 2.0.0
 - [lc](https://nimble.eu.org/pkg/lc.md): A post-modern, "multi-dimensional" configurable ls/file lister · stable 0.21.5 · Nim >= 1.6.0
 - [fidget2](https://nimble.eu.org/pkg/fidget2.md): Cross platform UI, with Figma API and OpenGL backend. · stable 0.1.2 · Nim >= 2.2.4
 - [xdo](https://nimble.eu.org/pkg/xdo.md): Nim GUI Automation Linux, simulate user interaction, mouse and keyboard. · Nim >= 1.6.0

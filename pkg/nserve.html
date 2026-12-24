@@ -1,74 +1,93 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>nserve · Nim Package Directory</title>
-  <meta name="description" content="A lightweight zero-deps, async HTTP file server with uploads">
-  <link rel="canonical" href="https://nimble.eu.org/pkg/nserve.html">
-  <link rel="describedby" href="/llms.txt">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="nserve · Nim Package Directory">
-  <meta property="og:description" content="A lightweight zero-deps, async HTTP file server with uploads">
-  <meta property="og:url" content="https://nimble.eu.org/pkg/nserve.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nserve.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="nserve · Nim Package Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="nserve · Nim Package Directory">
-  <meta name="twitter:description" content="A lightweight zero-deps, async HTTP file server with uploads">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nserve.jpg">
-  <meta name="twitter:image:alt" content="nserve · Nim Package Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <link rel="stylesheet" href="/css/insights.css">
-  <link rel="alternate" type="text/markdown" href="/pkg/nserve.md">
-  <script type="module" src="/js/context.js"></script>
-
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>nserve · Nim Package Directory</title>
+    <meta name="description" content="A lightweight zero-deps, async HTTP file server with uploads">
+    <link rel="canonical" href="https://nimble.eu.org/pkg/nserve.html">
+    <link rel="describedby" href="/llms.txt"><link rel="alternate" type="text/markdown" href="/pkg/nserve.md"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/context.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="nserve · Nim Package Directory">
+    <meta property="og:description" content="A lightweight zero-deps, async HTTP file server with uploads">
+    <meta property="og:url" content="https://nimble.eu.org/pkg/nserve.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nserve.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="nserve · Nim Package Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="nserve · Nim Package Directory">
+    <meta name="twitter:description" content="A lightweight zero-deps, async HTTP file server with uploads">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nserve.jpg">
+    <meta name="twitter:image:alt" content="nserve · Nim Package Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nserve"
-           data-pagefind-sort="catalog:1956" data-pagefind-filter="catalogId:3b9434d9e2c28c55d838fab786704c804fe6e47d00cdf51c088c7fbc0e8a1f6d">
+           data-pagefind-sort="catalog:1956" data-pagefind-filter="catalogId:f87a86e16d6cbdc9717ee378883e50ece61f2edfc90cec23b2a97dd4e40bd376">
     <div class="title-line">
       <h1 itemprop="name">nserve</h1>
       <meta itemprop="programmingLanguage" content="Nim">
@@ -152,7 +171,7 @@
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-02-26</dd>
           <dt>Stars</dt> <dd>12</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">72</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">73</a></dd>
           <dt>Forks</dt> <dd>0</dd>
           <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
           <dt>Development</dt> <dd>1.0.4</dd>
@@ -161,6 +180,7 @@
           <dt>Latest Git tag</dt> <dd>v1.0.4</dd>
           
           <dt>Manifest</dt> <dd><a href="https://github.com/v4rm4n/nserve/blob/HEAD/nserve.nimble">nserve.nimble</a></dd>
+          
           
         </dl>
       </details>
@@ -213,7 +233,7 @@
   </dl>
   <p>Repository created 2026-02-05. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">72 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">73 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
     <figure class="chart">
@@ -251,21 +271,24 @@
     </figure>
   
     <figure class="chart">
-      <figcaption>Daily asset downloads <span>Peak: 0</span></figcaption>
+      <figcaption>Daily asset downloads <span>Peak: 1</span></figcaption>
       <p>Increases between consecutive daily snapshots. Not installs.</p>
-      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Daily asset downloads. Peak: 0. Values below.">
+      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Daily asset downloads. Peak: 1. Values below.">
         
-          <rect x="1" y="100" width="8" height="0"><title>2026-12-24: 0</title></rect>
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-24: 1</title></rect>
         
       </svg>
       <div class="axis"><span>2026-12-24</span></div>
       <details>
         <summary>Show values</summary>
-        <dl><dt>2026-12-24</dt><dd>0</dd></dl>
+        <dl><dt>2026-12-24</dt><dd>1</dd></dl>
       </details>
     </figure>
   
-  <div class="ix"><p>Registered in Nimble on 2026-02-08.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>4</dd></div><div><dt>Median days apart</dt><dd>1</dd></div><div><dt>Days since last</dt><dd>318</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  <div class="ix"><p>Registered in Nimble on 2026-02-08.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>4</dd></div><div><dt>Median days apart</dt><dd>1</dd></div><div><dt>Days since last</dt><dd>318</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl><details><summary>Adoption history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Direct, Active, Owners, Method">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Direct</th><th scope="col">Active</th><th scope="col">Owners</th><th scope="col">Method</th></tr></thead>
+    <tbody><tr><td>2026-12-23</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>2026-12-24</td><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -274,21 +297,21 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>72</strong>
+          <strong>73</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="80.55555555555556 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="80.82191780821918 100" stroke-dashoffset="0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="8.333333333333334 100" stroke-dashoffset="-80.55555555555556" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="8.219178082191782 100" stroke-dashoffset="-80.82191780821918" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="11.11111111111111 100" stroke-dashoffset="-88.88888888888889" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="10.95890410958904 100" stroke-dashoffset="-89.04109589041096" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
-            <div><dt>v1.0.4</dt><dd>80.6%</dd></div><div><dt>v1.0.1</dt><dd>8.3%</dd></div><div><dt>Other versions</dt><dd>11.1%</dd></div>
+            <div><dt>v1.0.4</dt><dd>80.8%</dd></div><div><dt>v1.0.1</dt><dd>8.2%</dd></div><div><dt>Other versions</dt><dd>11.0%</dd></div>
           </dl>
         
       </div>
@@ -301,36 +324,35 @@
         <tr>
           <td><a href="/versions/nserve/v1.0.4.html">v1.0.4</a> <a href="https://github.com/v4rm4n/nserve/releases/tag/v1.0.4" aria-label="Release notes for v1.0.4">↗</a><time datetime="2026-02-09">2026-02-09</time></td>
           <td>2026-02-09</td>
-          <td>58</td>
-          <td>80.6%</td>
+          <td>59</td>
+          <td>80.8%</td>
         </tr>
       
         <tr>
           <td><a href="/versions/nserve/v1.0.3.html">v1.0.3</a> <a href="https://github.com/v4rm4n/nserve/releases/tag/v1.0.3" aria-label="Release notes for v1.0.3">↗</a><time datetime="2026-02-08">2026-02-08</time></td>
           <td>2026-02-08</td>
           <td>3</td>
-          <td>4.2%</td>
+          <td>4.1%</td>
         </tr>
       
         <tr>
           <td><a href="/versions/nserve/v1.0.2.html">v1.0.2</a> <a href="https://github.com/v4rm4n/nserve/releases/tag/v1.0.2" aria-label="Release notes for v1.0.2">↗</a><time datetime="2026-02-07">2026-02-07</time></td>
           <td>2026-02-07</td>
           <td>5</td>
-          <td>6.9%</td>
+          <td>6.8%</td>
         </tr>
       
         <tr>
           <td><a href="/versions/nserve/v1.0.1.html">v1.0.1</a> <a href="https://github.com/v4rm4n/nserve/releases/tag/v1.0.1" aria-label="Release notes for v1.0.1">↗</a><time datetime="2026-02-05">2026-02-05</time></td>
           <td>2026-02-05</td>
           <td>6</td>
-          <td>8.3%</td>
+          <td>8.2%</td>
         </tr>
       
       </tbody>
     </table>
     <p>— No asset count available. <a href="https://github.com/v4rm4n/nserve/releases">All releases on GitHub ↗</a></p>
   </section>
-
 
       <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
     <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
@@ -611,25 +633,24 @@ http://localhost:8080/folder   <span class="hljs-comment"># ✗ May not work</sp
       </article>
     </section>
   </div>
-
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

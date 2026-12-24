@@ -1,71 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
-  <title>moepkg/lsp/handler · moe 0.4.0 · Nim Directory</title>
-  <meta name="description" content="moepkg/lsp/handler in moe 0.4.0. 4 API symbols, signatures and source links.">
-  <link rel="canonical" href="https://nimble.eu.org/docs/moe/0.4.0/m-3e7a659eba16.html">
-  <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/moe/0.4.0/m-3e7a659eba16.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Nim Directory">
-  <meta property="og:title" content="moepkg/lsp/handler · moe 0.4.0 · Nim Directory">
-  <meta property="og:description" content="moepkg/lsp/handler in moe 0.4.0. 4 API symbols, signatures and source links.">
-  <meta property="og:url" content="https://nimble.eu.org/docs/moe/0.4.0/m-3e7a659eba16.html">
-  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="moepkg/lsp/handler · moe 0.4.0 · Nim Directory">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="moepkg/lsp/handler · moe 0.4.0 · Nim Directory">
-  <meta name="twitter:description" content="moepkg/lsp/handler in moe 0.4.0. 4 API symbols, signatures and source links.">
-  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
-  <meta name="twitter:image:alt" content="moepkg/lsp/handler · moe 0.4.0 · Nim Directory">
-  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
-  <script src="/js/app.js"></script>
-  <script type="module" src="/js/compare.js"></script>
-  <link rel="stylesheet" href="/css/compare.css">
-  <link rel="stylesheet" href="/css/follow.css">
-  <script type="module" src="/js/follow.js"></script>
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
-  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
-</head>
-<body>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
-      <nav aria-label="Main" id="nav">
-        <a href="/">Packages</a>
-        <a href="/docs/">Docs</a>
-        <a href="/examples/">Examples</a>
-        <a href="/compare.html" id="compare-link">Compare</a>
-        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/nimony/" id="nimony-link">Nimony</a>
-        <a href="/following/" id="following-link">☆ Following</a>
-      </nav>
-      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
-        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
-        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
-      </button>
-      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
-        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
-      </button>
-    </div>
-  </header>
-  <main class="wrap" id="main">
-    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
-    <div class="docs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>moepkg/lsp/handler · moe 0.4.0 · Nim Directory</title>
+    <meta name="description" content="moepkg/lsp/handler in moe 0.4.0. 4 API symbols, signatures and source links.">
+    <link rel="canonical" href="https://nimble.eu.org/docs/moe/0.4.0/m-3e7a659eba16.html">
+    <link rel="describedby" href="/docs/llms.txt"><link rel="alternate" type="text/markdown" href="/docs/moe/0.4.0/m-3e7a659eba16.md"><link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="moepkg/lsp/handler · moe 0.4.0 · Nim Directory">
+    <meta property="og:description" content="moepkg/lsp/handler in moe 0.4.0. 4 API symbols, signatures and source links.">
+    <meta property="og:url" content="https://nimble.eu.org/docs/moe/0.4.0/m-3e7a659eba16.html">
+    <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="moepkg/lsp/handler · moe 0.4.0 · Nim Directory">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="moepkg/lsp/handler · moe 0.4.0 · Nim Directory">
+    <meta name="twitter:description" content="moepkg/lsp/handler in moe 0.4.0. 4 API symbols, signatures and source links.">
+    <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+    <meta name="twitter:image:alt" content="moepkg/lsp/handler · moe 0.4.0 · Nim Directory">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/moe/0.4.0/">moe 0.4.0</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
     <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/moe/devel/">devel</a><strong aria-current="page">0.4.0</strong><a href="/docs/moe/0.3.0/">0.3.0</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-template">Templates</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>2</small></li></ul></nav>
-      <details><summary>All modules · 130</summary><ul class="docs-list"><li><a href="/docs/moe/0.4.0/m-9d1ca500f166.html">moepkg/algo</a></li><li><a href="/docs/moe/0.4.0/m-80c4c8f9b2e4.html">moepkg/appinfo</a></li><li><a href="/docs/moe/0.4.0/m-096376faf889.html">moepkg/backgroundprocess</a></li><li><a href="/docs/moe/0.4.0/m-7db21222fabe.html">moepkg/backup</a></li><li><a href="/docs/moe/0.4.0/m-5760ec05c4e3.html">moepkg/backupmanager</a></li><li><a href="/docs/moe/0.4.0/m-c2775d6fd1ec.html">moepkg/backupmanagerutils</a></li><li><a href="/docs/moe/0.4.0/m-da0a86b10146.html">moepkg/buffercache</a></li><li><a href="/docs/moe/0.4.0/m-cb5eb6e54dcb.html">moepkg/buffermanager</a></li><li><a href="/docs/moe/0.4.0/m-957b629bb8c7.html">moepkg/bufferstatus</a></li><li><a href="/docs/moe/0.4.0/m-a4081af19a86.html">moepkg/build</a></li><li><a href="/docs/moe/0.4.0/m-00344294d828.html">moepkg/callhierarchyviewer</a></li><li><a href="/docs/moe/0.4.0/m-d0a65ba15ed3.html">moepkg/clipboard</a></li><li><a href="/docs/moe/0.4.0/m-aeba9a406949.html">moepkg/cmdlineoption</a></li><li><a href="/docs/moe/0.4.0/m-15e5709d6f43.html">moepkg/color</a></li><li><a href="/docs/moe/0.4.0/m-044560fe10ec.html">moepkg/commandline</a></li><li><a href="/docs/moe/0.4.0/m-4121fe9e41cc.html">moepkg/commandlineutils</a></li><li><a href="/docs/moe/0.4.0/m-cba851f3966a.html">moepkg/completion</a></li><li><a href="/docs/moe/0.4.0/m-2fed8ae3e440.html">moepkg/completionwindow</a></li><li><a href="/docs/moe/0.4.0/m-0732f63c6af3.html">moepkg/configmode</a></li><li><a href="/docs/moe/0.4.0/m-4e7d6cfadacd.html">moepkg/cursor</a></li><li><a href="/docs/moe/0.4.0/m-b3b02137e29d.html">moepkg/debugmode</a></li><li><a href="/docs/moe/0.4.0/m-fc229f6ed93f.html">moepkg/debugmodeutils</a></li><li><a href="/docs/moe/0.4.0/m-f796f28f35f8.html">moepkg/diffviewerutils</a></li><li><a href="/docs/moe/0.4.0/m-270debd533a3.html">moepkg/documentsymbol</a></li><li><a href="/docs/moe/0.4.0/m-a59f080cf259.html">moepkg/editor</a></li><li><a href="/docs/moe/0.4.0/m-6e34a0be1c36.html">moepkg/editorstatus</a></li><li><a href="/docs/moe/0.4.0/m-cd89c56c66b3.html">moepkg/editorview</a></li><li><a href="/docs/moe/0.4.0/m-887890d73962.html">moepkg/exmode</a></li><li><a href="/docs/moe/0.4.0/m-bb742fc7b52a.html">moepkg/exmodeutils</a></li><li><a href="/docs/moe/0.4.0/m-b55201ce39cf.html">moepkg/filermode</a></li><li><a href="/docs/moe/0.4.0/m-305f8809e635.html">moepkg/filermodeutils</a></li><li><a href="/docs/moe/0.4.0/m-131a91b9592b.html">moepkg/fileutils</a></li><li><a href="/docs/moe/0.4.0/m-02949aece1f3.html">moepkg/folding</a></li><li><a href="/docs/moe/0.4.0/m-b5c9a1b58356.html">moepkg/gapbuffer</a></li><li><a href="/docs/moe/0.4.0/m-923f0dd66860.html">moepkg/git</a></li><li><a href="/docs/moe/0.4.0/m-2d4429891666.html">moepkg/globalsidebar</a></li><li><a href="/docs/moe/0.4.0/m-cdb8ed3e63ea.html">moepkg/helputils</a></li><li><a href="/docs/moe/0.4.0/m-f12b3c41f6b3.html">moepkg/highlight</a></li><li><a href="/docs/moe/0.4.0/m-4680469401c4.html">moepkg/independentutils</a></li><li><a href="/docs/moe/0.4.0/m-27f2a432e0e2.html">moepkg/init</a></li><li><a href="/docs/moe/0.4.0/m-944eab8f8938.html">moepkg/inlayhint</a></li><li><a href="/docs/moe/0.4.0/m-dcc2987b17bc.html">moepkg/insertmode</a></li><li><a href="/docs/moe/0.4.0/m-e55a25011411.html">moepkg/jumplist</a></li><li><a href="/docs/moe/0.4.0/m-c5e4f13a0e76.html">moepkg/jumplistviewer</a></li><li><a href="/docs/moe/0.4.0/m-6df3273881a1.html">moepkg/logger</a></li><li><a href="/docs/moe/0.4.0/m-55bd0ff5f0aa.html">moepkg/logviewerutils</a></li><li><a href="/docs/moe/0.4.0/m-eb05845e4e84.html">moepkg/lsp/callhierarchy</a></li><li><a href="/docs/moe/0.4.0/m-5ae2668970bf.html">moepkg/lsp/client</a></li><li><a href="/docs/moe/0.4.0/m-7d8b84512a99.html">moepkg/lsp/codelens</a></li><li><a href="/docs/moe/0.4.0/m-1e1f4d1a2183.html">moepkg/lsp/completion</a></li><li><a href="/docs/moe/0.4.0/m-00b6cf4e7580.html">moepkg/lsp/declaration</a></li><li><a href="/docs/moe/0.4.0/m-ba849c14f30e.html">moepkg/lsp/definition</a></li><li><a href="/docs/moe/0.4.0/m-eb3d508faa5a.html">moepkg/lsp/diagnostics</a></li><li><a href="/docs/moe/0.4.0/m-b63d5e50e1bb.html">moepkg/lsp/documenthighlight</a></li><li><a href="/docs/moe/0.4.0/m-b309ef68ba1e.html">moepkg/lsp/documentlink</a></li><li><a href="/docs/moe/0.4.0/m-d76b158b21ee.html">moepkg/lsp/documentsymbol</a></li><li><a href="/docs/moe/0.4.0/m-52948d9e2669.html">moepkg/lsp/executecommand</a></li><li><a href="/docs/moe/0.4.0/m-51797cff1727.html">moepkg/lsp/foldingrange</a></li><li><a href="/docs/moe/0.4.0/m-e7618b0c9ffb.html">moepkg/lsp/formatting</a></li><li><a href="/docs/moe/0.4.0/m-3e7a659eba16.html">moepkg/lsp/handler</a></li><li><a href="/docs/moe/0.4.0/m-93811cda6c56.html">moepkg/lsp/hover</a></li><li><a href="/docs/moe/0.4.0/m-6c828626d044.html">moepkg/lsp/implementation</a></li><li><a href="/docs/moe/0.4.0/m-6eab3abf1cf3.html">moepkg/lsp/inlayhint</a></li><li><a href="/docs/moe/0.4.0/m-d84e88ea0ceb.html">moepkg/lsp/inlinevalue</a></li><li><a href="/docs/moe/0.4.0/m-30d0ccc61618.html">moepkg/lsp/jsonrpc</a></li><li><a href="/docs/moe/0.4.0/m-2c8238e56a02.html">moepkg/lsp/message</a></li><li><a href="/docs/moe/0.4.0/m-3e687cdda0bd.html">moepkg/lsp/progress</a></li><li><a href="/docs/moe/0.4.0/m-63ffc0e98d6f.html">moepkg/lsp/protocol/enums</a></li><li><a href="/docs/moe/0.4.0/m-dbb157812c75.html">moepkg/lsp/protocol/types</a></li><li><a href="/docs/moe/0.4.0/m-6b69a9384d69.html">moepkg/lsp/references</a></li><li><a href="/docs/moe/0.4.0/m-dc369cde83cf.html">moepkg/lsp/rename</a></li><li><a href="/docs/moe/0.4.0/m-f8572c9ef578.html">moepkg/lsp/request</a></li><li><a href="/docs/moe/0.4.0/m-4ba7a8cc9d34.html">moepkg/lsp/selectionrange</a></li><li><a href="/docs/moe/0.4.0/m-e5abc02fcc51.html">moepkg/lsp/semantictoken</a></li><li><a href="/docs/moe/0.4.0/m-02574ab52a98.html">moepkg/lsp/serverspecifics/rustanalyzer</a></li><li><a href="/docs/moe/0.4.0/m-458f65c0fc70.html">moepkg/lsp/signaturehelp</a></li><li><a href="/docs/moe/0.4.0/m-440162135746.html">moepkg/lsp/typedefinition</a></li><li><a href="/docs/moe/0.4.0/m-272cea077223.html">moepkg/lsp/utils</a></li><li><a href="/docs/moe/0.4.0/m-f22970b4b1fd.html">moepkg/mainloop</a></li><li><a href="/docs/moe/0.4.0/m-91eb7cadd667.html">moepkg/messagelog</a></li><li><a href="/docs/moe/0.4.0/m-6efbd5c52f2f.html">moepkg/messages</a></li><li><a href="/docs/moe/0.4.0/m-7ebef1da0f14.html">moepkg/movement</a></li><li><a href="/docs/moe/0.4.0/m-fda47cf2b022.html">moepkg/normalmode</a></li><li><a href="/docs/moe/0.4.0/m-3ec8ff5175b0.html">moepkg/osext</a></li><li><a href="/docs/moe/0.4.0/m-f49305af0315.html">moepkg/platform</a></li><li><a href="/docs/moe/0.4.0/m-27ca3b40288a.html">moepkg/popupwindow</a></li><li><a href="/docs/moe/0.4.0/m-30d9e0e9f973.html">moepkg/quickrun</a></li><li><a href="/docs/moe/0.4.0/m-1a08387acdd9.html">moepkg/quickrunutils</a></li><li><a href="/docs/moe/0.4.0/m-6569b1928330.html">moepkg/recentfilemode</a></li><li><a href="/docs/moe/0.4.0/m-85c72ddb5e99.html">moepkg/referencesmode</a></li><li><a href="/docs/moe/0.4.0/m-65d13d382db7.html">moepkg/registers</a></li><li><a href="/docs/moe/0.4.0/m-a58fe82e7825.html">moepkg/replacemode</a></li><li><a href="/docs/moe/0.4.0/m-3a41d68d553c.html">moepkg/rgb</a></li><li><a href="/docs/moe/0.4.0/m-0f24decc55f7.html">moepkg/search</a></li><li><a href="/docs/moe/0.4.0/m-6332075d6afd.html">moepkg/searchutils</a></li><li><a href="/docs/moe/0.4.0/m-247c9a42e15e.html">moepkg/settings</a></li><li><a href="/docs/moe/0.4.0/m-89e84e33f9a7.html">moepkg/statusline</a></li><li><a href="/docs/moe/0.4.0/m-1cee395329a8.html">moepkg/syntax/flags</a></li><li><a href="/docs/moe/0.4.0/m-3d50c38598bb.html">moepkg/syntax/highlite</a></li><li><a href="/docs/moe/0.4.0/m-965374bb6a07.html">moepkg/syntax/lexer</a></li><li><a href="/docs/moe/0.4.0/m-a69ff6d4966b.html">moepkg/syntax/lexer/curlyopenlexer</a></li><li><a href="/docs/moe/0.4.0/m-30b8f6e6d998.html">moepkg/syntax/lexer/endlexer</a></li><li><a href="/docs/moe/0.4.0/m-cdee3a01a5c1.html">moepkg/syntax/lexer/hashlexer</a></li><li><a href="/docs/moe/0.4.0/m-5bfdcccf93d3.html">moepkg/syntax/syntaxastro</a></li><li><a href="/docs/moe/0.4.0/m-8cf9d5de9d37.html">moepkg/syntax/syntaxc</a></li><li><a href="/docs/moe/0.4.0/m-07bfbd832d7e.html">moepkg/syntax/syntaxcpp</a></li><li><a href="/docs/moe/0.4.0/m-8a3cb9b7b384.html">moepkg/syntax/syntaxcsharp</a></li><li><a href="/docs/moe/0.4.0/m-2b4c976450a7.html">moepkg/syntax/syntaxhaskell</a></li><li><a href="/docs/moe/0.4.0/m-a575d926cf3a.html">moepkg/syntax/syntaxhtml</a></li><li><a href="/docs/moe/0.4.0/m-de0dec9504a4.html">moepkg/syntax/syntaxjava</a></li><li><a href="/docs/moe/0.4.0/m-9827318a2d92.html">moepkg/syntax/syntaxjavascript</a></li><li><a href="/docs/moe/0.4.0/m-bf7448421cac.html">moepkg/syntax/syntaxjson</a></li><li><a href="/docs/moe/0.4.0/m-b0459e104ecc.html">moepkg/syntax/syntaxmarkdown</a></li><li><a href="/docs/moe/0.4.0/m-97de13a4cd6b.html">moepkg/syntax/syntaxnim</a></li><li><a href="/docs/moe/0.4.0/m-f0a305f5f2ba.html">moepkg/syntax/syntaxpython</a></li><li><a href="/docs/moe/0.4.0/m-af5ec34b9df1.html">moepkg/syntax/syntaxrust</a></li><li><a href="/docs/moe/0.4.0/m-f205335ca62d.html">moepkg/syntax/syntaxshell</a></li><li><a href="/docs/moe/0.4.0/m-ea9350c0a785.html">moepkg/syntax/syntaxtoml</a></li><li><a href="/docs/moe/0.4.0/m-2ff6b4ad2465.html">moepkg/syntax/syntaxtypescript</a></li><li><a href="/docs/moe/0.4.0/m-a70a1b778e72.html">moepkg/syntax/syntaxyaml</a></li><li><a href="/docs/moe/0.4.0/m-c92989306e47.html">moepkg/syntaxcheck</a></li><li><a href="/docs/moe/0.4.0/m-35b9968bf543.html">moepkg/tabline</a></li><li><a href="/docs/moe/0.4.0/m-ae5c2b892905.html">moepkg/theme</a></li><li><a href="/docs/moe/0.4.0/m-768d3010b83d.html">moepkg/ui</a></li><li><a href="/docs/moe/0.4.0/m-41275f7434e6.html">moepkg/undoredostack</a></li><li><a href="/docs/moe/0.4.0/m-e28bdae55865.html">moepkg/unicodeext</a></li><li><a href="/docs/moe/0.4.0/m-00f8de716877.html">moepkg/viewhighlight</a></li><li><a href="/docs/moe/0.4.0/m-2be1f85bfd7b.html">moepkg/visualmode</a></li><li><a href="/docs/moe/0.4.0/m-43bda57d3141.html">moepkg/windownode</a></li><li><a href="/docs/moe/0.4.0/m-22ba40d74ff4.html">moepkg/worddictionary</a></li></ul></details>
+      <details id="docs-modules"><summary>All modules · 130</summary><a href="/docs/moe/0.4.0/">Module index</a></details>
     </aside>
     <article><h1>moepkg/lsp/handler</h1><p>Source index · <a href="https://github.com/fox0430/moe/blob/77f29d251d5b5f38af85b3d386fbf4a7674ff890/src/moepkg/lsp/handler.nim">View source ↗</a></p>
     
@@ -92,24 +115,24 @@ TODO: Add tests after resolving the forever key waiting problem.</div>
         <div class="docs-description">Read a Json from the server and handle the response and notification.</div>
       </div></section>
     </article></div></div><p class="md-link"><a href="/docs/moe/0.4.0/m-3e7a659eba16.md">View Markdown</a></p>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Index updated 2026-12-24 06:07 UTC</span>
-      <a href="/packages/">All packages</a>
-      <a href="/categories/">Categories</a>
-      <a href="/author/">Owners</a>
-      <a href="/weekly/">Nim Weekly</a>
-      <a href="/years/">State of Nim</a>
-      <a href="/imports/">Find by import</a>
-      <a href="/developers/">API &amp; feeds</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/about.html">About</a>
-      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
-      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
-      <a href="https://github.com/nim-lang/nimble">Nimble</a>
-      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
-    </div>
-  </footer>
-</body>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
 </html>

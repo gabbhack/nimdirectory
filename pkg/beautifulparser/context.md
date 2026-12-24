@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [beautifulparser](https://nimble.eu.org/pkg/beautifulparser.md) | Selected | 0.1.6 | >= 1.0.0 | MIT | 2025-08-29 | 0
-[htmlparser](https://nimble.eu.org/pkg/htmlparser.md) | #parser | v0.1.0 | >= 1.6.0 | MIT | 2026-12-03 | 4
+[htmlparser](https://nimble.eu.org/pkg/htmlparser.md) | #parser | v0.1.0 | >= 1.6.0 | MIT | 2026-12-24 | 4
 [margrave](https://nimble.eu.org/pkg/margrave.md) | #parser | v0.4.0 | >= 1.0.4 | MIT | 2026-08-23 | 0
 [marky](https://nimble.eu.org/pkg/marky.md) | #parser | — | >= 2.2.4 | MIT | 2026-12-11 | 0
 

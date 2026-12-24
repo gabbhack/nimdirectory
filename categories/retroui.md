@@ -4,4 +4,4 @@
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.47 · Nim >= 2.4.4
+- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.48 · Nim >= 2.4.4

@@ -20,7 +20,7 @@ Nimble: `nimble install yaml` · Atlas: `atlas use yaml`
 - Development manifest: 2.3.0
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-12-01
-- Stars: 207
+- Stars: 208
 - Documentation: source
 
 Tags: [serialization](https://nimble.eu.org/categories/serialization.md), [parsing](https://nimble.eu.org/categories/parsing.md), [library](https://nimble.eu.org/categories/library.md), [yaml](https://nimble.eu.org/categories/yaml.md)

@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cucumber](https://nimble.eu.org/pkg/cucumber.md) | Selected | v0.0.11 | >= 0.15.0 | MIT | 2016-12-27 | 0
-[cucumber\_nim](https://nimble.eu.org/pkg/cucumber_nim.md) | #cucumber | — | >= 2.0.0 | MIT | 2026-12-10 | 0
+[cucumber\_nim](https://nimble.eu.org/pkg/cucumber_nim.md) | #cucumber | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [unittest2](https://nimble.eu.org/pkg/unittest2.md) | #unit-testing | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
 [testutils](https://nimble.eu.org/pkg/testutils.md) | #unit-testing | v0.9.0 | >= 2.2.2 | Apache-2.0 | 2026-10-06 | 8
 
