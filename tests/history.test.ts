@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parsePackages } from '../scripts/packages.ts';
-import { type Point, type Stats, consumers, readHistory, retain, updatePackageHistory, validateHistory } from '../scripts/history.ts';
+import { type Point, type Stats, decodeStats, consumers, readHistory, retain, updatePackageHistory, validateHistory } from '../scripts/history.ts';
 import { collectDetails, summarize } from '../scripts/maintenance.ts';
 import { updateHistory } from '../scripts/statistics.ts';
 
@@ -69,7 +69,7 @@ test('versioned graph tracks changes and monthly snapshots without treating a mi
     nimMin: '2.0', tags: ['web'], requires: ['nim >= 2.0', 'jsony'] }, {name: 'jsony'}]);
   const details = summarize(repo(), '2026-01-05');
   assert(details.development);
-  Object.assign(details.development, { commits365: 5, contributors: 3 });
+  Object.assign(details.development, { commits365: 5, contributors: 3, days: [['2026-01-05', 5]] });
   let stats: Stats = { observed: 1, history: { 7: { day: '2026-01-05', points: [['2026-01-05', 0, null]], details } } };
   const record = (day: string) => {
     const next = updatePackageHistory({ packages: [pkg], byId: new Map(), stats, day });
@@ -302,4 +302,26 @@ test('production cannot use missing, fixture or stale cached history', t => {
   assert.equal(readHistory(), undefined);
   process.env.NIMDIR_SOURCE = 'fixture.json';
   assert.throws(() => readHistory(), /restored/);
+});
+
+test('prepared statistics validate nested rows and belong to this exact UTC snapshot', () => {
+  const day = '2026-03-02';
+  const packages = parsePackages([{ name: '__proto__', hasManifest: true }]);
+  const { stats } = updatePackageHistory({ day, packages, byId: new Map(packages.map(p => [p.id, p])),
+    stats: { observed: 1, history: {1: { day, points: [[day, 1, null]], releases: [] }} } });
+  const raw: unknown = JSON.parse(JSON.stringify(stats));
+  const decoded = decodeStats(raw, day);
+  assert(decoded.packages && Object.hasOwn(decoded.packages, '__proto__'));
+  assert.throws(() => decodeStats(raw, '2026-03-03'), /Stale/);
+  assert.throws(() => decodeStats({...stats, schema: undefined}, day));
+  assert.throws(() => decodeStats({...stats, coverage: {...stats.coverage, manifests: '1'}}, day));
+  const base = stats.history[1];
+  for (const fields of [
+    {releases: [{tag: 'old', date: day, url: 'javascript:alert(1)'}]},
+    {details: {asOf: day}},
+    {files: {asset: -1}},
+    {points: [[day, 1, '0']]},
+  ]) {
+    assert.throws(() => decodeStats({...stats, history: {1: {...base, ...fields}}}, day), assert.AssertionError);
+  }
 });

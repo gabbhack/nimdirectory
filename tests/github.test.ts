@@ -54,3 +54,23 @@ test('GitHub isolates a cold file batch and rejects private, moved, mismatched a
   assert(pkgs.slice(0, 4).every(p => p.readme && p.readme.text === undefined));
   assert.equal(pkgs[4].readme?.text, '# lib4');
 });
+
+test('GitHub rejects malformed counters and missing aliases without turning them into empty projects', async () => {
+  for (const value of [{ ...meta(1), forkCount: -1 }, { ...meta(1), stargazerCount: null }, undefined]) {
+    const pkgs = packages(1);
+    await assert.rejects(enrichBatch(pkgs, new Map(), async () => ({ p0: value })));
+    assert.equal(pkgs[0].github, undefined);
+  }
+  const pkgs = packages(1);
+  await enrichBatch(pkgs, new Map(), async () => ({ p0: null }));
+  assert.equal(pkgs[0].github, undefined);
+});
+
+test('GitHub ignores unrelated tree names and accepts both Git object hash lengths', async () => {
+  const pkg = packages(1);
+  const object = { ...file(7), oid: '0'.repeat(64) };
+  await enrichBatch(pkg, new Map(), async fields => fields[0].startsWith('p0:')
+    ? { p0: { ...meta(7), tree: { entries: [{ ...file(3), name: 'other файл' }, object] } } }
+    : { pfile0: { ...contents(7), readme: { oid: object.oid, text: '# New' } } });
+  assert.equal(pkg[0].readme?.text, '# New');
+});

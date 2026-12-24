@@ -45,7 +45,7 @@ export function searchFields(p: DiscoveryPackage, byId: ReadonlyMap<string, Pack
     host: hosts[host],
     kind: p.kind || undefined, platforms: p.platforms.length ? p.platforms : undefined,
     nimRequirement: p.nimRequirement || undefined, docs: !!(p.docs || p.docUrl && p.docStatus !== 'failed') || undefined,
-    readme: !!p.readme || undefined, examples: p.examples.length || undefined,
+    readme: !!p.markdown || undefined, examples: p.examples.length || undefined,
     releases: !!(p.release || p.activity?.count > 0 || p.activity?.releases?.length) || undefined,
     depends: depends.size ? [...depends] : undefined,
     dependencies: p.hasManifest ? p.declaredDirect : undefined,

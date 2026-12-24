@@ -1,4 +1,4 @@
-import { documentation, readSnapshot, revisionDiff, standardLibrary, versionPath,
+import { documentation, revisionDiff, versionPath, type DocumentationInput,
   type ApiSymbol, type DocPackage, type DocSnapshot, type DocStatus, type Reference, type ReferenceModule, type RevisionDiff } from './docs-data.ts';
 import type { Package } from './packages.ts';
 import { esc, packageLink, page, write } from './site.ts';
@@ -128,10 +128,9 @@ function render(origin: string, pkg: DocPackage, data: Pick<DocSnapshot['project
     coverage: current.coverage, docVersions, builds, reference };
 }
 
-export function buildDocs({ packages: source, origin }: { packages: Package[]; origin: string }) {
+export function buildDocs({ packages: source, origin }: { packages: Package[]; origin: string },
+                          { snapshot: cache, std }: DocumentationInput) {
   buildHighlighter();
-  const cache = readSnapshot();
-  const std = standardLibrary();
   const versions = [std];
   if (cache.std?.version === '2.2.4' && std.version !== cache.std.version) versions.push(cache.std);
   const library = { id: 'std', name: 'Standard library', url: 'https://github.com/nim-lang/Nim' };

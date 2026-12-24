@@ -55,7 +55,7 @@ export interface Package {
   manifest: string;
   manifestName: string;
   release: string;
-  readme: string;
+  readmeName: string;
   markdown: string;
   readmeUrl: string;
   commit: string;
@@ -139,7 +139,7 @@ function normalize(row: PackageRecord): Package {
     id: packageId(row), name: row.name, description: row.description ?? '', license: row.license ?? '',
     url: row.url ?? '', web: row.web ?? '', docs: row.docs ?? '', owner: row.owner ?? '', author: row.author ?? '',
     version: row.version ?? '', updated: row.updated ?? '', manifest: row.manifest ?? '', manifestName: row.manifestName ?? '',
-    release: row.release ?? '', readme: row.readme ?? '', markdown: row.markdown ?? '', readmeUrl: row.readmeUrl ?? '',
+    release: row.release ?? '', readmeName: row.readmeName ?? '', markdown: row.markdown ?? '', readmeUrl: row.readmeUrl ?? '',
     commit: row.commit ?? '', registryUrl: row.registryUrl ?? '', subdir: row.subdir ?? '',
     nimRequirement: row.nimRequirement ?? '', nimMin: row.nimMin ?? '', kind: row.kind ?? '',
     stable: row.stable ?? '', stableUrl: row.stableUrl ?? '', prerelease: row.prerelease ?? '',

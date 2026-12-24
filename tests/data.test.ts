@@ -3,11 +3,12 @@ import assert from 'node:assert/strict';
 import { Effect } from 'effect';
 import { httpLive } from '../scripts/files.ts';
 import { prepare, manifestFields } from '../scripts/prepare.ts';
-import { type GitHubRepository, type SourcePackage, addNimony, enrichBatch, enrichRaw, loadRegistry, repository, sourceCache, sourceFiles, webUrl } from '../scripts/sources.ts';
+import { type GitHubRepository, type SourcePackage, addNimony, enrichBatch, enrichRaw, loadRegistry as registry, repository, sourceCache, sourceFiles, webUrl } from '../scripts/sources.ts';
 import { renderReadme } from '../scripts/readme.ts';
 import { updateHistory } from '../scripts/statistics.ts';
 
 const github: GitHubRepository = { id: 1, name: 'example/demo', created: '2025-01-01', issues: 0, pulls: 0, count: 0, releases: [] };
+const loadRegistry = (...args: Parameters<typeof registry>) => Effect.runPromise(Effect.provide(registry(...args), httpLive));
 const source = repository({ url: 'https://github.com/example/library.git?subdir=bindings/nim' });
 const render = (text: string) => renderReadme({ name: 'README.md', text }, source);
 

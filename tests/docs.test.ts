@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { apiDiff, fromSource, fromJsondoc, coverage, readSnapshot, snapshotPath, type ApiSymbol, type Revision } from '../scripts/docs-data.ts';
+import { apiDiff, fromSource, fromJsondoc, coverage, readSnapshot, snapshotPath, decodeDocumentation, loadDocumentation, type ApiSymbol, type Revision } from '../scripts/docs-data.ts';
 import { buildDocs } from '../scripts/docs.ts';
 import { description } from '../scripts/highlight.ts';
 import { containerOptions, limitRevision, projects } from '../scripts/docs-worker.ts';
@@ -65,9 +65,11 @@ test('JSON docs require a real source path and keep plain descriptions', () => {
     moduleDescription: 'Use <tt class="docutils literal">true</tt>.<pre class="listing"><span class="Keyword">let</span> n = 1</pre>',
     entries: [
       { type: 'skProc', name: 'readValue', line: 6, code: 'proc readValue()', description: '<em>Read</em> &amp; parse' },
-      { type: 'data', name: 'bad' },
+      { type: 'data', name: 'bad' }, null,
+      { type: 'skProc', name: 'bad', code: 'proc bad()', line: 'invalid' },
     ],
   };
+  assert.equal(fromJsondoc(null, files), undefined);
   const doc = fromJsondoc(record, files);
   assert.ok(doc);
   assert.equal(doc.description, 'Use `true`.\n```nim\nlet n = 1\n```');
@@ -117,9 +119,9 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
       version, commit: 'a'.repeat(40), modules: [fromSource(path, code.replace('Public type', '<img onerror=bad>'))],
       status: 'source', requires: [], builds: [],
     }));
-    versions[1].requires = ['nim >= 2'];
-    versions[1].builds = [{ compiler: '2.4.4', platform: 'Linux', docs: 'source', compiled: true, tests: null }];
-    versions[2].builds = versions[1].builds;
+    versions[1].requires.push('nim >= 2');
+    versions[1].builds.push({ compiler: '2.4.4', platform: 'Linux', docs: 'source', compiled: true, tests: null });
+    versions[2].builds.push(...versions[1].builds);
     const std = { ...versions[0], version: '2.2.4', compiler: '2.2.4' };
     const failed: Revision = { ...versions[0], status: 'failed', modules: [], diagnostic: 'No exports' };
     writeFileSync('.cache/docs.json', JSON.stringify({ schema: 1, std, projects: [
@@ -132,7 +134,9 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     const external = { id: 'unrelated', name: 'unrelated', url: 'https://github.com/other/test', docs: 'https://example.org/' };
     const pair = { id: 'pair', name: 'pair', url: 'https://github.com/owner/pair' };
     const packages = [demo, pair, external, { id: 'empty', name: 'empty', url: 'https://github.com/owner/empty' }];
-    const result = buildDocs({ origin: 'https://directory.example', packages: parsePackages(packages).map(p => Object.freeze(p)) });
+    const docs = decodeDocumentation(JSON.parse(JSON.stringify(loadDocumentation(snapshotPath))));
+    writeFileSync(snapshotPath, 'broken cache');
+    const result = buildDocs({ origin: 'https://directory.example', packages: parsePackages(packages).map(p => Object.freeze(p)) }, docs);
     const [pkg, documentedPair, documentedExternal] = result.packages;
     assert.equal(result.symbols.filter(s => s.id === 'demo').length, 3);
     assert.equal(pkg.docVersions.length, 3);
@@ -248,7 +252,25 @@ test('documentation snapshots validate untrusted paths and separate previous fai
   const project = readSnapshot().projects[0];
   assert.deepEqual(project.failures, { devel: failure });
   assert.equal(Object.hasOwn(project.versions[0], 'failure'), false);
-  old.modules[0].path = '../other.nim';
+  old.modules[0] = { ...old.modules[0], path: '../other.nim' };
   write();
   assert.throws(readSnapshot, /Invalid documentation revision/);
+});
+
+test('documentation replay validates versions, unsafe module paths, build outcomes and duplicate routes', () => {
+  const revision: Revision = { version: '2.4.4', commit: 'a'.repeat(40), status: 'source', requires: [],
+    builds: [], modules: [fromSource(path, code)] };
+  const input = { snapshot: { schema: 1, projects: [] }, std: revision };
+  assert.deepEqual(decodeDocumentation(input), input);
+  assert.equal(decodeDocumentation({ ...input, std: { ...revision, commit: '' } }).std.commit, '');
+  assert.throws(() => decodeDocumentation({ ...input, std: { ...revision, modules: [] } }));
+  assert.throws(() => decodeDocumentation({ ...input, snapshot: { schema: 2, projects: [] } }));
+  for (const patch of [
+    { version: '../bad' }, { commit: 'invalid' }, { modules: [{ ...revision.modules[0], path: '../bad.nim' }] },
+    { modules: [...revision.modules, ...revision.modules] },
+    { builds: [{ compiler: '2.4.4', platform: 'Linux', docs: 'full', compiled: true, tests: 'false' }] },
+  ]) assert.throws(() => decodeDocumentation({ ...input, std: { ...revision, ...patch } }));
+  const project = { id: 'demo', repo: 'o/demo', versions: [revision, revision] };
+  assert.throws(() => decodeDocumentation({ ...input, snapshot: { schema: 1, projects: [project] } }));
+  assert.throws(() => readSnapshot('does-not-exist.json'), /ENOENT/);
 });
