@@ -4,4 +4,4 @@
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.0 · Nim >= 1.6.0
+- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.1 · Nim >= 1.6.0

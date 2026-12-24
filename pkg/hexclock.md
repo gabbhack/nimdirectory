@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hexclock](https://nimble.eu.org/pkg/hexclock.md) | Selected | — | >= 1.4.8 | GPL-3.0-only | 2022-02-15 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [wdgui](https://nimble.eu.org/pkg/wdgui.md) | #sdl | — | >= 2.0.0 | CC BY-NC-SA 4.0 | 2026-11-14 | 0
 [nim2d](https://nimble.eu.org/pkg/nim2d.md) | #sdl | — | >= 2.0.0 | zlib | 2026-07-10 | 0
 

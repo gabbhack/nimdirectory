@@ -90,133 +90,133 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>39</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/versiondiscovery</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/versiondiscovery</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-7f08a5621a44">
-        <div><a href="#s-7f08a5621a44">GetPackageMinimal</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L13">Source ↗</a></div>
+        <div><a href="#s-7f08a5621a44">GetPackageMinimal</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L13">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">GetPackageMinimal</span> = <span class="hljs-keyword">proc</span> (pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-22e4b7a768f9">
-        <div><a href="#s-22e4b7a768f9">TaggedVersionsCache</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L15">Source ↗</a></div>
+        <div><a href="#s-22e4b7a768f9">TaggedVersionsCache</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L15">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TaggedVersionsCache</span> = <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]]</code></pre>
         <div class="docs-description">Central cache for all package tagged versions, keyed by normalized package name</div>
       </div></section><section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-f9571388b468">
-        <div><a href="#s-f9571388b468">TaggedVersionsFileName</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L18">Source ↗</a></div>
+        <div><a href="#s-f9571388b468">TaggedVersionsFileName</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L18">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">TaggedVersionsFileName</span> = <span class="hljs-string">&quot;tagged_versions.json&quot;</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>39</small></h2>
       <div class="docs-entry" id="s-b432a55fb953">
-        <div><a href="#s-b432a55fb953">isFileUrl</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L20">Source ↗</a></div>
+        <div><a href="#s-b432a55fb953">isFileUrl</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isFileUrl(pkgDownloadInfo: <span class="hljs-type">PackageDownloadInfo</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-09141e26848f">
-        <div><a href="#s-09141e26848f">getPackageDownloadInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L23">Source ↗</a></div>
+        <div><a href="#s-09141e26848f">getPackageDownloadInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getPackageDownloadInfo(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, doPrompt = <span class="hljs-literal">false</span>, vcsRevision: <span class="hljs-type">Sha1Hash</span> = notSetSha1Hash): <span class="hljs-type">PackageDownloadInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-627b71b379fb">
-        <div><a href="#s-627b71b379fb">getLockFileDownloadInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L32">Source ↗</a></div>
+        <div><a href="#s-627b71b379fb">getLockFileDownloadInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getLockFileDownloadInfo(pv: <span class="hljs-type">PkgTuple</span>, dep: <span class="hljs-type">LockFileDep</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">PackageDownloadInfo</span></code></pre>
         <div class="docs-description">Builds download information directly from the lock entry. In particular,
 this must not call getDownloadInfo: that resolves package names through
 packages.json and can replace the locked repository with an indexed one.</div>
       </div><div class="docs-entry" id="s-d1cdca14ce6c">
-        <div><a href="#s-d1cdca14ce6c">getPackageFromFileUrl</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L50">Source ↗</a></div>
+        <div><a href="#s-d1cdca14ce6c">getPackageFromFileUrl</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getPackageFromFileUrl(fileUrl: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">PackageInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-9c43ff3b2644">
-        <div><a href="#s-9c43ff3b2644">downloadFromDownloadInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L54">Source ↗</a></div>
+        <div><a href="#s-9c43ff3b2644">downloadFromDownloadInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L54">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadFromDownloadInfo(dlInfo: <span class="hljs-type">PackageDownloadInfo</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): (<span class="hljs-type">DownloadPkgResult</span>, <span class="hljs-type">Option</span>[<span class="hljs-type">DownloadMethod</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-2c62456f2f3a">
-        <div><a href="#s-2c62456f2f3a">downloadPkgFromUrl</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L64">Source ↗</a></div>
+        <div><a href="#s-2c62456f2f3a">downloadPkgFromUrl</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L64">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadPkgFromUrl(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, doPrompt = <span class="hljs-literal">false</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): (<span class="hljs-type">DownloadPkgResult</span>, <span class="hljs-type">Option</span>[<span class="hljs-type">DownloadMethod</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-251b6337ceb5">
-        <div><a href="#s-251b6337ceb5">downloadPkInfoForPv</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L68">Source ↗</a></div>
+        <div><a href="#s-251b6337ceb5">downloadPkInfoForPv</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L68">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadPkInfoForPv(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, doPrompt = <span class="hljs-literal">false</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">PackageInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-3f9c242a57b3">
-        <div><a href="#s-3f9c242a57b3">getAllNimReleases</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L72">Source ↗</a></div>
+        <div><a href="#s-3f9c242a57b3">getAllNimReleases</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L72">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getAllNimReleases(options: <span class="hljs-type">Options</span>, nimVersion: <span class="hljs-type">Option</span>[<span class="hljs-type">Version</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-c05bc087b292">
-        <div><a href="#s-c05bc087b292">normalizePackageName</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L80">Source ↗</a></div>
+        <div><a href="#s-c05bc087b292">normalizePackageName</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L80">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> normalizePackageName(pkgName: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Normalizes a package name for use as cache key (lowercase for consistent lookups)</div>
       </div><div class="docs-entry" id="s-fa77cd4226b4">
-        <div><a href="#s-fa77cd4226b4">getTaggedVersionsCacheFile</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L84">Source ↗</a></div>
+        <div><a href="#s-fa77cd4226b4">getTaggedVersionsCacheFile</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L84">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getTaggedVersionsCacheFile(options: <span class="hljs-type">Options</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Returns the path to the centralized tagged versions cache file</div>
       </div><div class="docs-entry" id="s-62160210ee0e">
-        <div><a href="#s-62160210ee0e">readTaggedVersionsCache</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L88">Source ↗</a></div>
+        <div><a href="#s-62160210ee0e">readTaggedVersionsCache</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L88">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readTaggedVersionsCache(options: <span class="hljs-type">Options</span>): <span class="hljs-type">TaggedVersionsCache</span></code></pre>
         <div class="docs-description">Reads the entire tagged versions cache from disk</div>
       </div><div class="docs-entry" id="s-8c0d2a867a34">
-        <div><a href="#s-8c0d2a867a34">writeTaggedVersionsCache</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L100">Source ↗</a></div>
+        <div><a href="#s-8c0d2a867a34">writeTaggedVersionsCache</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L100">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> writeTaggedVersionsCache(cache: <span class="hljs-type">TaggedVersionsCache</span>, options: <span class="hljs-type">Options</span>)</code></pre>
         <div class="docs-description">Writes the entire tagged versions cache to disk atomically</div>
       </div><div class="docs-entry" id="s-6c3676f4b141">
-        <div><a href="#s-6c3676f4b141">getTaggedVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L116">Source ↗</a></div>
+        <div><a href="#s-6c3676f4b141">getTaggedVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L116">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getTaggedVersions(pkgName: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">Option</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]]</code></pre>
         <div class="docs-description">Gets tagged versions for a package from the centralized cache</div>
       </div><div class="docs-entry" id="s-aa716ee428a2">
-        <div><a href="#s-aa716ee428a2">saveTaggedVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L124">Source ↗</a></div>
+        <div><a href="#s-aa716ee428a2">saveTaggedVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L124">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> saveTaggedVersions(pkgName: <span class="hljs-type">string</span>, versions: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>], options: <span class="hljs-type">Options</span>)</code></pre>
         <div class="docs-description">Saves tagged versions for a package to the centralized cache</div>
       </div><div class="docs-entry" id="s-2d77def2b4db">
-        <div><a href="#s-2d77def2b4db">cachedTagsCoverLocalTags</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L131">Source ↗</a></div>
+        <div><a href="#s-2d77def2b4db">cachedTagsCoverLocalTags</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L131">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> cachedTagsCoverLocalTags(cached: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>], tagsList: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns true iff every parsed git tag has a corresponding version in <code>cached</code>.
 Used to detect stale tagged_versions.json entries when the local repo has tags
 that aren&#39;t represented in the cache (cache predates a newer release).</div>
       </div><div class="docs-entry" id="s-b69f0995c854">
-        <div><a href="#s-b69f0995c854">cacheToPackageVersionTable</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L146">Source ↗</a></div>
+        <div><a href="#s-b69f0995c854">cacheToPackageVersionTable</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L146">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> cacheToPackageVersionTable(options: <span class="hljs-type">Options</span>): <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>]</code></pre>
         <div class="docs-description">Loads the tagged versions cache and converts it to a package version table.
 This allows reusing cached package versions instead of re-fetching them.
 Note: Skips package versions that have URL-based requirements since those
 dependencies may not be resolved in the cache.</div>
       </div><div class="docs-entry" id="s-ec80ff9af792">
-        <div><a href="#s-ec80ff9af792">getPackageMinimalVersionsFromRepo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L325">Source ↗</a></div>
+        <div><a href="#s-ec80ff9af792">getPackageMinimalVersionsFromRepo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L325">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getPackageMinimalVersionsFromRepo( repoDir: <span class="hljs-type">string</span>, pkg: <span class="hljs-type">PkgTuple</span>, downloadMethod: <span class="hljs-type">DownloadMethod</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-40ace3afd481">
-        <div><a href="#s-40ace3afd481">isUnreadVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L380">Source ↗</a></div>
+        <div><a href="#s-40ace3afd481">isUnreadVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L380">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isUnreadVersion(mi: <span class="hljs-type">PackageMinimalInfo</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Whether <code>mi</code> is a version listed without reading
 (<code>listPackageMinimalVersionsFromRepo</code>): nothing known of it but its name
 and version, its requirements still to be read (<code>readUnreadVersions</code>).</div>
       </div><div class="docs-entry" id="s-da58e3c248e2">
-        <div><a href="#s-da58e3c248e2">listPackageMinimalVersionsFromRepo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L386">Source ↗</a></div>
+        <div><a href="#s-da58e3c248e2">listPackageMinimalVersionsFromRepo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L386">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> listPackageMinimalVersionsFromRepo( repoDir: <span class="hljs-type">string</span>, pkg: <span class="hljs-type">PkgTuple</span>, downloadMethod: <span class="hljs-type">DownloadMethod</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], lockDir = <span class="hljs-string">&quot;&quot;</span></code></pre>
         
       </div><div class="docs-entry" id="s-6a797a4c4b2b">
-        <div><a href="#s-6a797a4c4b2b">downloadNimSpecialVersion</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L441">Source ↗</a></div>
+        <div><a href="#s-6a797a4c4b2b">downloadNimSpecialVersion</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L441">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadNimSpecialVersion( pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span></code></pre>
         
       </div><div class="docs-entry" id="s-134736b214d8">
-        <div><a href="#s-134736b214d8">downloadFromDownloadInfoAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L457">Source ↗</a></div>
+        <div><a href="#s-134736b214d8">downloadFromDownloadInfoAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L457">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadFromDownloadInfoAsync(dlInfo: <span class="hljs-type">PackageDownloadInfo</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[(<span class="hljs-type">DownloadPkgResult</span>, <span class="hljs-type">Option</span>[<span class="hljs-type">DownloadMethod</span>])] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-3da73fec9cd6">
-        <div><a href="#s-3da73fec9cd6">downloadPkgFromUrlAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L473">Source ↗</a></div>
+        <div><a href="#s-3da73fec9cd6">downloadPkgFromUrlAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L473">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadPkgFromUrlAsync(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, doPrompt = <span class="hljs-literal">false</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[(<span class="hljs-type">DownloadPkgResult</span>, <span class="hljs-type">Option</span>[<span class="hljs-type">DownloadMethod</span>])] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-bc3a4ca5be12">
-        <div><a href="#s-bc3a4ca5be12">downloadPkInfoForPvAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L479">Source ↗</a></div>
+        <div><a href="#s-bc3a4ca5be12">downloadPkInfoForPvAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L479">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadPkInfoForPvAsync(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, doPrompt = <span class="hljs-literal">false</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">PackageInfo</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-993aeaa53208">
-        <div><a href="#s-993aeaa53208">checkListedPackage</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L529">Source ↗</a></div>
+        <div><a href="#s-993aeaa53208">checkListedPackage</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L529">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> checkListedPackage(name, url: <span class="hljs-type">string</span>, packages: openArray[<span class="hljs-type">string</span>], options: <span class="hljs-type">Options</span>)</code></pre>
         <div class="docs-description">Raises when <code>name</code>, required by its name in the package lists, comes
 from <code>url</code> as other packages (<code>packages</code>, as their nimble files name
 them): it would be installed under another name than the one required.</div>
       </div><div class="docs-entry" id="s-f91d5a94bd15">
-        <div><a href="#s-f91d5a94bd15">computeDownloadCacheKey</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L629">Source ↗</a></div>
+        <div><a href="#s-f91d5a94bd15">computeDownloadCacheKey</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L629">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> computeDownloadCacheKey(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Canonical cache key for a package&#39;s version discovery download.
 Uses the package URL (not the version) since a range/tag download fetches all
@@ -232,62 +232,62 @@ wins and, if the range wins, the pinned commit is never downloaded, its
 semantic version is never learned, and it can no longer satisfy a coexisting
 normal <code>&gt;=</code> constraint —</div>
       </div><div class="docs-entry" id="s-761b57ae9f63">
-        <div><a href="#s-761b57ae9f63">memoizedDownloadMinimal</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L667">Source ↗</a></div>
+        <div><a href="#s-761b57ae9f63">memoizedDownloadMinimal</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L667">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> memoizedDownloadMinimal(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], fetch: <span class="hljs-type">GetPackageMinimal</span>, kind = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-30e3bca4e3e8">
-        <div><a href="#s-30e3bca4e3e8">downloadMinimalPackage</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L686">Source ↗</a></div>
+        <div><a href="#s-30e3bca4e3e8">downloadMinimalPackage</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L686">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadMinimalPackage(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-cc005a726be4">
-        <div><a href="#s-cc005a726be4">listMinimalPackage</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L693">Source ↗</a></div>
+        <div><a href="#s-cc005a726be4">listMinimalPackage</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L693">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> listMinimalPackage(pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-a9ad9502a0ad">
-        <div><a href="#s-a9ad9502a0ad">addVersionUnique</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L702">Source ↗</a></div>
+        <div><a href="#s-a9ad9502a0ad">addVersionUnique</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L702">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addVersionUnique(versions: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>], incoming: <span class="hljs-type">PackageMinimalInfo</span>)</code></pre>
         <div class="docs-description">Adds a version if no entry with the same name+version already exists.
 When duplicate special versions carry different amounts of metadata, keep
 the existing package identity and enrich its version with the semantic
 version discovered from the compiler.</div>
       </div><div class="docs-entry" id="s-efb6e162cfe7">
-        <div><a href="#s-efb6e162cfe7">fillPackageTableFromPreferred</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L718">Source ↗</a></div>
+        <div><a href="#s-efb6e162cfe7">fillPackageTableFromPreferred</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L718">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fillPackageTableFromPreferred(packages: <span class="hljs-keyword">var</span> <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], preferredPackages: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-dc41abe36696">
-        <div><a href="#s-dc41abe36696">getInstalledMinimalPackages</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L725">Source ↗</a></div>
+        <div><a href="#s-dc41abe36696">getInstalledMinimalPackages</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L725">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getInstalledMinimalPackages(options: <span class="hljs-type">Options</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-abd99a5d1e44">
-        <div><a href="#s-abd99a5d1e44">getMinimalFromPreferred</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L728">Source ↗</a></div>
+        <div><a href="#s-abd99a5d1e44">getMinimalFromPreferred</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L728">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getMinimalFromPreferred(pv: <span class="hljs-type">PkgTuple</span>, getMinimalPackage: <span class="hljs-type">GetPackageMinimal</span>, preferredPackages: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-6a0778f468c2">
-        <div><a href="#s-6a0778f468c2">expandActiveFeatures</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L759">Source ↗</a></div>
+        <div><a href="#s-6a0778f468c2">expandActiveFeatures</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L759">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> expandActiveFeatures(pkgMin: <span class="hljs-keyword">var</span> <span class="hljs-type">PackageMinimalInfo</span>)</code></pre>
         <div class="docs-description">If the package has globally active features, expand them into its requires.</div>
       </div><div class="docs-entry" id="s-70a0a708a0ee">
-        <div><a href="#s-70a0a708a0ee">mergeVersionTables</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L770">Source ↗</a></div>
+        <div><a href="#s-70a0a708a0ee">mergeVersionTables</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L770">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> mergeVersionTables(dest: <span class="hljs-keyword">var</span> <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>], source: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>])</code></pre>
         <div class="docs-description">Helper proc to merge version tables.</div>
       </div><div class="docs-entry" id="s-685f36261be4">
-        <div><a href="#s-685f36261be4">discoverRequirement</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L795">Source ↗</a></div>
+        <div><a href="#s-685f36261be4">discoverRequirement</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L795">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> discoverRequirement(pv: <span class="hljs-type">PkgTuple</span>, getMinimalPackage: <span class="hljs-type">GetPackageMinimal</span>, preferredPackages: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">TableRef</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-db2b1d5330cf">
-        <div><a href="#s-db2b1d5330cf">readUnreadVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L825">Source ↗</a></div>
+        <div><a href="#s-db2b1d5330cf">readUnreadVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L825">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readUnreadVersions(versions: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>], options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">Option</span>[<span class="hljs-type">PackageMinimalInfo</span>]]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-708aa9c10d88">
-        <div><a href="#s-708aa9c10d88">processRequirements</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L851">Source ↗</a></div>
+        <div><a href="#s-708aa9c10d88">processRequirements</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L851">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> processRequirements(pv: <span class="hljs-type">PkgTuple</span>, visitedParam: <span class="hljs-type">HashSet</span>[<span class="hljs-type">PkgTuple</span>], getMinimalPackage: <span class="hljs-type">GetPackageMinimal</span>, preferredPackages: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>] = newSeq[<span class="hljs-type">PackageMinimalInfo</span>](), options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">TableRef</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-92db97013a56">
-        <div><a href="#s-92db97013a56">collectAllVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L943">Source ↗</a></div>
+        <div><a href="#s-92db97013a56">collectAllVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L943">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> collectAllVersions(package: <span class="hljs-type">PackageMinimalInfo</span>, options: <span class="hljs-type">Options</span>, getMinimalPackage: <span class="hljs-type">GetPackageMinimal</span>, preferredPackages: <span class="hljs-type">seq</span>[<span class="hljs-type">PackageMinimalInfo</span>] = newSeq[<span class="hljs-type">PackageMinimalInfo</span>](), nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">TableRef</span>[<span class="hljs-type">string</span>, <span class="hljs-type">PackageVersions</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-49aca0883097">
-        <div><a href="#s-49aca0883097">addDiscoveryErrors</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/versiondiscovery.nim#L965">Source ↗</a></div>
+        <div><a href="#s-49aca0883097">addDiscoveryErrors</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/versiondiscovery.nim#L965">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addDiscoveryErrors(output: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>)</code></pre>
         <div class="docs-description">The git errors version discovery ran into: a package that seems not to
 exist may only have been unreachable.</div>
@@ -296,7 +296,7 @@ exist may only have been unreachable.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

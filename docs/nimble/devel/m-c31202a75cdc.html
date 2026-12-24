@@ -90,12 +90,12 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>5</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/nimscriptwrapper</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimscriptwrapper.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/nimscriptwrapper</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimscriptwrapper.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>1</small></h2>
       <div class="docs-entry" id="s-6c94f0414c30">
-        <div><a href="#s-6c94f0414c30">ExecutionResult</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimscriptwrapper.nim#L16">Source ↗</a></div>
+        <div><a href="#s-6c94f0414c30">ExecutionResult</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimscriptwrapper.nim#L16">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ExecutionResult</span>[T] = <span class="hljs-keyword">object</span>
   success*: <span class="hljs-type">bool</span>
   command*: <span class="hljs-type">string</span>
@@ -106,28 +106,28 @@
         
       </div></section><section id="kind-proc"><h2>Procedures <small>5</small></h2>
       <div class="docs-entry" id="s-831c29f26346">
-        <div><a href="#s-831c29f26346">getIniFile</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimscriptwrapper.nim#L151">Source ↗</a></div>
+        <div><a href="#s-831c29f26346">getIniFile</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimscriptwrapper.nim#L151">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getIniFile(scriptName: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-99bce1aa9af6">
-        <div><a href="#s-99bce1aa9af6">execTask</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimscriptwrapper.nim#L216">Source ↗</a></div>
+        <div><a href="#s-99bce1aa9af6">execTask</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimscriptwrapper.nim#L216">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> execTask(nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], scriptName, taskName: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">ExecutionResult</span>[<span class="hljs-type">bool</span>]</code></pre>
         <div class="docs-description">Executes the specified task in the specified script.
 
 <code>scriptName</code> should be a filename pointing to the nimscript file.</div>
       </div><div class="docs-entry" id="s-c7baa2f11e4e">
-        <div><a href="#s-c7baa2f11e4e">execHook</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimscriptwrapper.nim#L226">Source ↗</a></div>
+        <div><a href="#s-c7baa2f11e4e">execHook</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimscriptwrapper.nim#L226">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> execHook(nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], scriptName, actionName: <span class="hljs-type">string</span>, before: <span class="hljs-type">bool</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">ExecutionResult</span>[<span class="hljs-type">bool</span>]</code></pre>
         <div class="docs-description">Executes the specified action&#39;s hook. Depending on <code>before</code>, either
 the &quot;before&quot; or the &quot;after&quot; hook.
 
 <code>scriptName</code> should be a filename pointing to the nimscript file.</div>
       </div><div class="docs-entry" id="s-4550a7b06982">
-        <div><a href="#s-4550a7b06982">hasTaskRequestedCommand</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimscriptwrapper.nim#L240">Source ↗</a></div>
+        <div><a href="#s-4550a7b06982">hasTaskRequestedCommand</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimscriptwrapper.nim#L240">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> hasTaskRequestedCommand(execResult: <span class="hljs-type">ExecutionResult</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Determines whether the last executed task used <code>setCommand</code></div>
       </div><div class="docs-entry" id="s-9d2e661ab469">
-        <div><a href="#s-9d2e661ab469">listTasks</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/nimscriptwrapper.nim#L244">Source ↗</a></div>
+        <div><a href="#s-9d2e661ab469">listTasks</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/nimscriptwrapper.nim#L244">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> listTasks(nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], scriptName: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>)</code></pre>
         
       </div></section>
@@ -135,7 +135,7 @@ the &quot;before&quot; or the &quot;after&quot; hook.
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

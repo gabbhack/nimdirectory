@@ -67,7 +67,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [merenda](https://nimble.eu.org/pkg/merenda.md) | Selected | v0.40.0 | >= 2.4.4 | BSD-3-Clause | 2026-12-24 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [pixie](https://nimble.eu.org/pkg/pixie.md) | full | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #gui | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 

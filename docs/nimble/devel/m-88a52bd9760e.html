@@ -90,66 +90,66 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>33</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/nimble/devel/">Module index</a></details>
     </aside>
-    <article><h1>nimblepkg/download</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim">View source ↗</a></p>
+    <article><h1>nimblepkg/download</h1><p>Source index · <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-403bc6eac32a">
-        <div><a href="#s-403bc6eac32a">DownloadPkgResult</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L17">Source ↗</a></div>
+        <div><a href="#s-403bc6eac32a">DownloadPkgResult</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L17">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">DownloadPkgResult</span> = <span class="hljs-keyword">tuple</span></code></pre>
         
       </div><div class="docs-entry" id="s-3d83a6e2a689">
-        <div><a href="#s-3d83a6e2a689">HttpNotFoundError</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L494">Source ↗</a></div>
+        <div><a href="#s-3d83a6e2a689">HttpNotFoundError</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L494">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpNotFoundError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">HttpRequestError</span></code></pre>
         <div class="docs-description">The server answered 404: the only answer that says the file doesn&#39;t exist.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>33</small></h2>
       <div class="docs-entry" id="s-7aa8fc7419f1">
-        <div><a href="#s-7aa8fc7419f1">updateSubmodules</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L22">Source ↗</a></div>
+        <div><a href="#s-7aa8fc7419f1">updateSubmodules</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L22">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> updateSubmodules(dir: <span class="hljs-type">string</span>)</code></pre>
         <div class="docs-description">Updates git submodules in the given directory.
 Called during installation to ensure submodules are populated
 even if the package was cached without them during version discovery.
 Non-fatal: on Windows, deeply nested submodule paths can exceed MAX_PATH.</div>
       </div><div class="docs-entry" id="s-479e469758e5">
-        <div><a href="#s-479e469758e5">doCheckout</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L50">Source ↗</a></div>
+        <div><a href="#s-479e469758e5">doCheckout</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> doCheckout(meth: <span class="hljs-type">DownloadMethod</span>, downloadDir, branch: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Performs checkout and returns true if successful, false otherwise.</div>
       </div><div class="docs-entry" id="s-b3cdb1d0bdf8">
-        <div><a href="#s-b3cdb1d0bdf8">doCheckoutAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L75">Source ↗</a></div>
+        <div><a href="#s-b3cdb1d0bdf8">doCheckoutAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L75">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> doCheckoutAsync(meth: <span class="hljs-type">DownloadMethod</span>, downloadDir, branch: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">bool</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Async version of doCheckout that uses doCmdExAsync for non-blocking execution.
 Returns true if successful, false otherwise.</div>
       </div><div class="docs-entry" id="s-091eba250d17">
-        <div><a href="#s-091eba250d17">doCloneAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L120">Source ↗</a></div>
+        <div><a href="#s-091eba250d17">doCloneAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L120">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> doCloneAsync(meth: <span class="hljs-type">DownloadMethod</span>, url, downloadDir: <span class="hljs-type">string</span>, branch = <span class="hljs-string">&quot;&quot;</span>, onlyTip = <span class="hljs-literal">true</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Async version of doClone that uses doCmdExAsync for non-blocking execution.</div>
       </div><div class="docs-entry" id="s-b17891d3209b">
-        <div><a href="#s-b17891d3209b">gitFetchTags</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L140">Source ↗</a></div>
+        <div><a href="#s-b17891d3209b">gitFetchTags</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L140">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> gitFetchTags(repoDir: <span class="hljs-type">string</span>, downloadMethod: <span class="hljs-type">DownloadMethod</span>, options: <span class="hljs-type">Options</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-76ea0a13c2b6">
-        <div><a href="#s-76ea0a13c2b6">gitFetchTagsAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L153">Source ↗</a></div>
+        <div><a href="#s-76ea0a13c2b6">gitFetchTagsAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L153">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> gitFetchTagsAsync(repoDir: <span class="hljs-type">string</span>, downloadMethod: <span class="hljs-type">DownloadMethod</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Async version of gitFetchTags that uses doCmdExAsync for non-blocking execution.</div>
       </div><div class="docs-entry" id="s-c2f96d4a87da">
-        <div><a href="#s-c2f96d4a87da">getTagsList</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L164">Source ↗</a></div>
+        <div><a href="#s-c2f96d4a87da">getTagsList</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L164">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getTagsList(dir: <span class="hljs-type">string</span>, meth: <span class="hljs-type">DownloadMethod</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-074bf9df64fc">
-        <div><a href="#s-074bf9df64fc">getTagsListAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L190">Source ↗</a></div>
+        <div><a href="#s-074bf9df64fc">getTagsListAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L190">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getTagsListAsync(dir: <span class="hljs-type">string</span>, meth: <span class="hljs-type">DownloadMethod</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Async version of getTagsList that uses doCmdExAsync for non-blocking execution.
 Uses -C flag instead of cd to avoid corrupting process-wide cwd during concurrent async ops.</div>
       </div><div class="docs-entry" id="s-a693f6422cb8">
-        <div><a href="#s-a693f6422cb8">getTagsListRemote</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L217">Source ↗</a></div>
+        <div><a href="#s-a693f6422cb8">getTagsListRemote</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L217">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getTagsListRemote(url: <span class="hljs-type">string</span>, meth: <span class="hljs-type">DownloadMethod</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-70ff72af2c52">
-        <div><a href="#s-70ff72af2c52">getTagsListRemoteAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L237">Source ↗</a></div>
+        <div><a href="#s-70ff72af2c52">getTagsListRemoteAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L237">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getTagsListRemoteAsync(url: <span class="hljs-type">string</span>, meth: <span class="hljs-type">DownloadMethod</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Async version of getTagsListRemote that uses doCmdExAsync for non-blocking execution.</div>
       </div><div class="docs-entry" id="s-e48429815b97">
-        <div><a href="#s-e48429815b97">isReleaseVersionTag</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L258">Source ↗</a></div>
+        <div><a href="#s-e48429815b97">isReleaseVersionTag</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L258">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isReleaseVersionTag(tag: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">True if <code>tag</code> looks like a real release version tag: an optional non-digit
 prefix (e.g. <code>v</code>, <code>release-</code>) followed by a numeric <code>N(.N)*</code> version. A
@@ -160,85 +160,85 @@ Junk tags (<code>nightly</code>, <code>delete</code>, <code><span class="hljs-nu
 <code>altair-beta</code>) are rejected so they don&#39;t pollute version discovery. So is
 a tag git would read as an option (<code>--output=/x/<span class="hljs-number">1</span>.<span class="hljs-number">0</span></code>).</div>
       </div><div class="docs-entry" id="s-d9425a07b155">
-        <div><a href="#s-d9425a07b155">getVersionList</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L282">Source ↗</a></div>
+        <div><a href="#s-d9425a07b155">getVersionList</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L282">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getVersionList(tags: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">OrderedTable</span>[<span class="hljs-type">Version</span>, <span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">Return an ordered table of Version -&gt; git tag label.  Ordering is
 in descending order with the most recent version first.</div>
       </div><div class="docs-entry" id="s-1a207d9dd7b0">
-        <div><a href="#s-1a207d9dd7b0">getHeadName</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L296">Source ↗</a></div>
+        <div><a href="#s-1a207d9dd7b0">getHeadName</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L296">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getHeadName(meth: <span class="hljs-type">DownloadMethod</span>): <span class="hljs-type">Version</span></code></pre>
         <div class="docs-description">Returns the name of the download method specific head. i.e. for git
 it&#39;s <code>head</code> for hg it&#39;s <code>tip</code>.</div>
       </div><div class="docs-entry" id="s-c203250cc426">
-        <div><a href="#s-c203250cc426">checkUrlType</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L303">Source ↗</a></div>
+        <div><a href="#s-c203250cc426">checkUrlType</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L303">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> checkUrlType(url: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">DownloadMethod</span></code></pre>
         <div class="docs-description">Determines the download method based on the URL.</div>
       </div><div class="docs-entry" id="s-1a54945b1c54">
-        <div><a href="#s-1a54945b1c54">getUrlData</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L318">Source ↗</a></div>
+        <div><a href="#s-1a54945b1c54">getUrlData</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L318">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getUrlData(url: <span class="hljs-type">string</span>): (<span class="hljs-type">string</span>, <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">string</span>])</code></pre>
         
       </div><div class="docs-entry" id="s-60611c89ca4f">
-        <div><a href="#s-60611c89ca4f">cloneSpecificRevisionAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L348">Source ↗</a></div>
+        <div><a href="#s-60611c89ca4f">cloneSpecificRevisionAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L348">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> cloneSpecificRevisionAsync(downloadMethod: <span class="hljs-type">DownloadMethod</span>, url, downloadDir: <span class="hljs-type">string</span>, vcsRevision: <span class="hljs-type">Sha1Hash</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Async version of cloneSpecificRevision that uses doCmdExAsync for non-blocking execution.</div>
       </div><div class="docs-entry" id="s-ec7acbbe1405">
-        <div><a href="#s-ec7acbbe1405">removeTrailingGitString</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L433">Source ↗</a></div>
+        <div><a href="#s-ec7acbbe1405">removeTrailingGitString</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L433">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> removeTrailingGitString(url: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Removes &quot;.git&quot; from an URL.
 
 For example:
 &quot;https://github.com/nim-lang/nimble.git&quot; -&gt; &quot;https://github.com/nim-lang/nimble&quot;</div>
       </div><div class="docs-entry" id="s-17519e4a8c8b">
-        <div><a href="#s-17519e4a8c8b">sendWithRedirect</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L471">Source ↗</a></div>
+        <div><a href="#s-17519e4a8c8b">sendWithRedirect</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L471">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> sendWithRedirect(request: <span class="hljs-type">HttpClientRequestRef</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">HttpClientResponseRef</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-569e697e5c59">
-        <div><a href="#s-569e697e5c59">retrieveUrl</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L497">Source ↗</a></div>
+        <div><a href="#s-569e697e5c59">retrieveUrl</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L497">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> retrieveUrl(url: <span class="hljs-type">string</span>, disableSslCertCheck = <span class="hljs-literal">false</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-c20a40657928">
-        <div><a href="#s-c20a40657928">getRevision</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L557">Source ↗</a></div>
+        <div><a href="#s-c20a40657928">getRevision</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L557">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getRevision(url, version: <span class="hljs-type">string</span>): <span class="hljs-type">Sha1Hash</span></code></pre>
         <div class="docs-description">Returns the commit hash corresponding to the given <code>version</code> of the package
 in repository at <code>url</code>.</div>
       </div><div class="docs-entry" id="s-e56a126b685a">
-        <div><a href="#s-e56a126b685a">doDownloadTarballAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L641">Source ↗</a></div>
+        <div><a href="#s-e56a126b685a">doDownloadTarballAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L641">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> doDownloadTarballAsync(url, downloadDir, version: <span class="hljs-type">string</span>, queryRevision: <span class="hljs-type">bool</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Sha1Hash</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Async version of doDownloadTarball that uses doCmdExAsync for tar extraction.
 Note: HTTP download is still synchronous, but tar extraction is async.</div>
       </div><div class="docs-entry" id="s-5cbf2ccd8740">
-        <div><a href="#s-5cbf2ccd8740">getCacheDownloadDir</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L678">Source ↗</a></div>
+        <div><a href="#s-5cbf2ccd8740">getCacheDownloadDir</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L678">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getCacheDownloadDir(url: <span class="hljs-type">string</span>, ver: <span class="hljs-type">VersionRange</span>, options: <span class="hljs-type">Options</span>, vcsRevision: <span class="hljs-type">Sha1Hash</span> = notSetSha1Hash): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-21f55102605f">
-        <div><a href="#s-21f55102605f">isDownloadOf</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L730">Source ↗</a></div>
+        <div><a href="#s-21f55102605f">isDownloadOf</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L730">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isDownloadOf(pkgDir, cloneDir, url: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Whether the download in <code>pkgDir</code>, cloned into <code>cloneDir</code>, came from <code>url</code>.
 A cache directory&#39;s name keeps only the letters and digits of its URL, so
 different repositories can be given the same one (<code>a-b/c</code> and <code>ab/c</code>).</div>
       </div><div class="docs-entry" id="s-c022e2d0ac63">
-        <div><a href="#s-c022e2d0ac63">localSourceRepo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L753">Source ↗</a></div>
+        <div><a href="#s-c022e2d0ac63">localSourceRepo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L753">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> localSourceRepo(url: <span class="hljs-type">string</span>, verRange: <span class="hljs-type">VersionRange</span>, options: <span class="hljs-type">Options</span>, vcsRevision: <span class="hljs-type">Sha1Hash</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">A clone already in the package cache that can stand in for the remote,
 empty when there is none. <code>nimble refresh</code> fetches every tag into the clone
 backing version discovery, so offline that clone is the only way to install
 a version that was never installed before.</div>
       </div><div class="docs-entry" id="s-d601faa13cbb">
-        <div><a href="#s-d601faa13cbb">pkgDirHasNimble</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1075">Source ↗</a></div>
+        <div><a href="#s-d601faa13cbb">pkgDirHasNimble</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1075">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> pkgDirHasNimble(dir: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-decb934ebd0b">
-        <div><a href="#s-decb934ebd0b">isCacheVersionValid</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1083">Source ↗</a></div>
+        <div><a href="#s-decb934ebd0b">isCacheVersionValid</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1083">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isCacheVersionValid(dir: <span class="hljs-type">string</span>, verRange: <span class="hljs-type">VersionRange</span>, options: <span class="hljs-type">Options</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Checks if a cached package directory&#39;s version matches the requested range.
 Returns false if the cached .nimble file declares a version outside verRange.
 Used by downloadPkgs to detect stale cache entries (issue #1692).</div>
       </div><div class="docs-entry" id="s-618325b44c10">
-        <div><a href="#s-618325b44c10">downloadPkgDir</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1131">Source ↗</a></div>
+        <div><a href="#s-618325b44c10">downloadPkgDir</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1131">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadPkgDir(downloadPath, subdir: <span class="hljs-type">string</span>): (<span class="hljs-type">string</span>, <span class="hljs-type">string</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-53aa8f164744">
-        <div><a href="#s-53aa8f164744">downloadPkg</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1135">Source ↗</a></div>
+        <div><a href="#s-53aa8f164744">downloadPkg</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1135">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadPkg(url: <span class="hljs-type">string</span>, verRange: <span class="hljs-type">VersionRange</span>, downMethod: <span class="hljs-type">DownloadMethod</span>, subdir: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, downloadPath: <span class="hljs-type">string</span>, vcsRevision: <span class="hljs-type">Sha1Hash</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], validateRange = <span class="hljs-literal">true</span>, writeMetaData = <span class="hljs-literal">true</span>): <span class="hljs-type">DownloadPkgResult</span></code></pre>
         <div class="docs-description">Downloads the repository as specified by <code>url</code> and <code>verRange</code> using
 the download method specified.
@@ -254,7 +254,7 @@ the concrete version  which was downloaded.
   Records the url and revision in a <code>nimblemeta.json</code>. Off for directories
   the user works in, where git is the live answer and a snapshot is a lie.</div>
       </div><div class="docs-entry" id="s-dcb841995f8f">
-        <div><a href="#s-dcb841995f8f">downloadPkgAsync</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1219">Source ↗</a></div>
+        <div><a href="#s-dcb841995f8f">downloadPkgAsync</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1219">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> downloadPkgAsync(url: <span class="hljs-type">string</span>, verRange: <span class="hljs-type">VersionRange</span>, downMethod: <span class="hljs-type">DownloadMethod</span>, subdir: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, downloadPath: <span class="hljs-type">string</span>, vcsRevision: <span class="hljs-type">Sha1Hash</span>, nimBin: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], validateRange = <span class="hljs-literal">true</span>, writeMetaData = <span class="hljs-literal">true</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">DownloadPkgResult</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Async version of downloadPkg that uses async operations for cloning and downloading.
 Downloads the repository as specified by <code>url</code> and <code>verRange</code> using
@@ -271,11 +271,11 @@ the concrete version  which was downloaded.
   Records the url and revision in a <code>nimblemeta.json</code>. Off for directories
   the user works in, where git is the live answer and a snapshot is a lie.</div>
       </div><div class="docs-entry" id="s-0db2c66a5c5e">
-        <div><a href="#s-0db2c66a5c5e">echoPackageVersions</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1304">Source ↗</a></div>
+        <div><a href="#s-0db2c66a5c5e">echoPackageVersions</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1304">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> echoPackageVersions(pkg: <span class="hljs-type">Package</span>, verRange = <span class="hljs-type">VersionRange</span>(kind: verAny))</code></pre>
         
       </div><div class="docs-entry" id="s-a66c3e7878aa">
-        <div><a href="#s-a66c3e7878aa">getDevelopDownloadDir</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1336">Source ↗</a></div>
+        <div><a href="#s-a66c3e7878aa">getDevelopDownloadDir</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1336">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getDevelopDownloadDir(url, subdir: <span class="hljs-type">string</span>, options: <span class="hljs-type">Options</span>, canonicalName: <span class="hljs-type">string</span> = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Returns the download dir for a develop mode dependency.
 
@@ -283,13 +283,13 @@ If <code>canonicalName</code> is provided (i.e. the resolved package name from
 packages.json), the vendor directory uses it. Otherwise the URL&#39;s path
 tail is used.</div>
       </div><div class="docs-entry" id="s-78182301baaa">
-        <div><a href="#s-78182301baaa">refresh</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1362">Source ↗</a></div>
+        <div><a href="#s-78182301baaa">refresh</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1362">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> refresh(options: <span class="hljs-type">Options</span>) <span class="hljs-meta">{.async.}</span></code></pre>
         <div class="docs-description">Downloads the package list from the specified URL.
 
 If the download is not successful, an exception is raised.</div>
       </div><div class="docs-entry" id="s-6d26019c1e7c">
-        <div><a href="#s-6d26019c1e7c">getDownloadInfo</a> <a href="https://github.com/nim-lang/nimble/blob/da6634517746686eab43f15922c8581144dba060/src/nimblepkg/download.nim#L1390">Source ↗</a></div>
+        <div><a href="#s-6d26019c1e7c">getDownloadInfo</a> <a href="https://github.com/nim-lang/nimble/blob/c6c3607cf1c2fd8bfad175d489360d31cd684b73/src/nimblepkg/download.nim#L1390">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getDownloadInfo( pv: <span class="hljs-type">PkgTuple</span>, options: <span class="hljs-type">Options</span>, doPrompt: <span class="hljs-type">bool</span>, ignorePackageCache = <span class="hljs-literal">false</span>, ): (<span class="hljs-type">DownloadMethod</span>, <span class="hljs-type">string</span>, <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">string</span>])</code></pre>
         
       </div></section>
@@ -297,7 +297,7 @@ If the download is not successful, an exception is raised.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 14:34 UTC</span>
+        <span>Index updated 2026-12-24 15:13 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

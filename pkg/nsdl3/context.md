@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nsdl3](https://nimble.eu.org/pkg/nsdl3.md) | Selected | 0.9.12 | — | NCSA OR MIT OR Zlib | 2025-04-12 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #sdl3 | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #sdl3 | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [nsdl2](https://nimble.eu.org/pkg/nsdl2.md) | #sdl | 0.9.10 | — | NCSA OR MIT OR Zlib | 2025-04-12 | 0
 [sdl2](https://nimble.eu.org/pkg/sdl2.md) | #audio | v2.0.6 | >= 0.12.0 | MIT | 2026-04-21 | 15
 

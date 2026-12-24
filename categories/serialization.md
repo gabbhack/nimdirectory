@@ -33,7 +33,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimpb\_protoc](https://nimble.eu.org/pkg/nimpb_protoc.md): Protocol Buffers compiler support package for nimpb · Nim >= 0.18.0
 - [serializetools](https://nimble.eu.org/pkg/serializetools.md): Support for serialization of objects · Nim >= 1.0.0
 - [tlv](https://nimble.eu.org/pkg/tlv.md): Simplified TLV parsing for nim. · Nim >= 1.6.6
-- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.0 · Nim >= 1.6.0
+- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.1 · Nim >= 1.6.0
 - [cbor\_serialization](https://nimble.eu.org/pkg/cbor_serialization.md): Flexible CBOR serialization not relying on run-time type information · stable v0.4.2 · Nim >= 2.0.0
 - [bight](https://nimble.eu.org/pkg/bight.md): Byte-ordering operations with a simple read/write API. · Nim >= 1.6.0
 - [bitvec](https://nimble.eu.org/pkg/bitvec.md): Extensible bit vector integer encoding library · Nim >= 0.18.0

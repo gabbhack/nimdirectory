@@ -15,8 +15,8 @@ Nimble: `nimble install yammy` · Atlas: `atlas use yammy`
 - License: MIT
 - Owner: pietroppeter
 - Author: Pietro Peterlongo
-- Stable release: v0.1.0
-- Latest tag: v0.1.0
+- Stable release: v0.1.1
+- Latest tag: v0.1.1
 - Development manifest: 0.1.1
 - Requires Nim: >= 1.6.0
 - Last commit date: 2026-12-23
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[yammy](https://nimble.eu.org/pkg/yammy.md) | Selected | v0.1.0 | >= 1.6.0 | MIT | 2026-12-23 | 0
+[yammy](https://nimble.eu.org/pkg/yammy.md) | Selected | v0.1.1 | >= 1.6.0 | MIT | 2026-12-23 | 0
 [yaml](https://nimble.eu.org/pkg/yaml.md) | #yaml | — | >= 2.0.0 | MIT | 2026-12-01 | 21
 [openparser](https://nimble.eu.org/pkg/openparser.md) | #yaml | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
 [nimkdl](https://nimble.eu.org/pkg/nimkdl.md) | #parser | v2.2.0 | >= 2.0.0 | MIT | 2026-12-12 | 0

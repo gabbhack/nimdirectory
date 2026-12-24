@@ -18,7 +18,7 @@ Nimble: `nimble install cps_bittorrent` · Atlas: `atlas use cps_bittorrent`
 - Latest tag: v1.0.1
 - Development manifest: 1.0.1
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 1
 - Documentation: unavailable
 
@@ -29,8 +29,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
-- [https&#58;//github.com/gabearro/cps-runtime == 1.1.1](https://nimble.eu.org/pkg/cps_runtime.md)
-- [https&#58;//github.com/gabearro/cps-tls == 1.0.2](https://nimble.eu.org/pkg/cps_tls.md)
+- [https&#58;//github.com/gabearro/cps-runtime == 2.0.2](https://nimble.eu.org/pkg/cps_runtime.md)
+- [https&#58;//github.com/gabearro/cps-tls == 2.0.2](https://nimble.eu.org/pkg/cps_tls.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/cps_bittorrent/dependents.json)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-23 | 0
+[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.0.2 | >= 2.0.0 | MIT | 2026-09-09 | 1
 [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md) | #networking | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [cps\_http](https://nimble.eu.org/pkg/cps_http.md) | cps | v2.0.2 | >= 2.0.0 | MIT | 2026-12-23 | 0
@@ -95,7 +95,7 @@ Client behavior
 
 - Indexed rarest-first and sequential selection, adaptive peer request limits and endgame racing
 
-- Verified media reads and seek-aware playback priorities
+- Verified media reads, seek-aware playback priorities and deadline-based streaming
 
 - Multi-file storage, optional fast resume and a bounded hash and write pipeline
 
@@ -105,7 +105,7 @@ Client behavior
 
 - Upload/download rate limits, bandwidth percentages and weighted transfer budgets
 
-- Tit-for-tat choking with optimistic unchoke
+- Adaptive upload slots with reciprocity, round-robin or fastest-receiver ranking
 
 - Typed event channel for UI or service integration
 
@@ -129,8 +129,9 @@ To install the tagged release, run
 
 nimble install https://github.com/gabearro/cps-bittorrent@#v1.0.1
 
-This guide describes the current source checkout. Run nimble install -d
-from its root to install dependencies. config.nims prefers matching
+This guide describes the current source checkout. Run nimble install -d -y
+and nimble setup -y from its root. The lock file selects the runtime and
+TLS revisions. Setup writes their paths locally. config.nims prefers matching
 sibling runtime and TLS checkouts when present. Its macOS defaults use
 /opt/homebrew/opt/openssl@3/lib. A consuming project also needs to
 link both OpenSSL libraries.
@@ -178,9 +179,17 @@ let transfer = download("example.torrent")
 runCps(transfer)
 transfer.read()  # Propagate any terminal error from the void future.
 
-start runs until the client is stopped. A UI or service normally starts it
-as a task, consumes client.events, and calls client.stop() during
-shutdown.
+start runs until the client stops. A UI or service normally keeps the
+future from client.start() and consumes client.events. Call
+client.stop() to stop an individual transfer. When quitting the app,
+call client.stopForShutdown() on every active or stopping transfer
+before awaiting their start futures and releasing shared resources.
+
+Application shutdown gives each stopped tracker request up to 500 ms
+for a reply, including time already spent waiting during a pause.
+That wait can overlap resume and peer history writes. Completion
+announces retain their own grace period, and shutdown still waits for
+outstanding disk operations and checkpoints.
 
 Start with defaultConfig(). It enables DHT, PEX, local discovery, uTP,
 hole punching, web seeds, tracker scrapes and block racing. It prefers
@@ -264,6 +273,13 @@ queries and skip announcements, PORT exchange and publication.
 
 - service.dhtHealth() reports IPv4 and IPv6 node counts, pending requests,
 bootstrap attempts and failures, last response time and storage counts.
+The routing table retains up to eight healthy nodes per bucket.
+recentContacts counts distinct endpoints that answered a matching
+transaction in the last 15 minutes, up to 4,096. This includes confirmed
+endpoints outside full buckets. sampleReplies counts valid BEP 51
+replies, including empty samples. sampleFailures counts unsupported
+or malformed replies and timeouts. Neither counter includes skipped
+requests or local cancellations.
 client.dhtScrape() returns separate peer and seed estimates from active
 lookups. A zero responses count means there is no recent estimate.
 Fresh tracker scrapes suppress these requests, and estimates expire
@@ -285,11 +301,18 @@ no value was returned, including when afterSeq suppresses an old value.
 - await service.sampleDhtInfohashes(node, target) queries one endpoint and
 honors its refresh interval. A responding node samples at most 20 live
 hashes from its local peer store. For an opt-in index, call
-service.openDhtSampleLease(), then await lease.sampleInfohashBatch().
-The lease reuses the service's sockets, contacts and query limits. Call
-await lease.close() when the consumer stops. Sampling replies and
-requesting samples are independent. Treat every returned hash as
-unverified until the metadata has been fetched and checked.
+service.openDhtSampleLease(), then await lease.sampleInfohashBatch(limit = 8).
+The lease returns up to 16 hashes per call. It drains unused hashes from
+one reply before requesting another. Leases share the service's socket,
+request budget and ten-second minimum between network samples. They
+vary the target and can use a referral on a later request. A referral
+enters the routing table only after that endpoint answers. When all
+contacts are cooling down, the next maintenance tick can look for more.
+Call await lease.close() to discard pending hashes, referrals and
+duplicate history. The service keeps advertised cooldowns across
+leases. Sampling replies and requesting samples are independent.
+Treat every returned hash as unverified until the metadata has been
+fetched and checked.
 
 Local discovery and trackerless seeding
 
@@ -322,7 +345,20 @@ ports, which can limit incoming uTP connections.
 BEP 55 hole punching uses
 a connected peer as a rendezvous point. Enable enableUtp and
 enableHolepunch for this path. Enable enablePex to learn which peers
-can introduce the client to a target. Private torrents disable this path.
+can introduce the client to a target. For a public DHT target the client
+can also ask a different connected relay in the same swarm while trying
+the direct connection. Private torrents disable this path.
+
+The client prefers PEX routes and spreads requests across equally eligible
+introducers. Each torrent queues at most three requests per relay in five
+seconds. For contacts without a hint it tries one relay every five seconds
+at most and waits 30 seconds before guessing through the same relay again.
+After a connection closes, the same relay and target have a 30-second
+cooldown. A matched refusal holds that pair for at least 90 seconds, up to
+ten minutes after repeated failures. Fresh PEX snapshots and reconnects
+preserve these limits. Other routes, direct connections and incoming
+invitations can still succeed while an outbound request is on cooldown.
+
 When verified magnet metadata marks a torrent private, the client also
 removes queued and connected peers learned through decentralized discovery
 and withdraws those extensions from existing handshakes.
@@ -335,11 +371,29 @@ uses libtorrent as a sender, receiver and relay.
 
 PeerConn.inbound indicates which side accepted the socket. A matching
 relay exchange assigns srcHolepunch on IPv4 and IPv6, including a late
-CONNECT after the uTP handshake. introducedBy holds the control endpoint.
+CONNECT after the uTP handshake. For a live uTP connection, a nonempty
+introducedBy confirms the handshake and identifies the control endpoint.
+An in-progress dial can have srcHolepunch before it is confirmed.
 An introduction is checked against the exact UDP address and port and
 the requested swarm, including v1 handshakes upgraded to v2. A peer can
 advertise the extension without using it. TCP peers can introduce other
 connections. Their data still flows over their own TCP sockets.
+Read client.hp.exchange under the client mutex for local request, matched
+reply, decline, invitation and direct-win counts. The probe fields cover
+only DHT targets without a PEX hint. With or without a hint, introduction
+credit requires a matching CONNECT and a verified uTP handshake. An
+incoming peer can use its reserved slot while the relay reply is pending.
+
+For applications that route several torrents on one UDP socket, set
+UtpManager.sharedListener before accepting connections. When prefix
+buffering or MSE wraps the stream, pass the original
+UtpStream.incomingSynAt to handleIncomingPeer under the client mutex.
+The listener can then select the correct torrent before retiring a
+competing dial. The connection keeps its own relay and swarm identity
+through queue delays, relay closure, a later BEP 10 withdrawal and
+retries at the same endpoint.
+The ordering tests cover
+both direct and introduced winners, including TCP fallback.
 
 Each uTP stream has a 1 MiB receive budget for unread and out-of-order
 payload combined. A slow reader reduces the advertised window. The
@@ -393,7 +447,19 @@ config.superSeeding = true | Distribute a complete original to multiple peers. N
 
 config.shareMode = true | Acquire one rare selected piece at a time when peers need it. Further downloads depend on upload credit. This mode skips racing, web seeds and playback ordering. The torrent may stay incomplete.
 
-config.uploadPolicy | Choose uspReciprocal (default), uspRoundRobin or uspFastest for the three regular slots. A fourth slot remains available for optimistic unchoking.
+config.uploadPolicy | Choose uspReciprocal (default), uspRoundRobin or uspFastest for the regular upload slots.
+
+config.uploadSlots | Use 0 (default) for automatic sizing or set a limit from 1 through 64 per torrent. Use 4 for the classic three regular slots and one optimistic slot.
+
+Automatic sizing starts at four recipients, subject to the upload rate
+limit. Every ten seconds it measures useful payload, receiver demand and
+queue pressure. It tries a larger set while the link can benefit and
+restores the previous budget if a trial gains less than 4%. When the link
+is full it can keep a smaller set that retains at least 97% of the rate.
+Reciprocity ranks useful incoming data during downloading and favors fast
+receivers while seeding. An optimistic slot rotates among waiting peers
+every 30 seconds. A single fixed slot alternates two ranked rounds with
+one exploratory round. These limits apply to uploads only.
 
 Share mode uses a target upload ratio of three by default. Set
 shareModeTarget to an integer of at least two. Restore prior payload
@@ -410,10 +476,11 @@ four requests per peer and 16 for a torrent. The client retries incomplete
 requests and accepts magnet metadata up to 64 MiB. During a transfer, use
 await client.setFilePriority(0, "high") for one file. Use
 await client.setFilePriorities(priorities) to replace the entire selection
-in one pass. Each file needs a value of normal, high, sequential or
-skip. A mismatched list leaves the old selection intact.
+in one pass. Each file needs a value of normal, high, sequential,
+stream or skip. A mismatched list leaves the old selection intact.
 
-Sequential files take precedence, in torrent order. Other files use rarest-first
+Stream files get a rolling window in torrent order. Outside an active
+window, sequential files take precedence. Other files use rarest-first
 selection within their priority level, favoring partial pieces. Files sharing a
 piece are verified together. The storage manager reads existing skipped files
 on resume and leaves them untouched. When a piece crosses a boundary, its
@@ -438,12 +505,28 @@ ordinary hash and write path.
 
 The scheduler can spend one extra block request per 32 useful requests
 on agreement samples. It can reduce this to one per 256 when the cost of
-duplicates is high or few groups contribute to verified pieces. Each peer
-starts with up to 16 outstanding requests, increases the window in batches
-after fast deliveries and then adapts to measured rate and response time.
-The advertised request limit and local disk pressure can lower that window.
-Slow-peer and endgame races can also produce matching
-blocks. The pending queue, including the piece being hashed, is limited to
+duplicates is high or few groups contribute to verified pieces. A single
+group can start on queued credit. Later groups require useful replies.
+
+Each peer starts with up to 16 outstanding requests, increases the window
+in batches after fast deliveries and then adapts to measured rate and
+response time. A first-reply measurement protects distant peers from
+losing their request window when a small queue drains between batches.
+The advertised request limit, local disk pressure and download budget can
+lower that window. When a peer waits for bandwidth, the scheduler uses
+that peer's share to bound queued requests. Pauses for the client inbox
+or disk never count toward this estimate. The network estimate survives
+a temporary cap so the peer can speed up again when capacity returns.
+
+When every missing selected block has an owner, faster peers can help finish
+slow queues. The usual backup allowance is one block per 16 outstanding
+blocks, rounded up. A proven fast helper can use the remaining allowance
+of up to 16 total backup requests for clear stragglers. With four or fewer
+blocks left the client can immediately race each one. The remote queue
+limit and the per-block voter limit still apply.
+
+Slow-peer and endgame races can also produce matching blocks.
+The pending verification queue, including the piece being hashed, is limited to
 four pieces and 16 MiB per client. While all selected bytes await verification,
 peers and web seeds can stop searching for blocks. A failed hash makes the
 piece requestable again.
@@ -492,17 +575,42 @@ Budget separately for metadata, merging blocks, web seeds and disk work.
 
 Playback and storage
 
+Use await client.setFilePriority(fileIndex, "stream") for a file you want
+to play as it downloads. This works without an attached player. The client
+starts at the first missing piece of the first stream file and looks ahead
+up to 20 MiB at 1 MiB/s. It advances across assembled pieces, returns to
+failed checks and moves to the next stream file in torrent order. When all
+stream files are assembled, ordinary selection resumes. Change the priority
+to "normal" to stop automatic streaming for that file.
+
+For a player that knows its read position, call
+await client.setStreamingWindow(fileIndex, offset, length, bytesPerSecond).
+Update the window to advance or seek. The
+libtorrent streaming algorithm
+assigns the earliest deadlines across the swarm. Each block goes to a source
+with a short estimated queue, accounting for outstanding bytes, partial
+responses and recent delivery rates. Queues beyond two seconds wait for
+another pass. With racing enabled, a piece taking longer than the moving
+average plus half the mean deviation can receive another copy of a missing
+block from a different peer. Request limits and the shared duplicate
+budget still apply. The first valid response cancels the other copies.
+
 Use await client.setPlaybackWindow(fileIndex, offset, length, bytesPerSecond)
 to prioritize a selected file range. Offsets are file-relative. A zero rate
-assumes 1 MiB/s. A seek replaces the window. The picker reserves work for
-other files and uses ordinary priorities again after
-await client.clearPlaybackWindow(). Read verified data with
+assumes 1 MiB/s. A seek replaces the window. This mode reserves some
+capacity for other files while serving playback. Both explicit APIs
+override file priorities until await client.clearPlaybackWindow()
+restores them. Share mode keeps its own request policy.
+
+Read verified data with
 await client.readPlayback(fileIndex, offset, length) in chunks of 1 through
 65,536 bytes. Retry PlaybackPendingError when those pieces become available.
 Never serve provisional data to a player.
 
 Under client.mtx, read playbackWindow().readyBytes for the verified
-prefix from the playhead. pieceDeadline(i) returns a Unix timestamp or
+prefix from the playhead. The streaming flag identifies deadline-based
+scheduling and automatic identifies a window driven by file priority.
+pieceDeadline(i) returns a Unix timestamp or
 zero when no deadline applies. The scheduler estimates delivery time from
 each source's queue, measured responses and reliability. An imminent
 deadline can trigger an early backup request when racing is enabled.
@@ -526,7 +634,9 @@ shares 64 MiB of completed pieces awaiting verification or writing. An
 oversized piece can proceed alone. Zero allows one piece at a time.
 Per-transfer limits still apply. The read cache, partial downloads,
 and network buffers are separate. Use disk.diskResourceStats() to inspect
-slots, waits, hits, evictions and reserved bytes. pendingWaiters counts
+slots, waits, hits, evictions and reserved bytes. cacheTargetBytes adapts
+to the workload within cacheLimit. cacheProtectedBytes counts reused
+windows prioritized for retention. pendingWaiters counts
 producers waiting for space, including peer inboxes and web seeds.
 
 The client's private incoming peer queue holds 512 events. If it fills,
@@ -626,6 +736,8 @@ Set config.enableTrackerExchange = true to negotiate lt_tex after
 authenticating public metainfo. This can share eligible tracker URLs with
 peers. Explicit overrides prevent additions. Peer suggestions are temporary,
 limited to 32 per torrent and only forwarded after a successful announce.
+After two consecutive announce failures a suggested route retires. A hybrid
+keeps the suggestion while either wire swarm still has a live route.
 They use public endpoints and allow no redirects. Configured HTTP trackers
 and web seeds can follow up to five redirects on the original route.
 HTTPS verifies the certificate chain and the destination hostname,
@@ -731,14 +843,18 @@ Read the BitTorrent developer guide before changing public
 APIs, ownership, protocol state, or execution behavior.
 
 nimble install -d -y
+nimble setup -y
 nimble checkDocs
 nimble docs
 nimble test
 nimble testMt
 nimble testMms
 
-The library supports ARC, ORC, and AtomicARC. nimble testMms runs the
-same supported surface under all three memory managers.
+The library supports ARC, ORC, and AtomicARC. nimble testMms compiles the
+public API and runs the same offline and loopback tests under all three.
+CI runs the three configurations in parallel, plus a worker pool job.
+To reproduce one job, set CPS_TEST_MM to arc, orc or atomicArc
+before running nimble testMms.
 
 nimble docs writes the generated API reference to
 docs/api/theindex.html.
@@ -756,6 +872,8 @@ python3 tests/bittorrent/interop_holepunch.py
 
 nim c -d:release -o:/tmp/cps-piece-picker -r benchmarks/piece_picker.nim
 nim c -d:release -o:/tmp/cps-requests -r benchmarks/request_pipeline.nim
+nim c --threads:on --mm:atomicArc -d:release -o:/tmp/cps-swarm benchmarks/swarm_transfer.nim
+python3 benchmarks/swarm_transfer.py --repeat 3 /tmp/cps-swarm far mixed capped multitail
 nim c -d:release -o:/tmp/cps-queue -r benchmarks/connection_queue.nim
 nim c -d:release -o:/tmp/cps-webpick -r benchmarks/webseed_picker.nim
 nim c -d:release -o:/tmp/cps-candidates -r benchmarks/candidate_index.nim
@@ -766,14 +884,22 @@ nim c --mm:atomicArc -d:release -o:/tmp/cps-storage -r benchmarks/storage_respon
 nim c --mm:atomicArc -d:release -o:/tmp/cps-loopback -r benchmarks/loopback_transfer.nim 128
 /tmp/cps-loopback 128 --pipeline
 nim c --mm:atomicArc -d:release -o:/tmp/cps-utp -r benchmarks/utp_backpressure.nim
+nim c --threads:on --mm:atomicArc -d:release -d:useMalloc -o:/tmp/cps-unchoke -r benchmarks/unchoke.nim
 nim c --threads:on --mm:atomicArc -d:release -o:/tmp/cps-burst benchmarks/utp_burst.nim
 /tmp/cps-burst
 /tmp/cps-burst 1024 3
 /tmp/cps-burst 8188 3
 /tmp/cps-burst 0 0 -120000000
 
-The first three benchmarks measure piece selection, a 250-request refill
-across 100,000 pieces, and the pending peer queue. The web seed benchmark
+The unchoke benchmark compares automatic sizing
+and a fixed budget of four using the real scheduler and simulated traffic.
+Pass trial numbers as arguments to vary arrival order and capacity changes.
+The picker and request benchmarks measure piece selection, a 250-request
+refill across 100,000 pieces and repeated four-block refills. The
+swarm benchmark
+uses loopback TCP peers with controlled delays, rates and request limits.
+It reports verified throughput, extra bytes and time spent on the last 10%.
+The queue benchmark measures pending peer selection. The web seed benchmark
 selects 500 pieces after verifying the first 95,000 of 100,000 in normal
 and sequential modes. The candidate benchmark compares a linear scan with
 the picker index as the remaining set shrinks. The allocation benchmark

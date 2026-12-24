@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [clay\_board\_style\_system](https://nimble.eu.org/pkg/clay_board_style_system.md) | Selected | v0.10.0 | >= 2.2.0 | Apache-2.0 | 2026-12-21 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [nigui](https://nimble.eu.org/pkg/nigui.md) | #gui | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
 [sdl3](https://nimble.eu.org/pkg/sdl3.md) | #sdl3 | — | >= 2.2.0 | MIT | 2026-12-17 | 1
 

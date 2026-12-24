@@ -31,7 +31,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 2.2.4](https://nimble.eu.org/pkg/nim.md)
 - [results >= 0.5.1](https://nimble.eu.org/pkg/results.md)
-- [celina >= 0.18.0](https://nimble.eu.org/pkg/celina.md)
+- [celina >= 0.19.0](https://nimble.eu.org/pkg/celina.md)
 - [parsetoml >= 0.7.1](https://nimble.eu.org/pkg/parsetoml.md)
 - [chronos >= 4.2.2](https://nimble.eu.org/pkg/chronos.md)
 - [stew >= 0.2.0](https://nimble.eu.org/pkg/stew.md)

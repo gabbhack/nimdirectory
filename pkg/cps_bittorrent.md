@@ -18,7 +18,7 @@ Nimble: `nimble install cps_bittorrent` · Atlas: `atlas use cps_bittorrent`
 - Latest tag: v1.0.1
 - Development manifest: 1.0.1
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 1
 - Documentation: unavailable
 
@@ -29,8 +29,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
-- [https&#58;//github.com/gabearro/cps-runtime == 1.1.1](https://nimble.eu.org/pkg/cps_runtime.md)
-- [https&#58;//github.com/gabearro/cps-tls == 1.0.2](https://nimble.eu.org/pkg/cps_tls.md)
+- [https&#58;//github.com/gabearro/cps-runtime == 2.0.2](https://nimble.eu.org/pkg/cps_runtime.md)
+- [https&#58;//github.com/gabearro/cps-tls == 2.0.2](https://nimble.eu.org/pkg/cps_tls.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/cps_bittorrent/dependents.json)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-23 | 0
+[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.0.2 | >= 2.0.0 | MIT | 2026-09-09 | 1
 [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md) | #networking | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [cps\_http](https://nimble.eu.org/pkg/cps_http.md) | cps | v2.0.2 | >= 2.0.0 | MIT | 2026-12-23 | 0
@@ -95,7 +95,7 @@ Client behavior
 
 - Indexed rarest-first and sequential selection, adaptive peer request limits and endgame racing
 
-- Verified media reads and seek-aware playback priorities
+- Verified media reads, seek-aware playback priorities and deadline-based streaming
 
 - Multi-file storage, optional fast resume and a bounded hash and write pipeline
 
@@ -105,7 +105,7 @@ Client behavior
 
 - Upload/download rate limits, bandwidth percentages and weighted transfer budgets
 
-- Tit-for-tat choking with optimistic unchoke
+- Adaptive upload slots with reciprocity, round-robin or fastest-receiver ranking
 
 - Typed event channel for UI or service integration
 
@@ -129,8 +129,9 @@ To install the tagged release, run
 
 nimble install https://github.com/gabearro/cps-bittorrent@#v1.0.1
 
-This guide describes the current source checkout. Run nimble install -d
-from its root to install dependencies. config.nims prefers matching
+This guide describes the current source checkout. Run nimble install -d -y
+and nimble setup -y from its root. The lock file selects the runtime and
+TLS revisions. Setup writes their paths locally. config.nims prefers matching
 sibling runtime and TLS checkouts when present. Its macOS defaults use
 /opt/homebrew/opt/openssl@3/lib. A consuming project also needs to
 link both OpenSSL libraries.
@@ -178,9 +179,17 @@ let transfer = download("example.torrent")
 runCps(transfer)
 transfer.read()  # Propagate any terminal error from the void future.
 
-start runs until the client is stopped. A UI or service normally starts it
-as a task, consumes client.events, and calls client.stop() during
-shutdown.
+start runs until the client stops. A UI or service normally keeps the
+future from client.start() and consumes client.events. Call
+client.stop() to stop an individual transfer. When quitting the app,
+call client.stopForShutdown() on every active or stopping transfer
+before awaiting their start futures and releasing shared resources.
+
+Application shutdown gives each stopped tracker request up to 500 ms
+for a reply, including time already spent waiting during a pause.
+That wait can overlap resume and peer history writes. Completion
+announces retain their own grace period, and shutdown still waits for
+outstanding disk operations and checkpoints.
 
 Start with defaultConfig(). It enables DHT, PEX, local discovery, uTP,
 hole punching, web seeds, tracker scrapes and block racing. It prefers
@@ -207,18 +216,7 @@ Both binding and proxying disable multicast discovery and gateway mapping.
 A proxy can itself use a binding. Supply proxyUsername and proxyPassword
 together for authentication. The local resolver handles the proxy host.
 The proxy resolves destination hostnames. A proxied client disables
-incoming sockets, UDP trackers, uTP, hole punching, DHT and tracker exchange.
-It skips hostname-based magnet peer hints. Numeric peer hints and PEX can
-still provide outbound TCP candidates.
-
-Magnets, hybrid torrents and shared services
-
-Pass the complete result of parseMagnet(uri) to newMagnetClient(magnet, config). This preserves a full BTIH, BTMH or dual identity for metadata
-verification. A 20-byte wire ID alone cannot check a v2 magnet. The client
-obtains missing v2 piece layers from peers and verifies them against file
-roots. A hybrid torrent can use both swarms with one piece manager, one
-selection and one set of files. Each tracker route retains its own announce
-schedule, t
+incoming sockets, UDP trackers, uTP, hole p
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/cps_bittorrent/context.md)

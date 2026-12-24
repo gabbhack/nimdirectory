@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimvss](https://nimble.eu.org/pkg/nimvss.md) | Selected | — | >= 2.0.0 | MIT | 2025-09-16 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [wNim](https://nimble.eu.org/pkg/wNim.md) | #windows | — | >= 1.4.0 | MIT | 2024-07-19 | 1
 [dx12](https://nimble.eu.org/pkg/dx12.md) | #windows | 0.1.0 | >= 2.2.4 | MIT | 2026-08-23 | 1
 

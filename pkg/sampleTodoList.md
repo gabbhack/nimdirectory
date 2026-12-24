@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sampleTodoList](https://nimble.eu.org/pkg/sampleTodoList.md) | Selected | — | — | MIT | — | 0
-[nimble](https://nimble.eu.org/pkg/nimble.md) | #app | v0.28.1 | >= 1.6.20 | BSD | 2026-12-23 | 2
+[nimble](https://nimble.eu.org/pkg/nimble.md) | #app | v0.28.1 | >= 1.6.20 | BSD | 2026-12-24 | 2
 [c2nim](https://nimble.eu.org/pkg/c2nim.md) | #app | 0.9.19 | >= 1.2.0 | MIT | 2026-05-15 | 4
 [nimp](https://nimble.eu.org/pkg/nimp.md) | #app | 0.3.3 | >= 1.4.0 | MIT/ISC | 2026-06-18 | 0
 
