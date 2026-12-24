@@ -66,7 +66,7 @@ curl -fsS https://nimble.eu.org/api/v1/packages/jsony/versions.json
 
 ## Feeds and badges
 
-Append `.xml` for RSS or `.atom.xml` for Atom to `/feed`, `/feed/packages`, `/feed/releases`, `/feed/nimony` or `/feed/weekly`. Use `/feed/pkg/<id>`, `/feed/tag/<slug>` and `/feed/author/<slug>` for a subscription to one package, category or repository owner. A feed contains up to 40 recent entries.
+Append `.xml` for RSS or `.atom.xml` for Atom to `/feed`, `/feed/packages`, `/feed/releases`, `/feed/nimony` or `/feed/weekly`. Use `/feed/pkg/<id>`, `/feed/tag/<slug>` and `/feed/author/<slug>` for a subscription to one package, category or repository owner. A feed contains up to 40 recent entries. When several packages share a repository ID and release tag, combined feeds list that release once. Each package feed keeps its own entry.
 
 Package pages provide copyable Markdown for `/badge/<id>/<metric>.svg`. Metrics are `version`, `used`, `nim`, `docs`, `coverage`, `dependencies` and `builds`. The build badge only lists compilers with a successful compilation at the current commit.
 

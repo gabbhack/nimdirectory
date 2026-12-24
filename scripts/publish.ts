@@ -12,7 +12,7 @@ interface Event {
   url: string;
   description: string;
   id?: string;
-  release?: boolean;
+  releaseKey?: string;
   commit?: boolean;
 }
 interface Context {
@@ -33,9 +33,16 @@ const recent = (a: Event, b: Event) => b.date.localeCompare(a.date) || a.title.l
 
 export function feeds({ origin, day }: Pick<Context, 'origin' | 'day'>, path: string, title: string, events: Event[]) {
   const name = xml('Nim Directory · ' + title);
+  const releases = new Set<string>();
   const items = events
     .filter((e) => /^\d{4}-\d\d-\d\d$/.test(e.date) && e.date <= day)
     .sort(recent)
+    .filter(({ releaseKey }) => {
+      if (!releaseKey) return true;
+      if (releases.has(releaseKey)) return false;
+      releases.add(releaseKey);
+      return true;
+    })
     .slice(0, 40);
   const url = (e: Event) => xml(origin + e.url);
   const identifier = (e: Event) => xml(origin + (e.id || e.url));
@@ -74,7 +81,7 @@ function eventsFor(p: AnalyticsPackage) {
     url: url + '#releases',
     id: url + '#release-' + encodeURIComponent(r.tag),
     description: p.summary,
-    release: true,
+    releaseKey: (p.activity.repoId || url) + ':' + r.tag,
   }));
   if (p.registered) items.push({ date: p.registered, title: 'New package · ' + p.name, url, description: p.summary });
   if (p.updated)
@@ -215,7 +222,7 @@ export function publish(context: Context, { analytics, categories, authors, week
         ? r.tag
         : '~' + createHash('sha256').update(r.tag).digest('hex');
       const path = '/versions/' + p.id + '/' + key + '.html';
-      const doc = p.docVersions.find((v) => v.version === r.tag.replace(/^v/, ''));
+      const doc = p.docVersions.find((v) => v.version === r.tag.replace(/^v/i, ''));
       const label = p.name + ' ' + r.tag;
       const description = (r.prerelease ? 'Pre-release' : 'Stable release') + ' published ' + r.date + '. ' + p.summary;
       page(
@@ -254,8 +261,8 @@ export function publish(context: Context, { analytics, categories, authors, week
   collection(authors, 'author');
   const news: [string, string, Event[]][] = [
     ['/feed', 'Packages and releases', all.filter((e) => !e.commit).concat(weekly)],
-    ['/feed/packages', 'New packages', all.filter((e) => !e.release && !e.commit)],
-    ['/feed/releases', 'Releases', all.filter((e) => e.release)],
+    ['/feed/packages', 'New packages', all.filter((e) => !e.releaseKey && !e.commit)],
+    ['/feed/releases', 'Releases', all.filter((e) => e.releaseKey)],
     ['/feed/nimony', 'Nimony', packages.filter((p) => p.nimony).flatMap((p) => events.get(p.id) || [])],
     ['/feed/weekly', 'Nim Weekly', weekly],
   ];
