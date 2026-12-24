@@ -213,6 +213,41 @@ const topic = (name: string) => ({
   unlisted: true,
 });
 
+async function observeHistory(date: number, sources: SourcePackage[], previous?: Stats) {
+  const day = '2026-12-' + date;
+  const { stats } = await Effect.runPromise(prepareCatalog(sources, day + 'T00:00:00Z', previous, false));
+  return decodeStats(JSON.parse(JSON.stringify(stats)), day);
+}
+
+test('a cached manifest can identify a new library before the first resolved graph', async () => {
+  const lib = { name: 'lib' };
+  const app = { name: 'app', manifest: { name: 'app.nimble', text: 'requires "lib"' } };
+  const before = await observeHistory(26, [app]);
+  const sunday = await observeHistory(27, [lib, { ...app, manifestLookupFailed: true }], before);
+  const monday = await observeHistory(28, [lib, { name: 'app', manifestLookupFailed: true }], sunday);
+  assert.deepEqual(monday.packages?.app.graph, before.packages?.app.graph);
+  assert.deepEqual(monday.packages?.lib.weekly, [['2026-12-27', 1, 0, null, 4]]);
+  const recovered = await observeHistory(29, [lib, app], monday);
+  assert.deepEqual(recovered.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+  assert.equal(recovered.hiddenDependencies, undefined);
+  const removed = await observeHistory(29, [lib, { name: 'app' }], monday);
+  assert.deepEqual(removed.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 0]);
+  assert.equal(removed.hiddenDependencies, undefined);
+});
+
+test('a new consumer can identify an unavailable library before its first resolved graph', async () => {
+  const id = 'nimony~team~lib';
+  const lib = { ...topic('lib'), manifest: { name: 'lib.nimble', text: '' } };
+  const app = { ...topic('app'), manifest: { name: 'app.nimble', text: 'requires "gh:team/lib"' } };
+  const sunday = await observeHistory(27, [lib]);
+  const monday = await observeHistory(28, [app, { ...topic('lib'), manifestLookupFailed: true }], sunday);
+  const tuesday = await observeHistory(29, [lib, { ...topic('app'), manifestLookupFailed: true }], monday);
+  assert.deepEqual(tuesday.packages?.[id].weekly, sunday.packages?.[id].weekly);
+  const recovered = await observeHistory(30, [lib, app], tuesday);
+  assert.deepEqual(recovered.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-30', 1]);
+  assert.equal(recovered.hiddenDependencies, undefined);
+});
+
 test('a compiler alias or direct URL can hide a Nimony sibling during an outage', async () => {
   const id = 'nimony~team~compiler';
   const registry = [{ name: 'nim' }, { name: 'compiler', alias: 'nim' }, { name: 'other' }];
