@@ -121,6 +121,7 @@ export function consumers(pkg: Package, byId: ReadonlyMap<string, Package>, cuto
 
 interface HistoryContext {
   packages: Package[];
+  unlistedFailures?: string[];
   byId: Map<string, Package>;
   stats: Stats;
   day: string;
@@ -155,11 +156,12 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     maintenance: 0,
   };
   // An unreadable or stale manifest must not lock a spurious change into the first sample of the week.
-  const uncertain = new Set<string>();
+  const lastDependencies = (id: string) => packageHistory[id]?.graph?.at(-1)?.[1] ?? [];
+  const uncertain = new Set(context.unlistedFailures?.flatMap(lastDependencies));
   for (const pkg of context.packages) {
     const unreadable = (pkg.manifestName || pkg.manifestLookupFailed) && !pkg.hasManifest;
     if (!unreadable && pkg.cachedManifestAt === undefined) continue;
-    const previous = packageHistory[pkg.id]?.graph?.at(-1)?.[1] ?? [];
+    const previous = lastDependencies(pkg.id);
     const cached = dependencyIds(pkg);
     for (const id of previous) if (!cached.has(id)) uncertain.add(id);
     for (const id of cached) if (!previous.includes(id)) uncertain.add(id);

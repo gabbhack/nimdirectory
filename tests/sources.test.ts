@@ -1,8 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { Effect, Layer } from 'effect';
+import { sourceLayer, Sources } from '../scripts/build.ts';
+import { projects } from '../scripts/docs-worker.ts';
 import { Http, HttpError, httpLive, maxBytes } from '../scripts/files.ts';
+import type { Stats } from '../scripts/history.ts';
 import { prepareCatalog } from '../scripts/prepare.ts';
 import { decodeSources, enrichRaw, includeSource, loadRegistry, sourceCache } from '../scripts/sources.ts';
 
@@ -64,6 +69,53 @@ const topicProject = (name: string) => ({
   private: false,
   archived: false,
   fork: false,
+});
+
+test('a failed unlisted lookup defers adoption on collection and replay without publishing the project', async (t) => {
+  const cwd = process.cwd();
+  const env = process.env;
+  const root = mkdtempSync(join(tmpdir(), 'nim-unlisted-'));
+  t.after(() => {
+    process.chdir(cwd);
+    process.env = env;
+    rmSync(root, { recursive: true, force: true });
+  });
+  process.env = { ...env, NIMDIR_GITHUB: '0' };
+  let manifest: Response;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) => {
+    if (url.endsWith('packages.json')) return Response.json([{ name: 'lib' }]);
+    if (url.includes('/search/repositories')) return Response.json({ items: [topicProject('app')] });
+    if (url.endsWith('/app.nimble')) return manifest;
+    return new Response(null, { status: 404 });
+  });
+  const load = Effect.flatMap(Sources, (s) => s.load);
+  const observe = async (day: string, response: Response, previous?: Stats) => {
+    process.chdir(mkdtempSync(join(root, day)));
+    manifest = response;
+    const asOfUtc = day + 'T00:00:00Z';
+    const live = sourceLayer({ mode: 'collect', asOfUtc, origin: 'https://directory.example', github: false });
+    const rows = await Effect.runPromise(Effect.provide(load, live));
+    const catalog = await Effect.runPromise(prepareCatalog(rows, asOfUtc, previous, false));
+    const replay = decodeSources(JSON.parse(readFileSync('.cache/sources.json', 'utf8')));
+    assert.deepEqual(await Effect.runPromise(prepareCatalog(replay, asOfUtc, previous, false)), catalog);
+    return { ...catalog, scheduled: projects(replay).map((p) => p.id) };
+  };
+  const sunday = await observe('2026-12-27', new Response('requires "lib"'));
+  assert.deepEqual(sunday.scheduled, ['nimony~team~app']);
+  assert.equal(sunday.stats.packages?.lib.weekly?.at(-1)?.[1], 1);
+  const monday = await observe('2026-12-28', new Response(null, { status: 503 }), sunday.stats);
+  assert.deepEqual(
+    monday.packages.map((p) => p.id),
+    ['lib'],
+  );
+  assert.deepEqual(monday.scheduled, []);
+  assert.deepEqual(monday.stats.registry?.at(-1), ['2026-12-28', 1, 0]);
+  assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+  const tuesday = await observe('2026-12-29', new Response('requires "lib"'), monday.stats);
+  assert.deepEqual(tuesday.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+  const absent = await observe('2026-12-28', new Response(null, { status: 404 }), sunday.stats);
+  assert.deepEqual(absent.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
 });
 
 test('preserve fresh topic matches and recover only missing discovery data in either topic order', async (t) => {
