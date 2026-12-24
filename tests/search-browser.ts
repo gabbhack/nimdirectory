@@ -93,8 +93,9 @@ export async function testProgressiveSearch(page: Page) {
   await page.locator('a[data-view=packages]').click();
   await order();
 
-  // Keep the expected HTTP 503 out of the main tab's console checks.
+  // Keep expected HTTP 503s out of the main tab's console checks.
   const retry = await page.context().newPage();
+  const entry = '**/pagefind/pagefind-entry.json*';
   try {
     let reads = 0;
     const retryStatus = retry.locator('#status');
@@ -116,33 +117,54 @@ export async function testProgressiveSearch(page: Page) {
     await retryInput.fill('canvas');
     await retryStatus.filter({ hasText: '3 results' }).waitFor();
     assert.equal(reads, 2);
+
+    // Let the real Pagefind worker see the failed metadata request.
+    let metadataReads = 0;
+    await retry
+      .context()
+      .route(entry, (route) => (++metadataReads === 1 ? route.fulfill({ status: 503 }) : route.continue()));
+    await retry.goto('/?q=canvas');
+    await retryStatus.filter({ hasText: '2 results · README search unavailable' }).waitFor();
+    assert.equal(metadataReads, 1);
+    await retryInput.fill('intentionally');
+    await retry.waitForURL(/q=intentionally/);
+    await retryStatus.filter({ hasText: /result|No packages/ }).waitFor();
+    assert.equal(await retryStatus.textContent(), '1 result');
+    await retry.locator('.excerpt mark').first().waitFor();
+    assert.equal(await retry.locator('.package-link').getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
+    await retryInput.fill('canvas');
+    await retryStatus.filter({ hasText: '3 results' }).waitFor();
+    assert.equal(metadataReads, 2);
+
+    const catalog = Array.from({ length: 48 }, (_, i) => ({ id: 'pkg' + i, name: 'pkg' + i, tags: [] }));
+    const initial = { all: catalog.slice(0, 25), nimony: [] };
+    let initialReads = 0;
+    let catalogReads = 0;
+    await retry.route('**/js/initial.json', (route) =>
+      route.fulfill(++initialReads === 1 ? { status: 503 } : { json: initial }),
+    );
+    await retry.route('**/js/packages.json', (route) =>
+      route.fulfill(++catalogReads === 1 ? { status: 503 } : { json: catalog }),
+    );
+    await retry.goto('/');
+    await retryStatus.filter({ hasText: 'Could not load packages.' }).waitFor();
+    assert.match((await retryStatus.textContent())!, /Enter/);
+    await retryInput.press('Enter');
+    const more = retry.locator('#more');
+    await more.waitFor();
+    assert.equal(initialReads, 2);
+    assert.equal(await retryStatus.textContent(), '');
+    await more.click();
+    await retryStatus.filter({ hasText: 'Could not load more packages.' }).waitFor();
+    assert.match((await retryStatus.textContent())!, /Show more packages/);
+    assert.equal(await retry.locator('.card').count(), 24);
+    assert.equal(catalogReads, 1);
+    await more.click();
+    await retry.locator('.card').nth(47).waitFor();
+    assert.equal(catalogReads, 2);
+    assert.equal(await retryStatus.textContent(), '');
   } finally {
+    await retry.context().unroute(entry);
     await retry.close();
   }
-
-  // Only the second catalog lookup may succeed. Later queries must reuse it.
-  await page.route(
-    '**/pagefind/pagefind.js',
-    (route) =>
-      route.fulfill({
-        contentType: 'text/javascript',
-        body: `import { search as run } from './pagefind.js?real';
-          let reads = 0;
-          export function search(q, options) {
-            if (q === null && ++reads !== 2) throw Error('Unavailable');
-            return run(q, options);
-          }`,
-      }),
-    { times: 1 },
-  );
-  await page.goto('/?q=canvas');
-  await status.filter({ hasText: '2 results · README search unavailable' }).waitFor();
-  await input.fill('intentionally');
-  await page.waitForURL(/q=intentionally/);
-  await status.filter({ hasText: /result|No packages/ }).waitFor();
-  assert.equal(await status.textContent(), '1 result');
-  await page.locator('.excerpt mark').first().waitFor();
-  assert.equal(await links.first().getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
-  await input.fill('canvas');
-  await status.filter({ hasText: '3 results' }).waitFor();
 }

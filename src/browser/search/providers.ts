@@ -14,6 +14,7 @@ export interface Hit {
   data(): Promise<Fragment>;
 }
 interface Pagefind {
+  destroy(): Promise<void>;
   search(
     text: string | null,
     options?: { sort: { catalog: string }; filters: { catalogId: string } },
@@ -51,7 +52,11 @@ async function indexPackages(pagefind: Pagefind, packages: Package[]) {
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
   const catalogId = Array.from(digest, (b) => b.toString(16).padStart(2, '0')).join('');
   // Fetch only Pagefind IDs in canonical order, not thousands of excerpts.
-  const all = await pagefind.search(null, { sort: { catalog: 'asc' }, filters: { catalogId } });
+  const all = await pagefind.search(null, { sort: { catalog: 'asc' }, filters: { catalogId } }).catch(async (error) => {
+    // Pagefind keeps a failed initialization in its worker until the instance is destroyed.
+    await pagefind.destroy();
+    throw error;
+  });
   if (
     ids.length !== packages.length ||
     all.results.length !== ids.length ||
