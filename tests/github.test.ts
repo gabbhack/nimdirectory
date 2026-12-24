@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { type SourcePackage, enrichBatch, repository, sourceCache } from '../scripts/sources.ts';
+import { type SourcePackage, enrichBatch, includeSource, repository, sourceCache } from '../scripts/sources.ts';
 import { decodeGraph, githubFailure } from '../scripts/source-schema.ts';
 
 test('GitHub keeps partial lookups and classifies actionable errors before falling back to CLI text', () => {
@@ -33,6 +33,15 @@ test('GitHub keeps partial lookups and classifies actionable errors before falli
   }
   assert.equal(githubFailure(new Error('API rate limit exceeded')), 'limit');
   assert.equal(githubFailure(new Error('unexpected CLI failure')), undefined);
+  for (const response of [
+    { message: 'API rate limit exceeded' },
+    { errors: [{ message: 'failed' }, { message: 'API rate limit exceeded' }] },
+  ]) {
+    assert.throws(
+      () => decodeGraph(JSON.stringify(response)),
+      (e) => githubFailure(e) === 'limit',
+    );
+  }
 });
 
 const packages = (n: number): SourcePackage[] =>
@@ -97,6 +106,28 @@ test('GitHub reads a few changed blobs in the next metadata query, keeping fresh
   assert.equal(pkgs[1].readme?.text, 'cached');
   assert.equal(pkgs[1].stars, 1);
   assert.equal(pkgs[30].readme?.text, '# lib30');
+});
+
+test('only a verified public project keeps its listed manifest when the body is unavailable', async () => {
+  const rows = packages(5).map((p) => ({ ...p, unlisted: true }));
+  const entries = (i: number) => [{ ...file(i), name: `lib${i}.nimble` }];
+  const data = Object.fromEntries(
+    rows.map((_, i) => [`p${i}`, { ...meta(i), tree: { entries: i === 4 ? [] : entries(i) } }]),
+  );
+  await enrichBatch(rows, new Map(), async (fields) =>
+    fields[0].startsWith('p0:')
+      ? data
+      : {
+          pfile0: { ...contents(0), manifest: null },
+          pfile1: { ...contents(1), visibility: 'PRIVATE' },
+          pfile2: { ...contents(2), databaseId: 99 },
+          pfile3: null,
+        },
+  );
+  assert.deepEqual(rows.filter(includeSource), [rows[0]]);
+  assert.equal(rows[0].manifest?.name, 'lib0.nimble');
+  assert.equal(rows[0].manifest?.text, undefined);
+  assert(includeSource({ name: 'registered' }));
 });
 
 test('GitHub isolates a cold file batch and rejects private, moved, mismatched and truncated results', async () => {
