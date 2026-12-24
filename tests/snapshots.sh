@@ -23,6 +23,9 @@ gh() {
   esac
 }
 export -f gh
+[[ $(bash "$script" --revision-only) == "$revision" && ! -e .cache && ! -e .build ]]
+prefix=${refs/gh-pages/gh-pages-preview}
+[[ $(refs="$prefix" bash "$script" --revision-only) == bootstrap ]]
 [[ $(bash "$script" --docs-only) == "$revision" ]]
 [[ $(cat .cache/docs.json) == "$docs" && ! -e .build/restored-stats.json ]]
 echo newer > .cache/docs.json
@@ -48,7 +51,10 @@ if bash "$script" --docs-only 2> error.log; then exit 1; fi
 grep -q 'Missing published documentation' error.log
 if bash "$script" 2> error.log; then exit 1; fi
 grep -q 'Missing published history' error.log
-if refs='{}' bash "$script" 2> error.log; then exit 1; fi
+for malformed in '{}' '[{}]' '[{"ref":null}]' '[{"ref":"refs/heads/gh-pages-old"}]' '[null]'; do
+  if refs="$malformed" bash "$script" 2> error.log; then exit 1; fi
+  if refs="$malformed" bash "$script" --revision-only 2> error.log; then exit 1; fi
+done
 if refs='[{"ref":"refs/heads/gh-pages"}]' bash "$script" 2> error.log; then exit 1; fi
 if refs='[{"ref":"refs/heads/gh-pages","object":{"sha":""}}]' bash "$script" 2> error.log; then exit 1; fi
 [[ $(cat .cache/docs.json) == "$docs" && $(cat .build/restored-stats.json) == "$stats" ]]

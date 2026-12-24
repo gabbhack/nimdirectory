@@ -2,14 +2,19 @@
 # Only the last deployment can supply a history baseline.
 set -euo pipefail
 repo="repos/$GITHUB_REPOSITORY"
-mkdir -p .cache .build
-# Return the revision on stdout so jobs can reject a change of publication between restores.
+# Both restoration and deployment must distinguish an absent branch from an invalid reply.
 pages=$(gh api "$repo/git/matching-refs/heads/gh-pages" | jq -er '
-  if type != "array" then error("Invalid branch response") else . end
-  | map(select(.ref=="refs/heads/gh-pages"))
-  | if length == 0 then ""
-    elif length == 1 and (.[0].object.sha | test("^[0-9a-f]{40}$")) then .[0].object.sha
-    else error("Invalid published revision") end')
+  if type == "array" and all(.[];
+      (.ref | startswith("refs/heads/gh-pages")) and
+      (.object.sha | test("^[0-9a-f]{40}$")))
+  then map(select(.ref=="refs/heads/gh-pages"))
+  else error("Invalid branch response") end
+  | if length == 0 then "" elif length == 1 then .[0].object.sha else error("Multiple published revisions") end')
+if [[ ${1:-} == --revision-only ]]; then
+  echo "${pages:-bootstrap}"
+  exit 0
+fi
+mkdir -p .cache .build
 if [[ -z "$pages" ]]; then
   if [[ ${1:-} == --docs-only ]]; then
     echo '{"schema":1,"projects":[]}' > .cache/docs.json

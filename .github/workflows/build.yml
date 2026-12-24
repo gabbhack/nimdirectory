@@ -117,6 +117,7 @@ jobs:
           tar -czf directory.tar.gz -C dist .
           checksum=$(sha256sum directory.tar.gz)
           echo "checksum=$checksum" >> "$GITHUB_OUTPUT"
+          echo "SHA-256 $checksum" >> "$GITHUB_STEP_SUMMARY"
       - name: Save verified site for deployment or recovery
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -135,6 +136,9 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: directory-${{ github.run_id }}-${{ github.run_attempt }}
@@ -150,11 +154,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PREVIOUS: ${{ needs.documentation.outputs.revision }}
         run: |
-          refs="repos/$GITHUB_REPOSITORY/git/matching-refs/heads"
-          master=$(gh api "$refs/master" --jq '.[] | select(.ref=="refs/heads/master") | .object.sha')
-          pages=$(gh api "$refs/gh-pages" --jq '.[] | select(.ref=="refs/heads/gh-pages") | .object.sha')
+          master=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/master" --jq .object.sha)
           test "$master" = "$GITHUB_SHA"
-          test "${pages:-bootstrap}" = "$PREVIOUS"
+          test "$(bash scripts/restore-snapshots.sh --revision-only)" = "$PREVIOUS"
       - name: Publish to GitHub Pages
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
