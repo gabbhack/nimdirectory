@@ -57,6 +57,8 @@ try {
     performance.getEntriesByType('resource').map((r) => new URL(r.name).pathname),
   );
   assert(homeFiles.includes('/js/initial.json'));
+  const exampleModules = ['/js/discover-examples.js', '/js/discover-imports.js'];
+  for (const path of exampleModules) assert(!homeFiles.includes(path), path);
   assert(
     !homeFiles.some((path) =>
       /(packages|symbols|symbolLinks|examples|stats)\.json|previews\/|pagefind\/|dependency-tree\.js|fuse\.js|highlight-nim\.js/.test(
@@ -173,6 +175,19 @@ try {
   assert.equal(new URL(page.url()).searchParams.has('full'), false);
   await $('.card p mark').first().waitFor();
   assert.equal(await $('.card p mark').first().textContent(), 'intentionally');
+  const packageURL = page.url();
+  const examplesURL = new URL(packageURL);
+  examplesURL.searchParams.set('view', 'examples');
+  await Promise.all([
+    ...exampleModules.map((path) => page.waitForRequest('**' + path)),
+    $('a[data-view=examples]').click(),
+  ]);
+  await $('.example').first().waitFor();
+  assert.equal(page.url(), examplesURL.href);
+  await page.goBack();
+  await $('.card p mark').first().waitFor();
+  assert.equal(page.url(), packageURL);
+  assert.equal(await search.inputValue(), 'intentionally');
   await page.reload();
   await $('.card .excerpt').click();
   await page.waitForURL(/pkg\/canvas.html/);
