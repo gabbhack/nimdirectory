@@ -36,7 +36,7 @@ jobs:
         with:
           nim-version: '2.4.4'
           parent-nim-install-directory: ${{ runner.temp }}
-      - run: npm ci --ignore-scripts
+      - run: npm ci --ignore-scripts --no-audit
       - name: Audit npm dependencies including development tools
         run: npm audit --include=dev --audit-level=high
       - name: Verify npm registry signatures and available provenance attestations
