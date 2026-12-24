@@ -1,6 +1,6 @@
 import { Schema } from 'effect';
 import { readFileSync, mkdirSync, renameSync, writeFileSync } from 'node:fs';
-import { packageId, type Package } from './packages.ts';
+import { directDependencies, packageId, parseDependency, type Package } from './packages.ts';
 import { validId, validName } from '../src/browser/package-id.ts';
 import { decodeStats, type Stats } from './history.ts';
 import { details } from './history-schema.ts';
@@ -144,20 +144,45 @@ export function decodeSnapshot(value: unknown, origin: string): Snapshot {
   const stats = decodeStats(raw.stats, day);
   const packages = raw.packages;
   if (!packages.length || packages.length !== stats.coverage?.packages) throw Error('Incomplete snapshot');
-  const ids = new Set(packages.map((p) => p.id));
+  const reverse = new Map(packages.map((p) => [p.id, new Map<string, string>()]));
   for (const [i, p] of packages.entries()) {
     if (
-      p.dependencies.some((dep) => dep.id !== (dep.resolvedId ?? '') || (dep.id && !ids.has(dep.id))) ||
-      p.dependents.some((dep) => !ids.has(dep.id))
+      p.requires.length !== p.dependencies.length ||
+      (!p.hasManifest && p.dependencies.length > 0) ||
+      p.dependencies.some((dep, j) => {
+        const parsed = parseDependency(dep.raw);
+        return (
+          dep.raw !== p.requires[j] ||
+          dep.text !== dep.raw ||
+          dep.name !== parsed.name ||
+          dep.constraint !== parsed.constraint ||
+          dep.kind !== (dep.id.toLowerCase() === 'nim' ? 'compiler' : parsed.kind) ||
+          dep.id !== (dep.resolvedId ?? '') ||
+          dep.id === p.id ||
+          (dep.id && !reverse.has(dep.id))
+        );
+      })
     )
       throw Error('Invalid snapshot edge: ' + p.id);
+    const { resolved, unresolved } = directDependencies(p.dependencies);
+    for (const id of resolved) reverse.get(id)?.set(p.id, p.name);
     if (
       p.id !== packageId(p) ||
       (i && p.id <= packages[i - 1].id) ||
       !stats.packages?.[p.id] ||
-      p.declaredDirect !== p.resolvedDirect + p.unresolvedDirect
+      p.resolvedDirect !== resolved.size ||
+      p.unresolvedDirect !== unresolved.size ||
+      p.declaredDirect !== resolved.size + unresolved.size
     )
       throw Error('Invalid snapshot package: ' + p.id);
+  }
+  for (const p of packages) {
+    const expected = reverse.get(p.id);
+    if (!expected || expected.size !== p.dependents.length) throw Error('Invalid snapshot edge: ' + p.id);
+    for (const { id, text } of p.dependents) {
+      if (expected.get(id) !== text) throw Error('Invalid snapshot edge: ' + p.id);
+      expected.delete(id);
+    }
   }
   return {
     ...raw,
