@@ -177,10 +177,10 @@ test('a failed raw lookup across Monday leaves adoption open for the first succe
   t.mock.method(globalThis, 'fetch', async (url: string) =>
     url.endsWith('.nimble') ? manifest : new Response(null, { status: 404 }),
   );
-  const observe = async (day: string, response: Response, previous?: Stats) => {
+  const observe = async (day: string, response: Response, previous?: Stats, cache = sourceCache([])) => {
     manifest = response;
     const rows = decodeSources([{ name: 'lib' }, app]);
-    await Effect.runPromise(Effect.provide(enrichRaw(rows, new Map()), httpLive));
+    await Effect.runPromise(Effect.provide(enrichRaw(rows, cache), httpLive));
     return Effect.runPromise(prepareCatalog(decodeSources(rows), day + 'T00:00:00Z', previous, false));
   };
   const sunday = await observe('2026-12-27', new Response('requires "lib"'));
@@ -196,6 +196,13 @@ test('a failed raw lookup across Monday leaves adoption open for the first succe
   const absent = await observe('2026-12-28', new Response(null, { status: 404 }), sunday.stats);
   assert.equal(absent.packages[0].hasManifest, false);
   assert.deepEqual(absent.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  const old = sourceCache([
+    { ...app, manifest: { name: 'app.nimble', text: 'requires "lib"', observedAt: '2026-12-27T00:00:00Z' } },
+  ]);
+  const stale = await observe('2026-12-28', new Response(null, { status: 503 }), absent.stats, old);
+  assert.equal(stale.packages[0].cachedManifestAt, '2026-12-27T00:00:00Z');
+  const confirmed = await observe('2026-12-29', new Response(null, { status: 404 }), stale.stats);
+  assert.deepEqual(confirmed.stats.packages?.lib.weekly, absent.stats.packages?.lib.weekly);
 });
 
 test('a failed Nimony sibling lookup defers weekly adoption with or without a cached manifest', async (t) => {
@@ -232,9 +239,13 @@ test('a failed Nimony sibling lookup defers weekly adoption with or without a ca
       appStatus = status;
       const rows = decodeSources([{ name: 'lib' }, { name: 'other' }, ...siblings, topic('app')]);
       await Effect.runPromise(Effect.provide(enrichRaw(rows, cache), httpLive));
-      return (await Effect.runPromise(prepareCatalog(rows, day + 'T00:00:00Z', previous, false))).stats;
+      const time = day === previous?.coverage?.day ? 'T20:00:00Z' : 'T00:00:00Z';
+      const { stats } = await Effect.runPromise(prepareCatalog(rows, day + time, previous, false));
+      return decodeStats(JSON.parse(JSON.stringify(stats)), day);
     };
     const sunday = await observe('2026-12-27', fresh);
+    const evening = await observe('2026-12-27', 503, sunday);
+    const switched = await observe('2026-12-28', fresh, evening, 503);
     const monday = await observe('2026-12-28', 503, sunday);
     const repeated = await observe('2026-12-29', 503, monday);
     const recovered = await observe('2026-12-30', fresh, repeated);
@@ -244,11 +255,14 @@ test('a failed Nimony sibling lookup defers weekly adoption with or without a ca
     const app = 'nimony~team~app';
     const expected = fresh === 'nimble' ? local : fallback;
     assert.deepEqual(sunday.packages?.[app].graph?.at(-1)?.[1], expected);
+    assert.deepEqual(evening.packages?.[app].graph, [['2026-12-27', cached === 'nimble' ? local : fallback, 4]]);
+    assert.deepEqual(switched.hiddenDependencies, { [app]: expected.filter((id) => id !== 'other') });
+    for (const result of [sunday, resumed, recovered, removed]) assert.equal(result.hiddenDependencies, undefined);
     assert.deepEqual(monday.packages?.[app].graph?.at(-1)?.[1], cached === 'nimble' ? local : fallback);
     assert.deepEqual(alternating.packages?.[app].graph, monday.packages?.[app].graph);
     assert.equal(monday.coverage?.manifests, 1);
     for (const id of ['lib', 'nimony~team~lib', 'nimony~team~helper']) {
-      for (const outage of [monday, repeated, alternating])
+      for (const outage of [switched, monday, repeated, alternating])
         assert.deepEqual(outage.packages?.[id].weekly, sunday.packages?.[id].weekly);
       const count = expected.includes(id) ? 1 : 0;
       for (const result of [recovered, resumed])
@@ -709,6 +723,7 @@ test('prepared statistics validate nested rows and belong to this exact UTC snap
   assert(decoded.packages && Object.hasOwn(decoded.packages, '__proto__'));
   assert.throws(() => decodeStats(raw, '2026-03-03'), /Stale/);
   assert.throws(() => decodeStats({ ...stats, schema: undefined }, day));
+  assert.throws(() => decodeStats({ ...stats, hiddenDependencies: { lib: [null] } }, day));
   assert.throws(() => decodeStats({ ...stats, coverage: { ...stats.coverage, manifests: '1' } }, day));
   const base = stats.history[1];
   for (const fields of [
