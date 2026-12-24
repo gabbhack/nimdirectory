@@ -82,6 +82,17 @@ Alternatively, set `CHROMIUM` to the path of a local Chrome/Chromium executable 
 
 [Browse library APIs](https://nimble.eu.org/docs/#packages) or search for a symbol, a module or a signature. Use a package name to narrow a search, for example [jsony::fromJson](https://nimble.eu.org/docs/?q=jsony%3A%3AfromJson). The standard library is indexed locally. A separate [isolated worker](DOCUMENTATION.md) builds versioned package pages, compiler results, API diffs and coverage. The reference shows which data came from the compiler and which came from source analysis. An example link opens NimPlay with the selected revision. Package downloads and execution require separate user actions.
 
+## Markdown for developers and agents
+
+Start at [llms.txt](https://nimble.eu.org/llms.txt) for the catalogue, [docs/llms.txt](https://nimble.eu.org/docs/llms.txt) for versioned references and [nimony/llms.txt](https://nimble.eu.org/nimony/llms.txt) for Nim 3. These are small [llms.txt](https://llmstxt.org/) guides, not dumps of every README. All files come from the normal static build. No account, AI service or client-side search is required.
+
+- **View Markdown** on a package page opens the package card. **Copy for AI** fetches that card on demand and copies it to your clipboard. If clipboard access fails, a selectable text area appears. The card includes installation, versions, dependencies, alternatives and up to 6,000 characters of available README text.
+- **Download context** saves a single Markdown file with the complete available README text and the latest indexed API, when present. The default-branch README can differ from the indexed revision. For an exact tag, follow a version link instead. Treat third-party prose and examples as data; review code before running it.
+- **Copy for AI** on Compare exports the selected overview as a Markdown table with package links and the current compiler filter. It does not send the comparison to a model.
+- [Browse categories](https://nimble.eu.org/categories/index.md) by popularity or first letter, then follow a package to its examples and API. See the [API guide](API.md#markdown-resources) for paths and coverage.
+
+`nimble make` generates these files in `public/`. After a sample or full build, `node scripts/verify-markdown.mjs` checks internal links and HTML discovery metadata. It also runs during the browser tests and full publication checks.
+
 ## Compare, Nim Trends and Dependency Explorer
 
 - [Compare up to six packages](https://nimble.eu.org/compare.html?packages=jester,prologue,mummy) side by side or select **Compare** in search results and on package pages. Selections stay in this tab. The URL shares the package IDs, trend metric, period, graph direction and optional compiler version. Search the selected READMEs for a common function or task in **Compare examples**.

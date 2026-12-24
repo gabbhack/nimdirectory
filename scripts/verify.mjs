@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { verifyMarkdown } from './verify-markdown.mjs';
 import { catalogId } from './catalog.mjs';
 
 const origin = 'https://' + readFileSync('public/CNAME', 'utf8').trim();
@@ -32,6 +33,7 @@ for (const page of [readFileSync('public/index.html', 'utf8'), analytics]) {
 
 const api = JSON.parse(readFileSync('public/api/v1/packages.json'));
 assert.deepEqual(api.map(p => p.id).sort(), ordered, 'API and catalogue disagree');
+verifyMarkdown();
 const hosted = api.filter(p => p.id !== 'std' && (p.docStatus === 'full' || p.docStatus === 'source'));
 assert(hosted.length, 'Missing hosted package documentation');
 const docsIndex = readFileSync('public/docs/index.html', 'utf8');

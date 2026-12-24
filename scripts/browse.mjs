@@ -39,7 +39,7 @@ export function browse({ packages, stats }) {
         ${p.docUrl ? ` · <a href="${esc(p.docUrl)}">Documentation</a>` : ''}
         ${p.examples.length ? ` · <a href="${esc(p.examplesUrl)}">${p.examples.length} examples</a>` : ''}
         · <a href="/compare.html?packages=${p.id}${match ? ',' + match.id : ''}">Compare with Nim</a></small></li>`;
-    }).join('')}</ul></article>`, { style: '/css/insights.css', image: '/previews/nimony.jpg' });
+    }).join('')}</ul></article>`, { markdown: true, style: '/css/insights.css', image: '/previews/nimony.jpg' });
 
   page('/404.html', 'Page not found', 'Search for another package in the directory.', `
     <article class="about"><h1>Page not found</h1>

@@ -5,6 +5,7 @@ import { publish } from './publish.mjs';
 import { buildInsights, ownerKey, slug } from './insights.mjs';
 import { buildCompare } from './compare.mjs';
 import { buildDiscovery } from './discover.mjs';
+import { buildLlms } from './llms.mjs';
 import { buildDocs } from './docs.mjs';
 import { previews, write } from './site.mjs';
 import { updatePackageHistory } from './history.mjs';
@@ -27,6 +28,7 @@ for (const row of JSON.parse(readFileSync('.cache/catalog.json'))) {
 buildDiscovery(context);
 buildCompare(context);
 const insights = buildInsights({ ...context, feeds: true });
+buildLlms(context, insights);
 publish(context, insights);
 browse(context);
 buildFollowing(context);

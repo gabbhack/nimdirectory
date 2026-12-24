@@ -19,6 +19,11 @@ export async function testCompare(page) {
   await $('#compare-nim').blur();
   assert.equal(await page.evaluate(() => localStorage.getItem('nimVersion')), '1.6.8');
   assert.match(await $('#compare-table').innerText(), /Requires newer Nim/);
+  await $('#compare-copy').click();
+  await $('#compare-status').getByText('Markdown copied.').waitFor();
+  const markdown = await page.evaluate(() => navigator.clipboard.readText());
+  assert.match(markdown, /canvas\.md.*colors\.md/);
+  assert.match(markdown, /Nim 1\.6\.8 \| Requires newer Nim/);
   await $('#compare-period').selectOption('all');
   await $('#compare-metric').selectOption('releases');
   await $('#compare-chart summary').click();

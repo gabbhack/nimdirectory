@@ -3,12 +3,13 @@ import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { apiDiff, modulePath, standardLibrary } from './docs-data.mjs';
 import { esc, packageLink, page, write } from './site.mjs';
 import { repository, webUrl } from './sources.mjs';
+import { writeDocsIndex, writeReference } from './docs-markdown.mjs';
 import { buildHighlighter, description, nim } from './highlight.mjs';
 
 const status = { full: 'Compiler documentation', source: 'Source index', failed: 'Build failed' };
 const kinds = { proc: 'Procedures', func: 'Functions', method: 'Methods', type: 'Types', template: 'Templates', macro: 'Macros',
   iterator: 'Iterators', const: 'Constants', var: 'Variables', let: 'Bindings', converter: 'Converters' };
-const options = { style: '/css/docs.css', script: '/js/docs.js' };
+const options = { markdown: true, style: '/css/docs.css', script: '/js/docs.js' };
 const versionPath = (pkg, version) => '/docs/' + pkg.id + '/' + version + '/';
 const hash = text => createHash('sha256').update(text).digest('hex').slice(0, 12);
 const search = '<form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form>';
@@ -127,16 +128,18 @@ function modulePage(pkg, revisions, rev, mod) {
     </article></div></div>`, options);
 }
 
-function render(pkg, data) {
+function render(origin, pkg, data) {
   const versions = data.map(revision => prepare(pkg, revision))
     .sort((a, b) => b.version.localeCompare(a.version, 'en', { numeric: true }));
   const current = versions.find(v => v.version !== 'devel' && v.symbols.length) || versions.find(v => v.symbols.length) || versions[0];
   const latest = versionPath(pkg, 'latest');
-  pkg.docVersions = versions.map(({ version, commit, url, coverage, status }) => ({ version, commit, url, coverage, status }));
+  pkg.docVersions = versions.map(({ version, commit, url, coverage, status }) =>
+    ({ version, commit, url, markdown: url + 'index.md', coverage, status }));
   pkg.builds = versions.flatMap(v => v.builds.map(b => ({ ...b, version: v.version, commit: v.commit, coverage: v.coverage })));
   Object.assign(pkg, { docUrl: latest, docStatus: current.status, symbols: current.symbols, documented: current.documented, coverage: current.coverage });
   for (const [i, revision] of versions.entries()) {
     const previous = versions.slice(i + 1).find(v => v.symbols.length);
+    writeReference(origin, pkg, revision, previous, revision === current ? latest : '');
     overview(pkg, versions, revision, previous, revision.url);
     if (revision === current) overview(pkg, versions, revision, previous, latest);
     for (const mod of revision.modules) modulePage(pkg, versions, revision, mod);
@@ -144,7 +147,7 @@ function render(pkg, data) {
   return pkg;
 }
 
-export async function buildDocs({ packages, byId }) {
+export async function buildDocs({ packages, byId, origin }) {
   buildHighlighter();
   const file = '.cache/docs.json';
   const cache = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { schema: 1, projects: [] };
@@ -163,14 +166,15 @@ export async function buildDocs({ packages, byId }) {
   const standard = [std];
   if (cache.std?.version === '2.2.4' && std.version !== cache.std.version && /^[0-9a-f]{40}$/.test(cache.std.commit) &&
       cache.std.modules.every(m => modulePath.test(m.path))) standard.push(cache.std);
-  const projects = [render({ id: 'std', name: 'Standard library', url: 'https://github.com/nim-lang/Nim' }, standard)];
+  const projects = [render(origin, { id: 'std', name: 'Standard library', url: 'https://github.com/nim-lang/Nim' }, standard)];
   for (const record of cache.projects) {
     const pkg = byId.get(record.id);
     if (!pkg || pkg.id === 'std' || pkg.docVersions.length || repository(pkg).repo?.toLowerCase() !== record.repo.toLowerCase()) continue;
     const versions = record.versions.filter(v => /^(?:devel|\d+(?:\.\d+){1,3})$/.test(v.version) &&
       /^[0-9a-f]{40}$/.test(v.commit) && Object.hasOwn(status, v.status) && v.modules.every(m => modulePath.test(m.path)));
-    if (versions.length) projects.push(render(pkg, versions));
+    if (versions.length) projects.push(render(origin, pkg, versions));
   }
+  writeDocsIndex(origin, projects);
   const symbols = projects.flatMap(p => p.symbols);
   write('/js/symbols.json', symbols);
   const hosted = projects.filter(p => p.id !== 'std' && p.symbols.length).sort((a, b) => a.name.localeCompare(b.name));
