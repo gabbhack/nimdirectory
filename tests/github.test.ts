@@ -109,10 +109,10 @@ test('GitHub reads a few changed blobs in the next metadata query, keeping fresh
 });
 
 test('only a verified public project keeps its listed manifest when the body is unavailable', async () => {
-  const rows = packages(5).map((p) => ({ ...p, unlisted: true }));
+  const rows = packages(6).map((p) => ({ ...p, unlisted: true }));
   const entries = (i: number) => [{ ...file(i), name: `lib${i}.nimble` }];
   const data = Object.fromEntries(
-    rows.map((_, i) => [`p${i}`, { ...meta(i), tree: { entries: i === 4 ? [] : entries(i) } }]),
+    rows.map((_, i) => [`p${i}`, { ...meta(i), tree: { entries: i === 5 ? [] : entries(i) } }]),
   );
   await enrichBatch(rows, new Map(), async (fields) =>
     fields[0].startsWith('p0:')
@@ -122,11 +122,13 @@ test('only a verified public project keeps its listed manifest when the body is 
           pfile1: { ...contents(1), visibility: 'PRIVATE' },
           pfile2: { ...contents(2), databaseId: 99 },
           pfile3: null,
+          pfile4: { ...contents(4), manifest: { oid: file(4).oid, text: '' } },
         },
   );
-  assert.deepEqual(rows.filter(includeSource), [rows[0]]);
+  assert.deepEqual(rows.filter(includeSource), [rows[0], rows[4]]);
   assert.equal(rows[0].manifest?.name, 'lib0.nimble');
   assert.equal(rows[0].manifest?.text, undefined);
+  assert.equal(rows[4].manifest?.text, '');
   assert(includeSource({ name: 'registered' }));
 });
 
