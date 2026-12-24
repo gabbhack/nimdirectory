@@ -37,6 +37,7 @@ npm run check
 bash tests/snapshots.sh
 npm test
 NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
+node scripts/baseline.ts dist .build/fixture.json tests/baseline.json
 npm run test:browser  # set CHROMIUM for a local executable
 ```
 

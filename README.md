@@ -80,6 +80,7 @@ npm run check  # TypeScript, Astro, type-aware Oxlint, Stylelint and Prettier
 bash tests/snapshots.sh
 npm test
 NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
+node scripts/baseline.ts dist .build/fixture.json tests/baseline.json
 CHROMIUM=$(command -v chromium) npm run test:browser
 ```
 
@@ -87,6 +88,8 @@ Run `npm run lint` for type-aware TypeScript and CSS checks. Warnings fail the c
 Use `npm run format` to apply Prettier, including Astro templates. `npm run format:check`
 checks formatting without modifying files. All checks run as part of `npm run check`.
 
+`tests/baseline.json` pins selected URLs, anchors, API values, release tags and search order
+for the offline fixture only. Review any changes to these facts by hand.
 Browser tests use Python 3, Chromium and the public Nim client. Run `npm run verify`
 only after a full build, before compressing history. Pull requests use offline checks.
 Only [Build on master](.github/workflows/build.yml) can publish to GitHub Pages.
