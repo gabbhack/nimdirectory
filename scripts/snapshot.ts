@@ -1,4 +1,5 @@
 import { Schema } from 'effect';
+import assert from 'node:assert/strict';
 import { readFileSync, mkdirSync, renameSync, writeFileSync } from 'node:fs';
 import { directDependencies, packageId, parseDependency, type Package } from './packages.ts';
 import { validId, validName } from '../src/browser/package-id.ts';
@@ -167,15 +168,22 @@ export function decodeSnapshot(value: unknown, origin: string): Snapshot {
       throw Error('Invalid snapshot edge: ' + p.id);
     const { resolved, unresolved } = directDependencies(p.dependencies);
     for (const id of resolved) reverse.get(id)?.set(p.id, p.name);
+    const history = stats.packages?.[p.id];
     if (
       p.id !== packageId(p) ||
       (i && p.id <= packages[i - 1].id) ||
-      !stats.packages?.[p.id] ||
+      !history ||
       p.resolvedDirect !== resolved.size ||
       p.unresolvedDirect !== unresolved.size ||
       p.declaredDirect !== resolved.size + unresolved.size
     )
       throw Error('Invalid snapshot package: ' + p.id);
+    if (p.hasManifest && p.cachedManifestAt === undefined) {
+      const graph = history.graph?.at(-1);
+      const error = 'Invalid snapshot graph: ' + p.id;
+      assert(graph && graph[2] === stats.method, error);
+      assert.deepEqual(graph[1], [...resolved].sort(), error);
+    }
   }
   for (const p of packages) {
     const expected = reverse.get(p.id);
