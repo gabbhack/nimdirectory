@@ -1,4 +1,4 @@
-import { copyFileSync, cpSync, mkdirSync, rmSync } from 'node:fs';
+import { copyFileSync, mkdirSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { browse, sitemap } from './browse.ts';
 import { buildFollowing } from './follow.ts';
@@ -8,7 +8,7 @@ import { buildCompare } from './compare.ts';
 import { buildDiscovery } from './discover.ts';
 import { buildLlms } from './llms.ts';
 import { buildDocs } from './docs.ts';
-import { page, previews, startSite, write } from './site.ts';
+import { page, previews, beginPages, renderPages, write } from './site.ts';
 import { renderReadme } from './readme.ts';
 import { repository } from './sources.ts';
 import type { Snapshot } from './snapshot.ts';
@@ -20,9 +20,8 @@ import { homePage, aboutPage, ecosystemPage } from '../src/templates/directory.t
 export async function render(catalog: Snapshot) {
   const { stats, origin, asOfUtc, registry, documentation } = catalog;
   const day = asOfUtc.slice(0, 10);
-  startSite(asOfUtc);
   rmSync('dist', { recursive: true, force: true });
-  cpSync('static', 'dist', { recursive: true });
+  beginPages(asOfUtc);
   execFileSync('node_modules/.bin/tsc', ['-p', 'tsconfig.browser.json'], { stdio: 'inherit' });
   mkdirSync('dist/fonts', { recursive: true });
   const inter = 'node_modules/@fontsource-variable/inter';
@@ -73,6 +72,7 @@ export async function render(catalog: Snapshot) {
   const revisions = packages.filter(p => !p.unlisted && p.id.length <= 128 && p.url.startsWith('https://github.com/'))
     .map(p => [p.id, p.commit || p.stable || '']);
   write('/js/revisions.js', 'export const revisions = ' + JSON.stringify(Object.fromEntries(revisions)) + ';\n');
+  renderPages();
   sitemap(origin);
   await renderPreviews(packages);
   execFileSync('node_modules/.bin/pagefind', ['--site', 'dist', '--glob', 'pkg/*.html'], { stdio: 'inherit' });

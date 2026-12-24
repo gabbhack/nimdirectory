@@ -1,3 +1,5 @@
+import { beginPages } from '../scripts/site.ts';
+import { readPage } from '../src/templates/page.ts';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -114,6 +116,7 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
   const root = mkdtempSync(join(tmpdir(), 'nimdir-doc-test-'));
   try {
     process.chdir(root);
+    beginPages();
     mkdirSync('.cache');
     const versions = ['1.0.0', '2.0.0', 'devel'].map((version): Revision => ({
       version, commit: 'a'.repeat(40), modules: [fromSource(path, code.replace('Public type', '<img onerror=bad>'))],
@@ -143,24 +146,24 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     assert.deepEqual(pkg.builds.map(b => b.version).sort(), ['2.0.0', 'devel']);
     assert.equal(pkg.builds[0].commit, pkg.builds[1].commit);
     for (const rev of pkg.docVersions) {
-      const overview = readFileSync('dist' + rev.url + 'index.html', 'utf8');
+      const overview = readPage(rev.url + 'index.html').content;
       assert.ok(overview.includes('href="' + rev.url + 'm-'));
       assert.ok(overview.includes('aria-current="page">' + rev.version));
     }
     assert.equal(pkg.docUrl, '/docs/demo/latest/');
     assert.equal(pkg.coverage, 67);
     assert.equal(documentedExternal.docStatus, 'external');
-    const index = readFileSync('dist/docs/index.html', 'utf8');
+    const index = readPage('/docs/index.html').content;
     assert.match(index, /href="\/docs\/demo\/latest\/"/);
     assert.match(index, /Build diagnostics[\s\S]*href="\/docs\/empty\/latest\/"/);
     assert.doesNotMatch(index.split('Build diagnostics')[0], /\/docs\/empty\//);
     assert.match(index, /External documentation[\s\S]*href="https:\/\/example.org\//);
-    const latest = readFileSync('dist/docs/demo/latest/index.html', 'utf8');
+    const latest = readPage('/docs/demo/latest/index.html').content;
     assert.match(latest, /id="diff"/);
     assert.match(latest, /\/docs\/demo\/devel\//);
     const [page, anchor] = pkg.symbols[0].url.split('#');
     assert.match(page, /^\/docs\/demo\/2\.0\.0\//);
-    const read = (path: string) => readFileSync('dist' + path, 'utf8');
+    const read = (path: string) => path.endsWith('.html') ? readPage(path).content : readFileSync('dist' + path, 'utf8');
     const markdown = read('/docs/demo/latest/index.md');
     assert.equal(markdown, read('/docs/demo/2.0.0/index.md'));
     assert.ok(markdown.includes('https://directory.example' + page.replace('.html', '.md')));
@@ -183,7 +186,7 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     assert.ok(pkg.reference?.includes(moduleText));
     assert.match(read('/docs/empty/latest/index.md'), /No exports/);
     assert.doesNotMatch(read('/docs/llms.txt'), /unrelated/);
-    const html = readFileSync('dist' + page, 'utf8');
+    const html = readPage(page).content;
     assert.ok(html.includes('id="' + anchor + '"'));
     assert.match(html, /id="docs-modules">.*href="\/docs\/demo\/2\.0\.0\/">Module index<\/a><\/details>/);
     assert.ok(html.includes('blob/' + 'a'.repeat(40) + '/src/util.nim#L3'));
@@ -197,11 +200,11 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     const json = symbols.find(s => s.id === 'std' && s.name === 'parseJson');
     assert.ok(json);
     if (json.url.startsWith('/docs/std/2.4.4/')) {
-      assert.match(readFileSync('dist' + json.url.split('#')[0], 'utf8'), /data-compiler="2.4.4"/);
-      const old = readFileSync('dist/docs/std/2.2.4/index.html', 'utf8');
+      assert.match(readPage(json.url.split('#')[0]).content, /data-compiler="2.4.4"/);
+      const old = readPage('/docs/std/2.2.4/index.html').content;
       const moduleUrl = /href="(\/docs\/std\/2\.2\.4\/m-[a-f0-9]+\.html)"/.exec(old)?.[1];
       assert.ok(moduleUrl);
-      assert.match(readFileSync('dist' + moduleUrl, 'utf8'), /data-compiler="2.2.16">Open in NimPlay · Nim 2.2.16 \(nearest available version\)/);
+      assert.match(readPage(moduleUrl).content, /data-compiler="2.2.16">Open in NimPlay · Nim 2.2.16 \(nearest available version\)/);
     }
   } finally { process.chdir(cwd); rmSync(root, { force: true, recursive: true }); }
 });
