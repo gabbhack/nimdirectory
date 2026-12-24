@@ -246,13 +246,15 @@ export const enrichGitlab = Effect.fnUntraced(function* (
     if (rateLimited) return new Map();
     const groups = [];
     for (let i = 0; i < batch.length; i += groupSize) groups.push(batch.slice(i, i + groupSize));
-    const fields = groups.map((group, i) => selection(group, i, options(group)));
+    const selections = groups.map(group => options(group));
+    const fields = groups.map((group, i) => selection(group, i, selections[i]));
     const query = `query { ${fields.join('\n')} }`;
     if (query.length > 10_000) return yield* split(batch, options, auth);
     const response = yield* Effect.result(request(query, auth));
     if (Result.isFailure(response)) {
       const error = response.failure;
-      const splittable = /complexity|query too long|too large|timed? out|TimeoutError/i.test(error.message);
+      const splittable = (error._tag === 'HttpError' && error.status === 413) ||
+        /complexity|query too long|too large|timed? out|TimeoutError/i.test(error.message);
       if (batch.length > 1 && splittable) return yield* split(batch, options, auth);
       if (error._tag === 'HttpError' && error.status === 429) rateLimited = true;
       console.warn(`GitLab: ${error.message}; using cached files where available`);
@@ -283,6 +285,8 @@ export const enrichGitlab = Effect.fnUntraced(function* (
         } else if (auth && token && item.maxAccessLevel?.integerValue !== 0) {
           // A public project can restrict its repository to members.
           anonymous.push(pkg);
+        } else if (item.repository && selections[i].directory != null && item.repository.tree === undefined) {
+          continue;
         } else if (item.repository && result.partial.has(item)) {
           projects.set(pkg, { ...item.repository, partial: true });
         } else {
