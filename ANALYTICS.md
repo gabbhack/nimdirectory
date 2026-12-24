@@ -17,7 +17,7 @@ npm run build
 
 The extractor reads Git objects directly. It follows first-parent commits to `packages.json` in commit order, excluding alias-only records. Unreadable historical JSON increments a visible skipped counter. An unreadable final snapshot stops the build. Dates reflect the first readable commit for each change. A rename links registrations when the same commit introduces an alias or a unique repository match. A removal followed by a later re-registration starts a new registration. Retagging and owners first seen in GitHub repository URLs are tracked separately.
 
-An offline replay can point `NIMDIR_SOURCE` at a saved source file, `NIMDIR_HISTORY` at a published stats snapshot and `NIMDIR_REGISTRY_HISTORY` at the generated history. Use `NIMDIR_AS_OF=2026-12-24T00:00:00Z` to fix the UTC build date. The supplied history must belong to that day or an earlier one. Without registry history, registration dates remain unknown. Repository creation and last commit dates have separate meanings.
+An offline replay can point `NIMDIR_SOURCE` at a saved source file, `NIMDIR_HISTORY` at a published stats snapshot and `NIMDIR_REGISTRY_HISTORY` at the generated history. Use `NIMDIR_AS_OF=2026-12-24T00:00:00Z` to fix the UTC build date. The supplied history must belong to that day or an earlier one. Deployment requires the restored production snapshot. A missing, corrupt, future or regressed baseline stops publication. The 730-day benchmark model is rejected as a deployment baseline. Without registry history, registration dates remain unknown. Repository creation and last commit dates have separate meanings.
 
 ## How to read the reports
 

@@ -7,7 +7,7 @@
   },
   "scripts": {
     "check": "tsc && tsc -p tsconfig.browser.json --noEmit && ASTRO_TELEMETRY_DISABLED=1 astro check --tsconfig tsconfig.astro.json && npm run lint && npm run format:check",
-    "lint": "oxlint --type-aware --deny-warnings scripts/*.ts src tests/*.ts astro.config.ts && stylelint \"static/**/*.css\" --max-warnings 0",
+    "lint": "oxlint --type-aware --deny-warnings scripts src tests astro.config.ts && stylelint \"static/**/*.css\" --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "node --test tests/*.test.ts",
@@ -16,7 +16,6 @@
     "prepare:data": "node scripts/build.ts prepare",
     "dev": "npm run build && python3 -m http.server 8000 --bind 127.0.0.1 --directory dist",
     "build": "node scripts/build.ts",
-    "index": "pagefind --site public --glob \"pkg/*.html\"",
     "verify": "node scripts/verify.ts"
   },
   "dependencies": {
