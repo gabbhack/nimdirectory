@@ -63,6 +63,7 @@ const packageRow = Schema.Struct({
   updated: text,
   manifest: url,
   manifestName: text,
+  cachedManifestAt: Schema.optional(Schema.NullOr(text)),
   release: text,
   readmeName: text,
   markdown: text,

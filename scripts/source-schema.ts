@@ -13,7 +13,7 @@ const file = Schema.Struct({
   name: Schema.String.check(Schema.isPattern(/^(?:[\w][\w.-]*|\.nimble)$/)),
   type: text,
   oid: Schema.optional(oid),
-  observedAt: text,
+  observedAt: Schema.optional(Schema.NullOr(Schema.String)),
   text: Schema.optional(Schema.String.check(Schema.makeFilter((s) => Buffer.byteLength(s) <= maxBytes))),
 });
 const latestRelease = Schema.Struct({ tagName: Schema.String, url: Schema.String });

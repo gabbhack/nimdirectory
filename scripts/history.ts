@@ -181,7 +181,7 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       [day, pkg.dependents.length, adoption.active, adoption.owners, method],
       sameMethod ? week : undefined,
     );
-    if (pkg.hasManifest) {
+    if (pkg.hasManifest && pkg.cachedManifestAt === undefined) {
       coverage.manifests++;
       coverage.dependencies += pkg.declaredDirect;
       coverage.resolved += pkg.resolvedDirect;
