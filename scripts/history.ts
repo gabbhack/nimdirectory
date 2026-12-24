@@ -326,6 +326,9 @@ export function readHistory(file?: string): Stats | undefined {
       !saved?.synthetic &&
         isSnapshot(saved) &&
         saved.observed > 0 &&
+        Object.values(saved.history).every(
+          (repo) => repo.releases && repo.weekly?.length && repo.files !== undefined,
+        ) &&
         Object.values(saved.history).filter((repo) => repo.day === saved.coverage?.day).length >= saved.observed,
       'Invalid deployment history',
     );
