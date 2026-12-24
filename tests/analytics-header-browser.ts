@@ -3,7 +3,10 @@ import assert from 'node:assert/strict';
 
 export async function testAnalyticsHeader(page: Page) {
   const $ = (selector: string) => page.locator(selector);
-  const mainLinks = () => $('#nav a').evaluateAll(links => links.map(link => (link as HTMLAnchorElement).pathname));
+  const mainLinks = () => $('#nav a').evaluateAll(links => links.map(link => {
+    if (!(link instanceof HTMLAnchorElement)) throw Error('Expected a navigation link');
+    return link.pathname;
+  }));
   const heading = () => $('main h1').evaluate(el => [getComputedStyle(el).fontSize, el.getBoundingClientRect().top + scrollY]);
   await page.goto('/examples/');
   const titleStyle = await heading();

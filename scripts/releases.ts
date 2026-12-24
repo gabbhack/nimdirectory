@@ -1,5 +1,5 @@
 import type { Release } from './packages.ts';
-import type { GitHubRepository, SourcePackage } from './sources.ts';
+import type { GitHubRepository, SourcePackage, query as githubQuery } from './sources.ts';
 
 interface GitHubReleases {
   totalCount: number;
@@ -58,7 +58,7 @@ export function readReleases(repo: {releases: GitHubReleases}) {
 // A ceiling bounds the query cost even for monorepos with thousands of tags.
 // Retain individual releases but never claim an incomplete total.
 export async function collectReleases(packages: SourcePackage[],
-    graphql: (fields: string[]) => Promise<Record<string, RepositoryPage>>, query: typeof import('./sources.ts').query,
+    graphql: (fields: string[]) => Promise<Record<string, RepositoryPage>>, query: typeof githubQuery,
     signal?: AbortSignal) {
   type Source = SourcePackage & {github: GitHubRepository};
   async function fetchPage(batch: Source[]) {

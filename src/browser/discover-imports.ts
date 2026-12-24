@@ -51,7 +51,7 @@ export function importsIn(code: string) {
     if (/^(?:[\w.-]+\/)*[\w.-]+$/.test(name)) paths.add(name);
   }
   const lines = nimSource(code, true).replace(/\{\.[\s\S]*?\.\}/g, ' ').replace(/\s*\/\s*/g, '/')
-    .replace(/(\bimport|[,\[])\s*\n\s*/g, '$1 ').replace(/\n\s*\]/g, ']');
+    .replace(/(\bimport|[,[])\s*\n\s*/g, '$1 ').replace(/\n\s*\]/g, ']');
   for (const line of lines.split(/[;\n]/)) {
     const from = /^\s*from\s+(.+?)\s+import\b/.exec(line);
     if (from) {

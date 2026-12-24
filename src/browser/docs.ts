@@ -48,8 +48,9 @@ if (play) {
 }
 
 const modules = document.querySelector<HTMLDetailsElement>('#docs-modules');
-modules?.addEventListener('toggle', async () => {
-  const index = modules.querySelector('a')!;
+async function loadModules(modules: HTMLDetailsElement) {
+  const index = modules.querySelector('a');
+  if (!index) return;
   try {
     const response = await fetch(index.href);
     if (!response.ok) return;
@@ -57,4 +58,5 @@ modules?.addEventListener('toggle', async () => {
     const list = page.querySelector('.docs-list');
     if (list) modules.append(list);
   } catch { /* The module index link works without the inline list. */ }
-}, { once: true });
+}
+modules?.addEventListener('toggle', () => { void loadModules(modules); }, { once: true });

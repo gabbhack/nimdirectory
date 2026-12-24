@@ -40,7 +40,8 @@ interface Options {
 }
 
 export function card(pkg: Package, { term, readme, version, nimony, textHits, apiHits }: Options) {
-  const el = template.content.firstElementChild!.cloneNode(true) as HTMLElement;
+  const el = template.content.firstElementChild?.cloneNode(true);
+  if (!(el instanceof HTMLElement)) throw Error('Invalid package card template');
   el.dataset.package = pkg.id;
   const find = <T extends HTMLElement = HTMLElement>(selector: string) => el.querySelector<T>(selector)!;
   const link = find<HTMLAnchorElement>('.package-link');

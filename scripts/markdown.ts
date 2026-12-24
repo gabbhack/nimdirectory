@@ -3,10 +3,10 @@ import { DomUtils, parseDocument } from 'htmlparser2';
 import { webUrl } from './sources.ts';
 
 // Package metadata must not create new sections, links or HTML in an index.
-export function inline(value: unknown) {
+export function inline(value: string | number | null | undefined) {
   return String(value ?? '').replace(/\s+/gu, ' ').trim()
     .replace(/(https?|ftp):\/\//gi, '$1&#58;//').replace(/(www)\./gi, '$1&#46;')
-    .replace(/<(?=[\w/!?])/g, '&lt;').replace(/[\\`*_~\[\]|]/g, '\\$&');
+    .replace(/<(?=[\w/!?])/g, '&lt;').replace(/[\\`*_~[\]|]/g, '\\$&');
 }
 
 export function link(label: string, url: string) {

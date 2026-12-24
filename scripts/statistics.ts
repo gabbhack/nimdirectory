@@ -77,9 +77,12 @@ export function activity(repo: GitHubRepository, snapshot: RepositoryHistory, ye
   const files = completeReleases(repo, known) ? snapshot.files : null;
   // Asset totals come exclusively from this scan, including measured zeroes.
   const current = new Map(known.map(r => [r.tag, r.files]));
-  const releases: Release[] = (snapshot.releases || []).map(({ downloads: _, ...event }) => {
+  const releases: Release[] = (snapshot.releases || []).map(release => {
+    const event = { ...release };
     const assets = current.get(event.tag);
-    return assets && measured(assets) && Object.keys(assets).length ? { ...event, downloads: sum(assets) } : event;
+    if (assets && measured(assets) && Object.keys(assets).length) event.downloads = sum(assets);
+    else delete event.downloads;
+    return event;
   });
   const starEvents = Object.entries(years || {});
   const stars: [string, number][] = points.map(([d, n]) => [d, n]);

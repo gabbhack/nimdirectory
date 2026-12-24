@@ -33,6 +33,8 @@
 .ix small { color: var(--muted); font-size: .76rem; }
 .ix-metrics { grid-template-columns: repeat(auto-fit, minmax(min(8rem, 44%), 1fr)); }
 .ix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.6rem; }
+.ix-month-info > div { background: var(--tint); padding: .8rem 1rem; border-radius: .5rem; margin: .55rem 0; font-size: .82rem; }
+.ix-month-info strong { color: var(--link); }
 .ix-board ol, .ix-reports { list-style: none; margin: 0; padding: 0; }
 .ix-board li, .ix-reports li { display: flex; flex-wrap: wrap; gap: .3rem .6rem; border-block-end: 1px solid var(--line); padding: .5rem 0; font-size: .9rem; }
 .ix-board li strong, .ix-reports span { font-weight: 520; margin-left: auto; }
@@ -45,8 +47,6 @@
 .ix-chart + .ix-chart svg { fill: var(--ix-green); }
 .ix-bars a:hover, .ix-bars a[aria-current] { background: var(--tint); color: var(--ink); text-decoration: none; }
 .ix-bars a[aria-current] svg { fill: var(--ix-gold); }
-.ix-month-info > div { background: var(--tint); padding: .8rem 1rem; border-radius: .5rem; margin: .55rem 0; font-size: .82rem; }
-.ix-month-info strong { color: var(--link); }
 .ix-table { margin: 1rem 0; }
 .ix-controls { gap: .5rem .85rem; margin-bottom: .55rem; font-size: .84rem; }
 .ix-controls input, .ix-controls button { border: 1px solid var(--control); background: var(--page); color: var(--ink); border-radius: .36rem; padding: .5rem .7rem; }
@@ -71,9 +71,9 @@
 .repo-panel .ix h2 { font-size: 1.08rem; }
 .repo-panel .ix-section { margin: 1rem 0; padding-block: 1.1rem 0; }
 @container (max-width: 24rem) {
-  .ix-wide > :nth-child(even) b { visibility: hidden; }
   .ix-wide > * { position: relative; }
   .ix-wide b { display: block; position: relative; left: 50%; width: fit-content; transform: translateX(-50%); }
+  .ix-wide > :nth-child(even) b { visibility: hidden; }
 }
 @media (min-width: 860px) {
   .ix-metrics:has(> :nth-child(8)) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
