@@ -104,10 +104,10 @@ function overview() {
   ];
   $('copy').onclick = () => {
     const origin = new URL(document.querySelector('link[rel=canonical]').href).origin;
-    const cell = value => String(value || '—').replace(/\s+/gu, ' ').replace(/[\\|`*_\[\]<>]/g, '\\$&');
+    const cell = value => String(value || '—').replace(/\s+/gu, ' ').replace(/[\\|`*_~\[\]<>]/g, '\\$&');
     const markdown = [
       '# Nim package comparison', '', `Nim Directory · ${day} UTC. Declared requirements do not prove compatibility.`, '',
-      ['Package', ...selected.map(p => `[${p.id}](${origin}/pkg/${p.id}.md)`)].join(' | '),
+      ['Package', ...selected.map(p => `[${cell(p.id)}](${origin}/pkg/${p.id}.md)`)].join(' | '),
       ['---', ...selected.map(() => '---')].join(' | '),
       ...rows.map(([name, value]) => [name, ...selected.map(p => cell(value(p)))].join(' | ')),
     ];

@@ -5,7 +5,7 @@ import { webUrl } from './sources.mjs';
 export function inline(value) {
   return String(value ?? '').replace(/\s+/gu, ' ').trim()
     .replace(/(https?|ftp):\/\//gi, '$1&#58;//').replace(/(www)\./gi, '$1&#46;')
-    .replace(/<(?=[\w/!?])/g, '&lt;').replace(/[\\`*\[\]|]/g, '\\$&');
+    .replace(/<(?=[\w/!?])/g, '&lt;').replace(/[\\`*_~\[\]|]/g, '\\$&');
 }
 
 export function link(label, url) {
@@ -17,25 +17,45 @@ export function link(label, url) {
 export function block(text, language = 'text') {
   let fence = '```';
   for (const [run] of text.matchAll(/`{3,}/g)) if (run.length >= fence.length) fence = run + '`';
-  return `${fence}${language}\n${text.trimEnd()}\n${fence}`;
+  return `${fence}${language}\n${text}\n${fence}`;
 }
 
 // Only use the already sanitised README. Drop layout, badges and syntax spans,
 // retaining line boundaries and indentation in examples, even for RST and TXT.
 export function readmeText(html) {
-  function visit(node) {
-    if (node.name === 'pre') return '\n' + DomUtils.textContent(node) + '\n';
-    if (!node.children) return DomUtils.textContent(node);
-    if (node.name === 'tr') return '\n' + node.children.filter(n => n.name === 'td' || n.name === 'th')
-      .map(n => DomUtils.textContent(n).trim()).join(' | ');
-    const body = node.children.map(visit).join('');
-    switch (node.name) {
-      case 'br': case 'hr': return '\n';
-      case 'li': return '\n- ' + body.trim();
-      case 'p': case 'div': case 'ul': case 'ol': case 'blockquote':
-      case 'h1': case 'h2': case 'h3': case 'h4': case 'h5': case 'h6': return '\n' + body + '\n';
-      default: return body;
-    }
+  const chunks = [];
+  let prose = '';
+  function flush() {
+    const text = prose.replace(/\n{3,}/g, '\n\n').trim();
+    if (text) chunks.push(text);
+    prose = '';
   }
-  return visit(parseDocument(html)).replace(/\n{3,}/g, '\n\n').trim();
+  function visit(node) {
+    if (node.name === 'pre') {
+      flush();
+      chunks.push(DomUtils.textContent(node));
+      return;
+    }
+    if (!node.children) {
+      prose += DomUtils.textContent(node);
+      return;
+    }
+    if (node.name === 'tr') {
+      prose += '\n';
+      const cells = node.children.filter(n => n.name === 'td' || n.name === 'th');
+      for (const [i, cell] of cells.entries()) {
+        if (i) prose += ' | ';
+        visit(cell);
+      }
+      return;
+    }
+    const paragraph = /^(p|div|ul|ol|blockquote|h[1-6])$/.test(node.name);
+    if (paragraph || node.name === 'br' || node.name === 'hr') prose += '\n';
+    if (node.name === 'li') prose += '\n- ';
+    node.children.forEach(visit);
+    if (paragraph) prose += '\n';
+  }
+  visit(parseDocument(html));
+  flush();
+  return chunks.join('\n\n');
 }

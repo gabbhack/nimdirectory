@@ -43,7 +43,7 @@ export function packageMarkdown(context, p) {
     ['Last commit date', p.updated], ['Stars', p.stars >= 0 ? String(p.stars) : ''], ['Documentation', p.docStatus],
   ];
   const deps = p.dependencies.map(d => `- ${d.id ? link(d.text, origin + '/pkg/' + d.id + '.md') : inline(d.text)}`);
-  const card = document([`# ${p.id}`, `> ${inline(p.summary)}`, `Nim Directory · ${day} UTC · ${link('Package page', origin + '/pkg/' + p.id + '.html')}`,
+  const card = document([`# ${inline(p.id)}`, `> ${inline(p.summary)}`, `Nim Directory · ${day} UTC · ${link('Package page', origin + '/pkg/' + p.id + '.html')}`,
     p.archived && '**Archived repository.**', p.nimony && 'Declared Nimony (Nim 3) support.',
     [p.url && link('Repository', p.url), p.manifest && link('Manifest', p.manifest), p.web && link('Website', p.web),
       p.docs && link('External documentation', p.docs)].filter(Boolean).join(' · '),
@@ -70,7 +70,7 @@ export function packageMarkdown(context, p) {
 }
 
 function examplePage({ origin }, p) {
-  return document([`# ${p.id} examples`, `${packageLink(origin, p.id)} · Default branch README, not a versioned API reference.`,
+  return document([`# ${inline(p.id)} examples`, `${packageLink(origin, p.id)} · Default branch README, not a versioned API reference.`,
     p.readmeUrl && link('Source', p.readmeUrl), guide,
     ...p.examples.flatMap((e, i) => [`## ${link('Example ' + (i + 1), origin + e.url)}`, block(e.code, 'nim')])]);
 }
@@ -101,7 +101,7 @@ function discovery({ origin, day, packages, byId }, { categories, analytics }) {
       `${c.packages.length} packages · ${c.active90} active GitHub repositories in 90 days · ${day} UTC`,
       compatibility, listing(origin, c.packages.map(id => byId.get(id)))]));
   }
-  const support = 'Support is declared by manifest, tag or topic, not verified by a Nimony build. Only registry packages have Nimble commands. Use the exact ID, including any nimony~owner~ prefix.';
+  const support = 'Support is declared by manifest, tag or topic, not verified by a Nimony build. Only registry packages have Nimble commands. Use the exact ID, including any `nimony~owner~` prefix.';
   write('/nimony/llms.txt', document(['# Nimony packages', '> Libraries and tools for Nimony (Nim 3).',
     `Base URL: ${origin}/nimony/`, support, '## Discovery', lines([
       `- ${link('Nimony directory', origin + '/nimony/index.md')}: ${nimony.length} projects and setup instructions.`,
@@ -141,7 +141,7 @@ function guides({ origin, day, packages, byId }) {
     `Static UTF-8 files, snapshot ${day} UTC. HTTP GET only, no API key or query parameters. Resolve paths against ${origin}. Check the HTTP status before decoding.`,
     '## Discovery', `Filter ${link('packages.json', api + '/packages.json')} locally by name, aliases, tags, license, nimony, archived or requiresNim. Use the exact case-sensitive id. Null or missing means unknown. ${compatibility}`,
     `For a focused list, use ${link('tags.json', api + '/tags.json')} and the supplied slug: \`/categories/{slug}.md\`. See also ${link('authors.json', api + '/authors.json')} and ${link('analytics.json', api + '/analytics.json')}.`,
-    '## Read one package', `Replace ${sample.id} with the selected ID.`, lines([
+    '## Read one package', `Replace ${inline(sample.id)} with the selected ID.`, lines([
       `- ${packageLink(origin, sample.id)}: Installation, metadata, README excerpt and alternatives.`,
       `- ${link('Download context', origin + sample.contextUrl)}: Available README and latest indexed reference in one file.`,
       `- ${link('Package JSON', path + '.json')}: Stable release, development version, builds, requirements and alternative IDs.`,
