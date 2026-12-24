@@ -374,20 +374,18 @@ const hash = (text: string) => createHash('sha256').update(text).digest('hex').s
 function prepareRevision(pkg: DocPackage, revision: Revision, failure?: Failure) {
   const base = versionPath(pkg, revision.version);
   const source = pkg.url + '/blob/' + (revision.commit || 'v' + revision.version) + '/';
-  const modules = revision.modules
-    .map((mod) => {
-      const name =
-        pkg.id === 'std'
-          ? 'std/' + mod.path.slice(mod.path.lastIndexOf('/') + 1).slice(0, -4)
-          : mod.path.replace(/^src\//, '').slice(0, -4);
-      const url = base + 'm-' + hash(mod.path) + '.html';
-      const entries = mod.entries.map((entry) => ({
-        ...entry,
-        anchor: 's-' + hash(entry.line + ':' + entry.name + ':' + entry.signature),
-      }));
-      return { ...mod, name, url, entries, source: source + mod.path };
-    })
-    .sort((a, b) => a.name.localeCompare(b.name));
+  const modules = revision.modules.map((mod) => {
+    const name =
+      pkg.id === 'std'
+        ? 'std/' + mod.path.slice(mod.path.lastIndexOf('/') + 1).slice(0, -4)
+        : mod.path.replace(/^src\//, '').slice(0, -4);
+    const url = base + 'm-' + hash(mod.path) + '.html';
+    const entries = mod.entries.map((entry) => ({
+      ...entry,
+      anchor: 's-' + hash(entry.line + ':' + entry.name + ':' + entry.signature),
+    }));
+    return { ...mod, name, url, entries, source: source + mod.path };
+  });
   const symbols: ApiSymbol[] = modules.flatMap((mod) =>
     mod.entries.map(({ name, kind, signature, anchor }) => ({
       id: pkg.id,
@@ -398,6 +396,8 @@ function prepareRevision(pkg: DocPackage, revision: Revision, failure?: Failure)
       url: mod.url + '#' + anchor,
     })),
   );
+  // Alphabetize the module list without changing ties in the published symbol index.
+  modules.sort((a, b) => a.name.localeCompare(b.name));
   const entries = modules.flatMap((mod) => mod.entries);
   const kinds = Array.from(
     Map.groupBy(entries, (e) => e.kind),
