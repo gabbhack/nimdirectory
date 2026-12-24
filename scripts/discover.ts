@@ -3,7 +3,7 @@ import type { Example } from '../src/browser/discover-examples.ts';
 import type { DocumentedPackage } from './docs.ts';
 import type { Package } from './packages.ts';
 import type { ApiSymbol } from './docs-data.ts';
-import { catalogId } from './catalog.ts';
+import { initialCatalog } from './catalog.ts';
 import { searchRecord } from './packages.ts';
 import { marked } from 'marked';
 import { importsIn, moduleIndex, resolveImport } from '../src/browser/discover-imports.ts';
@@ -97,15 +97,9 @@ export function buildDiscovery({ packages: source, symbols }: { packages: Docume
     })),
   });
   const catalog = packages.map((p) => ({ ...searchRecord(p), ...searchFields(p, byId) }));
-  const id = catalogId(catalog.map((p) => p.id));
-  const popular = catalog.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
-  const limit = 25; // One extra row tells the UI whether to offer another page.
+  const initial = initialCatalog(catalog);
   write('/js/packages.json', catalog);
-  write('/js/initial.json', {
-    catalogId: id,
-    all: popular.slice(0, limit),
-    nimony: popular.filter((p) => p.nimony).slice(0, limit),
-  });
+  write('/js/initial.json', initial);
   page(
     '/examples/index.html',
     'Nim examples',
@@ -151,5 +145,5 @@ export function buildDiscovery({ packages: source, symbols }: { packages: Docume
     <noscript>Enable JavaScript to resolve imports.</noscript>`,
     { script: '/js/discover.js', style: '/css/discover.css' },
   );
-  return { packages, catalogId: id };
+  return { packages, catalogId: initial.catalogId };
 }
