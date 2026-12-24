@@ -1,5 +1,6 @@
 import { Clock, Data, Effect, Result, Schema } from 'effect';
 import { cachedFiles, Http, maxBytes, sourceFiles } from './files.ts';
+import { oid } from './source-schema.ts';
 import type { FileKey, SourceFile } from './files.ts';
 import type { SourceCache, SourcePackage } from './sources.ts';
 
@@ -7,7 +8,7 @@ type GitlabPackage = SourcePackage & { source: { path: string; gitlab: string } 
 
 type Options = { directory?: string; cursor?: string | null; paths: string[] };
 type Selections = (group: GitlabPackage[]) => Options;
-const treeNode = Schema.Struct({ name: Schema.String, sha: Schema.String });
+const treeNode = Schema.Struct({ name: Schema.String, sha: oid });
 const project = Schema.Struct({
   fullPath: Schema.String,
   visibility: Schema.String,
@@ -31,7 +32,7 @@ const project = Schema.Struct({
               Schema.NullOr(
                 Schema.Struct({
                   path: Schema.String,
-                  oid: Schema.String,
+                  oid,
                   rawTextBlob: Schema.NullOr(Schema.String),
                 }),
               ),
@@ -189,7 +190,8 @@ const collectBatch = Effect.fnUntraced(function* (batch: GitlabPackage[], previo
       const repo = extra.get(pkg);
       for (const { key, file } of files) {
         if (readFile(pkg, key, file, repo)) continue;
-        if (!extra.has(pkg) || repo?.partial) cachedFiles(pkg, previous.get(pkg), [key]);
+        // The tree confirmed this file. Only a confirmed unavailable repository supersedes it.
+        if (repo !== null) cachedFiles(pkg, previous.get(pkg), [key]);
       }
     }
   }

@@ -8,7 +8,7 @@ const list = Schema.mutable(Schema.Array(Schema.String));
 const counts = Schema.Record(Schema.String, count);
 const day = Schema.String.check(Schema.isPattern(/^\d{4}-\d{2}-\d{2}$/));
 const repositoryName = Schema.String.check(Schema.isPattern(/^[\w.-]+\/[\w.-]+$/));
-const oid = Schema.String.check(Schema.isPattern(/^[0-9a-f]{40}(?:[0-9a-f]{24})?$/));
+export const oid = Schema.String.check(Schema.isPattern(/^[0-9a-f]{40}(?:[0-9a-f]{24})?$/));
 const file = Schema.Struct({
   name: Schema.String.check(Schema.isPattern(/^(?:[\w][\w.-]*|\.nimble)$/)),
   type: text,
