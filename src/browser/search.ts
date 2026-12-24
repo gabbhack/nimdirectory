@@ -2,6 +2,7 @@ import { autocomplete } from './autocomplete.ts';
 import { nimVersion, parseQuery } from './discover-search.ts';
 import type { ApiSymbol } from './docs-search.ts';
 import type { Example } from './discover-examples.ts';
+import type * as Discovery from './discover.ts';
 import { fullCatalog, initialCatalog, type Package } from './search/catalog.ts';
 import { search, type Hit, type View } from './search/providers.ts';
 import { card, deferExcerpt, excerpt, number, visible } from './search/render.ts';
@@ -23,7 +24,7 @@ const labels = { packages: 'Packages', api: 'API', examples: 'Examples', readme:
 const batchSize = 24;
 let packages: Package[] | undefined;
 let byId: Map<string, Package>;
-let discover: typeof import('./discover.ts');
+let discover: typeof Discovery;
 let matches: (Package | ApiSymbol | Example)[] = [];
 let params: URLSearchParams, timer: ReturnType<typeof setTimeout>;
 let view: View, term: string;
@@ -40,7 +41,7 @@ async function appendBatch(size = batchSize, repaint = false) {
     visible.disconnect();
     size = Math.max(size, results.childElementCount);
     if (focused) size = Math.max(size, 1 + matches.findIndex(p => p.id === focused.dataset.package));
-    for (const row of [...results.children]) if (row !== focused) row.remove();
+    for (const row of results.querySelectorAll(':scope > *')) if (row !== focused) row.remove();
   }
   const first: ReturnType<typeof excerpt>[] = [];
   const cards = matches.slice(start, start + size).map((pkg, i) => {
@@ -54,7 +55,7 @@ async function appendBatch(size = batchSize, repaint = false) {
       const query = term;
       const load = () => excerpt(row, pkg, hit, query);
       if (start === 0 && i < 5) first.push(load());
-      else deferExcerpt(row, load);
+      else deferExcerpt(row, () => { void load(); });
     }
     return row;
   });
@@ -76,10 +77,15 @@ const suggest = autocomplete(input, option => {
   update({ tag: option.tag || params.get('tag') });
 });
 
+function isView(value: string | null | undefined): value is View {
+  return value != null && Object.hasOwn(labels, value);
+}
+
 function typeLinks(counts: Partial<Record<View, number>>) {
   tabs.hidden = false;
   for (const a of tabs.querySelectorAll('a')) {
-    const type = a.dataset.view as View;
+    const type = a.dataset.view;
+    if (!isView(type)) continue;
     const url = new URLSearchParams(params);
     if (type === 'packages') url.delete('view');
     else url.set('view', type);
@@ -97,8 +103,8 @@ async function render(typing = false) {
   const query = parseQuery(raw, params);
   const q = query.text;
   term = q.toLowerCase();
-  const requested = params.get('view') as View;
-  view = Object.hasOwn(labels, requested) ? requested : 'packages';
+  const requested = params.get('view');
+  view = isView(requested) ? requested : 'packages';
   const suggestNow = typing && raw === q && view !== 'api' && view !== 'examples';
   results.setAttribute('aria-label', labels[view]);
   more.textContent = 'Show more ' + (view === 'api' ? 'symbols' : labels[view].toLowerCase());
@@ -155,7 +161,7 @@ async function render(typing = false) {
       matches = page[nimony ? 'nimony' : 'all'];
       showingInitial = true;
       status.textContent = '';
-      appendBatch();
+      await appendBatch();
       return;
     }
     packages = await fullCatalog();
@@ -190,12 +196,11 @@ async function render(typing = false) {
       if (warnings.length) status.textContent += ' · ' + warnings.join(' · ');
       const fragments = appendBatch(batchSize, true);
       const canSuggest = () => q && suggestNow && showSuggestions && valid() && frame === paint && !input.hasAttribute('aria-activedescendant');
-      if (canSuggest()) {
-        suggest(completions(q, rows));
-        fragments.then(items => {
-          if (canSuggest()) suggest(completions(q, rows, items));
-        });
-      }
+      const suggesting = canSuggest();
+      if (suggesting) suggest(completions(q, rows));
+      fragments.then(items => {
+        if (suggesting && canSuggest()) suggest(completions(q, rows, items));
+      }).catch(console.error);
     });
   } catch (error) {
     if (!valid()) return;
@@ -214,7 +219,7 @@ function update(changes: Record<string, string | null | undefined>, typing = fal
   if (location.pathname + location.search !== url) {
     history[typing ? 'replaceState' : 'pushState'](null, '', url);
   }
-  render(typing);
+  render(typing).catch(console.error);
 }
 
 function restore() {
@@ -232,7 +237,7 @@ function restore() {
   if (!version.value) {
     try { version.value = localStorage.getItem('nimVersion') || ''; } catch { /* Optional storage. */ }
   }
-  render();
+  render().catch(console.error);
 }
 
 restore();
@@ -254,14 +259,15 @@ input.form!.addEventListener('submit', event => {
 });
 document.addEventListener('keydown', event => {
   if (event.key === '/' && !event.ctrlKey && !event.altKey && !event.metaKey &&
-      !(event.target as Element).matches('input, textarea, select, [contenteditable]')) {
+      event.target instanceof Element && !event.target.matches('input, textarea, select, [contenteditable]')) {
     event.preventDefault();
     input.focus();
   }
 });
 document.addEventListener('click', event => {
   if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-  const a = (event.target as Element).closest<HTMLAnchorElement>('a[data-tag], #all, #nimony, a[data-view]');
+  if (!(event.target instanceof Element)) return;
+  const a = event.target.closest<HTMLAnchorElement>('a[data-tag], #all, #nimony, a[data-view]');
   if (!a) return;
   event.preventDefault();
   if (a.dataset.view) update({ view: a.dataset.view === 'packages' ? '' : a.dataset.view });
@@ -281,7 +287,10 @@ $('#clear').addEventListener('click', () => {
 filters.addEventListener('submit', event => {
   event.preventDefault();
   const data = new FormData(filters);
-  update(Object.fromEntries(fields.map(f => [f.name, data.get(f.name)?.toString().trim()])));
+  update(Object.fromEntries(fields.map(f => {
+    const value = data.get(f.name);
+    return [f.name, typeof value === 'string' ? value.trim() : undefined];
+  })));
   $<HTMLDetailsElement>('#filter-panel').open = false;
 });
 filters.addEventListener('reset', event => {
@@ -299,7 +308,7 @@ version.addEventListener('change', () => {
 });
 compatible.addEventListener('change', () => update({ nim: compatible.checked ? version.value : '' }));
 sort.addEventListener('change', () => update({ sort: sort.value === 'relevance' ? '' : sort.value }));
-more.addEventListener('click', async () => {
+async function loadMore() {
   const current = revision;
   let size = batchSize;
   if (showingInitial) {
@@ -319,10 +328,11 @@ more.addEventListener('click', async () => {
       }
       matches = rows;
       showingInitial = false;
-    } catch (error) {
+    } catch {
       if (current === revision) status.textContent = 'Could not load more packages. Reload the page to try again.';
       return;
     } finally { more.disabled = false; }
   }
-  appendBatch(size);
-});
+  await appendBatch(size);
+}
+more.addEventListener('click', () => { loadMore().catch(console.error); });

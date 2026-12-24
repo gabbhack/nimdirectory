@@ -6,7 +6,10 @@
     "node": ">=24.2"
   },
   "scripts": {
-    "check": "tsc && tsc -p tsconfig.browser.json --noEmit && ASTRO_TELEMETRY_DISABLED=1 astro check --tsconfig tsconfig.astro.json",
+    "check": "tsc && tsc -p tsconfig.browser.json --noEmit && ASTRO_TELEMETRY_DISABLED=1 astro check --tsconfig tsconfig.astro.json && npm run lint && npm run format:check",
+    "lint": "oxlint --type-aware --deny-warnings scripts/*.ts src tests/*.ts astro.config.ts && stylelint \"static/**/*.css\" --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "test": "node --test tests/*.test.ts",
     "test:browser": "node tests/browser.ts",
     "collect": "node scripts/build.ts collect",
@@ -34,7 +37,13 @@
     "@astrojs/check": "0.9.12",
     "@types/node": "24.19.5",
     "@types/sanitize-html": "2.16.2",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000",
     "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "stylelint": "18.3.0",
+    "stylelint-config-recommended": "19.1.0",
     "typescript": "5.9.3"
   }
 }

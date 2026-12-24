@@ -14,7 +14,7 @@ export function renderReadme(file: SourceFile | undefined, source: Source) {
   const headings = new Set<string>();
   const unnumbered = new Map<string, string | null>();
   const simplified = new Map<string, string | null>();
-  const key = (slug: string) => slug.replace(/[-\ufe0f]/g, '');
+  const key = (slug: string) => slug.replaceAll('-', '').replaceAll('\ufe0f', '');
   const markdown = new Marked({ renderer: {
     heading({ tokens, depth }) {
       const title = this.parser.parseInline(tokens);

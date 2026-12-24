@@ -72,7 +72,7 @@ export function calculateInsights(context: InsightsInput, registry: Registry) {
     months: monthlyReleases(events, day), compiler: compilerStatistics(packages, stats, day),
     releaseByRepo: Map.groupBy(events, r => r.pkg.activity.repoId), repoById: new Map(repos.map(p => [p.activity.repoId, p])),
     revivals: repos.flatMap(p => revivalDates(p).map((date): [AnalyticsPackage, string] => [p, date])),
-    firstObservation: [stats.registry?.[0]?.[0], ...Object.values(stats.history).map(h => h.points?.[0]?.[0])].filter(Boolean).sort()[0] || day,
+    firstObservation: [stats.registry?.[0]?.[0], ...Object.values(stats.history).map(h => h.points?.[0]?.[0])].filter((date): date is string => !!date).sort()[0] || day,
   };
 }
 

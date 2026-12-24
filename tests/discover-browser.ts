@@ -1,4 +1,5 @@
 import type { Page } from 'playwright';
+import type * as Play from '../src/browser/play.ts';
 import assert from 'node:assert/strict';
 
 export async function testDiscovery(page: Page) {
@@ -44,7 +45,7 @@ export async function testDiscovery(page: Page) {
   const code = 'import canvas\necho "λ"\n';
   const link = await page.evaluate(async ({ ref, code }) => {
     const path = '/js/play.js';
-    const { playUrl }: typeof import('../src/browser/play.ts') = await import(path);
+    const { playUrl }: typeof Play = await import(path);
     return playUrl(code, ['canvas'], ref);
   }, { ref, code });
   const pinned = new URL(link);

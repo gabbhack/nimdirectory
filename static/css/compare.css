@@ -3,7 +3,6 @@
 [data-compare]::before { content: '+ '; }
 [data-compare][aria-pressed=true]::before { content: '✓ '; }
 [data-compare][aria-pressed=true] { font-weight: 650; }
-[data-compare]:hover, #compare-tray button:hover { text-decoration: underline; }
 #compare-tray {
   position: fixed;
   inset: auto 0 0;
@@ -19,7 +18,6 @@
   font-size: .88rem;
 }
 #compare-tray a { font-weight: 650; white-space: nowrap; }
-#compare-tray span:empty { display: none; }
 body:has(#compare-tray:not([hidden])) { padding-bottom: 4.5rem; }
 html:has(#compare-tray:not([hidden])) { scroll-padding-bottom: 4.5rem; }
 .compare-footprint dl { display: grid; grid-template-columns: 1fr auto; gap: .4rem 1rem; max-width: 24rem; }
@@ -46,14 +44,16 @@ html:has(#compare-tray:not([hidden])) { scroll-padding-bottom: 4.5rem; }
 }
 #compare-name { flex: 1 1 14rem; min-width: 0; }
 #compare-add button { font-weight: 580; }
-#compare-add button:first-of-type { background: var(--highlight); color: #202327; border-color: var(--highlight); }
-#compare-add button:hover, #compare-selected button:hover { text-decoration: underline; }
 #compare-selected:not(:empty) { margin-top: 1rem; }
 #compare-selected span {
   display: inline-flex; align-items: center; gap: .45rem; border-radius: .3rem; font-size: .88rem;
   padding: .15rem 0 .15rem .65rem; background: var(--tint); font-weight: 580;
 }
+#compare-tray span:empty { display: none; }
 #compare-selected button { flex: none; width: 2rem; height: 2rem; font-size: 1.25rem; }
+[data-compare]:hover, #compare-tray button:hover { text-decoration: underline; }
+#compare-add button:first-of-type { background: var(--highlight); color: #202327; border-color: var(--highlight); }
+#compare-add button:hover, #compare-selected button:hover { text-decoration: underline; }
 #compare nav { gap: .5rem 1.25rem; margin-top: 1.25rem; font-size: .9rem; }
 #compare-content > section { margin-top: 1.5rem; padding-top: 1.4rem; border-top: 1px solid var(--line); font-size: .88rem; }
 #compare h2 { font-size: 1.35rem; margin-bottom: .95rem; }

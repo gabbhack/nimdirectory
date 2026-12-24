@@ -52,7 +52,7 @@ export function copyAssets() {
 }
 
 export const origin = 'https://' + readFileSync(new URL('../static/CNAME', import.meta.url), 'utf8').trim();
-export const esc = (value: unknown) => String(value ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+export const esc = (value: string | number | null | undefined) => String(value ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 export const packageLink = (p: {id: string, name: string}) => `<a href="/pkg/${esc(p.id)}.html">${esc(p.name)}</a>`;
 

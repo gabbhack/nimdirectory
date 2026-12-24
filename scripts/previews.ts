@@ -17,7 +17,7 @@ export async function renderPreviews(packages: Package[]) {
   function font(size: number, weight = 400) { ctx.font = `${weight} ${size}px Inter, sans-serif`; }
   function shorten(text: string, width: number) {
     if (ctx.measureText(text).width <= width) return text;
-    const chars = [...text];
+    const chars = Array.from(text);
     let lo = 0, hi = chars.length;
     while (lo < hi) {
       const mid = Math.ceil((lo + hi) / 2);

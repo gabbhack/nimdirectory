@@ -2,12 +2,12 @@ import { mergeLibrary, readLibrary, type Index, type Library } from './follow-da
 
 export type Edit = (data: Library) => void | false;
 interface Actions {
-  save(edit: Edit, message?: string): Promise<boolean>;
-  unfollow(id: string): Promise<boolean>;
-  report(text: string): void;
+  save: (edit: Edit, message?: string) => Promise<boolean>;
+  unfollow: (id: string) => Promise<boolean>;
+  report: (text: string) => void;
 }
 
-const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+const $ = (id: string) => document.getElementById(id)!;
 const nameOf = (id: string) => id.startsWith('nimony~') ? id.slice(7).replace('~', '/') : id;
 
 function element<T extends keyof HTMLElementTagNameMap>(tag: T, text = '') {
@@ -16,10 +16,10 @@ function element<T extends keyof HTMLElementTagNameMap>(tag: T, text = '') {
   return node;
 }
 
-function action(label: string, click: () => void) {
+function action(label: string, click: () => void | Promise<boolean>) {
   const button = element('button', label);
   button.type = 'button';
-  button.onclick = click;
+  button.onclick = () => { click()?.catch(console.error); };
   return button;
 }
 
@@ -32,7 +32,11 @@ function packageLink(id: string, index: Index | null) {
 
 export function createView({ save, unfollow, report }: Actions) {
   let selected = '';
-  const picker = $<HTMLInputElement>('follow-import');
+  const picker = $('follow-import');
+  const input = $('collection-name');
+  const select = $('collection-package');
+  if (!(picker instanceof HTMLInputElement) || !(input instanceof HTMLInputElement) ||
+      !(select instanceof HTMLSelectElement)) throw Error('Invalid Following form');
   $('follow-open').onclick = () => picker.click();
   picker.onchange = async () => {
     const file = picker.files?.[0];
@@ -47,7 +51,6 @@ export function createView({ save, unfollow, report }: Actions) {
   $('follow-clear').onclick = () => save(data => { data.recent = []; }, 'History cleared.');
   $('collection-create').onsubmit = async event => {
     event.preventDefault();
-    const input = $<HTMLInputElement>('collection-name');
     const name = input.value.trim();
     if (!name) return report('Enter a collection name.');
     if (await save(data => {
@@ -62,15 +65,15 @@ export function createView({ save, unfollow, report }: Actions) {
   $('collection-add').onsubmit = event => {
     event.preventDefault();
     const name = selected;
-    const id = $<HTMLSelectElement>('collection-package').value;
+    const id = select.value;
     save(({ collections, following }) => {
       if (collections[name] && following[id] && !collections[name].includes(id)) collections[name].push(id);
-    });
+    }).catch(console.error);
   };
   $('collection-delete').onclick = () => {
     const name = selected;
     if (confirm('Delete “' + name + '”? You will still follow its packages.')) {
-      save(data => { delete data.collections[name]; });
+      save(data => { delete data.collections[name]; }).catch(console.error);
     }
   };
 
@@ -103,7 +106,6 @@ export function createView({ save, unfollow, report }: Actions) {
     }
     $('collection-add').hidden = !selected;
     if (selected) {
-      const select = $<HTMLSelectElement>('collection-package');
       const previous = select.value;
       const choices = all.filter(id => !members.has(id));
       select.replaceChildren(new Option('Choose a followed package', ''), ...choices.map(id => new Option(nameOf(id), id)));
@@ -117,7 +119,7 @@ export function createView({ save, unfollow, report }: Actions) {
         for (const id of ids) {
           if (data.following[id] && index) Object.assign(data.following[id], index[id]);
         }
-      }, 'Updates marked as seen.');
+      }, 'Updates marked as seen.').catch(console.error);
     }
     $('follow-title').textContent = (selected || 'All packages') + ' (' + rows.length + ')';
     $('follow-mark-all').hidden = !unread.length;

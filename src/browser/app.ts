@@ -31,7 +31,7 @@ addEventListener('DOMContentLoaded', () => {
     }
   });
   document.addEventListener('click', event => {
-    if (!menu.contains(event.target as Node)) showMenu(false);
+    if (event.target instanceof Node && !menu.contains(event.target)) showMenu(false);
   });
   let current = location.pathname;
   if (current.startsWith('/docs/')) current = '/docs/';
@@ -56,15 +56,15 @@ addEventListener('DOMContentLoaded', () => {
     } catch { /* Storage is optional. */ }
     choice.addEventListener('change', event => {
       status.textContent = '';
-      try { localStorage.setItem('installer', (event.target as HTMLInputElement).value); } catch { /* Private browsing. */ }
+      if (!(event.target instanceof HTMLInputElement)) return;
+      try { localStorage.setItem('installer', event.target.value); } catch { /* Private browsing. */ }
     });
   }
   for (const command of document.querySelectorAll<HTMLInputElement>('.command input')) {
     command.addEventListener('click', () => command.select());
   }
   let timeout: ReturnType<typeof setTimeout>;
-  document.querySelectorAll<HTMLElement>('[data-copy]').forEach(button => button.addEventListener('click', async () => {
-    const target = document.getElementById(button.dataset.copy!)!;
+  const copy = async (target: HTMLElement) => {
     try {
       await navigator.clipboard.writeText(target instanceof HTMLInputElement ? target.value : target.textContent);
       status.textContent = 'Copied!';
@@ -77,5 +77,11 @@ addEventListener('DOMContentLoaded', () => {
     }
     clearTimeout(timeout);
     timeout = setTimeout(() => { status.textContent = ''; }, 2500);
-  }));
+  };
+  for (const button of document.querySelectorAll<HTMLElement>('[data-copy]')) {
+    button.addEventListener('click', () => {
+      const target = document.getElementById(button.dataset.copy ?? '');
+      if (target) copy(target).catch(console.error);
+    });
+  }
 });
