@@ -16,9 +16,13 @@ export type SymbolLink = Pick<ApiSymbol, 'id' | 'name' | 'kind' | 'url'>;
 
 // Rank style-insensitive Nim matches before broader text matches.
 // The first character remains significant under Nim's identifier rules.
-export function searchSymbols<T extends Omit<ApiSymbol, 'url'> | SymbolLink>(symbols: T[], text: string) {
+export function searchSymbols<T extends Omit<ApiSymbol, 'url'> | SymbolLink>(
+  symbols: T[],
+  text: string,
+  packages?: { id: string; aliases?: string[] }[],
+) {
   const [scope, query] = text.includes('::') ? text.split('::', 2) : ['', text];
-  const packageId = scope && resolvePackageId(scope, symbols);
+  const packageId = scope && (fold(scope) === 'std' ? 'std' : resolvePackageId(scope, packages ?? symbols));
   const kind = kindPrefix.exec(query);
   const field = kind?.[1].toLowerCase();
   const term = kind?.[2] ?? query;

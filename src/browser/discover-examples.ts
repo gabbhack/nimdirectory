@@ -13,11 +13,12 @@ export interface Example {
 export function searchExamples<T extends Example>(
   items: T[],
   { q = '', package: pkg, example, function: fn, import: path }: Record<string, string> = {},
+  packages?: { id: string; aliases?: string[] }[],
 ) {
   const words = q.trim().split(/\s+/).filter(Boolean).map(identifier);
   const target = identifier(fn);
   const module = identifier(path);
-  const packageId = pkg && resolvePackageId(pkg, items);
+  const packageId = pkg && resolvePackageId(pkg, packages ?? items);
   return items.filter((row) => {
     if ((example && row.id !== example) || (pkg && row.package !== packageId)) return false;
     if (module && !row.imports.some((name) => identifier(name).includes(module))) return false;
