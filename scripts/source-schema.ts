@@ -1,4 +1,4 @@
-import { Schema } from 'effect';
+import { Data, Schema } from 'effect';
 import { validName } from '../src/browser/package-id.ts';
 import { maxBytes } from './files.ts';
 
@@ -112,7 +112,7 @@ export const decodeTopics = Schema.decodeUnknownEffect(
   ),
 );
 
-export const decodeGraph = Schema.decodeUnknownSync(
+const graphResponse = Schema.decodeUnknownSync(
   Schema.fromJsonString(
     Schema.Struct({
       data: Schema.optional(Schema.NullOr(Schema.Record(Schema.String, Schema.Unknown))),
@@ -120,6 +120,21 @@ export const decodeGraph = Schema.decodeUnknownSync(
     }),
   ),
 );
+
+class GitHubError extends Data.TaggedError('GitHubError')<{ type?: string; message: string }> {}
+
+export function decodeGraph(stdout: string) {
+  const { data, errors = [] } = graphResponse(stdout);
+  const error = errors.find((e) => e.type === 'RATE_LIMITED') ?? errors.find((e) => e.type !== 'NOT_FOUND');
+  if (error || !data) throw new GitHubError(error ?? { message: 'No data from GitHub GraphQL' });
+  return data;
+}
+
+export function githubFailure(error: unknown) {
+  const type = error instanceof GitHubError ? error.type : undefined;
+  if (type ? type === 'RATE_LIMITED' : /rate limit|quota/i.test(String(error))) return 'limit';
+  if (type ? type === 'MAX_NODE_LIMIT_EXCEEDED' : /resource limits|timed? out/i.test(String(error))) return 'split';
+}
 
 const releases = Schema.Struct({
   totalCount: count,

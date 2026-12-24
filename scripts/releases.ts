@@ -1,4 +1,5 @@
 import type { Release } from './packages.ts';
+import { githubFailure } from './source-schema.ts';
 import type { GitHubRepository, SourcePackage, query as githubQuery } from './sources.ts';
 
 interface GitHubReleases {
@@ -83,7 +84,7 @@ export async function collectReleases(
       signal?.throwIfAborted();
       // GitHub sometimes caps the cost of nested connections before the
       // regular quota is reached. Split that page, not the entire crawl.
-      if (batch.length > 1 && /resource limits|timed? out/i.test(String(error))) {
+      if (batch.length > 1 && githubFailure(error) === 'split') {
         const half = Math.floor(batch.length / 2);
         await fetchPage(batch.slice(0, half));
         await fetchPage(batch.slice(half));
@@ -99,7 +100,7 @@ export async function collectReleases(
       } catch (error) {
         signal?.throwIfAborted();
         console.warn(`Additional releases: ${String(error)}`);
-        if (/rate limit/i.test(String(error))) return;
+        if (githubFailure(error) === 'limit') return;
       }
     }
     queue = queue.filter((p) => p.github.cursor);

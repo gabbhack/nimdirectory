@@ -308,8 +308,9 @@ export const enrichGitlab = Effect.fnUntraced(function* (
     if (Result.isFailure(response)) {
       const error = response.failure;
       const splittable =
-        (error._tag === 'HttpError' && error.status === 413) ||
-        /complexity|query too long|too large|timed? out|TimeoutError/i.test(error.message);
+        error._tag === 'HttpError' && error.status != null
+          ? [408, 413, 504].includes(error.status)
+          : /complexity|query too long|too large|timed? out|TimeoutError/i.test(error.message);
       if (batch.length > 1 && splittable) return yield* split(batch, options, auth);
       if (error._tag === 'HttpError' && error.status === 429) rateLimited = true;
       console.warn(`GitLab: ${error.message}; using cached files where available`);

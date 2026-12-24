@@ -602,20 +602,22 @@ test('malformed GitLab data cannot erase a cached README or invalidate verified 
   assert.deepEqual([one.readme?.text, two.readme?.text], ['# Old', '# New']);
 });
 
-test('GitLab splits HTTP 413 responses even when the response has no explanatory text', async (t) => {
-  const one = project('one'),
-    two = project('two');
-  let calls = 0;
-  t.mock.method(globalThis, 'fetch', async (_: string, opts: Options) => {
-    calls++;
-    if (calls === 1) return new Response(null, { status: 413 });
-    const pkg = query(opts).includes('group/one') ? one : two;
-    return reply(node(pkg, [blob('README.md', 'a', pkg.name)]));
+for (const status of [408, 413, 504]) {
+  test(`GitLab splits HTTP ${status} responses even without explanatory text`, async (t) => {
+    const one = project('one'),
+      two = project('two');
+    let calls = 0;
+    t.mock.method(globalThis, 'fetch', async (_: string, opts: Options) => {
+      calls++;
+      if (calls === 1) return new Response(null, { status });
+      const pkg = query(opts).includes('group/one') ? one : two;
+      return reply(node(pkg, [blob('README.md', 'a', pkg.name)]));
+    });
+    await run([one, two], new Map(), noWait);
+    assert.equal(calls, 3);
+    assert.deepEqual([one.readme?.text, two.readme?.text], ['one', 'two']);
   });
-  await run([one, two], new Map(), noWait);
-  assert.equal(calls, 3);
-  assert.deepEqual([one.readme?.text, two.readme?.text], ['one', 'two']);
-});
+}
 
 test('GitLab falls back for an omitted requested tree while preserving confirmed deletions and fresh siblings', async (t) => {
   const missing = project('missing'),
