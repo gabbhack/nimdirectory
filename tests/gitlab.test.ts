@@ -1,6 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { Clock, Effect, Fiber, Layer } from 'effect';
+import { TestClock } from 'effect/testing';
+import { Http, HttpError, httpLive } from '../scripts/files.ts';
 import { type SourcePackage, enrichRaw, repository, sourceCache } from '../scripts/sources.ts';
+
+const run = (...args: Parameters<typeof enrichRaw>) => Effect.runPromise(Effect.provide(enrichRaw(...args), httpLive));
 
 type Options = {body: string, method: string, redirect: string, headers: Record<string, string>};
 const project = (name: string, subdir = ''): SourcePackage => {
@@ -39,7 +44,7 @@ test('one GitLab request for 44 projects, matching by project path, filename and
       p2: { nodes: nodes.slice(30).reverse() },
     } });
   });
-  await enrichRaw(packages, new Map(), noWait);
+  await run(packages, new Map(), noWait);
   assert.equal(calls.length, 1);
   const { url, opts } = calls[0];
   assert.equal(url, 'https://gitlab.com/api/graphql');
@@ -54,7 +59,7 @@ test('one GitLab request for 44 projects, matching by project path, filename and
     assert.equal(p.manifest?.text, [1, 2].includes(i) ? undefined : p.name);
   }
   const warm = packages.map(p => project(p.name));
-  await enrichRaw(warm, sourceCache(packages), noWait);
+  await run(warm, sourceCache(packages), noWait);
   assert.equal(calls.length, 2);
   assert.doesNotMatch(query(calls[1].opts), /rawTextBlob/);
   assert.deepEqual(warm, packages);
@@ -73,7 +78,7 @@ test('GitLab follows tree cursors, reuses matching IDs and fetches only changed 
     calls.push(query(opts));
     return responses.shift();
   });
-  await enrichRaw([pkg], sourceCache([old]), noWait);
+  await run([pkg], sourceCache([old]), noWait);
   assert.equal(calls.length, 3);
   assert.match(calls[0], /tree\(path:"bindings\/nim"\)/);
   assert.match(calls[1], /after:"page2"/);
@@ -103,7 +108,7 @@ test('GitLab sends the optional key only to GraphQL and rechecks member access a
     if (auth.length === 1) return reply(node(pkg, [blob('README.md', 'a', 'restricted')], { maxAccessLevel: { integerValue: 30 } }));
     return reply(node(pkg, [blob('README.md', 'b', 'public')]));
   });
-  await enrichRaw([pkg, other], new Map(), noWait);
+  await run([pkg, other], new Map(), noWait);
   assert.deepEqual(auth, ['Bearer fake-read-token', undefined]);
   assert.deepEqual(otherAuth, [undefined, undefined]);
   assert.equal(pkg.readme?.text, 'public');
@@ -125,7 +130,7 @@ test('GitLab retries the same batch after a cooldown before starting the next on
     events.push(query(opts).includes('group/one') ? 'one' : 'two');
     return responses.shift();
   });
-  await enrichRaw([project('one'), project('two', 'lib')], new Map(), async ms => events.push(ms));
+  await run([project('one'), project('two', 'lib')], new Map(), async ms => events.push(ms));
   assert.deepEqual(events, ['one', 8000, 'one', 13000, 'one', 650, 'two', 16000, 'two']);
 });
 
@@ -140,7 +145,7 @@ test('persistent 429s stop the GitLab queue, preserve fresh files and fall back 
     if (calls.length === 1) return reply(node(first, [blob('one.nimble', 'a', 'fresh'), blob('readme.txt', 'b')]));
     return limited();
   });
-  await enrichRaw([first, removed, next], previous, async ms => delays.push(ms));
+  await run([first, removed, next], previous, async ms => delays.push(ms));
   assert.equal(calls.length, 4);
   assert(!calls.some(q => q.includes('group/two')));
   assert.deepEqual(delays, [650, 5000, 10000]);
@@ -163,7 +168,7 @@ test('very long Retry-After skips GitLab rather than retrying early or blocking 
     requests.push(url);
     return limited({ 'Retry-After': '3600' });
   });
-  await enrichRaw([project('one'), project('two'), other], new Map(), async ms => delays.push(ms));
+  await run([project('one'), project('two'), other], new Map(), async ms => delays.push(ms));
   assert.equal(requests.length, 1);
   assert.deepEqual(delays, []);
   assert.equal(other.readme?.text, 'from Codeberg');
@@ -178,7 +183,7 @@ test('GitLab splits an oversized query without losing projects or falling back t
     const pkg = query(opts).includes('group/one') ? one : two;
     return reply(node(pkg, [blob('README.md', 'a', `# ${pkg.name}`)]));
   });
-  await enrichRaw([one, two], new Map(), noWait);
+  await run([one, two], new Map(), noWait);
   assert.deepEqual(calls, Array(3).fill('https://gitlab.com/api/graphql'));
   assert.equal(one.readme?.text, '# one');
   assert.equal(two.readme?.text, '# two');
@@ -197,7 +202,7 @@ test('GitLab pagination failure preserves fresh files and deletions regardless o
     const packages = order.map(name => project(name));
     const old = ['paged', 'deleted'].map(name => ({ ...project(name), readme: { name: 'README.md', text: `# Old ${name}` } }));
     const previous = sourceCache(old);
-    await enrichRaw(packages, previous, noWait);
+    await run(packages, previous, noWait);
     assert.deepEqual(Object.fromEntries(packages.map(p => [p.name, p.readme?.text])), {
       paged: '# Old paged', fresh: '# New', deleted: undefined,
     });
@@ -215,7 +220,7 @@ test('GitLab fallback separates packages by repository, directory and name', asy
   const previous = sourceCache(old);
   const packages = [member('first', 'lib/a'), member('second', 'lib/b'), member('third', 'lib/b'),
     member('first', 'lib/b'), member('moved', 'lib/a'), member('first', 'lib/a', 'another')];
-  await enrichRaw(packages, previous, noWait);
+  await run(packages, previous, noWait);
   assert.deepEqual(packages.slice(0, 3), old);
   for (const pkg of packages.slice(3)) {
     assert.equal(pkg.readme, undefined);
@@ -237,7 +242,7 @@ test('GitLab splits a batch when AbortSignal.timeout raises a native TimeoutErro
     const pkg = query(opts).includes('group/one') ? one : two;
     return reply(node(pkg, [blob('README.md', 'a', `# ${pkg.name}`)]));
   });
-  await enrichRaw([one, two], new Map(), noWait);
+  await run([one, two], new Map(), noWait);
   assert.equal(calls.length, 3);
   assert.equal(one.readme?.text, '# one');
   assert.equal(two.readme?.text, '# two');
@@ -254,7 +259,7 @@ test('GitLab keeps successful split results when a later part is rate-limited', 
     if (query(opts).includes('group/fresh')) return reply(node(packages[0], [blob('README.md', 'a', '# New')]));
     return limited({ 'Retry-After': '3600' });
   });
-  await enrichRaw(packages, previous, noWait);
+  await run(packages, previous, noWait);
   assert.equal(requests, 3);
   assert.deepEqual(packages.map(p => p.readme?.text), ['# New', undefined, '# Old deferred', '# Old later']);
 });
@@ -275,7 +280,7 @@ test('GitLab isolates a repository error by response path without losing fresh f
       errors: [{ path: ['p0', 'nodes', 1, 'repository'], message: 'Repository lookup failed' }],
     });
   });
-  await enrichRaw([failed, fresh, deleted], previous, noWait);
+  await run([failed, fresh, deleted], previous, noWait);
   assert.deepEqual([failed, fresh, deleted].map(p => p.readme?.text), ['# Old failed', '# New', undefined]);
   assert.equal(calls, 1);
 });
@@ -293,7 +298,7 @@ test('GitLab retries only the affected alias when a partial error cannot identif
     const pkg = calls.at(-1)?.includes('group/demo15') ? pkgs[15] : pkgs[16];
     return reply(node(pkg, [blob('README.md', 'b', `# ${pkg.name}`)]));
   });
-  await enrichRaw(pkgs, new Map(), noWait);
+  await run(pkgs, new Map(), noWait);
   assert.equal(calls.length, 3);
   assert(calls.slice(1).every(q => !q.includes('group/demo0')));
   assert.deepEqual([pkgs[0], pkgs[15], pkgs[16]].map(p => p.readme?.text), ['# Kept', '# demo15', '# demo16']);
@@ -311,7 +316,7 @@ test('GitLab splits a pathless partial error and stops at an unresolved singleto
     });
     return reply(node(two, [blob('README.md', 'b', '# Two')]));
   });
-  await enrichRaw([one, two], previous, noWait);
+  await run([one, two], previous, noWait);
   assert.equal(calls, 3);
   assert.equal(one.readme?.text, '# Old');
   assert.equal(two.readme?.text, '# Two');
@@ -330,7 +335,7 @@ test('a null GitLab node does not invalidate identifiable siblings when retrying
       errors: [{ path: ['p0', 'nodes', 1, 'fullPath'], message: 'No path' }],
     });
   });
-  await enrichRaw([deleted, failed, fresh], previous, noWait);
+  await run([deleted, failed, fresh], previous, noWait);
   assert.deepEqual([failed, fresh, deleted].map(p => p.readme?.text), ['# Old failed', '# New', undefined]);
   assert.equal(calls.length, 2);
   assert.match(calls[1], /fullPaths:\["group\/failed"\]/);
@@ -351,7 +356,7 @@ test('GitLab keeps an authoritative tree when only the prefetched blob field fai
       errors: [{ path: ['p0', 'nodes', 0, 'repository', 'blobs'], message: 'File unavailable' }],
     });
   });
-  await enrichRaw([pkg], previous, noWait);
+  await run([pkg], previous, noWait);
   assert.equal(pkg.readme, undefined);
   assert.equal(pkg.manifest?.text, 'old');
   assert.equal(calls.length, 2);
@@ -376,8 +381,73 @@ test('GitLab keeps a verified file when another blob fails in a follow-up reques
       errors: [{ path: ['p0', 'nodes', 0, 'repository', 'blobs', 'nodes', 1, 'rawTextBlob'], message: 'File unavailable' }],
     });
   });
-  await enrichRaw([pkg], previous, noWait);
+  await run([pkg], previous, noWait);
   assert.equal(calls, 2);
   assert.equal(pkg.manifest?.text, 'fresh');
   assert.equal(pkg.readme?.text, '# Old');
+});
+
+test('a rejected token is discarded permanently, including the next GitLab batch', async t => {
+  const before = process.env.GITLAB_TOKEN;
+  process.env.GITLAB_TOKEN = 'fake-token';
+  t.after(() => {
+    if (before == null) delete process.env.GITLAB_TOKEN;
+    else process.env.GITLAB_TOKEN = before;
+  });
+  t.mock.method(console, 'warn', () => {});
+  const auth: (string | undefined)[] = [];
+  const client = Layer.succeed(Http, {
+    get: (_, __, options) => {
+      auth.push(options?.headers?.Authorization);
+      return auth.length === 1 ? Effect.fail(new HttpError({ message: 'Rejected', status: 401 }))
+        : Effect.succeed('{"data":{"p0":{"nodes":[]}}}');
+    },
+  });
+  const pkgs = [project('one'), project('two', 'lib')];
+  await Effect.runPromise(Effect.provide(enrichRaw(pkgs, new Map(), noWait), client));
+  assert.deepEqual(auth, ['Bearer fake-token', undefined, undefined]);
+});
+
+test('GitLab shares a 120 second retry budget across batches under TestClock', async t => {
+  t.mock.method(console, 'warn', () => {});
+  const attempts: number[] = [];
+  const client = Layer.succeed(Http, {
+    get: () => Effect.gen(function* () {
+      attempts.push(yield* Clock.currentTimeMillis);
+      if (attempts.length === 2) return '{"data":{"p0":{"nodes":[]}}}';
+      return yield* new HttpError({
+        message: 'Limited', status: 429, headers: new Headers({ 'Retry-After': attempts.length === 1 ? '80' : '41' }),
+      });
+    }),
+  });
+  const pkgs = [project('one'), project('two', 'lib')];
+  const program = Effect.gen(function* () {
+    const fiber = yield* Effect.forkChild(enrichRaw(pkgs, new Map()));
+    yield* TestClock.adjust(121_000);
+    yield* Fiber.join(fiber);
+  });
+  await Effect.runPromise(program.pipe(Effect.provide(client), Effect.provide(TestClock.layer())));
+  assert.deepEqual(attempts, [0, 80_000, 80_650]);
+});
+
+test('interrupting the collector aborts the in-flight GitLab request', async t => {
+  let aborted = false;
+  const started = Promise.withResolvers<void>();
+  t.mock.method(globalThis, 'fetch', (_: string, { signal }: {signal: AbortSignal}) => new Promise((_, reject) => {
+    signal.addEventListener('abort', () => { aborted = true; reject(signal.reason); });
+    started.resolve();
+  }));
+  const fiber = Effect.runFork(Effect.provide(enrichRaw([project('demo')], new Map()), httpLive));
+  await started.promise;
+  await Effect.runPromise(Fiber.interrupt(fiber));
+  assert.equal(aborted, true);
+});
+
+test('malformed GitLab data cannot erase a cached README or invalidate verified siblings', async t => {
+  const one = project('one'), two = project('two');
+  const previous = sourceCache([{ ...one, readme: { name: 'README.md', text: '# Old' } }]);
+  t.mock.method(globalThis, 'fetch', async () => reply({ fullPath: 'group/one', visibility: 'public', repository: { tree: 1 } },
+    node(two, [blob('README.md', 'a', '# New')])));
+  await run([one, two], previous, noWait);
+  assert.deepEqual([one.readme?.text, two.readme?.text], ['# Old', '# New']);
 });
