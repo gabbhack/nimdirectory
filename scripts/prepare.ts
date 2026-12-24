@@ -10,21 +10,30 @@ import type { PackageRecord } from './packages.ts';
 // Skip code embedded in block comments and multi-line strings. Preserve hashes
 // inside literal URLs and indentation, which determines scope in NimScript.
 function* lines(text: string) {
-  let blocks = 0, triple = false;
+  let blocks = 0,
+    triple = false;
   for (const raw of text.split(/\r?\n/)) {
-    let quoted = false, i = 0;
+    let quoted = false,
+      i = 0;
     for (; i < raw.length; i++) {
       if (blocks) {
-        if (raw.startsWith('#[', i)) { blocks++; i++; }
-        else if (raw.startsWith(']#', i)) { blocks--; i++; }
+        if (raw.startsWith('#[', i)) {
+          blocks++;
+          i++;
+        } else if (raw.startsWith(']#', i)) {
+          blocks--;
+          i++;
+        }
       } else if (!quoted && raw.startsWith('"""', i)) {
         triple = !triple;
         i += 2;
       } else if (!triple) {
         if (quoted && raw[i] === '\\') i++;
         else if (raw[i] === '"') quoted = !quoted;
-        else if (!quoted && raw.startsWith('#[', i)) { blocks++; i++; }
-        else if (!quoted && raw[i] === '#') break;
+        else if (!quoted && raw.startsWith('#[', i)) {
+          blocks++;
+          i++;
+        } else if (!quoted && raw[i] === '#') break;
       }
     }
     const line = raw.slice(0, i).trimEnd();
@@ -35,8 +44,15 @@ function* lines(text: string) {
 // Parse complete literal calls only. A computed argument must never turn
 // into an unconditional dependency or consume the next top-level statement.
 export function manifestFields(text = '') {
-  const fields: {requires: string[], kind?: string, author?: string, version?: string, license?: string,
-    description?: string, compiler?: string} = { requires: [] };
+  const fields: {
+    requires: string[];
+    kind?: string;
+    author?: string;
+    version?: string;
+    license?: string;
+    description?: string;
+    compiler?: string;
+  } = { requires: [] };
   let call;
   for (const line of lines(text)) {
     if (/^\S/.test(line) && line !== ')') {
@@ -82,57 +98,96 @@ export function prepare(pkg: SourcePackage): PackageRecord {
   const manifest = manifestFields(pkg.manifest?.text);
   const url = webUrl(source.url);
   const web = webUrl(pkg.web);
-  const owner = (source.repo || source.gitlab)?.split('/')[0] ||
+  const owner =
+    (source.repo || source.gitlab)?.split('/')[0] ||
     (source.blob && new URL(url).pathname.split('/')[1].replace(/^~/, ''));
-  const tags = [...new Set((pkg.tags || []).map(t => t.trim().toLowerCase()).filter(Boolean))];
-  const platforms = tags.filter(t => /^(?:linux|windows|macos|android|ios|freebsd|wasm|javascript)$/i.test(t));
+  const tags = [...new Set((pkg.tags || []).map((t) => t.trim().toLowerCase()).filter(Boolean))];
+  const platforms = tags.filter((t) => /^(?:linux|windows|macos|android|ios|freebsd|wasm|javascript)$/i.test(t));
   const kind = manifest.kind || (tags.includes('library') ? 'library' : '');
   const dependencies = manifest.requires.map(parseDependency);
-  const nimRequirement = dependencies.filter(dep => dep.kind === 'compiler')
-    .map(dep => dep.constraint).filter(Boolean).join(' & ');
+  const nimRequirement = dependencies
+    .filter((dep) => dep.kind === 'compiler')
+    .map((dep) => dep.constraint)
+    .filter(Boolean)
+    .join(' & ');
   const nimMin = /^(?:>=|==)\s*(\d+(?:\.\d+){0,2})$/.exec(nimRequirement)?.[1];
   const releases = pkg.activity?.releases || [];
-  const stable = releases.find(r => !r.prerelease);
-  const preview = releases.find(r => r.prerelease);
-  const summary = Array.from((pkg.description || manifest.description || `Read the documentation and installation instructions for ${pkg.name}.`).replace(/\s+/g, ' ').trim());
+  const stable = releases.find((r) => !r.prerelease);
+  const preview = releases.find((r) => r.prerelease);
+  const summary = Array.from(
+    (pkg.description || manifest.description || `Read the documentation and installation instructions for ${pkg.name}.`)
+      .replace(/\s+/g, ' ')
+      .trim(),
+  );
   const manifestName = pkg.manifest?.name || '';
   const tag = manifestName.endsWith('.nimk') && /^v?\d+(?:\.\d+){1,3}$/.test(pkg.pnakTag ?? '') ? pkg.pnakTag : '';
-  const pnakUrl = source.repo && !source.path && (manifestName.endsWith('.nimble') || tag) ? url + (tag ? `#${tag}` : '') : '';
-  const fileUrl = (file?: SourceFile) => file && source.blob ? source.blob + (source.path ?? '') + file.name : '';
+  const pnakUrl =
+    source.repo && !source.path && (manifestName.endsWith('.nimble') || tag) ? url + (tag ? `#${tag}` : '') : '';
+  const fileUrl = (file?: SourceFile) => (file && source.blob ? source.blob + (source.path ?? '') + file.name : '');
   return {
-    name: pkg.name, url, owner, unlisted: pkg.unlisted, subdir: source.path,
+    name: pkg.name,
+    url,
+    owner,
+    unlisted: pkg.unlisted,
+    subdir: source.path,
     registryUrl: registered.url !== url ? webUrl(registered.url) : '',
-    commit: pkg.github?.commit, tooling: pkg.tooling, platforms, kind, nimRequirement, nimMin,
-    nimony: pkg.nimony || manifest.compiler?.toLowerCase() === 'nimony' || tags.some(tag => /^(nimony|nim[ -]?3)$/.test(tag)),
-    dependencies, tags, description: pkg.description || manifest.description,
+    commit: pkg.github?.commit,
+    tooling: pkg.tooling,
+    platforms,
+    kind,
+    nimRequirement,
+    nimMin,
+    nimony:
+      pkg.nimony ||
+      manifest.compiler?.toLowerCase() === 'nimony' ||
+      tags.some((tag) => /^(nimony|nim[ -]?3)$/.test(tag)),
+    dependencies,
+    tags,
+    description: pkg.description || manifest.description,
     web: web.replace(/\/$/, '') === url.replace(/\/$/, '') ? '' : web,
     docs: webUrl(pkg.docs) || webUrl(pkg.doc),
     license: licenseName((pkg.license === 'NOASSERTION' ? '' : pkg.license) || manifest.license),
-    author: manifest.author || pkg.author, version: manifest.version, requires: manifest.requires,
-    manifest: fileUrl(pkg.manifest), manifestName: pkg.manifest?.name, hasManifest: pkg.manifest?.text != null,
+    author: manifest.author || pkg.author,
+    version: manifest.version,
+    requires: manifest.requires,
+    manifest: fileUrl(pkg.manifest),
+    manifestName: pkg.manifest?.name,
+    hasManifest: pkg.manifest?.text != null,
     summary: summary.length > 200 ? summary.slice(0, 199).join('') + '…' : summary.join(''),
-    pnakUrl, missingRepo: pkg.missingRepo, activity: pkg.activity,
-    stars: pkg.stars, forks: pkg.forks, updated: pkg.updated?.slice(0, 10), archived: pkg.archived,
+    pnakUrl,
+    missingRepo: pkg.missingRepo,
+    activity: pkg.activity,
+    stars: pkg.stars,
+    forks: pkg.forks,
+    updated: pkg.updated?.slice(0, 10),
+    archived: pkg.archived,
     release: pkg.release?.tagName,
-    stable: stable?.tag || pkg.release?.tagName, stableUrl: webUrl(stable ? stable.url : pkg.release?.url),
-    prerelease: preview?.tag, prereleaseUrl: webUrl(preview?.url),
-    latestTag: pkg.github?.latestTag, pnakTag: tag, markdown: pkg.readme?.text || '',
-    readmeUrl: fileUrl(pkg.readme), readmeName: pkg.readme?.name,
+    stable: stable?.tag || pkg.release?.tagName,
+    stableUrl: webUrl(stable ? stable.url : pkg.release?.url),
+    prerelease: preview?.tag,
+    prereleaseUrl: webUrl(preview?.url),
+    latestTag: pkg.github?.latestTag,
+    pnakTag: tag,
+    markdown: pkg.readme?.text || '',
+    readmeUrl: fileUrl(pkg.readme),
+    readmeName: pkg.readme?.name,
   };
 }
 
 // Check only literal GitHub dependencies, not arbitrary package URLs. A
 // successful lookup is not a claim that the project builds or installs.
 export async function checkDependencies<T extends PackageRecord>(packages: T[], lookup = resolveRepos) {
-  const projects = new Map<string, {pkg: T, edges: string[]}>();
+  const projects = new Map<string, { pkg: T; edges: string[] }>();
   for (const pkg of packages) {
     if (!pkg.nimony || !pkg.pnakUrl) continue;
     const name = repository(pkg).repo?.toLowerCase();
     if (!name) continue;
-    const edges = (pkg.dependencies ?? []).map(dep => repository({ url: dependencyUrl(dep) }).repo?.toLowerCase()).filter(repo => repo !== undefined);
+    const edges = (pkg.dependencies ?? [])
+      .map((dep) => repository({ url: dependencyUrl(dep) }).repo?.toLowerCase())
+      .filter((repo) => repo !== undefined);
     projects.set(name, { pkg, edges });
   }
-  const other = new Set([...projects.values()].flatMap(p => p.edges).filter(name => !projects.has(name)));
+  const other = new Set([...projects.values()].flatMap((p) => p.edges).filter((name) => !projects.has(name)));
   if (!other.size) return packages;
   const aliases = await lookup([...other]);
   const missing = new Map<T, string>();
@@ -147,27 +202,36 @@ export async function checkDependencies<T extends PackageRecord>(packages: T[], 
       for (const edge of project?.edges ?? []) queue.add(edge);
     }
   }
-  return packages.map(p => missing.has(p) ? { ...p, missingRepo: missing.get(p) } : p);
+  return packages.map((p) => (missing.has(p) ? { ...p, missingRepo: missing.get(p) } : p));
 }
 
 export const prepareCatalog = Effect.fnUntraced(function* (
-  rows: SourcePackage[], day: string, previous: Stats | undefined, online: boolean,
+  rows: SourcePackage[],
+  day: string,
+  previous: Stats | undefined,
+  online: boolean,
 ) {
-  const { activities, stats } = yield* Effect.tryPromise(signal => statistics(rows, day, previous, online, signal));
+  const { activities, stats } = yield* Effect.tryPromise((signal) => statistics(rows, day, previous, online, signal));
   console.log(`Preparing ${rows.length} records…`);
-  let packages = parsePackages(rows.map(pkg => prepare({
-    ...pkg, activity: pkg.github && activities.get(pkg.github.id),
-  })));
+  let packages = parsePackages(
+    rows.map((pkg) =>
+      prepare({
+        ...pkg,
+        activity: pkg.github && activities.get(pkg.github.id),
+      }),
+    ),
+  );
   if (!packages.length) throw Error('No packages to publish');
   if (online) {
-    const checked = yield* Effect.result(Effect.tryPromise(signal =>
-      checkDependencies(packages, names => resolveRepos(names, signal))));
+    const checked = yield* Effect.result(
+      Effect.tryPromise((signal) => checkDependencies(packages, (names) => resolveRepos(names, signal))),
+    );
     if (checked._tag === 'Success') packages = checked.success;
     else console.warn('Optional dependency check:', checked.failure);
   }
   // Pagefind uses canonical ASCII ID positions, independently of registry order.
-  packages.sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
-  const byId = new Map(packages.map(p => [p.id, p]));
+  packages.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const byId = new Map(packages.map((p) => [p.id, p]));
   const result = updatePackageHistory({ packages, byId, stats, day });
   validateHistory(previous, result.stats, day);
   return { packages: result.packages, stats: result.stats };

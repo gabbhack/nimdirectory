@@ -56,7 +56,7 @@ export function card(pkg: Package, { term, readme, version, nimony, textHits, ap
   }
   const description = find('p');
   description.textContent = pkg.description || 'No description available.';
-  const matchedTag = pkg.tags.find(tag => tag.toLowerCase() === term);
+  const matchedTag = pkg.tags.find((tag) => tag.toLowerCase() === term);
   if (matchedTag && !textHits.has(pkg)) {
     const mark = document.createElement('mark');
     mark.textContent = matchedTag;
@@ -75,8 +75,11 @@ export function card(pkg: Package, { term, readme, version, nimony, textHits, ap
     const state = compatibility(pkg, version);
     badge.dataset.status = state;
     badge.textContent = {
-      meets: 'Meets declared requirements', newer: 'Requires newer Nim',
-      outside: 'Outside declared range', unknown: 'Unknown requirements', nimony: 'Nimony',
+      meets: 'Meets declared requirements',
+      newer: 'Requires newer Nim',
+      outside: 'Outside declared range',
+      unknown: 'Unknown requirements',
+      nimony: 'Nimony',
     }[state];
     if (pkg.nimRequirement) badge.title = 'Requires Nim ' + pkg.nimRequirement;
   }
@@ -96,7 +99,7 @@ export function card(pkg: Package, { term, readme, version, nimony, textHits, ap
     badge.textContent = 'Nimony';
     tags.append(badge);
   }
-  const topics = pkg.tags.filter(tag => !pkg.nimony || !/^(nimony|nim[ -]?3)$/i.test(tag));
+  const topics = pkg.tags.filter((tag) => !pkg.nimony || !/^(nimony|nim[ -]?3)$/i.test(tag));
   for (const tag of topics.slice(0, pkg.nimony ? 2 : 3)) {
     const a = document.createElement('a');
     a.className = 'tag';
@@ -124,14 +127,17 @@ export function card(pkg: Package, { term, readme, version, nimony, textHits, ap
 // and rows that are in or near the viewport. Never hold up a whole batch for
 // the slowest README, or update results that belong to an older query.
 const pending = new WeakMap<Element, () => void>();
-export const visible = new IntersectionObserver(entries => {
-  for (const { target, isIntersecting } of entries) {
-    if (!isIntersecting) continue;
-    visible.unobserve(target);
-    pending.get(target)?.();
-    pending.delete(target);
-  }
-}, { rootMargin: '250px' });
+export const visible = new IntersectionObserver(
+  (entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      visible.unobserve(target);
+      pending.get(target)?.();
+      pending.delete(target);
+    }
+  },
+  { rootMargin: '250px' },
+);
 
 export async function excerpt(row: HTMLElement, pkg: Package, hit: Hit, term: string) {
   try {

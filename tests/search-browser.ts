@@ -13,7 +13,14 @@ export async function testProgressiveSearch(page: Page) {
   const status = page.locator('#status');
   const gate = Promise.withResolvers<void>();
   for (const path of ['/pagefind/pagefind.js', '/js/fuse.js']) {
-    await page.route('**' + path, async route => { await gate.promise; await route.continue(); }, { times: 1 });
+    await page.route(
+      '**' + path,
+      async (route) => {
+        await gate.promise;
+        await route.continue();
+      },
+      { times: 1 },
+    );
   }
   try {
     await page.goto('/?q=canvas');
@@ -21,16 +28,25 @@ export async function testProgressiveSearch(page: Page) {
     assert.equal(await links.first().getAttribute('href'), '/pkg/canvas.html');
     assert.equal(await status.textContent(), 'Searching…');
     assert.deepEqual(indexes, ['/js/packages.json']);
-  } finally { gate.resolve(); }
+  } finally {
+    gate.resolve();
+  }
   await status.filter({ hasText: '3 results' }).waitFor();
   assert.deepEqual(await page.locator('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
-  assert(await links.first().evaluate(link => document.activeElement === link));
+  assert(await links.first().evaluate((link) => document.activeElement === link));
   assert.deepEqual(indexes, ['/js/packages.json']);
 
   const api = Promise.withResolvers<void>();
   const loaded = page.waitForResponse('**/js/symbols.json');
   const request = page.waitForRequest('**/js/symbols.json');
-  await page.route('**/js/symbols.json', async route => { await api.promise; await route.continue(); }, { times: 1 });
+  await page.route(
+    '**/js/symbols.json',
+    async (route) => {
+      await api.promise;
+      await route.continue();
+    },
+    { times: 1 },
+  );
   try {
     await page.locator('a[data-view=api]').click();
     await request;
@@ -39,7 +55,9 @@ export async function testProgressiveSearch(page: Page) {
     await page.locator('a[data-view=packages]').click();
     await status.filter({ hasText: /result/ }).waitFor();
     assert.equal(await links.first().getAttribute('href'), '/pkg/colors.html');
-  } finally { api.resolve(); }
+  } finally {
+    api.resolve();
+  }
   await (await loaded).finished();
   assert.equal(await links.first().getAttribute('href'), '/pkg/colors.html');
   assert.equal(await page.locator('.symbol').count(), 0);

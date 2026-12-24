@@ -4,13 +4,18 @@ import { gzipSync } from 'node:zlib';
 import { DomUtils, parseDocument } from 'htmlparser2';
 
 type Facts = Record<string, string>;
-type Summary = { id: string, tags: string[], aliases: string[], [field: string]: string | string[] | number | boolean | null };
+type Summary = {
+  id: string;
+  tags: string[];
+  aliases: string[];
+  [field: string]: string | string[] | number | boolean | null;
+};
 
 // Compare public names and data, independently of layout whitespace and JSON key order.
 export function inventory(root: string) {
   const facts: Facts = Object.create(null);
   const bytes: Record<string, number> = Object.create(null);
-  const search: Record<string, { bytes: number, gzip: number }> = {};
+  const search: Record<string, { bytes: number; gzip: number }> = {};
   const read = (file: string) => readFileSync(join(root, file), 'utf8');
   let files = 0;
   for (const file of readdirSync(root, { recursive: true, encoding: 'utf8' }).sort()) {
@@ -40,17 +45,18 @@ export function inventory(root: string) {
     for (const [field, value] of Object.entries(row)) {
       facts['package ' + row.id + ' ' + field] = JSON.stringify(Array.isArray(value) ? value.toSorted() : value);
     }
-    const versions: { releases: {tag: string}[] } = JSON.parse(read('api/v1/packages/' + row.id + '/versions.json'));
+    const versions: { releases: { tag: string }[] } = JSON.parse(read('api/v1/packages/' + row.id + '/versions.json'));
     for (const { tag } of versions.releases) facts['release ' + row.id + ' ' + tag] = 'tag';
   }
-  const initial: { all: Summary[], nimony: Summary[] } = JSON.parse(read('js/initial.json'));
-  for (const key of ['all', 'nimony'] as const) facts['search ' + key] = JSON.stringify(initial[key].map(p => p.id));
+  const initial: { all: Summary[]; nimony: Summary[] } = JSON.parse(read('js/initial.json'));
+  for (const key of ['all', 'nimony'] as const) facts['search ' + key] = JSON.stringify(initial[key].map((p) => p.id));
   return { facts, files, bytes, search };
 }
 
 export function differences(before: Facts, after: Facts) {
-  return Object.keys(before).filter(key => after[key] !== before[key])
-    .map(key => ({ key, before: before[key], after: after[key] }));
+  return Object.keys(before)
+    .filter((key) => after[key] !== before[key])
+    .map((key) => ({ key, before: before[key], after: after[key] }));
 }
 
 if (import.meta.main) {

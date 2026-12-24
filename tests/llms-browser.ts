@@ -7,7 +7,7 @@ export async function testMarkdown(page: Page) {
   await page.goto('/pkg/canvas.html');
   const button = page.locator('#copy-context');
   const status = page.locator('#context-status');
-  assert(!await page.evaluate(() => performance.getEntriesByType('resource').some(r => r.name.endsWith('.md'))));
+  assert(!(await page.evaluate(() => performance.getEntriesByType('resource').some((r) => r.name.endsWith('.md')))));
   assert.equal(await page.locator('#view-markdown').getAttribute('href'), '/pkg/canvas.md');
   await button.click();
   await status.getByText('Markdown copied.').waitFor();
@@ -21,7 +21,7 @@ export async function testMarkdown(page: Page) {
   const download = await pending;
   assert.equal(download.suggestedFilename(), 'canvas-context.md');
   assert.equal(await readFile(await download.path(), 'utf8'), await readFile('dist/pkg/canvas/context.md', 'utf8'));
-  await page.route('**/pkg/canvas.md', route => route.fulfill({ body: '<html>not a package</html>' }), { times: 1 });
+  await page.route('**/pkg/canvas.md', (route) => route.fulfill({ body: '<html>not a package</html>' }), { times: 1 });
   await button.click();
   await status.getByText(/Could not load/).waitFor();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), card);

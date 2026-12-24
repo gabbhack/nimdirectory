@@ -10,7 +10,7 @@ interface GitHubReleases {
     publishedAt: string | null;
     isDraft: boolean;
     isPrerelease: boolean;
-    releaseAssets: {totalCount: number, nodes: {id: string, downloadCount: number}[]};
+    releaseAssets: { totalCount: number; nodes: { id: string; downloadCount: number }[] };
   }[];
 }
 
@@ -24,7 +24,7 @@ export type SourceRelease = Release & { files: Record<string, number> | null };
 
 // Newest first even when GitHub's creation order and publication order differ.
 export function mergeReleases(current: Release[], archive: Release[] = []) {
-  const events = new Map(archive.map(r => [r.tag, r]));
+  const events = new Map(archive.map((r) => [r.tag, r]));
   for (const release of current) if (release.tag) events.set(release.tag, release);
   return [...events.values()].sort((a, b) => (b.publishedAt || b.date).localeCompare(a.publishedAt || a.date));
 }
@@ -39,17 +39,20 @@ export function releasesQuery(first: number, cursor: string | null = null) {
   }`;
 }
 
-export function readReleases(repo: {releases: GitHubReleases}) {
+export function readReleases(repo: { releases: GitHubReleases }) {
   const { nodes, totalCount, pageInfo } = repo.releases;
   const releases: SourceRelease[] = [];
   for (const release of nodes) {
     if (!release || release.isDraft || !release.publishedAt) continue;
     const { nodes: files, totalCount: count } = release.releaseAssets;
     releases.push({
-      tag: release.tagName, url: release.url, date: release.publishedAt.slice(0, 10),
-      prerelease: release.isPrerelease, publishedAt: release.publishedAt,
+      tag: release.tagName,
+      url: release.url,
+      date: release.publishedAt.slice(0, 10),
+      prerelease: release.isPrerelease,
+      publishedAt: release.publishedAt,
       // Do not sum truncated lists or treat absent assets as zero downloads.
-      files: count === files.length ? Object.fromEntries(files.map(f => [f.id, f.downloadCount])) : null,
+      files: count === files.length ? Object.fromEntries(files.map((f) => [f.id, f.downloadCount])) : null,
     });
   }
   return { releases, count: totalCount, cursor: pageInfo.hasNextPage ? pageInfo.endCursor : null };
@@ -57,14 +60,18 @@ export function readReleases(repo: {releases: GitHubReleases}) {
 
 // A ceiling bounds the query cost even for monorepos with thousands of tags.
 // Retain individual releases but never claim an incomplete total.
-export async function collectReleases(packages: SourcePackage[],
-    graphql: (fields: string[]) => Promise<Record<string, RepositoryPage>>, query: typeof githubQuery,
-    signal?: AbortSignal) {
-  type Source = SourcePackage & {github: GitHubRepository};
+export async function collectReleases(
+  packages: SourcePackage[],
+  graphql: (fields: string[]) => Promise<Record<string, RepositoryPage>>,
+  query: typeof githubQuery,
+  signal?: AbortSignal,
+) {
+  type Source = SourcePackage & { github: GitHubRepository };
   async function fetchPage(batch: Source[]) {
     try {
-      const data = await graphql(batch.map((pkg, i) => query(pkg, i,
-        `databaseId ${releasesQuery(20, pkg.github.cursor)}`)));
+      const data = await graphql(
+        batch.map((pkg, i) => query(pkg, i, `databaseId ${releasesQuery(20, pkg.github.cursor)}`)),
+      );
       for (const [i, pkg] of batch.entries()) {
         const repo = data[`p${i}`];
         if (repo?.visibility !== 'PUBLIC' || repo.databaseId !== pkg.github.id) continue;
@@ -87,13 +94,14 @@ export async function collectReleases(packages: SourcePackage[],
   for (let page = 0; queue.length && page < 8; page++) {
     console.log(`More releases: ${queue.length} repositories, page ${page + 2}`);
     for (let start = 0; start < queue.length; start += 8) {
-      try { await fetchPage(queue.slice(start, start + 8)); }
-      catch (error) {
+      try {
+        await fetchPage(queue.slice(start, start + 8));
+      } catch (error) {
         signal?.throwIfAborted();
         console.warn(`Additional releases: ${String(error)}`);
         if (/rate limit/i.test(String(error))) return;
       }
     }
-    queue = queue.filter(p => p.github.cursor);
+    queue = queue.filter((p) => p.github.cursor);
   }
 }

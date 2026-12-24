@@ -10,17 +10,20 @@ export interface Example {
   source?: string;
 }
 
-export function searchExamples<T extends Example>(items: T[], { q = '', package: pkg, example, function: fn, import: path }: Record<string, string> = {}) {
+export function searchExamples<T extends Example>(
+  items: T[],
+  { q = '', package: pkg, example, function: fn, import: path }: Record<string, string> = {},
+) {
   const words = q.trim().split(/\s+/).filter(Boolean).map(identifier);
   const target = identifier(fn);
   const module = identifier(path);
-  return items.filter(row => {
-    if (example && row.id !== example || pkg && identifier(row.package) !== identifier(pkg)) return false;
-    if (module && !row.imports.some(name => identifier(name).includes(module))) return false;
+  return items.filter((row) => {
+    if ((example && row.id !== example) || (pkg && identifier(row.package) !== identifier(pkg))) return false;
+    if (module && !row.imports.some((name) => identifier(name).includes(module))) return false;
     if (target && !functions(row.code).has(target)) return false;
     if (!words.length) return true;
     const source = identifier(row.code);
-    return words.every(word => source.includes(word));
+    return words.every((word) => source.includes(word));
   });
 }
 
@@ -30,16 +33,19 @@ function functions(code: string) {
   const calls = new Set<string>();
   for (const line of nimSource(code).split('\n')) {
     if (/^\s*(?:from|import|include|proc|func|type|method|template|macro)\b/.test(line)) continue;
-    for (const [, call, method, command] of line.matchAll(/\b([a-zA-Z_]\w*)(?=\s*(?:\[[^\]]+\])?\()|\.([a-zA-Z_]\w*)|(?:^|=)\s*([a-zA-Z_]\w*)\s+/g)) {
+    for (const [, call, method, command] of line.matchAll(
+      /\b([a-zA-Z_]\w*)(?=\s*(?:\[[^\]]+\])?\()|\.([a-zA-Z_]\w*)|(?:^|=)\s*([a-zA-Z_]\w*)\s+/g,
+    )) {
       const name = call || method || command;
-      if (!/^(let|var|const|for|if|else|elif|while|when|return|discard|do|of|case|assert)$/.test(name)) calls.add(identifier(name));
+      if (!/^(let|var|const|for|if|else|elif|while|when|return|discard|do|of|case|assert)$/.test(name))
+        calls.add(identifier(name));
     }
   }
   return calls;
 }
 
 export function similarExamples<T extends Example>(items: T[], exampleId: string) {
-  const source = items.find(row => row.id === exampleId);
+  const source = items.find((row) => row.id === exampleId);
   if (!source) return [];
   const imports = new Set(source.imports.map(identifier));
   const names = functions(source.code);

@@ -17,18 +17,22 @@ export interface BuildContext {
   github: boolean;
 }
 
-class BuildError extends Data.TaggedError('BuildError')<{ stage: string, cause: unknown }> {}
+class BuildError extends Data.TaggedError('BuildError')<{ stage: string; cause: unknown }> {}
 const failed = (stage: string) => (cause: unknown) => new BuildError({ stage, cause });
 const read = <A>(stage: string, run: () => A) => Effect.try({ try: run, catch: failed(stage) });
 
-export class Sources extends Context.Service<Sources, {
-  load: Effect.Effect<SourcePackage[], BuildError>;
-}>()('nimdirectory/Sources') {}
+export class Sources extends Context.Service<
+  Sources,
+  {
+    load: Effect.Effect<SourcePackage[], BuildError>;
+  }
+>()('nimdirectory/Sources') {}
 
 export function sourceLayer(ctx: BuildContext) {
-  const load = ctx.mode === 'collect' && !ctx.source
-    ? collect(ctx.asOfUtc).pipe(Effect.mapError(failed('collect')))
-    : read('source', () => decodeSources(readJson(ctx.source ?? '.cache/sources.json')));
+  const load =
+    ctx.mode === 'collect' && !ctx.source
+      ? collect(ctx.asOfUtc).pipe(Effect.mapError(failed('collect')))
+      : read('source', () => decodeSources(readJson(ctx.source ?? '.cache/sources.json')));
   return Layer.succeed(Sources, { load });
 }
 
@@ -37,11 +41,19 @@ export const prepare = Effect.fnUntraced(function* (ctx: BuildContext) {
   const rows = yield* (yield* Sources).load;
   const online = ctx.mode === 'collect' && ctx.github && !ctx.source;
   const catalog = yield* prepareCatalog(rows, ctx.asOfUtc.slice(0, 10), previous, online);
-  return yield* read('validate snapshot', () => decodeSnapshot({
-    schema: 1, asOfUtc: ctx.asOfUtc, origin: ctx.origin, ...catalog,
-    documentation: loadDocumentation(ctx.docs),
-    registry: ctx.registry ? readJson(ctx.registry) : undefined,
-  }, ctx.origin));
+  return yield* read('validate snapshot', () =>
+    decodeSnapshot(
+      {
+        schema: 1,
+        asOfUtc: ctx.asOfUtc,
+        origin: ctx.origin,
+        ...catalog,
+        documentation: loadDocumentation(ctx.docs),
+        registry: ctx.registry ? readJson(ctx.registry) : undefined,
+      },
+      ctx.origin,
+    ),
+  );
 });
 
 export const build = Effect.fnUntraced(function* (ctx: BuildContext, render: (snapshot: Snapshot) => Promise<void>) {
@@ -61,9 +73,19 @@ if (import.meta.main) {
   const stop = new AbortController();
   process.once('SIGINT', () => stop.abort());
   process.once('SIGTERM', () => stop.abort());
-  await Effect.runPromise(build({
-    mode: mode === 'collect' || mode === 'prepare' ? mode : 'build', asOfUtc: asOf, origin,
-    github: process.env.NIMDIR_GITHUB === '1', source: process.env.NIMDIR_SOURCE || undefined,
-    docs: process.env.NIMDIR_DOCS, registry: process.env.NIMDIR_REGISTRY_HISTORY,
-  }, async snapshot => (await import('./render.ts')).render(snapshot)), { signal: stop.signal });
+  await Effect.runPromise(
+    build(
+      {
+        mode: mode === 'collect' || mode === 'prepare' ? mode : 'build',
+        asOfUtc: asOf,
+        origin,
+        github: process.env.NIMDIR_GITHUB === '1',
+        source: process.env.NIMDIR_SOURCE || undefined,
+        docs: process.env.NIMDIR_DOCS,
+        registry: process.env.NIMDIR_REGISTRY_HISTORY,
+      },
+      async (snapshot) => (await import('./render.ts')).render(snapshot),
+    ),
+    { signal: stop.signal },
+  );
 }

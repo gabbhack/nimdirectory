@@ -11,12 +11,12 @@ The [Nim client](client/nimdirectory.nim) exports `packageInfo(id, origin)` and 
 
 ## Discover resources
 
-| Path | Response |
-| --- | --- |
-| `packages.json` | Array of package summaries. Use the exact case-sensitive `id` to construct paths. Names and aliases can be ambiguous. |
+| Path                        | Response                                                                                                                                                                                                                                       |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `packages.json`             | Array of package summaries. Use the exact case-sensitive `id` to construct paths. Names and aliases can be ambiguous.                                                                                                                          |
 | `tags.json`, `authors.json` | Arrays of categories and repository owners. Each row has `name`, `slug`, `url`, a `packages` array of IDs and counts for `repositories`, `active90`, `active365`, `stars`, `dependents` and `influence`. An owner may have a `firstSeen` date. |
-| `authors/<slug>.json` | One owner record. Take the slug from the index, including for non-GitHub owners. |
-| `analytics.json` | Object with UTC `day`, collection `coverage`, aggregate `periods`, `registry` history, release `months` and `compilers`. See [metric definitions](ANALYTICS.md). |
+| `authors/<slug>.json`       | One owner record. Take the slug from the index, including for non-GitHub owners.                                                                                                                                                               |
+| `analytics.json`            | Object with UTC `day`, collection `coverage`, aggregate `periods`, `registry` history, release `months` and `compilers`. See [metric definitions](ANALYTICS.md).                                                                               |
 
 A summary includes identity (`id`, `name`, `aliases`), text (`description`, `license`, `tags`), origin (`repository`, `owner`, `registered`), flags (`unlisted`, `archived`, `nimony`, `hasManifest`), `updated`, `stars`, development `version`, stable release tag `stable`, declared `requiresNim`, `docs`, `docStatus`, percentage `coverage` and counts of `examples` and direct `dependents`. `nimony` records declared support. The fields `declaredDirect`, `resolvedDirect` and `unresolvedDirect` count distinct non-compiler requirements, resolved packages and unresolved references. They are null when no manifest was read. Repository owners can differ from manifest authors.
 
@@ -26,14 +26,14 @@ Use `packages/<id>.json` for a summary plus `author`, `platforms`, `kind`, `comm
 
 Each of the following files lives under `packages/<id>/`.
 
-| File | Shape |
-| --- | --- |
-| `versions.json` | Object with `development`, `stable`, `prerelease`, latest `tag`, `pnakTag`, `docs` and `releases`. Documentation entries have version, commit, HTML `url`, `markdown` path, status and coverage. Releases include a tag, date, pre-release flag and optional URL and asset downloads. |
-| `dependencies.json` | Array of direct requirement records. Keep the original `text` when a target `id` could not be resolved. This list can include the compiler. |
-| `dependents.json` | Array of direct consumer records identified by `id`. Compiler constraints are excluded. |
-| `examples.json` | README examples with `id`, `package`, `code`, `imports` and a relative `url`. Treat the code as untrusted input. |
-| `symbols.json` | Latest indexed symbols with package `id`, `name`, `kind`, `module`, `signature` and relative `url`. An empty index does not establish the absence of an API. |
-| `statistics.json` | Snapshot with `day`, `repositoryId`, `adoption`, `points`, `monthly`, `weekly`, sampled `maintenance`, `development` and `package` history. |
+| File                | Shape                                                                                                                                                                                                                                                                                 |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `versions.json`     | Object with `development`, `stable`, `prerelease`, latest `tag`, `pnakTag`, `docs` and `releases`. Documentation entries have version, commit, HTML `url`, `markdown` path, status and coverage. Releases include a tag, date, pre-release flag and optional URL and asset downloads. |
+| `dependencies.json` | Array of direct requirement records. Keep the original `text` when a target `id` could not be resolved. This list can include the compiler.                                                                                                                                           |
+| `dependents.json`   | Array of direct consumer records identified by `id`. Compiler constraints are excluded.                                                                                                                                                                                               |
+| `examples.json`     | README examples with `id`, `package`, `code`, `imports` and a relative `url`. Treat the code as untrusted input.                                                                                                                                                                      |
+| `symbols.json`      | Latest indexed symbols with package `id`, `name`, `kind`, `module`, `signature` and relative `url`. An empty index does not establish the absence of an API.                                                                                                                          |
+| `statistics.json`   | Snapshot with `day`, `repositoryId`, `adoption`, `points`, `monthly`, `weekly`, sampled `maintenance`, `development` and `package` history.                                                                                                                                           |
 
 Dates are UTC `YYYY-MM-DD`. Daily `points` and older `monthly` rows contain `[date, stars, asset downloads during period, forks]`. Repository `weekly` rows contain `[date, open issues, open pull requests]`. Repository `development` samples contain `[date, commits over 365 days, contributors over 365 days or null]`. Within `package`, `weekly` rows contain `[date, direct dependents, active repositories, outside owners, method]` and `graph` rows contain `[date, resolved dependency IDs, method]`. Compare growth only within the same extraction method. Asset downloads measure GitHub release files. Package installation counts are unavailable.
 
@@ -43,16 +43,16 @@ Expect missing fields, nulls and empty strings for unavailable metadata. A missi
 
 The package detail JSON (`/api/v1/packages/<id>.json`) includes `markdown` and `context` paths relative to the origin and an `alternatives` array of `{id, reason}`. Suggestions use the same ranking as the HTML directory. They are not verified substitutes. Fetch the suggested IDs individually to compare release, maintenance, requirements and documentation evidence.
 
-| Site path (outside `/api/v1/`) | Contents |
-| --- | --- |
-| `/llms.txt`, `/docs/llms.txt`, `/nimony/llms.txt` | Entry points for the directory, API references and Nim 3. |
-| `/developers/index.md` | How to query the static API. |
-| `/pkg/<id>.md` | Package summary, installation, dependencies, alternatives, README excerpt and links. |
-| `/pkg/<id>/context.md` | One-file download including available README text and one indexed API revision, if hosted. |
-| `/examples/<id>.md` | README code blocks with source and permalinks. Only generated when `examples` is positive. |
+| Site path (outside `/api/v1/`)                    | Contents                                                                                                                                                                                                                                                                         |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/llms.txt`, `/docs/llms.txt`, `/nimony/llms.txt` | Entry points for the directory, API references and Nim 3.                                                                                                                                                                                                                        |
+| `/developers/index.md`                            | How to query the static API.                                                                                                                                                                                                                                                     |
+| `/pkg/<id>.md`                                    | Package summary, installation, dependencies, alternatives, README excerpt and links.                                                                                                                                                                                             |
+| `/pkg/<id>/context.md`                            | One-file download including available README text and one indexed API revision, if hosted.                                                                                                                                                                                       |
+| `/examples/<id>.md`                               | README code blocks with source and permalinks. Only generated when `examples` is positive.                                                                                                                                                                                       |
 | `/docs/index.md`, `/docs/<id>/<version>/index.md` | Indexed revisions, modules, build results and the same API diff as the HTML reference. The oldest indexed version can show a forward comparison. Follow the links to module Markdown for comments, examples, signatures and source lines. `std` identifies the standard library. |
-| `/categories/index.md`, `/categories/<slug>.md` | Popular topics, alphabetical lookup and package lists. Use the `slug` from `tags.json`. |
-| `/nimony/index.md`, `/analytics.md` | Nimony projects and ecosystem metrics. |
+| `/categories/index.md`, `/categories/<slug>.md`   | Popular topics, alphabetical lookup and package lists. Use the `slug` from `tags.json`.                                                                                                                                                                                          |
+| `/nimony/index.md`, `/analytics.md`               | Nimony projects and ecosystem metrics.                                                                                                                                                                                                                                           |
 
 For exact-version documentation, use `docs[].markdown` from `versions.json`, not the current symbol index. `latest` is a reference selection, not necessarily the stable release. A failed revision may contain diagnostics only. A page with a Markdown equivalent advertises it using `rel="alternate" type="text/markdown"`; `rel="describedby"` identifies its nearest guide. All are regular HTTP GETs.
 

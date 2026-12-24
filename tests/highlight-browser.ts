@@ -18,8 +18,12 @@ export async function testHighlight(page: Page) {
   await $('.example button').click();
   await page.getByText('Copied!', { exact: true }).waitFor();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), text);
-  const colors = () => example.evaluate(code => [code, code.querySelector('.hljs-keyword'), code.querySelector('.hljs-string')]
-    .map(node => getComputedStyle(node!).color));
+  const colors = () =>
+    example.evaluate((code) =>
+      [code, code.querySelector('.hljs-keyword'), code.querySelector('.hljs-string')].map(
+        (node) => getComputedStyle(node!).color,
+      ),
+    );
   const before = await colors();
   await $('#theme').click();
   const after = await colors();
@@ -40,5 +44,9 @@ export async function testHighlight(page: Page) {
   assert.equal(await keyword('.docs-entry:target pre').textContent(), 'proc');
   assert.equal(await keyword('#docs-code').textContent(), 'import');
   assert.equal(await source('#docs-play[href]'), await $('#docs-code').textContent());
-  assert(!await page.evaluate(() => performance.getEntriesByType('resource').some(r => r.name.endsWith('/js/highlight-nim.js'))));
+  assert(
+    !(await page.evaluate(() =>
+      performance.getEntriesByType('resource').some((r) => r.name.endsWith('/js/highlight-nim.js')),
+    )),
+  );
 }

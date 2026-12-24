@@ -12,42 +12,66 @@ import type { ApiSymbol } from '../src/browser/docs-search.ts';
 export const modulePath = /^(?:[\w][\w.-]*\/)*[\w][\w.-]*\.nim$/;
 const kinds = /^(proc|func|method|iterator|template|macro|converter|type|var|let|const)$/;
 const entry = Schema.Struct({
-  name: Schema.NonEmptyString, kind: Schema.String.check(Schema.isPattern(kinds)),
-  signature: Schema.NonEmptyString, description: Schema.String, line: Schema.Int.check(Schema.isGreaterThan(0)),
+  name: Schema.NonEmptyString,
+  kind: Schema.String.check(Schema.isPattern(kinds)),
+  signature: Schema.NonEmptyString,
+  description: Schema.String,
+  line: Schema.Int.check(Schema.isGreaterThan(0)),
 });
 const docModule = Schema.Struct({
-  path: Schema.String.check(Schema.isPattern(modulePath)), example: Schema.String,
-  description: Schema.optional(Schema.String), entries: Schema.mutable(Schema.Array(entry)),
+  path: Schema.String.check(Schema.isPattern(modulePath)),
+  example: Schema.String,
+  description: Schema.optional(Schema.String),
+  entries: Schema.mutable(Schema.Array(entry)),
 });
 const status = Schema.Literals(['full', 'source', 'failed']);
 const build = Schema.Struct({
-  compiler: Schema.NonEmptyString, platform: Schema.String, docs: status,
-  compiled: Schema.NullOr(Schema.Boolean), tests: Schema.NullOr(Schema.Boolean), test: Schema.optional(Schema.String),
+  compiler: Schema.NonEmptyString,
+  platform: Schema.String,
+  docs: status,
+  compiled: Schema.NullOr(Schema.Boolean),
+  tests: Schema.NullOr(Schema.Boolean),
+  test: Schema.optional(Schema.String),
 });
 const commit = Schema.String.check(Schema.isPattern(/^[0-9a-f]{40}$/));
 const failure = Schema.Struct({ commit, diagnostic: Schema.String });
 const version = Schema.String.check(Schema.isPattern(/^(?:devel|\d+(?:\.\d+){1,3})$/));
 const revisionFields = {
-  version, status, extractionVersion: Schema.optional(Schema.Int),
-  compiler: Schema.optional(Schema.String), diagnostic: Schema.optional(Schema.String),
-  requires: Schema.mutable(Schema.Array(Schema.String)), builds: Schema.mutable(Schema.Array(build)),
-  modules: Schema.mutable(Schema.Array(docModule)).check(Schema.makeFilter(rows =>
-    new Set(rows.map(m => m.path)).size === rows.length || 'Duplicate documentation module')),
+  version,
+  status,
+  extractionVersion: Schema.optional(Schema.Int),
+  compiler: Schema.optional(Schema.String),
+  diagnostic: Schema.optional(Schema.String),
+  requires: Schema.mutable(Schema.Array(Schema.String)),
+  builds: Schema.mutable(Schema.Array(build)),
+  modules: Schema.mutable(Schema.Array(docModule)).check(
+    Schema.makeFilter(
+      (rows) => new Set(rows.map((m) => m.path)).size === rows.length || 'Duplicate documentation module',
+    ),
+  ),
   failure: Schema.mutableKey(Schema.optional(failure)),
 };
 const revision = Schema.Struct({ ...revisionFields, commit });
 // Some local Nim distributions omit the git hash. Their source links use the release tag.
-const localStd = Schema.Struct({ ...revisionFields, commit: Schema.Union([commit, Schema.Literal('')]) })
-  .check(Schema.makeFilter(r => r.version !== 'devel' && r.status === 'source' && r.modules.length > 0));
+const localStd = Schema.Struct({ ...revisionFields, commit: Schema.Union([commit, Schema.Literal('')]) }).check(
+  Schema.makeFilter((r) => r.version !== 'devel' && r.status === 'source' && r.modules.length > 0),
+);
 const project = Schema.Struct({
-  id: Schema.String.check(Schema.makeFilter(validId)), repo: Schema.String.check(Schema.isPattern(/^[\w.-]+\/[\w.-]+$/)),
-  name: Schema.optional(Schema.String), stars: Schema.optional(Schema.Number),
-  versions: Schema.mutable(Schema.Array(revision)).check(Schema.makeFilter(rows =>
-    new Set(rows.map(v => v.version)).size === rows.length || 'Duplicate documentation version')),
+  id: Schema.String.check(Schema.makeFilter(validId)),
+  repo: Schema.String.check(Schema.isPattern(/^[\w.-]+\/[\w.-]+$/)),
+  name: Schema.optional(Schema.String),
+  stars: Schema.optional(Schema.Number),
+  versions: Schema.mutable(Schema.Array(revision)).check(
+    Schema.makeFilter(
+      (rows) => new Set(rows.map((v) => v.version)).size === rows.length || 'Duplicate documentation version',
+    ),
+  ),
   failures: Schema.optional(Schema.Record(version, failure)),
 });
 const snapshot = Schema.Struct({
-  schema: Schema.Literal(1), std: Schema.optional(revision), projects: Schema.mutable(Schema.Array(project)),
+  schema: Schema.Literal(1),
+  std: Schema.optional(revision),
+  projects: Schema.mutable(Schema.Array(project)),
 });
 export const documentationSchema = Schema.Struct({ snapshot, std: localStd });
 export const decodeDocumentation = Schema.decodeUnknownSync(documentationSchema);
@@ -71,7 +95,7 @@ export interface DocSnapshot {
 }
 export type DocPackage = Pick<Package, 'id' | 'name' | 'url'> & Partial<Pick<Package, 'docs' | 'nimony'>>;
 
-const text = (value: unknown, max = 4096) => typeof value === 'string' ? value.slice(0, max).trim() : '';
+const text = (value: unknown, max = 4096) => (typeof value === 'string' ? value.slice(0, max).trim() : '');
 const key = (name: string) => name.charAt(0) + name.slice(1).replaceAll('_', '').toLowerCase();
 
 // Preserve code boundaries in compiler output without retaining any HTML.
@@ -86,7 +110,7 @@ function plain(html: unknown) {
 }
 
 function example(lines: string[]) {
-  const block = lines.findIndex(line => /^\s*runnableExamples:\s*$/.test(line));
+  const block = lines.findIndex((line) => /^\s*runnableExamples:\s*$/.test(line));
   if (block === -1) return '';
   const indent = lines[block + 1]?.match(/^\s+/)?.[0];
   if (!indent || indent.length <= lines[block].search(/\S/)) return '';
@@ -101,8 +125,9 @@ function example(lines: string[]) {
 
 // Keep doc comments separate from strings, block comments and procedure bodies.
 function declarations(lines: string[]) {
-  let blocks = 0, quoted = false;
-  return lines.map(line => {
+  let blocks = 0,
+    quoted = false;
+  return lines.map((line) => {
     const hidden = quoted || blocks > 0;
     let description = '';
     for (const match of line.matchAll(/"""|##?\[|\]##?|##?|"(?:[^"\\]|\\.)*"|`[^`]*`|'(?:[^'\\]|\\.)'/g)) {
@@ -111,7 +136,11 @@ function declarations(lines: string[]) {
       else if (!quoted && token.endsWith('#[')) blocks++;
       else if (!quoted && blocks && token.startsWith(']#')) blocks--;
       else if (!quoted && !blocks && token.startsWith('#')) {
-        if (token === '##') description = line.slice(match.index + 2).replace(/^ /, '').trimEnd();
+        if (token === '##')
+          description = line
+            .slice(match.index + 2)
+            .replace(/^ /, '')
+            .trimEnd();
         line = line.slice(0, match.index);
         break;
       }
@@ -153,7 +182,12 @@ export function fromSource(path: string, source: string): DocModule {
     const [, kind, name] = match;
     let signature = declaration.replace(name + '*', () => name);
     let at = i;
-    while (/[,(;]$/.test(signature) && at < i + 12 && rows[at + 1]?.code && signature.length + rows[at + 1].code.length < 4096) {
+    while (
+      /[,(;]$/.test(signature) &&
+      at < i + 12 &&
+      rows[at + 1]?.code &&
+      signature.length + rows[at + 1].code.length < 4096
+    ) {
       signature += ' ' + rows[++at].code.trim();
     }
     if (!['type', 'const', 'var', 'let'].includes(kind)) signature = header(signature);
@@ -168,22 +202,40 @@ export function fromSource(path: string, source: string): DocModule {
         if (field.search(/\S/) <= indent) break;
         const parts = /^\s*(?:case\s+)?([^:]+):\s*(.+)$/.exec(field);
         if (!parts) continue;
-        const exported = parts[1].split(',').map(s => s.trim()).filter(s => s.endsWith('*'));
+        const exported = parts[1]
+          .split(',')
+          .map((s) => s.trim())
+          .filter((s) => s.endsWith('*'));
         if (exported.length) signature += '\n  ' + exported.join(', ') + ': ' + parts[2];
       }
     }
-    entries.push({ name: name.replaceAll('`', ''), kind, signature: text(signature), line: i + 1, description: text(description) });
+    entries.push({
+      name: name.replaceAll('`', ''),
+      kind,
+      signature: text(signature),
+      line: i + 1,
+      description: text(description),
+    });
   }
   return { path, example: example(lines), entries };
 }
 
-const isJsondoc = Schema.is(Schema.Struct({
-  orig: Schema.String, moduleDescription: Schema.optional(Schema.Unknown), entries: Schema.Array(Schema.Unknown),
-}));
-const isDeclaration = Schema.is(Schema.Struct({
-  type: Schema.String, name: Schema.String, code: Schema.String, line: Schema.Int.check(Schema.isGreaterThan(0)),
-  description: Schema.optional(Schema.Unknown),
-}));
+const isJsondoc = Schema.is(
+  Schema.Struct({
+    orig: Schema.String,
+    moduleDescription: Schema.optional(Schema.Unknown),
+    entries: Schema.Array(Schema.Unknown),
+  }),
+);
+const isDeclaration = Schema.is(
+  Schema.Struct({
+    type: Schema.String,
+    name: Schema.String,
+    code: Schema.String,
+    line: Schema.Int.check(Schema.isGreaterThan(0)),
+    description: Schema.optional(Schema.Unknown),
+  }),
+);
 
 // Compiler output is untrusted. Only keep known source files and plain text.
 export function fromJsondoc(record: unknown, files: Map<string, string>): DocModule | undefined {
@@ -195,31 +247,52 @@ export function fromJsondoc(record: unknown, files: Map<string, string>): DocMod
   for (const entry of record.entries) {
     if (!isDeclaration(entry)) continue;
     const kind = text(entry.type).replace(/^sk/, '').toLowerCase();
-    const name = text(entry.name, 128), signature = text(entry.code);
+    const name = text(entry.name, 128),
+      signature = text(entry.code);
     if (!kinds.test(kind) || !name || !signature) continue;
     entries.push({ kind, name, signature, line: entry.line, description: plain(entry.description) });
   }
   return { path, example: example(source.split(/\r?\n/)), description: plain(record.moduleDescription), entries };
 }
 
-export const publicStd = (file: string) => /^(?:system\.nim$|(?:std|pure|core|impure|posix|js|wrappers)\/)/.test(file) &&
-  !file.includes('/private/') && modulePath.test(file);
+export const publicStd = (file: string) =>
+  /^(?:system\.nim$|(?:std|pure|core|impure|posix|js|wrappers)\/)/.test(file) &&
+  !file.includes('/private/') &&
+  modulePath.test(file);
 
-const decodeNim = Schema.decodeUnknownSync(Schema.fromJsonString(Schema.Struct({
-  version: Schema.Literal('2.4.4'), libpath: Schema.NonEmptyString,
-})));
+const decodeNim = Schema.decodeUnknownSync(
+  Schema.fromJsonString(
+    Schema.Struct({
+      version: Schema.Literal('2.4.4'),
+      libpath: Schema.NonEmptyString,
+    }),
+  ),
+);
 
 export function standardLibrary(): Revision {
-  const dump = decodeNim(execFileSync('nim', ['dump', '--dump.format:json', '--skipParentCfg', '--skipUserCfg',
-    '--skipProjCfg', '-'], { encoding: 'utf8', timeout: 30_000, stdio: ['ignore', 'pipe', 'pipe'] }));
+  const dump = decodeNim(
+    execFileSync('nim', ['dump', '--dump.format:json', '--skipParentCfg', '--skipUserCfg', '--skipProjCfg', '-'], {
+      encoding: 'utf8',
+      timeout: 30_000,
+      stdio: ['ignore', 'pipe', 'pipe'],
+    }),
+  );
   const version = dump.version;
   const modules = readdirSync(dump.libpath, { recursive: true, withFileTypes: true })
-    .filter(file => file.isFile() && file.name.endsWith('.nim'))
-    .map(file => join(file.parentPath, file.name).slice(dump.libpath.length + 1).replaceAll('\\', '/'))
+    .filter((file) => file.isFile() && file.name.endsWith('.nim'))
+    .map((file) =>
+      join(file.parentPath, file.name)
+        .slice(dump.libpath.length + 1)
+        .replaceAll('\\', '/'),
+    )
     .filter(publicStd)
-    .sort().map(file => fromSource('lib/' + file, readFileSync(join(dump.libpath, file), 'utf8')))
-    .filter(mod => mod.entries.length);
-  const commit = /git hash: ([0-9a-f]{40})/.exec(execFileSync('nim', ['--version'], { encoding: 'utf8', timeout: 30_000, stdio: ['ignore', 'pipe', 'pipe'] }))?.[1] || '';
+    .sort()
+    .map((file) => fromSource('lib/' + file, readFileSync(join(dump.libpath, file), 'utf8')))
+    .filter((mod) => mod.entries.length);
+  const commit =
+    /git hash: ([0-9a-f]{40})/.exec(
+      execFileSync('nim', ['--version'], { encoding: 'utf8', timeout: 30_000, stdio: ['ignore', 'pipe', 'pipe'] }),
+    )?.[1] || '';
   if (!modules.length) throw Error('Missing standard library');
   return { version, commit, compiler: version, status: 'source', modules, requires: [], builds: [] };
 }
@@ -227,19 +300,26 @@ export function standardLibrary(): Revision {
 type Api = Pick<Revision, 'modules' | 'requires'>;
 export function apiDiff(before: Api, after: Api) {
   function collect(modules: DocModule[]) {
-    return modules.flatMap(mod => mod.entries.map(entry => ({
-      id: [mod.path, entry.kind, key(entry.name)].join(':'), path: mod.path, signature: entry.signature,
-    })));
+    return modules.flatMap((mod) =>
+      mod.entries.map((entry) => ({
+        id: [mod.path, entry.kind, key(entry.name)].join(':'),
+        path: mod.path,
+        signature: entry.signature,
+      })),
+    );
   }
-  const bySymbol = (rows: ReturnType<typeof collect>) => Map.groupBy(rows, row => row.id);
-  const old = bySymbol(collect(before.modules)), current = bySymbol(collect(after.modules));
+  const bySymbol = (rows: ReturnType<typeof collect>) => Map.groupBy(rows, (row) => row.id);
+  const old = bySymbol(collect(before.modules)),
+    current = bySymbol(collect(after.modules));
   type Item = ReturnType<typeof collect>[number];
-  const added: Item[] = [], removed: Item[] = [], changed: [Item, Item][] = [];
+  const added: Item[] = [],
+    removed: Item[] = [],
+    changed: [Item, Item][] = [];
   for (const [id, list] of current) {
     const candidates = old.get(id) || [];
     const unmatched = [];
     for (const entry of list) {
-      const match = candidates.findIndex(item => item.signature === entry.signature);
+      const match = candidates.findIndex((item) => item.signature === entry.signature);
       if (match >= 0) candidates.splice(match, 1);
       else unmatched.push(entry);
     }
@@ -250,8 +330,8 @@ export function apiDiff(before: Api, after: Api) {
     }
   }
   removed.push(...[...old.values()].flat());
-  const newRequirements = after.requires.filter(dep => !before.requires.includes(dep));
-  const oldRequirements = before.requires.filter(dep => !after.requires.includes(dep));
+  const newRequirements = after.requires.filter((dep) => !before.requires.includes(dep));
+  const oldRequirements = before.requires.filter((dep) => !after.requires.includes(dep));
   return { added, removed, changed, newRequirements, oldRequirements };
 }
 
@@ -263,8 +343,11 @@ export function readSnapshot(file?: string): DocSnapshot {
   if (!file && !existsSync(snapshotPath)) return { schema: 1, projects: [] };
   const json = readFileSync(file ?? snapshotPath, 'utf8');
   let cache: DocSnapshot;
-  try { cache = decodeSnapshot(json); }
-  catch (cause) { throw Error('Invalid documentation revision or snapshot', { cause }); }
+  try {
+    cache = decodeSnapshot(json);
+  } catch (cause) {
+    throw Error('Invalid documentation revision or snapshot', { cause });
+  }
   // Old snapshots attached the failure of a branch to its last successful commit.
   for (const project of cache.projects) {
     for (const v of project.versions) {
@@ -281,8 +364,8 @@ export function loadDocumentation(file?: string): DocumentationInput {
 }
 
 export function coverage(entries: DocEntry[]) {
-  const count = entries.filter(entry => entry.description?.trim()).length;
-  return { documented: count, coverage: entries.length ? Math.round(100 * count / entries.length) : null };
+  const count = entries.filter((entry) => entry.description?.trim()).length;
+  return { documented: count, coverage: entries.length ? Math.round((100 * count) / entries.length) : null };
 }
 
 export const versionPath = (pkg: DocPackage, version: string) => '/docs/' + pkg.id + '/' + version + '/';
@@ -291,17 +374,35 @@ const hash = (text: string) => createHash('sha256').update(text).digest('hex').s
 function prepareRevision(pkg: DocPackage, revision: Revision, failure?: Failure) {
   const base = versionPath(pkg, revision.version);
   const source = pkg.url + '/blob/' + (revision.commit || 'v' + revision.version) + '/';
-  const modules = revision.modules.map(mod => {
-    const name = pkg.id === 'std' ? 'std/' + mod.path.slice(mod.path.lastIndexOf('/') + 1).slice(0, -4) : mod.path.replace(/^src\//, '').slice(0, -4);
-    const url = base + 'm-' + hash(mod.path) + '.html';
-    const entries = mod.entries.map(entry => ({ ...entry, anchor: 's-' + hash(entry.line + ':' + entry.name + ':' + entry.signature) }));
-    return { ...mod, name, url, entries, source: source + mod.path };
-  }).sort((a, b) => a.name.localeCompare(b.name));
-  const symbols: ApiSymbol[] = modules.flatMap(mod => mod.entries.map(({ name, kind, signature, anchor }) =>
-    ({ id: pkg.id, name, kind, module: mod.name, signature, url: mod.url + '#' + anchor })));
-  const entries = modules.flatMap(mod => mod.entries);
-  const kinds = Array.from(Map.groupBy(entries, e => e.kind), ([kind, rows]) =>
-    ({ kind, documented: coverage(rows).documented, total: rows.length }));
+  const modules = revision.modules
+    .map((mod) => {
+      const name =
+        pkg.id === 'std'
+          ? 'std/' + mod.path.slice(mod.path.lastIndexOf('/') + 1).slice(0, -4)
+          : mod.path.replace(/^src\//, '').slice(0, -4);
+      const url = base + 'm-' + hash(mod.path) + '.html';
+      const entries = mod.entries.map((entry) => ({
+        ...entry,
+        anchor: 's-' + hash(entry.line + ':' + entry.name + ':' + entry.signature),
+      }));
+      return { ...mod, name, url, entries, source: source + mod.path };
+    })
+    .sort((a, b) => a.name.localeCompare(b.name));
+  const symbols: ApiSymbol[] = modules.flatMap((mod) =>
+    mod.entries.map(({ name, kind, signature, anchor }) => ({
+      id: pkg.id,
+      name,
+      kind,
+      module: mod.name,
+      signature,
+      url: mod.url + '#' + anchor,
+    })),
+  );
+  const entries = modules.flatMap((mod) => mod.entries);
+  const kinds = Array.from(
+    Map.groupBy(entries, (e) => e.kind),
+    ([kind, rows]) => ({ kind, documented: coverage(rows).documented, total: rows.length }),
+  );
   return { ...revision, failure, modules, ...coverage(entries), url: base, symbols, kinds };
 }
 
@@ -310,12 +411,24 @@ export type ReferenceModule = Reference['modules'][number];
 export type { ApiSymbol };
 
 export function documentation(pkg: DocPackage, revisions: Revision[], failures?: Record<string, Failure>) {
-  const versions = revisions.map(r => prepareRevision(pkg, r, failures?.[r.version]))
+  const versions = revisions
+    .map((r) => prepareRevision(pkg, r, failures?.[r.version]))
     .sort((a, b) => b.version.localeCompare(a.version, 'en', { numeric: true }));
-  const current = versions.find(v => v.version !== 'devel' && v.symbols.length) || versions.find(v => v.symbols.length) || versions[0];
-  const docVersions = versions.map(({ version, commit, url, coverage, status }) =>
-    ({ version, commit, url, markdown: url + 'index.md', coverage, status }));
-  const builds = versions.flatMap(v => v.builds.map(b => ({ ...b, version: v.version, commit: v.commit, coverage: v.coverage })));
+  const current =
+    versions.find((v) => v.version !== 'devel' && v.symbols.length) ||
+    versions.find((v) => v.symbols.length) ||
+    versions[0];
+  const docVersions = versions.map(({ version, commit, url, coverage, status }) => ({
+    version,
+    commit,
+    url,
+    markdown: url + 'index.md',
+    coverage,
+    status,
+  }));
+  const builds = versions.flatMap((v) =>
+    v.builds.map((b) => ({ ...b, version: v.version, commit: v.commit, coverage: v.coverage })),
+  );
   return { versions, current, docVersions, builds };
 }
 
@@ -324,7 +437,7 @@ export function documentation(pkg: DocPackage, revisions: Revision[], failures?:
 export function revisionDiff(versions: Reference[], index: number) {
   const revision = versions[index];
   if (!revision.symbols.length) return;
-  const older = versions.slice(index + 1).find(v => v.symbols.length);
+  const older = versions.slice(index + 1).find((v) => v.symbols.length);
   const previous = older || revision;
   const current = older ? revision : versions[0];
   if (previous === current || !current.symbols.length) return;

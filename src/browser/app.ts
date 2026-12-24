@@ -5,7 +5,9 @@ root.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark'
 try {
   const saved = localStorage.getItem('theme');
   if (saved === 'dark' || saved === 'light') root.dataset.theme = saved;
-} catch { /* Storage is optional. */ }
+} catch {
+  /* Storage is optional. */
+}
 
 addEventListener('DOMContentLoaded', () => {
   const theme = document.getElementById('theme')!;
@@ -14,7 +16,11 @@ addEventListener('DOMContentLoaded', () => {
   theme.addEventListener('click', () => {
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     pressed();
-    try { localStorage.setItem('theme', root.dataset.theme); } catch { /* Private browsing. */ }
+    try {
+      localStorage.setItem('theme', root.dataset.theme);
+    } catch {
+      /* Private browsing. */
+    }
   });
 
   const menu = document.getElementById('menu')!;
@@ -24,13 +30,13 @@ addEventListener('DOMContentLoaded', () => {
     nav.classList.toggle('open', open);
   }
   menu.addEventListener('click', () => showMenu(!nav.classList.contains('open')));
-  document.addEventListener('keydown', event => {
+  document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && nav.classList.contains('open')) {
       showMenu(false);
       menu.focus();
     }
   });
-  document.addEventListener('click', event => {
+  document.addEventListener('click', (event) => {
     if (event.target instanceof Node && !menu.contains(event.target)) showMenu(false);
   });
   let current = location.pathname;
@@ -53,11 +59,17 @@ addEventListener('DOMContentLoaded', () => {
       for (const option of choice.querySelectorAll('input')) {
         if (option.value === saved) option.checked = true;
       }
-    } catch { /* Storage is optional. */ }
-    choice.addEventListener('change', event => {
+    } catch {
+      /* Storage is optional. */
+    }
+    choice.addEventListener('change', (event) => {
       status.textContent = '';
       if (!(event.target instanceof HTMLInputElement)) return;
-      try { localStorage.setItem('installer', event.target.value); } catch { /* Private browsing. */ }
+      try {
+        localStorage.setItem('installer', event.target.value);
+      } catch {
+        /* Private browsing. */
+      }
     });
   }
   for (const command of document.querySelectorAll<HTMLInputElement>('.command input')) {
@@ -76,7 +88,9 @@ addEventListener('DOMContentLoaded', () => {
       status.textContent = 'Selected — copy manually';
     }
     clearTimeout(timeout);
-    timeout = setTimeout(() => { status.textContent = ''; }, 2500);
+    timeout = setTimeout(() => {
+      status.textContent = '';
+    }, 2500);
   };
   for (const button of document.querySelectorAll<HTMLElement>('[data-copy]')) {
     button.addEventListener('click', () => {

@@ -2,10 +2,15 @@ import { Schema } from 'effect';
 import { get } from './files.ts';
 import type { GitHubRepository } from './sources.ts';
 
-const decodeRow = Schema.decodeUnknownSync(Schema.fromJsonString(Schema.Tuple([
-  Schema.String, Schema.Int,
-  Schema.Union([Schema.Int, Schema.NumberFromString]).check(Schema.isInt(), Schema.isGreaterThanOrEqualTo(0)),
-])));
+const decodeRow = Schema.decodeUnknownSync(
+  Schema.fromJsonString(
+    Schema.Tuple([
+      Schema.String,
+      Schema.Int,
+      Schema.Union([Schema.Int, Schema.NumberFromString]).check(Schema.isInt(), Schema.isGreaterThanOrEqualTo(0)),
+    ]),
+  ),
+);
 
 export interface StarArchive {
   through: number;
@@ -15,10 +20,14 @@ export interface StarArchive {
 // GitHub reports the current star count, not the dates of removed stars.
 // Fetch public WatchEvent aggregates (never actor names) for completed years.
 // Keep observed years even for missing and renamed repositories.
-export async function starEvents(repos: Pick<GitHubRepository, 'id' | 'name' | 'created'>[], year: number,
-    saved?: StarArchive, signal: AbortSignal = new AbortController().signal) {
+export async function starEvents(
+  repos: Pick<GitHubRepository, 'id' | 'name' | 'created'>[],
+  year: number,
+  saved?: StarArchive,
+  signal: AbortSignal = new AbortController().signal,
+) {
   const result: StarArchive = { through: year, years: { ...saved?.years } };
-  const pending = new Map<string, {id: number, created: string}>();
+  const pending = new Map<string, { id: number; created: string }>();
   for (const { id, name, created } of repos) {
     if (!/^[\w.-]+\/[\w.-]+$/.test(name) || Number(created.slice(0, 4)) > year) continue;
     if (saved?.through === year && saved.years[id]) continue;
@@ -29,11 +38,11 @@ export async function starEvents(repos: Pick<GitHubRepository, 'id' | 'name' | '
     const names = entries.slice(i, i + 110);
     const query = `SELECT repo_name,toYYYYMM(created_at),count() FROM github_events
       WHERE event_type='WatchEvent' AND toYear(created_at)<=${year}
-      AND repo_name IN (${names.map(name => `'${name}'`).join(',')}) GROUP BY 1,2 FORMAT JSONCompactEachRow`;
+      AND repo_name IN (${names.map((name) => `'${name}'`).join(',')}) GROUP BY 1,2 FORMAT JSONCompactEachRow`;
     try {
       const params = new URLSearchParams({ user: 'play', query });
       const response = await get(`https://play.clickhouse.com/?${params}`, 4 << 20, { method: 'GET' }, signal);
-      const data: StarArchive['years'] = Object.fromEntries(names.map(name => [name, {}]));
+      const data: StarArchive['years'] = Object.fromEntries(names.map((name) => [name, {}]));
       for (const line of response.split('\n')) {
         if (!line) continue;
         const [name, month, count] = decodeRow(line);

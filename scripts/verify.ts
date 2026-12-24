@@ -20,25 +20,30 @@ checkPreview(readFileSync('dist/about.html', 'utf8'), '/about.html', '/previews/
 const analytics = readFileSync('dist/analytics.html', 'utf8');
 checkPreview(analytics, '/analytics.html', '/previews/analytics.jpg');
 const packages: Package[] = JSON.parse(readFileSync('dist/js/packages.json', 'utf8'));
-const initial: { all: Package[], nimony: Package[], catalogId: string } = JSON.parse(readFileSync('dist/js/initial.json', 'utf8'));
+const initial: { all: Package[]; nimony: Package[]; catalogId: string } = JSON.parse(
+  readFileSync('dist/js/initial.json', 'utf8'),
+);
 const popular = packages.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
 assert.deepEqual(initial.all, popular.slice(0, 25), 'First page order does not match pagination');
-assert.deepEqual(initial.nimony, popular.filter(p => p.nimony).slice(0, 25));
+assert.deepEqual(initial.nimony, popular.filter((p) => p.nimony).slice(0, 25));
 assert(Buffer.byteLength(JSON.stringify(initial)) < 64 * 1024, 'Initial package payload over 64 KiB');
-const ordered = packages.map(p => p.id).sort();
+const ordered = packages.map((p) => p.id).sort();
 const ids = new Map(ordered.map((id, i) => [id, i]));
 assert.equal(ids.size, packages.length, 'Duplicate package pages');
 assert.equal(initial.catalogId, catalogId(ordered), 'Inconsistent catalogue IDs');
 for (const page of [readFileSync('dist/index.html', 'utf8'), analytics]) {
   for (const [, id, section] of page.matchAll(/href="\/pkg\/([^"/]+)\.html#([^"]+)"/g)) {
-    assert(ids.has(id) && readFileSync(`dist/pkg/${id}.html`, 'utf8').includes(`id="${section}"`), `Broken ranking: ${id}#${section}`);
+    assert(
+      ids.has(id) && readFileSync(`dist/pkg/${id}.html`, 'utf8').includes(`id="${section}"`),
+      `Broken ranking: ${id}#${section}`,
+    );
   }
 }
 
 const api: ReturnType<typeof packageData>[] = JSON.parse(readFileSync('dist/api/v1/packages.json', 'utf8'));
-assert.deepEqual(api.map(p => p.id).sort(), ordered, 'API and catalogue disagree');
+assert.deepEqual(api.map((p) => p.id).sort(), ordered, 'API and catalogue disagree');
 verifyMarkdown();
-const hosted = api.filter(p => p.id !== 'std' && (p.docStatus === 'full' || p.docStatus === 'source'));
+const hosted = api.filter((p) => p.id !== 'std' && (p.docStatus === 'full' || p.docStatus === 'source'));
 assert(hosted.length, 'Missing hosted package documentation');
 const docsIndex = readFileSync('dist/docs/index.html', 'utf8');
 const samples = new Map<string, string>();
@@ -63,11 +68,15 @@ for (const p of api) {
   for (const key of ['examples', 'dependents'] as const) {
     assert.equal(JSON.parse(readFileSync(path + '/' + key + '.json', 'utf8')).length, p[key], p.id + ' ' + key);
   }
-  for (const file of ['badge/' + p.id + '/version.svg', 'feed/pkg/' + p.id + '.xml', 'feed/pkg/' + p.id + '.atom.xml']) {
+  for (const file of [
+    'badge/' + p.id + '/version.svg',
+    'feed/pkg/' + p.id + '.xml',
+    'feed/pkg/' + p.id + '.atom.xml',
+  ]) {
     assert(existsSync('dist/' + file), file);
   }
 }
-const readmes = packages.filter(p => {
+const readmes = packages.filter((p) => {
   const html = readFileSync(`dist/pkg/${p.id}.html`, 'utf8');
   checkPreview(html, `/pkg/${p.id}.html`, `/previews/pkg/${p.id}.jpg`);
   assert(html.includes(`data-pagefind-sort="catalog:${ids.get(p.id)}"`), `Wrong search position: ${p.id}`);
@@ -77,17 +86,22 @@ const readmes = packages.filter(p => {
   }
   return !html.includes('No README preview available.');
 }).length;
-const nimony = packages.filter(p => p.nimony).length;
-const stats = packages.filter(p => p.stars != null).length;
+const nimony = packages.filter((p) => p.nimony).length;
+const stats = packages.filter((p) => p.stars != null).length;
 const snapshot = decodeSnapshot(readJson(snapshotFile), origin);
 const day = snapshot.asOfUtc.slice(0, 10);
 const published = readHistory('dist/stats.json');
 assert(published, 'Missing history in the generated site');
 validateHistory(readHistory(), published, day);
-assert(JSON.stringify(published) === JSON.stringify(snapshot.stats), 'Published history differs from prepared snapshot');
+assert(
+  JSON.stringify(published) === JSON.stringify(snapshot.stats),
+  'Published history differs from prepared snapshot',
+);
 const { history, observed, coverage } = published;
 assert.equal(coverage?.day, day, 'History was generated for a different date');
-console.log(`Verifying ${packages.length} packages, ${nimony} Nimony, ${stats} GitHub stats, ${observed} observed repositories, ${readmes} READMEs`);
+console.log(
+  `Verifying ${packages.length} packages, ${nimony} Nimony, ${stats} GitHub stats, ${observed} observed repositories, ${readmes} READMEs`,
+);
 // Keep the last published site if a source failed or returned partial data.
 assert(packages.length >= 2000, 'Registry is incomplete');
 assert(nimony > 0, 'Missing Nimony projects');

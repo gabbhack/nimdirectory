@@ -4,39 +4,72 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parsePackages } from '../scripts/packages.ts';
-import { type Point, type Stats, decodeStats, consumers, readHistory, retain, updatePackageHistory, validateHistory } from '../scripts/history.ts';
+import {
+  type Point,
+  type Stats,
+  decodeStats,
+  consumers,
+  readHistory,
+  retain,
+  updatePackageHistory,
+  validateHistory,
+} from '../scripts/history.ts';
 import { collectDetails, summarize } from '../scripts/maintenance.ts';
 import { updateHistory } from '../scripts/statistics.ts';
 
-test('only explicit initialization or a readable previous snapshot can start a publication', t => {
+test('only explicit initialization or a readable previous snapshot can start a publication', (t) => {
   const dir = mkdtempSync(join(tmpdir(), 'nim-history-'));
-  t.after(() => rmSync(dir, {recursive: true, force: true}));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
   const file = join(dir, 'stats.json');
   const load = (value: unknown) => {
     writeFileSync(file, JSON.stringify(value));
     return readHistory(file);
   };
   assert.throws(() => readHistory(file), /ENOENT/);
-  assert.equal(load({initialize: 'bootstrap'}), undefined);
-  assert.equal(load({initialize: 'reset'}), undefined);
-  const legacy = {history: {1: {points: [['2026-01-01', 1, null]]}}};
+  assert.equal(load({ initialize: 'bootstrap' }), undefined);
+  assert.equal(load({ initialize: 'reset' }), undefined);
+  const legacy = { history: { 1: { points: [['2026-01-01', 1, null]] } } };
   assert.deepEqual(load(legacy), legacy);
-  for (const bad of [{}, {history: {}}, {history: {1: {}}}, {...legacy, observed: 2},
-    {...legacy, schema: 2}, {...legacy, schema: 3}, {initialize: 'reset', history: {}}]) {
+  for (const bad of [
+    {},
+    { history: {} },
+    { history: { 1: {} } },
+    { ...legacy, observed: 2 },
+    { ...legacy, schema: 2 },
+    { ...legacy, schema: 3 },
+    { initialize: 'reset', history: {} },
+  ]) {
     assert.throws(() => load(bad), assert.AssertionError);
   }
 });
 
 test('monthly gauges close at the last observation and downloads require complete months', () => {
-  const leap: Point[] = Array.from({ length: 29 }, (_, i) => [`2024-02-${String(i + 1).padStart(2, '0')}`, i, 2, i + 1]);
+  const leap: Point[] = Array.from({ length: 29 }, (_, i) => [
+    `2024-02-${String(i + 1).padStart(2, '0')}`,
+    i,
+    2,
+    i + 1,
+  ]);
   const points: Point[] = [['2024-01-31', 7, 9], ...leap, ['2024-03-01', 29, null, 30]];
   assert.deepEqual(retain({ points }, '2026-03-10'), {
-    points: points.slice(-1), monthly: [['2024-01-31', 7, null, null], ['2024-02-29', 28, 58, 29]],
+    points: points.slice(-1),
+    monthly: [
+      ['2024-01-31', 7, null, null],
+      ['2024-02-29', 28, 58, 29],
+    ],
   });
 });
 
 test('release events survive truncated refreshes, with daily forks and weekly counts', () => {
-  const github = { id: 1, name: 'org/pkg', created: '2026-01-01', count: 1, issues: 2, pulls: 3, releases: [{ tag: 'v1', date: '2026-01-01', files: {} }] };
+  const github = {
+    id: 1,
+    name: 'org/pkg',
+    created: '2026-01-01',
+    count: 1,
+    issues: 2,
+    pulls: 3,
+    releases: [{ tag: 'v1', date: '2026-01-01', files: {} }],
+  };
   const p = { name: 'pkg', github, stars: 4, forks: 3 };
   const first = updateHistory([p], '2026-01-05');
   first.history[1].development = [['2026-01-05', 8, 4]];
@@ -45,19 +78,37 @@ test('release events survive truncated refreshes, with daily forks and weekly co
   const second = updateHistory([p], '2026-01-10', first.history);
   const third = updateHistory([p], '2026-01-12', second.history);
   assert.deepEqual(third.history[1].points.at(-1), ['2026-01-12', 4, null, 3]);
-  assert.deepEqual(third.history[1].weekly, [['2026-01-05', 2, 3], ['2026-01-12', 2, 5]]);
+  assert.deepEqual(third.history[1].weekly, [
+    ['2026-01-05', 2, 3],
+    ['2026-01-12', 2, 5],
+  ]);
   assert.equal(third.history[1].releases?.[0].tag, 'v1');
   assert.deepEqual(third.history[1].development, first.history[1].development);
 });
 
 test('adoption excludes self and archives and deduplicates active repositories and owners independently', () => {
-  const records: [number, string][] = [[11, 'self'], [11, 'Self'], [12, 'SELF'], [13, 'a'], [13, 'a'], [14, 'A'], [15, 'b'], [0, 'c']];
-  const packages = parsePackages(records.map(([repoId, owner], id) => ({
-    name: 'lib' + id, owner, activity: { repoId }, updated: '2026-01-20', archived: id === 6,
-  })));
+  const records: [number, string][] = [
+    [11, 'self'],
+    [11, 'Self'],
+    [12, 'SELF'],
+    [13, 'a'],
+    [13, 'a'],
+    [14, 'A'],
+    [15, 'b'],
+    [0, 'c'],
+  ];
+  const packages = parsePackages(
+    records.map(([repoId, owner], id) => ({
+      name: 'lib' + id,
+      owner,
+      activity: { repoId },
+      updated: '2026-01-20',
+      archived: id === 6,
+    })),
+  );
   const pkg = packages[0];
-  pkg.dependents = packages.slice(1).map(p => ({id: p.id, text: p.name}));
-  const byId = new Map(packages.map(p => [p.id, p]));
+  pkg.dependents = packages.slice(1).map((p) => ({ id: p.id, text: p.name }));
+  const byId = new Map(packages.map((p) => [p.id, p]));
   const read = () => consumers(pkg, byId, '2026-01-01', '2026-01-31');
   assert.deepEqual(read(), { active: 3, unknown: 1, external: 2, owners: 1 });
   pkg.owner = '';
@@ -65,8 +116,19 @@ test('adoption excludes self and archives and deduplicates active repositories a
 });
 
 test('versioned graph tracks changes and monthly snapshots without treating a missing manifest as a deletion', () => {
-  const [pkg] = parsePackages([{ name: '__proto__', hasManifest: true, owner: 'A', activity: { repoId: 7 }, nimony: true,
-    nimMin: '2.0', tags: ['web'], requires: ['nim >= 2.0', 'jsony'] }, {name: 'jsony'}]);
+  const [pkg] = parsePackages([
+    {
+      name: '__proto__',
+      hasManifest: true,
+      owner: 'A',
+      activity: { repoId: 7 },
+      nimony: true,
+      nimMin: '2.0',
+      tags: ['web'],
+      requires: ['nim >= 2.0', 'jsony'],
+    },
+    { name: 'jsony' },
+  ]);
   const details = summarize(repo(), '2026-01-05');
   assert(details.development);
   Object.assign(details.development, { commits365: 5, contributors: 3, days: [['2026-01-05', 5]] });
@@ -96,33 +158,73 @@ test('versioned graph tracks changes and monthly snapshots without treating a mi
   assert(row);
   assert.equal(row.nimonySince, '2026-01-05');
   assert.equal(row.weekly?.length, 2);
-  assert.deepEqual(row.graph, [['2026-01-05', ['jsony'], stats.method], ['2026-01-08', [], stats.method], ['2026-02-01', [], stats.method]]);
+  assert.deepEqual(row.graph, [
+    ['2026-01-05', ['jsony'], stats.method],
+    ['2026-01-08', [], stats.method],
+    ['2026-02-01', [], stats.method],
+  ]);
 });
 
-const connection = <T = never>(...nodes: T[]): { nodes: T[], pageInfo: { hasNextPage: boolean, endCursor?: string } } => ({ nodes, pageInfo: { hasNextPage: false } });
+const connection = <T = never>(
+  ...nodes: T[]
+): { nodes: T[]; pageInfo: { hasNextPage: boolean; endCursor?: string } } => ({
+  nodes,
+  pageInfo: { hasNextPage: false },
+});
 const day = '2026-01-31';
 const commit = (date: string, id: string) => ({ committedDate: date + 'T12:00:00Z', author: { user: { id } } });
-const thread = { createdAt: '2026-01-15T00:00:00Z', author: { login: 'opener' }, comments: connection(
-  { createdAt: '2026-01-15T01:00:00Z', author: { login: 'opener' } },
-  { createdAt: '2026-01-15T03:00:00Z', author: { login: 'peer' } }) };
+const thread = {
+  createdAt: '2026-01-15T00:00:00Z',
+  author: { login: 'opener' },
+  comments: connection(
+    { createdAt: '2026-01-15T01:00:00Z', author: { login: 'opener' } },
+    { createdAt: '2026-01-15T03:00:00Z', author: { login: 'peer' } },
+  ),
+};
 function repo() {
   const count = { totalCount: 2 };
   return {
-    visibility: 'PUBLIC', databaseId: 7, oldest: connection(thread), issues: connection(thread),
-    closed: connection({ ...thread, closedAt: '2026-01-16T00:00:00Z', updatedAt: '2026-01-16T00:00:00Z' }), merged: connection(),
+    visibility: 'PUBLIC',
+    databaseId: 7,
+    oldest: connection(thread),
+    issues: connection(thread),
+    closed: connection({ ...thread, closedAt: '2026-01-16T00:00:00Z', updatedAt: '2026-01-16T00:00:00Z' }),
+    merged: connection(),
     pullRequests: connection(thread, { ...thread, comments: connection() }),
-    defaultBranchRef: { target: { oid: 'head', month: count, quarter: count, year: count,
-      history: connection(commit(day, 'A'), commit(day, 'B'), commit('2025-01-01', 'B')) } },
+    defaultBranchRef: {
+      target: {
+        oid: 'head',
+        month: count,
+        quarter: count,
+        year: count,
+        history: connection(commit(day, 'A'), commit(day, 'B'), commit('2025-01-01', 'B')),
+      },
+    },
   };
 }
 
 test('count replies by other people and distinct contributors without retaining actor identifiers', () => {
   const item = repo();
   const result = summarize(item, day);
-  assert.deepEqual(result.maintenance, { sampled: false, opened: 1, closed: 1, firstReplyHours: 3,
-    closeHours: 24, mergeHours: null, replyRate: 0.5, oldestOpenDays: 16 });
-  assert.deepEqual(result.development, { commits30: 2, commits90: 2, commits365: 2, sinceRelease: null,
-    days: [[day, 2]], contributors: 2, newContributors: 1 });
+  assert.deepEqual(result.maintenance, {
+    sampled: false,
+    opened: 1,
+    closed: 1,
+    firstReplyHours: 3,
+    closeHours: 24,
+    mergeHours: null,
+    replyRate: 0.5,
+    oldestOpenDays: 16,
+  });
+  assert.deepEqual(result.development, {
+    commits30: 2,
+    commits90: 2,
+    commits365: 2,
+    sinceRelease: null,
+    days: [[day, 2]],
+    contributors: 2,
+    newContributors: 1,
+  });
   assert(!JSON.stringify(result).includes('peer'));
   item.pullRequests.nodes[1].comments.pageInfo.hasNextPage = true;
   item.defaultBranchRef.target.history.nodes = [];
@@ -130,17 +232,29 @@ test('count replies by other people and distinct contributors without retaining 
   assert.equal(summarize(item, day).development?.contributors, null);
 });
 
-test('pin commit pages to a public repository and keep the last successful aggregate on outage', async t => {
-  const pkg = { name: 'lib', stars: 1, source: { repo: 'team/lib' }, github: { id: 7, name: 'team/lib', created: day,
-    count: 0, issues: 0, pulls: 0, commit: 'head',
-    releases: [{ tag: 'v1', date: '2026-01-15', publishedAt: '2026-01-15T12:00:00Z', files: {} }] } };
+test('pin commit pages to a public repository and keep the last successful aggregate on outage', async (t) => {
+  const pkg = {
+    name: 'lib',
+    stars: 1,
+    source: { repo: 'team/lib' },
+    github: {
+      id: 7,
+      name: 'team/lib',
+      created: day,
+      count: 0,
+      issues: 0,
+      pulls: 0,
+      commit: 'head',
+      releases: [{ tag: 'v1', date: '2026-01-15', publishedAt: '2026-01-15T12:00:00Z', files: {} }],
+    },
+  };
   const history: Stats['history'] = { 7: { day, points: [] } };
   const data = repo();
   const more = repo();
   more.defaultBranchRef.target.history.nodes = data.defaultBranchRef.target.history.nodes.splice(1);
   data.defaultBranchRef.target.history.pageInfo = { hasNextPage: true, endCursor: 'cursor' };
   const calls: string[][] = [];
-  await collectDetails([pkg, pkg], history, day, async fields => {
+  await collectDetails([pkg, pkg], history, day, async (fields) => {
     calls.push(fields);
     return { p0: calls.length === 1 ? data : more, rateLimit: { remaining: 500 } };
   });
@@ -155,25 +269,36 @@ test('pin commit pages to a public repository and keep the last successful aggre
   const saved = history[7].details;
   assert.equal(saved?.development?.contributors, 2);
   t.mock.method(console, 'warn', () => {});
-  for (const lookup of [async () => { throw Error('quota'); }, async () => ({ p0: { ...repo(), visibility: 'PRIVATE' }, rateLimit: { remaining: 50 } })]) {
+  for (const lookup of [
+    async () => {
+      throw Error('quota');
+    },
+    async () => ({ p0: { ...repo(), visibility: 'PRIVATE' }, rateLimit: { remaining: 50 } }),
+  ]) {
     await collectDetails([pkg], history, '2026-02-01', lookup);
     assert.equal(history[7].details, saved);
   }
 });
 
 test('out-of-window commits on any page leave prior maintenance details intact', async () => {
-  const pkg = { name: 'lib', stars: 1, source: { repo: 'team/lib' }, github: { id: 7, name: 'team/lib', created: day,
-    count: 0, issues: 0, pulls: 0, releases: [], commit: 'head' } };
+  const pkg = {
+    name: 'lib',
+    stars: 1,
+    source: { repo: 'team/lib' },
+    github: { id: 7, name: 'team/lib', created: day, count: 0, issues: 0, pulls: 0, releases: [], commit: 'head' },
+  };
   const last = summarize(repo(), '2026-01-30');
   for (const date of ['2026-02-01', '2024-01-01', 'invalid']) {
     for (const page of [1, 2]) {
       const history = { 7: { day, points: [], details: last } };
-      const first = repo(), bad = repo();
+      const first = repo(),
+        bad = repo();
       first.defaultBranchRef.target.history.pageInfo = { hasNextPage: true, endCursor: 'more' };
       bad.defaultBranchRef.target.history.nodes[0] = commit(date, 'A');
       let calls = 0;
       await collectDetails([pkg], history, day, async () => ({
-        p0: ++calls === page ? bad : first, rateLimit: { remaining: 500 },
+        p0: ++calls === page ? bad : first,
+        rateLimit: { remaining: 500 },
       }));
       assert.equal(calls, page);
       assert.equal(history[7].details, last);
@@ -182,8 +307,12 @@ test('out-of-window commits on any page leave prior maintenance details intact',
 });
 
 test('quota interruption during pagination leaves the previous complete day intact and retryable', async () => {
-  const pkg = { name: 'lib', stars: 1, source: { repo: 'team/lib' }, github: { id: 7, name: 'team/lib', created: day,
-    count: 0, issues: 0, pulls: 0, releases: [], commit: 'head' } };
+  const pkg = {
+    name: 'lib',
+    stars: 1,
+    source: { repo: 'team/lib' },
+    github: { id: 7, name: 'team/lib', created: day, count: 0, issues: 0, pulls: 0, releases: [], commit: 'head' },
+  };
   const last = summarize(repo(), '2026-01-30');
   const history = { 7: { day, points: [], details: last } };
   const first = repo();
@@ -198,14 +327,38 @@ test('quota interruption during pagination leaves the previous complete day inta
 test('validateHistory allows normal compaction and same-day repair but rejects erased historical measurements', () => {
   const day = '2026-03-10';
   const previous: Stats = {
-    history: {1: {
-      day, points: [['2024-02-29', 5, 6, 3], ['2026-03-09', 14, null, 2], [day, 16, 5, 2]],
-      weekly: [['2026-03-02', 3, 1]], development: [['2026-03-02', 5, 1]],
-      releases: [{tag: 'old', date: '2021-01-01'}],
-    }},
-    packages: {lib: {weekly: [['2026-03-02', 5, 1, 0, 2]], graph: [['2026-03-02', ['a'], 2]], nimonySince: '2025-01-01'}},
-    registry: [['2026-03-02', 5, 2]], compilers: [['2026-03-02', {'2.2': 1}]], categories: [['2026-03-02', {web: 1}]],
-    archive: {through: 2025, years: {1: {2021: 5}}}, observed: 1, coverage: { day, packages: 1, repositories: 1, manifests: 1, readmes: 0, nimRequirements: 0, dependencies: 1, resolved: 1, maintenance: 0 },
+    history: {
+      1: {
+        day,
+        points: [
+          ['2024-02-29', 5, 6, 3],
+          ['2026-03-09', 14, null, 2],
+          [day, 16, 5, 2],
+        ],
+        weekly: [['2026-03-02', 3, 1]],
+        development: [['2026-03-02', 5, 1]],
+        releases: [{ tag: 'old', date: '2021-01-01' }],
+      },
+    },
+    packages: {
+      lib: { weekly: [['2026-03-02', 5, 1, 0, 2]], graph: [['2026-03-02', ['a'], 2]], nimonySince: '2025-01-01' },
+    },
+    registry: [['2026-03-02', 5, 2]],
+    compilers: [['2026-03-02', { '2.2': 1 }]],
+    categories: [['2026-03-02', { web: 1 }]],
+    archive: { through: 2025, years: { 1: { 2021: 5 } } },
+    observed: 1,
+    coverage: {
+      day,
+      packages: 1,
+      repositories: 1,
+      manifests: 1,
+      readmes: 0,
+      nimRequirements: 0,
+      dependencies: 1,
+      resolved: 1,
+      maintenance: 0,
+    },
   };
   const next = structuredClone(previous);
   Object.assign(next.history[1], retain(previous.history[1], day));
@@ -213,22 +366,56 @@ test('validateHistory allows normal compaction and same-day repair but rejects e
   next.packages?.lib.graph?.push([day, ['b'], 3]);
   validateHistory(previous, next, day);
   const changes: ((s: Stats) => void)[] = [
-    s => { delete s.history[1]; },
-    s => { s.history[1].points.shift(); },
-    s => { s.history[1].points.pop(); },
-    s => { assert(s.history[1].monthly); s.history[1].monthly[0][1] = 4; },
-    s => { delete s.history[1].weekly; },
-    s => { delete s.history[1].development; },
-    s => { s.history[1].releases = []; },
-    s => { delete s.packages; },
-    s => { delete s.packages?.lib.weekly; },
-    s => { s.packages?.lib.graph?.shift(); },
-    s => { delete s.packages?.lib.nimonySince; },
-    s => { delete s.registry; },
-    s => { delete s.compilers; },
-    s => { delete s.categories; },
-    s => { delete s.archive; },
-    s => { assert(s.archive); s.archive.years[1][2021] = 4; },
+    (s) => {
+      delete s.history[1];
+    },
+    (s) => {
+      s.history[1].points.shift();
+    },
+    (s) => {
+      s.history[1].points.pop();
+    },
+    (s) => {
+      assert(s.history[1].monthly);
+      s.history[1].monthly[0][1] = 4;
+    },
+    (s) => {
+      delete s.history[1].weekly;
+    },
+    (s) => {
+      delete s.history[1].development;
+    },
+    (s) => {
+      s.history[1].releases = [];
+    },
+    (s) => {
+      delete s.packages;
+    },
+    (s) => {
+      delete s.packages?.lib.weekly;
+    },
+    (s) => {
+      s.packages?.lib.graph?.shift();
+    },
+    (s) => {
+      delete s.packages?.lib.nimonySince;
+    },
+    (s) => {
+      delete s.registry;
+    },
+    (s) => {
+      delete s.compilers;
+    },
+    (s) => {
+      delete s.categories;
+    },
+    (s) => {
+      delete s.archive;
+    },
+    (s) => {
+      assert(s.archive);
+      s.archive.years[1][2021] = 4;
+    },
   ];
   for (const change of changes) {
     const broken = structuredClone(next);
@@ -240,39 +427,85 @@ test('validateHistory allows normal compaction and same-day repair but rejects e
 
 test('method 3 starts a new observation, even in a week already sampled with method 2', () => {
   const packages = parsePackages([{ name: 'lib', hasManifest: true }]);
-  const previous: Stats = { history: {}, observed: 0, method: 2,
-    packages: { lib: {weekly: [['2026-03-02', 3, 2, 1, 2]], graph: [['2026-03-02', ['old'], 2]]} } };
-  const ctx = { day: '2026-03-03', packages, byId: new Map(packages.map(p => [p.id, p])), stats: previous };
+  const previous: Stats = {
+    history: {},
+    observed: 0,
+    method: 2,
+    packages: { lib: { weekly: [['2026-03-02', 3, 2, 1, 2]], graph: [['2026-03-02', ['old'], 2]] } },
+  };
+  const ctx = { day: '2026-03-03', packages, byId: new Map(packages.map((p) => [p.id, p])), stats: previous };
   const { stats } = updatePackageHistory(ctx);
   validateHistory(previous, stats, ctx.day);
-  assert.deepEqual(stats.packages?.lib.weekly, [['2026-03-02', 3, 2, 1, 2], ['2026-03-03', 0, 0, null, 3]]);
-  assert.deepEqual(stats.packages?.lib.graph, [['2026-03-02', ['old'], 2], ['2026-03-03', [], 3]]);
+  assert.deepEqual(stats.packages?.lib.weekly, [
+    ['2026-03-02', 3, 2, 1, 2],
+    ['2026-03-03', 0, 0, null, 3],
+  ]);
+  assert.deepEqual(stats.packages?.lib.graph, [
+    ['2026-03-02', ['old'], 2],
+    ['2026-03-03', [], 3],
+  ]);
   assert.deepEqual(updatePackageHistory({ ...ctx, stats }).stats, stats);
 });
 
 test('reject invalid, future or truncated baselines and invalid initial outputs', () => {
   const day = '2026-03-02';
   const packages = parsePackages([{ name: 'lib', hasManifest: true }]);
-  const { stats } = updatePackageHistory({ day, packages, byId: new Map(packages.map(p => [p.id, p])),
-    stats: { observed: 1, history: {1: { day, points: [[day, 1, null]], weekly: [[day, 3, null]], releases: [] }} } });
+  const { stats } = updatePackageHistory({
+    day,
+    packages,
+    byId: new Map(packages.map((p) => [p.id, p])),
+    stats: { observed: 1, history: { 1: { day, points: [[day, 1, null]], weekly: [[day, 3, null]], releases: [] } } },
+  });
   validateHistory(undefined, stats, day);
   const changes: ((s: Stats) => void)[] = [
-    s => { s.history[1].points = []; },
-    s => { s.history[1].points.unshift(['2026-02-29', 1, null]); },
-    s => { s.history[1].points.unshift(['2026-05-01', 1, null]); },
-    s => { s.history[1].points.push([day, 1, null]); },
-    s => { s.history[1].points[0][2] = -1; },
-    s => { s.history[1].weekly?.push(['2026-03-03', 0, 0]); },
-    s => { s.history[1].development = [['2026-03-04', 1, null]]; },
-    s => { s.history[1].releases = [{date: '2026-03-03', tag: 'future'}]; },
-    s => { s.history[1].monthly = [['2026-03-03', 1, null]]; },
-    s => { delete s.packages?.lib.weekly; },
-    s => { delete s.packages?.lib.graph; },
-    s => { s.packages?.lib.graph?.push(['2026-03-03', ['bad'], 3]); },
-    s => { s.archive = { through: 2026, years: {} }; },
-    s => { delete s.method; },
-    s => { s.registry?.pop(); },
-    s => { s.observed = 2; },
+    (s) => {
+      s.history[1].points = [];
+    },
+    (s) => {
+      s.history[1].points.unshift(['2026-02-29', 1, null]);
+    },
+    (s) => {
+      s.history[1].points.unshift(['2026-05-01', 1, null]);
+    },
+    (s) => {
+      s.history[1].points.push([day, 1, null]);
+    },
+    (s) => {
+      s.history[1].points[0][2] = -1;
+    },
+    (s) => {
+      s.history[1].weekly?.push(['2026-03-03', 0, 0]);
+    },
+    (s) => {
+      s.history[1].development = [['2026-03-04', 1, null]];
+    },
+    (s) => {
+      s.history[1].releases = [{ date: '2026-03-03', tag: 'future' }];
+    },
+    (s) => {
+      s.history[1].monthly = [['2026-03-03', 1, null]];
+    },
+    (s) => {
+      delete s.packages?.lib.weekly;
+    },
+    (s) => {
+      delete s.packages?.lib.graph;
+    },
+    (s) => {
+      s.packages?.lib.graph?.push(['2026-03-03', ['bad'], 3]);
+    },
+    (s) => {
+      s.archive = { through: 2026, years: {} };
+    },
+    (s) => {
+      delete s.method;
+    },
+    (s) => {
+      s.registry?.pop();
+    },
+    (s) => {
+      s.observed = 2;
+    },
   ];
   for (const change of changes) {
     const broken = structuredClone(stats);
@@ -282,7 +515,7 @@ test('reject invalid, future or truncated baselines and invalid initial outputs'
   }
 });
 
-test('production cannot use missing, fixture or stale cached history', t => {
+test('production cannot use missing, fixture or stale cached history', (t) => {
   const dir = mkdtempSync(join(tmpdir(), 'nim-deploy-'));
   const cwd = process.cwd();
   const env = process.env;
@@ -291,38 +524,42 @@ test('production cannot use missing, fixture or stale cached history', t => {
   t.after(() => {
     process.env = env;
     process.chdir(cwd);
-    rmSync(dir, {recursive: true, force: true});
+    rmSync(dir, { recursive: true, force: true });
   });
   delete process.env.NIMDIR_HISTORY;
   delete process.env.NIMDIR_SOURCE;
   delete process.env.NIMDIR_RESET_HISTORY;
   assert.throws(() => readHistory(), /restored/);
-  writeFileSync('fixture.json', JSON.stringify({initialize: 'bootstrap'}));
+  writeFileSync('fixture.json', JSON.stringify({ initialize: 'bootstrap' }));
   process.env.NIMDIR_HISTORY = 'fixture.json';
   assert.throws(() => readHistory(), /restored/);
   process.env.NIMDIR_HISTORY = '.cache/stats.json';
   mkdirSync('.cache');
-  writeFileSync('.cache/stats.json', JSON.stringify({initialize: 'bootstrap'}));
+  writeFileSync('.cache/stats.json', JSON.stringify({ initialize: 'bootstrap' }));
   assert.throws(() => readHistory(), /restored/);
   process.env.NIMDIR_HISTORY = '.build/restored-stats.json';
   mkdirSync('.build');
   const path = '.build/restored-stats.json';
-  writeFileSync(path, JSON.stringify({history: {621775: {points: []}}}));
+  writeFileSync(path, JSON.stringify({ history: { 621775: { points: [] } } }));
   assert.throws(() => readHistory(), /deployment history/);
   const day = '2026-03-02';
   const packages = parsePackages([{ name: 'lib', hasManifest: true }]);
-  const { stats } = updatePackageHistory({ day, packages, byId: new Map(packages.map(p => [p.id, p])),
-    stats: { observed: 1, history: {1: { day, points: [[day, 1, null]], releases: [] }} } });
+  const { stats } = updatePackageHistory({
+    day,
+    packages,
+    byId: new Map(packages.map((p) => [p.id, p])),
+    stats: { observed: 1, history: { 1: { day, points: [[day, 1, null]], releases: [] } } },
+  });
   writeFileSync(path, JSON.stringify(stats));
   assert.equal(readHistory()?.observed, 1);
   writeFileSync(path, JSON.stringify({ ...stats, synthetic: true }));
   assert.throws(() => readHistory(), /deployment history/);
-  writeFileSync(path, JSON.stringify({ ...stats, observed: 0, coverage: {...stats.coverage, repositories: 0} }));
+  writeFileSync(path, JSON.stringify({ ...stats, observed: 0, coverage: { ...stats.coverage, repositories: 0 } }));
   assert.throws(() => readHistory(), /deployment history/);
   delete stats.packages?.lib.graph;
   writeFileSync(path, JSON.stringify(stats));
   assert.throws(() => readHistory(), /graph/);
-  writeFileSync(path, JSON.stringify({initialize: 'reset'}));
+  writeFileSync(path, JSON.stringify({ initialize: 'reset' }));
   assert.throws(() => readHistory(), /reset/);
   process.env.NIMDIR_RESET_HISTORY = '1';
   assert.equal(readHistory(), undefined);
@@ -333,21 +570,25 @@ test('production cannot use missing, fixture or stale cached history', t => {
 test('prepared statistics validate nested rows and belong to this exact UTC snapshot', () => {
   const day = '2026-03-02';
   const packages = parsePackages([{ name: '__proto__', hasManifest: true }]);
-  const { stats } = updatePackageHistory({ day, packages, byId: new Map(packages.map(p => [p.id, p])),
-    stats: { observed: 1, history: {1: { day, points: [[day, 1, null]], releases: [] }} } });
+  const { stats } = updatePackageHistory({
+    day,
+    packages,
+    byId: new Map(packages.map((p) => [p.id, p])),
+    stats: { observed: 1, history: { 1: { day, points: [[day, 1, null]], releases: [] } } },
+  });
   const raw: unknown = JSON.parse(JSON.stringify(stats));
   const decoded = decodeStats(raw, day);
   assert(decoded.packages && Object.hasOwn(decoded.packages, '__proto__'));
   assert.throws(() => decodeStats(raw, '2026-03-03'), /Stale/);
-  assert.throws(() => decodeStats({...stats, schema: undefined}, day));
-  assert.throws(() => decodeStats({...stats, coverage: {...stats.coverage, manifests: '1'}}, day));
+  assert.throws(() => decodeStats({ ...stats, schema: undefined }, day));
+  assert.throws(() => decodeStats({ ...stats, coverage: { ...stats.coverage, manifests: '1' } }, day));
   const base = stats.history[1];
   for (const fields of [
-    {releases: [{tag: 'old', date: day, url: 'javascript:alert(1)'}]},
-    {details: {asOf: day}},
-    {files: {asset: -1}},
-    {points: [[day, 1, '0']]},
+    { releases: [{ tag: 'old', date: day, url: 'javascript:alert(1)' }] },
+    { details: { asOf: day } },
+    { files: { asset: -1 } },
+    { points: [[day, 1, '0']] },
   ]) {
-    assert.throws(() => decodeStats({...stats, history: {1: {...base, ...fields}}}, day), assert.AssertionError);
+    assert.throws(() => decodeStats({ ...stats, history: { 1: { ...base, ...fields } } }, day), assert.AssertionError);
   }
 });

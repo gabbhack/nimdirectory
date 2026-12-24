@@ -34,7 +34,7 @@ export interface Stats {
   history: Record<string, RepositoryHistory>;
   observed: number;
   archive?: StarArchive;
-  packages?: Record<string, {nimonySince?: string, weekly?: PackageRow[], graph?: GraphRow[]}>;
+  packages?: Record<string, { nimonySince?: string; weekly?: PackageRow[]; graph?: GraphRow[] }>;
   registry?: [date: string, registered: number, nimony: number][];
   compilers?: [date: string, versions: Counts][];
   categories?: [date: string, tags: Counts][];
@@ -71,7 +71,7 @@ export function weekly<T extends DatedRow>(rows: T[] | undefined, row: T) {
 // Monthly gauges are closing observed values. Downloads are a sum only when
 // every daily increment exists, never the sum of a partial month.
 export function retain(snapshot: Partial<RepositoryHistory>, day: string) {
-  const cutoff = (Number(day.slice(0, 4)) - 2) + day.slice(4, 7);
+  const cutoff = Number(day.slice(0, 4)) - 2 + day.slice(4, 7);
   const monthly = [...(snapshot.monthly || [])];
   const points = (snapshot.points || []).filter(([date]) => date <= day);
   let split = 0;
@@ -79,15 +79,19 @@ export function retain(snapshot: Partial<RepositoryHistory>, day: string) {
   for (const [key, rows] of Map.groupBy(points.slice(0, split), ([date]) => month(date))) {
     const [date, stars, , forks] = rows[rows.length - 1];
     const length = new Date(Date.UTC(+key.slice(0, 4), +key.slice(5), 0)).getUTCDate();
-    const downloads = rows.length === length && rows.every(row => row[2] != null)
-      ? rows.reduce((n, row) => n + (row[2] ?? 0), 0) : null;
+    const downloads =
+      rows.length === length && rows.every((row) => row[2] != null)
+        ? rows.reduce((n, row) => n + (row[2] ?? 0), 0)
+        : null;
     monthly.push([date, stars, downloads, forks ?? null]);
   }
   return { points: points.slice(split), monthly };
 }
 
 export function consumers(pkg: Package, byId: ReadonlyMap<string, Package>, cutoff: string, day: string) {
-  const repos = new Set(), external = new Set(), owners = new Set();
+  const repos = new Set(),
+    external = new Set(),
+    owners = new Set();
   let unknown = 0;
   for (const link of pkg.dependents) {
     const consumer = byId.get(link.id);
@@ -96,8 +100,14 @@ export function consumers(pkg: Package, byId: ReadonlyMap<string, Package>, cuto
       unknown++;
       continue;
     }
-    if (id === pkg.activity.repoId || consumer.archived ||
-        !consumer.updated || consumer.updated < cutoff || consumer.updated > day) continue;
+    if (
+      id === pkg.activity.repoId ||
+      consumer.archived ||
+      !consumer.updated ||
+      consumer.updated < cutoff ||
+      consumer.updated > day
+    )
+      continue;
     repos.add(id);
     const owner = consumer.owner?.trim().toLowerCase();
     if (owner && pkg.owner && owner !== pkg.owner.toLowerCase()) {
@@ -120,13 +130,29 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   const { byId, day } = context;
   const cutoff = new Date(Date.parse(day) - 364 * 86400000).toISOString().slice(0, 10);
   const packageHistory: NonNullable<Stats['packages']> = Object.assign(Object.create(null), context.stats.packages);
-  const stats: Stats = { ...context.stats, schema: 2, method, history: { ...context.stats.history },
-    packages: packageHistory };
-  const compilers: Counts = Object.create(null), categories: Counts = Object.create(null);
-  const coverage = { day, packages: context.packages.length, repositories: stats.observed, manifests: 0,
-    readmes: 0, nimRequirements: 0, dependencies: 0, resolved: 0, maintenance: 0 };
-  let nimony = 0, registered = 0;
-  const packages = context.packages.map(pkg => {
+  const stats: Stats = {
+    ...context.stats,
+    schema: 2,
+    method,
+    history: { ...context.stats.history },
+    packages: packageHistory,
+  };
+  const compilers: Counts = Object.create(null),
+    categories: Counts = Object.create(null);
+  const coverage = {
+    day,
+    packages: context.packages.length,
+    repositories: stats.observed,
+    manifests: 0,
+    readmes: 0,
+    nimRequirements: 0,
+    dependencies: 0,
+    resolved: 0,
+    maintenance: 0,
+  };
+  let nimony = 0,
+    registered = 0;
+  const packages = context.packages.map((pkg) => {
     if (pkg.nimony) nimony++;
     if (!pkg.unlisted) registered++;
     if (pkg.markdown) coverage.readmes++;
@@ -139,8 +165,10 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       const { development, asOf } = repo.details;
       coverage.maintenance++;
       if (development && asOf <= day && asOf >= (repo.development?.at(-1)?.[0] || '')) {
-        stats.history[pkg.activity.repoId] = { ...repo,
-          development: weekly(repo.development, [asOf, development.commits365, development.contributors]) };
+        stats.history[pkg.activity.repoId] = {
+          ...repo,
+          development: weekly(repo.development, [asOf, development.commits365, development.contributors]),
+        };
       }
     }
     const saved = { ...packageHistory[pkg.id] };
@@ -148,34 +176,50 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     if (pkg.nimony) saved.nimonySince ??= day;
     const adoption = consumers(pkg, byId, cutoff, day);
     const sameMethod = saved.weekly?.at(-1)?.[4] === method;
-    saved.weekly = record(saved.weekly, [day, pkg.dependents.length, adoption.active, adoption.owners, method],
-      sameMethod ? week : undefined);
+    saved.weekly = record(
+      saved.weekly,
+      [day, pkg.dependents.length, adoption.active, adoption.owners, method],
+      sameMethod ? week : undefined,
+    );
     if (pkg.hasManifest) {
       coverage.manifests++;
       coverage.dependencies += pkg.declaredDirect;
       coverage.resolved += pkg.resolvedDirect;
-      const ids = [...new Set(pkg.dependencies.filter(d => d.kind !== 'compiler' && d.id).map(d => d.id))].sort();
+      const ids = [...new Set(pkg.dependencies.filter((d) => d.kind !== 'compiler' && d.id).map((d) => d.id))].sort();
       const last = saved.graph?.at(-1);
-      if (!last || last[0] === day || month(last[0]) !== month(day) || last[2] !== method || ids.join() !== last[1].join()) {
+      if (
+        !last ||
+        last[0] === day ||
+        month(last[0]) !== month(day) ||
+        last[2] !== method ||
+        ids.join() !== last[1].join()
+      ) {
         saved.graph = record(saved.graph, [day, ids, method]);
       }
     }
-    return { ...pkg, activity: { ...pkg.activity, ...repo?.details }, activeDependents: adoption.active,
-      externalDependents: adoption.external, externalOwners: adoption.owners };
+    return {
+      ...pkg,
+      activity: { ...pkg.activity, ...repo?.details },
+      activeDependents: adoption.active,
+      externalDependents: adoption.external,
+      externalOwners: adoption.owners,
+    };
   });
   stats.registry = record(stats.registry, [day, registered, nimony]);
   stats.compilers = record(stats.compilers, [day, compilers], month);
   stats.categories = record(stats.categories, [day, categories], week);
   stats.coverage = coverage;
-  return { ...context, packages, byId: new Map(packages.map(p => [p.id, p])), stats };
+  return { ...context, packages, byId: new Map(packages.map((p) => [p.id, p])), stats };
 }
 
 function validateSnapshot(stats: Stats, day: string) {
   const valid = new Set<string>();
   function date(d: string) {
     if (valid.has(d)) return;
-    assert(/^\d{4}-\d\d-\d\d$/.test(d) && Number.isFinite(Date.parse(d)) &&
-      new Date(d).toISOString().slice(0, 10) === d, 'Invalid observation date: ' + d);
+    assert(
+      /^\d{4}-\d\d-\d\d$/.test(d) && Number.isFinite(Date.parse(d)) && new Date(d).toISOString().slice(0, 10) === d,
+      'Invalid observation date: ' + d,
+    );
     assert(d <= day, 'Future observation: ' + d);
     valid.add(d);
   }
@@ -192,12 +236,22 @@ function validateSnapshot(stats: Stats, day: string) {
   assert(repositories.length >= (stats.observed ?? 0), 'Incomplete repository history');
   if (stats.coverage) date(stats.coverage.day);
   if (stats.schema === 2) {
-    assert(stats.method && stats.method <= method && stats.coverage && stats.observed === stats.coverage.repositories &&
-      stats.packages && Object.keys(stats.packages).length >= stats.coverage.packages &&
-      stats.registry?.at(-1)?.[0] === stats.coverage.day && stats.compilers?.length && stats.categories?.length,
-      'Incomplete schema 2 history');
-    assert(Object.values(stats.packages).filter(p => p.graph?.length).length >= stats.coverage.manifests,
-      'Missing package graph history');
+    assert(
+      stats.method &&
+        stats.method <= method &&
+        stats.coverage &&
+        stats.observed === stats.coverage.repositories &&
+        stats.packages &&
+        Object.keys(stats.packages).length >= stats.coverage.packages &&
+        stats.registry?.at(-1)?.[0] === stats.coverage.day &&
+        stats.compilers?.length &&
+        stats.categories?.length,
+      'Incomplete schema 2 history',
+    );
+    assert(
+      Object.values(stats.packages).filter((p) => p.graph?.length).length >= stats.coverage.manifests,
+      'Missing package graph history',
+    );
   }
   for (const repo of repositories) {
     series(repo.points);
@@ -206,7 +260,10 @@ function validateSnapshot(stats: Stats, day: string) {
     series(repo.development);
     if (repo.day) date(repo.day);
     if (stats.schema === 2) {
-      assert(repo.day && (repo.points.at(-1) ?? repo.monthly?.at(-1))?.[0] === repo.day, 'Missing latest repository observation');
+      assert(
+        repo.day && (repo.points.at(-1) ?? repo.monthly?.at(-1))?.[0] === repo.day,
+        'Missing latest repository observation',
+      );
     }
     if (repo.details) {
       date(repo.details.asOf);
@@ -232,7 +289,10 @@ function validateSnapshot(stats: Stats, day: string) {
     const year = Number(day.slice(0, 4));
     assert(stats.archive.through < year, 'Invalid archive year');
     for (const years of Object.values(stats.archive.years)) {
-      assert(Object.keys(years).every(key => Number(key) < year), 'Invalid star archive');
+      assert(
+        Object.keys(years).every((key) => Number(key) < year),
+        'Invalid star archive',
+      );
     }
   }
 }
@@ -249,18 +309,26 @@ export function readHistory(file?: string): Stats | undefined {
   const output = file === 'dist/stats.json';
   file ??= process.env.NIMDIR_HISTORY;
   if (deployment && !output) {
-    assert(file === '.build/restored-stats.json' && !process.env.NIMDIR_SOURCE, 'Publication requires restored deployment history');
+    assert(
+      file === '.build/restored-stats.json' && !process.env.NIMDIR_SOURCE,
+      'Publication requires restored deployment history',
+    );
   }
   if (!file) return;
-  const saved: Stats & {initialize?: string, synthetic?: boolean} = JSON.parse(readFileSync(file, 'utf8'));
+  const saved: Stats & { initialize?: string; synthetic?: boolean } = JSON.parse(readFileSync(file, 'utf8'));
   if (saved && Object.keys(saved).length === 1 && (saved.initialize === 'bootstrap' || saved.initialize === 'reset')) {
-    if (deployment && saved.initialize === 'reset') assert.equal(process.env.NIMDIR_RESET_HISTORY, '1', 'Unrequested history reset');
+    if (deployment && saved.initialize === 'reset')
+      assert.equal(process.env.NIMDIR_RESET_HISTORY, '1', 'Unrequested history reset');
     return;
   }
   if (deployment) {
-    assert(!saved?.synthetic && isSnapshot(saved) && saved.observed > 0 &&
-      Object.values(saved.history).filter(repo => repo.day === saved.coverage?.day).length >= saved.observed,
-      'Invalid deployment history');
+    assert(
+      !saved?.synthetic &&
+        isSnapshot(saved) &&
+        saved.observed > 0 &&
+        Object.values(saved.history).filter((repo) => repo.day === saved.coverage?.day).length >= saved.observed,
+      'Invalid deployment history',
+    );
   } else assert(isSnapshot(saved) || isLegacy(saved), 'Invalid history snapshot');
   validateSnapshot(saved, saved.coverage?.day ?? '9999-12-31');
   assert(Object.keys(saved.history).length > 0, 'Empty repository history');
@@ -290,13 +358,14 @@ export function validateHistory(previous: Stats | undefined, next: Stats, day: s
     const repo = next.history[id];
     assert(repo, 'Missing repository history: ' + id);
     if (old.day) assert(repo.day >= old.day, 'Repository date regressed: ' + id);
-    if (old.details) assert(repo.details && repo.details.asOf >= old.details.asOf, 'Maintenance observations regressed: ' + id);
+    if (old.details)
+      assert(repo.details && repo.details.asOf >= old.details.asOf, 'Maintenance observations regressed: ' + id);
     const { points, monthly } = retain(old, day);
     preserved(id + '.points', points, repo.points);
     preserved(id + '.monthly', monthly, repo.monthly);
     preserved(id + '.weekly', old.weekly, repo.weekly);
     preserved(id + '.development', old.development, repo.development);
-    const tags = new Map(repo.releases?.map(r => [r.tag, r]));
+    const tags = new Map(repo.releases?.map((r) => [r.tag, r]));
     for (const release of old.releases || []) {
       const current = tags.get(release.tag);
       assert(current && (!release.date || current.date), 'Lost release: ' + id + '/' + release.tag);
@@ -315,7 +384,8 @@ export function validateHistory(previous: Stats | undefined, next: Stats, day: s
     for (const [id, years] of Object.entries(previous.archive.years)) {
       const saved: Counts = next.archive.years[id];
       assert(saved, 'Missing repository star archive: ' + id);
-      for (const [year, value] of Object.entries(years)) assert.equal(saved[year], value, 'Lost stars: ' + id + '/' + year);
+      for (const [year, value] of Object.entries(years))
+        assert.equal(saved[year], value, 'Lost stars: ' + id + '/' + year);
     }
   }
 }
