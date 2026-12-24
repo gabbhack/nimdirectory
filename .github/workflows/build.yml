@@ -46,10 +46,13 @@ jobs:
         run: |
           bash tests/snapshots.sh
           npm test
-          node --test tests/baseline.test.ts
+          npm run check
+          NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
+          CHROMIUM=$(command -v google-chrome) npm run test:browser
+          node --test tests/*.test.mjs
           nim r tests/test_rankings.nim
           NIMDIR_SOURCE=tests/packages.json nimble make
-          CHROMIUM=$(command -v google-chrome) npm run test:browser
+          CHROMIUM=$(command -v google-chrome) node tests/browser.mjs
 
       # All PRs use the same offline tests, without a token or network crawl.
       - name: Restore public source files by Git blob ID
