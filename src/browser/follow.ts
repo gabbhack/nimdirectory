@@ -89,7 +89,7 @@ async function start() {
       button.textContent = active ? '★ Following' : '☆ Follow';
       button.title = active ? 'Unfollow this package' : 'Get updates on your next visit';
     }
-    if (!index && (ids.length || page && data.recent.length)) fetchIndex();
+    if (!index && (ids.length || page && data.recent.length)) void fetchIndex();
     const updates = new Map<string, string[]>();
     for (const id of ids) {
       const notes = changes(data.following[id], index?.[id]);
@@ -119,7 +119,7 @@ async function start() {
   function show() {
     index = request = null;
     refresh();
-    if (id) save(data => { data.recent = visit(data.recent, id); });
+    if (id) save(data => { data.recent = visit(data.recent, id); }).catch(console.error);
   }
   addEventListener('pageshow', event => { if (event.persisted) show(); });
   show();

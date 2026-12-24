@@ -22,7 +22,7 @@ interface Context {
   day: string;
 }
 
-const xml = (value: string) => esc(value).replace(/[^\u0009\u000a\u000d\u0020-\ud7ff\ue000-\ufffd\u{10000}-\u{10ffff}]/gu, '');
+const xml = (value: string) => esc(value).replace(/[^\t\n\r\u0020-\ud7ff\ue000-\ufffd\u{10000}-\u{10ffff}]/gu, '');
 const declaration = '<?xml version="1.0" encoding="UTF-8"?>\n';
 const feedTypes = { '': 'RSS', '.atom': 'Atom' };
 const links = (path: string) => Object.entries(feedTypes).map(([ext, title]) =>
@@ -55,8 +55,8 @@ function eventsFor(p: AnalyticsPackage) {
 
 export function badge(label: string, value: string) {
   const text = String(value).replace(/\s+/g, ' ').trim();
-  const width = Math.max(38, 12 + [...label].length * 7);
-  const total = width + Math.max(34, 12 + [...text].length * 8);
+  const width = Math.max(38, 12 + Array.from(label).length * 7);
+  const total = width + Math.max(34, 12 + Array.from(text).length * 8);
   const title = xml(label + ' · ' + text);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${total}" height="22" role="img" aria-label="${title}"><title>${title}</title><rect width="${total}" height="22" rx="3" fill="#232629"/><path fill="#ffce42" d="M${width} 0H${total-3}q3 0 3 3v16q0 3 -3 3H${width}Z"/><g text-anchor="middle" font-family="Verdana,sans-serif" font-size="11"><text x="${width/2}" y="15" fill="white">${xml(label)}</text><text x="${(width+total)/2}" y="15" fill="#202327">${xml(text)}</text></g></svg>`;
 }

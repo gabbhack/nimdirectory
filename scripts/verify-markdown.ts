@@ -26,7 +26,7 @@ export function verifyMarkdown() {
       assert(head.includes(`<link rel="describedby" href="${scope}llms.txt">`), html);
       assert(head.includes(`<link rel="alternate" type="text/markdown" href="${path}">`), html);
     }
-    marked.walkTokens(tokens, token => {
+    void marked.walkTokens(tokens, (token): undefined => {
       // Ignore GFM auto-links such as an email address in a description.
       if (token.type !== 'link' || !token.raw.startsWith('[')) return;
       const url = new URL(token.href);

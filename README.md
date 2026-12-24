@@ -75,7 +75,7 @@ GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small se
 ## Checks and deployment
 
 ```sh
-npm run check
+npm run check  # TypeScript, Astro, type-aware Oxlint, Stylelint and Prettier
 bash tests/snapshots.sh
 npm test
 NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build

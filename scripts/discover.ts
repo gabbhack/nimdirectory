@@ -15,7 +15,7 @@ export type DiscoveryPackage = DocumentedPackage & { examples: ReadmeExample[], 
 export function extractExamples(p: Pick<Package, 'id' | 'markdown'>) {
   const examples: ReadmeExample[] = [], copies = new Map<string, number>();
   try {
-    marked.walkTokens(marked.lexer(p.markdown || ''), token => {
+    void marked.walkTokens(marked.lexer(p.markdown || ''), (token): undefined => {
       if (token.type !== 'code' || !/^nim(?:\s|$)/i.test(token.lang || '') || !token.text.trim()) return;
       const code = token.text;
       // Preserve links across README edits that move a code block.

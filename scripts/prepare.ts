@@ -54,7 +54,7 @@ export function manifestFields(text = '') {
       for (const [, value] of values.matchAll(/"([^"]+)"/g)) {
         // Nimble also accepts a comma list in one string. Bracketed feature
         // lists belong to the preceding dependency.
-        for (const [part] of value.matchAll(/(?:[^,\[]|\[[^\]]*\])+/g)) {
+        for (const [part] of value.matchAll(/(?:[^,[]|\[[^\]]*\])+/g)) {
           if (part.trim()) fields.requires.push(part.trim());
         }
       }
@@ -94,7 +94,7 @@ export function prepare(pkg: SourcePackage): PackageRecord {
   const releases = pkg.activity?.releases || [];
   const stable = releases.find(r => !r.prerelease);
   const preview = releases.find(r => r.prerelease);
-  const summary = [...(pkg.description || manifest.description || `Read the documentation and installation instructions for ${pkg.name}.`).replace(/\s+/g, ' ').trim()];
+  const summary = Array.from((pkg.description || manifest.description || `Read the documentation and installation instructions for ${pkg.name}.`).replace(/\s+/g, ' ').trim());
   const manifestName = pkg.manifest?.name || '';
   const tag = manifestName.endsWith('.nimk') && /^v?\d+(?:\.\d+){1,3}$/.test(pkg.pnakTag ?? '') ? pkg.pnakTag : '';
   const pnakUrl = source.repo && !source.path && (manifestName.endsWith('.nimble') || tag) ? url + (tag ? `#${tag}` : '') : '';

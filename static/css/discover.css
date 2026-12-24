@@ -23,8 +23,9 @@
   border: 1px solid var(--line);
   border-radius: .3rem;
 }
-.discover-fields label, #import-form label { font-size: .85rem; font-weight: 550; color: var(--ink); }
-.discover-fields label { min-width: 0; }
+.discover-fields label { font-size: .85rem; font-weight: 550; color: var(--ink); min-width: 0; }
+.discover-fields label:has(input[type=checkbox]) { align-self: center; padding: .45rem 0; cursor: pointer; }
+#import-form label { font-size: .85rem; font-weight: 550; color: var(--ink); }
 .discover-fields :is(input:not([type=checkbox]), select), .version-setting input, #import-code {
   min-width: 0;
   background: var(--page);
@@ -35,21 +36,16 @@
   font-weight: 400;
 }
 .discover-fields :is(input:not([type=checkbox]), select), #import-code { display: block; width: 100%; margin-top: .25rem; }
-.discover-fields label:has(input[type=checkbox]) { align-self: center; padding: .45rem 0; cursor: pointer; }
-.discover-fields p, .discover-fields .discover-actions { grid-column: 1 / -1; margin: 0; }
 .discover-actions { font-size: .875rem; overflow-wrap: anywhere; }
-.discover-actions button, #install-results button { color: var(--link); font-weight: 550; }
-.discover-actions button:hover, #install-results button:hover { text-decoration: underline; }
+.discover-fields p, .discover-fields .discover-actions { grid-column: 1 / -1; margin: 0; }
+.discover-actions button { color: var(--link); font-weight: 550; }
+.discover-actions button:hover { text-decoration: underline; }
 .discover-actions button[type=submit] {
   padding: .45rem .8rem;
   background: var(--link);
   border-radius: .25rem;
   color: var(--page);
 }
-#result-types { gap: .4rem 1.3rem; }
-#result-types a { padding-block: .4rem; border-bottom: 2px solid transparent; font-weight: 550; }
-#result-types [aria-current] { border-color: var(--highlight); color: var(--ink); }
-#result-types span { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
 .card p mark { background: #ffe28e; color: #202327; }
 .compatibility:empty { display: none; }
 .compatibility::before {
@@ -72,6 +68,10 @@
 .example pre, .symbol code { display: block; background: var(--tint); padding: .95rem; border-radius: .3rem; margin-block: .7rem; }
 .example pre { max-height: 28rem; overflow: auto; }
 .example code, .symbol code, #import-code { font: .9rem/1.6 var(--mono); }
+#result-types { gap: .4rem 1.3rem; }
+#result-types a { padding-block: .4rem; border-bottom: 2px solid transparent; font-weight: 550; }
+#result-types [aria-current] { border-color: var(--highlight); color: var(--ink); }
+#result-types span { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
 #import-code { resize: vertical; margin-bottom: .75rem; }
 #import-results table { width: 100%; border-collapse: collapse; table-layout: fixed; }
 #import-results :is(th,td) {
@@ -88,7 +88,8 @@
 #import-results td:last-child { font-family: var(--mono); }
 #install-results { margin-top: 1.5rem; overflow-wrap: anywhere; }
 #install-results h3 { font-size: .95rem; margin-top: 1rem; }
-#install-results button { padding: .5rem .85rem; font-size: .87rem; }
+#install-results button { color: var(--link); font-weight: 550; padding: .5rem .85rem; font-size: .87rem; }
+#install-results button:hover { text-decoration: underline; }
 #install-results p { color: var(--muted); font-size: .87rem; }
 @media (max-width: 700px) {
   .version-setting { margin-left: 0; }

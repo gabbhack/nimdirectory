@@ -26,7 +26,7 @@ function copyButton(code: HTMLElement) {
   const copy = node('button', 'Copy');
   copy.setAttribute('aria-live', 'polite');
   copy.type = 'button';
-  copy.addEventListener('click', async () => {
+  const copyText = async () => {
     try {
       await navigator.clipboard.writeText(text);
       copy.textContent = 'Copied!';
@@ -35,7 +35,8 @@ function copyButton(code: HTMLElement) {
       copy.textContent = 'Selected — copy manually';
     }
     setTimeout(() => { copy.textContent = 'Copy'; }, 2500);
-  });
+  };
+  copy.addEventListener('click', () => { copyText().catch(console.error); });
   return copy;
 }
 

@@ -38,10 +38,15 @@ interface Comparison extends Details, Series {
   impact: ReturnType<typeof footprint>;
 }
 
-const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById('compare-' + id) as T;
-const metric = $<HTMLSelectElement>('metric'), period = $<HTMLSelectElement>('period');
-const direction = $<HTMLSelectElement>('direction'), status = $('status');
-const input = $<HTMLInputElement>('name'), nim = $<HTMLInputElement>('nim'), task = $<HTMLInputElement>('task');
+const $ = (id: string) => document.getElementById('compare-' + id)!;
+function control<T extends HTMLElement>(id: string, type: new () => T) {
+  const element = $(id);
+  if (!(element instanceof type)) throw Error('Missing comparison control: ' + id);
+  return element;
+}
+const metric = control('metric', HTMLSelectElement), period = control('period', HTMLSelectElement);
+const direction = control('direction', HTMLSelectElement), status = $('status');
+const input = control('name', HTMLInputElement), nim = control('nim', HTMLInputElement), task = control('task', HTMLInputElement);
 const params = new URLSearchParams(location.search);
 const graph = new Map<string, GraphNode>(), data = new Map<string, Comparison>();
 const releases = new Map<string, Promise<string[]>>();
@@ -53,8 +58,13 @@ const number = (n?: number | null) => n != null && Number.isFinite(n) ? n.toLoca
 
 const api = (id: string) => '/api/v1/packages/' + encodeURIComponent(id) + '/';
 
+function isMetric(key: string): key is keyof typeof metrics {
+  return Object.hasOwn(metrics, key);
+}
+
 async function chart() {
-  const key = metric.value as keyof typeof metrics;
+  const key = metric.value;
+  if (!isMetric(key)) return;
   if (key === 'releases') {
     const current = selected;
     $('chart').textContent = 'Loading releases…';
@@ -162,14 +172,14 @@ function overview() {
   ];
   $('copy').onclick = () => {
     const origin = new URL(document.querySelector<HTMLLinkElement>('link[rel=canonical]')!.href).origin;
-    const cell = (value: unknown) => String(value || '—').replace(/\s+/gu, ' ').replace(/[\\|`*_~\[\]<>]/g, '\\$&');
+    const cell = (value: string | false | undefined) => (value || '—').replace(/\s+/gu, ' ').replace(/[\\|`*_~[\]<>]/g, '\\$&');
     const markdown = [
       '# Nim package comparison', '', `Nim Directory · ${day} UTC. Declared requirements do not prove compatibility.`, '',
       ['Package', ...selected.map(p => `[${cell(p.id)}](${origin}/pkg/${p.id}.md)`)].join(' | '),
       ['---', ...selected.map(() => '---')].join(' | '),
       ...rows.map(([name, value]) => [name, ...selected.map(p => cell(value(p)))].join(' | ')),
     ];
-    copyContext(markdown.join('\n'), status);
+    void copyContext(markdown.join('\n'), status);
   };
   $('table').innerHTML = `<table><thead><tr><th scope="col">Package</th>${selected.map(p =>
     `<th scope="col">${link(p.id)}</th>`).join('')}</tr></thead><tbody>${rows.map(([name, value]) =>
@@ -320,7 +330,7 @@ async function select(next: string[], message = '') {
   $('copy').hidden = !selected.length || selected.length !== ids.length;
   status.textContent = selected.length < ids.length ? 'Some package data could not be loaded. Reload to retry.' : message;
   if (!selected.length) return;
-  chart();
+  void chart();
   overview();
   explorer();
   commonTasks();
@@ -351,14 +361,15 @@ async function start() {
     else if (ids.length === maxPackages) status.textContent = `Compare up to ${maxPackages} packages. Remove one to add another.`;
     else {
       input.value = '';
-      select([...ids, id]);
+      void select([...ids, id]);
     }
     input.focus();
   };
   $('selected').onclick = event => {
-    const id = (event.target as HTMLElement).dataset.remove;
+    if (!(event.target instanceof HTMLElement)) return;
+    const id = event.target.dataset.remove;
     if (!id) return;
-    select(ids.filter(value => value !== id));
+    void select(ids.filter(value => value !== id));
     input.focus();
   };
   $('share').onclick = async () => {
@@ -367,7 +378,7 @@ async function start() {
       status.textContent = 'Comparison link copied.';
     } catch { status.textContent = 'Copy the comparison URL from your address bar.'; }
   };
-  metric.onchange = period.onchange = () => { chart(); updateLink(); };
+  metric.onchange = period.onchange = () => { void chart(); updateLink(); };
   direction.onchange = () => { explorer(); updateLink(); };
   nim.oninput = () => { overview(); updateLink(); };
   nim.onchange = () => {

@@ -116,7 +116,7 @@ export function parseDependency(raw: string): Dependency {
   const value = raw.trim();
   const url = /^https?:\/\//i.test(value);
   // A URL may contain ?subdir=..., while a package may have an adjacent == pin.
-  const name = value.split(url ? /[\s<>#@^\[]/ : /[\s<>=#@~^\[]/, 1)[0];
+  const name = value.split(url ? /[\s<>#@^[]/ : /[\s<>=#@~^[]/, 1)[0];
   const kind = url ? 'url' : /^gh:/i.test(name) ? 'github' : /^nim$/i.test(name) ? 'compiler' : 'package';
   return { raw, kind, name, constraint: value.slice(name.length).trim() || undefined, text: raw, id: '' };
 }

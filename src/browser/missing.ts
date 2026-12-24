@@ -1,4 +1,5 @@
 import Fuse from './fuse.js';
+import type { Package } from './search/catalog.ts';
 
 let term = location.pathname.split('/').filter(Boolean).pop()?.replace(/\.html$/, '');
 if (term) {
@@ -8,7 +9,7 @@ if (term) {
   document.querySelector<HTMLAnchorElement>('#retry')!.href = '/?q=' + encodeURIComponent(term);
   const response = await fetch('/js/packages.json').catch(() => null);
   if (response?.ok) {
-    const packages: import('./search/catalog.ts').Package[] = await response.json();
+    const packages: Package[] = await response.json();
     const search = new Fuse(packages, { keys: ['name', 'aliases'], threshold: 0.4 });
     for (const { item } of search.search(term.slice(0, 200), { limit: 6 })) {
       const li = document.createElement('li');

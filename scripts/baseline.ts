@@ -4,7 +4,7 @@ import { gzipSync } from 'node:zlib';
 import { DomUtils, parseDocument } from 'htmlparser2';
 
 type Facts = Record<string, string>;
-type Summary = { id: string, tags: string[], aliases: string[], [field: string]: unknown };
+type Summary = { id: string, tags: string[], aliases: string[], [field: string]: string | string[] | number | boolean | null };
 
 // Compare public names and data, independently of layout whitespace and JSON key order.
 export function inventory(root: string) {

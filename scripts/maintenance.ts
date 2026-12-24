@@ -75,7 +75,7 @@ function development(target: Target, since: string) {
   return {
     commits30: target.month.totalCount, commits90: target.quarter.totalCount, commits365: target.year.totalCount,
     sinceRelease: target.released?.totalCount ?? null,
-    days: complete ? [...days].sort() : [],
+    days: complete ? [...days].sort(([a], [b]) => a.localeCompare(b)) : [],
     contributors: complete ? current.size : null,
     newContributors: complete && !pageInfo.hasNextPage ? [...current].filter(id => !previous.has(id)).length : null,
   };
@@ -124,7 +124,7 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
     signal?.throwIfAborted();
     const batch = ordered.slice(i, i + 4);
     const queries = batch.map((pkg, j) => {
-      const latest = pkg.github.releases.map(r => r.publishedAt).filter(Boolean).sort().at(-1);
+      const latest = pkg.github.releases.map(r => r.publishedAt).filter((date): date is string => !!date).sort().at(-1);
       return query(pkg, j, fields(day, latest));
     });
     try {

@@ -1,3 +1,4 @@
+import type { Package } from '../src/browser/search/catalog.ts';
 import assert from 'node:assert/strict';
 import { verifyMarkdown } from '../scripts/verify-markdown.ts';
 import { chromium } from 'playwright';
@@ -56,7 +57,7 @@ try {
   await fits();
   await $('#dependencies .ranking a').first().tap();
   await page.waitForURL('**/pkg/colors.html#used-by');
-  assert(await $('#used-by').evaluate(el => (el as HTMLDetailsElement).open));
+  assert(await $('#used-by').evaluate(el => el instanceof HTMLDetailsElement && el.open));
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('/');
   await $('.card').first().waitFor();
@@ -70,7 +71,7 @@ try {
   // relying on headless browsers opening background tabs.
   async function checkNativeLink(selector: string, href: string, modifiers: 'ControlOrMeta'[] = []) {
     await page.evaluate(() => window.addEventListener('click', event => {
-      window.linkClick = [(event.target as Element).closest('a')?.getAttribute('href'), event.defaultPrevented];
+      window.linkClick = [event.target instanceof Element ? event.target.closest('a')?.getAttribute('href') : undefined, event.defaultPrevented];
       event.preventDefault();
     }, { once: true }));
     await first.locator(selector).click({ modifiers });
@@ -214,7 +215,7 @@ try {
   await fits();
   await $('.card p').tap();
   await page.waitForURL('**/pkg/nimony~other~canvas.html');
-  assert.equal(await $('.metadata').evaluate(el => (el as HTMLDetailsElement).open), false);
+  assert.equal(await $('.metadata').evaluate(el => el instanceof HTMLDetailsElement && el.open), false);
   await $('.metadata summary').tap();
   assert(await $('.metadata dl').isVisible());
   assert.equal(await $('#pnak-cmd').inputValue(), 'pnak fetch');
@@ -333,7 +334,7 @@ try {
   await fits();
 
   // JSON and Pagefind can come from independent caches after a deployment.
-  const fixture: import('../src/browser/search/catalog.ts').Package[] = await (await page.request.get('/js/packages.json')).json();
+  const fixture: Package[] = await (await page.request.get('/js/packages.json')).json();
   const reordered = [...fixture];
   [reordered[0], reordered[1]] = [reordered[1], reordered[0]];
   await page.route('**/js/packages.json', route => route.fulfill({ json: reordered }), { times: 1 });

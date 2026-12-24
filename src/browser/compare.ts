@@ -36,11 +36,11 @@ if (!document.querySelector('#compare')) {
   }
 
   document.addEventListener('click', event => {
-    const button = (event.target as Element).closest<HTMLElement>('[data-compare]');
-    if (!button && event.target !== clear) return;
+    if (!(event.target instanceof Element)) return;
+    const id = event.target.closest<HTMLElement>('[data-compare]')?.dataset.compare;
+    if (!id && event.target !== clear) return;
     event.preventDefault();
-    const id = button?.dataset.compare!;
-    if (!button) ids = [];
+    if (!id) ids = [];
     else if (ids.includes(id)) ids = ids.filter(value => value !== id);
     else if (ids.length === maxPackages) {
       notice.textContent = 'Remove a package to add another.';

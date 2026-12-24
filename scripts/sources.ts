@@ -317,7 +317,7 @@ async function enrichGithub(packages: SourcePackage[], previous: SourceCache, si
     try {
       return await fetchFields(fields);
     } catch (error) {
-      console.warn(`GitHub request ${requests}: ${error}`);
+      console.warn(`GitHub request ${requests}: ${String(error)}`);
       if (/rate limit|quota/i.test(String(error))) throw error;
       await sleep(2000, undefined, { signal });
       // Retry transient failures once, splitting an oversized combined query.
@@ -345,7 +345,7 @@ export async function extraMetadata(packages: SourcePackage[], signal?: AbortSig
   try { await findPnakTags(packages, signal); }
   catch (error) {
     signal?.throwIfAborted();
-    console.warn(`Optional pnak tag check: ${error}`);
+    console.warn(`Optional pnak tag check: ${String(error)}`);
   }
 }
 

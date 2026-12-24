@@ -48,7 +48,8 @@ export function autocomplete(input: HTMLInputElement, accept: (option: Suggestio
   input.form!.addEventListener('submit', () => toggle(false));
   list.addEventListener('mousedown', event => event.preventDefault());
   list.addEventListener('click', event => {
-    const item = (event.target as Element).closest('li');
+    if (!(event.target instanceof Element)) return;
+    const item = event.target.closest('li');
     if (item) choose(Number(item.dataset.index));
   });
 
