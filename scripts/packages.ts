@@ -234,7 +234,9 @@ export function directDependencies(dependencies: Dependency[]) {
 
 export function parsePackages(records: PackageRecord[], unavailable: PackageRecord[] = []) {
   const packages = records.filter((row) => row.alias == null).map(normalize);
-  const failedSiblings = new Set(unavailable.map((p) => sibling(p.owner ?? '', p.name)));
+  const failedSiblings = new Map<string, Package | null>(
+    unavailable.map((p) => [sibling(p.owner ?? '', p.name), null]),
+  );
   const byName = new Map<string, Package>(),
     byUrl = new Map<string, Package | null>(),
     byOwner = new Map<string, Package | null>();
@@ -247,7 +249,11 @@ export function parsePackages(records: PackageRecord[], unavailable: PackageReco
       byName.set(p.name, p);
       indexUnique(spellings, key(p.name), p.name);
     }
-    if (p.nimony && p.pnakUrl) indexUnique(byOwner, sibling(p.owner, p.name), p);
+    if (p.nimony) {
+      const localKey = sibling(p.owner, p.name);
+      if (p.pnakUrl) indexUnique(byOwner, localKey, p);
+      if (p.manifestLookupFailed || p.cachedManifestAt !== undefined) failedSiblings.set(localKey, p);
+    }
     for (const url of [p.url, p.registryUrl]) {
       if (!url) continue;
       const address = repositoryKey(url + (p.subdir ? '?subdir=' + p.subdir : ''));
@@ -300,8 +306,15 @@ export function parsePackages(records: PackageRecord[], unavailable: PackageReco
       if (target && target !== p) {
         dep.id = dep.resolvedId = target.id;
         if (target.id.toLowerCase() === 'nim') dep.kind = 'compiler';
-        if (dep.kind === 'package' && localKey && !local && failedSiblings.has(localKey))
-          target.uncertainAdoption = true;
+      }
+      // A stale manifest extension can switch the edge between a sibling and the registry.
+      const failed = localKey ? failedSiblings.get(localKey) : undefined;
+      if (dep.kind === 'package' && failed !== undefined) {
+        const registered = local ? lookup(dep.name) : target;
+        if (failed === registered) continue;
+        for (const candidate of [failed, registered]) {
+          if (candidate && candidate !== p && candidate.id.toLowerCase() !== 'nim') candidate.uncertainAdoption = true;
+        }
       }
     }
     const { resolved, unresolved } = directDependencies(p.dependencies);
