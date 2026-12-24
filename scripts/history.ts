@@ -35,6 +35,7 @@ export interface Stats {
   observed: number;
   archive?: StarArchive;
   packages?: Record<string, { nimonySince?: string; weekly?: PackageRow[]; graph?: GraphRow[] }>;
+  hiddenDependencies?: Record<string, string[]>;
   registry?: [date: string, registered: number, nimony: number][];
   compilers?: [date: string, versions: Counts][];
   categories?: [date: string, tags: Counts][];
@@ -155,28 +156,24 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     resolved: 0,
     maintenance: 0,
   };
-  // An unreadable or stale manifest must not lock a spurious change into the first sample of the week.
+  const unavailable = new Set(context.unlistedFailures);
+  const previous: Record<string, string[]> = Object.assign(Object.create(null), context.stats.hiddenDependencies);
+  const hidden: Record<string, string[]> = Object.create(null);
   const uncertain = new Set<string>();
-  function deferChanges(consumer: string, cached = new Set<string>()) {
-    const graph = packageHistory[consumer]?.graph ?? [];
-    const latest = graph.at(-1)?.[1] ?? [];
-    for (const id of cached) if (!latest.includes(id)) uncertain.add(id);
-    // A sibling outage may have hidden an edge since the library's last weekly sample.
-    for (const [i, [start, ids, version]] of graph.entries()) {
-      const end = graph[i + 1]?.[0];
-      for (const id of ids) {
-        if (cached.has(id)) continue;
-        const sample = packageHistory[id]?.weekly?.at(-1);
-        if (!end || (sample?.[4] === version && sample[1] > 0 && start <= sample[0] && sample[0] < end))
-          uncertain.add(id);
-      }
-    }
+  const known = (id: string) => [...(packageHistory[id]?.graph?.at(-1)?.[1] ?? []), ...(previous[id] ?? [])];
+  function deferChanges(consumer: string) {
+    if (previous[consumer]) hidden[consumer] = previous[consumer];
+    for (const id of known(consumer)) uncertain.add(id);
   }
-  for (const id of context.unlistedFailures ?? []) deferChanges(id);
+  for (const id of unavailable) deferChanges(id);
   for (const pkg of context.packages) {
     if (pkg.uncertainAdoption) uncertain.add(pkg.id);
     const unreadable = (pkg.manifestName || pkg.manifestLookupFailed) && !pkg.hasManifest;
-    if (unreadable || pkg.cachedManifestAt !== undefined) deferChanges(pkg.id, dependencyIds(pkg));
+    if (unreadable || pkg.cachedManifestAt !== undefined) {
+      deferChanges(pkg.id);
+      // Even a matching cache can predate a confirmed deletion, which has no graph row.
+      for (const id of dependencyIds(pkg)) uncertain.add(id);
+    }
   }
   let nimony = 0,
     registered = 0;
@@ -215,7 +212,13 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       coverage.manifests++;
       coverage.dependencies += pkg.declaredDirect;
       coverage.resolved += pkg.resolvedDirect;
-      const ids = [...dependencyIds(pkg)].sort();
+      const resolved = dependencyIds(pkg);
+      // A same-day graph replacement can erase the only record of an unavailable sibling.
+      const missing = known(pkg.id).filter(
+        (id) => !resolved.has(id) && (unavailable.has(id) || byId.get(id)?.uncertainAdoption),
+      );
+      if (pkg.declaredDirect && missing.length) hidden[pkg.id] = missing;
+      const ids = [...resolved].sort();
       const last = saved.graph?.at(-1);
       if (
         !last ||
@@ -235,6 +238,8 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       externalOwners: adoption.owners,
     };
   });
+  if (Object.keys(hidden).length) stats.hiddenDependencies = hidden;
+  else delete stats.hiddenDependencies;
   stats.registry = record(stats.registry, [day, registered, nimony]);
   stats.compilers = record(stats.compilers, [day, compilers], month);
   stats.categories = record(stats.categories, [day, categories], week);
