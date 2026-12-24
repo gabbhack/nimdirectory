@@ -6,7 +6,7 @@ export interface SourceFile {
   type?: string;
   oid?: string;
   text?: string;
-  observedAt?: string;
+  observedAt?: string | null;
 }
 export type FileKey = 'manifest' | 'readme';
 

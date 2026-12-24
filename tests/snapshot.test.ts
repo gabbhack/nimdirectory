@@ -8,11 +8,35 @@ import { Effect, Layer } from 'effect';
 import { build, prepare, Sources, type BuildContext } from '../scripts/build.ts';
 import { decodeSnapshot, readJson, snapshotFile, type Snapshot } from '../scripts/snapshot.ts';
 import { decodeSources } from '../scripts/sources.ts';
+import { prepareCatalog } from '../scripts/prepare.ts';
+import { dependencyChanges } from '../scripts/insights-data.ts';
 import { origin } from '../scripts/site.ts';
 import { buildTime } from '../scripts/time.ts';
 
 const source = fileURLToPath(new URL('packages.json', import.meta.url));
 const options: BuildContext = { mode: 'build', source, asOfUtc: '2026-12-24T00:00:00Z', origin, github: false };
+
+test('cached manifests remain readable without inventing graph changes or fresh observations', async () => {
+  const rows = (dep: string, observedAt: string | null) =>
+    decodeSources([
+      { name: 'lib', manifest: { name: 'lib.nimble', text: `requires "${dep}"`, observedAt } },
+      { name: 'old' },
+      { name: 'current' },
+    ]);
+  const first = await Effect.runPromise(
+    prepareCatalog(rows('current', '2026-12-23T00:00:00Z'), '2026-12-23T00:00:00Z', undefined, false),
+  );
+  assert.equal(first.stats.coverage?.manifests, 1);
+  for (const observedAt of ['2026-12-22T00:00:00Z', '2026-12-24T00:00:00Z', null]) {
+    const next = await Effect.runPromise(
+      prepareCatalog(rows('old', observedAt), '2026-12-24T01:00:00Z', first.stats, false),
+    );
+    assert.equal(next.packages.find((p) => p.id === 'lib')?.dependencies[0].id, 'old');
+    assert.equal(next.stats.coverage?.manifests, 0);
+    assert.deepEqual(next.stats.packages?.lib.graph, first.stats.packages?.lib.graph);
+    assert.equal(dependencyChanges(next.stats).size, 0);
+  }
+});
 
 test('snapshot replay needs no source files, compiler or network and failed builds keep the last good input', async (t) => {
   const cwd = process.cwd();
