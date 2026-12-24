@@ -97,7 +97,9 @@ jobs:
           revision=$(bash scripts/restore-snapshots.sh)
           test "$revision" = "$PREVIOUS"
           echo "Previous gh-pages revision $revision" >> "$GITHUB_STEP_SUMMARY"
-          gh repo clone nim-lang/packages .cache/registry -- --single-branch --no-checkout
+      - name: Read the public package registry history
+        run: |
+          git clone --single-branch --no-checkout https://github.com/nim-lang/packages.git .cache/registry
           node scripts/insights-registry.ts .cache/registry
       - name: Collect and validate the full catalogue
         env:
