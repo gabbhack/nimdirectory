@@ -255,5 +255,7 @@ export const aboutPage = `
     <p>Yearly stars count public <code>WatchEvent</code> additions from <a href="https://www.gharchive.org/">GH Archive</a> via <a href="https://clickhouse.com/docs/getting-started/example-datasets/github">ClickHouse</a> for completed years. They exclude unstars, may miss earlier repository names and are not a historical total. All statistics are per repository, including shared repositories.</p>
     <h2>Reading package details</h2>
     <p>Versions and requirements are literal declarations from the default branch, not necessarily the latest release. Computed or conditional values may be missing. “Used by” only includes dependencies we could match. Repository stats and README previews depend on source availability.</p>
+    <h2>License</h2>
+    <p>The <a href="https://github.com/gabbhack/nimdirectory/blob/master/LICENSE">MIT License</a> covers Nim Directory’s own code and documentation. READMEs, examples, API documentation and other content from third-party repositories remain subject to each repository’s own license and copyright notices. Follow the repository link on the package page to check its terms.</p>
     <p>This project is inspired by <a href="https://github.com/FedericoCeratto/nim-package-directory">nimble.directory</a>. <a href="https://github.com/gabbhack/nimdirectory">Contribute or report a problem on GitHub</a>.</p>
   </article>`;
