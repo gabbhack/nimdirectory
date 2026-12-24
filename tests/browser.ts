@@ -306,6 +306,8 @@ try {
   assert(await $('#use-pnak').isChecked());
   await page.goto('/pkg/jsonlite.html');
   assert(await $('#cmd').isVisible());
+  assert.equal(await $('.metadata dt').filter({ hasText: 'Aliases' }).count(), 0);
+  assert.equal(await $('details.related').count(), 0);
   await page.goto('/?full=1&q=intentionally');
   await $('.card p mark').waitFor();
   assert.equal(await $('.card h2').textContent(), 'canvas');
