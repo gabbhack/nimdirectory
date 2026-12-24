@@ -84,6 +84,11 @@ test('exact package IDs and aliases survive normalized collisions in either cata
   }
   assert.equal(resolvePackageId('OLD', [lower]), 'lib');
   assert.equal(resolvePackageId('team/lib', [{ ...extra, label: 'team/lib' }]), extra.id);
+  const std = { id: 'std', kind: 'proc', name: 'draw', url: '#' };
+  const upperStd = { ...std, id: 'Std' };
+  assert.deepEqual(searchSymbols([std, upperStd], 'Std::draw', [upperStd]), [upperStd]);
+  assert.deepEqual(searchSymbols([std], 'STD::draw', []), [std]);
+  assert.deepEqual(searchSymbols([std], 'Std::draw', [upperStd]), []);
 });
 
 test('inline operators compose with each other and URL controls without changing API syntax', () => {
