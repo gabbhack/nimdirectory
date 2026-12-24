@@ -1,0 +1,53 @@
+import assert from 'node:assert/strict';
+import type { Page, Request } from 'playwright';
+
+export async function testProgressiveSearch(page: Page) {
+  const indexes: string[] = [];
+  function track(request: Request) {
+    const path = new URL(request.url()).pathname;
+    if (/^\/js\/(packages|symbols|examples)\.json$/.test(path)) indexes.push(path);
+  }
+  page.on('request', track);
+  const links = page.locator('.package-link');
+  const input = page.locator('#search');
+  const status = page.locator('#status');
+  const gate = Promise.withResolvers<void>();
+  for (const path of ['/pagefind/pagefind.js', '/js/fuse.js']) {
+    await page.route('**' + path, async route => { await gate.promise; await route.continue(); }, { times: 1 });
+  }
+  try {
+    await page.goto('/?q=canvas');
+    await links.first().focus();
+    assert.equal(await links.first().getAttribute('href'), '/pkg/canvas.html');
+    assert.equal(await status.textContent(), 'Searching…');
+    assert.deepEqual(indexes, ['/js/packages.json']);
+  } finally { gate.resolve(); }
+  await status.filter({ hasText: '3 results' }).waitFor();
+  assert.deepEqual(await page.locator('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
+  assert(await links.first().evaluate(link => document.activeElement === link));
+  assert.deepEqual(indexes, ['/js/packages.json']);
+
+  const api = Promise.withResolvers<void>();
+  const loaded = page.waitForResponse('**/js/symbols.json');
+  const request = page.waitForRequest('**/js/symbols.json');
+  await page.route('**/js/symbols.json', async route => { await api.promise; await route.continue(); }, { times: 1 });
+  try {
+    await page.locator('a[data-view=api]').click();
+    await request;
+    await input.fill('colour');
+    await page.waitForURL(/q=colour/);
+    await page.locator('a[data-view=packages]').click();
+    await status.filter({ hasText: /result/ }).waitFor();
+    assert.equal(await links.first().getAttribute('href'), '/pkg/colors.html');
+  } finally { api.resolve(); }
+  await (await loaded).finished();
+  assert.equal(await links.first().getAttribute('href'), '/pkg/colors.html');
+  assert.equal(await page.locator('.symbol').count(), 0);
+  assert.deepEqual(indexes, ['/js/packages.json', '/js/symbols.json']);
+  await input.fill('intentionally');
+  await page.waitForURL(/q=intentionally/);
+  await page.locator('a[data-view=examples]').click();
+  await page.locator('.example').first().waitFor();
+  assert.deepEqual(indexes, ['/js/packages.json', '/js/symbols.json', '/js/examples.json']);
+  page.off('request', track);
+}
