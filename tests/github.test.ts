@@ -27,6 +27,20 @@ const contents = (id: number) => ({
   readme: { oid: file(id).oid, text: `# lib${id}` },
 });
 
+test('a fresh archive flag disqualifies a recovered topic project but keeps registered packages', async () => {
+  const rows = packages(2);
+  rows[0].unlisted = true;
+  const archived = (id: number) => ({
+    ...meta(id),
+    isArchived: true,
+    tree: { entries: [{ ...file(id), name: `lib${id}.nimble` }] },
+  });
+  const previous = sourceCache(rows.map((p, i) => ({ ...p, manifest: { ...file(i), text: 'version = "1"' } })));
+  await enrichBatch(rows, previous, async () => ({ p0: archived(0), p1: archived(1) }));
+  assert.equal(rows[0].manifest, undefined);
+  assert.equal(rows[1].manifest?.text, 'version = "1"');
+});
+
 test('GitHub reads a few changed blobs in the next metadata query, keeping fresh stats and flushing the final batch', async () => {
   const pkgs = packages(31);
   const previous = sourceCache(
