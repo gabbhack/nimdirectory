@@ -46,10 +46,10 @@ function monthlyCharts({ months, byId }: InsightsContext) {
     <p>Last 12 complete UTC months · select a month to inspect concentration and change.</p></div>`;
 }
 
-function releases(ctx: InsightsContext, total: PeriodMetrics['total']) {
+function releases(ctx: InsightsContext, total: PeriodMetrics['total'], charts: string) {
   const publisher = total.top && ctx.byId.get(total.top);
   const top = publisher ? `<p>${packageLink(publisher)} accounted for ${number(total.peak)} of ${number(total.releases)} releases (${percentage(total.peak, total.releases)}).</p>` : '';
-  return section('publication', 'Releases', monthlyCharts(ctx) +
+  return section('publication', 'Releases', charts +
     '<h3>Selected period · all published GitHub releases</h3>' + top +
     metrics([['Median per publisher', total.median], ['Mean gap · days', total.meanDays], ['Median gap · days', total.medianDays],
       ['Major', total.major], ['Minor', total.minor], ['Patch', total.patch]]) +
@@ -107,7 +107,7 @@ function rankings(ctx: InsightsContext, start: string, period: string) {
     <p>Adoption uses the last 365 days. Hidden gems have fewer than 50 stars. Reach includes indirect dependents, counted once. Growth, emerging and revived rankings start on ${since}. Commit counts use the last collection for each project. Rankings appear only with supporting observations.</p>`);
 }
 
-function dashboard(ctx: InsightsContext, metrics: PeriodMetrics) {
+function dashboard(ctx: InsightsContext, metrics: PeriodMetrics, charts: string) {
   const { period, start, total } = metrics;
   const tabs = Object.keys(periods).map(key =>
     `<a href="${path(key)}"${key === period ? ' aria-current="page"' : ''}>${key === 'all' ? 'All time' : key.toUpperCase()}</a>`).join('');
@@ -119,7 +119,7 @@ function dashboard(ctx: InsightsContext, metrics: PeriodMetrics) {
     <a href="${base}#method">Methodology</a></nav>`;
   return `<div class="ix" id="overview">${sections}
     <div class="ix-range"><nav aria-label="Period">${tabs}</nav><span>${period === 'all' ? 'All observations' : start} – ${ctx.day} UTC</span></div>
-    ${overview(metrics)}${releases(ctx, total)}${adoption(metrics.adoption)}${registryGrowth(ctx, start)}${rankings(ctx, start, period)}</div>`;
+    ${overview(metrics)}${releases(ctx, total, charts)}${adoption(metrics.adoption)}${registryGrowth(ctx, start)}${rankings(ctx, start, period)}</div>`;
 }
 
 export function buildInsights(context: InsightsInput) {
@@ -133,7 +133,8 @@ export function buildInsights(context: InsightsInput) {
 
   compilePage(ctx.compiler);
   const panels = new Map(ctx.packages.map(p => [p.id, packageActivity(p, ctx)]));
-  const dashboards = Object.fromEntries(windows.map(metrics => [path(metrics.period), dashboard(ctx, metrics)]));
+  const charts = monthlyCharts(ctx);
+  const dashboards = Object.fromEntries(windows.map(metrics => [path(metrics.period), dashboard(ctx, metrics, charts)]));
   const categories = groupPages(ctx, false), authors = groupPages(ctx, true);
   const reportsContext = { ...ctx, categories: new Set(categories.map(c => c.name)) };
   return { packages: ctx.packages, panels, dashboards, analytics, categories, authors,
