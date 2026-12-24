@@ -571,7 +571,8 @@ export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
     ],
     { concurrency: 2 },
   );
-  const result = packages.filter(includeSource);
+  // Keep failed topic lookups in the source cache so offline replay can protect weekly history.
+  const result = packages.filter((pkg) => includeSource(pkg) || pkg.manifestLookupFailed);
   for (const pkg of result) {
     const prior = sources.get(pkg);
     for (const key of ['manifest', 'readme'] as const) {
