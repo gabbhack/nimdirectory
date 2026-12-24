@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { esc, packageLink, page, write } from './site.ts';
 import type { AnalyticsPackage } from './insights-data.ts';
 import type { Insights } from './insights.ts';
-import type { RepositoryHistory, Stats } from './history.ts';
+import type { Stats } from './history.ts';
 import { contextUrl } from './llms.ts';
 
 interface Event {
@@ -41,10 +41,9 @@ export function feeds({ origin, day }: Pick<Context, 'origin' | 'day'>, path: st
     items.map(e => `<entry><title>${xml(e.title)}</title><link href="${url(e)}"/><id>${identifier(e)}</id><updated>${e.date}T00:00:00Z</updated><summary>${xml(e.description)}</summary></entry>`).join('\n') + '</feed>');
 }
 
-function eventsFor(p: AnalyticsPackage, history?: RepositoryHistory) {
+function eventsFor(p: AnalyticsPackage) {
   const url = '/pkg/' + p.id + '.html';
-  const releases = history?.releases || p.activity.releases;
-  const items: Event[] = releases.map(r => ({
+  const items: Event[] = p.activity.releases.map(r => ({
     date: r.date, title: p.name + ' ' + r.tag + (r.prerelease ? ' · pre-release' : ''),
     url: url + '#releases', id: url + '#release-' + encodeURIComponent(r.tag), description: p.summary, release: true,
   }));
@@ -92,6 +91,9 @@ export function packageData(p: AnalyticsPackage) {
     version: p.version || null, stable: p.stable || null, requiresNim: p.nimRequirement || null,
     docs: p.docUrl || null, docStatus: p.docStatus, coverage: p.coverage, examples: p.examples.length,
     dependents: p.dependents.length, hasManifest: p.hasManifest,
+    declaredDirect: p.hasManifest ? p.declaredDirect : null,
+    resolvedDirect: p.hasManifest ? p.resolvedDirect : null,
+    unresolvedDirect: p.hasManifest ? p.unresolvedDirect : null,
   };
 }
 
@@ -111,7 +113,8 @@ export function publish(context: Context, { analytics, categories, authors, week
       commit: p.commit, manifest: p.manifest, requires: p.requires, builds: p.builds,
       markdown: `/pkg/${p.id}.md`, context: contextUrl(p.id), alternatives: p.alternatives });
     write(path + '/versions.json', { development: p.version, stable: p.stable, prerelease: p.prerelease,
-      tag: p.latestTag, pnakTag: p.pnakTag, docs: p.docVersions || [], releases: history?.releases || p.activity.releases });
+      tag: p.latestTag, pnakTag: p.pnakTag, docs: p.docVersions,
+      releases: p.activity.releases.map(r => ({ ...r, downloads: r.downloads ?? undefined })) });
     write(path + '/dependencies.json', p.dependencies);
     write(path + '/dependents.json', p.dependents);
     write(path + '/examples.json', p.examples);
@@ -137,7 +140,7 @@ export function publish(context: Context, { analytics, categories, authors, week
         ${r.downloads != null && r.downloads >= 0 ? '<p>' + r.downloads + ' release asset downloads</p>' : ''}</article>`);
       return path;
     });
-    const items = eventsFor(p, history);
+    const items = eventsFor(p);
     events.set(p.id, items);
     const feed = '/feed/pkg/' + p.id;
     feeds(context, feed, p.name, items);

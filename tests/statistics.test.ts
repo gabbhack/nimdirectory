@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { activity, observe, updateHistory } from '../scripts/statistics.ts';
+import { activity, observe, updateHistory, statistics } from '../scripts/statistics.ts';
 import { readReleases, collectReleases } from '../scripts/releases.ts';
 import { starEvents } from '../scripts/star-events.ts';
 import { prepare, checkDependencies } from '../scripts/prepare.ts';
@@ -206,4 +206,54 @@ test('star archive retains missing repositories and earlier yearly counts throug
   t.mock.method(globalThis, 'fetch', async () => new Response('["team/new",202407,1]\n["team/new",202501,7]'));
   const archive = await starEvents([{id: 1, name: 'team/new', created: '2020-01-01'}], 2025, saved);
   assert.deepEqual(archive, { through: 2025, years: {1: {2024: 8, 2025: 7}, 2: {2023: 1}} });
+});
+
+test('multiple packages in the same repository keep known tags and use one complete scan for totals', () => {
+  const partial = { ...pkg({a: 3}), name: 'first' };
+  const complete = { ...pkg({a: 4}), name: 'second' };
+  const scan = { ...partial.github, cursor: 'next', count: 2,
+    releases: [...partial.github.releases, { tag: 'old', date: '2024-12-01', files: null }] };
+  const {history, observed, repos} = updateHistory([{ ...partial, github: scan }, complete], '2026-01-03');
+  assert.equal(observed, 1);
+  assert.equal(repos.length, 1);
+  const data = activity(repos[0].github, history[1]);
+  assert.equal(data.downloads, 4);
+  assert.deepEqual(data.releases.map(r => [r.tag, r.downloads]), [['v1', 4], ['old', undefined]]);
+  assert.equal(complete.github.releases.length, 1);
+});
+
+test('never infer a complete release scan from duplicated pages or missing asset counters', () => {
+  const data = pkg({a: 2});
+  const github = { ...data.github, count: 2, releases: [...data.github.releases, ...data.github.releases] };
+  assert.equal(activity(github, observe({...data, github}, '2026-01-03')).downloads, null);
+  const missing = pkg({a: -1});
+  const result = activity(missing.github, observe(missing, '2026-01-03'));
+  assert.equal(result.downloads, null);
+  assert.equal(result.releases[0].downloads, undefined);
+});
+
+test('complementary partial scans preserve known per-tag counts without inventing a total', async () => {
+  const first = pkg({a: 2});
+  const second = pkg({b: 0});
+  second.github.releases[0].tag = 'v2';
+  first.github.count = second.github.count = 2;
+  const { activities, stats } = await statistics([first, second], '2026-01-03');
+  assert.equal(stats.observed, 1);
+  assert.equal(activities.get(1)?.downloads, null);
+  assert.deepEqual(activities.get(1)?.releases.map(r => [r.tag, r.downloads]), [['v1', 2], ['v2', 0]]);
+});
+
+test('a complete scan cannot establish totals when a second scan contains another measured tag', async () => {
+  const first = pkg({a: 2});
+  first.github.releases[0].tag = 'v2';
+  const second = pkg({b: 3});
+  const partial = { ...second, github: { ...second.github, count: 2, cursor: 'next' } };
+  for (const packages of [[first, partial], [partial, first]]) {
+    const { activities, stats } = await statistics(packages, '2026-01-03');
+    const data = activities.get(1);
+    assert.deepEqual(data?.releases.map(r => [r.tag, r.downloads]).sort(), [['v1', 3], ['v2', 2]]);
+    assert.equal(data?.downloads, null);
+    assert.equal(stats.history[1].files, null);
+    assert.equal(stats.history[1].points.at(-1)?.[2], null);
+  }
 });

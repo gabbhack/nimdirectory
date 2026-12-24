@@ -410,6 +410,13 @@ try {
   await page.goto('/docs/?q=parseJson');
   await $('#docs-results a').first().waitFor();
   assert.match(await $('#docs-results').innerText(), /parseJson/);
+  await page.route('**/js/symbols.json', route => route.fulfill({ contentType: 'application/json', body: 'invalid' }), { times: 1 });
+  await page.goto('/docs/?q=strutils');
+  await $('#docs-status').filter({ hasText: 'API search is unavailable' }).waitFor();
+  await page.goBack();
+  await $('#docs-results a').first().waitFor();
+  assert.equal(await $('#docs-query').inputValue(), 'parseJson');
+  assert.match(await $('#docs-results').innerText(), /parseJson/);
   await $('#docs-results a').first().click();
   await $('.docs-entry:target').waitFor();
   const modules = $('#docs-modules');
@@ -420,6 +427,14 @@ try {
   assert.match((await modules.locator('.docs-list a').first().getAttribute('href'))!, /^\/docs\/std\//);
   assert.equal(await $('#nav [aria-current=page]').getAttribute('href'), '/docs/');
   await fits();
+  const staticContext = await browser.newContext({ baseURL, javaScriptEnabled: false });
+  const reader = await staticContext.newPage();
+  await reader.goto(page.url());
+  await reader.locator('.docs-entry:target').waitFor();
+  await reader.locator('#docs-modules summary').click();
+  await reader.locator('#docs-modules a').click();
+  await reader.locator('.docs-list a').first().waitFor();
+  await staticContext.close();
   await page.goto('/docs/std/latest/');
   await $('.docs-list a').first().waitFor();
   await fits();
