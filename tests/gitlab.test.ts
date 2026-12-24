@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Clock, Effect, Fiber, Layer } from 'effect';
 import { TestClock } from 'effect/testing';
-import { Http, HttpError, httpLive } from '../scripts/files.ts';
+import { Http, HttpError, httpLive, maxBytes } from '../scripts/files.ts';
+import { prepareCatalog } from '../scripts/prepare.ts';
 import { type SourcePackage, enrichRaw, repository, sourceCache } from '../scripts/sources.ts';
 
 const run = (...args: Parameters<typeof enrichRaw>) => Effect.runPromise(Effect.provide(enrichRaw(...args), httpLive));
@@ -479,6 +480,40 @@ test('GitLab keeps a verified file when another blob fails in a follow-up reques
   assert.equal(calls, 2);
   assert.equal(pkg.manifest?.text, 'fresh');
   assert.equal(pkg.readme?.text, '# Old');
+});
+
+test('a listed GitLab manifest survives a failed cold lookup without recording a weekly dependency loss', async (t) => {
+  const app = project('app');
+  const current = [{ name: 'lib' }, { ...app, manifest: { name: 'app.nimble', text: 'requires "lib"' } }];
+  const sunday = await Effect.runPromise(prepareCatalog(current, '2026-12-27T00:00:00Z', undefined, false));
+  t.mock.method(console, 'warn', () => {});
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async () =>
+    ++calls === 1 ? reply(node(app, [blob('app.nimble', 'a')])) : new Response(null, { status: 504 }),
+  );
+  await run([app], new Map(), noWait);
+  assert.equal(calls, 2);
+  assert.equal(app.manifest?.name, 'app.nimble');
+  assert.equal(app.manifest?.text, undefined);
+  const monday = await Effect.runPromise(
+    prepareCatalog([{ name: 'lib' }, app], '2026-12-28T00:00:00Z', sunday.stats, false),
+  );
+  assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+});
+
+test('null and oversized manifest bodies retain the verified filename but no text', async (t) => {
+  const projects = [project('empty'), project('big')];
+  t.mock.method(globalThis, 'fetch', async () =>
+    reply(
+      node(projects[0], [blob('empty.nimble', 'a', null)]),
+      node(projects[1], [blob('big.nimble', 'b', 'x'.repeat(maxBytes + 1))]),
+    ),
+  );
+  await run(projects, new Map(), noWait);
+  for (const p of projects) {
+    assert.equal(p.manifest?.name, p.name + '.nimble');
+    assert.equal(p.manifest?.text, undefined);
+  }
 });
 
 test('a missing or mismatched GitLab blob cannot erase a known manifest or restore a deleted README', async (t) => {

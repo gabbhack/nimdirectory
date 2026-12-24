@@ -125,7 +125,7 @@ function readFile(pkg: GitlabPackage, key: FileKey, file: SourceFile, repo?: Rep
   if (!match || (repo?.partial && match.rawTextBlob == null)) return false;
   if (match.rawTextBlob && Buffer.byteLength(match.rawTextBlob) <= maxBytes) {
     pkg[key] = { ...file, text: match.rawTextBlob };
-  }
+  } else if (key === 'manifest') pkg.manifest = file;
   return true;
 }
 
@@ -191,7 +191,10 @@ const collectBatch = Effect.fnUntraced(function* (batch: GitlabPackage[], previo
       for (const { key, file } of files) {
         if (readFile(pkg, key, file, repo)) continue;
         // The tree confirmed this file. Only a confirmed unavailable repository supersedes it.
-        if (repo !== null) cachedFiles(pkg, previous.get(pkg), [key]);
+        if (repo !== null) {
+          cachedFiles(pkg, previous.get(pkg), [key]);
+          if (key === 'manifest') pkg.manifest ??= file;
+        }
       }
     }
   }
