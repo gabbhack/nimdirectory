@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { Effect } from 'effect';
+import { httpLive } from '../scripts/files.ts';
 import { prepare, manifestFields } from '../scripts/prepare.ts';
 import { type GitHubRepository, type SourcePackage, addNimony, enrichBatch, enrichRaw, loadRegistry, repository, sourceCache, sourceFiles, webUrl } from '../scripts/sources.ts';
 import { renderReadme } from '../scripts/readme.ts';
@@ -160,7 +162,7 @@ test('keep the last good README on temporary source failure, never cache HTML er
     ? new Response('version = "1.1"')
     : new Response('<html>Not a README</html>', { headers: { 'Content-Type': 'text/html' } }));
   const previous = { readme: { name: 'README.md', text: '# Good README' }, manifest: { name: 'demo.nimble', text: 'version = "1.0"' } };
-  await enrichRaw([pkg], sourceCache([{ ...pkg, ...previous }]));
+  await Effect.runPromise(Effect.provide(enrichRaw([pkg], sourceCache([{ ...pkg, ...previous }])), httpLive));
   assert.equal(pkg.readme?.text, '# Good README');
   assert.equal(pkg.manifest?.text, 'version = "1.1"');
 });
@@ -221,4 +223,15 @@ test('separate Nimble dependencies inside a single literal, preserving dependenc
     "gh:elcritch/sigils == 0.43.1 [binny, closures], zippy"` } });
   assert.equal(item.nimMin, '1.6.0');
   assert.deepEqual(item.requires, ['nim >= 1.6.0', 'deser >= 0.3.2', 'gh:elcritch/sigils == 0.43.1 [binny, closures]', 'zippy']);
+});
+
+test('a failed raw README lookup cannot restore a manifest confirmed missing', async t => {
+  const url = 'https://codeberg.org/owner/demo';
+  const pkg: SourcePackage = { name: 'demo', url, source: repository({ url }), method: 'git' };
+  const old = { ...pkg, manifest: { name: 'demo.nimble', text: 'deleted' }, readme: { name: 'README.md', text: 'cached' } };
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) => new Response(null, { status: url.endsWith('.nimble') ? 404 : 503 }));
+  await Effect.runPromise(Effect.provide(enrichRaw([pkg], sourceCache([old])), httpLive));
+  assert.equal(pkg.manifest, undefined);
+  assert.deepEqual(pkg.readme, old.readme);
 });

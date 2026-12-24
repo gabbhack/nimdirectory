@@ -4,7 +4,8 @@ import { execFile } from 'node:child_process';
 import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
 
-import { cachedFiles, get, maxBytes, segment, sourceFiles } from './files.ts';
+import { Data, Effect, Result } from 'effect';
+import { cachedFiles, get, Http, httpLive, maxBytes, segment, sourceFiles } from './files.ts';
 import { enrichGitlab } from './gitlab.ts';
 import { collectReleases, readReleases, releasesQuery } from './releases.ts';
 
@@ -350,35 +351,33 @@ export async function extraMetadata(packages: SourcePackage[]) {
 }
 
 // Other supported forges and local builds without a GitHub token.
-export async function enrichRaw(packages: SourcePackage[], previous: SourceCache, wait: (ms: number) => Promise<unknown> = sleep) {
+export const enrichRaw = Effect.fnUntraced(function* (
+  packages: SourcePackage[], previous: SourceCache, wait?: (ms: number) => Promise<unknown>,
+) {
+  const http = yield* Http;
   const supported = packages.filter((p): p is SourcePackage & {source: Source & {raw: string, path: string}} =>
     !!p.source?.raw && p.source.path != null && p.method === 'git' && segment.test(p.name));
-  const queue = supported.filter(p => !p.source.gitlab).values();
-  async function worker() {
-    for (const pkg of queue) {
-      const { raw, path } = pkg.source;
-      const names = {
-        manifest: pkg.nimony ? [`${pkg.name}.nimble`, `${pkg.name}.nimk`] : [`${pkg.name}.nimble`],
-        readme: ['README.md', 'readme.md', 'README', 'readme'],
-      };
-      try {
-        for (const key of ['manifest', 'readme'] as const) {
-          for (const name of names[key]) {
-            const text = await get(raw + path + name, maxBytes);
-            if (text) { pkg[key] = { name, text }; break; }
-          }
+  const gitlab = supported.filter((p): p is typeof p & {source: {gitlab: string}} => !!p.source.gitlab);
+  const files = Effect.forEach(supported.filter(p => !p.source.gitlab), Effect.fnUntraced(function* (pkg) {
+    const { raw, path } = pkg.source;
+    const names = {
+      manifest: pkg.nimony ? [`${pkg.name}.nimble`, `${pkg.name}.nimk`] : [`${pkg.name}.nimble`],
+      readme: ['README.md', 'readme.md', 'README', 'readme'],
+    };
+    for (const key of ['manifest', 'readme'] as const) {
+      for (const name of names[key]) {
+        const response = yield* Effect.result(http.get(raw + path + name, maxBytes));
+        if (Result.isFailure(response)) {
+          console.warn(`Unavailable source for ${pkg.name}: ${response.failure.message}`);
+          cachedFiles(pkg, previous.get(pkg), [key]);
+          break;
         }
-      } catch (err) {
-        console.warn(`Unavailable source for ${pkg.name}: ${err}`);
-        cachedFiles(pkg, previous.get(pkg));
+        if (response.success) { pkg[key] = { name, text: response.success }; break; }
       }
     }
-  }
-  await Promise.all([
-    enrichGitlab(supported.filter((p): p is typeof p & {source: {gitlab: string}} => !!p.source.gitlab), previous, wait),
-    worker(), worker(), worker(),
-  ]);
-}
+  }), { concurrency: 3, discard: true });
+  yield* Effect.all([enrichGitlab(gitlab, previous, wait), files], { concurrency: 2 });
+});
 
 export async function loadRegistry(previous: SourcePackage[] = []) {
   const rows: SourcePackage[] = JSON.parse(await get(registry, 8_000_000));
@@ -407,24 +406,29 @@ export async function loadRegistry(previous: SourcePackage[] = []) {
   return packages;
 }
 
-export async function collect() {
-  const previous = existsSync(cache) ? JSON.parse(readFileSync(cache, 'utf8')) : [];
-  const packages = await loadRegistry(previous);
+class CollectorError extends Data.TaggedError('CollectorError')<{cause: unknown}> {}
+
+export const collect = Effect.fnUntraced(function* () {
+  const previous: SourcePackage[] = existsSync(cache) ? JSON.parse(readFileSync(cache, 'utf8')) : [];
+  const packages = yield* Effect.tryPromise({
+    try: () => loadRegistry(previous), catch: cause => new CollectorError({ cause }),
+  });
   const active = packages.filter(p => !p.alias);
   const sources = sourceCache(previous);
-  if (process.env.NIMDIR_GITHUB === '1') {
-    await Promise.all([
-      enrichGithub(active.filter(p => p.source?.repo), sources),
-      enrichRaw(active.filter(p => !p.source?.repo), sources),
-    ]);
-  } else {
-    await enrichRaw(active, sources);
-  }
+  const github = process.env.NIMDIR_GITHUB === '1';
+  const raw = github ? active.filter(p => !p.source?.repo) : active;
+  yield* Effect.all([
+    enrichRaw(raw, sources).pipe(Effect.provide(httpLive)),
+    github ? Effect.tryPromise({
+      try: () => enrichGithub(active.filter(p => p.source?.repo), sources),
+      catch: cause => new CollectorError({ cause }),
+    }) : Effect.void,
+  ], { concurrency: 2 });
   const result = packages.filter(p => !p.unlisted || p.manifest?.text);
   writeFileSync(`${cache}.tmp`, JSON.stringify(result));
   renameSync(`${cache}.tmp`, cache);
   return result;
-}
+});
 
 // pnak reads .nimble, not .nimk. Older tags sometimes still include a
 // compatible manifest. Verify the file exists at that tag before recommending it.

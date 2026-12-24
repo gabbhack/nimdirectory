@@ -1,3 +1,4 @@
+import { Context, Data, Effect, Layer } from 'effect';
 import type { SourcePackage } from './sources.ts';
 
 export interface SourceFile { name: string; type?: string; oid?: string; text?: string }
@@ -6,29 +7,35 @@ export type FileKey = 'manifest' | 'readme';
 export const maxBytes = 512 * 1024;
 export const segment = /^[a-z\d_][a-z\d_.-]*$/i;
 
-export class HttpError extends Error {
-  status: number;
-  headers: Headers;
+type RequestOptions = {headers?: Record<string, string>, method?: string, body?: string};
+export class HttpError extends Data.TaggedError('HttpError')<{
+  message: string, status?: number, headers?: Headers, cause?: unknown,
+}> {}
 
-  constructor(url: string, response: Response) {
-    super(`HTTP ${response.status} for ${url}`);
-    this.status = response.status;
-    this.headers = response.headers;
-  }
-}
+export class Http extends Context.Service<Http, {
+  get: (url: string, limit: number, options?: RequestOptions) => Effect.Effect<string, HttpError>
+}>()('nimdirectory/Http') {}
 
-export async function get(url: string, limit: number, options: { headers?: Record<string, string>, method?: string, body?: string } = {}) {
-  const headers = options.headers || {};
+export const httpLive = Layer.succeed(Http, {
+  get: (url, limit, options) => Effect.tryPromise({
+    try: signal => get(url, limit, options, signal),
+    catch: cause => cause instanceof HttpError ? cause : new HttpError({ message: String(cause), cause }),
+  }),
+});
+
+export async function get(url: string, limit: number, options: RequestOptions = {}, signal?: AbortSignal) {
+  const headers = { ...options.headers };
+  const timeout = AbortSignal.timeout(15000);
   if (url.startsWith('https://api.github.com/') && process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
   }
   const res = await fetch(url, {
-    ...options, headers, signal: AbortSignal.timeout(15000), redirect: 'error',
+    ...options, headers, signal: signal ? AbortSignal.any([signal, timeout]) : timeout, redirect: 'error',
   });
   if (!res.ok) {
     await res.body?.cancel();
     if (res.status === 404 && !options.method) return '';
-    throw new HttpError(url, res);
+    throw new HttpError({ message: `HTTP ${res.status} for ${url}`, status: res.status, headers: res.headers });
   }
   if (!res.body || res.headers.get('content-type')?.startsWith('text/html')) {
     await res.body?.cancel();
