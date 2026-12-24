@@ -124,6 +124,19 @@ export function addSymbol(row: HTMLElement, symbol: SymbolLink) {
   row.querySelector('.card-footer')!.prepend(api);
 }
 
+// Do not pull the user back to a link they have scrolled away from.
+export function trackKeyboardFocus() {
+  const active = document.activeElement;
+  if (!active?.matches('.card :focus-visible')) return;
+  const before = active.getBoundingClientRect();
+  if (before.top < 0 || before.bottom > innerHeight) return;
+  return () => {
+    const { top, bottom } = active.getBoundingClientRect();
+    if (top < 0) scrollBy(0, Math.floor(top));
+    else if (bottom > innerHeight) scrollBy(0, Math.ceil(bottom - innerHeight));
+  };
+}
+
 // Paint links immediately. Only fetch excerpts for the first few suggestions
 // and rows that are in or near the viewport. Never hold up a whole batch for
 // the slowest README, or update results that belong to an older query.
@@ -149,7 +162,9 @@ export async function excerpt(row: HTMLElement, pkg: Package, hit: Hit, term: st
     const fragment = await hit.data();
     if (!row.isConnected || fragment.meta.pid !== pkg.id) return;
     if (fragment.excerpt) {
+      const keepVisible = trackKeyboardFocus();
       snippet(row.querySelector('p')!, fragment.excerpt, term);
+      keepVisible?.();
       const anchor = fragment.sub_results?.[0]?.url.split('#')[1];
       if (anchor?.startsWith('readme-')) {
         const link = row.querySelector<HTMLAnchorElement>('.package-link')!;
