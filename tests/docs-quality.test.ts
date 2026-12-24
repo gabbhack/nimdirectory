@@ -1,8 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { Effect, Layer } from 'effect';
-import { projects, sourceBlobs, Worker, updateDocumentation as update } from '../scripts/docs-worker.ts';
-import { fromSource, type DocSnapshot, type Revision } from '../scripts/docs-data.ts';
+import { mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { projects, saveDocumentation, sourceBlobs, Worker, updateDocumentation as update } from '../scripts/docs-worker.ts';
+import { fromSource, readSnapshot, type DocSnapshot, type Revision } from '../scripts/docs-data.ts';
 
 const pkg = { id: 'demo', name: 'demo', repo: 'owner/demo', stars: 0 };
 const head = { version: 'devel', commit: 'a'.repeat(40) };
@@ -128,4 +131,13 @@ test('aliases share a failed compiler job even when one version keeps its last g
   const record = cache.projects[0];
   assert.equal(record.failures?.devel.commit, head.commit);
   assert.deepEqual(record.versions.map(v => [v.version, v.commit]), [['1.0', head.commit], ['devel', prior.commit]]);
+});
+
+test('the worker saves its first validated snapshot on a clean machine', t => {
+  const root = mkdtempSync(join(tmpdir(), 'nim-docs-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const file = join(root, '.cache', 'docs.json');
+  const cache: DocSnapshot = { schema: 1, projects: [{ ...pkg, versions: [success] }] };
+  saveDocumentation(cache, file);
+  assert.equal(readSnapshot(file).projects[0].versions[0].commit, head.commit);
 });
