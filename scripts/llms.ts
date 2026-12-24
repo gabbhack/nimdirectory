@@ -75,6 +75,7 @@ export function packageMarkdown(context: CardContext, p: FeaturedPackage, html =
     ['Stable release', p.stable],
     ['Latest tag', p.latestTag],
     ['Development manifest', p.version],
+    ['Cached manifest', p.cachedManifestAt === null ? 'Date unknown' : p.cachedManifestAt],
     ['Pre-release', p.prerelease],
     ['Requires Nim', p.nimRequirement],
     ['Last commit date', p.updated],

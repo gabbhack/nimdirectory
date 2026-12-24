@@ -62,7 +62,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
 
   const day = '2026-03-01';
   const releases = [
-    { date: '2026-02-04', tag: 'new', downloads: 0 },
+    { date: '2026-02-04', tag: 'V1.0.0', downloads: 0 },
     { date: '2026-02-01', tag: 'old' },
   ];
   const stats: Stats = {
@@ -72,6 +72,10 @@ test('versions, feeds and analytics share merged releases and keep the latest de
   const [pkg] = parsePackages([
     {
       name: 'demo',
+      owner: 'owner',
+      url: 'https://github.com/owner/demo',
+      tags: ['demo'],
+      nimony: true,
       hasManifest: true,
       cachedManifestAt: '2026-02-28T15:00:00Z',
       requires: ['nim', 'missing'],
@@ -99,22 +103,48 @@ test('versions, feeds and analytics share merged releases and keep the latest de
     coverage: null,
     builds: [],
     symbols: [],
-    docVersions: [],
+    docVersions: [
+      {
+        version: '1.0.0',
+        commit: 'a'.repeat(40),
+        status: 'source',
+        coverage: 50,
+        url: '/docs/demo/1.0.0/',
+        markdown: '/docs/demo/1.0.0/index.md',
+      },
+    ],
     examples: [],
     examplesUrl: '',
     alternatives: [],
     transitive: 0,
   };
-  const result = buildInsights({ day, stats, packages: [demo], byId: new Map([[demo.id, demo]]) });
+  const sibling = { ...demo, name: 'sibling', id: 'sibling', docVersions: [] };
+  const other = (id: string, repoId = 0) => ({
+    ...sibling,
+    name: id,
+    id,
+    url: 'https://github.com/owner/' + id,
+    activity: { ...demo.activity, repoId, releases: [{ tag: releases[0].tag, date: day, downloads: null }] },
+  });
+  const packages = [demo, sibling, other('second', 2), other('unknownA'), other('unknownB')];
+  const result = buildInsights({ day, stats, packages, byId: new Map(packages.map((p) => [p.id, p])) });
   result.packages.forEach(Object.freeze);
   const panels = publish({ day, stats, origin: 'https://directory.example', packages: result.packages }, result);
   const read = (file: string) =>
     file.endsWith('.html') ? readPage('/' + file).content : readFileSync('dist/' + file, 'utf8');
   assert.deepEqual(JSON.parse(read('api/v1/packages/demo/versions.json')).releases, releases);
-  assert.deepEqual(panels.get('demo')?.versions, ['/versions/demo/new.html', '/versions/demo/old.html']);
-  assert.match(read('versions/demo/new.html'), />0 release asset downloads</);
+  assert.deepEqual(panels.get('demo')?.versions, ['/versions/demo/V1.0.0.html', '/versions/demo/old.html']);
+  assert.match(read('versions/demo/V1.0.0.html'), />0 release asset downloads</);
+  assert.match(read('versions/demo/V1.0.0.html'), /href="\/docs\/demo\/1\.0\.0\/">Versioned API/);
   assert.doesNotMatch(read('versions/demo/old.html'), /release asset downloads/);
-  assert.match(read('feed/pkg/demo.xml'), /#release-new.*#release-old/s);
+  assert.match(read('feed/pkg/demo.xml'), /#release-V1\.0\.0.*#release-old/s);
+  for (const ext of ['.xml', '.atom.xml']) {
+    assert.match(read('feed/pkg/sibling' + ext), /sibling\.html#release-V1\.0\.0/);
+    for (const path of ['feed', 'feed/releases', 'feed/author/owner', 'feed/tag/demo', 'feed/nimony']) {
+      assert.equal(read(path + ext).match(/#release-V1\.0\.0/g)?.length, 4);
+      assert.equal(read(path + ext).match(/#release-old/g)?.length, 1);
+    }
+  }
   assert.equal(JSON.parse(read('api/v1/analytics.json')).months.at(-1).releases, 2);
   assert.match(result.dashboards['/analytics.html'], /data-month="2026-02" data-releases="2"/);
   const api = JSON.parse(read('api/v1/packages/demo.json'));
