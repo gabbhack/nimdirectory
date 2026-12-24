@@ -1,11 +1,14 @@
 import assert from 'node:assert/strict';
+import { statSync } from 'node:fs';
 import type { Page, Request } from 'playwright';
 
 export async function testProgressiveSearch(page: Page) {
+  assert(statSync('dist/js/initial.json').size < 64 * 1024, 'Initial package payload must be below 64 KiB');
+  const packageIndexes = ['/js/packages.json', '/js/symbolLinks.json'];
   const indexes: string[] = [];
   function track(request: Request) {
     const path = new URL(request.url()).pathname;
-    if (/^\/js\/(packages|symbols|examples)\.json$/.test(path)) indexes.push(path);
+    if (/^\/js\/(packages|symbolLinks|symbols|examples)\.json$/.test(path)) indexes.push(path);
   }
   page.on('request', track);
   const links = page.locator('.package-link');
@@ -23,18 +26,19 @@ export async function testProgressiveSearch(page: Page) {
     );
   }
   try {
-    await page.goto('/?q=canvas');
+    await Promise.all([page.waitForRequest('**/js/symbolLinks.json'), page.goto('/?q=canvas')]);
     await links.first().focus();
     assert.equal(await links.first().getAttribute('href'), '/pkg/canvas.html');
+    assert.deepEqual(await page.locator('.card:visible h2').allTextContents(), ['canvas', 'canvas']);
     assert.equal(await status.textContent(), 'Searching…');
-    assert.deepEqual(indexes, ['/js/packages.json']);
+    assert.deepEqual(indexes, packageIndexes);
   } finally {
     gate.resolve();
   }
   await status.filter({ hasText: '3 results' }).waitFor();
   assert.deepEqual(await page.locator('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
   assert(await links.first().evaluate((link) => document.activeElement === link));
-  assert.deepEqual(indexes, ['/js/packages.json']);
+  assert.deepEqual(indexes, packageIndexes);
 
   const api = Promise.withResolvers<void>();
   const loaded = page.waitForResponse('**/js/symbols.json');
@@ -61,12 +65,12 @@ export async function testProgressiveSearch(page: Page) {
   await (await loaded).finished();
   assert.equal(await links.first().getAttribute('href'), '/pkg/colors.html');
   assert.equal(await page.locator('.symbol').count(), 0);
-  assert.deepEqual(indexes, ['/js/packages.json', '/js/symbols.json']);
+  assert.deepEqual(indexes, [...packageIndexes, '/js/symbols.json']);
   await input.fill('intentionally');
   await page.waitForURL(/q=intentionally/);
   await page.locator('a[data-view=examples]').click();
   await page.locator('.example').first().waitFor();
-  assert.deepEqual(indexes, ['/js/packages.json', '/js/symbols.json', '/js/examples.json']);
+  assert.deepEqual(indexes, [...packageIndexes, '/js/symbols.json', '/js/examples.json']);
   page.off('request', track);
 
   // A README match must not hide an API match until the visitor opens the API tab.
