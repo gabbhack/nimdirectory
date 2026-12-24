@@ -211,18 +211,24 @@ export function updateDocumentation(cache: DocSnapshot, scheduled: Project[], lo
       const planned = lookup(project.repo);
       let record = cache.projects.find(p => p.id === project.id && p.repo.toLowerCase() === project.repo.toLowerCase());
       if (!record) { record = { ...project, versions: [] }; cache.projects.push(record); }
+      // Keep results even when a failed update leaves its previous URL intact.
+      const byCommit = new Map(record.versions.filter(v => v.extractionVersion === extractionVersion).map(v => [v.commit, v]));
       for (const rev of planned) {
         const old = record.versions.find(version => version.version === rev.version);
         if (old?.commit === rev.commit && old.extractionVersion === extractionVersion) {
           delete record.failures?.[rev.version];
           continue;
         }
-        attempted++;
-        const ready = record.versions.find(version => version.commit === rev.commit && version.extractionVersion === extractionVersion);
-        const result = ready ? { ...ready, version: rev.version } : { ...build(project, rev), extractionVersion };
+        let ready = byCommit.get(rev.commit);
+        if (!ready) {
+          attempted++;
+          ready = { ...(build(project, rev)), extractionVersion };
+          byCommit.set(rev.commit, ready);
+          if (usable(ready)) successful++;
+        }
+        const result = { ...ready, version: rev.version };
         console.log(project.id, rev.version, rev.commit.slice(0, 10), result.status, result.modules.length, 'modules');
-        if (usable(result)) successful++;
-        else if (old && usable(old)) {
+        if (!usable(result) && old && usable(old)) {
           (record.failures ??= {})[rev.version] = { commit: rev.commit, diagnostic: result.diagnostic || 'No usable documentation' };
           continue;
         }
