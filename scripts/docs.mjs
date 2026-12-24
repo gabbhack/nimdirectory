@@ -49,9 +49,19 @@ function versionsNav(revisions, selected, path) {
   }).join('') + '</nav>';
 }
 
-function diffView(previous, current) {
-  if (!previous || !current.symbols.length) return '';
-  const { added, changed, removed, newRequirements, oldRequirements } = apiDiff(previous, current);
+// The oldest usable revision has no predecessor. Show its changes towards
+// the newest revision instead, in the same direction in HTML and Markdown.
+function revisionDiff(versions, index) {
+  const revision = versions[index];
+  if (!revision.symbols.length) return;
+  const older = versions.slice(index + 1).find(v => v.symbols.length);
+  const previous = older || revision;
+  const current = older ? revision : versions[0];
+  if (previous === current || !current.symbols.length) return;
+  return { previous, current, ...apiDiff(previous, current) };
+}
+
+function diffView({ previous, current, added, changed, removed, newRequirements, oldRequirements }) {
   const row = (op, item) => '<li><code>' + esc(op + ' ' + item.path) + ' · ' + nim(item.signature) + '</code></li>';
   const entries = [
     ...oldRequirements.map(dep => '<li><code>− requires ' + esc(dep) + '</code></li>'),
@@ -67,7 +77,7 @@ function diffView(previous, current) {
     ${entries.length ? '<details><summary>Inspect changes</summary><ul>' + entries.join('') + '</ul></details>' : ''}</section>`;
 }
 
-function overview(pkg, revisions, current, previous, path) {
+function overview(pkg, revisions, current, diff, path) {
   const { version, status: mode, symbols, documented, modules, builds } = current;
   const title = pkg.name + ' ' + version;
   const commit = current.commit ? link(pkg.url + '/tree/' + current.commit, current.commit.slice(0, 10)) : 'v' + esc(version);
@@ -95,7 +105,7 @@ function overview(pkg, revisions, current, previous, path) {
     ${matrix.length ? '<section><h2>Builds</h2>' + table(['Compiler', 'Platform', 'JSON docs', 'Compile', 'Tests'], matrix) +
       '<p class="docs-note">Clean containers with the standard library only. Dependencies or native files may be missing. ' +
       (builds[0].test ? 'Test entry point · ' + esc(builds[0].test) : 'No test entry point selected. Large test suites may be omitted.') + '</p></section>' : ''}
-    ${previous ? diffView(previous, current) : symbols.length && current !== revisions[0] ? diffView(current, revisions[0]) : ''}
+    ${diff ? diffView(diff) : ''}
     </div></div></div>`, options);
 }
 
@@ -138,10 +148,10 @@ function render(origin, pkg, data) {
   pkg.builds = versions.flatMap(v => v.builds.map(b => ({ ...b, version: v.version, commit: v.commit, coverage: v.coverage })));
   Object.assign(pkg, { docUrl: latest, docStatus: current.status, symbols: current.symbols, documented: current.documented, coverage: current.coverage });
   for (const [i, revision] of versions.entries()) {
-    const previous = versions.slice(i + 1).find(v => v.symbols.length);
-    writeReference(origin, pkg, revision, previous, revision === current ? latest : '');
-    overview(pkg, versions, revision, previous, revision.url);
-    if (revision === current) overview(pkg, versions, revision, previous, latest);
+    const diff = revisionDiff(versions, i);
+    writeReference(origin, pkg, revision, diff, revision === current ? latest : '');
+    overview(pkg, versions, revision, diff, revision.url);
+    if (revision === current) overview(pkg, versions, revision, diff, latest);
     for (const mod of revision.modules) modulePage(pkg, versions, revision, mod);
   }
   return pkg;

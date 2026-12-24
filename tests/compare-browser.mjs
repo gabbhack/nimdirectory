@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { marked } from 'marked';
 
 export async function testCompare(page) {
   const $ = selector => page.locator(selector);
@@ -19,11 +20,17 @@ export async function testCompare(page) {
   await $('#compare-nim').blur();
   assert.equal(await page.evaluate(() => localStorage.getItem('nimVersion')), '1.6.8');
   assert.match(await $('#compare-table').innerText(), /Requires newer Nim/);
+  const id = 'nimony~other~canvas';
+  await $('#compare-name').fill(id);
+  await $('#compare-name').press('Enter');
   await $('#compare-copy').click();
   await $('#compare-status').getByText('Markdown copied.').waitFor();
   const markdown = await page.evaluate(() => navigator.clipboard.readText());
   assert.match(markdown, /canvas\.md.*colors\.md/);
   assert.match(markdown, /Nim 1\.6\.8 \| Requires newer Nim/);
+  assert.ok(marked.parse(markdown).includes(`<a href="https://nimble.eu.org/pkg/${id}.md">${id}</a>`));
+  await $(`[data-remove="${id}"]`).click();
+  await $('#compare-copy').waitFor();
   await $('#compare-period').selectOption('all');
   await $('#compare-metric').selectOption('releases');
   await $('#compare-chart summary').click();

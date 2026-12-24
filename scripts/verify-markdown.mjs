@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
+import { DomUtils, parseDocument } from 'htmlparser2';
 import { marked } from 'marked';
 
 const read = path => readFileSync('public' + path, 'utf8');
+const title = text => DomUtils.textContent(parseDocument(marked.parseInline(text.slice(2, text.indexOf('\n')))));
 
 // Runs on the small offline fixture as well as the production snapshot. Parse
 // Markdown rather than matching apparent links inside third-party code fences.
@@ -12,13 +14,19 @@ export function verifyMarkdown() {
   function check(path, html) {
     const text = read(path);
     assert.match(text, /^# .+\n/, path);
+    const tokens = marked.lexer(text);
     if (html) {
-      const head = read(html).split('</head>', 1)[0];
+      const page = read(html);
+      const head = page.split('</head>', 1)[0];
+      if (path.startsWith('/docs/') && path.endsWith('/index.md')) {
+        const diff = tokens.some(t => t.type === 'heading' && t.depth === 2 && t.text === 'API diff');
+        assert.equal(diff, page.includes('id="diff"'), `Mismatched API diff: ${path}`);
+      }
       const scope = path.match(/^\/(docs|nimony)\//)?.[0] || '/';
       assert(head.includes(`<link rel="describedby" href="${scope}llms.txt">`), html);
       assert(head.includes(`<link rel="alternate" type="text/markdown" href="${path}">`), html);
     }
-    marked.walkTokens(marked.lexer(text), token => {
+    marked.walkTokens(tokens, token => {
       // Ignore GFM auto-links such as an email address in a description.
       if (token.type !== 'link' || !token.raw.startsWith('[')) return;
       const url = new URL(token.href);
@@ -50,8 +58,8 @@ export function verifyMarkdown() {
     assert.equal(info.markdown, `/pkg/${id}.md`);
     assert.equal(info.context, `/pkg/${id}/context.md`);
     const card = check(info.markdown, `/pkg/${id}.html`);
-    assert(card.startsWith(`# ${id}\n`), info.markdown);
-    assert(check(info.context).startsWith(`# ${id}\n`), info.context);
+    assert.equal(title(card), id, info.markdown);
+    assert.equal(title(check(info.context)), id, info.context);
     if (examples) check(`/examples/${id}.md`);
     const versions = JSON.parse(read(`/api/v1/packages/${id}/versions.json`));
     for (const rev of versions.docs) {

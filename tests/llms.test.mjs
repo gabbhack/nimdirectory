@@ -36,6 +36,28 @@ test('unlisted Nimony projects never suggest the registry package with the same 
   assert.doesNotMatch(verified, /nimk add|nimble install/);
 });
 
+test('GFM preserves Nimony IDs in headings and link labels without changing their destinations', () => {
+  const id = 'nimony~other~canvas';
+  const p = { ...pkg, id, nimony: true, unlisted: true, pnakRequirements: [], dependencies: [{ id, text: id }] };
+  const { brief, full } = packageMarkdown(context, p);
+  for (const text of [brief, full]) {
+    const html = marked.parse(text);
+    assert.ok(html.includes(`<h1>${id}</h1>`));
+    assert.ok(html.includes(`<a href="${context.origin}/pkg/${id}.md">${id}</a>`));
+    assert.doesNotMatch(html, /<del>/);
+  }
+});
+
+test('README exports preserve blank lines inside Nim literals and indentation at pre boundaries', () => {
+  const code = '  let s = """a\n\n\nb"""\n  doAssert s.len == 5';
+  const readme = renderReadme({ name: 'README.md', text: '```nim\n' + code + '\n```' }, {});
+  assert.equal(readmeText(readme), code);
+  assert.equal(readmeText(`<p>Intro</p>\n\n\n<p>Usage</p>${readme}<pre>  end  </pre>`),
+    `Intro\n\nUsage\n\n${code}\n\n  end  `);
+  const { full } = packageMarkdown(context, { ...pkg, readme });
+  assert.equal(marked.lexer(full).find(t => t.type === 'code').text, code);
+});
+
 test('inline text cannot inject headings or Markdown links and nested fences remain data', () => {
   const label = inline('name\n## New section [link](https://other.invalid) <img src=x> |');
   assert.doesNotMatch(marked.parse(label), /<h2|<a |<img/);

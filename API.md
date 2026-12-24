@@ -50,7 +50,7 @@ The package detail JSON (`/api/v1/packages/<id>.json`) includes `markdown` and `
 | `/pkg/<id>.md` | Package summary, installation, dependencies, alternatives, README excerpt and links. |
 | `/pkg/<id>/context.md` | One-file download including available README text and one indexed API revision, if hosted. |
 | `/examples/<id>.md` | README code blocks with source and permalinks. Only generated when `examples` is positive. |
-| `/docs/index.md`, `/docs/<id>/<version>/index.md` | Indexed revisions, modules, build results and changes against an earlier indexed version when available. Follow the links to module Markdown for comments, examples, signatures and source lines. `std` identifies the standard library. |
+| `/docs/index.md`, `/docs/<id>/<version>/index.md` | Indexed revisions, modules, build results and the same API diff as the HTML reference. The oldest indexed version can show a forward comparison. Follow the links to module Markdown for comments, examples, signatures and source lines. `std` identifies the standard library. |
 | `/categories/index.md`, `/categories/<slug>.md` | Popular topics, alphabetical lookup and package lists. Use the `slug` from `tags.json`. |
 | `/nimony/index.md`, `/analytics.md` | Nimony projects and ecosystem metrics. |
 

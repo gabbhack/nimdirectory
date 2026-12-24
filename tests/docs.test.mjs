@@ -124,11 +124,14 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     const failed = { ...versions[0], status: 'failed', modules: [], diagnostic: 'No exports' };
     writeFileSync('.cache/docs.json', JSON.stringify({ schema: 1, std, projects: [
       { id: 'empty', repo: 'owner/empty', versions: [failed] },
+      { id: 'pair', repo: 'owner/pair', versions: [versions[0],
+        { ...versions[2], modules: [fromSource(path, code + '\nproc added*() = discard')] }] },
       { id: 'demo', repo: 'owner/test', versions }, { id: 'demo', repo: 'Owner/Test', versions }, { id: 'unrelated', repo: 'owner/test', versions },
     ] }));
     const pkg = { id: 'demo', name: 'demo', url: 'https://github.com/owner/test' };
     const external = { id: 'unrelated', url: 'https://github.com/other/test', docs: 'https://example.org/' };
-    const packages = [pkg, external, { id: 'empty', name: 'empty', url: 'https://github.com/owner/empty' }];
+    const pair = { id: 'pair', name: 'pair', url: 'https://github.com/owner/pair' };
+    const packages = [pkg, pair, external, { id: 'empty', name: 'empty', url: 'https://github.com/owner/empty' }];
     await buildDocs({ origin: 'https://directory.example', packages, byId: new Map(packages.map(p => [p.id, p])) });
     assert.equal(pkg.docUrl, '/docs/demo/latest/');
     assert.equal(pkg.coverage, 67);
@@ -150,6 +153,14 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     assert.match(markdown, /compile passed, tests not run/);
     assert.match(markdown, /1\.0\.0 → 2\.0\.0[\s\S]*\+ requires nim >= 2/);
     assert.doesNotMatch(markdown, /devel/);
+    // A single numeric revision and devel: latest is numeric but the only diff is forward.
+    for (const key of ['1.0.0', 'latest', 'devel']) {
+      const base = `/docs/pair/${key}/index.`;
+      assert.match(read(base + 'html'), /1\.0\.0<\/a> → devel · 1 added · 0 removed · 0 changed/);
+      assert.match(read(base + 'md'), /1\.0\.0 → devel: 1 added, 0 removed, 0 changed\.[\s\S]*\+ src\/util.nim: proc added/);
+    }
+    assert.match(pair.reference, /1\.0\.0 → devel/);
+    assert.doesNotMatch(read('/docs/empty/latest/index.md'), /## API diff/);
     const moduleText = read(page.replace('.html', '.md'));
     assert.ok(moduleText.includes('blob/' + 'a'.repeat(40) + '/src/util.nim#L3'));
     assert.match(moduleText, /```nim\nimport util/);
