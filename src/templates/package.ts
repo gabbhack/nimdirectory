@@ -265,11 +265,11 @@ export function packagePage(pkg: AnalyticsPackage, position: number, catalogId: 
           ${pkg.pnakTag ? `<dt>pnak tag</dt> <dd>${esc(pkg.pnakTag)}</dd>` : ''}
           ${pkg.manifest ? `<dt>Manifest</dt> <dd><a href="${esc(pkg.manifest)}">${esc(pkg.manifestName)}</a></dd>` : ''}
           ${pkg.cachedManifestAt !== undefined ? `<dt>Cached manifest</dt> <dd>${esc(pkg.cachedManifestAt ?? 'Date unknown')}</dd>` : ''}
-          ${pkg.aliases ? `<dt>Aliases</dt> <dd>${esc(pkg.aliases.join(', '))}</dd>` : ''}
+          ${pkg.aliases.length ? `<dt>Aliases</dt> <dd>${esc(pkg.aliases.join(', '))}</dd>` : ''}
         </dl>
       </details>
       ${
-        pkg.dependencies
+        pkg.dependencies.length
           ? `
         <details class="related">
           <summary>Requirements (${esc(pkg.dependencies.length)})</summary>
@@ -287,7 +287,7 @@ export function packagePage(pkg: AnalyticsPackage, position: number, catalogId: 
           : ''
       }
       ${
-        pkg.dependents
+        pkg.dependents.length
           ? `
         <details class="related" id="used-by">
           <summary>Used by (${esc(pkg.dependents.length)})</summary>
