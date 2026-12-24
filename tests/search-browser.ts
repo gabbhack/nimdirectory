@@ -14,6 +14,7 @@ export async function testProgressiveSearch(page: Page) {
   const links = page.locator('.package-link');
   const input = page.locator('#search');
   const status = page.locator('#status');
+  const viewport = await page.evaluate(() => ({ width: innerWidth, height: innerHeight }));
   const symbols = Promise.withResolvers<void>();
   const canvas = { id: 'canvas', kind: 'type', name: 'CanvasError', url: '/docs/canvas/latest/#error' };
   const colors = { id: 'colors', kind: 'type', name: 'CanvasColor', url: '/docs/colors/latest/#color' };
@@ -52,7 +53,11 @@ export async function testProgressiveSearch(page: Page) {
     ]);
     await page.keyboard.press('Tab');
     assert.equal(await page.locator(':focus').getAttribute('href'), canvas.url);
+    // At this width the README count wraps the result tabs onto another line.
+    await page.setViewportSize({ width: 285, height: viewport.height });
     await links.last().focus();
+    const bottom = await links.last().evaluate((a) => a.getBoundingClientRect().bottom);
+    await page.setViewportSize({ width: 285, height: Math.ceil(bottom) + 1 });
   } finally {
     symbols.resolve();
     gate.resolve();
@@ -61,6 +66,10 @@ export async function testProgressiveSearch(page: Page) {
   assert.deepEqual(await page.locator('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
   await page.locator('[data-package=colors] .excerpt mark').first().waitFor();
   assert.equal(await page.locator(':focus').getAttribute('href'), '/pkg/colors.html#readme-usage');
+  assert(
+    await links.last().evaluate((a) => a.matches(':focus-visible') && a.getBoundingClientRect().bottom <= innerHeight),
+  );
+  await page.setViewportSize(viewport);
   assert.equal(await page.locator('.card-footer a[href^="/docs/"]').count(), 2);
   assert.deepEqual(indexes, packageIndexes);
 
@@ -144,7 +153,6 @@ export async function testProgressiveSearch(page: Page) {
       return a.matches(':focus-visible') && top >= 0 && bottom <= innerHeight && a.contains(target);
     });
   // Place the focused link at the bottom before another card and then the excerpt arrive.
-  const viewport = await page.evaluate(() => ({ width: innerWidth, height: innerHeight }));
   const bottom = await repo.evaluate((a) => a.getBoundingClientRect().bottom);
   await page.setViewportSize({ width: viewport.width, height: Math.ceil(bottom) + 1 });
   assert(await visibleFocus());
