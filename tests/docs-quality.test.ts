@@ -104,3 +104,18 @@ test('workers rank by resolved IDs, including aliases and gh: requirements', () 
   ];
   assert.deepEqual(projects(inputs).map(p => p.id), ['z', 'a']);
 });
+
+test('aliases share a failed compiler job even when one version keeps its last good commit', () => {
+  const prior = { ...success, commit: 'b'.repeat(40) };
+  const cache: DocSnapshot = { schema: 1, projects: [{ ...pkg, versions: [prior] }] };
+  let builds = 0;
+  const report = updateDocumentation(cache, [pkg], () => [head, { ...head, version: '1.0' }], (_, revision) => {
+    builds++;
+    return { ...failed, ...revision };
+  });
+  assert.equal(builds, 1);
+  assert.deepEqual(report, { successful: 0, attempted: 1 });
+  const record = cache.projects[0];
+  assert.equal(record.failures?.devel.commit, head.commit);
+  assert.deepEqual(record.versions.map(v => [v.version, v.commit]), [['1.0', head.commit], ['devel', prior.commit]]);
+});
