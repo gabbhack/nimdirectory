@@ -1,3 +1,4 @@
+import { Component, h, render, type ComponentChildren } from './preact.js';
 import { maxPackages, selectedPackages, saveSelection } from './compare.ts';
 import { footprint, metrics, trend, type GraphNode, type Series } from './compare-data.ts';
 import { compatibility, identifier, nimVersion } from './discover-search.ts';
@@ -177,32 +178,38 @@ function overview() {
         `<td>${esc(value(p) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 }
 
-function branch(root: string, ancestors: string[]) {
-  const edges = direction.value === 'usedBy' ? 'usedBy' : 'requires';
-  const list = document.createElement('ul');
-  for (const [id, text] of graph.get(root)![edges]) {
-    const li = document.createElement('li');
-    list.append(li);
-    if (!id) {
-      li.innerHTML = `<code>${esc(text)}</code> · Unresolved`;
-      continue;
-    }
-    const node = graph.get(id)!;
+type Direction = 'requires' | 'usedBy';
+interface EdgeProps {
+  id: string;
+  text: string;
+  direction: Direction;
+  ancestors: string[];
+}
+
+// Only materialize a subtree the first time the reader opens it.
+class Edge extends Component<EdgeProps, { loaded: boolean }> {
+  state = { loaded: false };
+
+  render({ id, text, direction, ancestors }: EdgeProps): ComponentChildren {
+    const node = graph.get(id);
+    if (!node) return h('li', null, h('code', null, text), ' · Unresolved');
     const cycle = ancestors.includes(id);
-    const requirement = direction.value === 'requires' && text.split(/[\s<>=#@~^]/, 1)[0] === id ? text.slice(id.length).trim() : text;
-    const constraint = requirement ? ` <code>${esc(requirement)}</code>` : '';
-    const line = link(id) + constraint + (cycle ? ' · Cycle' : '') + (node.archived ? ' · Archived' : '') +
-      (node.missing ? ' · Unavailable repository' : '') + (!node.manifest ? ' · No manifest' : '');
-    if (cycle || !node[edges].length) {
-      li.innerHTML = line;
-      continue;
-    }
-    const details = document.createElement('details');
-    details.innerHTML = `<summary>${line}</summary>`;
-    details.addEventListener('toggle', () => details.append(branch(id, [...ancestors, id])), { once: true });
-    li.append(details);
+    const constraint = direction === 'requires' && text.split(/[\s<>=#@~^]/, 1)[0] === id ? text.slice(id.length).trim() : text;
+    const line = [
+      h('a', { href: '/pkg/' + encodeURIComponent(id) + '.html' }, node.label),
+      constraint && ' ', constraint && h('code', null, constraint),
+      cycle && ' · Cycle', node.archived && ' · Archived', node.missing && ' · Unavailable repository',
+      !node.manifest && ' · No manifest',
+    ];
+    if (cycle || !node[direction].length) return h('li', null, line);
+    return h('li', null, h('details', {
+      onToggle: () => { if (!this.state.loaded) this.setState({ loaded: true }); },
+    }, h('summary', null, line), this.state.loaded && branch(node, direction, [...ancestors, id])));
   }
-  return list;
+}
+
+function branch(node: GraphNode, direction: Direction, ancestors: string[]) {
+  return h('ul', null, node[direction].map(([id, text], key) => h(Edge, { key, id, text, direction, ancestors })));
 }
 
 function explorer() {
@@ -230,7 +237,9 @@ function explorer() {
       `<p>${row.all.size} unique · ${row.direct} direct · ${row.transitive} transitive · Maximum depth ${row.depth ?? 'undefined (cycle)'}</p>` : '';
     root.innerHTML = `<h3>${link(id)}</h3>${counts}
       ${warnings.map(w => `<p>${w}</p>`).join('')}`;
-    root.append(branch(id, [id]));
+    const holder = document.createElement('div');
+    render(branch(graph.get(id)!, reverse ? 'usedBy' : 'requires', [id]), holder);
+    root.append(holder);
     tree.append(root);
   }
 }

@@ -65,4 +65,28 @@ export async function testCompare(page: Page) {
   await $('#compare-tray button').click();
   assert(await $('#compare-tray').isHidden());
   await page.setViewportSize({ width: 1280, height: 800 });
+
+  // Exercise an actual cycle and a literal unresolved constraint without changing the catalog fixture.
+  await page.route('**/js/compare.json', route => route.fulfill({ json: {
+    day: '2026-12-24',
+    graph: [
+      { id: 'canvas', label: 'canvas', manifest: true, requires: [['colors', 'colors']], usedBy: [['colors', 'canvas']] },
+      { id: 'colors', label: 'colors', manifest: true, requires: [['canvas', 'canvas'], ['', '<script>']], usedBy: [['canvas', 'colors']] },
+    ],
+  } }), { times: 1 });
+  await page.goto('/compare.html?packages=canvas');
+  const summary = $('#compare-tree summary');
+  await summary.waitFor();
+  assert.equal(await $('#compare-tree details li').count(), 0);
+  await summary.focus();
+  await summary.press('Enter');
+  await $('#compare-tree details li').first().waitFor();
+  assert.match(await $('#compare-tree details').innerText(), /canvas · Cycle/);
+  assert.match(await $('#compare-tree details').innerText(), /<script> · Unresolved/);
+  assert.equal(await $('#compare-tree script').count(), 0);
+  await summary.press('Enter');
+  await summary.press('Enter');
+  assert.equal(await $('#compare-tree details li').count(), 2);
+  await $('#compare-direction').selectOption('usedBy');
+  assert.equal(await $('#compare-tree details li').count(), 0);
 }
