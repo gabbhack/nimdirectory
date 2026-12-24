@@ -13,6 +13,7 @@ import {
   readSnapshot,
   snapshotPath,
   decodeDocumentation,
+  documentation,
   loadDocumentation,
   type ApiSymbol,
   type Revision,
@@ -214,6 +215,14 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
       }),
     );
     const demo = { id: 'demo', name: 'demo', url: 'https://github.com/owner/test' };
+    const { current } = documentation(demo, [
+      { ...versions[0], modules: [fromSource(path, code), fromSource('src/api.nim', code)] },
+    ]);
+    assert.deepEqual(
+      current.modules.map((m) => m.name),
+      ['api', 'util'],
+    );
+    assert.deepEqual([...new Set(current.symbols.map((s) => s.module))], ['util', 'api']);
     const external = {
       id: 'unrelated',
       name: 'unrelated',
