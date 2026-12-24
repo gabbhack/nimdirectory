@@ -154,10 +154,11 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     resolved: 0,
     maintenance: 0,
   };
-  // A stale manifest must not lock a spurious gain or loss into the first sample of the week.
+  // An unreadable or stale manifest must not lock a spurious change into the first sample of the week.
   const uncertain = new Set<string>();
   for (const pkg of context.packages) {
-    if (pkg.cachedManifestAt === undefined) continue;
+    const unreadable = pkg.manifestName && !pkg.hasManifest;
+    if (!unreadable && pkg.cachedManifestAt === undefined) continue;
     const previous = packageHistory[pkg.id]?.graph?.at(-1)?.[1] ?? [];
     const cached = dependencyIds(pkg);
     for (const id of previous) if (!cached.has(id)) uncertain.add(id);
