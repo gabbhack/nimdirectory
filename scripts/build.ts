@@ -1,72 +1,69 @@
-import { Effect } from 'effect';
-import { copyFileSync, cpSync, mkdirSync, rmSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
-import { browse, sitemap } from './browse.ts';
-import { buildFollowing } from './follow.ts';
-import { publish } from './publish.ts';
-import { buildInsights } from './insights.ts';
-import { buildCompare } from './compare.ts';
-import { buildDiscovery } from './discover.ts';
-import { buildLlms } from './llms.ts';
-import { buildDocs } from './docs.ts';
-import { origin, page, previews, write } from './site.ts';
+import { Context, Data, Effect, Layer } from 'effect';
+import { readHistory } from './history.ts';
+import { collect, decodeSources, type SourcePackage } from './sources.ts';
 import { prepareCatalog } from './prepare.ts';
-import { day } from './time.ts';
-import { rankings } from './rankings.ts';
-import { renderPreviews } from './previews.ts';
-import { packagePage } from '../src/templates/package.ts';
-import { homePage, aboutPage, ecosystemPage } from '../src/templates/directory.ts';
+import { loadDocumentation } from './docs-data.ts';
+import { asOf } from './time.ts';
+import { origin } from './site.ts';
+import { decodeSnapshot, readJson, saveSnapshot, snapshotFile, type Snapshot } from './snapshot.ts';
 
-const catalog = await Effect.runPromise(prepareCatalog(day));
-const { stats } = catalog;
-rmSync('dist', { recursive: true, force: true });
-cpSync('static', 'dist', { recursive: true });
-execFileSync('node_modules/.bin/tsc', ['-p', 'tsconfig.browser.json'], { stdio: 'inherit' });
-mkdirSync('dist/fonts', { recursive: true });
-const inter = 'node_modules/@fontsource-variable/inter';
-copyFileSync(inter + '/files/inter-latin-wght-normal.woff2', 'dist/fonts/inter.woff2');
-copyFileSync(inter + '/LICENSE', 'dist/fonts/LICENSE.txt');
-copyFileSync('node_modules/fuse.js/dist/fuse.basic.min.mjs', 'dist/js/fuse.js');
-copyFileSync('node_modules/fuse.js/LICENSE', 'dist/js/fuse.LICENSE.txt');
+export interface BuildContext {
+  mode: 'collect' | 'prepare' | 'build';
+  asOfUtc: string;
+  origin: string;
+  source?: string;
+  docs?: string;
+  registry?: string;
+  github: boolean;
+}
 
-write('/stats.json', stats);
-const docs = buildDocs({ packages: catalog.packages, origin });
-const discovery = buildDiscovery(docs);
-const comparison = buildCompare({ packages: discovery.packages, day });
-const insights = buildInsights({ ...comparison, stats, day, feeds: true });
-const { packages } = insights;
-const byId = new Map(packages.map(p => [p.id, p]));
-const context = { packages, byId, stats, day, origin };
-buildLlms(context, insights);
-const panels = publish(context, insights);
-browse(context);
-buildFollowing(context);
-const data = rankings(packages, day);
-page('/index.html', 'Nim Package Directory',
-  'Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.',
-  homePage(packages.length, data, docs.symbols.length), { fullTitle: true, style: '/css/discover.css' });
-page('/about.html', 'About · Nim Package Directory',
-  'How Nim Directory indexes packages, finds Nimony projects and collects repository statistics.', aboutPage, { fullTitle: true });
-for (const [path, dashboard] of Object.entries(insights.dashboards)) {
-  page(path, 'Nim ecosystem · Nim Package Directory',
-    'The Nim ecosystem in numbers: package rankings, new projects, release activity, downloads and the dependencies behind Nim libraries.',
-    ecosystemPage(packages.length, data, path, dashboard), { fullTitle: true, markdown: path === '/analytics.html',
-      style: '/css/analytics.css', head: '<link rel="stylesheet" href="/css/insights.css">',
-      script: '/js/insights.js', image: '/previews/analytics.jpg' });
+class BuildError extends Data.TaggedError('BuildError')<{ stage: string, cause: unknown }> {}
+const failed = (stage: string) => (cause: unknown) => new BuildError({ stage, cause });
+const read = <A>(stage: string, run: () => A) => Effect.try({ try: run, catch: failed(stage) });
+
+export class Sources extends Context.Service<Sources, {
+  load: Effect.Effect<SourcePackage[], BuildError>;
+}>()('nimdirectory/Sources') {}
+
+export function sourceLayer(ctx: BuildContext) {
+  const load = ctx.mode === 'collect' && !ctx.source
+    ? collect(ctx.asOfUtc).pipe(Effect.mapError(failed('collect')))
+    : read('source', () => decodeSources(readJson(ctx.source ?? '.cache/sources.json')));
+  return Layer.succeed(Sources, { load });
 }
-for (const [i, p] of packages.entries()) {
-  const panel = panels.get(p.id);
-  if (!panel) throw Error('Missing package panel: ' + p.id);
-  const title = p.name + (p.unlisted ? ' by ' + p.owner + ' · Nimony' : '') + ' · Nim Package Directory';
-  page('/pkg/' + p.id + '.html', title, p.summary,
-    packagePage(p, i, discovery.catalogId, { ...panel, insights: insights.panels.get(p.id) ?? '', related: comparison.panels.get(p.id) ?? '' }),
-    { fullTitle: true, markdown: true, image: '/previews/pkg/' + p.id + '.jpg', style: '/css/insights.css', script: '/js/context.js' });
+
+export const prepare = Effect.fnUntraced(function* (ctx: BuildContext) {
+  const previous = yield* read('history', () => readHistory());
+  const rows = yield* (yield* Sources).load;
+  const online = ctx.mode === 'collect' && ctx.github && !ctx.source;
+  const catalog = yield* prepareCatalog(rows, ctx.asOfUtc.slice(0, 10), previous, online);
+  return yield* read('validate snapshot', () => decodeSnapshot({
+    schema: 1, asOfUtc: ctx.asOfUtc, origin: ctx.origin, ...catalog,
+    documentation: loadDocumentation(ctx.docs),
+    registry: ctx.registry ? readJson(ctx.registry) : undefined,
+  }, ctx.origin));
+});
+
+export const build = Effect.fnUntraced(function* (ctx: BuildContext, render: (snapshot: Snapshot) => Promise<void>) {
+  const replay = ctx.mode === 'build' && !ctx.source;
+  const snapshot = replay
+    ? yield* read('replay', () => decodeSnapshot(readJson(snapshotFile), ctx.origin))
+    : yield* prepare(ctx).pipe(Effect.provide(sourceLayer(ctx)));
+  if (ctx.mode === 'build') {
+    yield* Effect.tryPromise({ try: () => render(snapshot), catch: failed('render') });
+  }
+  if (!replay) yield* read('publish snapshot', () => saveSnapshot(snapshot));
+});
+
+if (import.meta.main) {
+  const mode = process.argv[2] ?? 'build';
+  if (!['build', 'collect', 'prepare'].includes(mode)) throw Error('Unknown build mode');
+  const stop = new AbortController();
+  process.once('SIGINT', () => stop.abort());
+  process.once('SIGTERM', () => stop.abort());
+  await Effect.runPromise(build({
+    mode: mode === 'collect' || mode === 'prepare' ? mode : 'build', asOfUtc: asOf, origin,
+    github: process.env.NIMDIR_GITHUB === '1', source: process.env.NIMDIR_SOURCE || undefined,
+    docs: process.env.NIMDIR_DOCS, registry: process.env.NIMDIR_REGISTRY_HISTORY,
+  }, async snapshot => (await import('./render.ts')).render(snapshot)), { signal: stop.signal });
 }
-previews.set('/previews/analytics.jpg', { name: 'The Nim ecosystem',
-  description: `${packages.length.toLocaleString('en')} packages · ${stats.observed.toLocaleString('en')} GitHub repositories · Trends, adoption and releases through ${day}.` });
-const revisions = packages.filter(p => !p.unlisted && p.id.length <= 128 && p.url.startsWith('https://github.com/'))
-  .map(p => [p.id, p.commit || p.stable || '']);
-write('/js/revisions.js', 'export const revisions = ' + JSON.stringify(Object.fromEntries(revisions)) + ';\n');
-sitemap(origin);
-await renderPreviews(packages);
-execFileSync('node_modules/.bin/pagefind', ['--site', 'dist', '--glob', 'pkg/*.html'], { stdio: 'inherit' });

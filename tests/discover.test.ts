@@ -71,7 +71,7 @@ test('catalogue fields resolve aliases and exclude the compiler and duplicate co
   const [colors, , demo] = parsePackages([
     { name: 'colors' }, { name: 'colour', alias: 'colors' }, { name: 'nim' },
     { name: 'demo', hasManifest: true, url: 'https://gitlab.com/example/app', activity: { count: 1 },
-      platforms: ['windows'], readme: 'Hello', requires: ['nim >= 2.0', 'compiler#head', 'colour >= 1', 'colors < 2', 'absent'] },
+      platforms: ['windows'], markdown: 'Hello', requires: ['nim >= 2.0', 'compiler#head', 'colour >= 1', 'colors < 2', 'absent'] },
     { name: 'compiler', alias: 'nim' }, { name: 'tool', requires: ['demo'] },
   ]);
   const fields = searchFields({ ...demo, docUrl: '/docs/demo/latest/', docStatus: 'source', coverage: null,

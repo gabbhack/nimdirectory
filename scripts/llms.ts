@@ -53,7 +53,7 @@ function alternatives({ origin, byId }: CardContext, p: FeaturedPackage) {
         ...[q.stable, requirement(q), q.license, q.updated].map(s => inline(s || '—')), q.dependents.length].join(' | '))])]).trimEnd();
 }
 
-export function packageMarkdown(context: CardContext, p: FeaturedPackage) {
+export function packageMarkdown(context: CardContext, p: FeaturedPackage, html = '') {
   const { origin, day } = context;
   const api = `${origin}/api/v1/packages/${p.id}`;
   const facts = [
@@ -79,7 +79,7 @@ export function packageMarkdown(context: CardContext, p: FeaturedPackage) {
     [link('Metadata and builds', api + '.json'), ...['versions', 'symbols', 'examples', 'dependencies', 'statistics'].map(key =>
       link(key, api + '/' + key + '.json'))].join(' · '),
     alternatives(context, p), guide]);
-  const readme = readmeText(p.readme);
+  const readme = readmeText(html);
   const section = (text: string) => document(['## README (default branch)', p.readmeUrl && link('Original README', p.readmeUrl),
     text ? block(text) : 'No README preview available.']);
   const full = card + '\n' + section(readme);
@@ -175,9 +175,9 @@ function guides({ origin, day, packages, byId }: Context) {
     '## Compare alternatives', 'For each candidate, read `/api/v1/packages/{id}.json`. Compare stable (not version), archived, license, updated, requiresNim, dependents and docStatus. Check dependencies and the exact API revision before switching. Alternatives are discovery hints, not API-compatible replacements.']));
 }
 
-export function buildLlms(context: Context, insights: Insights) {
+export function buildLlms(context: Context, insights: Insights, readmes: ReadonlyMap<string, string>) {
   for (const p of context.packages) {
-    const { brief, full, contextUrl } = packageMarkdown(context, p);
+    const { brief, full, contextUrl } = packageMarkdown(context, p, readmes.get(p.id));
     write(`/pkg/${p.id}.md`, brief);
     write(contextUrl, full);
     if (p.examples.length) write(`/examples/${p.id}.md`, examplePage(context, p));

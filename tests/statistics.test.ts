@@ -257,3 +257,12 @@ test('a complete scan cannot establish totals when a second scan contains anothe
     assert.equal(stats.history[1].points.at(-1)?.[2], null);
   }
 });
+
+test('interruption of the optional star archive propagates without fallback', async t => {
+  const abort = new AbortController();
+  t.mock.method(globalThis, 'fetch', async (_url: string, options: {signal: AbortSignal}) => {
+    abort.abort(new Error('cancelled'));
+    options.signal.throwIfAborted();
+  });
+  await assert.rejects(starEvents([repository], 2025, undefined, abort.signal), /cancelled/);
+});
