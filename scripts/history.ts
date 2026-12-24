@@ -159,27 +159,28 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   const previous: Record<string, string[]> = Object.assign(Object.create(null), context.stats.hiddenDependencies);
   const hidden: Record<string, string[]> = Object.create(null);
   const uncertain = new Set<string>();
-  let absent: Map<string, string[]> | undefined;
-  // GitHub owner and repository spellings can change case independently of the public package ID.
-  function githubCandidates(name: string) {
-    absent ??= Map.groupBy(
-      [...Object.keys(packageHistory), ...Object.keys(previous)].filter((id) => !byId.has(id)),
+  function absentIds(ids: string[]) {
+    return Map.groupBy(
+      ids.filter((id) => !byId.has(id)),
       (id) => id.toLowerCase(),
     );
-    return absent.get(name.toLowerCase()) ?? [];
   }
+  // Either end of an edge can change ID. Match GitHub names without case and aliases exactly.
+  function formerIds(id: string, absent: Map<string, string[]>) {
+    const candidates = (name: string) => absent.get(name.toLowerCase()) ?? [];
+    const pkg = byId.get(id);
+    const former = pkg?.aliases.filter((alias) => candidates(alias).includes(alias)) ?? [];
+    const repo = /^https:\/\/github\.com\/([^/]+)\/([^/]+)$/.exec(pkg?.url ?? '');
+    if (id.startsWith('nimony~')) former.push(...candidates(id), ...candidates(id.split('~')[2]));
+    else if (repo && !pkg?.subdir) former.push(...candidates(`nimony~${repo[1]}~${repo[2]}`));
+    return former;
+  }
+  let absentConsumers: Map<string, string[]> | undefined;
   // A cached requirement may resolve for the first time after its library is registered.
   function deferChanges(consumer: string, pending = new Set<string>()) {
     for (const id of previous[consumer] ?? []) pending.add(id);
-    // Registration can change an ID during an outage. Only defer sampling, never merge histories.
-    const pkg = byId.get(consumer);
-    const former = [...(pkg?.aliases ?? [])];
-    const repo = /^https:\/\/github\.com\/([^/]+)\/([^/]+)$/.exec(pkg?.url ?? '');
-    if (consumer.startsWith('nimony~'))
-      former.push(...githubCandidates(consumer), ...githubCandidates(consumer.split('~')[2]));
-    else if (repo && !pkg?.subdir) former.push(...githubCandidates(`nimony~${repo[1]}~${repo[2]}`));
-    for (const id of former) {
-      if (byId.has(id)) continue;
+    absentConsumers ??= absentIds([...Object.keys(packageHistory), ...Object.keys(previous)]);
+    for (const id of formerIds(consumer, absentConsumers)) {
       for (const target of previous[id] ?? []) pending.add(target);
       for (const target of packageHistory[id]?.graph?.at(-1)?.[1] ?? []) pending.add(target);
     }
@@ -201,6 +202,7 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       for (const id of pkg.uncertainDependencies ?? []) uncertain.add(id);
     }
   }
+  const absentTargets = absentIds([...uncertain]);
   let nimony = 0,
     registered = 0;
   const packages = context.packages.map((pkg) => {
@@ -226,7 +228,8 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     packageHistory[pkg.id] = saved;
     if (pkg.nimony) saved.nimonySince ??= day;
     const adoption = consumers(pkg, byId, cutoff, day);
-    if (!saved.weekly?.length || !uncertain.has(pkg.id)) {
+    const deferred = uncertain.has(pkg.id) || (absentTargets.size > 0 && formerIds(pkg.id, absentTargets).length > 0);
+    if (!saved.weekly?.length || !deferred) {
       const sameMethod = saved.weekly?.at(-1)?.[4] === method;
       saved.weekly = record(
         saved.weekly,

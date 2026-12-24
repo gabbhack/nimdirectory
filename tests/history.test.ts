@@ -280,6 +280,30 @@ test('a failed read during registration or a rename can hide an existing consume
   assert.deepEqual(monday.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
 });
 
+test('a failed consumer read defers adoption when the library or both IDs change', async () => {
+  const project = { ...topic('lib'), manifest: { name: 'lib.nimble', text: '' } };
+  const listed = { name: 'lib', url: project.url };
+  const renamed = { ...listed, name: 'newLib' };
+  const app = { name: 'app', url: topic('app').url };
+  const manifest = { name: 'app.nimble', text: 'requires "gh:team/lib"' };
+  for (const [id, before, after, consumer] of [
+    ['nimony~team~lib', { ...project, url: 'https://github.com/Team/lib' }, project, app],
+    ['nimony~team~lib', listed, project, app],
+    ['lib', project, listed, topic('app')],
+    ['newLib', listed, renamed, app],
+  ] as const) {
+    const registry = after === renamed ? [after, { name: 'lib', alias: renamed.name }] : [after];
+    const earlier = await observeHistory(20, [...registry, { name: 'seed', manifest }]);
+    const sunday = await observeHistory(27, [before, { ...consumer, manifest }], earlier);
+    const monday = await observeHistory(28, [...registry, { ...app, manifestLookupFailed: true }], sunday);
+    assert.deepEqual(monday.packages?.[id].weekly, earlier.packages?.[id].weekly);
+    const recovered = await observeHistory(29, [...registry, { ...app, manifest }], monday);
+    assert.deepEqual(recovered.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+    const absent = await observeHistory(28, [...registry, app], sunday);
+    assert.deepEqual(absent.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  }
+});
+
 test('only absent registrations can explain an unreadable GitHub namesake', async () => {
   const libraries = [{ name: 'lib' }, { name: 'other' }];
   const sunday = await observeHistory(27, [
