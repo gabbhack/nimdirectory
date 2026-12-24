@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { Effect } from 'effect';
+import { httpLive } from '../scripts/files.ts';
 import { prepare, manifestFields } from '../scripts/prepare.ts';
 import { type GitHubRepository, type SourcePackage, addNimony, enrichBatch, enrichRaw, loadRegistry, repository, sourceCache, sourceFiles, webUrl } from '../scripts/sources.ts';
 import { renderReadme } from '../scripts/readme.ts';
@@ -160,7 +162,7 @@ test('keep the last good README on temporary source failure, never cache HTML er
     ? new Response('version = "1.1"')
     : new Response('<html>Not a README</html>', { headers: { 'Content-Type': 'text/html' } }));
   const previous = { readme: { name: 'README.md', text: '# Good README' }, manifest: { name: 'demo.nimble', text: 'version = "1.0"' } };
-  await enrichRaw([pkg], sourceCache([{ ...pkg, ...previous }]));
+  await Effect.runPromise(Effect.provide(enrichRaw([pkg], sourceCache([{ ...pkg, ...previous }])), httpLive));
   assert.equal(pkg.readme?.text, '# Good README');
   assert.equal(pkg.manifest?.text, 'version = "1.1"');
 });
