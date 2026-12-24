@@ -86,6 +86,8 @@ export function indexRegistry(
   }
   const monthly = [];
   if (records.length) {
+    // Replay renames in commit order above, then count registrations by UTC date.
+    records.sort((a, b) => a.day.localeCompare(b.day));
     let i = 0,
       size = 0;
     for (
@@ -96,10 +98,12 @@ export function indexRegistry(
       let added = 0,
         removed = 0;
       while (records[i]?.day.slice(0, 7) === month) {
-        const event = records[i++];
+        const event = records[i];
         added += event.added.length;
         removed += event.removed.length;
-        size = event.size;
+        size += event.added.length - event.removed.length;
+        if (event.size !== size) records[i] = { ...event, size };
+        i++;
       }
       monthly.push({ month, size, added, removed, net: added - removed });
     }
