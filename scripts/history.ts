@@ -156,7 +156,6 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     resolved: 0,
     maintenance: 0,
   };
-  const unavailable = new Set(context.unlistedFailures);
   const previous: Record<string, string[]> = Object.assign(Object.create(null), context.stats.hiddenDependencies);
   const hidden: Record<string, string[]> = Object.create(null);
   const uncertain = new Set<string>();
@@ -165,9 +164,9 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     if (previous[consumer]) hidden[consumer] = previous[consumer];
     for (const id of known(consumer)) uncertain.add(id);
   }
-  for (const id of unavailable) deferChanges(id);
+  for (const id of context.unlistedFailures ?? []) deferChanges(id);
   for (const pkg of context.packages) {
-    if (pkg.uncertainAdoption) uncertain.add(pkg.id);
+    for (const id of pkg.uncertainDependencies ?? []) uncertain.add(id);
     const unreadable = (pkg.manifestName || pkg.manifestLookupFailed) && !pkg.hasManifest;
     if (unreadable || pkg.cachedManifestAt !== undefined) {
       deferChanges(pkg.id);
@@ -214,10 +213,11 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       coverage.resolved += pkg.resolvedDirect;
       const resolved = dependencyIds(pkg);
       // A same-day graph replacement can erase the only record of an unavailable sibling.
-      const missing = known(pkg.id).filter(
-        (id) => !resolved.has(id) && (unavailable.has(id) || byId.get(id)?.uncertainAdoption),
-      );
-      if (pkg.declaredDirect && missing.length) hidden[pkg.id] = missing;
+      const candidates = pkg.uncertainDependencies;
+      if (candidates) {
+        const missing = known(pkg.id).filter((id) => !resolved.has(id) && candidates.includes(id));
+        if (missing.length) hidden[pkg.id] = missing;
+      }
       const ids = [...resolved].sort();
       const last = saved.graph?.at(-1);
       if (
