@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parsePackages } from '../scripts/packages.ts';
@@ -210,4 +210,79 @@ test('validateHistory allows normal compaction and same-day repair but rejects e
     assert.throws(() => validateHistory(previous, broken, day), assert.AssertionError, change.toString());
   }
   assert.throws(() => validateHistory(previous, next, '2026-03-09'), /newer than/);
+});
+
+test('method 3 starts a new observation, even in a week already sampled with method 2', () => {
+  const packages = parsePackages([{ name: 'lib', hasManifest: true }]);
+  const previous: Stats = { history: {}, observed: 0, method: 2,
+    packages: { lib: {weekly: [['2026-03-02', 3, 2, 1, 2]], graph: [['2026-03-02', ['old'], 2]]} } };
+  const ctx = { day: '2026-03-03', packages, byId: new Map(packages.map(p => [p.id, p])), stats: previous };
+  const { stats } = updatePackageHistory(ctx);
+  validateHistory(previous, stats, ctx.day);
+  assert.deepEqual(stats.packages?.lib.weekly, [['2026-03-02', 3, 2, 1, 2], ['2026-03-03', 0, 0, null, 3]]);
+  assert.deepEqual(stats.packages?.lib.graph, [['2026-03-02', ['old'], 2], ['2026-03-03', [], 3]]);
+  assert.deepEqual(updatePackageHistory({ ...ctx, stats }).stats, stats);
+});
+
+test('reject invalid, future or truncated baselines and invalid initial outputs', () => {
+  const day = '2026-03-02';
+  const packages = parsePackages([{ name: 'lib', hasManifest: true }]);
+  const { stats } = updatePackageHistory({ day, packages, byId: new Map(packages.map(p => [p.id, p])),
+    stats: { observed: 1, history: {1: { day, points: [[day, 1, null]], weekly: [[day, 3, null]], releases: [] }} } });
+  validateHistory(undefined, stats, day);
+  const changes: ((s: Stats) => void)[] = [
+    s => { s.history[1].points = []; },
+    s => { s.history[1].points.unshift(['2026-02-29', 1, null]); },
+    s => { s.history[1].points.unshift(['2026-05-01', 1, null]); },
+    s => { s.history[1].points.push([day, 1, null]); },
+    s => { s.history[1].points[0][2] = -1; },
+    s => { s.history[1].weekly?.push(['2026-03-03', 0, 0]); },
+    s => { s.history[1].development = [['2026-03-04', 1, null]]; },
+    s => { s.history[1].releases = [{date: '2026-03-03', tag: 'future'}]; },
+    s => { s.history[1].monthly = [['2026-03-03', 1, null]]; },
+    s => { delete s.packages?.lib.weekly; },
+    s => { s.packages?.lib.graph?.push(['2026-03-03', ['bad'], 3]); },
+    s => { s.archive = { through: 2026, years: {} }; },
+    s => { delete s.method; },
+    s => { s.registry?.pop(); },
+    s => { s.observed = 2; },
+  ];
+  for (const change of changes) {
+    const broken = structuredClone(stats);
+    change(broken);
+    assert.throws(() => validateHistory(undefined, broken, day), assert.AssertionError, change.toString());
+    assert.throws(() => validateHistory(broken, stats, day), assert.AssertionError, change.toString());
+  }
+});
+
+test('production cannot use missing, fixture or stale cached history', t => {
+  const dir = mkdtempSync(join(tmpdir(), 'nim-deploy-'));
+  const cwd = process.cwd();
+  const env = process.env;
+  process.env = { ...env, NIMDIR_DEPLOY: '1' };
+  process.chdir(dir);
+  t.after(() => {
+    process.env = env;
+    process.chdir(cwd);
+    rmSync(dir, {recursive: true, force: true});
+  });
+  delete process.env.NIMDIR_HISTORY;
+  delete process.env.NIMDIR_SOURCE;
+  delete process.env.NIMDIR_RESET_HISTORY;
+  assert.throws(() => readHistory(), /restored/);
+  writeFileSync('fixture.json', JSON.stringify({initialize: 'bootstrap'}));
+  process.env.NIMDIR_HISTORY = 'fixture.json';
+  assert.throws(() => readHistory(), /restored/);
+  process.env.NIMDIR_HISTORY = '.cache/stats.json';
+  mkdirSync('.cache');
+  writeFileSync('.cache/stats.json', JSON.stringify({initialize: 'bootstrap'}));
+  assert.throws(() => readHistory(), /restored/);
+  process.env.NIMDIR_HISTORY = '.build/restored-stats.json';
+  mkdirSync('.build');
+  writeFileSync('.build/restored-stats.json', JSON.stringify({initialize: 'reset'}));
+  assert.throws(() => readHistory(), /reset/);
+  process.env.NIMDIR_RESET_HISTORY = '1';
+  assert.equal(readHistory(), undefined);
+  process.env.NIMDIR_SOURCE = 'fixture.json';
+  assert.throws(() => readHistory(), /restored/);
 });

@@ -142,7 +142,9 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     packageHistory[pkg.id] = saved;
     if (pkg.nimony) saved.nimonySince ??= day;
     const adoption = consumers(pkg, byId, cutoff, day);
-    saved.weekly = weekly(saved.weekly, [day, pkg.dependents.length, adoption.active, adoption.owners, method]);
+    const sameMethod = saved.weekly?.at(-1)?.[4] === method;
+    saved.weekly = record(saved.weekly, [day, pkg.dependents.length, adoption.active, adoption.owners, method],
+      sameMethod ? week : undefined);
     if (pkg.hasManifest) {
       coverage.manifests++;
       coverage.dependencies += pkg.declaredDirect;
@@ -163,32 +165,110 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   return { ...context, packages, byId: new Map(packages.map(p => [p.id, p])), stats };
 }
 
-export function readHistory(file = process.env.NIMDIR_HISTORY): Stats | undefined {
-  if (!file) return;
-  const saved: Stats & {initialize?: string} = JSON.parse(readFileSync(file, 'utf8'));
-  if (saved && Object.keys(saved).length === 1 && ['bootstrap', 'reset'].includes(saved.initialize ?? '')) return;
-  assert(saved?.history && !Array.isArray(saved.history) && typeof saved.history === 'object', 'Invalid repository history');
-  const repositories = Object.values(saved.history);
-  assert(repositories.length > 0 && repositories.length >= (saved.observed ?? 0) &&
-    repositories.every(repo => Array.isArray(repo?.points)), 'Invalid repository history');
-  assert(saved.schema == null || saved.schema === 1 || saved.schema === 2, 'Unsupported history schema');
-  if (saved.schema === 2) {
-    assert(saved.coverage?.day && saved.packages && !Array.isArray(saved.packages) &&
-      Object.keys(saved.packages).length >= saved.coverage.packages &&
-      saved.registry?.at(-1)?.[0] === saved.coverage.day && saved.compilers?.length && saved.categories?.length,
+function validateSnapshot(stats: Stats, day: string) {
+  const count = (n: unknown) => Number.isSafeInteger(n) && Number(n) >= 0;
+  const counts = (values: Counts) => values && typeof values === 'object' && !Array.isArray(values) && Object.values(values).every(count);
+  const valid = new Set<string>();
+  function date(d: string) {
+    if (valid.has(d)) return;
+    assert(typeof d === 'string' && /^\d{4}-\d\d-\d\d$/.test(d) && Number.isFinite(Date.parse(d)) &&
+      new Date(d).toISOString().slice(0, 10) === d, 'Invalid observation date: ' + d);
+    assert(d <= day, 'Future observation: ' + d);
+    valid.add(d);
+  }
+  function series<T extends DatedRow>(rows: T[] | undefined, check: (row: T) => boolean) {
+    if (rows === undefined) return;
+    assert(Array.isArray(rows), 'Invalid history series');
+    let last = '';
+    for (const row of rows) {
+      assert(Array.isArray(row) && check(row), 'Invalid history row');
+      date(row[0]);
+      assert(row[0] > last, 'Duplicate or unordered observation: ' + row[0]);
+      last = row[0];
+    }
+  }
+
+  assert(stats?.history && !Array.isArray(stats.history) && typeof stats.history === 'object', 'Invalid repository history');
+  assert(stats.schema == null || stats.schema === 1 || stats.schema === 2, 'Unsupported history schema');
+  const repositories = Object.values(stats.history);
+  assert(repositories.length >= (stats.observed ?? 0), 'Incomplete repository history');
+  if (stats.coverage) date(stats.coverage.day);
+  if (stats.schema === 2) {
+    assert(stats.method && count(stats.method) && stats.method <= method && stats.coverage && count(stats.observed) &&
+      stats.observed === stats.coverage.repositories && count(stats.coverage.packages) &&
+      stats.packages && !Array.isArray(stats.packages) && Object.keys(stats.packages).length >= stats.coverage.packages &&
+      stats.registry?.at(-1)?.[0] === stats.coverage.day && stats.compilers?.length && stats.categories?.length,
       'Incomplete schema 2 history');
   }
+  const gauge = (row: Point) => (row.length === 3 || row.length === 4) && count(row[1]) &&
+    (row[2] === null || count(row[2])) && (row[3] == null || count(row[3]));
+  for (const repo of repositories) {
+    assert(Array.isArray(repo?.points), 'Invalid repository history');
+    series(repo.points, gauge);
+    series(repo.monthly, gauge);
+    series(repo.weekly, row => row.length === 3 && row.slice(1).every(n => n === null || count(n)));
+    series(repo.development, row => row.length === 3 && count(row[1]) && (row[2] === null || count(row[2])));
+    if (repo.day) date(repo.day);
+    if (stats.schema === 2) {
+      assert(repo.day && (repo.points.at(-1) ?? repo.monthly?.at(-1))?.[0] === repo.day, 'Missing latest repository observation');
+    }
+    if (repo.details) date(repo.details.asOf);
+    if (repo.files != null) assert(counts(repo.files), 'Invalid release counters');
+    if (repo.baseline != null) assert(counts(repo.baseline), 'Invalid release baseline');
+    const tags = new Set<string>();
+    for (const release of repo.releases ?? []) {
+      assert(release.tag && !tags.has(release.tag), 'Invalid or duplicate release tag');
+      date(release.date);
+      tags.add(release.tag);
+    }
+  }
+  for (const pkg of Object.values(stats.packages ?? {})) {
+    if (stats.schema === 2) assert(pkg?.weekly?.length, 'Missing package observations');
+    if (pkg.nimonySince) date(pkg.nimonySince);
+    series(pkg.weekly, row => row.length === 5 && count(row[1]) && count(row[2]) &&
+      (row[3] === null || count(row[3])) && count(row[4]));
+    series(pkg.graph, row => row.length === 3 && Array.isArray(row[1]) && row[1].every(id => typeof id === 'string') && count(row[2]));
+  }
+  series(stats.registry, row => row.length === 3 && count(row[1]) && count(row[2]));
+  series(stats.compilers, row => row.length === 2 && counts(row[1]));
+  series(stats.categories, row => row.length === 2 && counts(row[1]));
+  if (stats.archive) {
+    assert(count(stats.archive.through) && stats.archive.through < Number(day.slice(0, 4)), 'Invalid archive year');
+    for (const years of Object.values(stats.archive.years)) {
+      assert(counts(years) && Object.keys(years).every(year => Number(year) < Number(day.slice(0, 4))), 'Invalid star archive');
+    }
+  }
+}
+
+export function readHistory(file?: string): Stats | undefined {
+  const deployment = file === undefined && process.env.NIMDIR_DEPLOY === '1';
+  file ??= process.env.NIMDIR_HISTORY;
+  if (deployment) {
+    assert(file === '.build/restored-stats.json' && !process.env.NIMDIR_SOURCE, 'Publication requires restored deployment history');
+  }
+  if (!file) return;
+  const saved: Stats & {initialize?: string} = JSON.parse(readFileSync(file, 'utf8'));
+  if (saved && Object.keys(saved).length === 1 && (saved.initialize === 'bootstrap' || saved.initialize === 'reset')) {
+    if (deployment && saved.initialize === 'reset') assert.equal(process.env.NIMDIR_RESET_HISTORY, '1', 'Unrequested history reset');
+    return;
+  }
+  validateSnapshot(saved, saved?.coverage?.day ?? '9999-12-31');
+  assert(Object.keys(saved.history).length > 0, 'Empty repository history');
   return saved;
 }
 
 // Only the current UTC day's observations may be replaced. The expected
 // historical prefix includes the same closing monthly gauges as the collector.
 export function validateHistory(previous: Stats | undefined, next: Stats, day: string) {
+  assert(!previous?.coverage?.day || previous.coverage.day <= day, 'History is newer than the build date');
+  validateSnapshot(next, day);
+  if (next.coverage) assert.equal(next.coverage.day, day, 'Stale package observations');
   if (!previous) return;
-  assert(!previous.coverage?.day || previous.coverage.day <= day, 'History is newer than the build date');
+  validateSnapshot(previous, day);
+  assert((next.schema ?? 1) >= (previous.schema ?? 1), 'History schema regressed');
+  assert((next.method ?? 1) >= (previous.method ?? 1), 'History method regressed');
   function preserved(key: string, before: DatedRow[] = [], after: DatedRow[] = []) {
     assert(Array.isArray(before) && Array.isArray(after), 'Invalid history rows: ' + key);
-    assert(!before.length || before[before.length - 1][0] <= day, 'Future observation: ' + key);
     const current = before.at(-1)?.[0] === day;
     if (current) assert.equal(after.at(-1)?.[0], day, 'Missing current observation: ' + key);
     const count = before.length - Number(current);
@@ -197,8 +277,8 @@ export function validateHistory(previous: Stats | undefined, next: Stats, day: s
   for (const [id, old] of Object.entries(previous.history)) {
     const repo = next.history[id];
     assert(repo, 'Missing repository history: ' + id);
-    assert((!old.day || old.day <= day) && (!old.points?.length || old.points[old.points.length - 1][0] <= day),
-      'Repository history is newer than the build: ' + id);
+    if (old.day) assert(repo.day >= old.day, 'Repository date regressed: ' + id);
+    if (old.details) assert(repo.details && repo.details.asOf >= old.details.asOf, 'Maintenance observations regressed: ' + id);
     const { points, monthly } = retain(old, day);
     preserved(id + '.points', points, repo.points);
     preserved(id + '.monthly', monthly, repo.monthly);

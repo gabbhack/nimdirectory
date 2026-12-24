@@ -119,6 +119,7 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     }));
     versions[1].requires = ['nim >= 2'];
     versions[1].builds = [{ compiler: '2.4.4', platform: 'Linux', docs: 'source', compiled: true, tests: null }];
+    versions[2].builds = versions[1].builds;
     const std = { ...versions[0], version: '2.2.4', compiler: '2.2.4' };
     const failed: Revision = { ...versions[0], status: 'failed', modules: [], diagnostic: 'No exports' };
     writeFileSync('.cache/docs.json', JSON.stringify({ schema: 1, std, projects: [
@@ -135,6 +136,13 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     const [pkg, documentedPair, documentedExternal] = result.packages;
     assert.equal(result.symbols.filter(s => s.id === 'demo').length, 3);
     assert.equal(pkg.docVersions.length, 3);
+    assert.deepEqual(pkg.builds.map(b => b.version).sort(), ['2.0.0', 'devel']);
+    assert.equal(pkg.builds[0].commit, pkg.builds[1].commit);
+    for (const rev of pkg.docVersions) {
+      const overview = readFileSync('dist' + rev.url + 'index.html', 'utf8');
+      assert.ok(overview.includes('href="' + rev.url + 'm-'));
+      assert.ok(overview.includes('aria-current="page">' + rev.version));
+    }
     assert.equal(pkg.docUrl, '/docs/demo/latest/');
     assert.equal(pkg.coverage, 67);
     assert.equal(documentedExternal.docStatus, 'external');
