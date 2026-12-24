@@ -256,15 +256,20 @@ export function buildDocs(
   if (cache.std?.version === '2.2.4' && std.version !== cache.std.version) versions.push(cache.std);
   const library = { id: 'std', name: 'Standard library', url: 'https://github.com/nim-lang/Nim' };
   const projects = [{ ...library, ...render(origin, library, { versions }) }];
-  const records = Map.groupBy(cache.projects, (p) => p.id);
+  const byId = new Map(source.map((p) => [p.id, p]));
+  const documented = new Map<string, DocumentedPackage>();
+  // Symbol ties follow the documentation snapshot, independently of Pagefind's ID order.
+  for (const record of cache.projects) {
+    const pkg = byId.get(record.id);
+    if (!pkg || pkg.id === 'std' || documented.has(pkg.id) || !record.versions.length) continue;
+    if (repository(pkg).repo?.toLowerCase() !== record.repo.toLowerCase()) continue;
+    const project = { ...pkg, ...render(origin, pkg, record) };
+    projects.push(project);
+    documented.set(pkg.id, project);
+  }
   const packages = source.map((pkg): DocumentedPackage => {
-    const repo = repository(pkg).repo?.toLowerCase();
-    const record = records.get(pkg.id)?.find((r) => repo === r.repo.toLowerCase() && r.versions.length);
-    if (record && pkg.id !== 'std') {
-      const project = { ...pkg, ...render(origin, pkg, record) };
-      projects.push(project);
-      return project;
-    }
+    const project = documented.get(pkg.id);
+    if (project) return project;
     const docUrl = webUrl(pkg.docs);
     return {
       ...pkg,
@@ -280,6 +285,14 @@ export function buildDocs(
   writeDocsIndex(origin, projects);
   const symbols = projects.flatMap((p) => p.symbols);
   write('/js/symbols.json', symbols);
+  // Package cards show the first declaration of a name. Leave overloads and signatures to API search.
+  const links = [...documented.values()].flatMap((p) =>
+    Array.from(
+      Map.groupBy(p.symbols, (s) => s.name),
+      ([name, [{ kind, url }]]) => ({ id: p.id, name, kind, url }),
+    ),
+  );
+  write('/js/symbolLinks.json', links);
   const hosted = projects
     .filter((p) => p.id !== 'std' && p.symbols.length)
     .sort((a, b) => a.name.localeCompare(b.name));

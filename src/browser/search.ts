@@ -1,6 +1,6 @@
 import { autocomplete } from './autocomplete.ts';
 import { nimVersion, parseQuery } from './discover-search.ts';
-import type { ApiSymbol } from './docs-search.ts';
+import type { ApiSymbol, SymbolLink } from './docs-search.ts';
 import type { Example } from './discover-examples.ts';
 import type * as Discovery from './discover.ts';
 import { fullCatalog, initialCatalog, type Package } from './search/catalog.ts';
@@ -28,7 +28,7 @@ let discover: typeof Discovery;
 let matches: (Package | ApiSymbol | Example)[] = [];
 let params: URLSearchParams, timer: ReturnType<typeof setTimeout>;
 let view: View, term: string;
-const apiHits = new Map<string, ApiSymbol>();
+const apiHits = new Map<string, SymbolLink>();
 let textHits = new Map<Package, Hit>();
 let showingInitial = false;
 let revision = 0;
@@ -184,7 +184,7 @@ async function render(typing = false) {
       const { readme, api, examples, warnings } = result;
       let rows = result.packages;
       textHits = result.textHits;
-      for (const sym of api || []) if (!apiHits.has(sym.id)) apiHits.set(sym.id, sym);
+      for (const sym of api ?? result.links ?? []) if (!apiHits.has(sym.id)) apiHits.set(sym.id, sym);
       if (filtered) {
         const counts = (key: 'examples' | 'symbols') =>
           q ? undefined : rows.reduce((sum, p) => sum + (p[key] || 0), 0);

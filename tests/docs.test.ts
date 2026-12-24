@@ -287,6 +287,13 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     assert.match(html, /&lt;img onerror=bad&gt;/);
     assert.doesNotMatch(html.slice(html.indexOf('<article>')), /<img/);
     const symbols: ApiSymbol[] = JSON.parse(readFileSync('dist/js/symbols.json', 'utf8'));
+    assert.deepEqual([...new Set(symbols.map((s) => s.id))], ['std', 'pair', 'demo']);
+    const links: Pick<ApiSymbol, 'id' | 'name' | 'kind' | 'url'>[] = JSON.parse(read('/js/symbolLinks.json'));
+    assert.deepEqual(
+      links.filter((s) => s.name === 'readValue').map((s) => s.id),
+      ['pair', 'demo'],
+    );
+    assert(!links.some((s) => s.id === 'std' || 'signature' in s));
     assert.equal(symbols.filter((s) => s.id === 'demo').length, 3);
     assert.ok(symbols.every((s) => !s.signature.includes('<span class="hljs-')));
     const json = symbols.find((s) => s.id === 'std' && s.name === 'parseJson');
