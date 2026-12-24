@@ -51,3 +51,4 @@
 - [threading](https://nimble.eu.org/docs/threading/latest/index.md): [devel](https://nimble.eu.org/docs/threading/devel/index.md) (source)
 - [nimony\~aoughwl\~css](https://nimble.eu.org/docs/nimony~aoughwl~css/latest/index.md): [devel](https://nimble.eu.org/docs/nimony~aoughwl~css/devel/index.md) (source)
 - [nimony\~aoughwl\~aowlui](https://nimble.eu.org/docs/nimony~aoughwl~aowlui/latest/index.md): [devel](https://nimble.eu.org/docs/nimony~aoughwl~aowlui/devel/index.md) (source)
+- [nimwave](https://nimble.eu.org/docs/nimwave/latest/index.md): [devel](https://nimble.eu.org/docs/nimwave/devel/index.md) (source), [1.2.1](https://nimble.eu.org/docs/nimwave/1.2.1/index.md) (source), [1.2.0](https://nimble.eu.org/docs/nimwave/1.2.0/index.md) (source)
