@@ -139,8 +139,9 @@ export async function testProgressiveSearch(page: Page) {
   const repo = page.locator('[data-package=canvas] .repo');
   const visibleFocus = () =>
     repo.evaluate((a) => {
-      const { top, bottom } = a.getBoundingClientRect();
-      return a.matches(':focus-visible') && top >= 0 && bottom <= innerHeight;
+      const { top, bottom, left, width } = a.getBoundingClientRect();
+      const target = document.elementFromPoint(left + width / 2, bottom - 1);
+      return a.matches(':focus-visible') && top >= 0 && bottom <= innerHeight && a.contains(target);
     });
   // Place the focused link at the bottom before another card and then the excerpt arrive.
   const viewport = await page.evaluate(() => ({ width: innerWidth, height: innerHeight }));
@@ -151,6 +152,13 @@ export async function testProgressiveSearch(page: Page) {
   await page.locator('[data-package=jsonlite]').waitFor();
   assert(await visibleFocus());
   assert.equal(await page.locator('body').getAttribute('data-reads'), '1');
+  // Open the tray without moving focus and place the link just above it.
+  await page.evaluate(() => {
+    document.querySelector<HTMLButtonElement>('[data-compare=canvas]')!.click();
+    scrollBy(0, document.getElementById('compare-tray')!.getBoundingClientRect().height);
+  });
+  assert(await page.locator('#compare-tray').isVisible());
+  assert(await visibleFocus());
   await page.evaluate(() => dispatchEvent(new Event('show-excerpt')));
   await page.locator('.excerpt').waitFor();
   assert(await visibleFocus());
@@ -172,6 +180,7 @@ export async function testProgressiveSearch(page: Page) {
   assert.equal(await page.evaluate(() => getSelection()?.toString()), selected);
   assert.equal(await page.locator(':focus').getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
   assert.equal(await page.locator('body').getAttribute('data-reads'), '1');
+  await page.locator('#compare-tray button').click();
   await page.locator('a[data-view=api]').click();
   await page.locator('.symbol').first().waitFor();
   await page.locator('a[data-view=packages]').click();
