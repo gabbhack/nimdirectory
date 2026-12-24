@@ -1,6 +1,6 @@
 import { Schema } from 'effect';
 import { readFileSync, mkdirSync, renameSync, writeFileSync } from 'node:fs';
-import { directDependencies, packageId, type Package } from './packages.ts';
+import { directDependencies, packageId, parseDependency, type Package } from './packages.ts';
 import { validId, validName } from '../src/browser/package-id.ts';
 import { decodeStats, type Stats } from './history.ts';
 import { details } from './history-schema.ts';
@@ -149,13 +149,19 @@ export function decodeSnapshot(value: unknown, origin: string): Snapshot {
     if (
       p.requires.length !== p.dependencies.length ||
       (!p.hasManifest && p.dependencies.length > 0) ||
-      p.dependencies.some(
-        (dep, j) =>
+      p.dependencies.some((dep, j) => {
+        const parsed = parseDependency(dep.raw);
+        return (
           dep.raw !== p.requires[j] ||
+          dep.text !== dep.raw ||
+          dep.name !== parsed.name ||
+          dep.constraint !== parsed.constraint ||
+          dep.kind !== (dep.id.toLowerCase() === 'nim' ? 'compiler' : parsed.kind) ||
           dep.id !== (dep.resolvedId ?? '') ||
           dep.id === p.id ||
-          (dep.id && !reverse.has(dep.id)),
-      )
+          (dep.id && !reverse.has(dep.id))
+        );
+      })
     )
       throw Error('Invalid snapshot edge: ' + p.id);
     const { resolved, unresolved } = directDependencies(p.dependencies);
