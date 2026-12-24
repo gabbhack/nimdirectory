@@ -1,3 +1,4 @@
+import { readPage } from '../src/templates/page.ts';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
@@ -8,7 +9,7 @@ import { parsePackages } from '../scripts/packages.ts';
 import type { Stats } from '../scripts/history.ts';
 import type { FeaturedPackage } from '../scripts/compare.ts';
 import { badge, feeds, publish } from '../scripts/publish.ts';
-import { write } from '../scripts/site.ts';
+import { beginPages, write } from '../scripts/site.ts';
 
 test('escape untrusted badges and reject paths outside the generated site', () => {
   const svg = badge('Nim', '>= "2" & <script>\u0001');
@@ -22,6 +23,7 @@ test('RSS and Atom share the newest dated entries and stable identifiers', () =>
   const cwd = process.cwd();
   try {
     process.chdir(dir);
+    beginPages();
     const item = { date: '2026-02-01', title: '<release>', description: 'A & B', url: '/pkg/p.html', id: '/pkg/p.html#v1' };
     feeds({ origin: 'https://example.org', day: '2026-02-02' }, '/feed/pkg/p', 'A & B',
       [item, { ...item, date: '2026-02-03', title: 'Future' }, { ...item, date: '2026-02-02', title: 'Today', id: '/pkg/p.html#v2' }]);
@@ -42,6 +44,7 @@ test('RSS and Atom share the newest dated entries and stable identifiers', () =>
 test('versions, feeds and analytics share merged releases and keep the latest development sample', t => {
   const cwd = process.cwd(), dir = mkdtempSync(join(tmpdir(), 'nim-publish-'));
   process.chdir(dir);
+  beginPages();
   t.after(() => { process.chdir(cwd); rmSync(dir, { recursive: true, force: true }); });
 
   const day = '2026-03-01';
@@ -56,7 +59,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
   const result = buildInsights({ day, stats, packages: [demo], byId: new Map([[demo.id, demo]]) });
   result.packages.forEach(Object.freeze);
   const panels = publish({ day, stats, origin: 'https://directory.example', packages: result.packages }, result);
-  const read = (file: string) => readFileSync('dist/' + file, 'utf8');
+  const read = (file: string) => file.endsWith('.html') ? readPage('/' + file).content : readFileSync('dist/' + file, 'utf8');
   assert.deepEqual(JSON.parse(read('api/v1/packages/demo/versions.json')).releases, releases);
   assert.deepEqual(panels.get('demo')?.versions, ['/versions/demo/new.html', '/versions/demo/old.html']);
   assert.match(read('versions/demo/new.html'), />0 release asset downloads</);
