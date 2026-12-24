@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Effect } from 'effect';
+import hljs from 'highlight.js';
 import { httpLive } from '../scripts/files.ts';
 import { prepare, manifestFields } from '../scripts/prepare.ts';
 import {
@@ -31,6 +32,16 @@ const loadRegistry = (...args: Parameters<typeof registry>) =>
   Effect.runPromise(Effect.provide(registry(...args), httpLive));
 const source = repository({ url: 'https://github.com/example/library.git?subdir=bindings/nim' });
 const render = (text: string) => renderReadme({ name: 'README.md', text }, source);
+
+test('one failed README preview leaves the other packages available', (t) => {
+  const warning = t.mock.method(console, 'warn', () => {});
+  t.mock.method(hljs, 'highlight', () => {
+    throw Error('failed to highlight');
+  });
+  assert.equal(render('```nim\necho 1\n```'), '');
+  assert.equal(warning.mock.callCount(), 1);
+  assert.match(render('# Next'), /<h1/);
+});
 
 test('rewrite relative URLs including subdirectories, preserve absolute links and anchors', () => {
   assert.equal(source.path, 'bindings/nim/');
