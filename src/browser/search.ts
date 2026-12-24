@@ -36,7 +36,6 @@ let showSuggestions = false;
 
 async function appendBatch(size = batchSize, repaint = false) {
   const focused = repaint && document.activeElement?.closest<HTMLElement>('.card');
-  const keepVisible = focused ? trackKeyboardFocus() : undefined;
   const start = repaint ? 0 : results.childElementCount;
   if (repaint) {
     visible.disconnect();
@@ -77,7 +76,6 @@ async function appendBatch(size = batchSize, repaint = false) {
     const index = cards.indexOf(focused);
     focused.before(...cards.slice(0, index));
     focused.after(...cards.slice(index + 1));
-    keepVisible?.();
   } else {
     if (focused) focused.remove();
     results.append(...cards);
@@ -190,6 +188,7 @@ async function render(typing = false) {
       let rows = result.packages;
       textHits = result.textHits;
       for (const sym of api ?? result.links ?? []) if (!apiHits.has(sym.id)) apiHits.set(sym.id, sym);
+      const keepVisible = trackKeyboardFocus();
       if (filtered) {
         const counts = (key: 'examples' | 'symbols') =>
           q ? undefined : rows.reduce((sum, p) => sum + (p[key] || 0), 0);
@@ -218,6 +217,7 @@ async function render(typing = false) {
             : '';
       if (warnings.length) status.textContent += ' · ' + warnings.join(' · ');
       const fragments = appendBatch(batchSize, true);
+      keepVisible?.();
       const canSuggest = () =>
         q &&
         suggestNow &&
