@@ -160,6 +160,8 @@ test('asset totals never compare an incomplete month with complete monthly histo
     ['2021-08', 97],
     ['2024-02', 58],
   ]);
+  assert.deepEqual(trend(data, 'downloads', '3y', '2024-08-01', true), monthly());
+  assert.deepEqual(trend(data, 'downloads', '3y', '2024-08-02', true), [['2024-02', 58]]);
   data.points[2][2] = null;
   assert.deepEqual(monthly(), [['2021-08', 97]]);
 });

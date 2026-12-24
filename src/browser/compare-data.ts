@@ -150,8 +150,10 @@ export function trend(
   monthlyDownloads = false,
 ): Point[] {
   const start = period === 'all' ? '' : String(Number(day.slice(0, 4)) - parseInt(period)) + day.slice(4);
-  const range = (point: Observation): point is Point =>
-    point[0] >= start && point[0] <= day && point[1] != null && Number.isFinite(point[1]) && point[1] >= 0;
+  const range = (point: Observation): point is Point => {
+    const date = point[0].length === 7 ? point[0] + '-01' : point[0];
+    return date >= start && date <= day && point[1] != null && Number.isFinite(point[1]) && point[1] >= 0;
+  };
   let points: Observation[];
   if (metric === 'dependents' || metric === 'active') {
     points = pkg.weekly.map(([date, all, active, , method]) => [date, metric === 'active' ? active : all, method]);
