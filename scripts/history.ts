@@ -126,6 +126,10 @@ interface HistoryContext {
   day: string;
 }
 
+function dependencyIds(pkg: Package) {
+  return new Set(pkg.dependencies.filter((d) => d.kind !== 'compiler' && d.id).map((d) => d.id));
+}
+
 export function updatePackageHistory<T extends HistoryContext>(context: T) {
   const { byId, day } = context;
   const cutoff = new Date(Date.parse(day) - 364 * 86400000).toISOString().slice(0, 10);
@@ -150,6 +154,15 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     resolved: 0,
     maintenance: 0,
   };
+  // A stale manifest must not lock a spurious gain or loss into the first sample of the week.
+  const uncertain = new Set<string>();
+  for (const pkg of context.packages) {
+    if (pkg.cachedManifestAt === undefined) continue;
+    const previous = packageHistory[pkg.id]?.graph?.at(-1)?.[1] ?? [];
+    const cached = dependencyIds(pkg);
+    for (const id of previous) if (!cached.has(id)) uncertain.add(id);
+    for (const id of cached) if (!previous.includes(id)) uncertain.add(id);
+  }
   let nimony = 0,
     registered = 0;
   const packages = context.packages.map((pkg) => {
@@ -175,17 +188,19 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     packageHistory[pkg.id] = saved;
     if (pkg.nimony) saved.nimonySince ??= day;
     const adoption = consumers(pkg, byId, cutoff, day);
-    const sameMethod = saved.weekly?.at(-1)?.[4] === method;
-    saved.weekly = record(
-      saved.weekly,
-      [day, pkg.dependents.length, adoption.active, adoption.owners, method],
-      sameMethod ? week : undefined,
-    );
+    if (!saved.weekly?.length || !uncertain.has(pkg.id)) {
+      const sameMethod = saved.weekly?.at(-1)?.[4] === method;
+      saved.weekly = record(
+        saved.weekly,
+        [day, pkg.dependents.length, adoption.active, adoption.owners, method],
+        sameMethod ? week : undefined,
+      );
+    }
     if (pkg.hasManifest && pkg.cachedManifestAt === undefined) {
       coverage.manifests++;
       coverage.dependencies += pkg.declaredDirect;
       coverage.resolved += pkg.resolvedDirect;
-      const ids = [...new Set(pkg.dependencies.filter((d) => d.kind !== 'compiler' && d.id).map((d) => d.id))].sort();
+      const ids = [...dependencyIds(pkg)].sort();
       const last = saved.graph?.at(-1);
       if (
         !last ||
