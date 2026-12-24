@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { beginPages, origin, page, write } from '../scripts/site.ts';
+import { beginPages, copyAssets, origin, page, write } from '../scripts/site.ts';
 import { renderPreviews } from '../scripts/previews.ts';
 import { readPage } from '../src/templates/page.ts';
 
@@ -44,4 +44,19 @@ test('a generated JPEG cannot replace an existing preview', async t => {
   mkdirSync('dist/previews', { recursive: true });
   writeFileSync('dist/previews/directory.jpg', 'existing');
   await assert.rejects(renderPreviews([]), /Duplicate site path/);
+});
+
+test('Astro assets can share an existing directory but never overwrite an export', t => {
+  const cwd = process.cwd();
+  const root = mkdtempSync(join(tmpdir(), 'nim-assets-'));
+  process.chdir(root);
+  t.after(() => { process.chdir(cwd); rmSync(root, { force: true, recursive: true }); });
+  mkdirSync('dist/js', { recursive: true });
+  mkdirSync('.build/html/js', { recursive: true });
+  writeFileSync('dist/js/index.json', 'export');
+  writeFileSync('.build/html/js/page.js', 'script');
+  copyAssets();
+  assert.equal(readFileSync('dist/js/page.js', 'utf8'), 'script');
+  assert.throws(copyAssets, { code: 'EEXIST' });
+  assert.equal(readFileSync('dist/js/index.json', 'utf8'), 'export');
 });
