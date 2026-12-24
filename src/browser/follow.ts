@@ -27,21 +27,27 @@ async function start() {
   let index: Index | null = null,
     request: Promise<Index | void> | null;
 
-  let lastWrite: { before: string | null; after: string } | undefined;
+  interface Write {
+    before: string | null;
+    after: string;
+    edit: Edit;
+  }
+  let lastWrite: Write | undefined;
 
   function load(raw = localStorage.getItem(key)) {
     return readLibrary(raw === null ? { version: 1, following: {}, collections: {} } : JSON.parse(raw));
   }
 
   // Re-read inside the lock so visits, imports and clicks in other tabs compose.
-  async function save(edit: Edit, message = '') {
+  async function save(edit: Edit, message = '', replay?: { write: Write; incoming: string }) {
     function commit() {
       const before = localStorage.getItem(key);
-      const data = load(before);
-      if (edit(data) === false) return false;
+      if (replay && (lastWrite !== replay.write || before !== replay.write.after)) return false;
+      const data = load(replay?.incoming ?? before);
+      if (edit(data) === false && !replay) return false;
       const json = JSON.stringify(readLibrary(data));
       localStorage.setItem(key, json);
-      if (before !== json) lastWrite = { before, after: json };
+      if (before !== json) lastWrite = { before, after: json, edit };
       report(message);
       return true;
     }
@@ -57,12 +63,15 @@ async function start() {
   }
 
   function unfollow(id: string) {
+    let confirmed = false;
     return save((data) => {
       if (
+        !confirmed &&
         Object.values(data.collections).some((ids) => ids.includes(id)) &&
         !confirm('Unfollow ' + id + ' and remove it from all collections?')
       )
         return false;
+      confirmed = true;
       forget(data, id);
     });
   }
@@ -131,30 +140,11 @@ async function start() {
   }
   addEventListener('storage', (event) => {
     if (event.key && event.key !== key) return;
-    const pending = lastWrite;
-    lastWrite = undefined;
-    // A renderer can acquire the lock before it sees the preceding tab's storage event.
-    // Apply subscription changes only when both writes read the same library.
-    if (pending && event.key === key && event.oldValue === pending.before && event.newValue) {
-      const incoming = event.newValue;
-      void save((data) => {
-        if (JSON.stringify(data) !== pending.after) return false;
-        const previous = load(pending.before);
-        const other = load(incoming);
-        let changed = false;
-        for (const id of Object.keys(previous.following)) {
-          if (other.following[id] || !data.following[id]) continue;
-          forget(data, id);
-          changed = true;
-        }
-        for (const [id, seen] of Object.entries(other.following)) {
-          if (previous.following[id] || data.following[id]) continue;
-          data.following[id] = seen;
-          changed = true;
-        }
-        if (!changed) return false;
-      });
-    }
+    // Web Locks can pass to a renderer before it sees the preceding storage event.
+    // Reapply our edit to that earlier write only while both share the same base.
+    if (lastWrite && event.key === key && event.oldValue === lastWrite.before && event.newValue) {
+      void save(lastWrite.edit, '', { write: lastWrite, incoming: event.newValue });
+    } else lastWrite = undefined;
     refresh();
   });
   function show() {
