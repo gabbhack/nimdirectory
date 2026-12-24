@@ -47,6 +47,7 @@ export const decodeRows = Schema.decodeUnknownSync(Schema.NonEmptyArray(Schema.S
 })));
 
 export const decodeTopics = Schema.decodeUnknownEffect(Schema.fromJsonString(Schema.Struct({
+  incomplete_results: Schema.optional(Schema.Boolean),
   items: Schema.Array(Schema.Struct({
     name: Schema.String, html_url: Schema.String, description: Schema.NullOr(Schema.String),
     license: Schema.NullOr(Schema.Struct({ spdx_id: Schema.NullOr(Schema.String) })),
@@ -83,9 +84,9 @@ export const decodeMetadata = Schema.decodeUnknownSync(Schema.Struct({
   defaultBranchRef: Schema.optional(Schema.NullOr(Schema.Struct({
     target: Schema.Struct({ oid, committedDate: Schema.String }),
   }))),
-  tree: Schema.optional(Schema.NullOr(Schema.Struct({ entries: Schema.mutable(Schema.Array(
+  tree: Schema.NullOr(Schema.Struct({ entries: Schema.mutable(Schema.Array(
     Schema.Struct({ name: Schema.String, oid, type: Schema.String }),
-  )) }))),
+  )) })),
 }));
 const blob = Schema.optional(Schema.NullOr(Schema.Struct({
   oid, text: Schema.NullOr(Schema.String), isTruncated: Schema.optional(Schema.Boolean),

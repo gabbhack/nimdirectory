@@ -132,7 +132,8 @@ test('count replies by other people and distinct contributors without retaining 
 
 test('pin commit pages to a public repository and keep the last successful aggregate on outage', async t => {
   const pkg = { name: 'lib', stars: 1, source: { repo: 'team/lib' }, github: { id: 7, name: 'team/lib', created: day,
-    count: 0, issues: 0, pulls: 0, releases: [], commit: 'head' } };
+    count: 0, issues: 0, pulls: 0, commit: 'head',
+    releases: [{ tag: 'v1', date: '2026-01-15', publishedAt: '2026-01-15T12:00:00Z', files: {} }] } };
   const history: Stats['history'] = { 7: { day, points: [] } };
   const data = repo();
   const more = repo();
@@ -146,12 +147,37 @@ test('pin commit pages to a public repository and keep the last successful aggre
   assert.equal(calls.length, 2);
   assert.equal(calls[0].length, 2);
   assert.match(calls[1][0], /after:"cursor"/);
+  for (const [i, count] of [5, 1].entries()) {
+    const windows = calls[i][0].match(/history\([^)]*\)/g);
+    assert.equal(windows?.length, count);
+    for (const window of windows ?? []) assert.match(window, /since:"[^"]+",until:"2026-01-31T23:59:59\.999Z"/);
+  }
   const saved = history[7].details;
   assert.equal(saved?.development?.contributors, 2);
   t.mock.method(console, 'warn', () => {});
   for (const lookup of [async () => { throw Error('quota'); }, async () => ({ p0: { ...repo(), visibility: 'PRIVATE' }, rateLimit: { remaining: 50 } })]) {
     await collectDetails([pkg], history, '2026-02-01', lookup);
     assert.equal(history[7].details, saved);
+  }
+});
+
+test('out-of-window commits on any page leave prior maintenance details intact', async () => {
+  const pkg = { name: 'lib', stars: 1, source: { repo: 'team/lib' }, github: { id: 7, name: 'team/lib', created: day,
+    count: 0, issues: 0, pulls: 0, releases: [], commit: 'head' } };
+  const last = summarize(repo(), '2026-01-30');
+  for (const date of ['2026-02-01', '2024-01-01', 'invalid']) {
+    for (const page of [1, 2]) {
+      const history = { 7: { day, points: [], details: last } };
+      const first = repo(), bad = repo();
+      first.defaultBranchRef.target.history.pageInfo = { hasNextPage: true, endCursor: 'more' };
+      bad.defaultBranchRef.target.history.nodes[0] = commit(date, 'A');
+      let calls = 0;
+      await collectDetails([pkg], history, day, async () => ({
+        p0: ++calls === page ? bad : first, rateLimit: { remaining: 500 },
+      }));
+      assert.equal(calls, page);
+      assert.equal(history[7].details, last);
+    }
   }
 });
 

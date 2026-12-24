@@ -36,6 +36,16 @@ test('snapshot replay needs no source files, compiler or network and failed buil
   assert.throws(() => decodeSnapshot({ ...snapshot, schema: 99 }, origin));
   assert.throws(() => decodeSnapshot({ ...snapshot, packages: snapshot.packages.slice(1) }, origin));
   assert.throws(() => decodeSnapshot(snapshot, 'https://other.invalid'));
+  const target = snapshot.packages.find(p => p.id === 'colors');
+  const dep = snapshot.packages.find(p => p.id === 'canvas')?.dependencies.find(d => d.id === 'colors');
+  assert(target && dep);
+  dep.resolvedId = 'unknown';
+  assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot edge/);
+  dep.id = 'unknown';
+  assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot edge/);
+  dep.id = dep.resolvedId = 'colors';
+  target.dependents[0].id = 'unknown';
+  assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot edge/);
   assert.throws(() => buildTime('2026-02-31T00:00:00Z'));
 });
 

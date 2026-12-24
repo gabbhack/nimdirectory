@@ -19,8 +19,12 @@ function median(values: (number | null | undefined)[]) {
   return Math.round((sorted[mid] + sorted[sorted.length - 1 - mid]) * 5) / 10;
 }
 
+function historyRange(day: string, since: string) {
+  return `since:${JSON.stringify(since)},until:"${day}T23:59:59.999Z"`;
+}
+
 function commits(day: string, cursor: string | null = null) {
-  return `history(first:100,after:${JSON.stringify(cursor)},since:"${start(day, 730)}"){
+  return `history(first:100,after:${JSON.stringify(cursor)},${historyRange(day, start(day, 730))}){
     pageInfo{hasNextPage endCursor} nodes{committedDate author{user{id}}}}`;
 }
 
@@ -31,10 +35,10 @@ function fields(day: string, release?: string) {
   return `databaseId
     defaultBranchRef{target{... on Commit{
       oid
-      month:history(since:"${start(day, 30)}"){totalCount}
-      quarter:history(since:"${start(day, 90)}"){totalCount}
-      year:history(since:"${start(day, 365)}"){totalCount}
-      ${release ? `released:history(since:${JSON.stringify(release)}){totalCount}` : ''}
+      month:history(${historyRange(day, start(day, 30))}){totalCount}
+      quarter:history(${historyRange(day, start(day, 90))}){totalCount}
+      year:history(${historyRange(day, start(day, 365))}){totalCount}
+      ${release ? `released:history(${historyRange(day, release)}){totalCount}` : ''}
       ${commits(day)}
     }}}
     oldest:issues(first:1,states:OPEN,orderBy:{field:CREATED_AT,direction:ASC}){nodes{createdAt}}
@@ -107,6 +111,7 @@ export function summarize(repo: Repository, day: string) {
 // The last successful aggregate and its date survive quota or service errors.
 export async function collectDetails(packages: ObservedPackage[], history: Stats['history'], day: string,
     lookup: typeof githubData = githubData, signal?: AbortSignal) {
+  const earliest = Date.parse(start(day, 730)), tomorrow = Date.parse(day) + dayMs;
   const pending = new Map<number, ObservedPackage>();
   for (const pkg of packages) {
     const id = pkg.github.id;
@@ -116,6 +121,7 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
   const ordered = [...pending.values()].sort((a, b) => last(a).localeCompare(last(b)) || b.stars - a.stars);
   let extra = 20;
   for (let i = 0; i < Math.min(ordered.length, 160); i += 4) {
+    signal?.throwIfAborted();
     const batch = ordered.slice(i, i + 4);
     const queries = batch.map((pkg, j) => {
       const latest = pkg.github.releases.map(r => r.publishedAt).filter(Boolean).sort().at(-1);
@@ -125,6 +131,7 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
       let data = await lookup([...queries, 'rateLimit{remaining}'], signal);
       const results = new Map<SourcePackage, Repository>();
       for (let page = 1; ; page++) {
+        signal?.throwIfAborted();
         const next = [];
         for (const [j, pkg] of batch.entries()) {
           const value = data[`p${j}`];
@@ -134,6 +141,10 @@ export async function collectDetails(packages: ObservedPackage[], history: Stats
           if (repo.visibility !== 'PUBLIC' || repo.databaseId !== pkg.github.id ||
               repo.defaultBranchRef?.target.oid !== pkg.github.commit) continue;
           const rows = repo.defaultBranchRef?.target.history;
+          if (rows && !rows.nodes.every(({ committedDate }) => {
+            const time = Date.parse(committedDate);
+            return time >= earliest && time < tomorrow && committedDate.slice(0, 10) === new Date(time).toISOString().slice(0, 10);
+          })) continue;
           if (first) results.set(pkg, first);
           else {
             const previous = results.get(pkg)?.defaultBranchRef?.target.history;

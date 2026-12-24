@@ -43,6 +43,7 @@ test('GitHub isolates a cold file batch and rejects private, moved, mismatched a
     if (calls.length === 1) return Object.fromEntries(fields.map((_, i) => [`p${i}`, meta(i)]));
     if (calls.length === 3) return { p0: null };
     return {
+      ...Object.fromEntries(Array.from({ length: 30 }, (_, j) => [`pfile${j}`, null])),
       pfile0: { ...contents(0), visibility: 'PRIVATE' },
       pfile1: { ...contents(1), databaseId: 99 },
       pfile2: { ...contents(2), readme: contents(3).readme },
@@ -73,4 +74,17 @@ test('GitHub ignores unrelated tree names and accepts both Git object hash lengt
     ? { p0: { ...meta(7), tree: { entries: [{ ...file(3), name: 'other файл' }, object] } } }
     : { pfile0: { ...contents(7), readme: { oid: object.oid, text: '# New' } } });
   assert.equal(pkg[0].readme?.text, '# New');
+});
+
+test('GitHub distinguishes omitted tree and requested blob fields from confirmed absence', async () => {
+  await assert.rejects(enrichBatch(packages(1), new Map(), async () => ({ p0: { ...meta(1), tree: undefined } })));
+  await enrichBatch(packages(1), new Map(), async () => ({ p0: { ...meta(1), tree: null } }));
+  for (const pfile0 of [undefined, { ...contents(1), readme: undefined }]) {
+    await assert.rejects(enrichBatch(packages(1), new Map(), async fields => fields[0].startsWith('p0:')
+      ? { p0: meta(1) } : { pfile0 }));
+  }
+  for (const pfile0 of [null, { ...contents(1), readme: null }]) {
+    await enrichBatch(packages(1), new Map(), async fields => fields[0].startsWith('p0:')
+      ? { p0: meta(1) } : { pfile0 });
+  }
 });

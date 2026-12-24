@@ -60,7 +60,10 @@ export function decodeSnapshot(value: unknown, origin: string): Snapshot {
   const stats = decodeStats(raw.stats, day);
   const packages = raw.packages;
   if (!packages.length || packages.length !== stats.coverage?.packages) throw Error('Incomplete snapshot');
+  const ids = new Set(packages.map(p => p.id));
   for (const [i, p] of packages.entries()) {
+    if (p.dependencies.some(dep => dep.id !== (dep.resolvedId ?? '') || (dep.id && !ids.has(dep.id))) ||
+        p.dependents.some(dep => !ids.has(dep.id))) throw Error('Invalid snapshot edge: ' + p.id);
     if (p.id !== packageId(p) || (i && p.id <= packages[i - 1].id) || !stats.packages?.[p.id] ||
         p.declaredDirect !== p.resolvedDirect + p.unresolvedDirect) throw Error('Invalid snapshot package: ' + p.id);
   }
