@@ -29,13 +29,23 @@ export interface GraphNode {
 
 // Keep the build-time footprint and the interactive explorer on the same edges.
 export function dependencyGraph(packages: Manifest[]) {
-  const graph = new Map(packages.map((p): [string, GraphNode] => [p.id, {
-    id: p.id, label: p.unlisted ? p.owner + '/' + p.name : p.name,
-    aliases: p.aliases, archived: p.archived, missing: p.missingRepo,
-    manifest: p.hasManifest ?? Boolean(p.manifestName || p.manifest || p.dependencies.length),
-    declaredDirect: p.declaredDirect, unresolvedDirect: p.unresolvedDirect,
-    requires: [], usedBy: [],
-  }]));
+  const graph = new Map(
+    packages.map((p): [string, GraphNode] => [
+      p.id,
+      {
+        id: p.id,
+        label: p.unlisted ? p.owner + '/' + p.name : p.name,
+        aliases: p.aliases,
+        archived: p.archived,
+        missing: p.missingRepo,
+        manifest: p.hasManifest ?? Boolean(p.manifestName || p.manifest || p.dependencies.length),
+        declaredDirect: p.declaredDirect,
+        unresolvedDirect: p.unresolvedDirect,
+        requires: [],
+        usedBy: [],
+      },
+    ]),
+  );
   for (const p of packages) {
     const node = graph.get(p.id)!;
     for (const { id = '', text, kind } of p.dependencies) {
@@ -49,10 +59,20 @@ export function dependencyGraph(packages: Manifest[]) {
 }
 
 export function footprint(graph: Map<string, GraphNode>, root: string, direction: 'requires' | 'usedBy' = 'requires') {
-  const direct = new Set(graph.get(root)![direction].map(([id]) => id).filter(Boolean));
+  const direct = new Set(
+    graph
+      .get(root)!
+      [direction].map(([id]) => id)
+      .filter(Boolean),
+  );
   direct.delete(root);
-  const depths = new Map<string, number>(), stack = new Set<string>(), cycles: string[][] = [], unresolved = new Set<string>();
-  const archived: string[] = [], missing = new Set<string>(), unknown: string[] = [];
+  const depths = new Map<string, number>(),
+    stack = new Set<string>(),
+    cycles: string[][] = [],
+    unresolved = new Set<string>();
+  const archived: string[] = [],
+    missing = new Set<string>(),
+    unknown: string[] = [];
   function visit(id: string): number {
     if (depths.has(id)) return depths.get(id)!;
     if (stack.has(id)) {
@@ -77,21 +97,37 @@ export function footprint(graph: Map<string, GraphNode>, root: string, direction
   const depth = visit(root);
   depths.delete(root);
   return {
-    all: new Set(depths.keys()), direct: direct.size, transitive: depths.size - direct.size,
-    depth: cycles.length ? null : depth, archived, missing, unresolved, unknown, cycles,
+    all: new Set(depths.keys()),
+    direct: direct.size,
+    transitive: depths.size - direct.size,
+    depth: cycles.length ? null : depth,
+    archived,
+    missing,
+    unresolved,
+    unknown,
+    cycles,
   };
 }
 
 export const metrics = {
   stars: ['Stars', 'Observed repository totals.'],
-  growth: ['Star growth', 'Net change since each first observation in this period. At least two observations are needed.'],
+  growth: [
+    'Star growth',
+    'Net change since each first observation in this period. At least two observations are needed.',
+  ],
   dependents: ['Dependents', 'Direct consumers recorded in weekly package snapshots.'],
   active: ['Active dependents', 'Distinct active consumer repositories in the preceding 365 days.'],
   releases: ['Releases', 'Published releases per UTC month with recorded events, including pre-releases.'],
-  contributors: ['Contributors', 'Distinct identified contributors in the preceding 365 days, where full history is available.'],
+  contributors: [
+    'Contributors',
+    'Distinct identified contributors in the preceding 365 days, where full history is available.',
+  ],
   commits: ['Commits', 'Default branch commits in the preceding 365 days.'],
   issues: ['Open issues', 'Weekly repository snapshots, excluding pull requests.'],
-  downloads: ['Asset downloads', 'Increases between consecutive daily GitHub release asset observations. These are not package installs.'],
+  downloads: [
+    'Asset downloads',
+    'Increases between consecutive daily GitHub release asset observations. These are not package installs.',
+  ],
 };
 
 type Point = [string, number, number?];
@@ -106,7 +142,13 @@ export interface Series {
   issues: Observation[];
 }
 
-export function trend(pkg: Series, metric: keyof typeof metrics, period: string, day: string, monthlyDownloads = false): Point[] {
+export function trend(
+  pkg: Series,
+  metric: keyof typeof metrics,
+  period: string,
+  day: string,
+  monthlyDownloads = false,
+): Point[] {
   const start = period === 'all' ? '' : String(Number(day.slice(0, 4)) - parseInt(period)) + day.slice(4);
   const range = (point: Observation): point is Point =>
     point[0] >= start && point[0] <= day && point[1] != null && Number.isFinite(point[1]) && point[1] >= 0;
@@ -124,7 +166,10 @@ export function trend(pkg: Series, metric: keyof typeof metrics, period: string,
     }
     return [...months].sort(([a], [b]) => a.localeCompare(b));
   } else if (metric === 'contributors' || metric === 'commits') {
-    points = pkg.development.map(([date, commits, contributors]) => [date, metric === 'commits' ? commits : contributors]);
+    points = pkg.development.map(([date, commits, contributors]) => [
+      date,
+      metric === 'commits' ? commits : contributors,
+    ]);
   } else if (metric === 'downloads' && monthlyDownloads) {
     // Older counters are monthly. Combine them only with complete daily months.
     const months: Observation[] = pkg.monthly.map(([date, , n]) => [date.slice(0, 7), n]);
@@ -141,8 +186,10 @@ export function trend(pkg: Series, metric: keyof typeof metrics, period: string,
     }
     return months.filter(range);
   } else {
-    points = metric === 'downloads' ? pkg.points.map(([date, , n]) => [date, n])
-      : [...pkg.monthly, ...pkg.points].map(([date, stars]) => [date, stars]);
+    points =
+      metric === 'downloads'
+        ? pkg.points.map(([date, , n]) => [date, n])
+        : [...pkg.monthly, ...pkg.points].map(([date, stars]) => [date, stars]);
   }
   const samples = points.filter(range);
   if (metric !== 'growth') return samples;

@@ -27,9 +27,9 @@ Static Nim/Nimony directory on GitHub Pages. Preserve public behavior while repl
 - Keep the home payload below 64 KiB. Show direct matches before Fuse/Pagefind finish. Defer symbols and examples. Preserve focus, keyboard navigation, and query state; ignore stale responses.
 - Treat package content as untrusted data. Sanitize HTML, escape by output context, and validate paths and URLs. Never execute third-party manifests or code in the site build. Keep compiler jobs in the isolated worker with pinned images, no network or credentials, read-only inputs, and resource limits.
 
-## Verify the TS port
+## Verify changes
 
-Use Node 24, locked npm dependencies, Nim 2.4.4 for stdlib, Python 3 and Chromium for browser checks. Run relevant checks; report failures and skipped checks. Do not crawl live services for routine tests.
+Use Node 24, locked npm dependencies, Nim 2.4.4 for stdlib, Python 3 and Chromium for browser checks. Use `npm run format` to apply Prettier. `npm run check` includes type checks, strict linting and formatting. Run relevant checks; report failures and skipped checks. Do not crawl live services for routine tests.
 
 ```sh
 npm ci --ignore-scripts

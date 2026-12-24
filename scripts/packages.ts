@@ -26,11 +26,14 @@ export interface Activity extends Partial<ReturnType<typeof summarize>> {
     note: string;
     width: number;
     peak: number;
-    samples: {date: string, value: number, x: number, height: number}[];
+    samples: { date: string; value: number; x: number; height: number }[];
   }[];
 }
 
-interface Link { text: string; id: string }
+interface Link {
+  text: string;
+  id: string;
+}
 
 export interface Dependency extends Link {
   raw: string;
@@ -116,7 +119,7 @@ export function parseDependency(raw: string): Dependency {
   const value = raw.trim();
   const url = /^https?:\/\//i.test(value);
   // A URL may contain ?subdir=..., while a package may have an adjacent == pin.
-  const name = value.split(url ? /[\s<>#@^\[]/ : /[\s<>=#@~^\[]/, 1)[0];
+  const name = value.split(url ? /[\s<>#@^[]/ : /[\s<>=#@~^[]/, 1)[0];
   const kind = url ? 'url' : /^gh:/i.test(name) ? 'github' : /^nim$/i.test(name) ? 'compiler' : 'package';
   return { raw, kind, name, constraint: value.slice(name.length).trim() || undefined, text: raw, id: '' };
 }
@@ -128,33 +131,81 @@ export function dependencyUrl(dep: Dependency) {
 
 function repositoryKey(url: string) {
   const [base, subdir] = url.split(/\?subdir=/i);
-  return base.toLowerCase().replace(/\/$/, '').replace(/\.git$/, '') + (subdir ? '?subdir=' + subdir.replace(/\/$/, '') : '');
+  return (
+    base
+      .toLowerCase()
+      .replace(/\/$/, '')
+      .replace(/\.git$/, '') + (subdir ? '?subdir=' + subdir.replace(/\/$/, '') : '')
+  );
 }
 
-const count = (value?: number | null) => value != null && value >= 0 ? value : null;
+const count = (value?: number | null) => (value != null && value >= 0 ? value : null);
 
 function normalize(row: PackageRecord): Package {
   const requirements = row.requires ?? [];
   return {
-    id: packageId(row), name: row.name, description: row.description ?? '', license: row.license ?? '',
-    url: row.url ?? '', web: row.web ?? '', docs: row.docs ?? '', owner: row.owner ?? '', author: row.author ?? '',
-    version: row.version ?? '', updated: row.updated ?? '', manifest: row.manifest ?? '', manifestName: row.manifestName ?? '',
-    release: row.release ?? '', readmeName: row.readmeName ?? '', markdown: row.markdown ?? '', readmeUrl: row.readmeUrl ?? '',
-    commit: row.commit ?? '', registryUrl: row.registryUrl ?? '', subdir: row.subdir ?? '',
-    nimRequirement: row.nimRequirement ?? '', nimMin: row.nimMin ?? '', kind: row.kind ?? '',
-    stable: row.stable ?? '', stableUrl: row.stableUrl ?? '', prerelease: row.prerelease ?? '',
-    prereleaseUrl: row.prereleaseUrl ?? '', latestTag: row.latestTag ?? '', pnakTag: row.pnakTag ?? '',
-    tooling: row.tooling ?? [], platforms: row.platforms ?? [], tags: row.tags ?? [],
-    aliases: [], requires: requirements, dependents: [], pnakRequirements: [],
-    dependencies: row.dependencies?.map(dep => ({ ...dep })) ?? requirements.map(parseDependency),
-    declaredDirect: 0, resolvedDirect: 0, unresolvedDirect: 0,
-    stars: count(row.stars), forks: count(row.forks),
-    pnakUrl: row.pnakUrl ?? '', missingRepo: row.missingRepo ?? '', summary: row.summary ?? '',
-    archived: !!row.archived, nimony: !!row.nimony, unlisted: !!row.unlisted, hasManifest: !!row.hasManifest,
-    activity: { repoId: 0, created: '', issues: 0, pulls: 0, count: 0, charts: [], ...row.activity,
-      downloads: count(row.activity?.downloads), downloads7: count(row.activity?.downloads7),
+    id: packageId(row),
+    name: row.name,
+    description: row.description ?? '',
+    license: row.license ?? '',
+    url: row.url ?? '',
+    web: row.web ?? '',
+    docs: row.docs ?? '',
+    owner: row.owner ?? '',
+    author: row.author ?? '',
+    version: row.version ?? '',
+    updated: row.updated ?? '',
+    manifest: row.manifest ?? '',
+    manifestName: row.manifestName ?? '',
+    release: row.release ?? '',
+    readmeName: row.readmeName ?? '',
+    markdown: row.markdown ?? '',
+    readmeUrl: row.readmeUrl ?? '',
+    commit: row.commit ?? '',
+    registryUrl: row.registryUrl ?? '',
+    subdir: row.subdir ?? '',
+    nimRequirement: row.nimRequirement ?? '',
+    nimMin: row.nimMin ?? '',
+    kind: row.kind ?? '',
+    stable: row.stable ?? '',
+    stableUrl: row.stableUrl ?? '',
+    prerelease: row.prerelease ?? '',
+    prereleaseUrl: row.prereleaseUrl ?? '',
+    latestTag: row.latestTag ?? '',
+    pnakTag: row.pnakTag ?? '',
+    tooling: row.tooling ?? [],
+    platforms: row.platforms ?? [],
+    tags: row.tags ?? [],
+    aliases: [],
+    requires: requirements,
+    dependents: [],
+    pnakRequirements: [],
+    dependencies: row.dependencies?.map((dep) => ({ ...dep })) ?? requirements.map(parseDependency),
+    declaredDirect: 0,
+    resolvedDirect: 0,
+    unresolvedDirect: 0,
+    stars: count(row.stars),
+    forks: count(row.forks),
+    pnakUrl: row.pnakUrl ?? '',
+    missingRepo: row.missingRepo ?? '',
+    summary: row.summary ?? '',
+    archived: !!row.archived,
+    nimony: !!row.nimony,
+    unlisted: !!row.unlisted,
+    hasManifest: !!row.hasManifest,
+    activity: {
+      repoId: 0,
+      created: '',
+      issues: 0,
+      pulls: 0,
+      count: 0,
+      charts: [],
+      ...row.activity,
+      downloads: count(row.activity?.downloads),
+      downloads7: count(row.activity?.downloads7),
       downloads30: count(row.activity?.downloads30),
-      releases: (row.activity?.releases ?? []).map(r => ({ ...r, downloads: count(r.downloads) })) },
+      releases: (row.activity?.releases ?? []).map((r) => ({ ...r, downloads: count(r.downloads) })),
+    },
   };
 }
 
@@ -163,8 +214,10 @@ function indexUnique<T>(map: Map<string, T | null>, key: string, value: T) {
 }
 
 export function parsePackages(records: PackageRecord[]) {
-  const packages = records.filter(row => row.alias == null).map(normalize);
-  const byName = new Map<string, Package>(), byUrl = new Map<string, Package | null>(), byOwner = new Map<string, Package | null>();
+  const packages = records.filter((row) => row.alias == null).map(normalize);
+  const byName = new Map<string, Package>(),
+    byUrl = new Map<string, Package | null>(),
+    byOwner = new Map<string, Package | null>();
   const spellings = new Map<string, string | null>();
   const ids = new Set<string>();
   for (const p of packages) {
@@ -219,7 +272,8 @@ export function parsePackages(records: PackageRecord[]) {
       }
     }
 
-    const resolved = new Set<string>(), unresolved = new Set<string>();
+    const resolved = new Set<string>(),
+      unresolved = new Set<string>();
     for (const dep of p.dependencies) {
       const url = dependencyUrl(dep);
       const local = p.nimony && byOwner.get(sibling(p.owner, dep.name));
@@ -245,9 +299,19 @@ export function parsePackages(records: PackageRecord[]) {
 
 export function searchRecord(p: Package) {
   return {
-    id: p.id, name: p.name, description: p.description, tags: p.tags, license: p.license, url: p.url, owner: p.owner,
-    aliases: p.aliases.length ? p.aliases : undefined, version: p.version || undefined, author: p.author || undefined,
-    updated: p.updated || undefined, stars: p.stars ?? undefined, nimony: p.nimony || undefined,
+    id: p.id,
+    name: p.name,
+    description: p.description,
+    tags: p.tags,
+    license: p.license,
+    url: p.url,
+    owner: p.owner,
+    aliases: p.aliases.length ? p.aliases : undefined,
+    version: p.version || undefined,
+    author: p.author || undefined,
+    updated: p.updated || undefined,
+    stars: p.stars ?? undefined,
+    nimony: p.nimony || undefined,
     archived: p.archived || undefined,
   };
 }

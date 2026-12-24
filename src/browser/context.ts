@@ -18,7 +18,7 @@ const copy = document.querySelector<HTMLButtonElement>('#copy-context');
 if (copy) {
   const status = document.getElementById('context-status')!;
   copy.hidden = false;
-  copy.addEventListener('click', async () => {
+  const load = async () => {
     copy.disabled = true;
     status.textContent = 'Loading Markdown…';
     try {
@@ -32,5 +32,8 @@ if (copy) {
     } finally {
       copy.disabled = false;
     }
+  };
+  copy.addEventListener('click', () => {
+    load().catch(console.error);
   });
 }

@@ -3,19 +3,41 @@ import assert from 'node:assert/strict';
 import { Effect } from 'effect';
 import { httpLive } from '../scripts/files.ts';
 import { prepare, manifestFields } from '../scripts/prepare.ts';
-import { type GitHubRepository, type SourcePackage, addNimony, enrichBatch, enrichRaw, loadRegistry as registry, repository, sourceCache, sourceFiles, webUrl } from '../scripts/sources.ts';
+import {
+  type GitHubRepository,
+  type SourcePackage,
+  addNimony,
+  enrichBatch,
+  enrichRaw,
+  loadRegistry as registry,
+  repository,
+  sourceCache,
+  sourceFiles,
+  webUrl,
+} from '../scripts/sources.ts';
 import { renderReadme } from '../scripts/readme.ts';
 import { updateHistory } from '../scripts/statistics.ts';
 
-const github: GitHubRepository = { id: 1, name: 'example/demo', created: '2025-01-01', issues: 0, pulls: 0, count: 0, releases: [] };
-const loadRegistry = (...args: Parameters<typeof registry>) => Effect.runPromise(Effect.provide(registry(...args), httpLive));
+const github: GitHubRepository = {
+  id: 1,
+  name: 'example/demo',
+  created: '2025-01-01',
+  issues: 0,
+  pulls: 0,
+  count: 0,
+  releases: [],
+};
+const loadRegistry = (...args: Parameters<typeof registry>) =>
+  Effect.runPromise(Effect.provide(registry(...args), httpLive));
 const source = repository({ url: 'https://github.com/example/library.git?subdir=bindings/nim' });
 const render = (text: string) => renderReadme({ name: 'README.md', text }, source);
 
 test('rewrite relative URLs including subdirectories, preserve absolute links and anchors', () => {
   assert.equal(source.path, 'bindings/nim/');
   assert.equal(source.repo, 'example/library');
-  const html = render('# Hello, world!\n\n[link](#hello-world) [docs](guide.md) ![logo](../logo.png)\n\n<a href="https://example.org/">External</a>');
+  const html = render(
+    '# Hello, world!\n\n[link](#hello-world) [docs](guide.md) ![logo](../logo.png)\n\n<a href="https://example.org/">External</a>',
+  );
   assert.match(html, /id="readme-hello-world"/);
   assert.match(html, /href="#readme-hello-world"/);
   assert.ok(html.includes('https://github.com/example/library/blob/HEAD/bindings/nim/guide.md'));
@@ -37,7 +59,9 @@ test('README slugs use decoded heading text, including apostrophes, entities and
 });
 
 test('sanitize embedded HTML, preserve GFM tables, code and checklists', () => {
-  const html = render('<script>bad()</script>\n\n<img src="./file" onerror="bad()"><a id="copy" href="javascript:bad()">hi</a>\n\n```nim\nlet value = "<x>"\n```\n\n| key |\n|---|\n|value|\n\n- [x] Done');
+  const html = render(
+    '<script>bad()</script>\n\n<img src="./file" onerror="bad()"><a id="copy" href="javascript:bad()">hi</a>\n\n```nim\nlet value = "<x>"\n```\n\n| key |\n|---|\n|value|\n\n- [x] Done',
+  );
   assert.doesNotMatch(html, /script>|onerror|javascript:|id="copy"/);
   assert.match(html, /id="readme-copy"/);
   assert.match(html, /<table>/);
@@ -57,8 +81,12 @@ requires "nim >= 2.2", "httpclient"
 requires("jsony >= 1")
 when defined(windows):
   requires "winim"`;
-  assert.deepEqual(manifestFields(text), { version: '2.0', license: 'MIT', requires: ['nim >= 2.2', 'httpclient', 'jsony >= 1'] });
-  const entries = ['lib.nimble', 'tool.nimble', 'ReadMe.MD'].map(name => ({ name, type: 'blob' }));
+  assert.deepEqual(manifestFields(text), {
+    version: '2.0',
+    license: 'MIT',
+    requires: ['nim >= 2.2', 'httpclient', 'jsony >= 1'],
+  });
+  const entries = ['lib.nimble', 'tool.nimble', 'ReadMe.MD'].map((name) => ({ name, type: 'blob' }));
   assert.equal(sourceFiles(entries, 'lib').manifest?.name, 'lib.nimble');
   assert.equal(sourceFiles(entries, 'other').manifest, null);
   assert.equal(sourceFiles(entries, 'lib').readme?.name, 'ReadMe.MD');
@@ -71,8 +99,18 @@ when defined(windows):
 
 test('merge GitHub topics by repository, not package name', () => {
   const packages: SourcePackage[] = [{ name: 'library', source }];
-  const make = (owner: string) => ({ name: 'library', description: '', stargazers_count: 0, pushed_at: '',
-    forks_count: 0, private: false, archived: false, fork: false, full_name: `${owner}/library`, html_url: `https://github.com/${owner}/library` });
+  const make = (owner: string) => ({
+    name: 'library',
+    description: '',
+    stargazers_count: 0,
+    pushed_at: '',
+    forks_count: 0,
+    private: false,
+    archived: false,
+    fork: false,
+    full_name: `${owner}/library`,
+    html_url: `https://github.com/${owner}/library`,
+  });
   addNimony(packages, [make('example'), make('other'), make('other'), { ...make('fork'), fork: true }]);
   assert.equal(packages.length, 2);
   assert(packages[0].nimony && !packages[0].unlisted);
@@ -81,18 +119,29 @@ test('merge GitHub topics by repository, not package name', () => {
   assert.equal(prepare({ name: 'test', description: 'No Nimony support' }).nimony, false);
 });
 
-test('a topic search outage restores discovery only, not cached GitHub observations or files', async t => {
+test('a topic search outage restores discovery only, not cached GitHub observations or files', async (t) => {
   const cached = (name: string): SourcePackage => ({
-    name, url: `https://github.com/example/${name}`, unlisted: true, nimony: true,
-    description: 'Nimony tools', tags: ['nimony'], license: 'MIT', stars: 20, forks: 3,
-    github: { ...github, id: 42, count: 1, releases: [{ tag: 'v1', date: '2026-12-01', files: { a: 10 } }] }, release: { tagName: 'v1', url: '' },
-    manifest: { name: `${name}.nimk`, text: 'compiler = "nimony"' }, pnakTag: 'v1.0',
-    readme: { name: 'README.md', text: '# old' }, updated: '2026-12-21',
+    name,
+    url: `https://github.com/example/${name}`,
+    unlisted: true,
+    nimony: true,
+    description: 'Nimony tools',
+    tags: ['nimony'],
+    license: 'MIT',
+    stars: 20,
+    forks: 3,
+    github: { ...github, id: 42, count: 1, releases: [{ tag: 'v1', date: '2026-12-01', files: { a: 10 } }] },
+    release: { tagName: 'v1', url: '' },
+    manifest: { name: `${name}.nimk`, text: 'compiler = "nimony"' },
+    pnakTag: 'v1.0',
+    readme: { name: 'README.md', text: '# old' },
+    updated: '2026-12-21',
   });
   const registered = { name: 'listed', url: 'https://github.com/example/listed.git' };
   t.mock.method(console, 'warn', () => {});
-  t.mock.method(globalThis, 'fetch', async (url: string) => url.endsWith('/packages.json')
-    ? Response.json([registered]) : new Response(null, { status: 503 }));
+  t.mock.method(globalThis, 'fetch', async (url: string) =>
+    url.endsWith('/packages.json') ? Response.json([registered]) : new Response(null, { status: 503 }),
+  );
   const previous = [cached('tool'), cached('listed')];
   const packages = await loadRegistry(previous);
   assert.equal(packages.length, 2);
@@ -112,13 +161,18 @@ test('a topic search outage restores discovery only, not cached GitHub observati
   assert.deepEqual(today.history[42].points, [['2026-12-21', 20, null, 3]]);
 });
 
-test('repeated topic outages keep registered projects by repository, not by name or old metadata', async t => {
+test('repeated topic outages keep registered projects by repository, not by name or old metadata', async (t) => {
   const url = 'https://github.com/team/tool';
   const registered = { name: 'tool', url: `${url}.git`, tags: ['io'], description: 'Current registry' };
   let outage = true;
   t.mock.method(console, 'warn', () => {});
-  t.mock.method(globalThis, 'fetch', async (url: string) => url.endsWith('/packages.json')
-    ? Response.json([registered]) : outage ? new Response(null, { status: 503 }) : Response.json({ items: [] }));
+  t.mock.method(globalThis, 'fetch', async (url: string) =>
+    url.endsWith('/packages.json')
+      ? Response.json([registered])
+      : outage
+        ? new Response(null, { status: 503 })
+        : Response.json({ items: [] }),
+  );
   const first = await loadRegistry([{ name: 'tool', url, unlisted: true, nimony: true }]);
   assert(first[0].nimony && !first[0].unlisted);
   const cached = { ...first[0], description: 'Old', stars: 4, github, manifest: { name: 'tool.nimble', text: '' } };
@@ -133,7 +187,9 @@ test('repeated topic outages keep registered projects by repository, not by name
 });
 
 test('resolve case and section numbering in older README links without guessing ambiguous anchors', () => {
-  const html = render('[A](#Usage) [B](#setup) [C](#More) [D](#Raw)\n\n## Usage\n## 1.2. Setup\n## 1.3. More\n## 2.4. More\n<a name="Raw"></a>');
+  const html = render(
+    '[A](#Usage) [B](#setup) [C](#More) [D](#Raw)\n\n## Usage\n## 1.2. Setup\n## 1.3. More\n## 2.4. More\n<a name="Raw"></a>',
+  );
   for (const id of ['usage', '12-setup', 'Raw']) assert.ok(html.includes(`href="#readme-${id}"`));
   assert.doesNotMatch(html, /href="#readme-.*?More"/);
   assert.ok(html.includes('id="readme-Raw"'));
@@ -155,14 +211,19 @@ test('resolve SourceHut file and image links without mistaking other hosts for S
   assert.equal(repository({ url: 'https://github.com/~example/demo' }).repo, undefined);
 });
 
-test('keep the last good README on temporary source failure, never cache HTML error pages', async t => {
+test('keep the last good README on temporary source failure, never cache HTML error pages', async (t) => {
   const url = 'https://codeberg.org/owner/demo';
   const pkg: SourcePackage = { name: 'demo', url, source: repository({ url }), method: 'git' };
   t.mock.method(console, 'warn', () => {});
-  t.mock.method(globalThis, 'fetch', async (url: string) => url.endsWith('.nimble')
-    ? new Response('version = "1.1"')
-    : new Response('<html>Not a README</html>', { headers: { 'Content-Type': 'text/html' } }));
-  const previous = { readme: { name: 'README.md', text: '# Good README' }, manifest: { name: 'demo.nimble', text: 'version = "1.0"' } };
+  t.mock.method(globalThis, 'fetch', async (url: string) =>
+    url.endsWith('.nimble')
+      ? new Response('version = "1.1"')
+      : new Response('<html>Not a README</html>', { headers: { 'Content-Type': 'text/html' } }),
+  );
+  const previous = {
+    readme: { name: 'README.md', text: '# Good README' },
+    manifest: { name: 'demo.nimble', text: 'version = "1.0"' },
+  };
   await Effect.runPromise(Effect.provide(enrichRaw([pkg], sourceCache([{ ...pkg, ...previous }])), httpLive));
   assert.equal(pkg.readme?.text, '# Good README');
   assert.equal(pkg.manifest?.text, 'version = "1.1"');
@@ -191,20 +252,36 @@ requires "comment"
 requires "unfinished",
 requires "final"`;
   assert.deepEqual(manifestFields(text).requires, [
-    'nim >= 1.6.16', 'bearssl >= 0.2.14', 'https://github.com/x/a#branch', 'stew >= 0.5.0', 'results', 'final',
+    'nim >= 1.6.16',
+    'bearssl >= 0.2.14',
+    'https://github.com/x/a#branch',
+    'stew >= 0.5.0',
+    'results',
+    'final',
   ]);
 });
 
 test('distinguish default branch, GitHub releases and tags, normalize metadata without inferring support', () => {
   const pkg = prepare({
-    name: 'lib', url: 'https://github.com/old/lib.git', tags: [' GUI ', 'gui', 'Windows', ''],
+    name: 'lib',
+    url: 'https://github.com/old/lib.git',
+    tags: [' GUI ', 'gui', 'Windows', ''],
     license: 'Apache License 2.0',
     github: { ...github, name: 'current/renamed', commit: 'abc', latestTag: 'nightly' },
     manifest: { name: 'lib.nimble', text: 'version = "1.5"\nrequires "nim >= 1.6.16", "nim-glfw"\nbin = @["lib"]' },
     release: { tagName: 'v1.3', url: 'https://github.com/current/renamed/releases/tag/v1.3' },
-    activity: { repoId: 1, created: github.created, issues: 0, pulls: 0, count: 1,
-      downloads: null, downloads7: null, downloads30: null, charts: [],
-      releases: [{ tag: 'v1.4-alpha', date: '2026-12-20', prerelease: true }] },
+    activity: {
+      repoId: 1,
+      created: github.created,
+      issues: 0,
+      pulls: 0,
+      count: 1,
+      downloads: null,
+      downloads7: null,
+      downloads30: null,
+      charts: [],
+      releases: [{ tag: 'v1.4-alpha', date: '2026-12-20', prerelease: true }],
+    },
   });
   assert.equal(pkg.owner, 'current');
   assert.equal(pkg.registryUrl, 'https://github.com/old/lib');
@@ -216,22 +293,44 @@ test('distinguish default branch, GitHub releases and tags, normalize metadata w
   assert.equal(pkg.license, 'Apache-2.0');
   assert.equal(pkg.nimRequirement, '>= 1.6.16');
   assert.equal(pkg.nimMin, '1.6.16');
-  assert.equal(prepare({ name: 'test', manifest: { name: 'test.nimble', text: 'requires "nim >= 2.0 & < 2.2"' } }).nimMin, undefined);
+  assert.equal(
+    prepare({ name: 'test', manifest: { name: 'test.nimble', text: 'requires "nim >= 2.0 & < 2.2"' } }).nimMin,
+    undefined,
+  );
 });
 
 test('separate Nimble dependencies inside a single literal, preserving dependency feature lists', () => {
-  const item = prepare({ name: 'test', manifest: { name: 'test.nimble', text: `requires "nim >= 1.6.0, deser >= 0.3.2",
-    "gh:elcritch/sigils == 0.43.1 [binny, closures], zippy"` } });
+  const item = prepare({
+    name: 'test',
+    manifest: {
+      name: 'test.nimble',
+      text: `requires "nim >= 1.6.0, deser >= 0.3.2",
+    "gh:elcritch/sigils == 0.43.1 [binny, closures], zippy"`,
+    },
+  });
   assert.equal(item.nimMin, '1.6.0');
-  assert.deepEqual(item.requires, ['nim >= 1.6.0', 'deser >= 0.3.2', 'gh:elcritch/sigils == 0.43.1 [binny, closures]', 'zippy']);
+  assert.deepEqual(item.requires, [
+    'nim >= 1.6.0',
+    'deser >= 0.3.2',
+    'gh:elcritch/sigils == 0.43.1 [binny, closures]',
+    'zippy',
+  ]);
 });
 
-test('a failed raw README lookup cannot restore a manifest confirmed missing', async t => {
+test('a failed raw README lookup cannot restore a manifest confirmed missing', async (t) => {
   const url = 'https://codeberg.org/owner/demo';
   const pkg: SourcePackage = { name: 'demo', url, source: repository({ url }), method: 'git' };
-  const old = { ...pkg, manifest: { name: 'demo.nimble', text: 'deleted' }, readme: { name: 'README.md', text: 'cached' } };
+  const old = {
+    ...pkg,
+    manifest: { name: 'demo.nimble', text: 'deleted' },
+    readme: { name: 'README.md', text: 'cached' },
+  };
   t.mock.method(console, 'warn', () => {});
-  t.mock.method(globalThis, 'fetch', async (url: string) => new Response(null, { status: url.endsWith('.nimble') ? 404 : 503 }));
+  t.mock.method(
+    globalThis,
+    'fetch',
+    async (url: string) => new Response(null, { status: url.endsWith('.nimble') ? 404 : 503 }),
+  );
   await Effect.runPromise(Effect.provide(enrichRaw([pkg], sourceCache([old])), httpLive));
   assert.equal(pkg.manifest, undefined);
   assert.deepEqual(pkg.readme, old.readme);

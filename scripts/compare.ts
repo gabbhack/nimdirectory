@@ -4,13 +4,27 @@ import { page, write, esc, packageLink } from './site.ts';
 import { dependencyGraph, footprint, metrics } from '../src/browser/compare-data.ts';
 
 export type FeaturedPackage = DiscoveryPackage & {
-  alternatives: {id: string, reason: string}[];
+  alternatives: { id: string; reason: string }[];
   transitive: number;
 };
 
-type Project = Pick<Package, 'id' | 'name' | 'tags'> & Partial<Pick<Package,
-  'url' | 'owner' | 'author' | 'kind' | 'activeDependents' | 'description' |
-  'archived' | 'missingRepo' | 'stars' | 'updated' | 'unlisted'>> & {symbols?: {name: string}[]};
+type Project = Pick<Package, 'id' | 'name' | 'tags'> &
+  Partial<
+    Pick<
+      Package,
+      | 'url'
+      | 'owner'
+      | 'author'
+      | 'kind'
+      | 'activeDependents'
+      | 'description'
+      | 'archived'
+      | 'missingRepo'
+      | 'stars'
+      | 'updated'
+      | 'unlisted'
+    >
+  > & { symbols?: { name: string }[] };
 interface Term {
   kind: 'tag' | 'description' | 'topic' | 'API' | 'dependency' | 'author' | 'owner';
   value: string;
@@ -24,17 +38,29 @@ interface Candidate {
   reasons: Partial<Record<Term['kind'], string>>;
 }
 
-const generic = new Set(('nim nimble nimlang nimony lang library libraries package packages module implementation written simple lightweight code ' +
-  'using usage install installation examples example license documentation getting started with this that from into about some your the and for you ' +
-  'pure easy basic fast like another how what can use more new').split(' '));
-const words = (text: string) => (text.toLowerCase().match(/[\p{L}][\p{L}\d_]{2,}/gu) || []).filter(w => !generic.has(w));
+const generic = new Set(
+  (
+    'nim nimble nimlang nimony lang library libraries package packages module implementation written simple lightweight code ' +
+    'using usage install installation examples example license documentation getting started with this that from into about some your the and for you ' +
+    'pure easy basic fast like another how what can use more new'
+  ).split(' '),
+);
+const words = (text: string) =>
+  (text.toLowerCase().match(/[\p{L}][\p{L}\d_]{2,}/gu) || []).filter((w) => !generic.has(w));
 const uniqueIds = (edges: [string, string][]) => new Set(edges.map(([id]) => id).filter(Boolean));
 
 // Index each feature once per package. A rare shared term is stronger evidence
 // than a broad tag or a utility that most of the ecosystem depends on.
-export function recommendations(packages: Project[], graph: ReturnType<typeof dependencyGraph>, byId: ReadonlyMap<string, Project>, day: string, readmes: ReadonlyMap<string, string> = new Map()) {
+export function recommendations(
+  packages: Project[],
+  graph: ReturnType<typeof dependencyGraph>,
+  byId: ReadonlyMap<string, Project>,
+  day: string,
+  readmes: ReadonlyMap<string, string> = new Map(),
+) {
   const recent = Date.parse(day) - 365 * 86400000;
-  const index = new Map<string, Project[]>(), features = new Map<string, Term[]>();
+  const index = new Map<string, Project[]>(),
+    features = new Map<string, Term[]>();
   for (const p of packages) {
     const terms: Term[] = [];
     function add(kind: Term['kind'], values: Iterable<string>, weight: number) {
@@ -47,12 +73,21 @@ export function recommendations(packages: Project[], graph: ReturnType<typeof de
         terms.push({ kind, value, weight, matches });
       }
     }
-    const headings = [...(readmes.get(p.id) || '').matchAll(/<h[1-6][^>]*>(.*?)<\/h[1-6]>/gi)]
-      .map(m => m[1].replace(/<[^>]+>/g, ' '));
-    add('tag', p.tags.filter(t => !generic.has(t)), 8);
+    const headings = [...(readmes.get(p.id) || '').matchAll(/<h[1-6][^>]*>(.*?)<\/h[1-6]>/gi)].map((m) =>
+      m[1].replace(/<[^>]+>/g, ' '),
+    );
+    add(
+      'tag',
+      p.tags.filter((t) => !generic.has(t)),
+      8,
+    );
     add('description', words(p.description || ''), 3);
     add('topic', words(headings.join(' ')), 1);
-    add('API', (p.symbols || []).map(s => s.name.toLowerCase().replaceAll('_', '')).filter(s => s.length > 3), 3);
+    add(
+      'API',
+      (p.symbols || []).map((s) => s.name.toLowerCase().replaceAll('_', '')).filter((s) => s.length > 3),
+      3,
+    );
     add('dependency', uniqueIds(graph.get(p.id)?.requires ?? []), 2);
     if (p.author && !/^(?:unknown|n\/a|your name)$/i.test(p.author)) add('author', [p.author.trim().toLowerCase()], 0);
     if (p.owner) add('owner', [(p.url?.split('/')[2] + '/' + p.owner).toLowerCase()], 0);
@@ -83,64 +118,105 @@ export function recommendations(packages: Project[], graph: ReturnType<typeof de
         if (sibling && id !== p.id) candidate(sibling).consumers++;
       }
     }
-    const ranked = [...candidates.values()].filter(({ pkg }) => !pkg.archived && !pkg.missingRepo &&
-      !pkg.tags.some(tag => ['abandoned', 'deprecated', 'unmaintained'].includes(tag)));
+    const ranked = [...candidates.values()].filter(
+      ({ pkg }) =>
+        !pkg.archived &&
+        !pkg.missingRepo &&
+        !pkg.tags.some((tag) => ['abandoned', 'deprecated', 'unmaintained'].includes(tag)),
+    );
     for (const c of ranked) {
       const { name, tags, stars, activeDependents, updated } = c.pkg;
       // Tags and documentation often explicitly name a competing project.
-      if (c.reasons.tag && (tags.includes(p.name.toLowerCase()) || p.tags.includes(name.toLowerCase()) ||
-          [name.toLowerCase(), p.name.toLowerCase()].includes(c.reasons.topic ?? ''))) c.score *= 2;
+      if (
+        c.reasons.tag &&
+        (tags.includes(p.name.toLowerCase()) ||
+          p.tags.includes(name.toLowerCase()) ||
+          [name.toLowerCase(), p.name.toLowerCase()].includes(c.reasons.topic ?? ''))
+      )
+        c.score *= 2;
       if (c.reasons.description) c.score *= 1.5;
       const adoption = Math.log2(1 + Math.max(0, stars || 0)) + Math.log2(1 + (activeDependents || 0));
-      c.score *= (1 + adoption / 8) * (Date.parse(updated ?? '') >= recent ? 1 : .6);
+      c.score *= (1 + adoption / 8) * (Date.parse(updated ?? '') >= recent ? 1 : 0.6);
     }
-    ranked.sort((a, b) => b.score - a.score || (b.pkg.activeDependents ?? 0) - (a.pkg.activeDependents ?? 0) ||
-      (b.pkg.stars ?? -1) - (a.pkg.stars ?? -1) || a.pkg.id.localeCompare(b.pkg.id));
+    ranked.sort(
+      (a, b) =>
+        b.score - a.score ||
+        (b.pkg.activeDependents ?? 0) - (a.pkg.activeDependents ?? 0) ||
+        (b.pkg.stars ?? -1) - (a.pkg.stars ?? -1) ||
+        a.pkg.id.localeCompare(b.pkg.id),
+    );
     const groups: string[] = [];
     const shown = new Set<Project>();
-    function group(title: string, rows: Candidate[], reason?: (candidate: Candidate) => string,
-        { distinct, compare }: {distinct?: boolean, compare?: boolean} = {}) {
-      const items = rows.filter(c => !distinct || !shown.has(c.pkg)).slice(0, 3);
+    function group(
+      title: string,
+      rows: Candidate[],
+      reason?: (candidate: Candidate) => string,
+      { distinct, compare }: { distinct?: boolean; compare?: boolean } = {},
+    ) {
+      const items = rows.filter((c) => !distinct || !shown.has(c.pkg)).slice(0, 3);
       if (!items.length) return;
-      const links = items.map(c => {
+      const links = items.map((c) => {
         shown.add(c.pkg);
         const detail = reason?.(c);
         const owner = c.pkg.unlisted ? ` <small>${esc(c.pkg.owner)} · Nimony</small>` : '';
         return `<li>${packageLink(c.pkg)}${owner}${detail ? ` <small>${esc(detail)}</small>` : ''}</li>`;
       });
-      const action = compare ?
-        `<a href="/compare.html?packages=${[p.id, ...items.map(c => c.pkg.id)].map(encodeURIComponent).join(',')}">Compare alternatives →</a>` : '';
+      const action = compare
+        ? `<a href="/compare.html?packages=${[p.id, ...items.map((c) => c.pkg.id)].map(encodeURIComponent).join(',')}">Compare alternatives →</a>`
+        : '';
       groups.push(`<section><h3>${esc(title)}</h3><ul>${links.join('')}</ul>${action}</section>`);
     }
     const connected = new Set([...uniqueIds(node.requires), ...uniqueIds(node.usedBy)]);
-    const similar = ranked.filter(c => !connected.has(c.pkg.id) && (!p.kind || !c.pkg.kind || p.kind === c.pkg.kind));
-    const topic = ({ reasons: r }: Candidate) => r.tag ? '#' + r.tag : r.description || r.topic || '';
-    const alternatives = similar.filter(c => c.reasons.tag ||
-      (c.reasons.description && (c.reasons.API || c.reasons.topic || c.reasons.dependency))).slice(0, 3);
+    const similar = ranked.filter((c) => !connected.has(c.pkg.id) && (!p.kind || !c.pkg.kind || p.kind === c.pkg.kind));
+    const topic = ({ reasons: r }: Candidate) => (r.tag ? '#' + r.tag : r.description || r.topic || '');
+    const alternatives = similar
+      .filter(
+        (c) => c.reasons.tag || (c.reasons.description && (c.reasons.API || c.reasons.topic || c.reasons.dependency)),
+      )
+      .slice(0, 3);
     group('Alternatives to ' + p.name, alternatives, topic, { compare: true });
-    group('Frequently used together', ranked.filter(c => c.consumers).sort((a, b) => b.consumers - a.consumers),
-      c => `${c.consumers} shared consumer${c.consumers === 1 ? '' : 's'}`);
-    group('Similar libraries', similar.filter(c => c.pkg.kind !== 'application' && (c.reasons.API || c.reasons.topic || c.reasons.tag)),
-      c => c.reasons.API ? 'API · ' + c.reasons.API : topic(c), { distinct: true });
-    group('Related packages', ranked.filter(c => c.reasons.dependency || c.reasons.topic || c.reasons.description),
-      c => c.reasons.dependency ? 'uses ' + c.reasons.dependency : topic(c), { distinct: true });
-    const author = ranked.filter(c => c.reasons.author);
+    group(
+      'Frequently used together',
+      ranked.filter((c) => c.consumers).sort((a, b) => b.consumers - a.consumers),
+      (c) => `${c.consumers} shared consumer${c.consumers === 1 ? '' : 's'}`,
+    );
+    group(
+      'Similar libraries',
+      similar.filter((c) => c.pkg.kind !== 'application' && (c.reasons.API || c.reasons.topic || c.reasons.tag)),
+      (c) => (c.reasons.API ? 'API · ' + c.reasons.API : topic(c)),
+      { distinct: true },
+    );
+    group(
+      'Related packages',
+      ranked.filter((c) => c.reasons.dependency || c.reasons.topic || c.reasons.description),
+      (c) => (c.reasons.dependency ? 'uses ' + c.reasons.dependency : topic(c)),
+      { distinct: true },
+    );
+    const author = ranked.filter((c) => c.reasons.author);
     if (author.length) group('Other projects by this author', author);
-    else group('Other projects by this owner', ranked.filter(c => c.reasons.owner));
+    else
+      group(
+        'Other projects by this owner',
+        ranked.filter((c) => c.reasons.owner),
+      );
     return {
-      alternatives: alternatives.map(c => ({ id: c.pkg.id, reason: topic(c) })),
+      alternatives: alternatives.map((c) => ({ id: c.pkg.id, reason: topic(c) })),
       html: groups.length ? `<div class="compare-related">${groups.join('')}</div>` : '',
     };
   };
 }
 
 function packageFootprint(p: Package, info: ReturnType<typeof footprint>, impact: ReturnType<typeof footprint>) {
-  const rows = info.unknown.includes(p.id) ? [] : [
-    ['Direct dependencies', info.direct], ['Transitive dependencies', info.transitive],
-    ['Unique dependencies', info.all.size],
-    ['Maximum depth', info.depth ?? 'Cycle'], ['Archived dependencies', info.archived.length],
-    ['Unresolved requirements', info.unresolved.size],
-  ];
+  const rows = info.unknown.includes(p.id)
+    ? []
+    : [
+        ['Direct dependencies', info.direct],
+        ['Transitive dependencies', info.transitive],
+        ['Unique dependencies', info.all.size],
+        ['Maximum depth', info.depth ?? 'Cycle'],
+        ['Archived dependencies', info.archived.length],
+        ['Unresolved requirements', info.unresolved.size],
+      ];
   rows.push(['Direct and indirect consumers', impact.all.size]);
   return `<section class="compare-footprint"><h2>Dependency footprint</h2>
     <dl>${rows.map(([title, n]) => `<dt>${title}</dt><dd>${n}</dd>`).join('')}</dl>
@@ -151,24 +227,45 @@ function packageFootprint(p: Package, info: ReturnType<typeof footprint>, impact
 
 function details(p: DiscoveryPackage, day: string) {
   const activity = p.activity;
-  const lastYear = activity.releases.filter(r => r.date <= day && Date.parse(day) - Date.parse(r.date) < 365 * 86400000);
+  const lastYear = activity.releases.filter(
+    (r) => r.date <= day && Date.parse(day) - Date.parse(r.date) < 365 * 86400000,
+  );
   const dev = activity.development;
   return {
-    id: p.id, version: p.version, stable: p.stable || p.release, prerelease: p.prerelease,
-    nimRequirement: p.nimRequirement, nimony: p.nimony, kind: p.kind, license: p.license,
-    updated: p.updated, stars: p.stars, forks: p.forks,
+    id: p.id,
+    version: p.version,
+    stable: p.stable || p.release,
+    prerelease: p.prerelease,
+    nimRequirement: p.nimRequirement,
+    nimony: p.nimony,
+    kind: p.kind,
+    license: p.license,
+    updated: p.updated,
+    stars: p.stars,
+    forks: p.forks,
     active: p.activeDependents,
-    external: p.externalDependents, owners: p.externalOwners, coverage: p.coverage,
+    external: p.externalDependents,
+    owners: p.externalOwners,
+    coverage: p.coverage,
     docs: p.docStatus || (p.docs || p.docUrl ? 'external' : 'unavailable'),
     examples: (p.examples || []).map(({ id, code }) => ({ id, code })),
     releases365: activity.repoId ? lastYear.length : null,
-    commits30: dev?.commits30, commits90: dev?.commits90,
+    commits30: dev?.commits30,
+    commits90: dev?.commits90,
   };
 }
 
-export function buildCompare({ packages, day, readmes }: {packages: DiscoveryPackage[], day: string, readmes: ReadonlyMap<string, string>}) {
+export function buildCompare({
+  packages,
+  day,
+  readmes,
+}: {
+  packages: DiscoveryPackage[];
+  day: string;
+  readmes: ReadonlyMap<string, string>;
+}) {
   const graph = dependencyGraph(packages);
-  const related = recommendations(packages, graph, new Map(packages.map(p => [p.id, p])), day, readmes);
+  const related = recommendations(packages, graph, new Map(packages.map((p) => [p.id, p])), day, readmes);
   const panels = new Map<string, string>();
   const featured = packages.map((p): FeaturedPackage => {
     const { alternatives, html } = related(p);
@@ -177,12 +274,20 @@ export function buildCompare({ packages, day, readmes }: {packages: DiscoveryPac
     write(`/js/compare~${p.id}.json`, details(p, day));
     return { ...p, alternatives, transitive: impact.all.size };
   });
-  const byId = new Map(featured.map(p => [p.id, p]));
+  const byId = new Map(featured.map((p) => [p.id, p]));
   write('/js/compare.json', { day, graph: [...graph.values()] });
-  const demo = ['jester', 'prologue', 'mummy'].every(id => byId.has(id)) ? ['jester', 'prologue', 'mummy'] :
-    packages.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1)).slice(0, 3).map(p => p.id);
+  const demo = ['jester', 'prologue', 'mummy'].every((id) => byId.has(id))
+    ? ['jester', 'prologue', 'mummy']
+    : packages
+        .toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1))
+        .slice(0, 3)
+        .map((p) => p.id);
   const description = 'Compare Nim packages, explore their dependencies and track popularity with Nim Trends.';
-  page('/compare.html', 'Compare packages · Nim Trends', description, `
+  page(
+    '/compare.html',
+    'Compare packages · Nim Trends',
+    description,
+    `
     <div id="compare">
       <h1>Compare packages</h1>
       <p>${description}</p>
@@ -196,7 +301,7 @@ export function buildCompare({ packages, day, readmes }: {packages: DiscoveryPac
       </form>
       <div id="compare-status" role="status">Loading package names…</div>
       <div id="compare-selected" aria-label="Selected packages"></div>
-      <p id="compare-demo">Try <a href="/compare.html?packages=${demo.join(',')}">${demo.map(id => esc(graph.get(id)?.label)).join(' vs ')}</a></p>
+      <p id="compare-demo">Try <a href="/compare.html?packages=${demo.join(',')}">${demo.map((id) => esc(graph.get(id)?.label)).join(' vs ')}</a></p>
       <noscript>Enable JavaScript to compare packages and expand the dependency graph.</noscript>
       <div id="compare-content" hidden>
         <nav aria-label="Comparison sections">
@@ -206,8 +311,9 @@ export function buildCompare({ packages, day, readmes }: {packages: DiscoveryPac
         <section id="trends">
           <h2>Nim Trends</h2>
           <div class="compare-controls">
-            <label>Metric <select id="compare-metric">${Object.entries(metrics).map(([id, [name]]) =>
-              `<option value="${id}">${name}</option>`).join('')}</select></label>
+            <label>Metric <select id="compare-metric">${Object.entries(metrics)
+              .map(([id, [name]]) => `<option value="${id}">${name}</option>`)
+              .join('')}</select></label>
             <label>Period <select id="compare-period"><option value="1y">1Y</option><option value="3y">3Y</option>
               <option value="5y">5Y</option><option value="all">All</option></select></label>
           </div>
@@ -233,6 +339,8 @@ export function buildCompare({ packages, day, readmes }: {packages: DiscoveryPac
           <div id="compare-code"></div>
         </section>
       </div>
-    </div>`, { script: '/js/compare-view.js', image: '/previews/compare.jpg' });
+    </div>`,
+    { script: '/js/compare-view.js', image: '/previews/compare.jpg' },
+  );
   return { packages: featured, byId, panels };
 }

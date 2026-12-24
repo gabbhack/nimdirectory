@@ -2,7 +2,13 @@ import { playUrl } from './play.ts';
 import { load, fullCatalog, examples as allExamples, type Package } from './search/catalog.ts';
 import type { ApiSymbol } from './docs-search.ts';
 import { searchExamples, similarExamples, type Example } from './discover-examples.ts';
-import { importsIn, resolveImport, installCommands, type ImportPackage, type ModuleProvider } from './discover-imports.ts';
+import {
+  importsIn,
+  resolveImport,
+  installCommands,
+  type ImportPackage,
+  type ModuleProvider,
+} from './discover-imports.ts';
 import { nimCode } from './nim-code.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
@@ -26,7 +32,7 @@ function copyButton(code: HTMLElement) {
   const copy = node('button', 'Copy');
   copy.setAttribute('aria-live', 'polite');
   copy.type = 'button';
-  copy.addEventListener('click', async () => {
+  const copyText = async () => {
     try {
       await navigator.clipboard.writeText(text);
       copy.textContent = 'Copied!';
@@ -34,7 +40,12 @@ function copyButton(code: HTMLElement) {
       getSelection()?.selectAllChildren(code);
       copy.textContent = 'Selected — copy manually';
     }
-    setTimeout(() => { copy.textContent = 'Copy'; }, 2500);
+    setTimeout(() => {
+      copy.textContent = 'Copy';
+    }, 2500);
+  };
+  copy.addEventListener('click', () => {
+    copyText().catch(console.error);
   });
   return copy;
 }
@@ -54,8 +65,10 @@ export function exampleCard(row: Example, pkg?: Package) {
   const url = playUrl(row.code, row.dependencies);
   if (url) actions.append(link('Run in Playground', url));
   else actions.append(node('span', 'Unsupported project or size for NimPlay'));
-  actions.append(link('Similar', '/examples/?similar=' + encodeURIComponent(row.id)),
-    link('Permalink', '/examples/?example=' + encodeURIComponent(row.id)));
+  actions.append(
+    link('Similar', '/examples/?similar=' + encodeURIComponent(row.id)),
+    link('Permalink', '/examples/?example=' + encodeURIComponent(row.id)),
+  );
   article.append(title, pre, actions);
   return article;
 }
@@ -74,7 +87,7 @@ export function symbolCard(symbol: ApiSymbol) {
 
 async function examples(form: HTMLFormElement) {
   const [rows, packages] = await Promise.all([allExamples(), fullCatalog()]);
-  const catalog = new Map(packages.map(p => [p.id, p]));
+  const catalog = new Map(packages.map((p) => [p.id, p]));
   const results = $('#results');
   const more = $('#more');
   for (const pkg of packages) {
@@ -83,7 +96,7 @@ async function examples(form: HTMLFormElement) {
   let matches: Example[];
   function append() {
     const start = results.childElementCount;
-    results.append(...matches.slice(start, start + 12).map(row => exampleCard(row, catalog.get(row.package))));
+    results.append(...matches.slice(start, start + 12).map((row) => exampleCard(row, catalog.get(row.package))));
     more.hidden = results.childElementCount >= matches.length;
   }
   function render(restore = true) {
@@ -92,8 +105,11 @@ async function examples(form: HTMLFormElement) {
     if (restore) for (const field of form.querySelectorAll('input')) field.value = params.get(field.name) || '';
     matches = filters.similar ? similarExamples(rows, filters.similar) : searchExamples(rows, filters);
     const label = filters.similar ? 'similar examples' : matches.length === 1 ? 'example' : 'examples';
-    status.textContent = matches.length ? matches.length.toLocaleString('en') + ' ' + label :
-      filters.example ? 'This example is no longer available.' : 'No examples found.';
+    status.textContent = matches.length
+      ? matches.length.toLocaleString('en') + ' ' + label
+      : filters.example
+        ? 'This example is no longer available.'
+        : 'No examples found.';
     $('#example-clear').hidden = !params.size;
     results.replaceChildren();
     append();
@@ -102,7 +118,8 @@ async function examples(form: HTMLFormElement) {
   function update() {
     clearTimeout(timer);
     const params = new URLSearchParams();
-    for (const [key, value] of new FormData(form)) if (typeof value === 'string' && value.trim()) params.set(key, value.trim());
+    for (const [key, value] of new FormData(form))
+      if (typeof value === 'string' && value.trim()) params.set(key, value.trim());
     history.replaceState(null, '', params.size ? '?' + params : '/examples/');
     render(false);
   }
@@ -110,7 +127,10 @@ async function examples(form: HTMLFormElement) {
     clearTimeout(timer);
     timer = setTimeout(update, 130);
   });
-  form.addEventListener('submit', event => { event.preventDefault(); update(); });
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    update();
+  });
   more.addEventListener('click', append);
   addEventListener('popstate', () => render());
   render();
@@ -122,16 +142,27 @@ function showCommands(selected: Map<string, ImportPackage>) {
   const packages = [...selected.values()];
   if (!packages.length) return;
   container.append(node('h2', 'Installation'));
-  const code = [...selected.keys()].map(name => 'import "' + name + '"').join('\n');
-  const project = playUrl(code + '\n\necho "Ready"\n', packages.map(p => p.id));
+  const code = [...selected.keys()].map((name) => 'import "' + name + '"').join('\n');
+  const project = playUrl(
+    code + '\n\necho "Ready"\n',
+    packages.map((p) => p.id),
+  );
   if (project) container.append(link('Open selected imports in NimPlay', project));
-  if (packages.some(p => p.unlisted)) container.append(node('p', 'Unlisted packages are excluded from Nimble and Atlas commands.'));
-  if (packages.some(p => p.missingRepo)) container.append(node('p', 'A required repository is unavailable. Check the package page before installing.'));
+  if (packages.some((p) => p.unlisted))
+    container.append(node('p', 'Unlisted packages are excluded from Nimble and Atlas commands.'));
+  if (packages.some((p) => p.missingRepo))
+    container.append(node('p', 'A required repository is unavailable. Check the package page before installing.'));
   for (const [name, lines] of Object.entries(installCommands(packages))) {
     if (!lines.length) continue;
     const section = node('div');
     section.append(node('h3', name));
-    if (name === 'pnak') section.append(node('p', 'Only verified pnak requirements are listed. Add them to your .nimble file and run the command separately.'));
+    if (name === 'pnak')
+      section.append(
+        node(
+          'p',
+          'Only verified pnak requirements are listed. Add them to your .nimble file and run the command separately.',
+        ),
+      );
     const commands = name === 'pnak' ? [lines.slice(0, -1), lines.slice(-1)] : [lines];
     for (const group of commands) {
       const row = node('div', '', 'command');
@@ -144,9 +175,11 @@ function showCommands(selected: Map<string, ImportPackage>) {
 }
 
 async function imports(form: HTMLFormElement) {
-  const { modules, packages } = await load<{ modules: [string, ModuleProvider[]][]; packages: ImportPackage[] }>('imports');
+  const { modules, packages } = await load<{ modules: [string, ModuleProvider[]][]; packages: ImportPackage[] }>(
+    'imports',
+  );
   const index = new Map(modules);
-  const catalog = new Map(packages.map(p => [p.id, p]));
+  const catalog = new Map(packages.map((p) => [p.id, p]));
   const code = $<HTMLTextAreaElement>('#import-code');
   const results = $('#import-results');
   function render() {
@@ -167,7 +200,8 @@ async function imports(form: HTMLFormElement) {
         continue;
       }
       const choose = rows.length > 1 || rows[0].hint;
-      if (choose) info.append(node('strong', rows[0].hint ? 'Seen in READMEs · verify first' : 'Ambiguous · choose a provider'));
+      if (choose)
+        info.append(node('strong', rows[0].hint ? 'Seen in READMEs · verify first' : 'Ambiguous · choose a provider'));
       for (const row of rows) {
         const p = catalog.get(row.id);
         const label = node('label');
@@ -183,13 +217,21 @@ async function imports(form: HTMLFormElement) {
           });
           label.append(radio);
         }
-        const install = !p ? 'No installation needed' : p.unlisted ?
-          p.pnakRequirements ? 'pnak fetch' : 'See package' : 'nimble install ' + p.name;
+        const install = !p
+          ? 'No installation needed'
+          : p.unlisted
+            ? p.pnakRequirements
+              ? 'pnak fetch'
+              : 'See package'
+            : 'nimble install ' + p.name;
         if (!choose) {
           if (p) selected.set(name, p);
           command.textContent = install;
         }
-        if (p) label.append(link(p.name + (choose && p.owner ? ' · ' + p.owner : ''), '/pkg/' + encodeURIComponent(p.id) + '.html'));
+        if (p)
+          label.append(
+            link(p.name + (choose && p.owner ? ' · ' + p.owner : ''), '/pkg/' + encodeURIComponent(p.id) + '.html'),
+          );
         else label.append('Standard library');
         const docs = row.url || p?.docs;
         if (docs) label.append(' · ', link(row.url ? 'Module docs' : 'Docs', docs));
@@ -198,10 +240,15 @@ async function imports(form: HTMLFormElement) {
     }
     results.replaceChildren();
     if (names.length) results.append(table);
-    status.textContent = names.length ? names.length + (names.length === 1 ? ' import' : ' imports') : 'No imports found. Try “import std/strutils”.';
+    status.textContent = names.length
+      ? names.length + (names.length === 1 ? ' import' : ' imports')
+      : 'No imports found. Try “import std/strutils”.';
     showCommands(selected);
   }
-  form.addEventListener('submit', event => { event.preventDefault(); render(); });
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    render();
+  });
   for (const button of form.querySelectorAll('button')) button.disabled = false;
   status.textContent = '';
   $('#import-demo').addEventListener('click', () => {
@@ -214,7 +261,7 @@ const exampleForm = document.querySelector<HTMLFormElement>('#example-filters');
 const importForm = document.querySelector<HTMLFormElement>('#import-form');
 if (exampleForm || importForm) {
   const ready = exampleForm ? examples(exampleForm) : imports(importForm!);
-  ready.catch(error => {
+  ready.catch((error) => {
     console.error(error);
     status.textContent = 'Could not load the index. Reload this page to try again.';
   });

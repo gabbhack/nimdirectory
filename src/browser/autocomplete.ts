@@ -1,4 +1,8 @@
-export interface Suggestion { text: string; detail: string; tag?: string }
+export interface Suggestion {
+  text: string;
+  detail: string;
+  tag?: string;
+}
 
 // Keep focus on the combobox so keyboard and touch selection behave alike.
 export function autocomplete(input: HTMLInputElement, accept: (option: Suggestion) => void) {
@@ -28,7 +32,7 @@ export function autocomplete(input: HTMLInputElement, accept: (option: Suggestio
     accept(options[index]);
   }
 
-  input.addEventListener('keydown', event => {
+  input.addEventListener('keydown', (event) => {
     if (event.isComposing || !options.length) return;
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
       event.preventDefault();
@@ -46,28 +50,31 @@ export function autocomplete(input: HTMLInputElement, accept: (option: Suggestio
   input.addEventListener('focus', () => toggle(options.length > 0));
   input.addEventListener('blur', () => toggle(false));
   input.form!.addEventListener('submit', () => toggle(false));
-  list.addEventListener('mousedown', event => event.preventDefault());
-  list.addEventListener('click', event => {
-    const item = (event.target as Element).closest('li');
+  list.addEventListener('mousedown', (event) => event.preventDefault());
+  list.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    const item = event.target.closest('li');
     if (item) choose(Number(item.dataset.index));
   });
 
   return (items: Suggestion[]) => {
     toggle(false);
     options = items;
-    list.replaceChildren(...items.map(({ text, detail }, index) => {
-      const li = document.createElement('li');
-      li.id = `choice-${index}`;
-      li.dataset.index = String(index);
-      li.setAttribute('role', 'option');
-      li.setAttribute('aria-selected', 'false');
-      const label = document.createElement('span');
-      label.textContent = text;
-      const hint = document.createElement('small');
-      hint.textContent = detail;
-      li.append(label, hint);
-      return li;
-    }));
+    list.replaceChildren(
+      ...items.map(({ text, detail }, index) => {
+        const li = document.createElement('li');
+        li.id = `choice-${index}`;
+        li.dataset.index = String(index);
+        li.setAttribute('role', 'option');
+        li.setAttribute('aria-selected', 'false');
+        const label = document.createElement('span');
+        label.textContent = text;
+        const hint = document.createElement('small');
+        hint.textContent = detail;
+        li.append(label, hint);
+        return li;
+      }),
+    );
     if (items.length && document.activeElement === input) toggle(true);
   };
 }

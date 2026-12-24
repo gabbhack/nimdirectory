@@ -14,29 +14,105 @@ const count = Schema.Int.check(Schema.isGreaterThanOrEqualTo(0));
 const optionalCount = Schema.NullOr(count);
 const list = <S extends Schema.Top>(row: S) => Schema.mutable(Schema.Array(row));
 const strings = list(text);
-const url = text.check(Schema.makeFilter(s => !s || !!webUrl(s)));
+const url = text.check(Schema.makeFilter((s) => !s || !!webUrl(s)));
 const id = text.check(Schema.makeFilter(validId));
 const activity = Schema.Struct({
-  repoId: count, created: text, issues: count, pulls: count, count,
-  downloads: optionalCount, downloads7: optionalCount, downloads30: optionalCount, starChange7: Schema.optional(Schema.Int),
-  asOf: Schema.optional(text), development: details.fields.development, maintenance: Schema.optional(details.fields.maintenance),
-  releases: list(Schema.Struct({ tag: Schema.NonEmptyString, date: text, url: Schema.optional(url),
-    publishedAt: Schema.optional(text), prerelease: Schema.optional(Schema.Boolean), downloads: optionalCount })),
-  charts: list(Schema.Struct({ title: text, note: text, width: Schema.Finite, peak: count,
-    samples: list(Schema.Struct({ date: text, value: count, x: Schema.Finite, height: Schema.Finite })) })),
+  repoId: count,
+  created: text,
+  issues: count,
+  pulls: count,
+  count,
+  downloads: optionalCount,
+  downloads7: optionalCount,
+  downloads30: optionalCount,
+  starChange7: Schema.optional(Schema.Int),
+  asOf: Schema.optional(text),
+  development: details.fields.development,
+  maintenance: Schema.optional(details.fields.maintenance),
+  releases: list(
+    Schema.Struct({
+      tag: Schema.NonEmptyString,
+      date: text,
+      url: Schema.optional(url),
+      publishedAt: Schema.optional(text),
+      prerelease: Schema.optional(Schema.Boolean),
+      downloads: optionalCount,
+    }),
+  ),
+  charts: list(
+    Schema.Struct({
+      title: text,
+      note: text,
+      width: Schema.Finite,
+      peak: count,
+      samples: list(Schema.Struct({ date: text, value: count, x: Schema.Finite, height: Schema.Finite })),
+    }),
+  ),
 });
 const packageRow = Schema.Struct({
-  id, name: text.check(Schema.makeFilter(validName)), description: text, license: text, url, web: url, docs: url,
-  owner: text, author: text, version: text, updated: text, manifest: url, manifestName: text, release: text,
-  readmeName: text, markdown: text, readmeUrl: url, commit: text, registryUrl: url, subdir: text,
-  nimRequirement: text, nimMin: text, kind: text, stable: text, stableUrl: url, prerelease: text, prereleaseUrl: url,
-  latestTag: text, pnakTag: text, tooling: strings, platforms: strings, tags: strings, aliases: strings, requires: strings,
-  dependencies: list(Schema.Struct({ text, id: Schema.Union([id, Schema.Literal('')]), raw: text, name: text,
-    kind: Schema.Literals(['package', 'url', 'github', 'compiler']), constraint: Schema.optional(text), resolvedId: Schema.optional(id) })),
-  dependents: list(Schema.Struct({ text, id })), declaredDirect: count, resolvedDirect: count, unresolvedDirect: count,
-  stars: optionalCount, forks: optionalCount, pnakUrl: url, missingRepo: text, summary: text, pnakRequirements: strings,
-  activity, archived: Schema.Boolean, nimony: Schema.Boolean, unlisted: Schema.Boolean, hasManifest: Schema.Boolean,
-  activeDependents: count, externalDependents: optionalCount, externalOwners: optionalCount,
+  id,
+  name: text.check(Schema.makeFilter(validName)),
+  description: text,
+  license: text,
+  url,
+  web: url,
+  docs: url,
+  owner: text,
+  author: text,
+  version: text,
+  updated: text,
+  manifest: url,
+  manifestName: text,
+  release: text,
+  readmeName: text,
+  markdown: text,
+  readmeUrl: url,
+  commit: text,
+  registryUrl: url,
+  subdir: text,
+  nimRequirement: text,
+  nimMin: text,
+  kind: text,
+  stable: text,
+  stableUrl: url,
+  prerelease: text,
+  prereleaseUrl: url,
+  latestTag: text,
+  pnakTag: text,
+  tooling: strings,
+  platforms: strings,
+  tags: strings,
+  aliases: strings,
+  requires: strings,
+  dependencies: list(
+    Schema.Struct({
+      text,
+      id: Schema.Union([id, Schema.Literal('')]),
+      raw: text,
+      name: text,
+      kind: Schema.Literals(['package', 'url', 'github', 'compiler']),
+      constraint: Schema.optional(text),
+      resolvedId: Schema.optional(id),
+    }),
+  ),
+  dependents: list(Schema.Struct({ text, id })),
+  declaredDirect: count,
+  resolvedDirect: count,
+  unresolvedDirect: count,
+  stars: optionalCount,
+  forks: optionalCount,
+  pnakUrl: url,
+  missingRepo: text,
+  summary: text,
+  pnakRequirements: strings,
+  activity,
+  archived: Schema.Boolean,
+  nimony: Schema.Boolean,
+  unlisted: Schema.Boolean,
+  hasManifest: Schema.Boolean,
+  activeDependents: count,
+  externalDependents: optionalCount,
+  externalOwners: optionalCount,
 });
 
 export interface Snapshot {
@@ -48,10 +124,17 @@ export interface Snapshot {
   documentation: DocumentationInput;
   registry?: ReturnType<typeof decodeRegistry>;
 }
-const decode = Schema.decodeUnknownSync(Schema.Struct({
-  schema: Schema.Literal(1), asOfUtc: Schema.NonEmptyString, origin: Schema.NonEmptyString,
-  packages: list(packageRow), stats: Schema.Unknown, documentation: Schema.Unknown, registry: Schema.optional(Schema.Unknown),
-}));
+const decode = Schema.decodeUnknownSync(
+  Schema.Struct({
+    schema: Schema.Literal(1),
+    asOfUtc: Schema.NonEmptyString,
+    origin: Schema.NonEmptyString,
+    packages: list(packageRow),
+    stats: Schema.Unknown,
+    documentation: Schema.Unknown,
+    registry: Schema.optional(Schema.Unknown),
+  }),
+);
 
 export function decodeSnapshot(value: unknown, origin: string): Snapshot {
   const raw = decode(value);
@@ -60,15 +143,28 @@ export function decodeSnapshot(value: unknown, origin: string): Snapshot {
   const stats = decodeStats(raw.stats, day);
   const packages = raw.packages;
   if (!packages.length || packages.length !== stats.coverage?.packages) throw Error('Incomplete snapshot');
-  const ids = new Set(packages.map(p => p.id));
+  const ids = new Set(packages.map((p) => p.id));
   for (const [i, p] of packages.entries()) {
-    if (p.dependencies.some(dep => dep.id !== (dep.resolvedId ?? '') || (dep.id && !ids.has(dep.id))) ||
-        p.dependents.some(dep => !ids.has(dep.id))) throw Error('Invalid snapshot edge: ' + p.id);
-    if (p.id !== packageId(p) || (i && p.id <= packages[i - 1].id) || !stats.packages?.[p.id] ||
-        p.declaredDirect !== p.resolvedDirect + p.unresolvedDirect) throw Error('Invalid snapshot package: ' + p.id);
+    if (
+      p.dependencies.some((dep) => dep.id !== (dep.resolvedId ?? '') || (dep.id && !ids.has(dep.id))) ||
+      p.dependents.some((dep) => !ids.has(dep.id))
+    )
+      throw Error('Invalid snapshot edge: ' + p.id);
+    if (
+      p.id !== packageId(p) ||
+      (i && p.id <= packages[i - 1].id) ||
+      !stats.packages?.[p.id] ||
+      p.declaredDirect !== p.resolvedDirect + p.unresolvedDirect
+    )
+      throw Error('Invalid snapshot package: ' + p.id);
   }
-  return { ...raw, packages, stats, documentation: decodeDocumentation(raw.documentation),
-    registry: raw.registry === undefined ? undefined : decodeRegistry(raw.registry) };
+  return {
+    ...raw,
+    packages,
+    stats,
+    documentation: decodeDocumentation(raw.documentation),
+    registry: raw.registry === undefined ? undefined : decodeRegistry(raw.registry),
+  };
 }
 
 export const snapshotFile = '.build/snapshot.json';

@@ -2,12 +2,24 @@ import { esc } from '../../scripts/site.ts';
 import { number, type Board, type Rankings } from '../../scripts/rankings.ts';
 
 function boardList(board: Board, limit: number) {
-  return `<ol class="ranking">${board.entries.slice(0, limit).map((entry, i) => `
-    <li><a href="${esc(entry.url)}"><span class="rank" aria-hidden="true">${i + 1}</span><span>${esc(entry.name)}</span><strong>${esc(entry.value)}</strong></a></li>`).join('')}
+  return `<ol class="ranking">${board.entries
+    .slice(0, limit)
+    .map(
+      (entry, i) => `
+    <li><a href="${esc(entry.url)}"><span class="rank" aria-hidden="true">${i + 1}</span><span>${esc(entry.name)}</span><strong>${esc(entry.value)}</strong></a></li>`,
+    )
+    .join('')}
   </ol>`;
 }
 
-const suggestions = [['web', 'web'], ['cli', 'stdlib'], ['graphics', 'networking'], ['async', 'ui'], ['parser', 'parser'], ['json', 'html']];
+const suggestions = [
+  ['web', 'web'],
+  ['cli', 'stdlib'],
+  ['graphics', 'networking'],
+  ['async', 'ui'],
+  ['parser', 'parser'],
+  ['json', 'html'],
+];
 
 export function homePage(count: number, data: Rankings, symbols: number) {
   return `
@@ -20,9 +32,13 @@ export function homePage(count: number, data: Rankings, symbols: number) {
   </form>
   <div class="suggestions">
     <span>Tags</span>
-    ${suggestions.map(([tag, nimonyTag]) => `
+    ${suggestions
+      .map(
+        ([tag, nimonyTag]) => `
       <a href="/?tag=${esc(tag)}" data-tag="${esc(tag)}" data-nim="${esc(tag)}" data-nimony="${esc(nimonyTag)}">${esc(tag)}</a>
-    `).join('')}
+    `,
+      )
+      .join('')}
   </div>
   <div class="discover-tools">
     <details id="filter-panel">
@@ -43,9 +59,13 @@ export function homePage(count: number, data: Rankings, symbols: number) {
         <label>Repository<select name="host"><option value="">All hosts</option><option value="github">GitHub</option><option value="gitlab">GitLab</option><option value="codeberg">Codeberg</option></select></label>
         <label>Package type<select name="kind"><option value="">All types</option><option value="library">Library</option><option value="application">Application</option></select></label>
         <label>Platform<select name="platform"><option value="">All platforms</option>
-          ${["Linux", "Windows", "macOS", "Android", "iOS", "FreeBSD", "Wasm", "JavaScript"].map((os) => `
+          ${['Linux', 'Windows', 'macOS', 'Android', 'iOS', 'FreeBSD', 'Wasm', 'JavaScript']
+            .map(
+              (os) => `
             <option>${esc(os)}</option>
-          `).join('')}
+          `,
+            )
+            .join('')}
         </select></label>
         <label>Archived<select name="archived"><option value="">Include archived</option><option value="0">Hide archived</option><option value="1">Only archived</option></select></label>
         <label><input type="checkbox" name="docs" value="1"> Documentation</label>
@@ -63,14 +83,19 @@ export function homePage(count: number, data: Rankings, symbols: number) {
     <label id="version-filter" hidden><input type="checkbox" id="compatible"> Compatible only</label>
     <span id="version-hint" hidden>Based on declared requirements. Compilation and tests are unverified.</span>
   </div>
-  ${data.boards.length > 0 ? `
+  ${
+    data.boards.length > 0
+      ? `
     <section id="highlights" aria-label="Package rankings">
       <div class="rank-head">
         <h2>Package rankings</h2>
         <a href="/analytics.html">Explore the ecosystem →</a>
       </div>
       <div class="front-boards">
-        ${data.boards.slice(0, 3).map((board, i) => `
+        ${data.boards
+          .slice(0, 3)
+          .map(
+            (board, i) => `
             <input id="rank-${esc(i)}" class="visually-hidden" name="ranking" type="radio" ${i === 0 ? `checked` : ''}>
             <label for="rank-${esc(i)}">${esc(board.tab)}</label>
             <section>
@@ -78,10 +103,14 @@ export function homePage(count: number, data: Rankings, symbols: number) {
               <p>${esc(board.caption)}</p>
               ${boardList(board, 3)}
             </section>
-        `).join('')}
+        `,
+          )
+          .join('')}
       </div>
     </section>
-  ` : ''}
+  `
+      : ''
+  }
   <div class="toolbar">
     <nav class="filters" aria-label="Package collections">
       <a href="/" id="all" aria-current="page">All packages <span>${esc(count)}</span></a>
@@ -142,7 +171,9 @@ export function ecosystemPage(count: number, data: Rankings, path: string, dashb
     <p>${esc(number(count))} packages, including <a href="/?nimony=1">${esc(number(data.nimony))} Nimony projects</a>. Repository statistics cover ${esc(number(data.repositories))} distinct GitHub repositories.</p>
   </header>
   ${dashboard}
-  ${path === "/analytics.html" ? `
+  ${
+    path === '/analytics.html'
+      ? `
   <section id="activity">
     <h2>Repository activity</h2>
     <div class="plots">
@@ -150,13 +181,17 @@ export function ecosystemPage(count: number, data: Rankings, path: string, dashb
           <figcaption>Repository creation</figcaption>
           <p>By founding year · current year to date</p>
           <div class="columns">
-            ${data.years.map((point) => `
+            ${data.years
+              .map(
+                (point) => `
               <div title="${esc(point.label)}: ${esc(number(point.count))}">
                 <span>${esc(number(point.count))}</span>
                 <svg viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="${esc(100 - point.height)}" width="10" height="${esc(point.height)}"/></svg>
                 <time datetime="${esc(point.label)}">’${esc(point.label.slice(2))}</time>
               </div>
-            `).join('')}
+            `,
+              )
+              .join('')}
           </div>
           <div class="plot-range"><span>${esc(data.years[0].label)}</span><span>${esc(data.years.at(-1)?.label)}</span></div>
         </figure>
@@ -166,13 +201,17 @@ export function ecosystemPage(count: number, data: Rankings, path: string, dashb
     <h2>Package rankings</h2>
     <p>Downloads count GitHub release files, not package installs. ${esc(number(data.withAssets))} repositories report ${esc(number(data.downloads))} downloads in total.</p>
     <div class="boards">
-      ${data.boards.map((board) => `
+      ${data.boards
+        .map(
+          (board) => `
         <section id="${esc(board.id)}">
           <h3>${esc(board.title)}</h3>
           <p>${esc(board.caption)}</p>
           ${boardList(board, board.entries.length)}
         </section>
-      `).join('')}
+      `,
+        )
+        .join('')}
     </div>
   </section>
   <section id="network">
@@ -193,7 +232,9 @@ export function ecosystemPage(count: number, data: Rankings, path: string, dashb
     <p>Rising projects are non-archived repositories aged 7–180 days. We rank positive net star gains between snapshots seven days apart. Until available, we show current stars divided by age in weeks. Quiet essentials have fewer than 50 stars and are ranked by direct dependents.</p>
     <p>New releases count downloads of files attached to releases published in the last 90 days. The 7- and 30-day download rankings use only uninterrupted daily observations and appear once available. No extrapolation is used. <a href="/about.html#statistics">Sources and limitations →</a></p>
   </section>
-  ` : ''}
+  `
+      : ''
+  }
 </article>`;
 }
 

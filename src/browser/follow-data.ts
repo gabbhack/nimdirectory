@@ -18,8 +18,12 @@ const record = (value: unknown): value is Record<string, unknown> =>
 export function readIndex(index: unknown): Index {
   if (!record(index)) throw Error('Invalid package index');
   for (const [id, seen] of Object.entries(index)) {
-    if (!validId(id) || !record(seen) || Object.entries(seen).some(([field, value]) =>
-      !updateFields.includes(field) || typeof value !== 'string')) throw Error('Invalid package');
+    if (
+      !validId(id) ||
+      !record(seen) ||
+      Object.entries(seen).some(([field, value]) => !updateFields.includes(field) || typeof value !== 'string')
+    )
+      throw Error('Invalid package');
   }
   return Object.assign(Object.create(null), index);
 }
@@ -30,10 +34,17 @@ export function readLibrary(data: unknown): Library {
   const collections: Record<string, string[]> = Object.create(null);
   const { recent = [] } = data;
   if (!Array.isArray(recent) || recent.length > 20 || !recent.every(validId)) throw Error('Invalid history');
-  if (Object.keys(following).length > 10000 || Object.keys(data.collections).length > 256) throw Error('Library too large');
+  if (Object.keys(following).length > 10000 || Object.keys(data.collections).length > 256)
+    throw Error('Library too large');
   for (const [name, ids] of Object.entries(data.collections)) {
-    if (!name || name !== name.trim() || name.length > 64 || !Array.isArray(ids) ||
-        !ids.every(id => validId(id) && following[id]) || new Set(ids).size !== ids.length) {
+    if (
+      !name ||
+      name !== name.trim() ||
+      name.length > 64 ||
+      !Array.isArray(ids) ||
+      !ids.every((id) => validId(id) && following[id]) ||
+      new Set(ids).size !== ids.length
+    ) {
       throw Error('Invalid collection');
     }
     collections[name] = ids;
@@ -68,9 +79,9 @@ export function changes(seen: Snapshot, current?: Snapshot) {
 
 export function forget({ following, collections }: Library, id: string) {
   delete following[id];
-  for (const name of Object.keys(collections)) collections[name] = collections[name].filter(item => item !== id);
+  for (const name of Object.keys(collections)) collections[name] = collections[name].filter((item) => item !== id);
 }
 
 export function visit(recent: string[], id: string) {
-  return [id, ...recent.filter(item => item !== id)].slice(0, 20);
+  return [id, ...recent.filter((item) => item !== id)].slice(0, 20);
 }

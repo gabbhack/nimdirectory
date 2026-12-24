@@ -9,7 +9,11 @@ export async function testCompare(page: Page) {
   assert.equal(await $('[data-compare="canvas"]').getAttribute('aria-pressed'), 'true');
   await $('[data-compare="colors"]').click();
   assert.equal(await $('#compare-tray a').getAttribute('href'), '/compare.html?packages=canvas,colors');
-  assert(!await page.evaluate(() => performance.getEntriesByType('resource').some(r => /\/js\/compare.*\.json$/.test(r.name))));
+  assert(
+    !(await page.evaluate(() =>
+      performance.getEntriesByType('resource').some((r) => /\/js\/compare.*\.json$/.test(r.name)),
+    )),
+  );
   const history = page.waitForRequest('**/api/v1/packages/canvas/statistics.json');
   await $('#compare-tray a').click();
   await $('#compare-content').waitFor();
@@ -17,7 +21,10 @@ export async function testCompare(page: Page) {
   const details = await (await page.request.get('/js/compare~canvas.json')).json();
   for (const key of ['points', 'monthly', 'weekly', 'issues', 'development', 'releases']) assert(!(key in details));
   assert.equal(await $('#compare-table thead a').count(), 2);
-  assert.equal(await $('#compare-table tr').filter({ hasText: 'Resolved direct dependencies' }).locator('td').first().innerText(), '1');
+  assert.equal(
+    await $('#compare-table tr').filter({ hasText: 'Resolved direct dependencies' }).locator('td').first().innerText(),
+    '1',
+  );
   await $('#compare-tree li').first().waitFor();
   assert.match(await $('#compare-tree').innerText(), /colour >= 0\.2\.0/);
   assert.match(await $('#compare-code pre').first().innerText(), /<test> &/);
@@ -68,13 +75,35 @@ export async function testCompare(page: Page) {
   await page.setViewportSize({ width: 1280, height: 800 });
 
   // Exercise an actual cycle and a literal unresolved constraint without changing the catalog fixture.
-  await page.route('**/js/compare.json', route => route.fulfill({ json: {
-    day: '2026-12-24',
-    graph: [
-      { id: 'canvas', label: 'canvas', manifest: true, requires: [['colors', 'colors']], usedBy: [['colors', 'canvas']] },
-      { id: 'colors', label: 'colors', manifest: true, requires: [['canvas', 'canvas'], ['', '<script>']], usedBy: [['canvas', 'colors']] },
-    ],
-  } }), { times: 1 });
+  await page.route(
+    '**/js/compare.json',
+    (route) =>
+      route.fulfill({
+        json: {
+          day: '2026-12-24',
+          graph: [
+            {
+              id: 'canvas',
+              label: 'canvas',
+              manifest: true,
+              requires: [['colors', 'colors']],
+              usedBy: [['colors', 'canvas']],
+            },
+            {
+              id: 'colors',
+              label: 'colors',
+              manifest: true,
+              requires: [
+                ['canvas', 'canvas'],
+                ['', '<script>'],
+              ],
+              usedBy: [['canvas', 'colors']],
+            },
+          ],
+        },
+      }),
+    { times: 1 },
+  );
   await page.goto('/compare.html?packages=canvas');
   const summary = $('#compare-tree summary');
   await summary.waitFor();
@@ -94,16 +123,28 @@ export async function testCompare(page: Page) {
 
   const first = Promise.withResolvers<void>();
   const pending = page.waitForRequest('**/js/compare~canvas.json');
-  const stale = page.waitForResponse(response => response.url().endsWith('/js/compare~canvas.json') && response.headers()['x-sample'] === 'old');
+  const stale = page.waitForResponse(
+    (response) => response.url().endsWith('/js/compare~canvas.json') && response.headers()['x-sample'] === 'old',
+  );
   let requests = 0;
-  await page.route('**/js/compare~canvas.json', async route => {
-    const old = ++requests === 1;
-    if (old) await first.promise;
-    await route.fulfill({ json: { ...details, stars: old ? 1 : 987 }, headers: { 'x-sample': old ? 'old' : 'new' } });
-  }, { times: 2 });
-  await page.route('**/js/preact.js', route => route.fulfill({
-    contentType: 'text/javascript', body: 'throw Error("Unavailable tree")',
-  }), { times: 1 });
+  await page.route(
+    '**/js/compare~canvas.json',
+    async (route) => {
+      const old = ++requests === 1;
+      if (old) await first.promise;
+      await route.fulfill({ json: { ...details, stars: old ? 1 : 987 }, headers: { 'x-sample': old ? 'old' : 'new' } });
+    },
+    { times: 2 },
+  );
+  await page.route(
+    '**/js/preact.js',
+    (route) =>
+      route.fulfill({
+        contentType: 'text/javascript',
+        body: 'throw Error("Unavailable tree")',
+      }),
+    { times: 1 },
+  );
   await page.goto('/compare.html?packages=canvas');
   await pending;
   await $('[data-remove=canvas]').click();
@@ -113,7 +154,9 @@ export async function testCompare(page: Page) {
     await $('#compare-copy').waitFor();
   }
   await add('canvas');
-  await $('#compare-tree').getByText(/Could not load dependency tree/).waitFor();
+  await $('#compare-tree')
+    .getByText(/Could not load dependency tree/)
+    .waitFor();
   const stars = $('#compare-table tr').filter({ hasText: 'Stars' }).locator('td').first();
   assert.equal(await stars.innerText(), '987');
   first.resolve();

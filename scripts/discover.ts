@@ -10,12 +10,13 @@ import { importsIn, moduleIndex, resolveImport } from '../src/browser/discover-i
 import { page, write } from './site.ts';
 
 type ReadmeExample = Example & { url: string };
-export type DiscoveryPackage = DocumentedPackage & { examples: ReadmeExample[], examplesUrl: string };
+export type DiscoveryPackage = DocumentedPackage & { examples: ReadmeExample[]; examplesUrl: string };
 
 export function extractExamples(p: Pick<Package, 'id' | 'markdown'>) {
-  const examples: ReadmeExample[] = [], copies = new Map<string, number>();
+  const examples: ReadmeExample[] = [],
+    copies = new Map<string, number>();
   try {
-    marked.walkTokens(marked.lexer(p.markdown || ''), token => {
+    void marked.walkTokens(marked.lexer(p.markdown || ''), (token): undefined => {
       if (token.type !== 'code' || !/^nim(?:\s|$)/i.test(token.lang || '') || !token.text.trim()) return;
       const code = token.text;
       // Preserve links across README edits that move a code block.
@@ -43,22 +44,26 @@ export function searchFields(p: DiscoveryPackage, byId: ReadonlyMap<string, Pack
   const host = p.url && new URL(p.url).hostname.replace(/^www\./, '');
   return {
     host: hosts[host],
-    kind: p.kind || undefined, platforms: p.platforms.length ? p.platforms : undefined,
-    nimRequirement: p.nimRequirement || undefined, docs: !!(p.docs || p.docUrl && p.docStatus !== 'failed') || undefined,
-    readme: !!p.markdown || undefined, examples: p.examples.length || undefined,
+    kind: p.kind || undefined,
+    platforms: p.platforms.length ? p.platforms : undefined,
+    nimRequirement: p.nimRequirement || undefined,
+    docs: !!(p.docs || (p.docUrl && p.docStatus !== 'failed')) || undefined,
+    readme: !!p.markdown || undefined,
+    examples: p.examples.length || undefined,
     releases: !!(p.release || p.activity?.count > 0 || p.activity?.releases?.length) || undefined,
     depends: depends.size ? [...depends] : undefined,
     dependencies: p.hasManifest ? p.declaredDirect : undefined,
     declaredDirect: p.hasManifest ? p.declaredDirect : undefined,
     resolvedDirect: p.hasManifest ? p.resolvedDirect : undefined,
     unresolvedDirect: p.hasManifest ? p.unresolvedDirect : undefined,
-    dependents: p.dependents.length, symbols: p.symbols.length || undefined,
+    dependents: p.dependents.length,
+    symbols: p.symbols.length || undefined,
   };
 }
 
-export function buildDiscovery({ packages: source, symbols }: { packages: DocumentedPackage[], symbols: ApiSymbol[] }) {
-  const packages = source.map(p => ({ ...p, ...extractExamples(p) }));
-  const byId = new Map(packages.map(p => [p.id, p]));
+export function buildDiscovery({ packages: source, symbols }: { packages: DocumentedPackage[]; symbols: ApiSymbol[] }) {
+  const packages = source.map((p) => ({ ...p, ...extractExamples(p) }));
+  const byId = new Map(packages.map((p) => [p.id, p]));
   const index = moduleIndex(packages, symbols);
   const examples = [];
   for (const p of packages) {
@@ -68,25 +73,44 @@ export function buildDiscovery({ packages: source, symbols }: { packages: Docume
         const rows = resolveImport(path, index);
         if (rows.length === 1 && !rows[0].hint && byId.has(rows[0].id)) dependencies.add(rows[0].id);
       }
-      examples.push({ id, package: p.id, code, imports, dependencies: [...dependencies], source: p.readmeUrl || undefined });
+      examples.push({
+        id,
+        package: p.id,
+        code,
+        imports,
+        dependencies: [...dependencies],
+        source: p.readmeUrl || undefined,
+      });
     }
   }
   write('/js/examples.json', examples);
   write('/js/imports.json', {
     modules: [...index],
-    packages: packages.map(p => ({
-      id: p.id, name: p.name, owner: p.owner, unlisted: p.unlisted || undefined,
-      docs: p.docUrl || p.docs || undefined, missingRepo: p.missingRepo || undefined,
+    packages: packages.map((p) => ({
+      id: p.id,
+      name: p.name,
+      owner: p.owner,
+      unlisted: p.unlisted || undefined,
+      docs: p.docUrl || p.docs || undefined,
+      missingRepo: p.missingRepo || undefined,
       pnakRequirements: p.pnakRequirements.length ? p.pnakRequirements : undefined,
     })),
   });
-  const catalog = packages.map(p => ({ ...searchRecord(p), ...searchFields(p, byId) }));
-  const id = catalogId(catalog.map(p => p.id));
+  const catalog = packages.map((p) => ({ ...searchRecord(p), ...searchFields(p, byId) }));
+  const id = catalogId(catalog.map((p) => p.id));
   const popular = catalog.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
   const limit = 25; // One extra row tells the UI whether to offer another page.
   write('/js/packages.json', catalog);
-  write('/js/initial.json', { catalogId: id, all: popular.slice(0, limit), nimony: popular.filter(p => p.nimony).slice(0, limit) });
-  page('/examples/index.html', 'Nim examples', 'Search Nim code examples by package, function or import.', `
+  write('/js/initial.json', {
+    catalogId: id,
+    all: popular.slice(0, limit),
+    nimony: popular.filter((p) => p.nimony).slice(0, limit),
+  });
+  page(
+    '/examples/index.html',
+    'Nim examples',
+    'Search Nim code examples by package, function or import.',
+    `
     <div class="discover-heading">
       <h1>Nim examples</h1>
       <a href="/imports/">Find packages by import →</a>
@@ -104,8 +128,13 @@ export function buildDiscovery({ packages: source, symbols }: { packages: Docume
     <section id="results" aria-label="Examples"></section>
     <button class="more" type="button" id="more" hidden>Show more examples</button>
     <noscript>Enable JavaScript to search examples.</noscript>`,
-    { script: '/js/discover.js', style: '/css/discover.css' });
-  page('/imports/index.html', 'Find packages by import', 'Map Nim imports to packages, documentation and installation commands.', `
+    { script: '/js/discover.js', style: '/css/discover.css' },
+  );
+  page(
+    '/imports/index.html',
+    'Find packages by import',
+    'Map Nim imports to packages, documentation and installation commands.',
+    `
     <div class="discover-heading">
       <h1>Find packages by import</h1>
       <a href="/examples/">Browse examples →</a>
@@ -120,6 +149,7 @@ export function buildDiscovery({ packages: source, symbols }: { packages: Docume
     <div id="import-results"></div>
     <section id="install-results" aria-label="Installation commands"></section>
     <noscript>Enable JavaScript to resolve imports.</noscript>`,
-    { script: '/js/discover.js', style: '/css/discover.css' });
+    { script: '/js/discover.js', style: '/css/discover.css' },
+  );
   return { packages, catalogId: id };
 }

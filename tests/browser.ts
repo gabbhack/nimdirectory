@@ -1,3 +1,4 @@
+import type { Package } from '../src/browser/search/catalog.ts';
 import assert from 'node:assert/strict';
 import { verifyMarkdown } from '../scripts/verify-markdown.ts';
 import { chromium } from 'playwright';
@@ -6,40 +7,61 @@ import { readFileSync } from 'node:fs';
 import { once } from 'node:events';
 
 declare global {
-  interface Window { linkClick?: [string | null | undefined, boolean] }
+  interface Window {
+    linkClick?: [string | null | undefined, boolean];
+  }
 }
 
 verifyMarkdown();
 
 // Run against built HTML, including our actual CSP, Pagefind WASM and local assets.
-const server = spawn('python3', ['-u', '-m', 'http.server', '0', '-b', '127.0.0.1', '-d', 'dist'], { stdio: ['ignore', 'pipe', 'ignore'] });
+const server = spawn('python3', ['-u', '-m', 'http.server', '0', '-b', '127.0.0.1', '-d', 'dist'], {
+  stdio: ['ignore', 'pipe', 'ignore'],
+});
 const errors: string[] = [];
 let browser;
 try {
   const [banner] = await once(server.stdout, 'data');
   const baseURL = `http://127.0.0.1:${banner.toString().match(/port (\d+)/)[1]}`;
   assert.deepEqual(readFileSync('dist/api/v1/nimdirectory.nim'), readFileSync('client/nimdirectory.nim'));
-  const pkg = JSON.parse(execFileSync('nim', ['r', '--hints:off', '-d:ssl', 'client/nimdirectory.nim', 'canvas', baseURL], { encoding: 'utf8' }));
+  const pkg = JSON.parse(
+    execFileSync('nim', ['r', '--hints:off', '-d:ssl', 'client/nimdirectory.nim', 'canvas', baseURL], {
+      encoding: 'utf8',
+    }),
+  );
   assert.equal(pkg.id, 'canvas');
   const consumers = await fetch(baseURL + '/api/v1/packages/canvas/dependents.json');
   assert.equal(pkg.dependents, (await consumers.json()).length);
   browser = await chromium.launch({ executablePath: process.env.CHROMIUM });
   const context = await browser.newContext({ baseURL, colorScheme: 'light', hasTouch: true });
   const page = await context.newPage();
-  page.on('pageerror', error => errors.push(error.message));
-  page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
-  await page.route('https://**', route => route.fulfill({ contentType: 'image/svg+xml', body:
-    '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500"/>' }));
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await page.route('https://**', (route) =>
+    route.fulfill({
+      contentType: 'image/svg+xml',
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500"/>',
+    }),
+  );
   const $ = (selector: string) => page.locator(selector);
-  const fits = async () => assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, page.url());
+  const fits = async () =>
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, page.url());
   await page.goto('/');
   await $('.card').first().waitFor();
   assert.equal(await $('.card').count(), 6);
   assert.equal(await $('.card h2').first().innerText(), 'canvas');
   assert.equal(await $('.card p img').count(), 0);
-  const homeFiles = await page.evaluate(() => performance.getEntriesByType('resource').map(r => new URL(r.name).pathname));
+  const homeFiles = await page.evaluate(() =>
+    performance.getEntriesByType('resource').map((r) => new URL(r.name).pathname),
+  );
   assert(homeFiles.includes('/js/initial.json'));
-  assert(!homeFiles.some(path => /(packages|symbols|examples|stats)\.json|previews\/|pagefind\/|preact\.js|fuse\.js|highlight-nim\.js/.test(path)));
+  assert(
+    !homeFiles.some((path) =>
+      /(packages|symbols|examples|stats)\.json|previews\/|pagefind\/|preact\.js|fuse\.js|highlight-nim\.js/.test(path),
+    ),
+  );
   assert(await $('#more').isHidden());
   assert(await $('#highlights').isVisible());
   assert.equal(await $('#highlights .ranking a').first().getAttribute('href'), '/pkg/canvas.html#releases');
@@ -56,23 +78,38 @@ try {
   await fits();
   await $('#dependencies .ranking a').first().tap();
   await page.waitForURL('**/pkg/colors.html#used-by');
-  assert(await $('#used-by').evaluate(el => (el as HTMLDetailsElement).open));
+  assert(await $('#used-by').evaluate((el) => el instanceof HTMLDetailsElement && el.open));
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('/');
   await $('.card').first().waitFor();
   const first = $('.card').first();
   // The text and the row's blank margin are native links, not JS redirects.
-  assert(await first.locator('.license, time').evaluateAll(fields => fields.length === 2 && fields.every(field => {
-    const { x, y, width, height } = field.getBoundingClientRect();
-    return document.elementFromPoint(x + width / 2, y + height / 2)?.closest('.package-link');
-  })));
+  assert(
+    await first.locator('.license, time').evaluateAll(
+      (fields) =>
+        fields.length === 2 &&
+        fields.every((field) => {
+          const { x, y, width, height } = field.getBoundingClientRect();
+          return document.elementFromPoint(x + width / 2, y + height / 2)?.closest('.package-link');
+        }),
+    ),
+  );
   // Observe after the site's handlers, without leaving the test server or
   // relying on headless browsers opening background tabs.
   async function checkNativeLink(selector: string, href: string, modifiers: 'ControlOrMeta'[] = []) {
-    await page.evaluate(() => window.addEventListener('click', event => {
-      window.linkClick = [(event.target as Element).closest('a')?.getAttribute('href'), event.defaultPrevented];
-      event.preventDefault();
-    }, { once: true }));
+    await page.evaluate(() =>
+      window.addEventListener(
+        'click',
+        (event) => {
+          window.linkClick = [
+            event.target instanceof Element ? event.target.closest('a')?.getAttribute('href') : undefined,
+            event.defaultPrevented,
+          ];
+          event.preventDefault();
+        },
+        { once: true },
+      ),
+    );
     await first.locator(selector).click({ modifiers });
     assert.deepEqual(await page.evaluate(() => window.linkClick), [href, false]);
   }
@@ -155,19 +192,28 @@ try {
     await page.setViewportSize({ width, height: 800 });
     await fits();
     assert(await $('#cmd').isVisible());
-    assert(await $('.readme pre').evaluate(pre => pre.scrollWidth > pre.clientWidth));
+    assert(await $('.readme pre').evaluate((pre) => pre.scrollWidth > pre.clientWidth));
   }
-  assert(await $('.readme table').evaluate(el => el.scrollWidth > el.clientWidth));
+  assert(await $('.readme table').evaluate((el) => el.scrollWidth > el.clientWidth));
   assert.equal(await $('link[rel=canonical]').getAttribute('href'), 'https://nimble.eu.org/pkg/canvas.html');
-  assert.equal(await $('meta[property="og:description"]').getAttribute('content'), 'A lightweight 2D drawing library for the web & desktop.');
+  assert.equal(
+    await $('meta[property="og:description"]').getAttribute('content'),
+    'A lightweight 2D drawing library for the web & desktop.',
+  );
   assert.equal(await $('meta[name="twitter:card"]').getAttribute('content'), 'summary_large_image');
-  assert.equal(await $('meta[property="og:image"]').getAttribute('content'), 'https://nimble.eu.org/previews/pkg/canvas.jpg');
-  assert.deepEqual(await page.evaluate(async () => {
-    const image = new Image();
-    image.src = '/previews/pkg/canvas.jpg';
-    await image.decode();
-    return [image.naturalWidth, image.naturalHeight];
-  }), [1200, 630]);
+  assert.equal(
+    await $('meta[property="og:image"]').getAttribute('content'),
+    'https://nimble.eu.org/previews/pkg/canvas.jpg',
+  );
+  assert.deepEqual(
+    await page.evaluate(async () => {
+      const image = new Image();
+      image.src = '/previews/pkg/canvas.jpg';
+      await image.decode();
+      return [image.naturalWidth, image.naturalHeight];
+    }),
+    [1200, 630],
+  );
   await $('.package-nav a[href="#activity"]').tap();
   await $('#activity').waitFor();
   assert(await $('#readme').isHidden());
@@ -202,7 +248,7 @@ try {
   await $('#menu').tap();
   await $('#nimony-link').tap();
   await page.waitForURL('**/nimony/');
-  await page.getByRole('link', {name:'Search Nimony'}).tap();
+  await page.getByRole('link', { name: 'Search Nimony' }).tap();
   await $('.card').first().waitFor();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   assert.equal(await $('.card').count(), 3);
@@ -214,14 +260,17 @@ try {
   await fits();
   await $('.card p').tap();
   await page.waitForURL('**/pkg/nimony~other~canvas.html');
-  assert.equal(await $('.metadata').evaluate(el => (el as HTMLDetailsElement).open), false);
+  assert(await $('.metadata').evaluate((el) => el instanceof HTMLDetailsElement && !el.open));
   await $('.metadata summary').tap();
   assert(await $('.metadata dl').isVisible());
   assert.equal(await $('#pnak-cmd').inputValue(), 'pnak fetch');
   assert(await $('#pnak-cmd').isVisible());
   assert.equal(await $('.install-choice, #atlas-cmd').count(), 0);
   assert.equal(await $('#requirement').textContent(), 'requires "https://github.com/other/canvas#v1.8.0"');
-  assert.equal(await $('meta[property="og:image"]').getAttribute('content'), 'https://nimble.eu.org/previews/pkg/nimony~other~canvas.jpg');
+  assert.equal(
+    await $('meta[property="og:image"]').getAttribute('content'),
+    'https://nimble.eu.org/previews/pkg/nimony~other~canvas.jpg',
+  );
   assert.equal(await $('#activity .repo-metrics').count(), 0);
   assert.equal(await $('#activity h2').filter({ hasText: 'Adoption' }).count(), 1);
   await $('[data-copy="requirement"]').tap();
@@ -272,11 +321,14 @@ try {
   assert.equal(await $('.card h2').first().innerText(), 'colors');
   await $('#clear').click();
   await fits();
-  assert.equal(await $('#all').evaluate(tab => {
-    const label = document.createRange();
-    label.selectNodeContents(tab.firstChild!);
-    return label.getClientRects().length;
-  }), 1);
+  assert.equal(
+    await $('#all').evaluate((tab) => {
+      const label = document.createRange();
+      label.selectNodeContents(tab.firstChild!);
+      return label.getClientRects().length;
+    }),
+    1,
+  );
   await $('#sort').selectOption('updated');
   await fits();
   await search.fill('zzzzzxxy');
@@ -333,18 +385,18 @@ try {
   await fits();
 
   // JSON and Pagefind can come from independent caches after a deployment.
-  const fixture: import('../src/browser/search/catalog.ts').Package[] = await (await page.request.get('/js/packages.json')).json();
+  const fixture: Package[] = await (await page.request.get('/js/packages.json')).json();
   const reordered = [...fixture];
   [reordered[0], reordered[1]] = [reordered[1], reordered[0]];
-  await page.route('**/js/packages.json', route => route.fulfill({ json: reordered }), { times: 1 });
+  await page.route('**/js/packages.json', (route) => route.fulfill({ json: reordered }), { times: 1 });
   await page.goto('/?q=intentionally');
   await $('.card').first().waitFor();
   assert.deepEqual(await $('.card h2').allTextContents(), ['canvas']);
   await $('.card p mark').waitFor();
   assert.equal(await $('.package-link').getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
   // Same number of packages, different membership: fail closed, not by position.
-  const replaced = fixture.map(p => p.id === 'canvas' ? { ...p, id: 'other', name: 'other' } : p);
-  await page.route('**/js/packages.json', route => route.fulfill({ json: replaced }), { times: 1 });
+  const replaced = fixture.map((p) => (p.id === 'canvas' ? { ...p, id: 'other', name: 'other' } : p));
+  await page.route('**/js/packages.json', (route) => route.fulfill({ json: replaced }), { times: 1 });
   await page.goto('/?q=intentionally');
   await page.getByText('README search unavailable', { exact: false }).waitFor();
   assert.equal(await $('.card').count(), 0);
@@ -356,17 +408,25 @@ try {
   // A cancelled search can finish downloading packages.json after the initial
   // page has already been restored. Neither collection may stop at its sentinel.
   const catalog = Array.from({ length: 60 }, (_, i) => ({
-    id: `pkg${i}`, name: `pkg${i}`, stars: 60 - i, tags: [], nimony: i % 2 === 0,
+    id: `pkg${i}`,
+    name: `pkg${i}`,
+    stars: 60 - i,
+    tags: [],
+    nimony: i % 2 === 0,
   }));
-  const groups = { all: catalog, nimony: catalog.filter(p => p.nimony) };
+  const groups = { all: catalog, nimony: catalog.filter((p) => p.nimony) };
   const initial = { all: groups.all.slice(0, 25), nimony: groups.nimony.slice(0, 25) };
-  await page.route('**/js/initial.json', route => route.fulfill({ json: initial }), { times: 2 });
+  await page.route('**/js/initial.json', (route) => route.fulfill({ json: initial }), { times: 2 });
   for (const [collection, rows] of Object.entries(groups)) {
     const gate = Promise.withResolvers<void>();
-    await page.route('**/js/packages.json', async route => {
-      await gate.promise;
-      await route.fulfill({ json: catalog });
-    }, { times: 1 });
+    await page.route(
+      '**/js/packages.json',
+      async (route) => {
+        await gate.promise;
+        await route.fulfill({ json: catalog });
+      },
+      { times: 1 },
+    );
     await page.goto(collection === 'all' ? '/' : '/?nimony=1');
     await $('#more').waitFor();
     const request = page.waitForRequest('**/js/packages.json');
@@ -382,27 +442,36 @@ try {
     await $('.card').nth(24).waitFor();
     assert.equal(await $('.card').count(), Math.min(48, rows.length));
     if (rows.length > 48) await $('#more').click();
-    assert.deepEqual(await $('.card h2').allTextContents(), rows.map(p => p.name));
+    assert.deepEqual(
+      await $('.card h2').allTextContents(),
+      rows.map((p) => p.name),
+    );
     assert(await $('#more').isHidden());
   }
 
   // A new top package displaces the 24th one between initial.json and Show more.
-  const updated = catalog.map(pkg => pkg.id === 'pkg58' ? { ...pkg, stars: 100 } : pkg);
-  await page.route('**/js/initial.json', route => route.fulfill({ json: initial }), { times: 2 });
-  await page.route('**/js/packages.json', route => route.fulfill({ json: updated }), { times: 2 });
+  const updated = catalog.map((pkg) => (pkg.id === 'pkg58' ? { ...pkg, stars: 100 } : pkg));
+  await page.route('**/js/initial.json', (route) => route.fulfill({ json: initial }), { times: 2 });
+  await page.route('**/js/packages.json', (route) => route.fulfill({ json: updated }), { times: 2 });
   for (const nimony of [false, true]) {
     await page.goto(nimony ? '/?nimony=1' : '/');
-    const expected = updated.filter(pkg => !nimony || pkg.nimony).sort((a, b) => b.stars - a.stars);
+    const expected = updated.filter((pkg) => !nimony || pkg.nimony).sort((a, b) => b.stars - a.stars);
     await $('#more').click();
     await $('.card').nth(24).waitFor();
     if (expected.length > 48) await $('#more').click();
-    assert.deepEqual(await $('.card h2').allTextContents(), expected.map(p => p.name));
+    assert.deepEqual(
+      await $('.card h2').allTextContents(),
+      expected.map((p) => p.name),
+    );
     assert(await $('#more').isHidden());
   }
 
-  await page.route('**/pagefind/pagefind.js', route => route.fulfill({
-    contentType: 'text/javascript', body: 'export function search() { throw new Error("Unavailable"); }',
-  }));
+  await page.route('**/pagefind/pagefind.js', (route) =>
+    route.fulfill({
+      contentType: 'text/javascript',
+      body: 'export function search() { throw new Error("Unavailable"); }',
+    }),
+  );
   await page.goto('/?nimony=1&q=canvas');
   await $('.package-link').first().waitFor();
   assert.equal(await $('.package-link').getAttribute('href'), '/pkg/nimony~other~canvas.html');
@@ -410,7 +479,11 @@ try {
   await page.goto('/docs/?q=parseJson');
   await $('#docs-results a').first().waitFor();
   assert.match(await $('#docs-results').innerText(), /parseJson/);
-  await page.route('**/js/symbols.json', route => route.fulfill({ contentType: 'application/json', body: 'invalid' }), { times: 1 });
+  await page.route(
+    '**/js/symbols.json',
+    (route) => route.fulfill({ contentType: 'application/json', body: 'invalid' }),
+    { times: 1 },
+  );
   await page.goto('/docs/?q=strutils');
   await $('#docs-status').filter({ hasText: 'API search is unavailable' }).waitFor();
   await page.goBack();
