@@ -50,13 +50,13 @@ export async function get(url: string, limit: number, options: RequestOptions = 
   });
   if (!res.ok) {
     await res.body?.cancel();
-    if (res.status === 404 && !options.method) return '';
     throw new HttpError({ message: `HTTP ${res.status} for ${url}`, status: res.status, headers: res.headers });
   }
-  if (!res.body || res.headers.get('content-type')?.startsWith('text/html')) {
+  if ((!res.body && res.status !== 200) || res.headers.get('content-type')?.startsWith('text/html')) {
     await res.body?.cancel();
     throw new Error(`Not a raw file: ${url}`);
   }
+  if (!res.body) return '';
   let body = '',
     bytes = 0;
   for await (const chunk of res.body.pipeThrough(new TextDecoderStream())) {
@@ -87,6 +87,7 @@ export function cachedFiles(
   keys: FileKey[] = ['manifest', 'readme'],
 ) {
   for (const key of keys) {
+    if (key === 'manifest') pkg.manifestLookupFailed = true;
     if (old?.[key]?.text != null) pkg[key] ??= old[key];
   }
 }

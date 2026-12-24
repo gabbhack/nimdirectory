@@ -3,7 +3,11 @@ import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { Effect } from 'effect';
+import { httpLive } from '../scripts/files.ts';
 import { parsePackages } from '../scripts/packages.ts';
+import { prepareCatalog } from '../scripts/prepare.ts';
+import { decodeSources, enrichRaw } from '../scripts/sources.ts';
 import {
   type Point,
   type Stats,
@@ -164,6 +168,34 @@ test('versioned graph tracks changes and monthly snapshots without treating a mi
     ['2026-01-08', [], stats.method],
     ['2026-02-01', [], stats.method],
   ]);
+});
+
+test('a failed raw lookup across Monday leaves adoption open for the first successful read', async (t) => {
+  const app = { name: 'app', url: 'https://codeberg.org/owner/app', method: 'git' };
+  let manifest: Response;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) =>
+    url.endsWith('.nimble') ? manifest : new Response(null, { status: 404 }),
+  );
+  const observe = async (day: string, response: Response, previous?: Stats) => {
+    manifest = response;
+    const rows = decodeSources([{ name: 'lib' }, app]);
+    await Effect.runPromise(Effect.provide(enrichRaw(rows, new Map()), httpLive));
+    return Effect.runPromise(prepareCatalog(decodeSources(rows), day + 'T00:00:00Z', previous, false));
+  };
+  const sunday = await observe('2026-12-27', new Response('requires "lib"'));
+  const monday = await observe('2026-12-28', new Response(null, { status: 503 }), sunday.stats);
+  assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+  assert.deepEqual(monday.stats.packages?.app.graph, sunday.stats.packages?.app.graph);
+  assert.equal(monday.stats.packages?.app.weekly?.at(-1)?.[0], '2026-12-28');
+  const recovered = await observe('2026-12-29', new Response(''), monday.stats);
+  assert.deepEqual(recovered.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 0]);
+  assert.deepEqual(recovered.stats.packages?.app.graph?.at(-1)?.slice(0, 2), ['2026-12-29', []]);
+  const repeated = await observe('2026-12-29', new Response(''), recovered.stats);
+  assert.deepEqual(repeated.stats.packages, recovered.stats.packages);
+  const absent = await observe('2026-12-28', new Response(null, { status: 404 }), sunday.stats);
+  assert.equal(absent.packages[0].hasManifest, false);
+  assert.deepEqual(absent.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
 });
 
 const connection = <T = never>(

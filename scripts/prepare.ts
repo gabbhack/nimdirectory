@@ -138,6 +138,9 @@ export function prepare(pkg: SourcePackage, asOfUtc?: string): PackageRecord {
       .trim(),
   );
   const manifestName = pkg.manifest?.name || '';
+  const hasManifest = pkg.manifest?.text != null;
+  const observedAt = pkg.manifest?.observedAt;
+  const cached = pkg.manifestLookupFailed || (observedAt !== undefined && observedAt !== asOfUtc);
   const tag = manifestName.endsWith('.nimk') && /^v?\d+(?:\.\d+){1,3}$/.test(pkg.pnakTag ?? '') ? pkg.pnakTag : '';
   const pnakUrl =
     source.repo && !source.path && (manifestName.endsWith('.nimble') || tag) ? url + (tag ? `#${tag}` : '') : '';
@@ -170,8 +173,9 @@ export function prepare(pkg: SourcePackage, asOfUtc?: string): PackageRecord {
     requires: manifest.requires,
     manifest: fileUrl(pkg.manifest),
     manifestName: pkg.manifest?.name,
-    cachedManifestAt: pkg.manifest?.observedAt === asOfUtc ? undefined : pkg.manifest?.observedAt,
-    hasManifest: pkg.manifest?.text != null,
+    manifestLookupFailed: pkg.manifestLookupFailed,
+    cachedManifestAt: hasManifest && cached ? (observedAt ?? null) : undefined,
+    hasManifest,
     summary: summary.length > 200 ? summary.slice(0, 199).join('') + '…' : summary.join(''),
     pnakUrl,
     missingRepo: pkg.missingRepo,
