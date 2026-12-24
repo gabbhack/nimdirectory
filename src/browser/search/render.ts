@@ -140,7 +140,11 @@ export const visible = new IntersectionObserver(
   { rootMargin: '250px' },
 );
 
+// A focused card can survive multiple paints of the same query, even mid-request.
+const requested = new WeakSet<HTMLElement>();
 export async function excerpt(row: HTMLElement, pkg: Package, hit: Hit, term: string) {
+  if (requested.has(row)) return;
+  requested.add(row);
   try {
     const fragment = await hit.data();
     if (!row.isConnected || fragment.meta.pid !== pkg.id) return;
@@ -154,6 +158,7 @@ export async function excerpt(row: HTMLElement, pkg: Package, hit: Hit, term: st
     }
     return fragment;
   } catch (error) {
+    requested.delete(row);
     console.warn('Could not load excerpt for', pkg.name, error);
   }
 }

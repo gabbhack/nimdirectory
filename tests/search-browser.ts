@@ -99,19 +99,62 @@ export async function testProgressiveSearch(page: Page) {
 
   // A README match must not hide an API match until the visitor opens the API tab.
   const link = { id: 'jsonlite', kind: 'proc', name: 'intentionally', url: '/docs/jsonlite/latest/#example' };
-  await page.route('**/js/symbolLinks.json', (route) => route.fulfill({ json: [link] }), { times: 1 });
+  const lateLinks = Promise.withResolvers<void>();
+  const fuzzy = Promise.withResolvers<void>();
+  await page.route('**/js/fuse.js', (route) => fuzzy.promise.then(() => route.continue()), { times: 1 });
+  await page.route('**/js/symbolLinks.json', (route) => lateLinks.promise.then(() => route.fulfill({ json: [link] })), {
+    times: 1,
+  });
+  // Count data() calls, since Pagefind can serve repeated reads from its own cache.
+  await page.route(
+    '**/pagefind/pagefind.js',
+    (route) =>
+      route.fulfill({
+        contentType: 'text/javascript',
+        body: `import { search as run } from './pagefind.js?real';
+          const ready = new Promise(resolve => addEventListener('show-excerpt', resolve, { once: true }));
+          let reads = 0;
+          export async function search(q, options) {
+            const response = await run(q, options);
+            for (const hit of response.results) {
+              const load = hit.data;
+              hit.data = () => {
+                document.body.dataset.reads = ++reads;
+                return ready.then(load);
+              };
+            }
+            return response;
+          }`,
+      }),
+    { times: 1 },
+  );
   await page.route(
     '**/js/symbols.json',
     (route) => route.fulfill({ json: [{ ...link, module: 'jsonlite', signature: 'proc intentionally()' }] }),
     { times: 1 },
   );
   await page.goto('/?q=intentionally');
+  await links.first().focus();
+  lateLinks.resolve();
+  await page.locator('[data-package=jsonlite]').waitFor();
+  assert.equal(await page.locator('body').getAttribute('data-reads'), '1');
+  await page.evaluate(() => dispatchEvent(new Event('show-excerpt')));
+  const selected = await page.locator('.excerpt').evaluate((p) => {
+    const selection = getSelection()!;
+    selection.selectAllChildren(p);
+    return selection.toString();
+  });
+  assert.match(selected, /intentionally/);
+  fuzzy.resolve();
   const order = async () => {
     await status.filter({ hasText: '2 results' }).waitFor();
     assert.deepEqual(await page.locator('.card h2').allTextContents(), ['jsonlite', 'canvas']);
     assert.equal(await page.locator('.card-footer a').first().getAttribute('href'), link.url);
   };
   await order();
+  assert.equal(await page.evaluate(() => getSelection()?.toString()), selected);
+  assert.equal(await page.locator(':focus').getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
+  assert.equal(await page.locator('body').getAttribute('data-reads'), '1');
   await page.locator('a[data-view=api]').click();
   await page.locator('.symbol').first().waitFor();
   await page.locator('a[data-view=packages]').click();
