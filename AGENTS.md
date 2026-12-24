@@ -1,6 +1,6 @@
 # Nim Directory
 
-Static Nim/Nimony directory on GitHub Pages. Preserve public behavior while replacing the generator. See [MIGRATION.md](MIGRATION.md) for sequencing; check `package.json` and workflows for what actually runs. Do not assume planned tools are installed.
+Static Nim/Nimony directory on GitHub Pages. The offline generator uses TypeScript, Effect and Astro. See [MIGRATION.md](MIGRATION.md) for sequencing; check `package.json` and workflows for what actually runs. Do not assume planned tools are installed.
 
 ## Work in small, testable changes
 
