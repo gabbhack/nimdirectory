@@ -27,18 +27,27 @@ async function start() {
   let index: Index | null = null,
     request: Promise<Index | void> | null;
 
-  function load() {
-    const raw = localStorage.getItem(key);
+  interface Write {
+    before: string | null;
+    after: string;
+    edit: Edit;
+  }
+  let lastWrite: Write | undefined;
+
+  function load(raw = localStorage.getItem(key)) {
     return readLibrary(raw === null ? { version: 1, following: {}, collections: {} } : JSON.parse(raw));
   }
 
   // Re-read inside the lock so visits, imports and clicks in other tabs compose.
-  async function save(edit: Edit, message = '') {
+  async function save(edit: Edit, message = '', replay?: { write: Write; incoming: string }) {
     function commit() {
-      const data = load();
-      if (edit(data) === false) return false;
+      const before = localStorage.getItem(key);
+      if (replay && (lastWrite !== replay.write || before !== replay.write.after)) return false;
+      const data = load(replay?.incoming ?? before);
+      if (edit(data) === false && !replay) return false;
       const json = JSON.stringify(readLibrary(data));
       localStorage.setItem(key, json);
+      if (before !== json) lastWrite = { before, after: json, edit };
       report(message);
       return true;
     }
@@ -54,12 +63,15 @@ async function start() {
   }
 
   function unfollow(id: string) {
+    let confirmed = false;
     return save((data) => {
       if (
+        !confirmed &&
         Object.values(data.collections).some((ids) => ids.includes(id)) &&
         !confirm('Unfollow ' + id + ' and remove it from all collections?')
       )
         return false;
+      confirmed = true;
       forget(data, id);
     });
   }
@@ -127,7 +139,13 @@ async function start() {
     };
   }
   addEventListener('storage', (event) => {
-    if (!event.key || event.key === key) refresh();
+    if (event.key && event.key !== key) return;
+    // Web Locks can pass to a renderer before it sees the preceding storage event.
+    // Reapply our edit to that earlier write only while both share the same base.
+    if (lastWrite && event.key === key && event.oldValue === lastWrite.before && event.newValue) {
+      void save(lastWrite.edit, '', { write: lastWrite, incoming: event.newValue });
+    } else lastWrite = undefined;
+    refresh();
   });
   function show() {
     index = request = null;

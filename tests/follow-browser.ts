@@ -79,6 +79,47 @@ export async function testFollowing(page: Page) {
       }),
     );
     assert.deepEqual(Object.keys((await saved()).following).sort(), ['canvas', 'colors', 'nimony~other~canvas']);
+    // Replay a storage notification delayed until just after our own write from the same base.
+    await page.locator('[data-follow]').click();
+    await page.locator('[data-follow][aria-pressed=false]').waitFor();
+    const base = await page.evaluate(() => localStorage.getItem('nimdirectory.following'));
+    await page.locator('[data-follow]').click();
+    await page.locator('[data-follow][aria-pressed=true]').waitFor();
+    await page.evaluate((oldValue) => {
+      const data = JSON.parse(oldValue!);
+      data.following.streams = {};
+      data.collections.fromImport = ['streams'];
+      delete data.following.canvas;
+      data.collections['Web & <b>tools</b>'] = [];
+      dispatchEvent(
+        new StorageEvent('storage', { key: 'nimdirectory.following', oldValue, newValue: JSON.stringify(data) }),
+      );
+    }, base);
+    await page.waitForFunction(() => !!JSON.parse(localStorage.getItem('nimdirectory.following')!).following.streams);
+    const merged = await saved();
+    assert.deepEqual(Object.keys(merged.following).sort(), ['colors', 'nimony~other~canvas', 'streams']);
+    assert.deepEqual(merged.collections['Web & <b>tools</b>'], []);
+    assert.deepEqual(merged.collections.fromImport, ['streams']);
+    peer.once('dialog', (dialog) => {
+      void dialog.accept();
+    });
+    await peer.goto('/pkg/streams.html');
+    await peer.locator('[data-follow][aria-pressed=true]').click();
+    await page.waitForFunction(() => !JSON.parse(localStorage.getItem('nimdirectory.following')!).following.streams);
+    // A later peer removal invalidates an earlier queued edit, even when it restores the original library.
+    const original = await page.evaluate(() => localStorage.getItem('nimdirectory.following'));
+    await page.locator('[data-follow]').click();
+    await page.locator('[data-follow][aria-pressed=false]').waitFor();
+    await page.evaluate(async (original) => {
+      const key = 'nimdirectory.following';
+      const other = JSON.parse(original!);
+      other.following.streams = {};
+      const temporary = JSON.stringify(other);
+      dispatchEvent(new StorageEvent('storage', { key, oldValue: original, newValue: temporary }));
+      dispatchEvent(new StorageEvent('storage', { key, oldValue: temporary, newValue: original }));
+      await navigator.locks.request(key, () => undefined);
+    }, original);
+    assert.deepEqual(Object.keys((await saved()).following), ['nimony~other~canvas']);
     await page.goto('/following/');
     await $('#follow-list a[href="/pkg/nimony~other~canvas.html"]').waitFor();
     const stored = await saved();
