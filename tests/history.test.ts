@@ -248,6 +248,79 @@ test('a new consumer can identify an unavailable library before its first resolv
   assert.equal(recovered.hiddenDependencies, undefined);
 });
 
+test('a failed read during registration or a rename can hide an existing consumer', async () => {
+  const lib = { name: 'lib' };
+  const listed = { name: 'app', url: topic('app').url };
+  const renamed = { ...listed, name: 'newApp' };
+  const manifest = { name: 'app.nimble', text: 'requires "lib"' };
+  for (const [before, after] of [
+    [topic('app'), listed],
+    [listed, topic('app')],
+    [listed, renamed],
+  ]) {
+    const registry = after === renamed ? [lib, { name: 'app', alias: renamed.name }] : [lib];
+    const earlier = await observeHistory(20, [...registry, { ...after, manifest: { ...manifest, text: '' } }]);
+    const sunday = await observeHistory(27, [lib, { ...before, manifest }], earlier);
+    const failed = [...registry, { ...after, manifestLookupFailed: true }];
+    const monday = await observeHistory(28, failed, sunday);
+    const repeated = await observeHistory(29, failed, monday);
+    assert.deepEqual(repeated.packages?.lib.weekly, sunday.packages?.lib.weekly);
+    const recovered = await observeHistory(30, [...registry, { ...after, manifest }], repeated);
+    assert.deepEqual(recovered.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-30', 1]);
+    assert.equal(recovered.hiddenDependencies, undefined);
+  }
+  const sunday = await observeHistory(27, [lib, { ...listed, manifest }]);
+  const separate = { ...topic('app'), url: 'https://github.com/other/app', manifestLookupFailed: true };
+  const monday = await observeHistory(28, [lib, listed, separate], sunday);
+  assert.deepEqual(monday.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+});
+
+test('a manifest alone can select a Nimony sibling over a registry alias', async () => {
+  const lib = { name: 'Lib', url: 'https://github.com/team/lib-classic' };
+  const project = { ...lib, manifest: { name: 'Lib.nimble', text: 'compiler = "nimony"' } };
+  const app = {
+    name: 'app',
+    url: topic('app').url,
+    manifest: { name: 'app.nimble', text: 'compiler = "nimony"\nrequires "lib"' },
+  };
+  const registry = [{ name: 'lib', alias: 'other' }, { name: 'other' }];
+  const sunday = await observeHistory(27, [...registry, project, app]);
+  assert.deepEqual(sunday.packages?.app.graph?.at(-1)?.[1], ['Lib']);
+  for (const failure of [{ manifestLookupFailed: true }, { manifest: { name: 'Lib.nimble' } }]) {
+    const monday = await observeHistory(28, [...registry, { ...lib, ...failure }, app], sunday);
+    assert.deepEqual(monday.packages?.app.graph?.at(-1)?.[1], ['other']);
+    for (const id of ['Lib', 'other']) assert.deepEqual(monday.packages?.[id].weekly, sunday.packages?.[id].weekly);
+  }
+  const cached = { ...app, manifestLookupFailed: true, manifest: { ...app.manifest, text: 'requires "lib"' } };
+  const before = await observeHistory(27, [...registry, project]);
+  const outage = await observeHistory(28, [...registry, project, cached], before);
+  const fresh = await observeHistory(29, [...registry, project, app], outage);
+  assert.deepEqual(fresh.packages?.Lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+  const tagged = await observeHistory(28, [...registry, project, { ...cached, nimony: true }], before);
+  assert.deepEqual(tagged.packages?.other.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  const absent = await observeHistory(28, [...registry, lib, app], sunday);
+  assert.deepEqual(absent.packages?.Lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  const untagged = await observeHistory(28, [...registry, { ...lib, manifest: { name: 'Lib.nimk' } }, app], sunday);
+  assert.deepEqual(untagged.packages?.Lib.weekly, absent.packages?.Lib.weekly);
+});
+
+test('losing a namesake can make an ambiguous Nimony sibling appear unique', async () => {
+  const lib = { name: 'Lib', url: 'https://github.com/team/lib-classic', nimony: true };
+  const twin = topic('lib');
+  const app = { ...topic('app'), manifest: { name: 'app.nimble', text: 'requires "Lib"' } };
+  const read = (pkg: SourcePackage, failed = false) =>
+    failed ? { ...pkg, manifestLookupFailed: true } : { ...pkg, manifest: { name: pkg.name + '.nimble', text: '' } };
+  const sunday = await observeHistory(27, [read(lib), read(twin), app]);
+  const local = 'nimony~team~lib';
+  for (const both of [false, true]) {
+    const monday = await observeHistory(28, [read(lib, true), read(twin, both), app], sunday);
+    assert.deepEqual(monday.packages?.['nimony~team~app'].graph?.at(-1)?.[1], [both ? 'Lib' : local]);
+    for (const id of ['Lib', local]) assert.deepEqual(monday.packages?.[id].weekly, sunday.packages?.[id].weekly);
+  }
+  const unchanged = await observeHistory(28, [read(lib), read(twin, true), app], sunday);
+  assert.deepEqual(unchanged.packages?.Lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 1]);
+});
+
 test('a compiler alias or direct URL can hide a Nimony sibling during an outage', async () => {
   const id = 'nimony~team~compiler';
   const registry = [{ name: 'nim' }, { name: 'compiler', alias: 'nim' }, { name: 'other' }];
