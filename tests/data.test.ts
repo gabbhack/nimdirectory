@@ -261,6 +261,17 @@ requires "five" #[ multi
 ]#, "six"
 requires #[ multi
 ]# "seven"
+#[ top-level ]#requires "eight"
+#[ outer #[ inner ]#
+]#requires "nine"
+##[ Documentation #[ example ]#
+##[ nested ]##
+requires "not-a-dependency"
+]##
+requires "ten" #[ before a leading comma ]#
+  , "eleven"
+requires "computed-prefix" #[ before an expression ]#
+, getDependency()
 requires "https://github.com/x/a#[pin]"
 requi#[ split token ]#res "discard"
 requires "computed",
@@ -288,6 +299,10 @@ requires "final"`;
     'five',
     'six',
     'seven',
+    'eight',
+    'nine',
+    'ten',
+    'eleven',
     'https://github.com/x/a#[pin]',
     'final',
   ]);
