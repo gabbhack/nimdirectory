@@ -30,9 +30,6 @@ export async function render(catalog: Snapshot) {
   copyFileSync('node_modules/fuse.js/dist/fuse.basic.min.mjs', 'dist/js/fuse.js');
   copyFileSync('node_modules/fuse.js/LICENSE', 'dist/js/fuse.LICENSE.txt');
 
-  copyFileSync('node_modules/preact/dist/preact.mjs', 'dist/js/preact.js');
-  copyFileSync('node_modules/preact/LICENSE', 'dist/js/preact.LICENSE.txt');
-
   write('/stats.json', stats);
   const readmes = new Map(
     catalog.packages.map((p) => {
