@@ -11,10 +11,10 @@ import type { PackageRecord } from './packages.ts';
 // inside literal URLs and indentation, which determines scope in NimScript.
 function* lines(text: string) {
   let blocks = 0,
-    triple = false;
+    triple = false,
+    line = '';
   for (const raw of text.split(/\r?\n/)) {
-    let line = '',
-      start = 0,
+    let start = 0,
       quoted = false,
       i = 0;
     for (; i < raw.length; i++) {
@@ -40,9 +40,10 @@ function* lines(text: string) {
         } else if (!quoted && raw[i] === '#') break;
       }
     }
-    if (!blocks) line += raw.slice(start, i);
-    line = line.trimEnd();
+    if (blocks) continue;
+    line = (line + raw.slice(start, i)).trimEnd();
     if (line && !triple) yield line;
+    line = '';
   }
 }
 
