@@ -1,5 +1,5 @@
 import type { Example } from '../discover-examples.ts';
-import type { ApiSymbol } from '../docs-search.ts';
+import type { ApiSymbol, SymbolLink } from '../docs-search.ts';
 
 export interface Package {
   id: string;
@@ -42,15 +42,11 @@ export async function load<T>(file: string): Promise<T> {
 let initial: Promise<{ all: Package[]; nimony: Package[] }>;
 let catalog: Promise<Package[]>;
 let api: Promise<ApiSymbol[]>;
-let indexed = false;
+let links: Promise<SymbolLink[]>;
 let snippets: Promise<Example[]>;
 
 export const initialCatalog = () => (initial ??= load('initial'));
 export const fullCatalog = () => (catalog ??= load('packages'));
-export const symbols = () =>
-  (api ??= load<ApiSymbol[]>('symbols').then((rows) => {
-    indexed = true;
-    return rows;
-  }));
+export const symbols = () => (api ??= load<ApiSymbol[]>('symbols'));
+export const symbolLinks = () => (links ??= load<SymbolLink[]>('symbolLinks'));
 export const examples = () => (snippets ??= load('examples'));
-export const hasSymbols = () => indexed;
