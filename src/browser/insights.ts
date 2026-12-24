@@ -11,12 +11,13 @@ if (chart) {
     }
     for (const panel of panels) panel.hidden = panel.id !== id;
   }
-  for (const link of links) link.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
-    event.preventDefault();
-    select(link.hash.slice(1));
-  });
-  const selected = panels.find(p => '#' + p.id === location.hash);
+  for (const link of links)
+    link.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      select(link.hash.slice(1));
+    });
+  const selected = panels.find((p) => '#' + p.id === location.hash);
   select((selected || panels.at(-1)!).id);
 }
 
@@ -26,7 +27,8 @@ for (const controls of document.querySelectorAll<HTMLElement>('.ix-controls')) {
   const body = table.tBodies[0];
   const rows = [...body.rows];
   const field = controls.querySelector('input')!;
-  const before = controls.querySelector<HTMLButtonElement>('.ix-before')!, after = controls.querySelector<HTMLButtonElement>('.ix-after')!;
+  const before = controls.querySelector<HTMLButtonElement>('.ix-before')!,
+    after = controls.querySelector<HTMLButtonElement>('.ix-after')!;
   const status = controls.querySelector('[role=status]')!;
   const size = 10;
   let index = 0;
@@ -34,11 +36,13 @@ for (const controls of document.querySelectorAll<HTMLElement>('.ix-controls')) {
   function display(start: number) {
     index = start;
     const search = field.value.trim().toLowerCase();
-    const matches = rows.filter(row => row.textContent.toLowerCase().includes(search));
+    const matches = rows.filter((row) => row.textContent.toLowerCase().includes(search));
     body.replaceChildren(...matches.slice(index, index + size));
     before.disabled = index === 0;
     after.disabled = index + size >= matches.length;
-    status.textContent = matches.length ? `${index + 1}–${Math.min(index + size, matches.length)} of ${matches.length}` : 'No matches';
+    status.textContent = matches.length
+      ? `${index + 1}–${Math.min(index + size, matches.length)} of ${matches.length}`
+      : 'No matches';
   }
   const headers = [...table.tHead!.rows[0].cells];
   for (const [i, header] of headers.entries()) {
@@ -51,7 +55,8 @@ for (const controls of document.querySelectorAll<HTMLElement>('.ix-controls')) {
       for (const h of headers) h.removeAttribute('aria-sort');
       header.setAttribute('aria-sort', descending ? 'descending' : 'ascending');
       rows.sort((a, b) => {
-        const x = a.cells[i].textContent, y = b.cells[i].textContent;
+        const x = a.cells[i].textContent,
+          y = b.cells[i].textContent;
         if (x === '—' || y === '—') return Number(x === '—') - Number(y === '—');
         const numeric = Number(x.replaceAll(',', '')) - Number(y.replaceAll(',', ''));
         return (descending ? -1 : 1) * (Number.isNaN(numeric) ? collate.compare(x, y) : numeric);

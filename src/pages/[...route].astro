@@ -8,7 +8,10 @@ export function getStaticPaths() {
   return paths.map((path, i) => ({ params: { route: 'pages/' + i }, props: { path } }));
 }
 
-interface Props { path: string }
+interface Props {
+  path: string;
+}
 const input = readPage(Astro.props.path);
 ---
+
 <Base {...input} />

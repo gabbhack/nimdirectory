@@ -8,7 +8,7 @@ interface Actions {
 }
 
 const $ = (id: string) => document.getElementById(id)!;
-const nameOf = (id: string) => id.startsWith('nimony~') ? id.slice(7).replace('~', '/') : id;
+const nameOf = (id: string) => (id.startsWith('nimony~') ? id.slice(7).replace('~', '/') : id);
 
 function element<T extends keyof HTMLElementTagNameMap>(tag: T, text = '') {
   const node = document.createElement(tag);
@@ -19,7 +19,9 @@ function element<T extends keyof HTMLElementTagNameMap>(tag: T, text = '') {
 function action(label: string, click: () => void | Promise<boolean>) {
   const button = element('button', label);
   button.type = 'button';
-  button.onclick = () => { click()?.catch(console.error); };
+  button.onclick = () => {
+    click()?.catch(console.error);
+  };
   return button;
 }
 
@@ -35,8 +37,12 @@ export function createView({ save, unfollow, report }: Actions) {
   const picker = $('follow-import');
   const input = $('collection-name');
   const select = $('collection-package');
-  if (!(picker instanceof HTMLInputElement) || !(input instanceof HTMLInputElement) ||
-      !(select instanceof HTMLSelectElement)) throw Error('Invalid Following form');
+  if (
+    !(picker instanceof HTMLInputElement) ||
+    !(input instanceof HTMLInputElement) ||
+    !(select instanceof HTMLSelectElement)
+  )
+    throw Error('Invalid Following form');
   $('follow-open').onclick = () => picker.click();
   picker.onchange = async () => {
     const file = picker.files?.[0];
@@ -45,24 +51,32 @@ export function createView({ save, unfollow, report }: Actions) {
     if (file.size > 16 * 1024 * 1024) return report('Choose a JSON file up to 16 MB.');
     try {
       const incoming = readLibrary(JSON.parse(await file.text()));
-      await save(data => mergeLibrary(data, incoming), 'Imported packages and collections.');
-    } catch { report('Invalid Following JSON. Your library was left intact.'); }
+      await save((data) => mergeLibrary(data, incoming), 'Imported packages and collections.');
+    } catch {
+      report('Invalid Following JSON. Your library was left intact.');
+    }
   };
-  $('follow-clear').onclick = () => save(data => { data.recent = []; }, 'History cleared.');
-  $('collection-create').onsubmit = async event => {
+  $('follow-clear').onclick = () =>
+    save((data) => {
+      data.recent = [];
+    }, 'History cleared.');
+  $('collection-create').onsubmit = async (event) => {
     event.preventDefault();
     const name = input.value.trim();
     if (!name) return report('Enter a collection name.');
-    if (await save(data => {
-      if (data.collections[name]) {
-        report('A collection with this name already exists.');
-        return false;
-      }
-      data.collections[name] = [];
-      selected = name;
-    })) input.value = '';
+    if (
+      await save((data) => {
+        if (data.collections[name]) {
+          report('A collection with this name already exists.');
+          return false;
+        }
+        data.collections[name] = [];
+        selected = name;
+      })
+    )
+      input.value = '';
   };
-  $('collection-add').onsubmit = event => {
+  $('collection-add').onsubmit = (event) => {
     event.preventDefault();
     const name = selected;
     const id = select.value;
@@ -73,7 +87,9 @@ export function createView({ save, unfollow, report }: Actions) {
   $('collection-delete').onclick = () => {
     const name = selected;
     if (confirm('Delete “' + name + '”? You will still follow its packages.')) {
-      save(data => { delete data.collections[name]; }).catch(console.error);
+      save((data) => {
+        delete data.collections[name];
+      }).catch(console.error);
     }
   };
 
@@ -107,15 +123,18 @@ export function createView({ save, unfollow, report }: Actions) {
     $('collection-add').hidden = !selected;
     if (selected) {
       const previous = select.value;
-      const choices = all.filter(id => !members.has(id));
-      select.replaceChildren(new Option('Choose a followed package', ''), ...choices.map(id => new Option(nameOf(id), id)));
+      const choices = all.filter((id) => !members.has(id));
+      select.replaceChildren(
+        new Option('Choose a followed package', ''),
+        ...choices.map((id) => new Option(nameOf(id), id)),
+      );
       if (choices.includes(previous)) select.value = previous;
       select.hidden = $('collection-add').querySelector('button')!.hidden = !choices.length;
     }
-    const rows = all.filter(id => members.has(id)).sort((a, b) => Number(updates.has(b)) - Number(updates.has(a)));
-    const unread = rows.filter(id => updates.has(id));
+    const rows = all.filter((id) => members.has(id)).sort((a, b) => Number(updates.has(b)) - Number(updates.has(a)));
+    const unread = rows.filter((id) => updates.has(id));
     function mark(ids: string[]) {
-      save(data => {
+      save((data) => {
         for (const id of ids) {
           if (data.following[id] && index) Object.assign(data.following[id], index[id]);
         }
@@ -139,28 +158,44 @@ export function createView({ save, unfollow, report }: Actions) {
         row.className = 'follow-updated';
         detail.append(element('small', notes.join(' · ')));
       } else {
-        const latest = current?.stable ? 'Release ' + current.stable : current?.prerelease ? 'Pre-release ' + current.prerelease :
-          current?.latestTag ? 'Tag ' + current.latestTag : current?.version && 'Dev ' + current.version;
-        const status = !index ? 'Updates unavailable' : !current ? 'Not in the current catalogue' :
-          Object.keys(current).length ? 'Up to date' : 'No version or commit data';
+        const latest = current?.stable
+          ? 'Release ' + current.stable
+          : current?.prerelease
+            ? 'Pre-release ' + current.prerelease
+            : current?.latestTag
+              ? 'Tag ' + current.latestTag
+              : current?.version && 'Dev ' + current.version;
+        const status = !index
+          ? 'Updates unavailable'
+          : !current
+            ? 'Not in the current catalogue'
+            : Object.keys(current).length
+              ? 'Up to date'
+              : 'No version or commit data';
         detail.append(element('small', [latest, status].filter(Boolean).join(' · ')));
       }
       row.append(detail);
       if (notes) row.append(action('Mark seen', () => mark([id])));
       const name = selected;
       if (name) {
-        row.append(action('Remove', () => save(({ collections }) => {
-          if (collections[name]) collections[name] = collections[name].filter(item => item !== id);
-        })));
+        row.append(
+          action('Remove', () =>
+            save(({ collections }) => {
+              if (collections[name]) collections[name] = collections[name].filter((item) => item !== id);
+            }),
+          ),
+        );
       } else row.append(action('Unfollow', () => unfollow(id)));
       list.append(row);
     }
     $('follow-clear').hidden = !recent.length;
-    $('follow-recent').replaceChildren(...recent.map(id => {
-      const item = element('li');
-      item.append(packageLink(id, index));
-      return item;
-    }));
+    $('follow-recent').replaceChildren(
+      ...recent.map((id) => {
+        const item = element('li');
+        item.append(packageLink(id, index));
+        return item;
+      }),
+    );
     if (!recent.length) $('follow-recent').append(element('li', 'No package pages visited yet.'));
   };
 }

@@ -1,9 +1,17 @@
 import Fuse from './fuse.js';
 import type { Package } from './search/catalog.ts';
 
-let term = location.pathname.split('/').filter(Boolean).pop()?.replace(/\.html$/, '');
+let term = location.pathname
+  .split('/')
+  .filter(Boolean)
+  .pop()
+  ?.replace(/\.html$/, '');
 if (term) {
-  try { term = decodeURIComponent(term); } catch { /* Search the original path. */ }
+  try {
+    term = decodeURIComponent(term);
+  } catch {
+    /* Search the original path. */
+  }
 }
 if (term) {
   document.querySelector<HTMLAnchorElement>('#retry')!.href = '/?q=' + encodeURIComponent(term);

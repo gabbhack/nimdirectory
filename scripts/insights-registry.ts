@@ -2,23 +2,47 @@ import { Schema } from 'effect';
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
 
-interface Entry { name: string; url?: string; alias?: string; tags?: string[] }
-export interface Registration { name: string; repo: string; owner?: string; tags: string[] }
+interface Entry {
+  name: string;
+  url?: string;
+  alias?: string;
+  tags?: string[];
+}
+export interface Registration {
+  name: string;
+  repo: string;
+  owner?: string;
+  tags: string[];
+}
 type Snapshot = [day: string, entries: Entry[]];
 
 const count = Schema.Int.check(Schema.isGreaterThanOrEqualTo(0));
 const list = <S extends Schema.Top>(row: S) => Schema.mutable(Schema.Array(row));
 const registration = Schema.Struct({
-  name: Schema.NonEmptyString, repo: Schema.String, owner: Schema.optional(Schema.String), tags: list(Schema.String),
+  name: Schema.NonEmptyString,
+  repo: Schema.String,
+  owner: Schema.optional(Schema.String),
+  tags: list(Schema.String),
 });
 const registrySnapshot = Schema.Struct({
-  commit: Schema.NonEmptyString, skipped: count,
-  events: list(Schema.Struct({
-    day: Schema.String.check(Schema.makeFilter(day => /^\d{4}-\d\d-\d\d$/.test(day) &&
-      Number.isFinite(Date.parse(day)) && new Date(day).toISOString().slice(0, 10) === day)),
-    size: count, added: list(registration), removed: list(registration),
-    changed: list(Schema.Struct({ from: registration, to: registration })),
-  })),
+  commit: Schema.NonEmptyString,
+  skipped: count,
+  events: list(
+    Schema.Struct({
+      day: Schema.String.check(
+        Schema.makeFilter(
+          (day) =>
+            /^\d{4}-\d\d-\d\d$/.test(day) &&
+            Number.isFinite(Date.parse(day)) &&
+            new Date(day).toISOString().slice(0, 10) === day,
+        ),
+      ),
+      size: count,
+      added: list(registration),
+      removed: list(registration),
+      changed: list(Schema.Struct({ from: registration, to: registration })),
+    }),
+  ),
 });
 
 export function decodeRegistry(value: unknown): ReturnType<typeof registryHistory> {
@@ -32,16 +56,23 @@ export function decodeRegistry(value: unknown): ReturnType<typeof registryHistor
 }
 
 function registry(entries: Entry[]) {
-  const packages = new Map<string, Registration>(), aliases = new Map<string, string>();
+  const packages = new Map<string, Registration>(),
+    aliases = new Map<string, string>();
   for (const { name, url, alias, tags } of entries) {
     if (!name || typeof name !== 'string') continue;
     if (alias) {
       aliases.set(name, alias);
       continue;
     }
-    const repo = String(url || '').toLowerCase().replace(/^\w+:\/\//, '').replace(/\/$/, '').replace(/\.git$/, '');
+    const repo = String(url || '')
+      .toLowerCase()
+      .replace(/^\w+:\/\//, '')
+      .replace(/\/$/, '')
+      .replace(/\.git$/, '');
     const owner = /^github\.com\/([a-z0-9-]+)\//.exec(repo)?.[1];
-    const topics = Array.isArray(tags) ? tags.filter(t => typeof t === 'string').map(t => t.trim().toLowerCase()) : [];
+    const topics = Array.isArray(tags)
+      ? tags.filter((t) => typeof t === 'string').map((t) => t.trim().toLowerCase())
+      : [];
     packages.set(name, { name, repo, owner, tags: [...new Set(topics.filter(Boolean))].sort() });
   }
   return { packages, aliases };
@@ -52,7 +83,9 @@ export function registryEvents(snapshots: Iterable<Snapshot>) {
   const events = [];
   for (const [day, entries] of snapshots) {
     const { packages, aliases } = registry(entries);
-    const added = new Map<string, Registration>(), removed = [], changed = [];
+    const added = new Map<string, Registration>(),
+      removed = [],
+      changed = [];
     for (const [name, to] of packages) {
       const from = previous.get(name);
       if (!from) added.set(name, to);
@@ -61,9 +94,10 @@ export function registryEvents(snapshots: Iterable<Snapshot>) {
     for (const [name, from] of previous) {
       if (packages.has(name)) continue;
       // An alias or a unique repository match in the same commit is evidence of a rename.
-      const matches = [...added.values()].filter(p => from.repo && p.repo === from.repo);
-      const to = added.get(aliases.get(name) ?? '') ||
-        (matches.length === 1 && [...previous.values()].filter(p => p.repo === from.repo).length === 1 && matches[0]);
+      const matches = [...added.values()].filter((p) => from.repo && p.repo === from.repo);
+      const to =
+        added.get(aliases.get(name) ?? '') ||
+        (matches.length === 1 && [...previous.values()].filter((p) => p.repo === from.repo).length === 1 && matches[0]);
       if (to) {
         changed.push({ from, to });
         added.delete(to.name);
@@ -80,7 +114,10 @@ export function registryEvents(snapshots: Iterable<Snapshot>) {
 export function registryHistory(cwd: string) {
   const git = (args: string[], input?: string) => execFileSync('git', args, { cwd, input, maxBuffer: 128 << 20 });
   const commits = git(['log', '--first-parent', '--reverse', '--format=%H %ct', 'HEAD', '--', 'packages.json'])
-    .toString().trim().split('\n').map(line => line.split(' '));
+    .toString()
+    .trim()
+    .split('\n')
+    .map((line) => line.split(' '));
   let skipped = 0;
   // Read a bounded number of snapshots at a time, without checking out or running repository files.
   function* snapshots(): Generator<Snapshot> {
