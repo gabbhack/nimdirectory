@@ -199,6 +199,8 @@ function validateSnapshot(stats: Stats, day: string) {
       stats.packages && !Array.isArray(stats.packages) && Object.keys(stats.packages).length >= stats.coverage.packages &&
       stats.registry?.at(-1)?.[0] === stats.coverage.day && stats.compilers?.length && stats.categories?.length,
       'Incomplete schema 2 history');
+    assert(Object.values(stats.packages).filter(p => p.graph?.length).length >= stats.coverage.manifests,
+      'Missing package graph history');
   }
   const gauge = (row: Point) => (row.length === 3 || row.length === 4) && count(row[1]) &&
     (row[2] === null || count(row[2])) && (row[3] == null || count(row[3]));
@@ -241,16 +243,22 @@ function validateSnapshot(stats: Stats, day: string) {
 }
 
 export function readHistory(file?: string): Stats | undefined {
-  const deployment = file === undefined && process.env.NIMDIR_DEPLOY === '1';
+  const deployment = process.env.NIMDIR_DEPLOY === '1';
+  const output = file === 'dist/stats.json';
   file ??= process.env.NIMDIR_HISTORY;
-  if (deployment) {
+  if (deployment && !output) {
     assert(file === '.build/restored-stats.json' && !process.env.NIMDIR_SOURCE, 'Publication requires restored deployment history');
   }
   if (!file) return;
-  const saved: Stats & {initialize?: string} = JSON.parse(readFileSync(file, 'utf8'));
+  const saved: Stats & {initialize?: string, synthetic?: boolean} = JSON.parse(readFileSync(file, 'utf8'));
   if (saved && Object.keys(saved).length === 1 && (saved.initialize === 'bootstrap' || saved.initialize === 'reset')) {
     if (deployment && saved.initialize === 'reset') assert.equal(process.env.NIMDIR_RESET_HISTORY, '1', 'Unrequested history reset');
     return;
+  }
+  if (deployment) {
+    assert(!saved?.synthetic && saved?.schema === 2 && saved.history && saved.observed > 0 &&
+      Object.values(saved.history).filter(repo => repo.day === saved.coverage?.day).length >= saved.observed,
+      'Invalid deployment history');
   }
   validateSnapshot(saved, saved?.coverage?.day ?? '9999-12-31');
   assert(Object.keys(saved.history).length > 0, 'Empty repository history');
