@@ -14,9 +14,11 @@ function measured(files: SourceRelease['files']): files is Record<string, number
   return files != null && Object.values(files).every(n => Number.isSafeInteger(n) && n >= 0);
 }
 
-function completeReleases({ cursor, releases, count }: GitHubRepository) {
-  return !cursor && releases.length === count && new Set(releases.map(r => r.tag)).size === count &&
-    releases.every(r => measured(r.files));
+function completeReleases({ cursor, releases, count }: GitHubRepository, known = releases) {
+  const tags = new Set(releases.map(r => r.tag));
+  // An extra measured tag from another scan makes this scan's denominator incomplete.
+  return !cursor && releases.length === count && tags.size === count && releases.every(r => measured(r.files)) &&
+    known.every(r => tags.has(r.tag) || !r.files || !Object.keys(r.files).length);
 }
 
 // Keep one observation per UTC day. Store the last two sets of counters so
@@ -24,7 +26,7 @@ function completeReleases({ cursor, releases, count }: GitHubRepository) {
 export function observe(pkg: ObservedPackage, day: string, previous: Partial<RepositoryHistory> = {},
     known = pkg.github.releases): RepositoryHistory {
   const { releases } = pkg.github;
-  const files: Record<string, number> | null = completeReleases(pkg.github) ? Object.assign({}, ...releases.map(r => r.files))
+  const files: Record<string, number> | null = completeReleases(pkg.github, known) ? Object.assign({}, ...releases.map(r => r.files))
     : previous.day === day ? previous.files ?? null : null;
   const baseline = previous.day === day ? previous.baseline : previous.files;
   const { points, monthly } = retain(previous, day);
@@ -72,7 +74,7 @@ export function activity(repo: GitHubRepository, snapshot: RepositoryHistory, ye
     known = repo.releases): Activity {
   // Bound inline SVG and table size independently of archive retention.
   const points = snapshot.points.slice(-90);
-  const files = completeReleases(repo) ? snapshot.files : null;
+  const files = completeReleases(repo, known) ? snapshot.files : null;
   // Asset totals come exclusively from this scan, including measured zeroes.
   const current = new Map(known.map(r => [r.tag, r.files]));
   const releases: Release[] = (snapshot.releases || []).map(({ downloads: _, ...event }) => {
