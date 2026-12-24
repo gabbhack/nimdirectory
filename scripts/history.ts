@@ -159,6 +159,7 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   const lastDependencies = (id: string) => packageHistory[id]?.graph?.at(-1)?.[1] ?? [];
   const uncertain = new Set(context.unlistedFailures?.flatMap(lastDependencies));
   for (const pkg of context.packages) {
+    if (pkg.uncertainAdoption) uncertain.add(pkg.id);
     const unreadable = (pkg.manifestName || pkg.manifestLookupFailed) && !pkg.hasManifest;
     if (!unreadable && pkg.cachedManifestAt === undefined) continue;
     const previous = lastDependencies(pkg.id);
