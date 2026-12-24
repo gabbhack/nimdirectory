@@ -9,6 +9,9 @@
     "check": "tsc && tsc -p tsconfig.browser.json --noEmit",
     "test": "node --test tests/*.test.ts",
     "test:browser": "node tests/browser.ts",
+    "collect": "node scripts/build.ts collect",
+    "prepare:data": "node scripts/build.ts prepare",
+    "dev": "npm run build && python3 -m http.server 8000 --bind 127.0.0.1 --directory dist",
     "build": "node scripts/build.ts",
     "index": "pagefind --site public --glob \"pkg/*.html\"",
     "verify": "node scripts/verify.ts"

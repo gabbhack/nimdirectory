@@ -1,4 +1,11 @@
+import { Schema } from 'effect';
+import { get } from './files.ts';
 import type { GitHubRepository } from './sources.ts';
+
+const decodeRow = Schema.decodeUnknownSync(Schema.fromJsonString(Schema.Tuple([
+  Schema.String, Schema.Int,
+  Schema.Union([Schema.Int, Schema.NumberFromString]).check(Schema.isInt(), Schema.isGreaterThanOrEqualTo(0)),
+])));
 
 export interface StarArchive {
   through: number;
@@ -8,7 +15,8 @@ export interface StarArchive {
 // GitHub reports the current star count, not the dates of removed stars.
 // Fetch public WatchEvent aggregates (never actor names) for completed years.
 // Keep observed years even for missing and renamed repositories.
-export async function starEvents(repos: Pick<GitHubRepository, 'id' | 'name' | 'created'>[], year: number, saved?: StarArchive) {
+export async function starEvents(repos: Pick<GitHubRepository, 'id' | 'name' | 'created'>[], year: number,
+    saved?: StarArchive, signal: AbortSignal = new AbortController().signal) {
   const result: StarArchive = { through: year, years: { ...saved?.years } };
   const pending = new Map<string, {id: number, created: string}>();
   for (const { id, name, created } of repos) {
@@ -24,13 +32,12 @@ export async function starEvents(repos: Pick<GitHubRepository, 'id' | 'name' | '
       AND repo_name IN (${names.map(name => `'${name}'`).join(',')}) GROUP BY 1,2 FORMAT JSONCompactEachRow`;
     try {
       const params = new URLSearchParams({ user: 'play', query });
-      const response = await fetch(`https://play.clickhouse.com/?${params}`, { signal: AbortSignal.timeout(15000) });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const response = await get(`https://play.clickhouse.com/?${params}`, 4 << 20, { method: 'GET' }, signal);
       const data: StarArchive['years'] = Object.fromEntries(names.map(name => [name, {}]));
-      for (const line of (await response.text()).split('\n')) {
+      for (const line of response.split('\n')) {
         if (!line) continue;
-        const [name, month, count] = JSON.parse(line);
-        if (!Object.hasOwn(data, name) || !Number.isSafeInteger(count) || count < 0) continue;
+        const [name, month, count] = decodeRow(line);
+        if (!Object.hasOwn(data, name) || month % 100 < 1 || month % 100 > 12) continue;
         const repo = pending.get(name);
         if (!repo || month < Number(repo.created.slice(0, 7).replace('-', ''))) continue;
         const key = Math.floor(month / 100);
@@ -42,6 +49,7 @@ export async function starEvents(repos: Pick<GitHubRepository, 'id' | 'name' | '
         result.years[id] = { ...data[name], ...saved?.years[id] };
       }
     } catch (error) {
+      signal.throwIfAborted();
       console.warn(`Optional GitHub events archive: ${String(error)}`);
       // Do not mark last year's fallback as current. Retry on the next build.
       if (saved && saved.through < year) result.through = saved.through;

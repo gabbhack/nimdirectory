@@ -11,7 +11,8 @@ For a first local build, obtain the full repository history and run the extracto
 ```sh
 gh repo clone nim-lang/packages .cache/registry -- --single-branch --no-checkout
 node scripts/insights-registry.ts .cache/registry
-NIMDIR_REGISTRY_HISTORY=.cache/registry-history.json NIMDIR_GITHUB=1 npm run build
+NIMDIR_REGISTRY_HISTORY=.cache/registry-history.json NIMDIR_GITHUB=1 npm run collect
+npm run build
 ```
 
 The extractor reads Git objects directly. It follows first-parent commits to `packages.json` in commit order, excluding alias-only records. Unreadable historical JSON increments a visible skipped counter. An unreadable final snapshot stops the build. Dates reflect the first readable commit for each change. A rename links registrations when the same commit introduces an alias or a unique repository match. A removal followed by a later re-registration starts a new registration. Retagging and owners first seen in GitHub repository URLs are tracked separately.

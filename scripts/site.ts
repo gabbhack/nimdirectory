@@ -1,6 +1,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { asOf } from './time.ts';
+let timestamp = asOf;
+export function startSite(asOfUtc: string) { timestamp = asOfUtc; previews.clear(); }
 import { layout } from '../src/templates/base.ts';
 
 export const origin = 'https://' + readFileSync(new URL('../static/CNAME', import.meta.url), 'utf8').trim();
@@ -31,7 +33,7 @@ export function page(path: string, title: string, description: string, content: 
   write(path, layout({
     title: esc(fullTitle ? title : title + ' · Nim Directory'), description: esc(description),
     canonical: esc(origin + path.replace(/\/index\.html$/, '/')), image: esc(origin + (image || '/previews/directory.jpg')),
-    buildTime: asOf.slice(0, 16).replace('T', ' ') + ' UTC',
+    buildTime: timestamp.slice(0, 16).replace('T', ' ') + ' UTC',
     head: `<link rel="describedby" href="${scope}llms.txt">` +
           (alternate ? `<link rel="alternate" type="text/markdown" href="${alternate}">` : '') +
           (style ? `<link rel="stylesheet" href="${esc(style)}">` : '') +

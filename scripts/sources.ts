@@ -1,11 +1,15 @@
 // Network access is confined to the build. Never check out a repository or run
 // a package's NimScript to obtain metadata.
 import { execFile } from 'node:child_process';
-import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
 
 import { Data, Effect, Result } from 'effect';
-import { cachedFiles, get, Http, httpLive, maxBytes, segment, sourceFiles } from './files.ts';
+import { cachedFiles, Http, httpLive, maxBytes, segment, sourceFiles } from './files.ts';
+import {
+  decodeRows, decodeRegistry, decodeTopics, decodeGraph, decodeVisibility, decodeMetadata, decodeBlobs,
+  decodeFields, decodeReleasePage, decodeRefs, decodeTag, decodeRepoName,
+} from './source-schema.ts';
 import { enrichGitlab } from './gitlab.ts';
 import { collectReleases, readReleases, releasesQuery } from './releases.ts';
 
@@ -69,51 +73,11 @@ export interface SourcePackage {
 }
 
 interface TopicMatch {
-  name: string;
-  html_url: string;
-  description: string;
-  license?: {spdx_id: string};
-  topics?: string[];
-  homepage?: string;
-  stargazers_count: number;
-  pushed_at: string;
-  forks_count: number;
-  private: boolean;
-  archived: boolean;
-  fork: boolean;
+  name: string; html_url: string; description: string | null; license?: {spdx_id: string | null} | null; topics?: string[];
+  homepage?: string | null; stargazers_count: number; pushed_at: string; forks_count: number;
+  private: boolean; archived: boolean; fork: boolean;
 }
-
-interface RepositoryResponse {
-  visibility: string;
-  databaseId: number;
-  nameWithOwner: string;
-  createdAt: string;
-  stargazerCount: number;
-  forkCount: number;
-  isArchived: boolean;
-  latestRelease?: SourcePackage['release'];
-  issues: {totalCount: number};
-  pullRequests: {totalCount: number};
-  refs?: {nodes: { name: string }[]};
-  defaultBranchRef?: {target: {oid: string, committedDate: string}};
-  tree?: {entries: SourceFile[]};
-  releases: Parameters<typeof readReleases>[0]['releases'];
-  readme?: SourceFile & {isTruncated?: boolean};
-  manifest?: SourceFile & {isTruncated?: boolean};
-  [tag: `t${number}`]: {__typename: string};
-}
-
-interface BlobResponse {
-  visibility: string;
-  databaseId: number;
-  readme?: {oid: string, text?: string, isTruncated?: boolean};
-  manifest?: {oid: string, text?: string, isTruncated?: boolean};
-}
-
-interface GitHubData {
-  [tag: `p${number}`]: RepositoryResponse | null | undefined;
-  [tag: `pfile${number}`]: BlobResponse | null | undefined;
-}
+type GitHubData = Record<string, unknown>;
 type Pending = {pkg: SourcePackage, missing: FileKey[]};
 export type SourceCache = {get(pkg: SourcePackage): SourcePackage | undefined};
 
@@ -121,6 +85,16 @@ export type SourceCache = {get(pkg: SourcePackage): SourcePackage | undefined};
 const registry = 'https://raw.githubusercontent.com/nim-lang/packages/master/packages.json';
 const cache = '.cache/sources.json';
 const topics = ['nimony', 'nim3'];
+
+export function decodeSources(value: unknown): SourcePackage[] {
+  return decodeRows(value).map(({ source, web, release, ...pkg }) => ({
+    ...pkg, web: web ?? undefined, release: release ?? undefined,
+    github: pkg.github && { ...pkg.github, releases: pkg.github.releases.map(r => ({
+      ...r, url: webUrl(r.url) || undefined,
+    })) },
+    source: repository({ url: pkg.url, subdir: pkg.subdir || source?.path?.slice(0, -1) }),
+  }));
+}
 
 export function webUrl(value?: string) {
   if (!value) return '';
@@ -170,7 +144,7 @@ export function addNimony(packages: SourcePackage[], projects: TopicMatch[]) {
   const active = projects.filter(p => !p.private && !p.archived && !p.fork);
   mergeProjects(packages, active.map(p => ({
     name: p.name, url: p.html_url, description: p.description || '', license: p.license?.spdx_id || '',
-    tags: p.topics || [], web: p.homepage, stars: p.stargazers_count, updated: p.pushed_at, forks: p.forks_count,
+    tags: p.topics || [], web: p.homepage ?? undefined, stars: p.stargazers_count, updated: p.pushed_at, forks: p.forks_count,
   })));
 }
 
@@ -192,25 +166,34 @@ function mergeProjects(packages: SourcePackage[], projects: SourcePackage[]) {
   }
 }
 
-async function discover() {
+const discover = Effect.fnUntraced(function* () {
+  const http = yield* Http;
   const projects: TopicMatch[] = [];
+  let incomplete = false;
   for (const topic of topics) {
     for (let page = 1; page <= 10; page++) {
       const url = `https://api.github.com/search/repositories?q=topic:${topic}+language:Nim+is:public+archived:false+fork:false&per_page=100&page=${page}`;
-      const { items } = JSON.parse(await get(url, 4_000_000));
+      const result = yield* Effect.result(http.get(url, 4_000_000).pipe(Effect.flatMap(decodeTopics)));
+      if (Result.isFailure(result)) {
+        console.warn(`Nimony topic search (${topic}, page ${page}): ${result.failure._tag}`);
+        incomplete = true;
+        break;
+      }
+      const { items, incomplete_results } = result.success;
       projects.push(...items);
+      if (incomplete_results || (page === 10 && items.length === 100)) incomplete = true;
       if (items.length < 100) break;
     }
   }
-  return projects;
-}
+  return { projects, incomplete };
+});
 
 // Batching avoids thousands of REST calls and stays within the Actions token
 // budget. gh returns a non-zero status for partial data (e.g. deleted repos).
-export async function graphql<T = GitHubData>(fields: string[]): Promise<T> {
+export async function githubData(fields: string[], signal?: AbortSignal): Promise<GitHubData> {
   const stdout = await new Promise<string>((resolve, reject) => {
     const request = execFile('gh', ['api', 'graphql', '--input', '-'], {
-      timeout: 60000, maxBuffer: 32 * 1024 * 1024,
+      signal, timeout: 60000, maxBuffer: 32 * 1024 * 1024,
     }, (error, output) => {
       if (error && !output) reject(error);
       else resolve(output);
@@ -219,7 +202,7 @@ export async function graphql<T = GitHubData>(fields: string[]): Promise<T> {
     request.stdin.on('error', reject);
     request.stdin.end(JSON.stringify({ query: `query { ${fields.join('\n')} }` }));
   });
-  const response: { data?: T, errors?: {type: string, message: string}[] } = JSON.parse(stdout);
+  const response = decodeGraph(stdout);
   if (!response.data || response.errors?.some(e => e.type !== 'NOT_FOUND')) {
     throw new Error(response.errors?.[0]?.message || 'No data from GitHub GraphQL');
   }
@@ -228,7 +211,8 @@ export async function graphql<T = GitHubData>(fields: string[]): Promise<T> {
 
 export function query(pkg: Pick<SourcePackage, 'source'>, i: number | string, fields: string) {
   if (!pkg.source?.repo) throw Error('Missing GitHub repository');
-  const [owner, name] = pkg.source.repo.split('/');
+  const [owner, name, extra] = pkg.source.repo.split('/');
+  if (!owner || !name || !segment.test(owner) || !segment.test(name) || extra != null) throw Error('Invalid GitHub repository');
   return `p${i}:repository(owner:"${owner}",name:"${name}"){visibility ${fields}}`;
 }
 
@@ -241,20 +225,21 @@ function metadataQuery(batch: SourcePackage[]) {
     ${releasesQuery(6)}
     refs(refPrefix:"refs/tags/",first:1,orderBy:{field:TAG_COMMIT_DATE,direction:DESC}){nodes{name}}
     defaultBranchRef{target{... on Commit{oid committedDate}}}
-    tree:object(expression:"HEAD:${pkg.source?.path?.slice(0, -1) ?? ''}"){... on Tree{entries{name oid type}}}
+    tree:object(expression:${JSON.stringify('HEAD:' + (pkg.source?.path?.slice(0, -1) ?? ''))}){... on Tree{entries{name oid type}}}
   `));
 }
 
 function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHubData) {
   const pending: Pending[] = [];
   for (const [i, pkg] of batch.entries()) {
-    const repo = data[`p${i}`];
-    if (repo?.visibility !== 'PUBLIC') continue;
+    const value = data[`p${i}`];
+    if (value === null || decodeVisibility(value).visibility !== 'PUBLIC') continue;
+    const repo = decodeMetadata(value);
     pkg.stars = repo.stargazerCount;
     pkg.forks = repo.forkCount;
     pkg.archived = repo.isArchived;
     pkg.updated = repo.defaultBranchRef?.target.committedDate;
-    pkg.release = repo.latestRelease;
+    pkg.release = repo.latestRelease ?? undefined;
     pkg.github = {
       id: repo.databaseId, name: repo.nameWithOwner, created: repo.createdAt.slice(0, 10),
       commit: repo.defaultBranchRef?.target.oid, latestTag: repo.refs?.nodes[0]?.name,
@@ -288,10 +273,13 @@ function blobQuery(pending: Pending[]) {
 
 function readBlobs(pending: Pending[], data: GitHubData) {
   for (const [i, { pkg, missing }] of pending.entries()) {
-    const repo = data[`pfile${i}`];
-    if (repo?.visibility !== 'PUBLIC' || repo.databaseId !== pkg.github?.id) continue;
+    const value = data[`pfile${i}`];
+    if (value === null || decodeVisibility(value).visibility !== 'PUBLIC') continue;
+    const repo = decodeBlobs(value);
+    if (repo.databaseId !== pkg.github?.id) continue;
     for (const key of missing) {
       const value = repo[key];
+      if (value === undefined) throw Error('Missing GitHub blob field: ' + key);
       const file = pkg[key];
       if (file && value && value.oid === file.oid && value.text && !value.isTruncated && Buffer.byteLength(value.text) <= maxBytes) {
         file.text = value.text;
@@ -304,7 +292,7 @@ function readBlobs(pending: Pending[], data: GitHubData) {
 // repositories into the next metadata query, but keep cold-cache reads separate
 // so a large README batch doesn't push a release query over GitHub's timeout.
 export async function enrichBatch(packages: SourcePackage[], previous: SourceCache,
-    lookup: (fields: string[], combinedFiles?: number) => Promise<GitHubData> = graphql) {
+    lookup: (fields: string[], combinedFiles?: number) => Promise<GitHubData> = fields => githubData(fields)) {
   let pending: Pending[] = [];
   for (let i = 0; i < packages.length; i += githubBatchSize) {
     const batch = packages.slice(i, i + githubBatchSize);
@@ -319,18 +307,19 @@ export async function enrichBatch(packages: SourcePackage[], previous: SourceCac
   }
 }
 
-async function enrichGithub(packages: SourcePackage[], previous: SourceCache) {
+async function enrichGithub(packages: SourcePackage[], previous: SourceCache, signal: AbortSignal) {
   let requests = 0;
   async function fetchFields(fields: string[]) {
     requests++;
-    return graphql(fields);
+    return githubData(fields, signal);
   }
   await enrichBatch(packages, previous, async (fields, combinedFiles) => {
     try {
       return await fetchFields(fields);
     } catch (error) {
       console.warn(`GitHub request ${requests}: ${error}`);
-      await sleep(2000);
+      if (/rate limit|quota/i.test(String(error))) throw error;
+      await sleep(2000, undefined, { signal });
       // Retry transient failures once, splitting an oversized combined query.
       // Never silently publish an empty catalogue.
       if (combinedFiles) {
@@ -341,13 +330,23 @@ async function enrichGithub(packages: SourcePackage[], previous: SourceCache) {
     }
   });
   console.log(`GitHub: ${requests} metadata and source requests for ${packages.length} packages`);
-  await extraMetadata(packages);
+  await extraMetadata(packages, signal);
 }
 
-export async function extraMetadata(packages: SourcePackage[]) {
-  await collectReleases(packages, graphql, query);
-  try { await findPnakTags(packages); }
-  catch (error) { console.warn(`Optional pnak tag check: ${error}`); }
+export async function extraMetadata(packages: SourcePackage[], signal?: AbortSignal) {
+  await collectReleases(packages, async fields => {
+    const data = await githubData(fields, signal);
+    const pages: Record<string, ReturnType<typeof decodeReleasePage>> = {};
+    for (const [key, value] of Object.entries(data)) {
+      if (/^p\d+$/.test(key) && value && decodeVisibility(value).visibility === 'PUBLIC') pages[key] = decodeReleasePage(value);
+    }
+    return pages;
+  }, query, signal);
+  try { await findPnakTags(packages, signal); }
+  catch (error) {
+    signal?.throwIfAborted();
+    console.warn(`Optional pnak tag check: ${error}`);
+  }
 }
 
 // Other supported forges and local builds without a GitHub token.
@@ -379,40 +378,44 @@ export const enrichRaw = Effect.fnUntraced(function* (
   yield* Effect.all([enrichGitlab(gitlab, previous, wait), files], { concurrency: 2 });
 });
 
-export async function loadRegistry(previous: SourcePackage[] = []) {
-  const rows: SourcePackage[] = JSON.parse(await get(registry, 8_000_000));
+export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage[] = []) {
+  const http = yield* Http;
+  const rows = yield* decodeRegistry(yield* http.get(registry, 8_000_000));
   const packages: SourcePackage[] = rows.map(pkg => ({
     name: pkg.name, alias: pkg.alias, method: pkg.method, url: pkg.url, source: repository(pkg),
     description: pkg.description, tags: pkg.tags, author: pkg.author, license: pkg.license,
-    web: pkg.web, docs: pkg.docs, doc: pkg.doc,
+    web: pkg.web ?? undefined, docs: pkg.docs, doc: pkg.doc,
   }));
-  if (!packages.length) throw new Error('Empty Nimble registry');
-  try {
-    addNimony(packages, await discover());
-  } catch (err) {
-    console.warn(`Nimony topic search: ${err}`);
+  const { projects, incomplete } = yield* discover();
+  addNimony(packages, projects);
+  if (incomplete) {
+    // Even an inactive project is an authoritative observation for its repo.
+    const seen = new Set(projects.map(p => repository({ url: p.html_url }).repo?.toLowerCase()));
+    const missing = previous.filter(p => !seen.has(repository(p).repo?.toLowerCase()));
     // Only carry over the topic match for registered repositories. An old
     // registry entry must never override a fresh one or resurrect a removal.
-    const known = new Set(previous.filter(p => p.nimony && !p.unlisted)
+    const known = new Set(missing.filter(p => p.nimony && !p.unlisted)
       .map(p => repository(p).repo?.toLowerCase()).filter(Boolean));
     for (const pkg of packages) {
       if (known.has(pkg.source?.repo?.toLowerCase())) pkg.nimony = true;
     }
     // Recover discovery fields only; counters and blob IDs need a fresh lookup.
-    const projects = previous.filter(p => p.unlisted).map(({ name, url, description, license, tags, web }) =>
+    const fallback = missing.filter(p => p.unlisted).map(({ name, url, description, license, tags, web }) =>
       ({ name, url, description, license, tags, web }));
-    mergeProjects(packages, projects);
+    mergeProjects(packages, fallback);
   }
   return packages;
-}
+});
 
 class CollectorError extends Data.TaggedError('CollectorError')<{cause: unknown}> {}
 
-export const collect = Effect.fnUntraced(function* () {
-  const previous: SourcePackage[] = existsSync(cache) ? JSON.parse(readFileSync(cache, 'utf8')) : [];
-  const packages = yield* Effect.tryPromise({
-    try: () => loadRegistry(previous), catch: cause => new CollectorError({ cause }),
-  });
+export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
+  let previous: SourcePackage[] = [];
+  if (existsSync(cache)) {
+    try { previous = decodeSources(JSON.parse(readFileSync(cache, 'utf8'))); }
+    catch { console.warn('Invalid source cache, fetching fresh metadata'); }
+  }
+  const packages = yield* Effect.provide(loadRegistry(previous), httpLive);
   const active = packages.filter(p => !p.alias);
   const sources = sourceCache(previous);
   const github = process.env.NIMDIR_GITHUB === '1';
@@ -420,51 +423,69 @@ export const collect = Effect.fnUntraced(function* () {
   yield* Effect.all([
     enrichRaw(raw, sources).pipe(Effect.provide(httpLive)),
     github ? Effect.tryPromise({
-      try: () => enrichGithub(active.filter(p => p.source?.repo), sources),
+      try: signal => enrichGithub(active.filter(p => p.source?.repo), sources, signal),
       catch: cause => new CollectorError({ cause }),
     }) : Effect.void,
   ], { concurrency: 2 });
   const result = packages.filter(p => !p.unlisted || p.manifest?.text);
-  writeFileSync(`${cache}.tmp`, JSON.stringify(result));
-  renameSync(`${cache}.tmp`, cache);
-  return result;
+  for (const pkg of result) {
+    const prior = sources.get(pkg);
+    for (const key of ['manifest', 'readme'] as const) {
+      const file = pkg[key];
+      // A stale fallback retains the time of its last successful lookup.
+      if (file && file !== prior?.[key]) file.observedAt = asOfUtc;
+    }
+  }
+  return yield* Effect.try({
+    try: () => {
+      const rows = decodeSources(result);
+      mkdirSync('.cache', { recursive: true });
+      writeFileSync(`${cache}.tmp`, JSON.stringify(rows));
+      renameSync(`${cache}.tmp`, cache);
+      return rows;
+    },
+    catch: cause => new CollectorError({ cause }),
+  });
 });
 
 // pnak reads .nimble, not .nimk. Older tags sometimes still include a
 // compatible manifest. Verify the file exists at that tag before recommending it.
-export async function findPnakTags(packages: SourcePackage[]) {
+export async function findPnakTags(packages: SourcePackage[], signal?: AbortSignal) {
   const targets = packages.filter(p => p.source?.repo && !p.source.path && p.manifest?.name?.endsWith('.nimk'));
   for (let i = 0; i < targets.length; i += 20) {
     const batch = targets.slice(i, i + 20);
-    const tags = await graphql<Record<string, RepositoryResponse>>(batch.map((pkg, j) => query(pkg, j,
-      'refs(refPrefix:"refs/tags/",first:8,orderBy:{field:TAG_COMMIT_DATE,direction:DESC}){nodes{name}}')));
+    const tags = await githubData(batch.map((pkg, j) => query(pkg, j,
+      'refs(refPrefix:"refs/tags/",first:8,orderBy:{field:TAG_COMMIT_DATE,direction:DESC}){nodes{name}}')), signal);
     const pending: {pkg: SourcePackage, names: string[], file: string}[] = [];
     for (const [j, pkg] of batch.entries()) {
-      const repo = tags[`p${j}`];
-      if (repo?.visibility !== 'PUBLIC' || !repo.refs) continue;
-      const names = repo.refs.nodes.map(tag => tag.name).filter(name => /^v?\d+(?:\.\d+){1,3}$/.test(name));
+      const value = tags[`p${j}`];
+      if (!value || decodeVisibility(value).visibility !== 'PUBLIC') continue;
+      const names = (decodeRefs(value).refs?.nodes ?? []).map(tag => tag.name).filter(name => /^v?\d+(?:\.\d+){1,3}$/.test(name));
       if (names.length && pkg.manifest) pending.push({ pkg, names, file: pkg.manifest.name.slice(0, -5) });
     }
     if (!pending.length) continue;
-    const data = await graphql<Record<string, RepositoryResponse>>(pending.map(({ pkg, names, file }, j) => query(pkg, j, names.map((tag, k) =>
-      `t${k}:object(expression:"refs/tags/${tag}:${file}.nimble"){__typename}`).join(' '))));
+    const data = await githubData(pending.map(({ pkg, names, file }, j) => query(pkg, j, names.map((tag, k) =>
+      `t${k}:object(expression:"refs/tags/${tag}:${file}.nimble"){__typename}`).join(' '))), signal);
     for (const [j, { pkg, names }] of pending.entries()) {
-      const repo = data[`p${j}`];
-      if (repo?.visibility === 'PUBLIC') pkg.pnakTag = names.find((_, k) => repo[`t${k}`]?.__typename === 'Blob');
+      const value = data[`p${j}`];
+      if (!value || decodeVisibility(value).visibility !== 'PUBLIC') continue;
+      const repo = decodeFields(value);
+      pkg.pnakTag = names.find((_, k) => repo[`t${k}`] && decodeTag(repo[`t${k}`]).__typename === 'Blob');
     }
   }
 }
 
 // Only query canonical GitHub paths parsed by repository(). A moved project
 // may resolve to another name; a failed network request is not a missing repo.
-export async function resolveRepos(names: string[]) {
+export async function resolveRepos(names: string[], signal?: AbortSignal) {
   const resolved = new Map<string, string | null>();
   for (let i = 0; i < names.length; i += 40) {
     const batch = names.slice(i, i + 40);
-    const data = await graphql<Record<string, RepositoryResponse>>(batch.map((repo, j) => query({ source: { repo } }, j, 'nameWithOwner')));
+    const data = await githubData(batch.map((repo, j) => query({ source: { repo } }, j, 'nameWithOwner')), signal);
     for (const [j, name] of batch.entries()) {
       const repo = data[`p${j}`];
-      resolved.set(name, repo?.visibility === 'PUBLIC' ? repo.nameWithOwner.toLowerCase() : null);
+      if (repo === undefined) continue;
+      resolved.set(name, repo && decodeVisibility(repo).visibility === 'PUBLIC' ? decodeRepoName(repo).nameWithOwner.toLowerCase() : null);
     }
   }
   return resolved;
