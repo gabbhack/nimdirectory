@@ -2,7 +2,7 @@
 
 [![Build](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml/badge.svg)](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml)
 
-A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/nimony/)**. TypeScript and Effect prepare the catalog. Astro renders static pages for GitHub Pages. No database or search backend.
+A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/nimony/)**. TypeScript and Effect prepare the catalog. TypeScript templates write static HTML directly to `dist/` for GitHub Pages. No database or search backend.
 
 - Press `/` to search packages, aliases, tags, authors, dependencies and READMEs (including code) together. Use ↑ / ↓ and Enter to complete a package, tag or identifier, or Esc to dismiss.
 - Search packages, symbols, examples and READMEs from the same field. Use the result links to switch views. Package relevance favors exact names and aliases, then matching tags, metadata, API symbols, README text and typo matches. Archived packages are ranked lower. Pagefind only indexes the README. A mismatched catalogue fingerprint disables its results while metadata remains searchable.
@@ -76,7 +76,7 @@ GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small se
 ## Checks and deployment
 
 ```sh
-npm run check  # TypeScript, Astro, type-aware Oxlint, Stylelint and Prettier
+npm run check  # TypeScript, type-aware Oxlint, Stylelint and Prettier
 bash tests/snapshots.sh
 npm test
 NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
@@ -85,7 +85,7 @@ CHROMIUM=$(command -v chromium) npm run test:browser
 ```
 
 Run `npm run lint` for type-aware TypeScript and CSS checks. Warnings fail the check.
-Use `npm run format` to apply Prettier, including Astro templates. `npm run format:check`
+Use `npm run format` to apply Prettier, including TypeScript templates. `npm run format:check`
 checks formatting without modifying files. All checks run as part of `npm run check`.
 
 `tests/baseline.json` pins selected URLs, anchors, API values, release tags and search order

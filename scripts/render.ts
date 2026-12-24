@@ -8,7 +8,7 @@ import { buildCompare } from './compare.ts';
 import { buildDiscovery } from './discover.ts';
 import { buildLlms } from './llms.ts';
 import { buildDocs } from './docs.ts';
-import { page, previews, beginPages, renderPages, write } from './site.ts';
+import { page, previews, beginPages, copyAssets, write } from './site.ts';
 import { renderReadme } from './readme.ts';
 import { repository } from './sources.ts';
 import type { Snapshot } from './snapshot.ts';
@@ -110,7 +110,7 @@ export async function render(catalog: Snapshot) {
     .filter((p) => !p.unlisted && p.id.length <= 128 && p.url.startsWith('https://github.com/'))
     .map((p) => [p.id, p.commit || p.stable || '']);
   write('/js/revisions.js', 'export const revisions = ' + JSON.stringify(Object.fromEntries(revisions)) + ';\n');
-  renderPages();
+  copyAssets();
   sitemap(origin);
   await renderPreviews(packages);
   execFileSync('node_modules/.bin/pagefind', ['--site', 'dist', '--glob', 'pkg/*.html'], { stdio: 'inherit' });
