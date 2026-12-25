@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Effect, Layer } from 'effect';
-import { build, prepare, Sources, type BuildContext } from '../scripts/build.ts';
+import { build, prepare, sourceLayer, Sources, type BuildContext } from '../scripts/build.ts';
 import { decodeSnapshot, readJson, snapshotFile, type Snapshot } from '../scripts/snapshot.ts';
 import { decodeSources } from '../scripts/sources.ts';
 import { prepareCatalog } from '../scripts/prepare.ts';
@@ -115,6 +115,46 @@ test('snapshot replay needs no source files, compiler or network and failed buil
   target.dependents[0].id = 'unknown';
   assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot edge/);
   assert.throws(() => buildTime('2026-02-31T00:00:00Z'));
+});
+
+test('a fresh manifest must agree with the last graph even when its reverse edges match', async () => {
+  const snapshot = await Effect.runPromise(prepare(options).pipe(Effect.provide(sourceLayer(options))));
+  const dep = snapshot.packages.find((p) => p.id === 'canvas')?.dependencies.find((d) => d.name === 'colour');
+  const colors = snapshot.packages.find((p) => p.id === 'colors');
+  const streams = snapshot.packages.find((p) => p.id === 'streams');
+  const graph = snapshot.stats.packages?.canvas.graph?.at(-1);
+  assert(dep && colors && streams && graph);
+  assert.deepEqual(graph[1], ['colors']);
+  graph[0] = '2026-12-23';
+  assert.doesNotThrow(() => decodeSnapshot(snapshot, origin));
+  graph[2]--;
+  assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot graph: canvas/);
+  graph[2]++;
+  dep.id = dep.resolvedId = 'streams';
+  streams.dependents = colors.dependents;
+  colors.dependents = [];
+  assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot graph: canvas/);
+});
+
+test('cached and unavailable manifests may disagree with the last observed graph', async () => {
+  const rows = decodeSources([
+    { name: 'lib' },
+    { name: 'fresh', manifest: { name: 'fresh.nimble', text: 'requires "unavailable", "lib", "nim"' } },
+    { name: 'cached', manifest: { name: 'cached.nimble', text: 'requires "lib"', observedAt: null } },
+    { name: 'unavailable', manifestLookupFailed: true },
+  ]);
+  const snapshot = await Effect.runPromise(
+    prepare(options).pipe(Effect.provide(Layer.succeed(Sources, { load: Effect.succeed(rows) }))),
+  );
+  const history = snapshot.stats.packages;
+  assert(history);
+  history.cached.graph = [['2026-12-23', [], 3]];
+  history.unavailable.graph = [['2026-12-23', ['lib'], 3]];
+  assert.doesNotThrow(() => decodeSnapshot(snapshot, origin));
+  history.fresh.graph?.at(-1)?.[1].reverse();
+  assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot graph: fresh/);
+  delete history.fresh.graph;
+  assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot graph: fresh/);
 });
 
 test('snapshot reverse edges must exactly match distinct non-compiler dependencies', async () => {
