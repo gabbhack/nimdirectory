@@ -1,4 +1,5 @@
-import { indexRegistry, type AnalyticsPackage, type Registry } from './insights-data.ts';
+import { replayRegistry, type AnalyticsPackage, type Registry } from './insights-data.ts';
+import type { registryHistory } from './insights-registry.ts';
 
 // Editorial data from the published 06:47 UTC edition. Never rebuild these figures from the live catalogue.
 // Every project marked nimony in this edition was outside Nimble. Each row lists its direct dependencies.
@@ -127,13 +128,17 @@ export const recent = review2026.cohorts[4].total;
 export const older = review2026.registry.size - recent;
 export const packages = review2026.registry.size + nimony.length;
 
-// History only determines which squares can still link to their original package.
+export const reviewRegistryCommit = '7abc7b580ea8feafbe12b4a1373960da0bd38f90';
+
+// Commit dates can run backwards. Without a verified boundary, leave registered squares unlinked.
 export function reviewLinks(
-  history: Parameters<typeof indexRegistry>[0],
+  { events = [], commit }: Partial<ReturnType<typeof registryHistory>> = {},
   registry: Registry,
   byId: ReadonlyMap<string, Pick<AnalyticsPackage, 'activity'>>,
 ) {
-  const original = indexRegistry(history, review2026.registry.through);
+  const end =
+    commit === reviewRegistryCommit ? events.length : events.findIndex((e) => e.commit === reviewRegistryCommit) + 1;
+  const original = replayRegistry(events.slice(0, end));
   const old: string[] = [],
     added: string[] = [];
   const live = new Set<string>();
