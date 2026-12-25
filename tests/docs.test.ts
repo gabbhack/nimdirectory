@@ -177,7 +177,7 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
   const root = mkdtempSync(join(tmpdir(), 'nimdir-doc-test-'));
   try {
     process.chdir(root);
-    beginPages();
+    beginPages('2026-12-24T00:00:00Z');
     mkdirSync('.cache');
     const versions = ['1.0.0', '2.0.0', 'devel'].map((version): Revision => ({
       version,
