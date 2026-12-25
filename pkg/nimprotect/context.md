@@ -2,7 +2,7 @@
 
 > NimProtect is a tiny single-macro library for protecting sensitive strings in compiled binaries
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimprotect.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimprotect.html)
 
 [Repository](https://github.com/itaymigdal/NimProtect) · [Manifest](https://github.com/itaymigdal/NimProtect/blob/HEAD/nimprotect.nimble)
 

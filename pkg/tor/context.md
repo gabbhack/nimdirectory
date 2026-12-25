@@ -2,7 +2,7 @@
 
 > Tor helper library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tor.html)
 
 **Archived repository.**
 

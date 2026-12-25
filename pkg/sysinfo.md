@@ -2,7 +2,7 @@
 
 > Cross platform system information.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sysinfo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sysinfo.html)
 
 [Repository](https://github.com/treeform/sysinfo) · [Manifest](https://github.com/treeform/sysinfo/blob/HEAD/sysinfo.nimble)
 

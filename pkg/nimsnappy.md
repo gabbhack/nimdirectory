@@ -2,7 +2,7 @@
 
 > Nim wrapper for the snappy compression library. there is also a high-level API for easy use
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimsnappy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsnappy.html)
 
 [Repository](https://github.com/dfdeshom/nimsnappy) · [Manifest](https://github.com/dfdeshom/nimsnappy/blob/HEAD/nimsnappy.nimble)
 

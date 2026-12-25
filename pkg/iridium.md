@@ -2,7 +2,7 @@
 
 > The International Standard for country codes and codes for their subdivisions on Nim (ISO-3166)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/iridium.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/iridium.html)
 
 [Repository](https://github.com/KingDarBoja/Iridium) · [Manifest](https://github.com/KingDarBoja/Iridium/blob/HEAD/iridium.nimble)
 

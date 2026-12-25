@@ -2,7 +2,7 @@
 
 > Platform Agnostic Windowing Library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimwin.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimwin.html)
 
 [Repository](https://github.com/TriedAngle/nimwin) · [Manifest](https://github.com/TriedAngle/nimwin/blob/HEAD/nimwin.nimble)
 

@@ -2,7 +2,7 @@
 
 > A dedicated Server-Sent Events (SSE) library for Nim - framework agnostic, production-ready.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/server_sent_events.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/server_sent_events.html)
 
 [Repository](https://github.com/iceberg-work/sse) · [Manifest](https://github.com/iceberg-work/sse/blob/HEAD/server_sent_events.nimble)
 

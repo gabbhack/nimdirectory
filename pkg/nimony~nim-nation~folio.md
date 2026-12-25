@@ -2,7 +2,7 @@
 
 > Typed Nim views for Nimony: a page is a Doc value, escaping by constructor, Site for static writer and stratus router
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~folio.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~folio.html)
 
 Declared Nimony (Nim 3) support.
 

@@ -2,7 +2,7 @@
 
 > Find and Edit Utility
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fae.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fae.html)
 
 [Repository](https://git.sr.ht/~h3rald/fae) · [Manifest](https://git.sr.ht/~h3rald/fae/tree/HEAD/item/fae.nimble) · [Website](https://h3rald.com/fae)
 

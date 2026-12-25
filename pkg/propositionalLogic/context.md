@@ -2,7 +2,7 @@
 
 > A library for (standard) propositional logic
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/propositionalLogic.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/propositionalLogic.html)
 
 [Repository](https://github.com/Azumabashi/nim-propositional-logic) · [Manifest](https://github.com/Azumabashi/nim-propositional-logic/blob/HEAD/propositionalLogic.nimble)
 

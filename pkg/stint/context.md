@@ -2,7 +2,7 @@
 
 > Stack-based arbitrary-precision integers - Fast and portable with natural syntax for resource-restricted devices
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/stint.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stint.html)
 
 [Repository](https://github.com/status-im/nim-stint) · [Manifest](https://github.com/status-im/nim-stint/blob/HEAD/stint.nimble)
 

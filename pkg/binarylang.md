@@ -2,7 +2,7 @@
 
 > Binary parser/encoder DSL
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/binarylang.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/binarylang.html)
 
 [Repository](https://github.com/sealmove/binarylang) · [Manifest](https://github.com/sealmove/binarylang/blob/HEAD/binarylang.nimble)
 

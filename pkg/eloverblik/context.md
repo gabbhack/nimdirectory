@@ -2,7 +2,7 @@
 
 > API for www&#46;eloverblik.dk
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/eloverblik.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/eloverblik.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_eloverblik_api) · [Manifest](https://github.com/ThomasTJdev/nim_eloverblik_api/blob/HEAD/eloverblik.nimble)
 

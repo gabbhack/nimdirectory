@@ -2,7 +2,7 @@
 
 > Search for files in a directory hierarchy.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimf.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimf.html)
 
 [Repository](https://github.com/Gruruya/nimf) · [Manifest](https://github.com/Gruruya/nimf/blob/HEAD/nimf.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimf](https://nimble.eu.org/pkg/nimf.md) | Selected | — | >= 2.0.0 | AGPL-3.0-only | 2024-10-16 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [illwill](https://nimble.eu.org/pkg/illwill.md) | #terminal | — | >= 1.6.10 | WTFPL | 2026-05-15 | 15
 [find](https://nimble.eu.org/pkg/find.md) | #finder | — | >= 2.0.0 | MIT | 2026-08-07 | 0
 

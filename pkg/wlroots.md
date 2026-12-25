@@ -2,7 +2,7 @@
 
 > Nim bindings for wlroots
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/wlroots.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wlroots.html)
 
 [Repository](https://github.com/j-james/nim-wlroots)
 

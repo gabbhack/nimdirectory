@@ -2,7 +2,7 @@
 
 > Servicio Meteorologico Nacional Argentina API Client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/smnar.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/smnar.html)
 
 [Repository](https://github.com/juancarlospaco/nim-smnar) · [Manifest](https://github.com/juancarlospaco/nim-smnar/blob/HEAD/smnar.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim library for interfacing with the FFmpeg CLI to start, observe and terminate encode jobs with an intuitive API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ffmpeg_cli.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ffmpeg_cli.html)
 
 [Repository](https://git.termer.net/termer/nim-ffmpeg-cli)
 

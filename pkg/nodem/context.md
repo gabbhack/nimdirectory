@@ -2,7 +2,7 @@
 
 > Call remote Nim functions as if it's local
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nodem.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nodem.html)
 
 [Repository](https://github.com/al6x/nim) · [Manifest](https://github.com/al6x/nim/blob/HEAD/nodem/nodem.nimble) · [Website](https://github.com/al6x/nim/tree/main/nodem)
 

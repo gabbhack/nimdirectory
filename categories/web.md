@@ -1,6 +1,6 @@
 # web packages
 
-135 packages · 19 active GitHub repositories in 90 days · 2026-12-24 UTC
+135 packages · 20 active GitHub repositories in 90 days · 2026-12-25 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -50,7 +50,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [websocketx](https://nimble.eu.org/pkg/websocketx.md): Websocket for httpx. · stable v0.1.2 · Nim >= 1.2.6
 - [crown](https://nimble.eu.org/pkg/crown.md): Next generation meta-framework for Nim, powered by Basolato and HTMX · stable 0.6.2 · Nim >= 2.2.0
 - [happyx-ui](https://nimble.eu.org/pkg/happyx-ui.md): UI library for HappyX web framework · Nim >= 1.6.14
-- [nexum](https://nimble.eu.org/pkg/nexum.md): Compile-time reactive web framework for Nim with SSR & Islands · Nim >= 2.2.0
+- [nexum](https://nimble.eu.org/pkg/nexum.md): Compile-time reactive web framework for Nim with SSR & Islands · stable v0.3.0 · Nim >= 2.2.0
 - [webaudio](https://nimble.eu.org/pkg/webaudio.md): API for Web Audio (JS) · Nim >= 1.0.0
 - [sauer](https://nimble.eu.org/pkg/sauer.md): Scaffolder for Karax. · Nim >= 2.0.8
 - [host](https://nimble.eu.org/pkg/host.md): A program to staticlly host files or directories over HTTP · Nim >= 1.4.2

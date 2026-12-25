@@ -2,7 +2,7 @@
 
 > Generate HTML string by nim object
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/htmlgenerator.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/htmlgenerator.html)
 
 [Repository](https://github.com/z-kk/htmlgenerator) · [Manifest](https://github.com/z-kk/htmlgenerator/blob/HEAD/htmlgenerator.nimble)
 

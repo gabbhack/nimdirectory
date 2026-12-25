@@ -2,7 +2,7 @@
 
 > CrossDB Driver for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/crossdb.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/crossdb.html)
 
 [Repository](https://github.com/nimbase/crossdb-nim) · [Manifest](https://github.com/nimbase/crossdb-nim/blob/HEAD/crossdb.nimble)
 

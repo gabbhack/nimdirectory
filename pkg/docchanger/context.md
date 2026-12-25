@@ -2,7 +2,7 @@
 
 > Replaces substrings in .docx files with data, that is parsed from a json config file.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/docchanger.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/docchanger.html)
 
 [Repository](https://github.com/nirokay/DocChanger) · [Manifest](https://github.com/nirokay/DocChanger/blob/HEAD/docchanger.nimble) · [Website](https://github.com/nirokay/docchanger) · [External documentation](https://nirokay.github.io/nim-docs/docchanger/docchanger)
 

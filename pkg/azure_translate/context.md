@@ -2,7 +2,7 @@
 
 > Nim Library for Azure Cognitive Services Translate
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/azure_translate.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/azure_translate.html)
 
 [Repository](https://github.com/williamhatcher/azure_translate) · [Manifest](https://github.com/williamhatcher/azure_translate/blob/HEAD/azure_translate.nimble)
 

@@ -2,7 +2,7 @@
 
 > Decimal type support based on the IEEE 754 2008 specification.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/decimal128.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/decimal128.html)
 
 [Repository](https://github.com/JohnAD/decimal128) · [Manifest](https://github.com/JohnAD/decimal128/blob/HEAD/decimal128.nimble)
 

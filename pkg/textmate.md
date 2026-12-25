@@ -2,7 +2,7 @@
 
 > A TextMate grammar parser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/textmate.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/textmate.html)
 
 [Repository](https://github.com/fox0430/nim-textmate) · [Manifest](https://github.com/fox0430/nim-textmate/blob/HEAD/textmate.nimble)
 

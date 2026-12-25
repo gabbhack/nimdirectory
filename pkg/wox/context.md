@@ -2,7 +2,7 @@
 
 > Helper library for writing Wox plugins in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/wox.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wox.html)
 
 [Repository](https://github.com/roose/nim-wox) · [Manifest](https://github.com/roose/nim-wox/blob/HEAD/wox.nimble)
 

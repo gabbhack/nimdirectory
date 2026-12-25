@@ -2,7 +2,7 @@
 
 > Wrapper for the nanomsg socket library that provides several common communication patterns
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nanomsg.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nanomsg.html)
 
 [Repository](https://github.com/def-/nim-nanomsg) · [Manifest](https://github.com/def-/nim-nanomsg/blob/HEAD/nanomsg.nimble)
 

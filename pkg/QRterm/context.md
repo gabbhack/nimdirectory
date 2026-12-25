@@ -2,7 +2,7 @@
 
 > A simple QR generator in your terminal.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/QRterm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/QRterm.html)
 
 [Repository](https://github.com/aruZeta/QRterm) · [Manifest](https://github.com/aruZeta/QRterm/blob/HEAD/QRterm.nimble)
 

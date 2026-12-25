@@ -2,7 +2,7 @@
 
 > Nim utilities for advanced CPU operations: CPU identification, bindings to assorted intrinsics
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cpuwhat.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cpuwhat.html)
 
 [Repository](https://github.com/awr1/cpuwhat) · [Manifest](https://github.com/awr1/cpuwhat/blob/HEAD/cpuwhat.nimble)
 

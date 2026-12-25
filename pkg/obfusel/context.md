@@ -2,7 +2,7 @@
 
 > An obfuscator for excel sheets. If you are not allowed to transfer data to an AI system, this can be an easy solution :).
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/obfusel.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/obfusel.html)
 
 [Repository](https://github.com/Luteva-ssh/obfusel) · [Manifest](https://github.com/Luteva-ssh/obfusel/blob/HEAD/obfusel.nimble)
 

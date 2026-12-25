@@ -2,7 +2,7 @@
 
 > A face detection, pupil/eyes localization and facial landmark points detection library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/facedetect.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/facedetect.html)
 
 [Repository](https://github.com/denull/facedetect) · [Manifest](https://github.com/denull/facedetect/blob/HEAD/facedetect.nimble) · [Website](https://github.com/deNULL/facedetect)
 

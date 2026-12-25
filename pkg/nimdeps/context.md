@@ -2,7 +2,7 @@
 
 > Nim library to bundle dependency files into executable
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimdeps.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimdeps.html)
 
 [Repository](https://github.com/genotrance/nimdeps) · [Manifest](https://github.com/genotrance/nimdeps/blob/HEAD/nimdeps.nimble)
 

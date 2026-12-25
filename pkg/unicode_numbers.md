@@ -2,7 +2,7 @@
 
 > Converts a number into a specially formatted Unicode string
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/unicode_numbers.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unicode_numbers.html)
 
 [Repository](https://github.com/DataKinds/unicode_numbers) · [Manifest](https://github.com/DataKinds/unicode_numbers/blob/HEAD/unicode_numbers.nimble) · [Website](https://github.com/Aearnus/unicode_numbers)
 

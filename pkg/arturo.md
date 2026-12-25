@@ -2,7 +2,7 @@
 
 > Simple, modern and portable interpreted programming language for efficient scripting
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/arturo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/arturo.html)
 
 [Repository](https://github.com/arturo-lang/arturo) · [Website](https://arturo-lang.io/) · [External documentation](https://arturo-lang.io/)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install arturo` · Atlas: `atlas use arturo`
 - Latest tag: v0.11.1
 - Pre-release: v0.9.82-pre2
 - Last commit date: 2026-12-24
-- Stars: 902
+- Stars: 903
 - Documentation: external
 
 Tags: [nim](https://nimble.eu.org/categories/nim.md), [vm](https://nimble.eu.org/categories/vm.md), [programming](https://nimble.eu.org/categories/programming.md), [rebol](https://nimble.eu.org/categories/rebol.md), [ruby](https://nimble.eu.org/categories/ruby.md), [haskell](https://nimble.eu.org/categories/haskell.md), [functional](https://nimble.eu.org/categories/functional.md), [homoiconic](https://nimble.eu.org/categories/homoiconic.md)

@@ -2,7 +2,7 @@
 
 > Wrapper of the AVbin library for the Nim language.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/avbin.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/avbin.html)
 
 [Repository](https://github.com/Vladar4/avbin) · [Manifest](https://github.com/Vladar4/avbin/blob/HEAD/avbin_nim.nimble)
 

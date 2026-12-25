@@ -2,7 +2,7 @@
 
 > Allows to write distributed programs for number crunching easily.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/num_crunch.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/num_crunch.html)
 
 [Repository](https://github.com/willi-kappler/num_crunch) · [Manifest](https://github.com/willi-kappler/num_crunch/blob/HEAD/num_crunch.nimble)
 

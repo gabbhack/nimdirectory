@@ -2,7 +2,7 @@
 
 > TUI code line statistics tool
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/codestats.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/codestats.html)
 
 [Repository](https://github.com/pynickle/codestats) · [Manifest](https://github.com/pynickle/codestats/blob/HEAD/codestats.nimble)
 

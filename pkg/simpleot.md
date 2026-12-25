@@ -2,7 +2,7 @@
 
 > Simple OT wrapper
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/simpleot.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simpleot.html)
 
 [Repository](https://github.com/markspanbroek/simpleot.nim) · [Manifest](https://github.com/markspanbroek/simpleot.nim/blob/HEAD/simpleot.nimble)
 

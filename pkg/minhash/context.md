@@ -2,7 +2,7 @@
 
 > Nim implementation of minhash algoritim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/minhash.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/minhash.html)
 
 [Repository](https://github.com/Nim-NLP/minhash) · [Manifest](https://github.com/Nim-NLP/minhash/blob/HEAD/minhash.nimble) · [Website](https://github.com/bung87/minhash)
 

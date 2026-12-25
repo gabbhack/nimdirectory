@@ -2,7 +2,7 @@
 
 > This library makes your code run as a daemon process on Unix-like systems
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/daemonize.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/daemonize.html)
 
 [Repository](https://github.com/OpenSystemsLab/daemonize.nim) · [Manifest](https://github.com/OpenSystemsLab/daemonize.nim/blob/HEAD/daemonize.nimble)
 

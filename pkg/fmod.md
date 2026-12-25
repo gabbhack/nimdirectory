@@ -2,7 +2,7 @@
 
 > Nim wrapper for the FMOD Low Level C API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fmod.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fmod.html)
 
 [Repository](https://github.com/johnnovak/nim-fmod) · [Manifest](https://github.com/johnnovak/nim-fmod/blob/HEAD/fmod.nimble)
 

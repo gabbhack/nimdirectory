@@ -2,7 +2,7 @@
 
 > A pure-nim implementation of the STOMP protocol for machine messaging.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/stomp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stomp.html)
 
 [Repository](https://github.com/mahlonsmith/nim-stomp) · [Manifest](https://github.com/mahlonsmith/nim-stomp/blob/HEAD/stomp.nimble)
 

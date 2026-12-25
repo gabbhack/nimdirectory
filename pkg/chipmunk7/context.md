@@ -2,7 +2,7 @@
 
 > Bindings for Chipmunk, a fast and lightweight 2D game physics library.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chipmunk7.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chipmunk7.html)
 
 [Repository](https://github.com/avahe-kellenberger/nim-chipmunk) · [Manifest](https://github.com/avahe-kellenberger/nim-chipmunk/blob/HEAD/chipmunk7.nimble)
 

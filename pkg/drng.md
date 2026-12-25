@@ -2,7 +2,7 @@
 
 > Provides access to the rdrand and rdseed instructions. Based on Intel's DRNG Library (libdrng)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/drng.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/drng.html)
 
 [Repository](https://github.com/rockcavera/nim-drng) · [Manifest](https://github.com/rockcavera/nim-drng/blob/HEAD/drng.nimble)
 

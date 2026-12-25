@@ -2,7 +2,7 @@
 
 > Ping hosts using tcp packets
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tcping.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tcping.html)
 
 [Repository](https://github.com/pdrb/tcping) · [Manifest](https://github.com/pdrb/tcping/blob/HEAD/tcping.nimble)
 

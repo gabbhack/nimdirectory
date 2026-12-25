@@ -2,7 +2,7 @@
 
 > Hash Library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hashlib.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hashlib.html)
 
 [Repository](https://github.com/khchen/hashlib) · [Manifest](https://github.com/khchen/hashlib/blob/HEAD/hashlib.nimble)
 

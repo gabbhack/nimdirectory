@@ -2,7 +2,7 @@
 
 > Nim-based DSL allowing to generate SVG files and GIF animations.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimsvg.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsvg.html)
 
 [Repository](https://github.com/bluenote10/NimSvg) · [Manifest](https://github.com/bluenote10/NimSvg/blob/HEAD/nimsvg.nimble)
 

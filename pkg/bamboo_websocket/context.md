@@ -2,7 +2,7 @@
 
 > This is a simple implementation of a WebSocket server with 100% Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bamboo_websocket.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bamboo_websocket.html)
 
 [Repository](https://github.com/obemaru4012/bamboo_websocket) · [Manifest](https://github.com/obemaru4012/bamboo_websocket/blob/HEAD/bamboo_websocket.nimble)
 

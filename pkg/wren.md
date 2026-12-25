@@ -2,7 +2,7 @@
 
 > A nim wrapper for Wren, an embedded scripting language
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/wren.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wren.html)
 
 [Repository](https://github.com/geotre/wren) · [Manifest](https://github.com/geotre/wren/blob/HEAD/wren.nimble)
 

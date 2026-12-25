@@ -2,7 +2,7 @@
 
 > nimib 🐳 - nim 👑 driven ⛵ publishing ✍
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimib.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimib.html)
 
 [Repository](https://github.com/pietroppeter/nimib) · [Manifest](https://github.com/pietroppeter/nimib/blob/HEAD/nimib.nimble)
 

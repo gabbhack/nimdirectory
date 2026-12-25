@@ -2,7 +2,7 @@
 
 > Bindings to Louvre, a simple-to-use C++ library that lets you build high-performance compositors with minimal amounts of code.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/louvre.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/louvre.html)
 
 [Repository](https://github.com/xTrayambak/nim-louvre) · [Manifest](https://github.com/xTrayambak/nim-louvre/blob/HEAD/louvre.nimble) · [Website](https://github.com/xTrayambak/gbm-nim)
 

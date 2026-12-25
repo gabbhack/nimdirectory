@@ -2,7 +2,7 @@
 
 > Wrapper around physfs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/physfs_static.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/physfs_static.html)
 
 [Repository](https://github.com/konsumer/nim-physfs_static) · [Manifest](https://github.com/konsumer/nim-physfs_static/blob/HEAD/physfs_static.nimble)
 

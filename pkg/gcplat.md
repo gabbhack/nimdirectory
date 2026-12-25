@@ -2,7 +2,7 @@
 
 > Google Cloud Platform (GCP) APIs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gcplat.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gcplat.html)
 
 [Repository](https://github.com/disruptek/gcplat) · [Manifest](https://github.com/disruptek/gcplat/blob/HEAD/gcplat.nimble)
 

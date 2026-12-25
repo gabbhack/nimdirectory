@@ -2,7 +2,7 @@
 
 > Simple ECS implementation for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tecs.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tecs.html)
 
 [Repository](https://github.com/Timofffee/tecs.nim) · [Manifest](https://github.com/Timofffee/tecs.nim/blob/HEAD/tecs.nimble) · [External documentation](https://timofffee.github.io/tecs.nim/tecs.html)
 

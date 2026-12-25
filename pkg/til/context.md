@@ -2,7 +2,7 @@
 
 > til-tool: Today I Learned tool
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/til.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/til.html)
 
 [Repository](https://github.com/danielecook/TIL-Tool) · [Manifest](https://github.com/danielecook/TIL-Tool/blob/HEAD/til.nimble) · [Website](https://github.com/danielecook/til-tool)
 

@@ -2,7 +2,7 @@
 
 > Concise Binary Object Representation decoder
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cbor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cbor.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_cbor) · [Manifest](https://git.sr.ht/~ehmry/nim_cbor/tree/HEAD/item/cbor.nimble)
 

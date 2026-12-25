@@ -2,7 +2,7 @@
 
 > Basic calculator in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/crowncalc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/crowncalc.html)
 
 [Repository](https://github.com/micycle8778/crowncalc) · [Manifest](https://github.com/micycle8778/crowncalc/blob/HEAD/crowncalc.nimble) · [Website](https://github.com/RainbowAsteroids/crowncalc)
 

@@ -2,7 +2,7 @@
 
 > Nim bindings for libass.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ass.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ass.html)
 
 [Repository](https://github.com/hollowandforgotten/libass-nim) · [Manifest](https://github.com/hollowandforgotten/libass-nim/blob/HEAD/ass.nimble)
 

@@ -2,7 +2,7 @@
 
 > A NewsAPI client, to retrieve market news
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/newsapi_client.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/newsapi_client.html)
 
 [Repository](https://github.com/jailop/newsapi-client) · [Manifest](https://github.com/jailop/newsapi-client/blob/HEAD/newsapi_client.nimble)
 

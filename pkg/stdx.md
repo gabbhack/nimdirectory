@@ -2,7 +2,7 @@
 
 > A collection of extra utilities for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/stdx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stdx.html)
 
 [Repository](https://github.com/jjv360/nim-stdx) · [Manifest](https://github.com/jjv360/nim-stdx/blob/HEAD/stdx.nimble)
 

@@ -2,7 +2,7 @@
 
 > A simple library to generate random data, using the system's PRNG.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sysrandom.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sysrandom.html)
 
 [Repository](https://github.com/euantorano/sysrandom.nim) · [Manifest](https://github.com/euantorano/sysrandom.nim/blob/HEAD/sysrandom.nimble)
 

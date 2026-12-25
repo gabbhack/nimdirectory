@@ -2,7 +2,7 @@
 
 > I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bearssl_tls.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bearssl_tls.html)
 
 [Repository](https://github.com/zystem/nim-bearssl-tls) · [Manifest](https://github.com/zystem/nim-bearssl-tls/blob/HEAD/bearssl_tls.nimble)
 
@@ -17,9 +17,9 @@ Nimble: `nimble install bearssl_tls` · Atlas: `atlas use bearssl_tls`
 - Author: zystem
 - Stable release: v0.3.19
 - Latest tag: v0.3.23
-- Development manifest: 0.3.29
+- Development manifest: 0.3.31
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 0
 - Documentation: unavailable
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[bearssl\_tls](https://nimble.eu.org/pkg/bearssl_tls.md) | Selected | v0.3.19 | >= 2.2.12 | MIT | 2026-12-23 | 2
+[bearssl\_tls](https://nimble.eu.org/pkg/bearssl_tls.md) | Selected | v0.3.19 | >= 2.2.12 | MIT | 2026-12-24 | 2
 [bearssl](https://nimble.eu.org/pkg/bearssl.md) | #tls | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 14
 [nimony\~aoughwl\~tls](https://nimble.eu.org/pkg/nimony~aoughwl~tls.md) | #tls | — | Nimony | MIT | 2026-11-19 | 2
 [nimtls](https://nimble.eu.org/pkg/nimtls.md) | #tls | v0.3.1 | >= 2.0.0 | MIT | 2026-11-27 | 0

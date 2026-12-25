@@ -2,7 +2,7 @@
 
 > A compact notation for math that transpiles to LaTeX
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/heine.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/heine.html)
 
 [Repository](https://git.sr.ht/~xigoi/heine) · [Manifest](https://git.sr.ht/~xigoi/heine/tree/HEAD/item/heine.nimble) · [Website](https://xigoi.srht.site/heine/)
 

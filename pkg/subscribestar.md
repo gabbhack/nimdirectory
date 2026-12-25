@@ -2,7 +2,7 @@
 
 > Subscribestar extractor
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/subscribestar.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/subscribestar.html)
 
 [Repository](https://github.com/thisago/subscribestar) · [Manifest](https://github.com/thisago/subscribestar/blob/HEAD/subscribestar.nimble)
 

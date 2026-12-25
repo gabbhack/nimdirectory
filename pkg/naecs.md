@@ -2,7 +2,7 @@
 
 > A high-performance, archetype-based Entity Component System for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/naecs.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/naecs.html)
 
 [Repository](https://github.com/Hammer2900/naecs) · [Manifest](https://github.com/Hammer2900/naecs/blob/HEAD/naecs.nimble) · [Website](https://hammer2900.github.io/naecs/)
 

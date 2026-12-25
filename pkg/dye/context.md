@@ -2,7 +2,7 @@
 
 > An image colorizer
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dye.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dye.html)
 
 [Repository](https://github.com/arashi-software/clutter) · [Manifest](https://github.com/arashi-software/clutter/blob/HEAD/clutter.nimble) · [Website](https://github.com/Infinitybeond1/dye)
 

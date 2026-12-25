@@ -2,7 +2,7 @@
 
 > Library for Nostr: a simple, open protocol enabling censorship-resistant social media.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nmostr.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nmostr.html)
 
 [Repository](https://github.com/Gruruya/nmostr) · [Manifest](https://github.com/Gruruya/nmostr/blob/HEAD/nmostr.nimble) · [External documentation](https://gruruya.github.io/nmostr)
 

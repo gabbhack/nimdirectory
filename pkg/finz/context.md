@@ -2,7 +2,7 @@
 
 > FinTS 3.0 client library: SEPA (instant) transfers with Verification of Payee, camt/MT940 statements, decoupled TAN
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/finz.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/finz.html)
 
 [Repository](https://github.com/capocasa/finz) · [Manifest](https://github.com/capocasa/finz/blob/HEAD/finz.nimble)
 

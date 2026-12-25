@@ -2,7 +2,7 @@
 
 > A fast, safe, deterministic VM for games and untrusted scripts.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bassy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bassy.html)
 
 [Repository](https://github.com/treeform/bassy) · [Manifest](https://github.com/treeform/bassy/blob/HEAD/bassy.nimble)
 

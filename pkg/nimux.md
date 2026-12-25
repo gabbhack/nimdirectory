@@ -2,7 +2,7 @@
 
 > Pure-Nim network enumeration and remote execution toolkit for authorized security assessments.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimux.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimux.html)
 
 [Repository](https://github.com/blue0x1/Nimux) · [Manifest](https://github.com/blue0x1/Nimux/blob/HEAD/nimux.nimble) · [Website](https://nimux.wiki/) · [External documentation](https://docs.nimux.wiki/)
 

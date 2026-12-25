@@ -2,7 +2,7 @@
 
 > OpenStreetMap Nominatim API Lib for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nominatim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nominatim.html)
 
 [Repository](https://github.com/juancarlospaco/nim-nominatim) · [Manifest](https://github.com/juancarlospaco/nim-nominatim/blob/HEAD/nominatim.nimble)
 

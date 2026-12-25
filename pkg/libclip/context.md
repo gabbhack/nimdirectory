@@ -2,7 +2,7 @@
 
 > A cross-platform Nim library for reading/writing text from/to the clipboard
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libclip.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libclip.html)
 
 [Repository](https://github.com/jabbalaci/libclip) · [Manifest](https://github.com/jabbalaci/libclip/blob/HEAD/libclip.nimble)
 

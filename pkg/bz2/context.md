@@ -2,7 +2,7 @@
 
 > Nim module for the bzip2 compression format.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bz2.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bz2.html)
 
 [Repository](https://codeberg.org/Yepoleb/nim-bz2)
 

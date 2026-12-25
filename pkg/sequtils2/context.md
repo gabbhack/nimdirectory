@@ -2,7 +2,7 @@
 
 > Additional functions for sequences that are not present in sequtils
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sequtils2.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sequtils2.html)
 
 [Repository](https://github.com/Michedev/sequtils2) · [Manifest](https://github.com/Michedev/sequtils2/blob/HEAD/sequtils2.nimble) · [Website](https://htmlpreview.github.io/?https://github.com/Michedev/sequtils2/blob/master/sequtils2.html)
 

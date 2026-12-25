@@ -2,7 +2,7 @@
 
 > Simple watchdog (watch file changes modified, deleted, created) in nim lang.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nwatchdog.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nwatchdog.html)
 
 [Repository](https://github.com/zendbit/nim_nwatchdog) · [Manifest](https://github.com/zendbit/nim_nwatchdog/blob/HEAD/nwatchdog.nimble)
 

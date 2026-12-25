@@ -2,7 +2,7 @@
 
 > Cross-platform gamepad driver
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gamepad.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gamepad.html)
 
 [Repository](https://github.com/konsumer/nim-gamepad) · [Manifest](https://github.com/konsumer/nim-gamepad/blob/HEAD/gamepad.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim Static Blog & Site Generator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pine.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pine.html)
 
 [Repository](https://github.com/Willyboar/pine) · [Manifest](https://github.com/Willyboar/pine/blob/HEAD/pine.nimble)
 

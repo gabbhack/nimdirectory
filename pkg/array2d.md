@@ -2,7 +2,7 @@
 
 > A 2D Array Implementation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/array2d.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/array2d.html)
 
 [Repository](https://github.com/avahe-kellenberger/array2d) · [Manifest](https://github.com/avahe-kellenberger/array2d/blob/HEAD/array2d.nimble)
 

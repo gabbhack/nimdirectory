@@ -2,7 +2,7 @@
 
 > Linear algebra library for computer graphics applications
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/geometrymath.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/geometrymath.html)
 
 [Repository](https://github.com/can-lehmann/geometrymath) · [Manifest](https://github.com/can-lehmann/geometrymath/blob/HEAD/geometrymath.nimble)
 

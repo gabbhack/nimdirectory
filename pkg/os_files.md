@@ -2,7 +2,7 @@
 
 > Crossplatform (x11, windows, osx) native file dialogs; sytem file/folder icons in any resolution; open file with default application
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/os_files.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/os_files.html)
 
 [Repository](https://github.com/Tormund/os_files) · [Manifest](https://github.com/Tormund/os_files/blob/HEAD/os_files.nimble) · [Website](https://github.com/tormund/os_files)
 

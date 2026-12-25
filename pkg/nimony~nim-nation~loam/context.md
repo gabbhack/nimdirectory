@@ -2,7 +2,7 @@
 
 > Typed .env loading and validation for Nimony
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~loam.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~loam.html)
 
 Declared Nimony (Nim 3) support.
 

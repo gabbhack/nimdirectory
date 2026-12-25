@@ -2,7 +2,7 @@
 
 > uleb128 decoding/encoding for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/uleb128.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/uleb128.html)
 
 [Repository](https://github.com/bk20x/uleb128) · [Manifest](https://github.com/bk20x/uleb128/blob/HEAD/uleb128.nimble)
 

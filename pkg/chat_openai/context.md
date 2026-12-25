@@ -2,7 +2,7 @@
 
 > A CLI for the Chat series of models provided by OpenAI
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chat_openai.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chat_openai.html)
 
 [Repository](https://github.com/jcEntity/chat_openai-nim) · [Manifest](https://github.com/jcEntity/chat_openai-nim/blob/HEAD/chat_openai.nimble) · [Website](https://github.com/joshuajohncohen/chat_openai-nim)
 

@@ -2,7 +2,7 @@
 
 > SIMD-accelerated multithreaded fuzzy search thats fast as f\*ck
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/floof.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/floof.html)
 
 [Repository](https://github.com/arashi-software/floof) · [Manifest](https://github.com/arashi-software/floof/blob/HEAD/floof.nimble)
 

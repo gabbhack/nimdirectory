@@ -2,7 +2,7 @@
 
 > Nim wrapper for the nats.c - NATS client library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nats.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nats.html)
 
 [Repository](https://github.com/deem0n/nim-nats) · [Manifest](https://github.com/deem0n/nim-nats/blob/HEAD/nats.nimble)
 

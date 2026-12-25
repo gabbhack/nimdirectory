@@ -2,7 +2,7 @@
 
 > LibFixMath 16:16 fixed point support for nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fixmath.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fixmath.html)
 
 [Repository](https://github.com/Jeff-Ciesielski/fixmath) · [Manifest](https://github.com/Jeff-Ciesielski/fixmath/blob/HEAD/fixmath.nimble)
 

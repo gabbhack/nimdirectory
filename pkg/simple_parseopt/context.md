@@ -2,7 +2,7 @@
 
 > Nim module which provides clean, zero-effort command line parsing.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/simple_parseopt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simple_parseopt.html)
 
 [Repository](https://github.com/onelivesleft/simple_parseopt) · [Manifest](https://github.com/onelivesleft/simple_parseopt/blob/HEAD/simple_parseopt.nimble)
 

@@ -2,7 +2,7 @@
 
 > Commandant is a simple to use library for parsing command line arguments. Commandant is ideal for writing terminal applications, with support for flags, options, subcommands, and custom exit options.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/commandant.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/commandant.html)
 
 [Repository](https://github.com/casey-SK/commandant) · [Manifest](https://github.com/casey-SK/commandant/blob/HEAD/commandant.nimble)
 

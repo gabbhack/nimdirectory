@@ -2,7 +2,7 @@
 
 > Functional operations for iterators and slices, similar to sequtils
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/iterutils.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/iterutils.html)
 
 [Repository](https://github.com/def-/nim-iterutils) · [Manifest](https://github.com/def-/nim-iterutils/blob/HEAD/iterutils.nimble) · [Website](https://github.com/def-/iterutils)
 

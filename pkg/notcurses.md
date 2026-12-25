@@ -2,7 +2,7 @@
 
 > A low-level Nim wrapper for Notcurses: blingful TUIs and character graphics
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/notcurses.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/notcurses.html)
 
 [Repository](https://github.com/michaelsbradleyjr/nim-notcurses) · [Manifest](https://github.com/michaelsbradleyjr/nim-notcurses/blob/HEAD/notcurses.nimble)
 

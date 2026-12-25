@@ -2,7 +2,7 @@
 
 > gameoflife is library for Game of Life.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gameoflife.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gameoflife.html)
 
 [Repository](https://github.com/jiro4989/gameoflife) · [Manifest](https://github.com/jiro4989/gameoflife/blob/HEAD/gameoflife.nimble)
 

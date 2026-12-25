@@ -2,7 +2,7 @@
 
 > A simple finite-state machine for @nim-lang
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fsm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fsm.html)
 
 [Repository](https://github.com/ba0f3/fsm.nim) · [Manifest](https://github.com/ba0f3/fsm.nim/blob/HEAD/fsm.nimble)
 

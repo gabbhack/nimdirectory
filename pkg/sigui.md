@@ -2,7 +2,7 @@
 
 > Easy to use and flexible UI framework in pure Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sigui.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sigui.html)
 
 [Repository](https://github.com/levovix0/sigui) · [Manifest](https://github.com/levovix0/sigui/blob/HEAD/sigui.nimble)
 

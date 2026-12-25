@@ -2,7 +2,7 @@
 
 > Opt parser using synopsis as specification, ported from Lua.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lapp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lapp.html)
 
 [Repository](https://gitlab.3dicc.com/gokr/lapp.git) · [Website](https://gitlab.3dicc.com/gokr/lapp)
 

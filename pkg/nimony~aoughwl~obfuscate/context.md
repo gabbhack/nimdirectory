@@ -2,7 +2,7 @@
 
 > Nim/Nimony obfuscators as adversarial test articles: obfuscate.nim renames every defined identifier to opaque tokens (source layer); obfnif.nim is a typed .s.nif to .s.nif compiler pass that renames …
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~obfuscate.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~obfuscate.html)
 
 Declared Nimony (Nim 3) support.
 

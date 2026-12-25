@@ -2,7 +2,7 @@
 
 > xchacha20\_poly1305, chacha20, poly1305
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nim_chacha20_poly1305.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim_chacha20_poly1305.html)
 
 [Repository](https://github.com/lantos1618/nim_chacha20_poly1305) · [Manifest](https://github.com/lantos1618/nim_chacha20_poly1305/blob/HEAD/nim_chacha20_poly1305.nimble) · [Website](https://github.com/lantos-lgtm/nim_chacha20_poly1305)
 

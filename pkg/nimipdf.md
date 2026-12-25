@@ -2,7 +2,7 @@
 
 > Nim library that adds a PDF backend for nimib
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimipdf.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimipdf.html)
 
 [Repository](https://github.com/neroist/nimipdf) · [Manifest](https://github.com/neroist/nimipdf/blob/HEAD/nimipdf.nimble) · [Website](https://neroist.github.io/nimipdf/index.pdf)
 

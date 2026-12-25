@@ -2,7 +2,7 @@
 
 > Chipmunk7 demos for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chipmunk7_demos.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chipmunk7_demos.html)
 
 [Repository](https://github.com/matkuki/chipmunk7_demos) · [Manifest](https://github.com/matkuki/chipmunk7_demos/blob/HEAD/chipmunk7_demos.nimble)
 

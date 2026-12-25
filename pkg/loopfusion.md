@@ -2,7 +2,7 @@
 
 > Loop efficiently over a variadic number of containers
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/loopfusion.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/loopfusion.html)
 
 [Repository](https://github.com/mratsim/loop-fusion) · [Manifest](https://github.com/mratsim/loop-fusion/blob/HEAD/loopfusion.nimble) · [Website](https://github.com/numforge/loopfusion)
 

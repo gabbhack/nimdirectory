@@ -2,7 +2,7 @@
 
 > A CLI framework inspired by Go-Cobra
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimbra.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbra.html)
 
 [Repository](https://github.com/Undeadguy0/Nimbra) · [Manifest](https://github.com/Undeadguy0/Nimbra/blob/HEAD/nimbra.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimbra](https://nimble.eu.org/pkg/nimbra.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-21 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [celina](https://nimble.eu.org/pkg/celina.md) | #cli | v0.19.0 | >= 2.0.6 | MIT | 2026-12-24 | 1
 [jester](https://nimble.eu.org/pkg/jester.md) | #framework | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 

@@ -2,7 +2,7 @@
 
 > Haskell-inspired functional programming tools for Nim!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/naskell.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/naskell.html)
 
 [Repository](https://gitlab.com/joetroll/naskell) · [Manifest](https://gitlab.com/joetroll/naskell/-/blob/HEAD/naskell.nimble)
 

@@ -2,7 +2,7 @@
 
 > Typed dependency injection for Nimony
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.html)
 
 Declared Nimony (Nim 3) support.
 

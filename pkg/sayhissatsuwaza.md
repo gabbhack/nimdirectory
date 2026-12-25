@@ -2,7 +2,7 @@
 
 > Say hissatsuwaza (special attack) on your terminal.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sayhissatsuwaza.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sayhissatsuwaza.html)
 
 [Repository](https://github.com/jiro4989/sayhissatsuwaza) · [Manifest](https://github.com/jiro4989/sayhissatsuwaza/blob/HEAD/sayhissatsuwaza.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sayhissatsuwaza](https://nimble.eu.org/pkg/sayhissatsuwaza.md) | Selected | v0.8.0 | >= 1.4.8 | MIT | 2021-06-08 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [fpdf](https://nimble.eu.org/pkg/fpdf.md) | #generator | — | >= 2.0.0 | MIT | 2026-03-24 | 0
 [nimalyzer](https://nimble.eu.org/pkg/nimalyzer.md) | #cli | — | >= 1.6.10 | BSD-3-Clause | 2026-12-15 | 0
 

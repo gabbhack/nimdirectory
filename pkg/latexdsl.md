@@ -2,7 +2,7 @@
 
 > A DSL to generate LaTeX from Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/latexdsl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/latexdsl.html)
 
 [Repository](https://github.com/Vindaar/LatexDSL) · [Manifest](https://github.com/Vindaar/LatexDSL/blob/HEAD/latexdsl.nimble)
 

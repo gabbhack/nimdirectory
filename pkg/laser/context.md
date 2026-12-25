@@ -2,7 +2,7 @@
 
 > High Performance Computing and Image Toolbox: SIMD, JIT Assembler, OpenMP, runtime CPU feature detection, optimised machine learning primitives
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/laser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/laser.html)
 
 [Repository](https://github.com/mratsim/laser) · [Manifest](https://github.com/mratsim/laser/blob/HEAD/laser.nimble) · [Website](https://github.com/numforge/laser)
 

@@ -2,7 +2,7 @@
 
 > A decentralized (pseudo) package manager and script runner.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nifty.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nifty.html)
 
 [Repository](https://git.sr.ht/~h3rald/nifty) · [Manifest](https://git.sr.ht/~h3rald/nifty/tree/HEAD/item/nifty.nimble) · [Website](https://h3rald.com/nifty)
 

@@ -2,7 +2,7 @@
 
 > Natural (human-friendly) sorting of strings, with key-based sorting for tuples and objects.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/natsort.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/natsort.html)
 
 [Repository](https://github.com/Uyuz-ux/natsort) · [Manifest](https://github.com/Uyuz-ux/natsort/blob/HEAD/natsort.nimble)
 

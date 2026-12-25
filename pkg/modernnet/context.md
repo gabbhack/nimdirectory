@@ -2,7 +2,7 @@
 
 > ModernNet is a barebones library to interact with the Minecraft Java Edition protocol!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/modernnet.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/modernnet.html)
 
 [Repository](https://github.com/Nimberite-Development/ModernNet) · [Manifest](https://github.com/Nimberite-Development/ModernNet/blob/HEAD/modernnet.nimble) · [External documentation](https://nimberite-development.github.io/ModernNet/)
 

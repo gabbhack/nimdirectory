@@ -2,7 +2,7 @@
 
 > Simple cert generator for local development.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/locert.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/locert.html)
 
 [Repository](https://github.com/vandot/locert) · [Manifest](https://github.com/vandot/locert/blob/HEAD/locert.nimble)
 

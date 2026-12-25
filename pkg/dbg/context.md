@@ -2,7 +2,7 @@
 
 > dbg template; in debug echo
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dbg.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dbg.html)
 
 [Repository](https://github.com/enthus1ast/nimDbg) · [Manifest](https://github.com/enthus1ast/nimDbg/blob/HEAD/dbg.nimble)
 

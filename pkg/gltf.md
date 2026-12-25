@@ -2,7 +2,7 @@
 
 > glTF 2.0 library and viewer.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gltf.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gltf.html)
 
 [Repository](https://github.com/treeform/gltf) · [Manifest](https://github.com/treeform/gltf/blob/HEAD/gltf.nimble)
 

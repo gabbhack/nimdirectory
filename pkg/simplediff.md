@@ -2,7 +2,7 @@
 
 > A library for straightforward diff calculation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/simplediff.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simplediff.html)
 
 [Repository](https://git.sr.ht/~reesmichael1/nim-simplediff) · [Manifest](https://git.sr.ht/~reesmichael1/nim-simplediff/tree/HEAD/item/simplediff.nimble)
 

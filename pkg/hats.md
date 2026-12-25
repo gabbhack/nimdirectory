@@ -2,7 +2,7 @@
 
 > Various kinds of hashed array trees.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hats.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hats.html)
 
 [Repository](https://github.com/davidgarland/nim-hats)
 

@@ -2,7 +2,7 @@
 
 > Unified db access module, providing a single library module to access the db\_sqlite, db\_mysql and db\_postgres modules.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/db.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/db.html)
 
 [Repository](https://github.com/jlp765/db) · [Manifest](https://github.com/jlp765/db/blob/HEAD/db.nimble)
 

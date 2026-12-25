@@ -2,7 +2,7 @@
 
 > Utilities for prime numbers
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/primes.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/primes.html)
 
 [Repository](https://github.com/wokibe/primes) · [Manifest](https://github.com/wokibe/primes/blob/HEAD/primes.nimble)
 

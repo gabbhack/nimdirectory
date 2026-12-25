@@ -2,7 +2,7 @@
 
 > Py2Nim is a tool to translate Python code to Nim. The output is human-readable Nim code, meant to be tweaked by hand after the translation process.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/py2nim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/py2nim.html)
 
 [Repository](https://github.com/Niminem/Py2Nim) · [Manifest](https://github.com/Niminem/Py2Nim/blob/HEAD/py2nim.nimble)
 

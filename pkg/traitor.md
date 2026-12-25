@@ -2,7 +2,7 @@
 
 > Trait-like package made without insight
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/traitor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/traitor.html)
 
 [Repository](https://github.com/beef331/traitor) · [Manifest](https://github.com/beef331/traitor/blob/HEAD/traitor.nimble)
 

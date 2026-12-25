@@ -2,7 +2,7 @@
 
 > Pure Nim SSH client and server
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nssh.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nssh.html)
 
 [Repository](https://github.com/nimbase/nssh) · [Manifest](https://github.com/nimbase/nssh/blob/HEAD/nssh.nimble)
 

@@ -2,7 +2,7 @@
 
 > A drop-in solution to use mimalloc in Nim with ARC/ORC
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mimalloc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mimalloc.html)
 
 [Repository](https://github.com/planetis-m/mimalloc_nim) · [Manifest](https://github.com/planetis-m/mimalloc_nim/blob/HEAD/mimalloc.nimble)
 

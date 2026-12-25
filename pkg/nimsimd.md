@@ -2,7 +2,7 @@
 
 > Pleasant Nim bindings for SIMD instruction sets
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimsimd.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsimd.html)
 
 [Repository](https://github.com/guzba/nimsimd) · [Manifest](https://github.com/guzba/nimsimd/blob/HEAD/nimsimd.nimble)
 

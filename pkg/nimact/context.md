@@ -2,7 +2,7 @@
 
 > A modern, async, component-based TUI framework for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimact.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimact.html)
 
 [Repository](https://github.com/LunaYoineko/nimact) · [Manifest](https://github.com/LunaYoineko/nimact/blob/HEAD/nimact.nimble)
 

@@ -2,7 +2,7 @@
 
 > Memcached storage adapter for FlowBrigade rate limiting.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade_memcached.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade_memcached.html)
 
 [Repository](https://github.com/puffball1567/flowbrigade) · [Manifest](https://github.com/puffball1567/flowbrigade/blob/HEAD/packages/flowbrigade_memcached/flowbrigade_memcached.nimble) · [Website](https://github.com/puffball1567/flowbrigade/tree/main/packages/flowbrigade_memcached)
 

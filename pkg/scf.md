@@ -2,7 +2,7 @@
 
 > Standalone Nim source code filter (stdtmpl) transformer
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/scf.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/scf.html)
 
 [Repository](https://github.com/capocasa/scf) · [Manifest](https://github.com/capocasa/scf/blob/HEAD/scf.nimble)
 

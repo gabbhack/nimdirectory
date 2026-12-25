@@ -2,7 +2,7 @@
 
 > A library for quickly and easily encrypting strings & files. User-friendly and highly compatible.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/quickcrypt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/quickcrypt.html)
 
 [Repository](https://github.com/theAkito/nim-quickcrypt) · [Manifest](https://github.com/theAkito/nim-quickcrypt/blob/HEAD/quickcrypt.nimble)
 

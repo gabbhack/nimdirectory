@@ -2,7 +2,7 @@
 
 > Kombinator is a tool to generate commands line from parameters combination from a config file.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/kombinator.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kombinator.html)
 
 [Repository](https://gitlab.com/EchoPouet/kombinator) · [Manifest](https://gitlab.com/EchoPouet/kombinator/-/blob/HEAD/kombinator.nimble) · [Website](https://gitlab.com/EchoPouet/kombinator.git)
 

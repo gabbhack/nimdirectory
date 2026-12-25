@@ -2,7 +2,7 @@
 
 > oracle odpi-c wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimodpi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimodpi.html)
 
 [Repository](https://github.com/mikra01/nimodpi) · [Manifest](https://github.com/mikra01/nimodpi/blob/HEAD/nimodpi.nimble)
 

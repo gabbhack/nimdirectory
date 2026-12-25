@@ -2,7 +2,7 @@
 
 > The Storage Performance Development Kit(SPDK) provides a set of tools and libraries for writing high performance, scalable, user-mode storage applications.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/spdk.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spdk.html)
 
 [Repository](https://github.com/nimscale/spdk) · [Website](https://github.com/nimscale/spdk.git)
 

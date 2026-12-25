@@ -2,7 +2,7 @@
 
 > sokol is a minimal cross-platform standalone graphics library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sokol.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sokol.html)
 
 [Repository](https://github.com/floooh/sokol-nim) · [Manifest](https://github.com/floooh/sokol-nim/blob/HEAD/sokol.nimble)
 

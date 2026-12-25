@@ -2,7 +2,7 @@
 
 > Calibre Database Lib for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/calibre.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/calibre.html)
 
 [Repository](https://github.com/juancarlospaco/nim-calibre) · [Manifest](https://github.com/juancarlospaco/nim-calibre/blob/HEAD/calibre.nimble)
 

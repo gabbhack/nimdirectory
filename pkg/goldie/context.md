@@ -2,7 +2,7 @@
 
 > Fast, multi-threaded recursive text and regex file searcher
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/goldie.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/goldie.html)
 
 [Repository](https://github.com/Merkoba/Goldie) · [Manifest](https://github.com/Merkoba/Goldie/blob/HEAD/goldie.nimble) · [Website](https://github.com/madprops/goldie)
 

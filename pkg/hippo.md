@@ -2,7 +2,7 @@
 
 > HIP / CUDA programming library for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hippo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hippo.html)
 
 [Repository](https://github.com/monofuel/hippo) · [Manifest](https://github.com/monofuel/hippo/blob/HEAD/hippo.nimble) · [Website](https://monofuel.github.io/hippo/)
 

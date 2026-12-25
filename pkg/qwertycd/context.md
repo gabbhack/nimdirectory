@@ -2,7 +2,7 @@
 
 > Terminal UI based cd command
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/qwertycd.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/qwertycd.html)
 
 [Repository](https://github.com/minefuto/qwertycd) · [Manifest](https://github.com/minefuto/qwertycd/blob/HEAD/qwertycd.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [qwertycd](https://nimble.eu.org/pkg/qwertycd.md) | Selected | v0.1.3 | >= 1.4.0 | MIT | 2021-01-27 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #terminal | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #terminal | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [wewbo](https://nimble.eu.org/pkg/wewbo.md) | #terminal | 1.4.1 | — | GPL-3.0 | 2026-11-08 | 0
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #command-line | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 

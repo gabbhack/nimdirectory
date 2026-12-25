@@ -2,7 +2,7 @@
 
 > Nim wrapper for libcurl.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libcurl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libcurl.html)
 
 [Repository](https://github.com/Araq/libcurl) · [Manifest](https://github.com/Araq/libcurl/blob/HEAD/libcurl.nimble)
 

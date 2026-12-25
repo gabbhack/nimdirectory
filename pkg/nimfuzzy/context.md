@@ -2,7 +2,7 @@
 
 > Fuzzy search wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimfuzzy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimfuzzy.html)
 
 [Repository](https://github.com/genotrance/nimfuzzy) · [Manifest](https://github.com/genotrance/nimfuzzy/blob/HEAD/nimfuzzy.nimble)
 

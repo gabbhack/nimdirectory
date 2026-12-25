@@ -2,7 +2,7 @@
 
 > Bloomberg Data API client for Nim inspired by xbbg
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimblp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimblp.html)
 
 [Repository](https://github.com/makoponi/nimblp) · [Manifest](https://github.com/makoponi/nimblp/blob/HEAD/nimblp.nimble)
 

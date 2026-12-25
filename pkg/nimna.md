@@ -2,7 +2,7 @@
 
 > Nucleic acid folding and design.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimna.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimna.html)
 
 [Repository](https://github.com/mjendrusch/nimna) · [Manifest](https://github.com/mjendrusch/nimna/blob/HEAD/nimna.nimble)
 

@@ -2,7 +2,7 @@
 
 > Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/shapeshifter-nim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shapeshifter-nim.html)
 
 [Repository](https://github.com/emilianomsilva/shapeshifter-nim) · [Manifest](https://github.com/emilianomsilva/shapeshifter-nim/blob/HEAD/shapeshifter_nim.nimble)
 

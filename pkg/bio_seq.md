@@ -2,7 +2,7 @@
 
 > A Nim library for biological sequence data.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bio_seq.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bio_seq.html)
 
 [Repository](https://github.com/kerrycobb/BioSeq) · [Manifest](https://github.com/kerrycobb/BioSeq/blob/HEAD/bioseq.nimble)
 

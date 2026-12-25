@@ -2,7 +2,7 @@
 
 > extending of std/jsffi; import js types and ffi
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jsbuiltins.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jsbuiltins.html)
 
 [Repository](https://github.com/nimpylib/jsbuiltins) · [Manifest](https://github.com/nimpylib/jsbuiltins/blob/HEAD/jsbuiltins.nimble) · [External documentation](https://jsbuiltins.nimpylib.org/)
 

@@ -2,7 +2,7 @@
 
 > A wrapper for the keccak-tiny C library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/keccak_tiny.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/keccak_tiny.html)
 
 [Repository](https://github.com/status-im/nim-keccak-tiny) · [Manifest](https://github.com/status-im/nim-keccak-tiny/blob/HEAD/keccak_tiny.nimble)
 

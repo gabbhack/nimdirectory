@@ -2,7 +2,7 @@
 
 > Convert various time formats to milliseconds
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ms.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ms.html)
 
 [Repository](https://github.com/fox-cat/ms) · [Website](https://fox-cat.github.io/ms/) · [External documentation](https://fox-cat.github.io/ms/)
 

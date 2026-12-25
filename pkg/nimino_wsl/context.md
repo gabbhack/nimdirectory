@@ -2,7 +2,7 @@
 
 > Authenticated WSL client / Windows host transport for Nimino: Nim application logic in WSL, GUI ownership in a WebView2 host process
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimino_wsl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimino_wsl.html)
 
 [Repository](https://github.com/asopitech-labs/nimino) · [Manifest](https://github.com/asopitech-labs/nimino/blob/HEAD/packages/wsl/nimino_wsl.nimble)
 

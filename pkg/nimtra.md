@@ -2,7 +2,7 @@
 
 > Async-first ORM and libSQL client for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimtra.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimtra.html)
 
 [Repository](https://github.com/nimmer-jp/nimtra) · [Manifest](https://github.com/nimmer-jp/nimtra/blob/HEAD/nimtra.nimble)
 

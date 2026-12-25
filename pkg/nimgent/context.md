@@ -2,7 +2,7 @@
 
 > Nim SDK for LLM apps and agents: one typed API across providers
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimgent.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgent.html)
 
 [Repository](https://github.com/martineastwood/nimgent) · [Manifest](https://github.com/martineastwood/nimgent/blob/HEAD/nimgent.nimble)
 

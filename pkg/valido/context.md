@@ -2,7 +2,7 @@
 
 > A library of string validators and sanitizers.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/valido.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/valido.html)
 
 [Repository](https://github.com/openpeeps/valido) · [Manifest](https://github.com/openpeeps/valido/blob/HEAD/valido.nimble)
 

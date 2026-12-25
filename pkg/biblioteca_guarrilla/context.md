@@ -2,7 +2,7 @@
 
 > Simple web to share books, Calibre, Jester, Spectre CSS, No JavaScript, WebP & ZIP to reduce bandwidth
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/biblioteca_guarrilla.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/biblioteca_guarrilla.html)
 
 [Repository](https://github.com/juancarlospaco/biblioteca-guarrilla) · [Manifest](https://github.com/juancarlospaco/biblioteca-guarrilla/blob/HEAD/biblioteca_guarrilla.nimble)
 

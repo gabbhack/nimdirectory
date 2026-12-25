@@ -2,7 +2,7 @@
 
 > A dsl for writing macros in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/breeze.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/breeze.html)
 
 [Repository](https://github.com/alehander92/breeze) · [Manifest](https://github.com/alehander92/breeze/blob/HEAD/breeze.nimble) · [Website](https://github.com/alehander42/breeze)
 

@@ -2,7 +2,7 @@
 
 > Async MySQL Connector write in pure Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/amysql.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/amysql.html)
 
 [Repository](https://github.com/bung87/amysql) · [Manifest](https://github.com/bung87/amysql/blob/HEAD/amysql.nimble)
 

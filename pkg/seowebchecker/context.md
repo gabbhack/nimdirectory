@@ -2,7 +2,7 @@
 
 > Technical SEO audit library and CLI for on-page performance, tags, and content health
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/seowebchecker.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/seowebchecker.html)
 
 [Repository](https://github.com/jaiganesh6999/seowebchecker-seoaudit-sdk) · [Manifest](https://github.com/jaiganesh6999/seowebchecker-seoaudit-sdk/blob/HEAD/nim/seowebchecker.nimble) · [Website](https://seowebchecker.com/)
 

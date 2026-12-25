@@ -2,7 +2,7 @@
 
 > ED2Ksum hash calculation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ed2ksum.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ed2ksum.html)
 
 [Repository](https://github.com/Infinoid/ed2ksum.nim) · [Manifest](https://github.com/Infinoid/ed2ksum.nim/blob/HEAD/ed2ksum.nimble) · [Website](https://github.com/infinoid/ed2ksum.nim)
 

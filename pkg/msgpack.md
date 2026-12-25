@@ -2,7 +2,7 @@
 
 > A MessagePack binding for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/msgpack.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/msgpack.html)
 
 [Repository](https://github.com/akiradeveloper/msgpack-nim) · [Manifest](https://github.com/akiradeveloper/msgpack-nim/blob/HEAD/msgpack.nimble)
 

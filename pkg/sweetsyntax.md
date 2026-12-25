@@ -2,7 +2,7 @@
 
 > A generic syntax highlighter, tokenizer, parser and AST explorer
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sweetsyntax.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sweetsyntax.html)
 
 [Repository](https://github.com/openpeeps/sweetsyntax) · [Manifest](https://github.com/openpeeps/sweetsyntax/blob/HEAD/sweetsyntax.nimble)
 

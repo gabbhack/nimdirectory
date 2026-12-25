@@ -2,7 +2,7 @@
 
 > A Nim CSS Selectors library for the WHATWG standard compliant Chame HTML parser. Query HTML using CSS selectors with Nim just like you can with JavaScript.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/css3selectors.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/css3selectors.html)
 
 [Repository](https://github.com/Niminem/CSS3Selectors) · [Manifest](https://github.com/Niminem/CSS3Selectors/blob/HEAD/css3selectors.nimble)
 

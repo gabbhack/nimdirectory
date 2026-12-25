@@ -2,7 +2,7 @@
 
 > PF\_RING wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pfring.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pfring.html)
 
 [Repository](https://github.com/ba0f3/pfring.nim) · [Manifest](https://github.com/ba0f3/pfring.nim/blob/HEAD/pfring.nimble)
 

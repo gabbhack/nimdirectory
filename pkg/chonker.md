@@ -2,7 +2,7 @@
 
 > Arch Linux Pacman Optimizer
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chonker.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chonker.html)
 
 [Repository](https://github.com/juancarlospaco/nim-chonker) · [Manifest](https://github.com/juancarlospaco/nim-chonker/blob/HEAD/chonker.nimble)
 

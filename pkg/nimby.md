@@ -2,7 +2,7 @@
 
 > Unofficial package manager and installer.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimby.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimby.html)
 
 [Repository](https://github.com/treeform/nimby) · [Manifest](https://github.com/treeform/nimby/blob/HEAD/nimby.nimble)
 

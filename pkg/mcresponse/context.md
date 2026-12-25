@@ -2,7 +2,7 @@
 
 > mConnect Standardised Response Package
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mcresponse.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mcresponse.html)
 
 [Repository](https://github.com/abbeymart/mcresponse-nim) · [Manifest](https://github.com/abbeymart/mcresponse-nim/blob/HEAD/mcresponse.nimble)
 

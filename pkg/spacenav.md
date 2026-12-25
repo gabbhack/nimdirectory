@@ -2,7 +2,7 @@
 
 > Bindings for libspnav, the free 3Dconnexion device driver
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/spacenav.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spacenav.html)
 
 [Repository](https://github.com/nimious/spacenav) · [Manifest](https://github.com/nimious/spacenav/blob/HEAD/spacenav.nimble)
 

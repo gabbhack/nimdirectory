@@ -2,7 +2,7 @@
 
 > cli tool to query battery info for GNU/Linux
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/battinfo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/battinfo.html)
 
 [Repository](https://gitlab.com/prashere/battinfo) · [Manifest](https://gitlab.com/prashere/battinfo/-/blob/HEAD/battinfo.nimble)
 

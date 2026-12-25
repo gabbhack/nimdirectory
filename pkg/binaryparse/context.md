@@ -2,7 +2,7 @@
 
 > Binary parser (and writer) in pure Nim. Generates efficient parsing procedures that handle many commonly seen patterns seen in binary files and does sub-byte field reading.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/binaryparse.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/binaryparse.html)
 
 [Repository](https://github.com/PMunch/binaryparse) · [Manifest](https://github.com/PMunch/binaryparse/blob/HEAD/binaryparse.nimble)
 

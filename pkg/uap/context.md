@@ -2,7 +2,7 @@
 
 > Nim implementation of user-agent parser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/uap.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/uap.html)
 
 [Repository](https://gitlab.com/artemklevtsov/nim-uap) · [Manifest](https://gitlab.com/artemklevtsov/nim-uap/-/blob/HEAD/uap.nimble) · [External documentation](https://artemklevtsov.gitlab.io/nim-uap/)
 

@@ -2,7 +2,7 @@
 
 > Nim bindings for libgccjit
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gccjit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gccjit.html)
 
 [Repository](https://github.com/nimbase/gccjit-nim) · [Manifest](https://github.com/nimbase/gccjit-nim/blob/HEAD/gccjit.nimble)
 

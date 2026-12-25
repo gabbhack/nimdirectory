@@ -2,7 +2,7 @@
 
 > Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Official Nim SDK for Movoa (movoa.ai).
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/movoa.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/movoa.html)
 
 [Repository](https://github.com/hanshs474/movoa-nim) · [Website](https://movoa.ai/)
 

@@ -2,7 +2,7 @@
 
 > A Beautiful Markdown Parser in the Nim World.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/markdown.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/markdown.html)
 
 [Repository](https://github.com/soasme/nim-markdown) · [Manifest](https://github.com/soasme/nim-markdown/blob/HEAD/markdown.nimble)
 

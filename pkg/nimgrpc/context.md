@@ -2,7 +2,7 @@
 
 > gRPC for Nim on top of nghttp2: client and server, unary and streaming, TLS and mutual TLS, blocking and chronos APIs, protoc plugin
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimgrpc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgrpc.html)
 
 [Repository](https://github.com/zystem/nimgrpc) · [Manifest](https://github.com/zystem/nimgrpc/blob/HEAD/nimgrpc.nimble)
 

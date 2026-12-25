@@ -2,7 +2,7 @@
 
 > Game Boy Advance development library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/natu.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/natu.html)
 
 [Repository](https://github.com/exelotl/natu) · [Manifest](https://github.com/exelotl/natu/blob/HEAD/natu.nimble)
 

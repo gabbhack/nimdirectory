@@ -2,7 +2,7 @@
 
 > Fast, verified, multithreaded gzip decompression with a bundled zlib (no system libraries required)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gzfast.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gzfast.html)
 
 [Repository](https://github.com/telatin/gzfast) · [Manifest](https://github.com/telatin/gzfast/blob/HEAD/gzfast.nimble) · [Website](https://telatin.github.io/gzfast/)
 

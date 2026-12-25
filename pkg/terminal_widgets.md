@@ -2,7 +2,7 @@
 
 > Pure-Nim persistent, composable terminal controls and focus handling
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/terminal_widgets.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/terminal_widgets.html)
 
 [Repository](https://github.com/titanomachy/terminal-widgets) · [Manifest](https://github.com/titanomachy/terminal-widgets/blob/HEAD/terminal_widgets.nimble)
 

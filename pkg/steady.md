@@ -2,7 +2,7 @@
 
 > An ahead-of-time TinyML inference compiler and runtime in pure Nim, for microcontrollers.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/steady.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/steady.html)
 
 [Repository](https://github.com/garrettkinman/Steady) · [Manifest](https://github.com/garrettkinman/Steady/blob/HEAD/steady.nimble)
 

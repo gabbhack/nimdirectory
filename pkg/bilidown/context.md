@@ -2,7 +2,7 @@
 
 > Bilibili video downloader
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bilidown.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bilidown.html)
 
 [Repository](https://github.com/bung87/bilidown) · [Manifest](https://github.com/bung87/bilidown/blob/HEAD/bilidown.nimble)
 

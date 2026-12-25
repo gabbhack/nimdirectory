@@ -2,7 +2,7 @@
 
 > A tiny static file web server.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/static_server.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/static_server.html)
 
 [Repository](https://github.com/bung87/static_server) · [Manifest](https://github.com/bung87/static_server/blob/HEAD/static_server.nimble) · [Website](https://github.com/bung87/nimhttpd)
 

@@ -2,7 +2,7 @@
 
 > Library for X-ray reflectivity and transmission / absorption through matter
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xrayAttenuation.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xrayAttenuation.html)
 
 [Repository](https://github.com/SciNim/xrayAttenuation) · [Manifest](https://github.com/SciNim/xrayAttenuation/blob/HEAD/xrayAttenuation.nimble)
 

@@ -2,7 +2,7 @@
 
 > Low-level twitter API wrapper library for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/twitter.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/twitter.html)
 
 [Repository](https://github.com/snus-kin/twitter.nim) · [Manifest](https://github.com/snus-kin/twitter.nim/blob/HEAD/twitter.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim wrapper for MAPM, an arbitrary maths library with support for trig functions
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mapm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mapm.html)
 
 [Repository](https://github.com/PMunch/mapm-nim) · [Manifest](https://github.com/PMunch/mapm-nim/blob/HEAD/mapm.nimble)
 

@@ -2,7 +2,7 @@
 
 > HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cps_http.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cps_http.html)
 
 [Repository](https://github.com/gabearro/cps-http) · [Manifest](https://github.com/gabearro/cps-http/blob/HEAD/cps_http.nimble)
 

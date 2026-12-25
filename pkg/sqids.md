@@ -2,7 +2,7 @@
 
 > Official Nim port of Sqids. Generate short YouTube-looking IDs from numbers.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sqids.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sqids.html)
 
 [Repository](https://github.com/sqids/sqids-nim) · [Manifest](https://github.com/sqids/sqids-nim/blob/HEAD/sqids.nimble)
 

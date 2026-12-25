@@ -2,7 +2,7 @@
 
 > A library for interoperability between Nim and multiple programming languages
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/metacall.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/metacall.html)
 
 [Repository](https://github.com/metacall/core) · [Manifest](https://github.com/metacall/core/blob/HEAD/source/ports/nim_port/metacall.nimble) · [Website](https://metacall.io/) · [External documentation](https://github.com/metacall/core/blob/develop/source/ports/nim_port/README.md)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install metacall` · Atlas: `atlas use metacall`
 - Development manifest: 0.1.0
 - Requires Nim: >= 1.6.0
 - Last commit date: 2026-12-24
-- Stars: 1843
+- Stars: 1844
 - Documentation: external
 
 Tags: [ffi](https://nimble.eu.org/categories/ffi.md), [interop](https://nimble.eu.org/categories/interop.md), [interoperability](https://nimble.eu.org/categories/interoperability.md), [bindings](https://nimble.eu.org/categories/bindings.md), [wrapper](https://nimble.eu.org/categories/wrapper.md), [python](https://nimble.eu.org/categories/python.md), [nodejs](https://nimble.eu.org/categories/nodejs.md), [ruby](https://nimble.eu.org/categories/ruby.md), [csharp](https://nimble.eu.org/categories/csharp.md), [rust](https://nimble.eu.org/categories/rust.md), [c](https://nimble.eu.org/categories/c.md), [java](https://nimble.eu.org/categories/java.md), [javascript](https://nimble.eu.org/categories/javascript.md), [typescript](https://nimble.eu.org/categories/typescript.md), [cobol](https://nimble.eu.org/categories/cobol.md), [rpc](https://nimble.eu.org/categories/rpc.md), [wasm](https://nimble.eu.org/categories/wasm.md), [meta-object-protocol](https://nimble.eu.org/categories/meta-object-protocol.md)

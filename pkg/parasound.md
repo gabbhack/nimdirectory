@@ -2,7 +2,7 @@
 
 > A library for playing audio files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/parasound.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/parasound.html)
 
 [Repository](https://github.com/paranim/parasound) · [Manifest](https://github.com/paranim/parasound/blob/HEAD/parasound.nimble)
 

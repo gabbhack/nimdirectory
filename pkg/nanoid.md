@@ -2,7 +2,7 @@
 
 > The Nim implementation of NanoID
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nanoid.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nanoid.html)
 
 [Repository](https://github.com/icyphox/nanoid.nim) · [Manifest](https://github.com/icyphox/nanoid.nim/blob/HEAD/nanoid.nimble)
 

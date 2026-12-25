@@ -2,7 +2,7 @@
 
 > JS {de,}serialization as it says on the tin
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jstin.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jstin.html)
 
 [Repository](https://github.com/nim-lang/jstin) · [Manifest](https://github.com/nim-lang/jstin/blob/HEAD/jstin.nimble)
 

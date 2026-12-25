@@ -2,7 +2,7 @@
 
 > App to build Nim Docker images and push them to Docker Hub.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dhbp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dhbp.html)
 
 [Repository](https://github.com/moigagoo/dhbp) · [Manifest](https://github.com/moigagoo/dhbp/blob/HEAD/dhbp.nimble)
 

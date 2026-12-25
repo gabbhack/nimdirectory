@@ -2,7 +2,7 @@
 
 > String algorithms with succinct data structures
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cello.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cello.html)
 
 [Repository](https://github.com/andreaferretti/cello) · [Manifest](https://github.com/andreaferretti/cello/blob/HEAD/cello.nimble) · [Website](https://andreaferretti.github.io/cello/)
 

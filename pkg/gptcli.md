@@ -2,7 +2,7 @@
 
 > chatgpt cli client written in nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gptcli.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gptcli.html)
 
 [Repository](https://github.com/jaredmontoya/gptcli) · [Manifest](https://github.com/jaredmontoya/gptcli/blob/HEAD/gptcli.nimble)
 

@@ -2,7 +2,7 @@
 
 > Awaitable threadpool
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/asyncthreadpool.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asyncthreadpool.html)
 
 [Repository](https://github.com/yglukhov/asyncthreadpool) · [Manifest](https://github.com/yglukhov/asyncthreadpool/blob/HEAD/asyncthreadpool.nimble)
 

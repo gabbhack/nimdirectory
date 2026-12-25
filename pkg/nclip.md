@@ -2,7 +2,7 @@
 
 > A simple wrapper around the winapi to control the clipboard
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nclip.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nclip.html)
 
 [Repository](https://github.com/4zv4l/nclip) · [Manifest](https://github.com/4zv4l/nclip/blob/HEAD/nclip.nimble)
 

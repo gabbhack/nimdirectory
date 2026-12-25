@@ -2,7 +2,7 @@
 
 > a convention mainly created for \`createThread\` proc
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/packedArgs.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/packedArgs.html)
 
 [Repository](https://github.com/hamidb80/packedArgs) · [Manifest](https://github.com/hamidb80/packedArgs/blob/HEAD/packedArgs.nimble)
 

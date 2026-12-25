@@ -2,7 +2,7 @@
 
 > For working with S3-compatible storage APIs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/depot.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/depot.html)
 
 [Repository](https://github.com/guzba/depot) · [Manifest](https://github.com/guzba/depot/blob/HEAD/depot.nimble)
 

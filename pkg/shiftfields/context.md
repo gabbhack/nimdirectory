@@ -2,7 +2,7 @@
 
 > ShiftField type and sugar for c-style shift bitfields in nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/shiftfields.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shiftfields.html)
 
 [Repository](https://github.com/sumatoshi/shiftfields) · [Manifest](https://github.com/sumatoshi/shiftfields/blob/HEAD/shiftfields.nimble)
 

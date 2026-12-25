@@ -2,7 +2,7 @@
 
 > The elvis package implements a 'truthy', 'ternary' and a 'coalesce' operator to Nim as syntactic sugar for working with conditional expressions
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/elvis.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/elvis.html)
 
 [Repository](https://github.com/mattaylor/elvis) · [Manifest](https://github.com/mattaylor/elvis/blob/HEAD/elvis.nimble)
 

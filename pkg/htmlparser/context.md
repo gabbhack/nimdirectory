@@ -2,7 +2,7 @@
 
 > Parse a HTML document in Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/htmlparser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/htmlparser.html)
 
 [Repository](https://github.com/nim-lang/htmlparser) · [Manifest](https://github.com/nim-lang/htmlparser/blob/HEAD/htmlparser.nimble)
 

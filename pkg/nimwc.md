@@ -2,7 +2,7 @@
 
 > A website management tool. Run the file and access your webpage.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimwc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimwc.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_websitecreator) · [Manifest](https://github.com/ThomasTJdev/nim_websitecreator/blob/HEAD/nimwc.nimble) · [Website](https://nimwc.org/)
 

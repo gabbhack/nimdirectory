@@ -2,7 +2,7 @@
 
 > Modern networking interfaces for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimdtp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimdtp.html)
 
 [Repository](https://github.com/WKHAllen/nimdtp) · [Manifest](https://github.com/WKHAllen/nimdtp/blob/HEAD/nimdtp.nimble)
 

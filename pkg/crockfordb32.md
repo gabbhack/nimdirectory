@@ -2,7 +2,7 @@
 
 > A simple implementation of Crockford Base32.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/crockfordb32.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/crockfordb32.html)
 
 [Repository](https://github.com/The-Ticking-Clockwork/Crockford-Base32-Nim) · [Manifest](https://github.com/The-Ticking-Clockwork/Crockford-Base32-Nim/blob/HEAD/crockfordb32.nimble) · [External documentation](https://the-ticking-clockwork.github.io/Crockford-Base32-Nim/)
 

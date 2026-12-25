@@ -2,7 +2,7 @@
 
 > Pure-Nim terminal bar, line, XY, live, surface, and sparkline graphs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/terminal_graph.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/terminal_graph.html)
 
 [Repository](https://github.com/titanomachy/terminal-graph) · [Manifest](https://github.com/titanomachy/terminal-graph/blob/HEAD/terminal_graph.nimble)
 

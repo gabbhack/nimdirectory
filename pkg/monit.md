@@ -2,7 +2,7 @@
 
 > A simple task runner. Run tasks and watch file changes with custom paths.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/monit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/monit.html)
 
 [Repository](https://github.com/jiro4989/monit) · [Manifest](https://github.com/jiro4989/monit/blob/HEAD/monit.nimble)
 

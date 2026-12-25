@@ -2,7 +2,7 @@
 
 > Monocypher E2EE, Hashing, Password Hashing, Sealing and Key Exchange
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/e2ee.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/e2ee.html)
 
 [Repository](https://github.com/openpeeps/e2ee) · [Manifest](https://github.com/openpeeps/e2ee/blob/HEAD/e2ee.nimble)
 

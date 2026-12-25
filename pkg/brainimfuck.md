@@ -2,7 +2,7 @@
 
 > Brainfuck interpreter with some advanced features, such as syntax checking and highlighting errors.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/brainimfuck.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/brainimfuck.html)
 
 [Repository](https://github.com/nirokay/Brainimfuck) · [Manifest](https://github.com/nirokay/Brainimfuck/blob/HEAD/brainimfuck.nimble) · [Website](https://github.com/nirokay/brainimfuck)
 

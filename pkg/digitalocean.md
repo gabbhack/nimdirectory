@@ -2,7 +2,7 @@
 
 > Wrapper for DigitalOcean HTTP API.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/digitalocean.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/digitalocean.html)
 
 [Repository](https://github.com/treeform/digitalocean) · [Manifest](https://github.com/treeform/digitalocean/blob/HEAD/digitalocean.nimble)
 

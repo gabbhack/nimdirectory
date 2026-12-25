@@ -2,7 +2,7 @@
 
 > Nim bindings for the full Win32 API, generated from WinMD metadata and headers
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/win32_abi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/win32_abi.html)
 
 [Repository](https://github.com/arnetheduck/nim-win32-abi) · [Manifest](https://github.com/arnetheduck/nim-win32-abi/blob/HEAD/win32_abi.nimble)
 

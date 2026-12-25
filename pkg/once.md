@@ -2,7 +2,7 @@
 
 > Once provides a type that will enforce that a callback is invoked only once.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/once.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/once.html)
 
 [Repository](https://git.sr.ht/~euantorano/once.nim) · [Manifest](https://git.sr.ht/~euantorano/once.nim/tree/HEAD/item/once.nimble)
 

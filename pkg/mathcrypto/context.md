@@ -2,7 +2,7 @@
 
 > Lightweight, efficient, and dependency-free cryptographic and mathematical utilities in pure Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mathcrypto.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mathcrypto.html)
 
 [Repository](https://github.com/n40y/mathcrypto) · [Manifest](https://github.com/n40y/mathcrypto/blob/HEAD/mathcrypto.nimble) · [Website](https://n40y.github.io/mathcrypto/mathcrypto.html)
 

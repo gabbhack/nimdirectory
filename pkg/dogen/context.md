@@ -2,7 +2,7 @@
 
 > DOGEN is a beautifully simple (to use) DOcumentation GENerator from nim files.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dogen.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dogen.html)
 
 [Repository](https://github.com/roger-padrell/dogen) · [Website](https://roger-padrell.github.io/dogen/)
 

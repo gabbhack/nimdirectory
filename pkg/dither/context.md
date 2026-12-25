@@ -2,7 +2,7 @@
 
 > Dithering algorithms in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dither.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dither.html)
 
 [Repository](https://github.com/Nycto/dither-nim) · [Manifest](https://github.com/Nycto/dither-nim/blob/HEAD/dither.nimble)
 

@@ -2,7 +2,7 @@
 
 > Mapping nim type to xml node, and parse from it.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xmlio.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xmlio.html)
 
 [Repository](https://github.com/codehz/xmlio) · [Manifest](https://github.com/codehz/xmlio/blob/HEAD/xmlio.nimble)
 

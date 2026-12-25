@@ -2,7 +2,7 @@
 
 > Blend2D for Nim language
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/blend2d.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/blend2d.html)
 
 [Repository](https://github.com/nimbase/blend2d-nim) · [Manifest](https://github.com/nimbase/blend2d-nim/blob/HEAD/blend2d.nimble)
 

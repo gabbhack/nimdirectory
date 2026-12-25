@@ -2,7 +2,7 @@
 
 > A basic library to authenticate to fediverse instances
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fedi_auth.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fedi_auth.html)
 
 [Repository](https://codeberg.org/pswilde/fedi_auth) · [Manifest](https://codeberg.org/pswilde/fedi_auth/src/branch/main/fedi_auth.nimble)
 

@@ -2,7 +2,7 @@
 
 > Bindings and a high-level interface for MongoDB
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mongo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mongo.html)
 
 [Repository](https://github.com/nim-lang/mongo) · [Manifest](https://github.com/nim-lang/mongo/blob/HEAD/mongo.nimble)
 

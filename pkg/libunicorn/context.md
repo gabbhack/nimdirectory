@@ -2,7 +2,7 @@
 
 > Futhark generated wrapper around unicorn-engine
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libunicorn.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libunicorn.html)
 
 [Repository](https://github.com/m4ul3r/libunicorn-nim) · [Manifest](https://github.com/m4ul3r/libunicorn-nim/blob/HEAD/libunicorn.nimble)
 

@@ -2,7 +2,7 @@
 
 > A simple RPN calculator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ad.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ad.html)
 
 [Repository](https://github.com/subsetpark/ad) · [Manifest](https://github.com/subsetpark/ad/blob/HEAD/ad.nimble)
 

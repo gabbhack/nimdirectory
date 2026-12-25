@@ -2,7 +2,7 @@
 
 > Tiny CLI timer with desktop notification and alarm sound
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rin.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rin.html)
 
 [Repository](https://github.com/capocasa/rin) · [Manifest](https://github.com/capocasa/rin/blob/HEAD/rin.nimble)
 

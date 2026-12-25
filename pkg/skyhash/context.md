@@ -2,7 +2,7 @@
 
 > Collection of hash algorithms ported to Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/skyhash.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/skyhash.html)
 
 [Repository](https://github.com/Skrylar/skyhash)
 

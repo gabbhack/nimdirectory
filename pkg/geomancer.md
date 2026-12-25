@@ -2,7 +2,7 @@
 
 > A library and program for getting geomancy charts and figures.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/geomancer.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/geomancer.html)
 
 [Repository](https://github.com/VitorGoatman/geomancer) · [Manifest](https://github.com/VitorGoatman/geomancer/blob/HEAD/geomancer.nimble)
 

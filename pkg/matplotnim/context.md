@@ -2,7 +2,7 @@
 
 > A Nim wrapper for Python's matplotlib
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/matplotnim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/matplotnim.html)
 
 [Repository](https://github.com/ruivieira/matplotnim) · [Manifest](https://github.com/ruivieira/matplotnim/blob/HEAD/matplotnim.nimble)
 

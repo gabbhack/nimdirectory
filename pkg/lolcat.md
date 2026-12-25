@@ -2,7 +2,7 @@
 
 > lolcat implementation in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lolcat.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lolcat.html)
 
 [Repository](https://github.com/OHermesJunior/lolcat.nim) · [Manifest](https://github.com/OHermesJunior/lolcat.nim/blob/HEAD/lolcat.nimble)
 

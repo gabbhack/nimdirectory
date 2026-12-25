@@ -2,7 +2,7 @@
 
 > Basic operations on singly and doubly linked lists.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/listsv.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/listsv.html)
 
 [Repository](https://github.com/srwiley/listsv) · [Manifest](https://github.com/srwiley/listsv/blob/HEAD/listsv.nimble)
 

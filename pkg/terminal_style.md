@@ -2,7 +2,7 @@
 
 > ANSI styling and terminal-aware text utilities for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/terminal_style.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/terminal_style.html)
 
 [Repository](https://github.com/titanomachy/terminal-style) · [Manifest](https://github.com/titanomachy/terminal-style/blob/HEAD/terminal_style.nimble)
 

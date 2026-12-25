@@ -2,7 +2,7 @@
 
 > A flexible AST, Codegen and Virtual Machine library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vancode.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vancode.html)
 
 [Repository](https://github.com/openpeeps/vancode) · [Manifest](https://github.com/openpeeps/vancode/blob/HEAD/vancode.nimble)
 
@@ -372,7 +372,7 @@ Execution tiers and JIT
 
 -  Monomorphic direct calls in optimized code, with polymorphic sites staying compiled via a dynamic-call fallback
 
--  Pure intrinsic inlining via the host classifier hook (floor, ceil, abs, sqrt, string charCodeAt/charAt)
+-  Pure intrinsic inlining via the host classifier hook (floor, ceil, abs, sqrt, round (half away from zero), trunc, string charCodeAt/charAt)
 
 -  Loop OSR for the optimizing tier, including nested loops and live-in materialization from the canonical frame
 
@@ -394,7 +394,11 @@ Execution tiers and JIT
 
 -  CSE and LICM for pure arithmetic operations (dominator-ordered common-subexpression elimination; loop-invariant hoisting into the unique entry predecessor for dominated uses)
 
--  Bounds- and check-elimination and induction strength reduction in loops
+-  Int32 specialization in the optimizing tier: feedback-gated guarded int arithmetic/comparison ops (otInt32) with overflow exits to Baseline, integral-double loop values included via a non-integral poison flag; disabled inside inlined bodies and self-recursive fast-entry functions
+
+-  Bounds- and check-elimination in loops: raw-int index paths for integral-typed indices, and length-compare elimination when the loop condition proves phi < ioGetLength(base) for a nonneg induction phi (kind/hole checks retained)
+
+-  Induction strength reduction in loops
 
 -  Broader inlining: multi-block callees, callees with loops, and nesting depth above 1
 
@@ -405,8 +409,6 @@ Execution tiers and JIT
 -  More pure intrinsic classifications for common host builtins (rounding, string and array methods)
 
 -  Full cross-block register allocation (currently stack spills plus block-local double allocation)
-
--  Background (off-thread) compilation instead of synchronous tier-up on the hot path
 
 -  Dictionary-mode shapes for very large objects (layout reserved, not yet implemented)
 
@@ -451,8 +453,6 @@ Runtime, embedding and safety
 -  Native addon support: host-function cells exportable from .addon shared libraries
 
 -  Generational or incremental collection for large long-lived heaps
-
--  An FTL-style third optimizing tier, only if future profiles justify it
 
 What's included
 

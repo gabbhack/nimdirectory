@@ -2,7 +2,7 @@
 
 > A component/entity system
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/entoody.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/entoody.html)
 
 [Repository](https://bitbucket.org/fowlmouth/entoody)
 

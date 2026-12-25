@@ -2,7 +2,7 @@
 
 > Another micro web framework.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/prologue.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/prologue.html)
 
 [Repository](https://github.com/planety/prologue) · [Manifest](https://github.com/planety/prologue/blob/HEAD/prologue.nimble) · [Website](https://github.com/planety/Prologue) · [External documentation](https://planety.github.io/prologue)
 
@@ -21,7 +21,7 @@ Nimble: `nimble install prologue` · Atlas: `atlas use prologue`
 - Pre-release: v0.3.4
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-09-07
-- Stars: 1356
+- Stars: 1357
 - Documentation: source
 
 Tags: [web](https://nimble.eu.org/categories/web.md), [prologue](https://nimble.eu.org/categories/prologue.md), [starlight](https://nimble.eu.org/categories/starlight.md), [jester](https://nimble.eu.org/categories/jester.md)

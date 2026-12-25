@@ -2,7 +2,7 @@
 
 > Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/openparser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/openparser.html)
 
 [Repository](https://github.com/openpeeps/openparser) · [Manifest](https://github.com/openpeeps/openparser/blob/HEAD/openparser.nimble)
 

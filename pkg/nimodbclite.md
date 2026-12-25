@@ -2,7 +2,7 @@
 
 > A lite odbc wrapper for nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimodbclite.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimodbclite.html)
 
 [Repository](https://github.com/YesDrX/nimodbclite) · [Manifest](https://github.com/YesDrX/nimodbclite/blob/HEAD/nimodbc.nimble)
 

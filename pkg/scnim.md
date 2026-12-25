@@ -2,7 +2,7 @@
 
 > Develop SuperCollider UGens in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/scnim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/scnim.html)
 
 [Repository](https://github.com/capocasa/scnim) · [Manifest](https://github.com/capocasa/scnim/blob/HEAD/scnim.nimble)
 

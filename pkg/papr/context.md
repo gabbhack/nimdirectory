@@ -2,7 +2,7 @@
 
 > Paperless-ngx CLI for listing, inspecting and downloading documents
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/papr.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/papr.html)
 
 [Repository](https://github.com/capocasa/papr) · [Manifest](https://github.com/capocasa/papr/blob/HEAD/papr.nimble)
 

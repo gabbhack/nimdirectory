@@ -2,7 +2,7 @@
 
 > Load local environment variables from .env files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimdotenv.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimdotenv.html)
 
 [Repository](https://github.com/wioenena/nim-dotenv) · [Manifest](https://github.com/wioenena/nim-dotenv/blob/HEAD/nimdotenv.nimble) · [Website](https://wioenena-q.github.io/nim-dotenv)
 

@@ -2,7 +2,7 @@
 
 > Simple library to draw stuff on a window
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/drawim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/drawim.html)
 
 [Repository](https://github.com/GabrielLasso/drawim) · [Manifest](https://github.com/GabrielLasso/drawim/blob/HEAD/drawim.nimble)
 

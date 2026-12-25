@@ -2,7 +2,7 @@
 
 > Nim binding for the KeyNub USB-C license dongle (driverless on Windows, Linux and macOS)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/keynub_licdongle.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/keynub_licdongle.html)
 
 [Repository](https://github.com/AB-KeyNub/KeyNub-SDK) · [Manifest](https://github.com/AB-KeyNub/KeyNub-SDK/blob/HEAD/bindings/nim/keynub_licdongle.nimble) · [Website](https://www.keynub.com/developers/nim/)
 

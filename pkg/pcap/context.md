@@ -2,7 +2,7 @@
 
 > Tiny pure Nim library to read PCAP files used by TcpDump/WinDump/Wireshark.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pcap.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pcap.html)
 
 [Repository](https://github.com/PMunch/nim-pcap) · [Manifest](https://github.com/PMunch/nim-pcap/blob/HEAD/pcap.nimble)
 

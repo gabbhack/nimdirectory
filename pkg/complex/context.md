@@ -2,7 +2,7 @@
 
 > The ex-stdlib module complex.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/complex.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/complex.html)
 
 [Repository](https://github.com/nim-lang/graveyard) · [Manifest](https://github.com/nim-lang/graveyard/blob/HEAD/complex/complex.nimble) · [Website](https://github.com/nim-lang/graveyard/tree/master/complex)
 

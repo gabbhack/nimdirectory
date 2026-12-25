@@ -2,7 +2,7 @@
 
 > StatsD compatible daemon in pure Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/statsdaemon.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/statsdaemon.html)
 
 [Repository](https://github.com/Q-Master/statsdaemon.nim) · [Manifest](https://github.com/Q-Master/statsdaemon.nim/blob/HEAD/statsdaemon.nimble)
 

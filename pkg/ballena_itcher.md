@@ -2,7 +2,7 @@
 
 > Flash ISO images to SD cards & USB drives, safely and easily.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ballena_itcher.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ballena_itcher.html)
 
 [Repository](https://github.com/juancarlospaco/ballena-itcher) · [Manifest](https://github.com/juancarlospaco/ballena-itcher/blob/HEAD/ballena_itcher.nimble)
 

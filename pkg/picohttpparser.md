@@ -2,7 +2,7 @@
 
 > Bindings for picohttpparser.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/picohttpparser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/picohttpparser.html)
 
 [Repository](https://github.com/philip-wernersbach/nim-picohttpparser) · [Manifest](https://github.com/philip-wernersbach/nim-picohttpparser/blob/HEAD/picohttpparser.nimble)
 

@@ -2,7 +2,7 @@
 
 > A stupid simple Markdown library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/marvdown.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/marvdown.html)
 
 [Repository](https://github.com/openpeeps/marvdown) · [Manifest](https://github.com/openpeeps/marvdown/blob/HEAD/marvdown.nimble)
 

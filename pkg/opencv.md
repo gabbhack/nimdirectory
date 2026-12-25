@@ -2,7 +2,7 @@
 
 > OpenCV wrapper
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/opencv.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/opencv.html)
 
 [Repository](https://github.com/dom96/nim-opencv) · [Manifest](https://github.com/dom96/nim-opencv/blob/HEAD/opencv.nimble)
 

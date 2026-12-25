@@ -2,7 +2,7 @@
 
 > Utility macros for easier handling of options in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/optionsutils.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/optionsutils.html)
 
 [Repository](https://github.com/PMunch/nim-optionsutils) · [Manifest](https://github.com/PMunch/nim-optionsutils/blob/HEAD/optionsutils.nimble)
 

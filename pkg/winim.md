@@ -2,7 +2,7 @@
 
 > Nim's Windows API and COM Library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/winim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/winim.html)
 
 [Repository](https://github.com/khchen/winim) · [Manifest](https://github.com/khchen/winim/blob/HEAD/winim.nimble)
 

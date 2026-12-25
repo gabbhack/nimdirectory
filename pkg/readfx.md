@@ -2,7 +2,7 @@
 
 > FASTX parser for SeqFu (klib)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/readfx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/readfx.html)
 
 [Repository](https://github.com/quadram-institute-bioscience/readfx) · [Manifest](https://github.com/quadram-institute-bioscience/readfx/blob/HEAD/readfx.nimble)
 

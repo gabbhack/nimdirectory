@@ -2,7 +2,7 @@
 
 > Dependency-free, cross-platform and small logging library for Nim, with a simple and comfortable API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/logit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/logit.html)
 
 [Repository](https://github.com/Miqueas/Logit) · [Manifest](https://github.com/Miqueas/Logit/blob/HEAD/logit.nimble)
 

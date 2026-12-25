@@ -2,7 +2,7 @@
 
 > Astro functions for calcuation of sun and moon position, rise and set time as well as civil, nautical and astronomical dawn and dusk as a function of latitude and longitude.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sun_moon.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sun_moon.html)
 
 [Repository](https://github.com/dschaadt/sun_moon) · [Manifest](https://github.com/dschaadt/sun_moon/blob/HEAD/sun_moon.nimble)
 

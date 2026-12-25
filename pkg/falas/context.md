@@ -2,7 +2,7 @@
 
 > fragment-aware assembler for short reads
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/falas.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/falas.html)
 
 [Repository](https://github.com/brentp/falas) · [Manifest](https://github.com/brentp/falas/blob/HEAD/falas.nimble) · [Website](https://brentp.github.io/falas/falas.html)
 

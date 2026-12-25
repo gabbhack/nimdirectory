@@ -2,7 +2,7 @@
 
 > A RPC framework for building web APIs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nerve.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nerve.html)
 
 [Repository](https://github.com/vepeckman/nerve-rpc) · [Manifest](https://github.com/vepeckman/nerve-rpc/blob/HEAD/nerve.nimble) · [Website](https://github.com/nepeckman/nerve-rpc)
 

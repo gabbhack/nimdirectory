@@ -2,7 +2,7 @@
 
 > Easy to use OTP library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/otplib.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/otplib.html)
 
 [Repository](https://github.com/dimspith/otplib) · [Manifest](https://github.com/dimspith/otplib/blob/HEAD/otplib.nimble)
 

@@ -2,7 +2,7 @@
 
 > Compile-time reactive web framework for Nim with SSR & Islands
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nexum.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nexum.html)
 
 [Repository](https://github.com/nim-community/nexum) · [Manifest](https://github.com/nim-community/nexum/blob/HEAD/nexum.nimble)
 
@@ -15,9 +15,11 @@ Nimble: `nimble install nexum` · Atlas: `atlas use nexum`
 - License: AGPL-3.0
 - Owner: nim-community
 - Author: Nexum Contributors
-- Development manifest: 0.1.0
+- Stable release: v0.3.0
+- Latest tag: v0.3.0
+- Development manifest: 0.3.0
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-07-09
+- Last commit date: 2026-12-25
 - Stars: 15
 - Documentation: unavailable
 
@@ -43,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nexum](https://nimble.eu.org/pkg/nexum.md) | Selected | — | >= 2.2.0 | AGPL-3.0 | 2026-07-09 | 0
+[nexum](https://nimble.eu.org/pkg/nexum.md) | Selected | v0.3.0 | >= 2.2.0 | AGPL-3.0 | 2026-12-25 | 0
 [jester](https://nimble.eu.org/pkg/jester.md) | #web | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 [happyx](https://nimble.eu.org/pkg/happyx.md) | #web | v4.7.4 | >= 1.6.14 | MIT | 2025-10-02 | 2
 [prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
@@ -70,31 +72,35 @@ Philosophy
 
 - Islands architecture: Static pages ship zero JS. Only components marked {.island.} are hydrated on the client.
 
-Quick Start (Vision)
+Quick Start
 
+import std/json
 import nexum
 
-# A reactive component
-{.island.}
-component Counter:
-  var count = signal(0)
+let count = signal(0)
 
+# Island component: compiles to HTML on C and to DOM + signal effects on JS.
+island:
+  proc Counter*(props: JsonNode): auto =
+    buildHtml:
+      `div`(class = "card"):
+        button(onclick = proc(ev: Event) = count.set(count() + 1)): "Increment"
+        span: $count()
+
+# Server render (C backend) -> string with island markers
+proc Page(): auto =
   buildHtml:
-    button(onclick = () => count += 1):
-      text "Clicked "
-      text count
-      text " times"
+    island Counter()
 
-# Server entry
-proc main() =
-  let app = initApp()
-  # renderToString integrates with your HTTP server
-  echo renderPage(app, Counter())
+when defined(js):
+  # Client mount into <div id="app"> (pure CSR when no SSR islands are present).
+  proc start() =
+    let app = initApp()
+    startClient(app, proc(): Node = Counter(%*{}))
+else:
+  echo Page()
 
-# Client entry
-proc start() =
-  let app = initApp()
-  startClient(app)
+buildHtml, startClient, signals, and the island macro are all exported by import nexum. For pure CSR without islands, call startClient(app, renderFn) with a component returning a Node.
 
 Architecture
 

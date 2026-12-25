@@ -2,7 +2,7 @@
 
 > Nim module for parsing GPX (GPS Exchange format) files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gpx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gpx.html)
 
 [Repository](https://github.com/achesak/nim-gpx)
 

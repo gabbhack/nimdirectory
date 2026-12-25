@@ -2,7 +2,7 @@
 
 > A library for computing and comparing perceptual hashes in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/perceptual.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/perceptual.html)
 
 [Repository](https://github.com/denull/perceptual) · [Manifest](https://github.com/denull/perceptual/blob/HEAD/perceptual.nimble) · [Website](https://github.com/deNULL/perceptual)
 

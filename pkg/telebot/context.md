@@ -2,7 +2,7 @@
 
 > Async Telegram Bot API Client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/telebot.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/telebot.html)
 
 [Repository](https://github.com/ba0f3/telebot.nim) · [Manifest](https://github.com/ba0f3/telebot.nim/blob/HEAD/telebot.nimble)
 

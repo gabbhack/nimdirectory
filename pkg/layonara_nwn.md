@@ -2,7 +2,7 @@
 
 > Various Layonara related functions for NWN Development
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/layonara_nwn.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/layonara_nwn.html)
 
 [Repository](https://github.com/plenarius/layonara_nwn) · [Manifest](https://github.com/plenarius/layonara_nwn/blob/HEAD/layonara_nwn.nimble)
 

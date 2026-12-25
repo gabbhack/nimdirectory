@@ -2,7 +2,7 @@
 
 > Linear algebra, classical and quantum optics simulation package
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/noptics.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/noptics.html)
 
 [Repository](https://gitlab.com/OFThomas/noptics) · [Manifest](https://gitlab.com/OFThomas/noptics/-/blob/HEAD/noptics.nimble) · [External documentation](https://ofthomas.gitlab.io/noptics/)
 

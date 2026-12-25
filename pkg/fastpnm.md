@@ -2,7 +2,7 @@
 
 > fast PNM (.pbm .pgm .ppm) parser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fastpnm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fastpnm.html)
 
 [Repository](https://github.com/hamidb80/fastpnm) · [Manifest](https://github.com/hamidb80/fastpnm/blob/HEAD/fastpnm.nimble)
 

@@ -2,7 +2,7 @@
 
 > DataFrame API enabling fast out-of-core data analytics
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/NimData.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/NimData.html)
 
 [Repository](https://github.com/bluenote10/NimData) · [Manifest](https://github.com/bluenote10/NimData/blob/HEAD/nimdata.nimble)
 

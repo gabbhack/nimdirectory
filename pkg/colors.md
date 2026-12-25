@@ -2,7 +2,7 @@
 
 > A simple, powerful terminal coloring and styling library akin to NPM \`colors\`
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/colors.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/colors.html)
 
 [Repository](https://github.com/thing-king/colors) · [Manifest](https://github.com/thing-king/colors/blob/HEAD/colors.nimble)
 

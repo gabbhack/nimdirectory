@@ -2,7 +2,7 @@
 
 > EDN and Clojure parser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/edn.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/edn.html)
 
 [Repository](https://github.com/rosado/edn.nim) · [Manifest](https://github.com/rosado/edn.nim/blob/HEAD/edn.nimble)
 

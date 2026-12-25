@@ -2,7 +2,7 @@
 
 > A simple wrapper providing a convenient reentrant interface for the bcrypt password hashing algorithm.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/easy_bcrypt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/easy_bcrypt.html)
 
 [Repository](https://github.com/theAkito/easy-bcrypt) · [Manifest](https://github.com/theAkito/easy-bcrypt/blob/HEAD/easy_bcrypt.nimble)
 

@@ -2,7 +2,7 @@
 
 > Cairo backend for the denim ui engine
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/denim_ui_cairo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/denim_ui_cairo.html)
 
 [Repository](https://github.com/denim-ui/denim-ui-cairo) · [Manifest](https://github.com/denim-ui/denim-ui-cairo/blob/HEAD/denim_ui_cairo.nimble) · [Website](https://github.com/nortero-code/midio-ui-cairo)
 

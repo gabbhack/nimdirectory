@@ -2,7 +2,7 @@
 
 > Library for working with arbitrary values + a map data structure.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/values.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/values.html)
 
 [Repository](https://github.com/nim-appkit/values) · [Manifest](https://github.com/nim-appkit/values/blob/HEAD/values.nimble)
 

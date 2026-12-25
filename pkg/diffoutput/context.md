@@ -2,7 +2,7 @@
 
 > Collection of Diff stringifications (and reversals)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/diffoutput.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/diffoutput.html)
 
 [Repository](https://github.com/JohnAD/diffoutput) · [Manifest](https://github.com/JohnAD/diffoutput/blob/HEAD/diffoutput.nimble)
 

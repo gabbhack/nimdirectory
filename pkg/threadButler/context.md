@@ -2,7 +2,7 @@
 
 > Use threads as if they were servers/microservices to enable multi-threading with a simple mental model.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/threadButler.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/threadButler.html)
 
 [Repository](https://github.com/PhilippMDoerner/ThreadButler) · [Manifest](https://github.com/PhilippMDoerner/ThreadButler/blob/HEAD/threadButler.nimble) · [Website](https://github.com/PhilippMDoerner/Appster)
 

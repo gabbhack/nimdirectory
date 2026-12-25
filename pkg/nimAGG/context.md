@@ -2,7 +2,7 @@
 
 > Hi Fidelity Rendering Engine
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimAGG.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimAGG.html)
 
 [Repository](https://github.com/jangko/nimAGG) · [Manifest](https://github.com/jangko/nimAGG/blob/HEAD/nimAGG.nimble)
 

@@ -2,7 +2,7 @@
 
 > A few handy macros for those who prefer \`let\` over \`var\`
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/letUtils.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/letUtils.html)
 
 [Repository](https://github.com/SirNickolas/let-utils-nim) · [Manifest](https://github.com/SirNickolas/let-utils-nim/blob/HEAD/letUtils.nimble) · [External documentation](https://sirnickolas.github.io/let-utils-nim/letUtils)
 

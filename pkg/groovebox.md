@@ -2,7 +2,7 @@
 
 > Live stream pre-recorded media to Twitch, Yotube and Icecast servers
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/groovebox.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/groovebox.html)
 
 [Repository](https://github.com/openpeeps/groovebox) · [Manifest](https://github.com/openpeeps/groovebox/blob/HEAD/groovebox.nimble)
 

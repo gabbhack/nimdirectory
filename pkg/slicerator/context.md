@@ -2,7 +2,7 @@
 
 > Iterator package aimed at more ergonomic and efficient iterators.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/slicerator.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/slicerator.html)
 
 [Repository](https://github.com/beef331/slicerator) · [Manifest](https://github.com/beef331/slicerator/blob/HEAD/slicerator.nimble)
 

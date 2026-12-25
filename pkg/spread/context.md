@@ -2,7 +2,7 @@
 
 > macro for spreading blocks into call parameters/collections
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/spread.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spread.html)
 
 [Repository](https://github.com/holo-nim/spread) · [Manifest](https://github.com/holo-nim/spread/blob/HEAD/spread.nimble) · [Website](https://github.com/metagn/spread)
 

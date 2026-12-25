@@ -2,7 +2,7 @@
 
 > Convert Helix Version Control / Perforce (p4) -ztag output to JSON
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/p4ztag_to_json.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/p4ztag_to_json.html)
 
 [Repository](https://github.com/kaushalmodi/p4ztag_to_json) · [Manifest](https://github.com/kaushalmodi/p4ztag_to_json/blob/HEAD/p4ztag_to_json.nimble)
 

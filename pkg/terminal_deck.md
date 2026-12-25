@@ -2,7 +2,7 @@
 
 > Meta package for eight pure-Nim terminal libraries: styling, screen control, status displays, tables, layouts, graphs, prompts, and widgets.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/terminal_deck.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/terminal_deck.html)
 
 [Repository](https://github.com/titanomachy/terminal-deck) · [Manifest](https://github.com/titanomachy/terminal-deck/blob/HEAD/terminal_deck.nimble)
 

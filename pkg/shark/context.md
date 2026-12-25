@@ -2,7 +2,7 @@
 
 > Convert nim source file content from camel to snake case and vice versa
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/shark.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shark.html)
 
 [Repository](https://github.com/navid-m/shark) · [Manifest](https://github.com/navid-m/shark/blob/HEAD/shark.nimble)
 

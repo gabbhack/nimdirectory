@@ -2,7 +2,7 @@
 
 > Special iterators that use move semantics
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/moveiterators.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/moveiterators.html)
 
 [Repository](https://github.com/sls1005/moveiterators) · [Manifest](https://github.com/sls1005/moveiterators/blob/HEAD/moveiterators.nimble)
 

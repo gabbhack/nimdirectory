@@ -2,7 +2,7 @@
 
 > Simple text progress bars in Nim!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pronimgress.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pronimgress.html)
 
 [Repository](https://github.com/bichanna/pronimgress) · [Manifest](https://github.com/bichanna/pronimgress/blob/HEAD/pronimgress.nimble) · [Website](https://github.com/bichanna/pronimgress#pronimgress)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pronimgress](https://nimble.eu.org/pkg/pronimgress.md) | Selected | v0.1.0 | >= 1.5.6 | MIT | 2022-03-28 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #text | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 2
 [harfnim](https://nimble.eu.org/pkg/harfnim.md) | #text | v0.4.0 | >= 2.2.12 | MIT | 2026-12-18 | 2
 

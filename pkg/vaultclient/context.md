@@ -2,7 +2,7 @@
 
 > Hashicorp Vault HTTP Client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vaultclient.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vaultclient.html)
 
 [Repository](https://github.com/jackhftang/vaultclient.nim) · [Manifest](https://github.com/jackhftang/vaultclient.nim/blob/HEAD/vaultclient.nimble)
 

@@ -2,7 +2,7 @@
 
 > SEPA instant transfer CLI via FinTS 3.0
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/payf.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/payf.html)
 
 [Repository](https://github.com/capocasa/payf) · [Manifest](https://github.com/capocasa/payf/blob/HEAD/payf.nimble)
 

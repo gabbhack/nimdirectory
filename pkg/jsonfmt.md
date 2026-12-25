@@ -2,7 +2,7 @@
 
 > Ridiculously simple and effective JSON formatter.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jsonfmt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jsonfmt.html)
 
 [Repository](https://github.com/fkdosilovic/jsonfmt) · [Manifest](https://github.com/fkdosilovic/jsonfmt/blob/HEAD/jsonfmt.nimble)
 

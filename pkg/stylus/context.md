@@ -2,7 +2,7 @@
 
 > A standards compliant CSS level 3 tokenizer and parser written in pure Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/stylus.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stylus.html)
 
 [Repository](https://github.com/ferus-web/stylus) · [Manifest](https://github.com/ferus-web/stylus/blob/HEAD/stylus.nimble)
 

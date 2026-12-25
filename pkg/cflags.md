@@ -2,7 +2,7 @@
 
 > A C-compatible bitmask flags interface, with a subset of nim set functionality
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cflags.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cflags.html)
 
 [Repository](https://github.com/MCRusher/cflags) · [Manifest](https://github.com/MCRusher/cflags/blob/HEAD/cflags.nimble) · [External documentation](https://mcrusher.github.io/cflags/cflags.html)
 

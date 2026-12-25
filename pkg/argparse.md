@@ -2,7 +2,7 @@
 
 > WIP strongly-typed argument parser with sub command support
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/argparse.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/argparse.html)
 
 [Repository](https://github.com/iffy/nim-argparse) · [Manifest](https://github.com/iffy/nim-argparse/blob/HEAD/argparse.nimble) · [External documentation](https://www.iffycan.com/nim-argparse/argparse.html)
 

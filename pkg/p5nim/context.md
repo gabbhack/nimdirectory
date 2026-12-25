@@ -2,7 +2,7 @@
 
 > Nim bindings for p5.js.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/p5nim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/p5nim.html)
 
 [Repository](https://github.com/pietroppeter/p5nim) · [Manifest](https://github.com/pietroppeter/p5nim/blob/HEAD/p5.nimble)
 

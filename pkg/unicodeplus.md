@@ -2,7 +2,7 @@
 
 > Common unicode operations
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/unicodeplus.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unicodeplus.html)
 
 [Repository](https://github.com/nitely/nim-unicodeplus) · [Manifest](https://github.com/nitely/nim-unicodeplus/blob/HEAD/unicodeplus.nimble)
 

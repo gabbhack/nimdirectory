@@ -2,7 +2,7 @@
 
 > A fast little password generator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/passy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/passy.html)
 
 [Repository](https://github.com/sharflare/passy) · [Manifest](https://github.com/sharflare/passy/blob/HEAD/passy.nimble) · [Website](https://github.com/infinitybeond1/passy)
 

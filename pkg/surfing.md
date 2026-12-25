@@ -2,7 +2,7 @@
 
 > Surfing is a highly functional CLI for Base64.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/surfing.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/surfing.html)
 
 **Archived repository.**
 

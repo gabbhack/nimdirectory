@@ -2,7 +2,7 @@
 
 > wrapper for kexpr math expression evaluation library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/kexpr.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kexpr.html)
 
 [Repository](https://github.com/brentp/kexpr-nim) · [Manifest](https://github.com/brentp/kexpr-nim/blob/HEAD/kexpr.nimble)
 

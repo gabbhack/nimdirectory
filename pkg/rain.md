@@ -2,7 +2,7 @@
 
 > Rain simulation in your terminal
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rain.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rain.html)
 
 [Repository](https://github.com/OHermesJunior/rain.nim) · [Manifest](https://github.com/OHermesJunior/rain.nim/blob/HEAD/rain.nimble)
 

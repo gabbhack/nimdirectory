@@ -2,7 +2,7 @@
 
 > bcrypt wrapper using Solar Designer's crypt\_blowfish (Windows-compatible)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bcryptrocks.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bcryptrocks.html)
 
 [Repository](https://codeberg.org/penguinite/bcryptrocks) · [Manifest](https://codeberg.org/penguinite/bcryptrocks/src/branch/main/bcryptrocks.nimble) · [Website](https://docs.penguinite.dev/bcryptrocks/)
 

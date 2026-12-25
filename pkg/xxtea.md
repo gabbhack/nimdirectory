@@ -2,7 +2,7 @@
 
 > XXTEA encryption algorithm library written in pure Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xxtea.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xxtea.html)
 
 [Repository](https://github.com/xxtea/xxtea-nim) · [Manifest](https://github.com/xxtea/xxtea-nim/blob/HEAD/xxtea.nimble)
 

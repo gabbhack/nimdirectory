@@ -2,7 +2,7 @@
 
 > High-performance event notification library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/powpow.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/powpow.html)
 
 [Repository](https://github.com/openpeeps/powpow) · [Manifest](https://github.com/openpeeps/powpow/blob/HEAD/powpow.nimble)
 

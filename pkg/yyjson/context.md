@@ -2,7 +2,7 @@
 
 > Thin Nim bindings for yyjson with a small idiomatic high-level API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/yyjson.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/yyjson.html)
 
 [Repository](https://github.com/zystem/nim-yyjson) · [Manifest](https://github.com/zystem/nim-yyjson/blob/HEAD/yyjson.nimble)
 

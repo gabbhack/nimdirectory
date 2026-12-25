@@ -2,7 +2,7 @@
 
 > TLS/SSL for the aoughwl net stack, over OpenSSL 3 — client and server, HTTPS-ready.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~tls.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~tls.html)
 
 Declared Nimony (Nim 3) support.
 

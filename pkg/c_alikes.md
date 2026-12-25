@@ -2,7 +2,7 @@
 
 > Operators, commands and functions more c-like, plus a few other utilities
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/c_alikes.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/c_alikes.html)
 
 [Repository](https://github.com/ReneSac/c_alikes) · [Manifest](https://github.com/ReneSac/c_alikes/blob/HEAD/c_alikes.nimble)
 

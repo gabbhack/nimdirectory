@@ -2,7 +2,7 @@
 
 > Wrapper around the open trivia db api
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/opentdb.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/opentdb.html)
 
 [Repository](https://github.com/ire4ever1190/nim-opentmdb) · [Manifest](https://github.com/ire4ever1190/nim-opentmdb/blob/HEAD/opentdb.nimble) · [External documentation](https://ire4ever1190.github.io/nim-opentmdb/opentdb.html)
 

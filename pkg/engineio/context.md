@@ -2,7 +2,7 @@
 
 > An Engine.IO client library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/engineio.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/engineio.html)
 
 [Repository](https://github.com/samc0de/engineio) · [Manifest](https://github.com/samc0de/engineio/blob/HEAD/engineio.nimble)
 

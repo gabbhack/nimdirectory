@@ -2,7 +2,7 @@
 
 > An optimized and highly efficient Nullable / Optional type for Nim. Designed for performance-critical applications, it provides clear, functional-style handling of optional values, especially for val…
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nullable.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nullable.html)
 
 [Repository](https://github.com/theDataFlowClub/nullable) · [Manifest](https://github.com/theDataFlowClub/nullable/blob/HEAD/nullable.nimble)
 

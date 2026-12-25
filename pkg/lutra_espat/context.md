@@ -2,7 +2,7 @@
 
 > Wi-Fi through an ESP32 running Espressif's AT firmware, for Lutra
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lutra_espat.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lutra_espat.html)
 
 [Repository](https://github.com/Lutra-Nim/Lutra-ESPAT) · [Manifest](https://github.com/Lutra-Nim/Lutra-ESPAT/blob/HEAD/lutra_espat.nimble)
 

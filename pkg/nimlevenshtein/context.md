@@ -2,7 +2,7 @@
 
 > The Levenshtein Nim module contains functions for fast computation of Levenshtein distance and string similarity.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimlevenshtein.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimlevenshtein.html)
 
 [Repository](https://github.com/oskaritimperi/nimlevenshtein) · [Manifest](https://github.com/oskaritimperi/nimlevenshtein/blob/HEAD/nimlevenshtein.nimble)
 

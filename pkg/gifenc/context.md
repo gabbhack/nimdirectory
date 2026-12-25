@@ -2,7 +2,7 @@
 
 > Gif Encoder
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gifenc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gifenc.html)
 
 [Repository](https://github.com/ftsf/gifenc) · [Manifest](https://github.com/ftsf/gifenc/blob/HEAD/gifenc.nimble)
 

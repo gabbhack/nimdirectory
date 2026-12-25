@@ -2,7 +2,7 @@
 
 > dotfiles provisioning tool
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dotprov.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dotprov.html)
 
 [Repository](https://github.com/minefuto/dotprov)
 

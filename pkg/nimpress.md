@@ -2,7 +2,7 @@
 
 > Fast and simple calculation of polygenic scores
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimpress.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimpress.html)
 
 [Repository](https://github.com/mpinese/nimpress) · [Manifest](https://github.com/mpinese/nimpress/blob/HEAD/nimpress.nimble)
 

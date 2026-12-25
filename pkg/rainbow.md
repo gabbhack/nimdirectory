@@ -2,7 +2,7 @@
 
 > 256 colors for shell
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rainbow.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rainbow.html)
 
 [Repository](https://github.com/Willyboar/rainbow) · [Manifest](https://github.com/Willyboar/rainbow/blob/HEAD/rainbow.nimble)
 

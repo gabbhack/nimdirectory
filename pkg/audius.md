@@ -2,7 +2,7 @@
 
 > Audius is a simple client library for interacting with the Audius free API.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/audius.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/audius.html)
 
 [Repository](https://github.com/ceebeel/audius) · [Manifest](https://github.com/ceebeel/audius/blob/HEAD/audius.nimble) · [External documentation](https://ceebeel.github.io/audius)
 

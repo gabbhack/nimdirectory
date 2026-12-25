@@ -2,7 +2,7 @@
 
 > A Nim implementation of Protocol Buffers 3 (proto3) with support for parsing .proto files, generating Nim code, serializing/deserializing data in both binary (protobuf wire format) and JSON formats, …
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimproto3.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimproto3.html)
 
 [Repository](https://github.com/YesDrX/nimproto3) · [Manifest](https://github.com/YesDrX/nimproto3/blob/HEAD/nimproto3.nimble)
 

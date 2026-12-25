@@ -2,7 +2,7 @@
 
 > Transform latin letters to runes & vice versa. Four runic dialects available.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/riimut.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/riimut.html)
 
 [Repository](https://github.com/stscoundrel/riimut-nim) · [Manifest](https://github.com/stscoundrel/riimut-nim/blob/HEAD/riimut.nimble)
 

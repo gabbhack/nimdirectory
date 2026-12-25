@@ -2,7 +2,7 @@
 
 > Turning your worst nightmare into a Nim package. This is a Nim port of mohan-cao's owoify-js, which will help you turn any string into nonsensical babyspeak similar to LeafySweet's infamous Chrome ex…
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/owoifynim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/owoifynim.html)
 
 [Repository](https://github.com/deadshot465/owoifynim) · [Manifest](https://github.com/deadshot465/owoifynim/blob/HEAD/owoifynim.nimble)
 

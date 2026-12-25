@@ -2,7 +2,7 @@
 
 > Nim wrapper for the Agify.io API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/agify.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/agify.html)
 
 [Repository](https://github.com/n3mu3lw/nim-agify) · [Manifest](https://github.com/n3mu3lw/nim-agify/blob/HEAD/agify.nimble) · [Website](https://github.com/nemuelw/nim-agify)
 

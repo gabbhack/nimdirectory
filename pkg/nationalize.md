@@ -2,7 +2,7 @@
 
 > Nim wrapper for the Nationalize.io API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nationalize.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nationalize.html)
 
 [Repository](https://github.com/n3mu3lw/nationalize) · [Manifest](https://github.com/n3mu3lw/nationalize/blob/HEAD/nationalize.nimble) · [Website](https://github.com/nemuelw/nationalize)
 

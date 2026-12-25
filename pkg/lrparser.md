@@ -2,7 +2,7 @@
 
 > A SLR parser written in Nim with compile-time and run-time grammar generation.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lrparser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lrparser.html)
 
 [Repository](https://github.com/vanyle/lrparser) · [Manifest](https://github.com/vanyle/lrparser/blob/HEAD/lrparser.nimble) · [External documentation](https://vanyle.github.io/lrparser/lrparser.html)
 

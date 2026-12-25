@@ -2,7 +2,7 @@
 
 > Lightweight audio mixer for games
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cmixer.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cmixer.html)
 
 [Repository](https://github.com/rxi/cmixer-nim) · [Manifest](https://github.com/rxi/cmixer-nim/blob/HEAD/cmixer.nimble)
 

@@ -2,7 +2,7 @@
 
 > numpy arrays for nimpy: Nim procs that take and return numpy arrays
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimpy_numpy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimpy_numpy.html)
 
 [Repository](https://github.com/pietroppeter/nimpy-numpy) · [Manifest](https://github.com/pietroppeter/nimpy-numpy/blob/HEAD/nimpy_numpy.nimble)
 

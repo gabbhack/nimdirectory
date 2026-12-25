@@ -2,7 +2,7 @@
 
 > A X(Formally known as Twitter) API wrapper library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/twim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/twim.html)
 
 [Repository](https://github.com/aspiring-aster/twim) · [Website](https://aspiring-aster.github.io/twim/)
 

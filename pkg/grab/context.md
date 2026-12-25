@@ -2,7 +2,7 @@
 
 > grab statement for importing Nimble packages, similar to Groovy's Grape
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/grab.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/grab.html)
 
 [Repository](https://github.com/metagn/grab) · [Manifest](https://github.com/metagn/grab/blob/HEAD/grab.nimble)
 

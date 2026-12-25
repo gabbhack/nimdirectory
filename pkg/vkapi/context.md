@@ -2,7 +2,7 @@
 
 > A wrapper for the vk.com API (russian social network)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vkapi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vkapi.html)
 
 [Repository](https://github.com/nimbackup/nimvkapi) · [Manifest](https://github.com/nimbackup/nimvkapi/blob/HEAD/vkapi.nimble)
 

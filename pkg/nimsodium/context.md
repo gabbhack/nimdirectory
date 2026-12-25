@@ -2,7 +2,7 @@
 
 > Safe high-level libsodium wrapper for Nim applications
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimsodium.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsodium.html)
 
 [Repository](https://github.com/puffball1567/nimsodium) · [Manifest](https://github.com/puffball1567/nimsodium/blob/HEAD/nimsodium.nimble)
 

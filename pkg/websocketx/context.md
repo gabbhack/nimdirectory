@@ -2,7 +2,7 @@
 
 > Websocket for httpx.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/websocketx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/websocketx.html)
 
 [Repository](https://github.com/ringabout/websocketx) · [Manifest](https://github.com/ringabout/websocketx/blob/HEAD/websocketx.nimble)
 

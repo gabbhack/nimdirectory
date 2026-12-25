@@ -2,7 +2,7 @@
 
 > Native 2D development library for Nim with UI and GPU compute.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fig.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fig.html)
 
 [Repository](https://github.com/clab-lang/fig) · [Manifest](https://github.com/clab-lang/fig/blob/HEAD/fig.nimble)
 

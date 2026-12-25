@@ -2,7 +2,7 @@
 
 > xam
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xam.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xam.html)
 
 [Repository](https://github.com/j-a-s-d/xam) · [Manifest](https://github.com/j-a-s-d/xam/blob/HEAD/xam.nimble)
 

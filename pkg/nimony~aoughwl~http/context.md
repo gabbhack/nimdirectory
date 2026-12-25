@@ -2,7 +2,7 @@
 
 > Transport-free HTTP helpers for nimony: headers, URL/query/form codecs, request parsing, typed methods and status codes, response building, chunked-transfer codec. No socket loop — backs any transpor…
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~http.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~http.html)
 
 Declared Nimony (Nim 3) support.
 

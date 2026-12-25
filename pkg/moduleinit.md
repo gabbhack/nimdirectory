@@ -2,7 +2,7 @@
 
 > Nim module/thread initialisation ordering library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/moduleinit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/moduleinit.html)
 
 [Repository](https://github.com/skunkiferous/moduleinit) · [Manifest](https://github.com/skunkiferous/moduleinit/blob/HEAD/moduleinit.nimble)
 

@@ -2,7 +2,7 @@
 
 > Email parser to JsonNode based on Cyrus JMAP parser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/emailparser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/emailparser.html)
 
 [Repository](https://github.com/mildred/emailparser.nim) · [Manifest](https://github.com/mildred/emailparser.nim/blob/HEAD/emailparser.nimble)
 

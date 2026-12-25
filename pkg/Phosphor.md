@@ -2,7 +2,7 @@
 
 > eaiser use of OpenGL and GLSL shaders
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/Phosphor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Phosphor.html)
 
 [Repository](https://github.com/barcharcraz/Phosphor) · [Manifest](https://github.com/barcharcraz/Phosphor/blob/HEAD/Phosphor.nimble)
 

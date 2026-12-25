@@ -2,7 +2,7 @@
 
 > Helpers for visualizing delaunator with pixie.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pixienator.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pixienator.html)
 
 [Repository](https://github.com/patternspandemic/pixienator) · [Manifest](https://github.com/patternspandemic/pixienator/blob/HEAD/pixienator.nimble) · [External documentation](https://patternspandemic.github.io/pixienator/)
 

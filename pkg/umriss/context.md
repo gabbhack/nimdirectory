@@ -2,7 +2,7 @@
 
 > Extract syscall stats from strace output files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/umriss.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/umriss.html)
 
 [Repository](https://github.com/tdely/umriss) · [Manifest](https://github.com/tdely/umriss/blob/HEAD/umriss.nimble)
 

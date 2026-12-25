@@ -2,7 +2,7 @@
 
 > Nim Z3 theorem prover bindings
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/z3.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/z3.html)
 
 [Repository](https://github.com/zevv/nimz3) · [Manifest](https://github.com/zevv/nimz3/blob/HEAD/z3.nimble)
 

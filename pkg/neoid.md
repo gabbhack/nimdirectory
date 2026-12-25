@@ -2,7 +2,7 @@
 
 > Nim implementation of NanoID, a tiny, secure, URL-friendly, unique string ID generator. Works with Linux and Windows!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/neoid.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/neoid.html)
 
 [Repository](https://github.com/theAkito/nim-neoid) · [Manifest](https://github.com/theAkito/nim-neoid/blob/HEAD/neoid.nimble)
 

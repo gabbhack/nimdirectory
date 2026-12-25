@@ -2,7 +2,7 @@
 
 > The Denim UI library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/denim_ui.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/denim_ui.html)
 
 [Repository](https://github.com/denim-ui/denim-ui) · [Manifest](https://github.com/denim-ui/denim-ui/blob/HEAD/denim_ui.nimble) · [Website](https://github.com/nortero-code/denim-ui)
 

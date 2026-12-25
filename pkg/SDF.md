@@ -2,7 +2,7 @@
 
 > Signed Distance Field builder for contour texturing in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/SDF.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/SDF.html)
 
 [Repository](https://github.com/auRose94/SDF.nim) · [Manifest](https://github.com/auRose94/SDF.nim/blob/HEAD/SDF.nimble) · [Website](https://github.com/Halsys/SDF.nim)
 

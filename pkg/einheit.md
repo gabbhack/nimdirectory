@@ -2,7 +2,7 @@
 
 > Pretty looking, full featured, Python-inspired unit test library.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/einheit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/einheit.html)
 
 [Repository](https://github.com/jyapayne/einheit) · [Manifest](https://github.com/jyapayne/einheit/blob/HEAD/einheit.nimble)
 

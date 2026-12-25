@@ -2,7 +2,7 @@
 
 > Euclidean Division & Euclidean Modulo
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/euclidean.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/euclidean.html)
 
 [Repository](https://github.com/juancarlospaco/nim-euclidean) · [Manifest](https://github.com/juancarlospaco/nim-euclidean/blob/HEAD/euclidean.nimble)
 

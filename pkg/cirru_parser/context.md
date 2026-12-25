@@ -2,7 +2,7 @@
 
 > Parser for Cirru syntax
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cirru_parser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cirru_parser.html)
 
 [Repository](https://github.com/Cirru/parser.nim) · [Manifest](https://github.com/Cirru/parser.nim/blob/HEAD/cirru_parser.nimble)
 

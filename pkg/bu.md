@@ -2,7 +2,7 @@
 
 > B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bu.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bu.html)
 
 [Repository](https://github.com/c-blake/bu) · [Manifest](https://github.com/c-blake/bu/blob/HEAD/bu.nimble)
 

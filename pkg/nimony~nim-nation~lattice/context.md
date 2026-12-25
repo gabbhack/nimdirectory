@@ -2,7 +2,7 @@
 
 > Format-neutral NIF value model and typed codecs for Nimony
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~lattice.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~lattice.html)
 
 Declared Nimony (Nim 3) support.
 

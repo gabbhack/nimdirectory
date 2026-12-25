@@ -2,7 +2,7 @@
 
 > Simple package for query HTML/XML elements using a CSS3 or jQuery-like selector syntax
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/q.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/q.html)
 
 [Repository](https://github.com/OpenSystemsLab/q.nim) · [Manifest](https://github.com/OpenSystemsLab/q.nim/blob/HEAD/q.nimble)
 

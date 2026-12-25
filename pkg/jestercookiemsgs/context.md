@@ -2,7 +2,7 @@
 
 > A Jester web plugin that allows easy message passing between pages using a browser cookie.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jestercookiemsgs.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jestercookiemsgs.html)
 
 [Repository](https://github.com/JohnAD/jestercookiemsgs) · [Manifest](https://github.com/JohnAD/jestercookiemsgs/blob/HEAD/jestercookiemsgs.nimble)
 

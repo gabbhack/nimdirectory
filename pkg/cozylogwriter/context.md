@@ -2,7 +2,7 @@
 
 > Basic zero-dependency logging with automatic colors and styling for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cozylogwriter.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cozylogwriter.html)
 
 [Repository](https://github.com/indiscipline/cozylogwriter) · [Manifest](https://github.com/indiscipline/cozylogwriter/blob/HEAD/cozylogwriter.nimble)
 

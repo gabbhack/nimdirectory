@@ -2,7 +2,7 @@
 
 > Connection Test for Nim Web Applications
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/netTest.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/netTest.html)
 
 [Repository](https://github.com/blmvxer/netTest) · [Manifest](https://github.com/blmvxer/netTest/blob/HEAD/netTest.nimble)
 

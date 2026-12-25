@@ -2,7 +2,7 @@
 
 > an interface macro
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/protocoled.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/protocoled.html)
 
 [Repository](https://github.com/planetis-m/protocoled) · [Manifest](https://github.com/planetis-m/protocoled/blob/HEAD/protocoled.nimble)
 

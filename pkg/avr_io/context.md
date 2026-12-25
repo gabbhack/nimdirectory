@@ -2,7 +2,7 @@
 
 > AVR registers, interrupts, progmem and peripheral support in nim!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/avr_io.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/avr_io.html)
 
 [Repository](https://github.com/Abathargh/avr_io) · [Manifest](https://github.com/Abathargh/avr_io/blob/HEAD/avr_io.nimble) · [Website](https://github.com/Abathargh/avr_io/wiki)
 

@@ -2,7 +2,7 @@
 
 > Delphi VCL-style UI library for Nim, drawn with SDL3
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
 
 [Repository](https://github.com/Vyrnexis/nimvcl) · [Manifest](https://github.com/Vyrnexis/nimvcl/blob/HEAD/nimvcl.nimble)
 

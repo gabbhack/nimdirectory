@@ -2,7 +2,7 @@
 
 > A library of useful functions and tools for nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/stones.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stones.html)
 
 [Repository](https://github.com/binhonglee/stones) · [Manifest](https://github.com/binhonglee/stones/blob/HEAD/stones.nimble)
 

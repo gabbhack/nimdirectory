@@ -2,7 +2,7 @@
 
 > Windows 3.1 style UI toolkit for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/retroui.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/retroui.html)
 
 [Repository](https://github.com/foxoman/retroui) · [Manifest](https://github.com/foxoman/retroui/blob/HEAD/retroui.nimble)
 
@@ -15,12 +15,12 @@ Nimble: `nimble install retroui` · Atlas: `atlas use retroui`
 - License: MIT
 - Owner: foxoman
 - Author: Sultan Al Isaiee (@foxoman) &lt;sultan@foxoman.net>
-- Stable release: v0.99.48
-- Latest tag: v0.99.48
-- Development manifest: 0.99.48
+- Stable release: v0.99.49
+- Latest tag: v0.99.49
+- Development manifest: 0.99.49
 - Requires Nim: >= 2.4.4
-- Last commit date: 2026-12-24
-- Stars: 30
+- Last commit date: 2026-12-25
+- Stars: 31
 - Documentation: unavailable
 
 Tags: [retroui](https://nimble.eu.org/categories/retroui.md), [ui](https://nimble.eu.org/categories/ui.md)
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[retroui](https://nimble.eu.org/pkg/retroui.md) | Selected | v0.99.48 | >= 2.4.4 | MIT | 2026-12-24 | 0
+[retroui](https://nimble.eu.org/pkg/retroui.md) | Selected | v0.99.49 | >= 2.4.4 | MIT | 2026-12-25 | 0
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #ui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [merenda](https://nimble.eu.org/pkg/merenda.md) | #ui | v0.40.0 | >= 2.4.4 | BSD-3-Clause | 2026-12-24 | 0
 [nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | #ui | — | >= 2.4.0 | MIT | 2026-12-24 | 1
@@ -147,7 +147,8 @@ and llms.txt: the kit in the words it needs.
 
 What you get
 
-- Controls for real work. Data grids of 100,000 rows, forms with checks,
+- Controls for real work. Data grids of 100,000 rows the user sorts,
+groups, filters and arranges, forms with checks,
 trees, property grids, calendars, 21 kinds of chart, reports and PDF, a rich
 text and a code editor, maps, a 3D view, a canvas -- and a phone's own
 controls: bars, sheets, swipes, wheels, pull to refresh.

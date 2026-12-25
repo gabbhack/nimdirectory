@@ -2,7 +2,7 @@
 
 > Bindings for libserialport, the cross-platform serial communication library.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/serialport.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/serialport.html)
 
 [Repository](https://github.com/nimious/serialport) · [Manifest](https://github.com/nimious/serialport/blob/HEAD/serialport.nimble)
 

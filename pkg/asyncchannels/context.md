@@ -2,7 +2,7 @@
 
 > Thread-safe channels for chronos
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/asyncchannels.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asyncchannels.html)
 
 [Repository](https://github.com/status-im/nim-async-channels) · [Manifest](https://github.com/status-im/nim-async-channels/blob/HEAD/asyncchannels.nimble)
 

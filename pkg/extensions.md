@@ -2,7 +2,7 @@
 
 > A library that will add useful tools to Nim's arsenal.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/extensions.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/extensions.html)
 
 [Repository](https://github.com/jyapayne/nim-extensions) · [Manifest](https://github.com/jyapayne/nim-extensions/blob/HEAD/extensions.nimble)
 

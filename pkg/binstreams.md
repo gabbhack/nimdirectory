@@ -2,7 +2,7 @@
 
 > Endianness aware stream I/O for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/binstreams.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/binstreams.html)
 
 [Repository](https://github.com/johnnovak/nim-binstreams) · [Manifest](https://github.com/johnnovak/nim-binstreams/blob/HEAD/binstreams.nimble)
 

@@ -2,7 +2,7 @@
 
 > Extensible data notation based on Cirru syntax
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cirru_edn.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cirru_edn.html)
 
 [Repository](https://github.com/Cirru/cirru-edn.nim) · [Manifest](https://github.com/Cirru/cirru-edn.nim/blob/HEAD/cirru_edn.nimble)
 

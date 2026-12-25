@@ -2,7 +2,7 @@
 
 > TipTap content validator for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tiptap.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tiptap.html)
 
 [Repository](https://github.com/openpeeps/tiptap-nim) · [Manifest](https://github.com/openpeeps/tiptap-nim/blob/HEAD/tiptap.nimble)
 

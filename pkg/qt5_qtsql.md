@@ -2,7 +2,7 @@
 
 > Binding for Qt 5's Qt SQL library that integrates with the features of the Nim language. Uses one API for multiple database engines.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/qt5_qtsql.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/qt5_qtsql.html)
 
 [Repository](https://github.com/philip-wernersbach/nim-qt5_qtsql) · [Manifest](https://github.com/philip-wernersbach/nim-qt5_qtsql/blob/HEAD/qt5_qtsql.nimble)
 

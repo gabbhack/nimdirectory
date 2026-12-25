@@ -2,7 +2,7 @@
 
 > C2nim helper to simplify and automate wrapping C libraries
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimgen.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgen.html)
 
 [Repository](https://github.com/genotrance/nimgen) · [Manifest](https://github.com/genotrance/nimgen/blob/HEAD/nimgen.nimble)
 

@@ -2,7 +2,7 @@
 
 > Generator-based bindings for Qt/QML
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/seaqt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/seaqt.html)
 
 [Repository](https://github.com/seaqt/nim-seaqt)
 

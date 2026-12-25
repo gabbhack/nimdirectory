@@ -2,7 +2,7 @@
 
 > Some useful tools when working with dates.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nudates.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nudates.html)
 
 [Repository](https://github.com/GeK2K/nudates) · [Manifest](https://github.com/GeK2K/nudates/blob/HEAD/nudates.nimble)
 

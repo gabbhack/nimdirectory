@@ -2,7 +2,7 @@
 
 > An extended INI parser for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/iniplus.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/iniplus.html)
 
 [Repository](https://codeberg.org/onbox/iniplus) · [Manifest](https://codeberg.org/onbox/iniplus/src/branch/main/iniplus.nimble) · [Website](https://docs.penguinite.dev/iniplus/)
 

@@ -2,7 +2,7 @@
 
 > Create ICS files for email invites, eg. invite.ics
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimics.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimics.html)
 
 [Repository](https://github.com/ThomasTJdev/nimics) · [Manifest](https://github.com/ThomasTJdev/nimics/blob/HEAD/nimics.nimble)
 

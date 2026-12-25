@@ -2,7 +2,7 @@
 
 > Strided indexing and slicing with a step
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/strides.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/strides.html)
 
 [Repository](https://github.com/fsh/strides) · [Manifest](https://github.com/fsh/strides/blob/HEAD/strides.nimble) · [External documentation](https://fsh.github.io/strides/strides.html)
 

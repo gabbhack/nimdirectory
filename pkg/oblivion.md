@@ -2,7 +2,7 @@
 
 > Shell command manager
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/oblivion.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/oblivion.html)
 
 [Repository](https://github.com/sealmove/oblivion) · [Manifest](https://github.com/sealmove/oblivion/blob/HEAD/oblivion.nimble)
 

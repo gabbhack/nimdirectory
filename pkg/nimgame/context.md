@@ -2,7 +2,7 @@
 
 > A simple 2D game engine for Nim language. Deprecated, use nimgame2 instead.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimgame.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgame.html)
 
 [Repository](https://github.com/Vladar4/nimgame) · [Manifest](https://github.com/Vladar4/nimgame/blob/HEAD/nimgame.nimble)
 

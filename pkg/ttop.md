@@ -2,7 +2,7 @@
 
 > Monitoring tool with historical snapshots
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ttop.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ttop.html)
 
 [Repository](https://github.com/inv2004/ttop) · [Manifest](https://github.com/inv2004/ttop/blob/HEAD/ttop.nimble)
 

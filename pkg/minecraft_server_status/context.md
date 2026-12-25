@@ -2,7 +2,7 @@
 
 > Check minecraft server status
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/minecraft_server_status.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/minecraft_server_status.html)
 
 [Repository](https://github.com/GabrielLasso/minecraft_server_status) · [Manifest](https://github.com/GabrielLasso/minecraft_server_status/blob/HEAD/minecraft_server_status.nimble)
 

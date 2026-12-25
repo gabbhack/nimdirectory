@@ -2,7 +2,7 @@
 
 > extension modules for Nim's 'db\_\*' modules
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ndbex.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ndbex.html)
 
 [Repository](https://github.com/Senketsu/nim-db-ex) · [Manifest](https://github.com/Senketsu/nim-db-ex/blob/HEAD/ndbex.nimble)
 

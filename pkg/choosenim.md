@@ -2,7 +2,7 @@
 
 > The Nim toolchain installer.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/choosenim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/choosenim.html)
 
 [Repository](https://github.com/nim-lang/choosenim) · [Manifest](https://github.com/nim-lang/choosenim/blob/HEAD/choosenim.nimble)
 

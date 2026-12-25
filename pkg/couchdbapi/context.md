@@ -2,7 +2,7 @@
 
 > Apache CouchDb driver (REST API) for nim lang.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/couchdbapi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/couchdbapi.html)
 
 [Repository](https://github.com/zendbit/nim_couchdbapi) · [Manifest](https://github.com/zendbit/nim_couchdbapi/blob/HEAD/couchdbapi.nimble)
 

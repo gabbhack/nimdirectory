@@ -2,7 +2,7 @@
 
 > Drawing in terminal with Unicode Braille characters.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/drawille.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/drawille.html)
 
 [Repository](https://github.com/PMunch/drawille-nim) · [Manifest](https://github.com/PMunch/drawille-nim/blob/HEAD/drawille.nimble)
 

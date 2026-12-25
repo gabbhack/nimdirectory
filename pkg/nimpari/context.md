@@ -2,7 +2,7 @@
 
 > Nim wrapper for the PARI library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimpari.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimpari.html)
 
 **Archived repository.**
 

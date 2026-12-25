@@ -2,7 +2,7 @@
 
 > A nim wrapper around mcsrvstat
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimsrvstat.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsrvstat.html)
 
 [Repository](https://github.com/Minejerik/nimsrvstat) · [Manifest](https://github.com/Minejerik/nimsrvstat/blob/HEAD/nimsrvstat.nimble)
 

@@ -2,7 +2,7 @@
 
 > Obsolete - please use gles instead!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/io-gles.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/io-gles.html)
 
 [Repository](https://github.com/nimious/gles) · [Manifest](https://github.com/nimious/gles/blob/HEAD/gles.nimble) · [Website](https://github.com/nimious/io-gles)
 

@@ -2,7 +2,7 @@
 
 > A hacky helper lib for authoring Nim packages with package-level visiblity
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/package_visible_types.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/package_visible_types.html)
 
 [Repository](https://github.com/zah/nim-package-visible-types) · [Manifest](https://github.com/zah/nim-package-visible-types/blob/HEAD/package_visible_types.nimble)
 

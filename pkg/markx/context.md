@@ -2,7 +2,7 @@
 
 > markx selects execution targets with editor and executes commands.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/markx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/markx.html)
 
 [Repository](https://github.com/jiro4989/markx) · [Manifest](https://github.com/jiro4989/markx/blob/HEAD/markx.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [markx](https://nimble.eu.org/pkg/markx.md) | Selected | v1.0.2 | >= 1.0.6 | MIT | 2022-03-17 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [eachdo](https://nimble.eu.org/pkg/eachdo.md) | #exec | v0.1.1 | >= 1.4.0 | MIT | 2020-10-26 | 0
 [nimjson](https://nimble.eu.org/pkg/nimjson.md) | #command | v3.3.0 | >= 1.4.0 | MIT | 2026-04-19 | 0
 

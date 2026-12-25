@@ -2,7 +2,7 @@
 
 > ctrulib wrapper
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ctrulib.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ctrulib.html)
 
 [Repository](https://github.com/skyforce77/ctrulib-nim) · [Manifest](https://github.com/skyforce77/ctrulib-nim/blob/HEAD/ctrulib.nimble)
 

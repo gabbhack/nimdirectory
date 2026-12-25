@@ -2,7 +2,7 @@
 
 > Secure multi-party computation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/NiMPC.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/NiMPC.html)
 
 [Repository](https://github.com/markspanbroek/nimpc) · [Manifest](https://github.com/markspanbroek/nimpc/blob/HEAD/NiMPC.nimble)
 

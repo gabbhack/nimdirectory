@@ -2,7 +2,7 @@
 
 > Cross-platform sound mixer library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sound.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sound.html)
 
 [Repository](https://github.com/yglukhov/sound) · [Manifest](https://github.com/yglukhov/sound/blob/HEAD/sound.nimble)
 

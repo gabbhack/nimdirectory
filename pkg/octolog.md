@@ -2,7 +2,7 @@
 
 > octolog is a logging library built on top of std/logging for multi-threaded logging.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/octolog.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/octolog.html)
 
 [Repository](https://github.com/jaar23/octolog) · [Manifest](https://github.com/jaar23/octolog/blob/HEAD/octolog.nimble) · [External documentation](https://jaar23.github.io/octolog)
 

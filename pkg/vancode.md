@@ -2,7 +2,7 @@
 
 > A flexible AST, Codegen and Virtual Machine library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vancode.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vancode.html)
 
 [Repository](https://github.com/openpeeps/vancode) · [Manifest](https://github.com/openpeeps/vancode/blob/HEAD/vancode.nimble)
 

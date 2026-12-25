@@ -2,7 +2,7 @@
 
 > Blitz3D-esque DX9 engine for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/Xors3D.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Xors3D.html)
 
 [Repository](https://github.com/Guevara-chan/Xors3D-for-Nim) · [Manifest](https://github.com/Guevara-chan/Xors3D-for-Nim/blob/HEAD/Xors3D.nimble)
 

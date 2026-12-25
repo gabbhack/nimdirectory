@@ -2,7 +2,7 @@
 
 > A package manager that delegates to package authors
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimp.html)
 
 [Repository](https://github.com/c-blake/nimp) · [Manifest](https://github.com/c-blake/nimp/blob/HEAD/nimp.nimble)
 

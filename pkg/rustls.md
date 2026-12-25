@@ -2,7 +2,7 @@
 
 > Binding for rustls a TLS library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rustls.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rustls.html)
 
 [Repository](https://github.com/thechampagne/rustls-nim) · [Manifest](https://github.com/thechampagne/rustls-nim/blob/HEAD/rustls.nimble)
 

@@ -2,7 +2,7 @@
 
 > An implementation of rx observables in nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rx_nim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rx_nim.html)
 
 [Repository](https://github.com/denim-ui/rx-nim) · [Manifest](https://github.com/denim-ui/rx-nim/blob/HEAD/rx_nim.nimble) · [Website](https://github.com/nortero-code/rx-nim)
 

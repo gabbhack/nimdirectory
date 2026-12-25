@@ -2,7 +2,7 @@
 
 > nim wrapper around the AntTweakBar c library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/AntTweakBar.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/AntTweakBar.html)
 
 [Repository](https://github.com/krux02/nimAntTweakBar) · [Manifest](https://github.com/krux02/nimAntTweakBar/blob/HEAD/AntTweakBar.nimble)
 

@@ -2,7 +2,7 @@
 
 > BitTorrent client with DHT, uTP, trackers and disk storage for the CPS Nim runtime
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cps_bittorrent.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cps_bittorrent.html)
 
 [Repository](https://github.com/gabearro/cps-bittorrent) · [Manifest](https://github.com/gabearro/cps-bittorrent/blob/HEAD/cps_bittorrent.nimble)
 

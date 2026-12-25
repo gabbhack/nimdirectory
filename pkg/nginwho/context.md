@@ -2,7 +2,7 @@
 
 > A lightweight and extremely fast nginx log parser that stores the result into a sqlite3 database for further analysis and action
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nginwho.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nginwho.html)
 
 [Repository](https://github.com/pouriyajamshidi/nginwho) · [Manifest](https://github.com/pouriyajamshidi/nginwho/blob/HEAD/nginwho.nimble)
 

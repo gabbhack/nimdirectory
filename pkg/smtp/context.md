@@ -2,7 +2,7 @@
 
 > SMTP client implementation (originally in the stdlib).
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/smtp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/smtp.html)
 
 [Repository](https://github.com/nim-lang/smtp) · [Manifest](https://github.com/nim-lang/smtp/blob/HEAD/smtp.nimble)
 

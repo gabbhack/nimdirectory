@@ -2,7 +2,7 @@
 
 > Linux adduser/useradd library with all batteries included.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/useradd.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/useradd.html)
 
 [Repository](https://github.com/theAkito/nim-useradd) · [Manifest](https://github.com/theAkito/nim-useradd/blob/HEAD/useradd.nimble)
 

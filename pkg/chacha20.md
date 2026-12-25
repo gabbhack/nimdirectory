@@ -2,7 +2,7 @@
 
 > ChaCha20 stream cipher
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chacha20.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chacha20.html)
 
 [Repository](https://git.sr.ht/~ehmry/chacha20) · [Manifest](https://git.sr.ht/~ehmry/chacha20/tree/HEAD/item/chacha20.nimble)
 

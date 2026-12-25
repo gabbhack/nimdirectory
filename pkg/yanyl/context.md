@@ -2,7 +2,7 @@
 
 > A library for using YAML with Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/yanyl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/yanyl.html)
 
 [Repository](https://github.com/tanelso2/yanyl) · [Manifest](https://github.com/tanelso2/yanyl/blob/HEAD/yanyl.nimble)
 

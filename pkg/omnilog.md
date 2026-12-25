@@ -2,7 +2,7 @@
 
 > Advanced logging library for Nim with structured logging, formatters, filters and writers.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/omnilog.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/omnilog.html)
 
 [Repository](https://github.com/nim-appkit/omnilog) · [Manifest](https://github.com/nim-appkit/omnilog/blob/HEAD/omnilog.nimble)
 

@@ -2,7 +2,7 @@
 
 > Monitor the state and memory of processes and URL response.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sermon.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sermon.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_sermon) · [Manifest](https://github.com/ThomasTJdev/nim_sermon/blob/HEAD/sermon.nimble)
 

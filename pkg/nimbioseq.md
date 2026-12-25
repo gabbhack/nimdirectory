@@ -2,7 +2,7 @@
 
 > Nim Library for sequence (protein/nucleotide) bioinformatics
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimbioseq.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbioseq.html)
 
 [Repository](https://github.com/jhbadger/nimbioseq) · [Manifest](https://github.com/jhbadger/nimbioseq/blob/HEAD/nimbioseq.nimble)
 

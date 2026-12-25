@@ -2,7 +2,7 @@
 
 > terminal tables
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/terminaltables.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/terminaltables.html)
 
 [Repository](https://github.com/xmonader/nim-terminaltables) · [Manifest](https://github.com/xmonader/nim-terminaltables/blob/HEAD/terminaltables.nimble)
 

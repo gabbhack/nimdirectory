@@ -2,7 +2,7 @@
 
 > Modular multithreading Linux HTTP server
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/guildenstern.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/guildenstern.html)
 
 [Repository](https://github.com/olliNiinivaara/GuildenStern) · [Manifest](https://github.com/olliNiinivaara/GuildenStern/blob/HEAD/guildenstern.nimble)
 

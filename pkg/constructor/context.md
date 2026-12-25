@@ -2,7 +2,7 @@
 
 > Nim macros to aid in object construction including event programming, and constructors.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/constructor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/constructor.html)
 
 [Repository](https://github.com/beef331/constructor) · [Manifest](https://github.com/beef331/constructor/blob/HEAD/constructor.nimble)
 

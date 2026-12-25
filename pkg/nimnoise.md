@@ -2,7 +2,7 @@
 
 > A port of libnoise into pure nim, heavily inspired by Libnoise.Unity, but true to the original Libnoise
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimnoise.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimnoise.html)
 
 [Repository](https://github.com/blakeanedved/nimnoise) · [Manifest](https://github.com/blakeanedved/nimnoise/blob/HEAD/nimnoise.nimble) · [External documentation](https://lib-nimnoise.web.app/)
 

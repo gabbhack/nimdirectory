@@ -2,7 +2,7 @@
 
 > Analog electronic circuit simiulator library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ngspice.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ngspice.html)
 
 [Repository](https://github.com/haxscramper/ngspice) · [Manifest](https://github.com/haxscramper/ngspice/blob/HEAD/ngspice.nimble)
 

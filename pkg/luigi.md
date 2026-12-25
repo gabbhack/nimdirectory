@@ -2,7 +2,7 @@
 
 > Nim bindings for the barebones single-header GUI library for Win32, X11, and Essence: Luigi.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/luigi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/luigi.html)
 
 [Repository](https://github.com/neroist/luigi) · [Manifest](https://github.com/neroist/luigi/blob/HEAD/luigi.nimble)
 

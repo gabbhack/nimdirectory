@@ -2,7 +2,7 @@
 
 > An easy way to build homebrew files for the Nintendo Switch
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/switch_build.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/switch_build.html)
 
 [Repository](https://github.com/jyapayne/switch-build) · [Manifest](https://github.com/jyapayne/switch-build/blob/HEAD/switch_build.nimble)
 

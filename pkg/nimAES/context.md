@@ -2,7 +2,7 @@
 
 > Advanced Encryption Standard, Rijndael Algorithm
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimAES.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimAES.html)
 
 [Repository](https://github.com/jangko/nimAES) · [Manifest](https://github.com/jangko/nimAES/blob/HEAD/nimAES.nimble)
 

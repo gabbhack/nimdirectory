@@ -2,7 +2,7 @@
 
 > reCAPTCHA support for Nim, supporting rendering a capctcha and verifying a user's response.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/recaptcha.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/recaptcha.html)
 
 [Repository](https://github.com/euantorano/recaptcha.nim) · [Manifest](https://github.com/euantorano/recaptcha.nim/blob/HEAD/recaptcha.nimble)
 

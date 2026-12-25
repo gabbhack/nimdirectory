@@ -2,7 +2,7 @@
 
 > Updated psutil module from https&#58;//github.com/johnscillieri/psutil-nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/psutilim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/psutilim.html)
 
 [Repository](https://github.com/Techno-Fox/psutil-nim) · [Manifest](https://github.com/Techno-Fox/psutil-nim/blob/HEAD/psutil.nimble) · [External documentation](https://github.com/Techno-Fox/psutil-nim)
 

@@ -2,7 +2,7 @@
 
 > Single Page Documentation Generator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hotdoc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hotdoc.html)
 
 [Repository](https://github.com/Willyboar/hotdoc) · [Manifest](https://github.com/Willyboar/hotdoc/blob/HEAD/hotdoc.nimble) · [Website](https://github.com/willyboar/hotdoc)
 

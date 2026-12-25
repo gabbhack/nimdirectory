@@ -2,7 +2,7 @@
 
 > Nim barcode library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/barcode.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/barcode.html)
 
 [Repository](https://github.com/bunkford/barcode) · [Manifest](https://github.com/bunkford/barcode/blob/HEAD/barcode.nimble) · [External documentation](https://bunkford.github.io/barcode/barcode.html)
 

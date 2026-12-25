@@ -2,7 +2,7 @@
 
 > HTTP serving made eazy
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/serverly.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/serverly.html)
 
 [Repository](https://github.com/roger-padrell/serverly) · [Manifest](https://github.com/roger-padrell/serverly/blob/HEAD/serverly.nimble) · [Website](https://roger-padrell.github.io/serverly/)
 

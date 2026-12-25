@@ -2,7 +2,7 @@
 
 > An embedded text editor for paranim games
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/paravim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/paravim.html)
 
 [Repository](https://github.com/paranim/paravim) · [Manifest](https://github.com/paranim/paravim/blob/HEAD/paravim.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [paravim](https://nimble.eu.org/pkg/paravim.md) | Selected | — | >= 1.2.6 | Public Domain | 2023-10-05 | 1
-[moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [ned](https://nimble.eu.org/pkg/ned.md) | #editor | v6.59.0 | >= 2.2.0 | MIT | 2026-12-21 | 0
 [nimo](https://nimble.eu.org/pkg/nimo.md) | #editor | v0.2.0 | >= 2.0.0 | MIT | 2026-09-25 | 0
 

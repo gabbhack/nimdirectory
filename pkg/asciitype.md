@@ -2,7 +2,7 @@
 
 > This module performs character tests.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/asciitype.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asciitype.html)
 
 [Repository](https://github.com/chocobo333/asciitype) · [Manifest](https://github.com/chocobo333/asciitype/blob/HEAD/asciitype.nimble)
 

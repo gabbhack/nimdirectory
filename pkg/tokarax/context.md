@@ -2,7 +2,7 @@
 
 > Converts HTML to Karax representation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tokarax.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tokarax.html)
 
 [Repository](https://github.com/thisago/tokarax) · [Manifest](https://github.com/thisago/tokarax/blob/HEAD/tokarax.nimble)
 

@@ -2,7 +2,7 @@
 
 > Terminal UI utilities: pretty tables, progress bars, spinners and user prompts
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimprompt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimprompt.html)
 
 [Repository](https://github.com/MeritesKORT/nimprompt) · [Manifest](https://github.com/MeritesKORT/nimprompt/blob/HEAD/nimprompt.nimble)
 

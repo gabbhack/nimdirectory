@@ -2,7 +2,7 @@
 
 > A wrapper for the non-linear optimization C library Nlopt
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nlopt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nlopt.html)
 
 [Repository](https://github.com/Vindaar/nimnlopt) · [Manifest](https://github.com/Vindaar/nimnlopt/blob/HEAD/nlopt.nimble)
 

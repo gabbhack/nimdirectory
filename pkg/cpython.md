@@ -2,7 +2,7 @@
 
 > Alternative StdLib for Nim for Python targets
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cpython.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cpython.html)
 
 [Repository](https://github.com/juancarlospaco/cpython) · [Manifest](https://github.com/juancarlospaco/cpython/blob/HEAD/cpython.nimble)
 

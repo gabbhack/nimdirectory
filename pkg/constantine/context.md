@@ -2,7 +2,7 @@
 
 > Modular, high-performance, zero-dependency cryptography stack for proof systems and blockchain protocols.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/constantine.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/constantine.html)
 
 [Repository](https://github.com/mratsim/constantine) · [Manifest](https://github.com/mratsim/constantine/blob/HEAD/constantine.nimble)
 

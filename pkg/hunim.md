@@ -2,7 +2,7 @@
 
 > Awesome static site generator for humans
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hunim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hunim.html)
 
 [Repository](https://github.com/basswood-io/hunim) · [Manifest](https://github.com/basswood-io/hunim/blob/HEAD/hunim.nimble) · [Website](https://hunim.org/)
 

@@ -2,7 +2,7 @@
 
 > Implement dynamic dispatch through vtable, should works for dynlib.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vtable.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vtable.html)
 
 [Repository](https://github.com/codehz/nim-vtable) · [Manifest](https://github.com/codehz/nim-vtable/blob/HEAD/vtable.nimble)
 

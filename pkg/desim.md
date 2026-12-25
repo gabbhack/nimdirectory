@@ -2,7 +2,7 @@
 
 > A lightweight discrete event simulator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/desim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/desim.html)
 
 [Repository](https://github.com/jayvanderwall/desim) · [Manifest](https://github.com/jayvanderwall/desim/blob/HEAD/desim.nimble)
 

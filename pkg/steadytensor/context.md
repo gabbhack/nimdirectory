@@ -2,7 +2,7 @@
 
 > An ultra-light, ultra-flexible tensor library written in pure Nim. Intended for microcontrollers.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/steadytensor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/steadytensor.html)
 
 [Repository](https://github.com/garrettkinman/SteadyTensor) · [Manifest](https://github.com/garrettkinman/SteadyTensor/blob/HEAD/steadytensor.nimble)
 

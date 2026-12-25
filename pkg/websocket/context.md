@@ -2,7 +2,7 @@
 
 > websockets for nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/websocket.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/websocket.html)
 
 [Repository](https://github.com/niv/websocket.nim) · [Manifest](https://github.com/niv/websocket.nim/blob/HEAD/websocket.nimble)
 

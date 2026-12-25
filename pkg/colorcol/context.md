@@ -2,7 +2,7 @@
 
 > Kakoune plugin for color preview
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/colorcol.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/colorcol.html)
 
 [Repository](https://github.com/SolitudeSF/colorcol) · [Manifest](https://github.com/SolitudeSF/colorcol/blob/HEAD/colorcol.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install colorcol` · Atlas: `atlas use colorcol`
 - Development manifest: 0.5.4
 - Requires Nim: >= 1.0.0
 - Last commit date: 2025-04-03
-- Stars: 9
+- Stars: 10
 - Documentation: unavailable
 
 Tags: [kakoune](https://nimble.eu.org/categories/kakoune.md), [plugin](https://nimble.eu.org/categories/plugin.md), [color](https://nimble.eu.org/categories/color.md), [preview](https://nimble.eu.org/categories/preview.md)

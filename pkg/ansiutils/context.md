@@ -2,7 +2,7 @@
 
 > Utilities for parsing CP437 and ANSI escape codes
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ansiutils.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ansiutils.html)
 
 [Repository](https://github.com/ansiwave/ansiutils) · [Manifest](https://github.com/ansiwave/ansiutils/blob/HEAD/ansiutils.nimble)
 

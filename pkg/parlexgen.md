@@ -2,7 +2,7 @@
 
 > A Parser/Lexer Generator.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/parlexgen.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/parlexgen.html)
 
 [Repository](https://github.com/choltreppe/parlexgen) · [Manifest](https://github.com/choltreppe/parlexgen/blob/HEAD/parlexgen.nimble)
 

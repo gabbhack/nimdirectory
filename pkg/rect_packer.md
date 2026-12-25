@@ -2,7 +2,7 @@
 
 > Pack rects into bigger rect
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rect_packer.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rect_packer.html)
 
 [Repository](https://github.com/yglukhov/rect_packer) · [Manifest](https://github.com/yglukhov/rect_packer/blob/HEAD/rect_packer.nimble)
 

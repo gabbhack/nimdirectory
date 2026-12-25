@@ -2,7 +2,7 @@
 
 > Pure Nim XML parser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xml.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xml.html)
 
 [Repository](https://github.com/ba0f3/xml.nim) · [Manifest](https://github.com/ba0f3/xml.nim/blob/HEAD/xml.nimble)
 

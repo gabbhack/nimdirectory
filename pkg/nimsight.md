@@ -2,7 +2,7 @@
 
 > LSP implementation for Nim based on \`nim check\`
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimsight.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsight.html)
 
 [Repository](https://github.com/ire4ever1190/nimsight) · [Manifest](https://github.com/ire4ever1190/nimsight/blob/HEAD/nimsight.nimble)
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimsight](https://nimble.eu.org/pkg/nimsight.md) | Selected | 0.2.0 | >= 2.2.4 | MIT | 2026-12-01 | 0
-[nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md) | #lsp | v1.18.0 | >= 2.4.4 | MIT | 2026-12-23 | 0
+[nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md) | #lsp | v1.18.0 | >= 2.4.4 | MIT | 2026-12-24 | 0
 [lasm](https://nimble.eu.org/pkg/lasm.md) | #lsp | — | >= 2.0.2 | MIT | 2026-07-22 | 0
 [nimlsp](https://nimble.eu.org/pkg/nimlsp.md) | #lsp | v0.4.8 | >= 1.0.0 | MIT | 2026-11-17 | 1
 

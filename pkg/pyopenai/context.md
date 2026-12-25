@@ -2,7 +2,7 @@
 
 > An attempt to reimplement python OpenAI API bindings in nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pyopenai.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pyopenai.html)
 
 [Repository](https://github.com/jaredmontoya/pyopenai) · [Manifest](https://github.com/jaredmontoya/pyopenai/blob/HEAD/pyopenai.nimble)
 

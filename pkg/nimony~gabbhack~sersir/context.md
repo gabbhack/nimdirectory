@@ -2,7 +2,7 @@
 
 > Format-independent serialization for Nimony. Static codecs, optional NIF derive and adapter conformance tests.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.html)
 
 Declared Nimony (Nim 3) support.
 

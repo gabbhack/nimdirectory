@@ -2,7 +2,7 @@
 
 > A tiny static file web server.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimhttpd.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimhttpd.html)
 
 [Repository](https://git.sr.ht/~h3rald/nimhttpd) · [Manifest](https://git.sr.ht/~h3rald/nimhttpd/tree/HEAD/item/nimhttpd.nimble) · [Website](https://h3rald.com/nimhttpd)
 

@@ -2,7 +2,7 @@
 
 > Wrapper over the getdns API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/getdns.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/getdns.html)
 
 [Repository](https://git.sr.ht/~ehmry/getdns-nim) · [Manifest](https://git.sr.ht/~ehmry/getdns-nim/tree/HEAD/item/getdns.nimble) · [Website](https://getdnsapi.net/)
 

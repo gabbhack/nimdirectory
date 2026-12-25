@@ -2,7 +2,7 @@
 
 > AJAX wrapper for nim js backend.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ajax.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ajax.html)
 
 [Repository](https://github.com/stisa/ajax) · [Manifest](https://github.com/stisa/ajax/blob/HEAD/ajax.nimble) · [Website](https://stisa.space/ajax/)
 

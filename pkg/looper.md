@@ -2,7 +2,7 @@
 
 > for loop macros
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/looper.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/looper.html)
 
 [Repository](https://github.com/planetis-m/looper) · [Manifest](https://github.com/planetis-m/looper/blob/HEAD/looper.nimble)
 

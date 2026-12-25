@@ -2,7 +2,7 @@
 
 > Simple DNS server for local development.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lodns.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lodns.html)
 
 [Repository](https://github.com/vandot/lodns) · [Manifest](https://github.com/vandot/lodns/blob/HEAD/lodns.nimble)
 

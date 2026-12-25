@@ -2,7 +2,7 @@
 
 > Game Boy Advance image conversion library and more
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/trick.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/trick.html)
 
 [Repository](https://github.com/exelotl/trick) · [Manifest](https://github.com/exelotl/trick/blob/HEAD/trick.nimble) · [External documentation](https://exelotl.github.io/trick/trick.html)
 

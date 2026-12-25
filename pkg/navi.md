@@ -2,7 +2,7 @@
 
 > An HTTP client with HTTP/1.1, HTTP/2, TLS and WebSocket support
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/navi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/navi.html)
 
 [Repository](https://github.com/cryo2010/nim-navi) · [Manifest](https://github.com/cryo2010/nim-navi/blob/HEAD/navi.nimble)
 

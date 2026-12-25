@@ -2,7 +2,7 @@
 
 > Bindings for Simple and Fast Multimedia Library (through CSFML)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/csfml.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/csfml.html)
 
 [Repository](https://github.com/oprypin/nim-csfml) · [Manifest](https://github.com/oprypin/nim-csfml/blob/HEAD/csfml.nimble)
 

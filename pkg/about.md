@@ -2,7 +2,7 @@
 
 > Executable for finding information about programs in PATH
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/about.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/about.html)
 
 [Repository](https://github.com/aleandros/about) · [Manifest](https://github.com/aleandros/about/blob/HEAD/about.nimble)
 

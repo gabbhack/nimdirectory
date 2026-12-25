@@ -2,7 +2,7 @@
 
 > nmi display animations aimed to correct users who accidentally enter nmi instead of nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nmi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nmi.html)
 
 [Repository](https://github.com/jiro4989/nmi) · [Manifest](https://github.com/jiro4989/nmi/blob/HEAD/nmi.nimble)
 

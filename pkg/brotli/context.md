@@ -2,7 +2,7 @@
 
 > Brotli compression & decompression for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/brotli.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/brotli.html)
 
 [Repository](https://github.com/neroist/brotli) · [Manifest](https://github.com/neroist/brotli/blob/HEAD/brotli.nimble) · [External documentation](https://neroist.github.io/brotli)
 

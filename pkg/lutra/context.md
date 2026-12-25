@@ -2,7 +2,7 @@
 
 > A Nim-only bare-metal stack for microcontrollers
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lutra.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lutra.html)
 
 [Repository](https://github.com/Lutra-Nim/Lutra) · [Manifest](https://github.com/Lutra-Nim/Lutra/blob/HEAD/lutra.nimble)
 

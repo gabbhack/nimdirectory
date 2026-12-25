@@ -2,7 +2,7 @@
 
 > full-featured pure Nim UI toolkit based on Cocoa
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/merenda.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/merenda.html)
 
 [Repository](https://github.com/elcritch/merenda) · [Manifest](https://github.com/elcritch/merenda/blob/HEAD/merenda.nimble)
 
@@ -21,7 +21,7 @@ Nimble: `nimble install merenda` · Atlas: `atlas use merenda`
 - Pre-release: v0.40.1
 - Requires Nim: >= 2.4.4
 - Last commit date: 2026-12-24
-- Stars: 46
+- Stars: 47
 - Documentation: unavailable
 
 Tags: [gui](https://nimble.eu.org/categories/gui.md), [ui](https://nimble.eu.org/categories/ui.md), [desktop](https://nimble.eu.org/categories/desktop.md), [cocoa](https://nimble.eu.org/categories/cocoa.md), [gnustep](https://nimble.eu.org/categories/gnustep.md), [openstep](https://nimble.eu.org/categories/openstep.md), [graphical-user-interface](https://nimble.eu.org/categories/graphical-user-interface.md), [themes](https://nimble.eu.org/categories/themes.md)

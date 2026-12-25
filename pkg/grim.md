@@ -2,7 +2,7 @@
 
 > Graphs in nim!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/grim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/grim.html)
 
 [Repository](https://github.com/ebran/grim) · [Manifest](https://github.com/ebran/grim/blob/HEAD/grim.nimble)
 

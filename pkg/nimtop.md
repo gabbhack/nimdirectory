@@ -2,7 +2,7 @@
 
 > Fast and multiplatform htop-like system-monitor with Vi-keybindings
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimtop.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimtop.html)
 
 [Repository](https://github.com/meenbeese/nimtop) · [Manifest](https://github.com/meenbeese/nimtop/blob/HEAD/nimtop.nimble)
 

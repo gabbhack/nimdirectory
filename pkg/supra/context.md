@@ -2,7 +2,7 @@
 
 > CLI tool for managing Supranim projects
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/supra.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/supra.html)
 
 [Repository](https://github.com/supranim/supra) · [Manifest](https://github.com/supranim/supra/blob/HEAD/supra.nimble)
 

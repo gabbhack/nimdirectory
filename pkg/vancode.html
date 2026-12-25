@@ -256,34 +256,38 @@
     <figure class="chart">
       <figcaption>Stars over time <span>Peak: 7</span></figcaption>
       <p>Observed GitHub star count by day (UTC).</p>
-      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars over time. Peak: 7. Values below.">
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars over time. Peak: 7. Values below.">
         
           <rect x="1" y="0" width="8" height="100"><title>2026-12-23: 7</title></rect>
         
           <rect x="11" y="0" width="8" height="100"><title>2026-12-24: 7</title></rect>
         
+          <rect x="21" y="0" width="8" height="100"><title>2026-12-25: 7</title></rect>
+        
       </svg>
-      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-25</span></div>
       <details>
         <summary>Show values</summary>
-        <dl><dt>2026-12-23</dt><dd>7</dd><dt>2026-12-24</dt><dd>7</dd></dl>
+        <dl><dt>2026-12-23</dt><dd>7</dd><dt>2026-12-24</dt><dd>7</dd><dt>2026-12-25</dt><dd>7</dd></dl>
       </details>
     </figure>
   
     <figure class="chart">
       <figcaption>Forks over time <span>Peak: 0</span></figcaption>
       <p>Observed GitHub fork count by day (UTC).</p>
-      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Forks over time. Peak: 0. Values below.">
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Forks over time. Peak: 0. Values below.">
         
           <rect x="1" y="100" width="8" height="0"><title>2026-12-23: 0</title></rect>
         
           <rect x="11" y="100" width="8" height="0"><title>2026-12-24: 0</title></rect>
         
+          <rect x="21" y="100" width="8" height="0"><title>2026-12-25: 0</title></rect>
+        
       </svg>
-      <div class="axis"><span>2026-12-23</span><span>2026-12-24</span></div>
+      <div class="axis"><span>2026-12-23</span><span>2026-12-25</span></div>
       <details>
         <summary>Show values</summary>
-        <dl><dt>2026-12-23</dt><dd>0</dd><dt>2026-12-24</dt><dd>0</dd></dl>
+        <dl><dt>2026-12-23</dt><dd>0</dd><dt>2026-12-24</dt><dd>0</dd><dt>2026-12-25</dt><dd>0</dd></dl>
       </details>
     </figure>
   
@@ -572,7 +576,7 @@ ship; unchecked items are ordered roughly by priority within each group.</p>
 <li><input checked disabled="disabled" type="checkbox" /> Optimizing tier passes: move elimination, dead-code elimination, and constant hoisting</li>
 <li><input checked disabled="disabled" type="checkbox" /> Leaf inlining for small straight-line callees (bounded instr/frame budget, depth 1)</li>
 <li><input checked disabled="disabled" type="checkbox" /> Monomorphic direct calls in optimized code, with polymorphic sites staying compiled via a dynamic-call fallback</li>
-<li><input checked disabled="disabled" type="checkbox" /> Pure intrinsic inlining via the host classifier hook (<code>floor</code>, <code>ceil</code>, <code>abs</code>, <code>sqrt</code>, string <code>charCodeAt</code>/<code>charAt</code>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Pure intrinsic inlining via the host classifier hook (<code>floor</code>, <code>ceil</code>, <code>abs</code>, <code>sqrt</code>, <code>round</code> (half away from zero), <code>trunc</code>, string <code>charCodeAt</code>/<code>charAt</code>)</li>
 <li><input checked disabled="disabled" type="checkbox" /> Loop OSR for the optimizing tier, including nested loops and live-in materialization from the canonical frame</li>
 <li><input checked disabled="disabled" type="checkbox" /> Unboxed fast entry for self-recursive numeric functions, plus tail calls as jumps to a shared restart path</li>
 <li><input checked disabled="disabled" type="checkbox" /> String operations in the optimizing tier: concat, index, <code>charCodeAt</code>, with inline rope allocation and safepoint root sync</li>
@@ -583,13 +587,14 @@ ship; unchecked items are ordered roughly by priority within each group.</p>
 <li><input checked disabled="disabled" type="checkbox" /> Closures in the optimizing tier (<code>opNewFunction</code>, capture load/store, env scopes) via runtime helpers with full prototype-chain capture semantics</li>
 <li><input checked disabled="disabled" type="checkbox" /> Extension opcodes in the optimizing tier as deopt barriers: the conventional operand slots (a/b, plus an <code>imm</code>-encoded slot when in range) are recorded as uses, and Baseline executes the op at the exact pc</li>
 <li><input checked disabled="disabled" type="checkbox" /> CSE and LICM for pure arithmetic operations (dominator-ordered common-subexpression elimination; loop-invariant hoisting into the unique entry predecessor for dominated uses)</li>
-<li><input disabled="disabled" type="checkbox" /> Bounds- and check-elimination and induction strength reduction in loops</li>
+<li><input checked disabled="disabled" type="checkbox" /> Int32 specialization in the optimizing tier: feedback-gated guarded int arithmetic/comparison ops (<code>otInt32</code>) with overflow exits to Baseline, integral-double loop values included via a non-integral poison flag; disabled inside inlined bodies and self-recursive fast-entry functions</li>
+<li><input checked disabled="disabled" type="checkbox" /> Bounds- and check-elimination in loops: raw-int index paths for integral-typed indices, and length-compare elimination when the loop condition proves <code>phi &lt; ioGetLength(base)</code> for a nonneg induction phi (kind/hole checks retained)</li>
+<li><input disabled="disabled" type="checkbox" /> Induction strength reduction in loops</li>
 <li><input disabled="disabled" type="checkbox" /> Broader inlining: multi-block callees, callees with loops, and nesting depth above 1</li>
 <li><input checked disabled="disabled" type="checkbox" /> Optimizing-tier call coverage: unlearned call sites resolve dynamically and learn their monomorphic IC at runtime (instead of declining the whole function), receiver-<code>this</code> calls compile in the optimizing tier, and host-function cells invoke directly from the dynamic helper</li>
 <li><input disabled="disabled" type="checkbox" /> Polymorphic inline-cache stubs for multi-target call sites</li>
 <li><input disabled="disabled" type="checkbox" /> More pure intrinsic classifications for common host builtins (rounding, string and array methods)</li>
 <li><input disabled="disabled" type="checkbox" /> Full cross-block register allocation (currently stack spills plus block-local double allocation)</li>
-<li><input disabled="disabled" type="checkbox" /> Background (off-thread) compilation instead of synchronous tier-up on the hot path</li>
 <li><input disabled="disabled" type="checkbox" /> Dictionary-mode shapes for very large objects (layout reserved, not yet implemented)</li>
 </ul>
 <h3 id="readme-frontend">Frontend</h3>
@@ -616,7 +621,6 @@ ship; unchecked items are ordered roughly by priority within each group.</p>
 <li><input checked disabled="disabled" type="checkbox" /> Embeddable C ABI (<code>libvancode</code>, static or shared, built <code>--mm:none</code>) with a friendly C header</li>
 <li><input checked disabled="disabled" type="checkbox" /> Native addon support: host-function cells exportable from <code>.addon</code> shared libraries</li>
 <li><input disabled="disabled" type="checkbox" /> Generational or incremental collection for large long-lived heaps</li>
-<li><input disabled="disabled" type="checkbox" /> An FTL-style third optimizing tier, only if future profiles justify it</li>
 </ul>
 <h2 id="readme-whats-included">What's included</h2>
 <h3 id="readme-codegen-prebuilt-operations">Codegen prebuilt operations</h3>
@@ -656,7 +660,7 @@ Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 16:49 UTC</span>
+        <span>Index updated 2026-12-25 06:01 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

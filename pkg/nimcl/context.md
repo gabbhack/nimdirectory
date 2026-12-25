@@ -2,7 +2,7 @@
 
 > High level wrapper over OpenCL
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimcl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcl.html)
 
 [Repository](https://github.com/SciNim/nimcl) · [Manifest](https://github.com/SciNim/nimcl/blob/HEAD/nimcl.nimble) · [Website](https://github.com/andreaferretti/nimcl)
 

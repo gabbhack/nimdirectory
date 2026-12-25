@@ -2,7 +2,7 @@
 
 > CLI argument parser, featureful wrapper over std/parseopt
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cozycliparser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cozycliparser.html)
 
 [Repository](https://github.com/indiscipline/cozycliparser) · [Manifest](https://github.com/indiscipline/cozycliparser/blob/HEAD/cozycliparser.nimble) · [External documentation](https://indiscipline.github.io/cozycliparser/)
 

@@ -2,7 +2,7 @@
 
 > Futhark generated wrapper around libcapstone
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libcapstone.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libcapstone.html)
 
 [Repository](https://github.com/m4ul3r/libcapstone-nim) · [Manifest](https://github.com/m4ul3r/libcapstone-nim/blob/HEAD/libcapstone.nimble)
 

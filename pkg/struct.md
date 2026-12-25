@@ -2,7 +2,7 @@
 
 > Python-like 'struct' for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/struct.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/struct.html)
 
 [Repository](https://github.com/OpenSystemsLab/struct.nim) · [Manifest](https://github.com/OpenSystemsLab/struct.nim/blob/HEAD/struct.nimble)
 

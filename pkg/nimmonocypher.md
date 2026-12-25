@@ -2,7 +2,7 @@
 
 > monocypher wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimmonocypher.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimmonocypher.html)
 
 [Repository](https://github.com/genotrance/nimmonocypher) · [Manifest](https://github.com/genotrance/nimmonocypher/blob/HEAD/nimmonocypher.nimble)
 

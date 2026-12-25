@@ -2,7 +2,7 @@
 
 > Neverwinter Nights 1 data accessor library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/neverwinter.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/neverwinter.html)
 
 [Repository](https://github.com/niv/neverwinter.nim) · [Manifest](https://github.com/niv/neverwinter.nim/blob/HEAD/neverwinter.nimble)
 

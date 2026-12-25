@@ -2,7 +2,7 @@
 
 > Template generator for gester
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nim_exodus.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim_exodus.html)
 
 [Repository](https://github.com/shinriyo/nim_exodus) · [Manifest](https://github.com/shinriyo/nim_exodus/blob/HEAD/exodus.nimble)
 

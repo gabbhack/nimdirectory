@@ -2,7 +2,7 @@
 
 > Fetch and optionally save AI-generated faces from thispersondoesnotexist.com
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tpdne.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tpdne.html)
 
 [Repository](https://github.com/n3mu3lw/tpdne) · [Manifest](https://github.com/n3mu3lw/tpdne/blob/HEAD/tpdne.nimble) · [Website](https://github.com/nemuelw/tpdne)
 

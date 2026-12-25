@@ -2,7 +2,7 @@
 
 > handy syntax sugars like \`impExp\`
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/handy_sugars.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/handy_sugars.html)
 
 [Repository](https://github.com/nimpylib/handy_sugars) · [Manifest](https://github.com/nimpylib/handy_sugars/blob/HEAD/handy_sugars.nimble) · [External documentation](https://handy-sugars.nimpylib.org/)
 

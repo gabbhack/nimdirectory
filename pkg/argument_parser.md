@@ -2,7 +2,7 @@
 
 > Provides a complex command-line parser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/argument_parser.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/argument_parser.html)
 
 [Repository](https://github.com/Xe/argument_parser) · [Manifest](https://github.com/Xe/argument_parser/blob/HEAD/argument_parser.nimble)
 

@@ -2,7 +2,7 @@
 
 > FastQ and Fasta readers for NIM
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fastx_reader.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fastx_reader.html)
 
 [Repository](https://github.com/ahcm/fastx_reader) · [Manifest](https://github.com/ahcm/fastx_reader/blob/HEAD/fastx_reader.nimble)
 

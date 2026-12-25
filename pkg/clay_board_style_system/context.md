@@ -2,7 +2,7 @@
 
 > A CSS-inspired primitive engine for native GUI toolkits.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/clay_board_style_system.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/clay_board_style_system.html)
 
 [Repository](https://github.com/puffball1567/clay-board-style-system) · [Manifest](https://github.com/puffball1567/clay-board-style-system/blob/HEAD/clay_board_style_system.nimble)
 

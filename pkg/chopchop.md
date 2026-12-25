@@ -2,7 +2,7 @@
 
 > High-level browser automation library around Chrome DevTools Protocol
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chopchop.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chopchop.html)
 
 [Repository](https://github.com/openpeeps/chopchop) · [Manifest](https://github.com/openpeeps/chopchop/blob/HEAD/chopchop.nimble) · [Website](https://github.com/georgelemon/chopchop)
 

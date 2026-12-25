@@ -2,7 +2,7 @@
 
 > NJSDB - Nim JSON SQLite Database - A simple NoSQL JSON document database
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/njsdb.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/njsdb.html)
 
 [Repository](https://github.com/bung87/njsdb) · [Manifest](https://github.com/bung87/njsdb/blob/HEAD/njsdb.nimble) · [Website](https://github.com/bung87/nim-simpledb)
 

@@ -2,7 +2,7 @@
 
 > A random variable generating library for nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/randgen.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/randgen.html)
 
 [Repository](https://github.com/YesDrX/randgen) · [Manifest](https://github.com/YesDrX/randgen/blob/HEAD/randgen.nimble) · [Website](https://yesdrx.github.io/randgen/) · [External documentation](https://yesdrx.github.io/randgen/)
 

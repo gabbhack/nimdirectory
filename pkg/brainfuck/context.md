@@ -2,7 +2,7 @@
 
 > A brainfuck interpreter and compiler
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/brainfuck.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/brainfuck.html)
 
 [Repository](https://github.com/def-/nim-brainfuck) · [Manifest](https://github.com/def-/nim-brainfuck/blob/HEAD/brainfuck.nimble)
 

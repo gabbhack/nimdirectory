@@ -2,7 +2,7 @@
 
 > A FUSE binding for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fuse.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fuse.html)
 
 [Repository](https://github.com/akiradeveloper/nim-fuse) · [Manifest](https://github.com/akiradeveloper/nim-fuse/blob/HEAD/fuse.nimble)
 

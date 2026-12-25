@@ -2,7 +2,7 @@
 
 > Implementation of Unix crypt with support for Crypt-MD5, Crypt-SHA256 and Crypt-SHA512
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypt.html)
 
 [Repository](https://github.com/napalu/nimcrypt) · [Manifest](https://github.com/napalu/nimcrypt/blob/HEAD/nimcrypt.nimble) · [External documentation](https://github.com/napalu/nimcrypt)
 

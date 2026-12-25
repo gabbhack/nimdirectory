@@ -2,7 +2,7 @@
 
 > A full-featured wrapper for the GTK4 library in the Nim programming language
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libGTK4.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libGTK4.html)
 
 [Repository](https://github.com/Balans097/libGTK4) · [Manifest](https://github.com/Balans097/libGTK4/blob/HEAD/libGTK4.nimble)
 

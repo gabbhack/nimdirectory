@@ -2,7 +2,7 @@
 
 > Makes using libcurl efficiently easy
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/curly.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/curly.html)
 
 [Repository](https://github.com/guzba/curly) · [Manifest](https://github.com/guzba/curly/blob/HEAD/curly.nimble)
 

@@ -2,7 +2,7 @@
 
 > Gura Configuration Language for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gura.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gura.html)
 
 [Repository](https://github.com/khchen/gura) · [Manifest](https://github.com/khchen/gura/blob/HEAD/gura.nimble)
 

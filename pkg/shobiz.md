@@ -2,7 +2,7 @@
 
 > Simple structured console messages for Nim applications.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/shobiz.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shobiz.html)
 
 [Repository](https://github.com/logavanc/shobiz) · [Manifest](https://github.com/logavanc/shobiz/blob/HEAD/shobiz.nimble)
 

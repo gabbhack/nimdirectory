@@ -2,7 +2,7 @@
 
 > webidl to Nim bindings generator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/webidl2nim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/webidl2nim.html)
 
 [Repository](https://github.com/ASVIEST/webidl2nim) · [Manifest](https://github.com/ASVIEST/webidl2nim/blob/HEAD/webidl2nim.nimble)
 

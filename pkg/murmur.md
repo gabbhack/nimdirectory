@@ -2,7 +2,7 @@
 
 > MurmurHash in pure Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/murmur.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/murmur.html)
 
 [Repository](https://github.com/olahol/nimrod-murmur)
 

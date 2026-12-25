@@ -2,7 +2,7 @@
 
 > Standalone WebRTC Data Channels, WebRTC Media Transport, and WebSockets
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libdatachannel.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libdatachannel.html)
 
 [Repository](https://github.com/nimbase/libdatachannel-nim) · [Manifest](https://github.com/nimbase/libdatachannel-nim/blob/HEAD/libdatachannel.nimble)
 

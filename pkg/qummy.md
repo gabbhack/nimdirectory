@@ -2,7 +2,7 @@
 
 > Multithreaded HTTP + WebSocket server (maintained fork of mummy)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/qummy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/qummy.html)
 
 [Repository](https://github.com/qouver/qummy) · [Manifest](https://github.com/qouver/qummy/blob/HEAD/qummy.nimble)
 

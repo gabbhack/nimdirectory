@@ -2,7 +2,7 @@
 
 > Cozy Task Pool for threaded concurrency based on tasks and channels.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cozytaskpool.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cozytaskpool.html)
 
 [Repository](https://github.com/indiscipline/cozytaskpool) · [Manifest](https://github.com/indiscipline/cozytaskpool/blob/HEAD/cozytaskpool.nimble)
 

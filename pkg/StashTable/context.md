@@ -2,7 +2,7 @@
 
 > Concurrent hash table
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/StashTable.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/StashTable.html)
 
 [Repository](https://github.com/olliNiinivaara/StashTable) · [Manifest](https://github.com/olliNiinivaara/StashTable/blob/HEAD/stashtable.nimble) · [External documentation](https://htmlpreview.github.io/?https://github.com/olliNiinivaara/StashTable/blob/master/src/stashtable.html)
 

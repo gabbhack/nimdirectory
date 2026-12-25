@@ -2,7 +2,7 @@
 
 > Library for parsing, stringifying, reading, and writing CSV (comma separated value) files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/csv.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/csv.html)
 
 [Repository](https://github.com/achesak/nim-csv) · [Manifest](https://github.com/achesak/nim-csv/blob/HEAD/csv.nimble)
 

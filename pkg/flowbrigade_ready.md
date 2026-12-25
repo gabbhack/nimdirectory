@@ -2,7 +2,7 @@
 
 > ready Redis client bridge for FlowBrigade rate limiting.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade_ready.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade_ready.html)
 
 [Repository](https://github.com/puffball1567/flowbrigade) · [Manifest](https://github.com/puffball1567/flowbrigade/blob/HEAD/packages/flowbrigade_ready/flowbrigade_ready.nimble) · [Website](https://github.com/puffball1567/flowbrigade/tree/main/packages/flowbrigade_ready)
 

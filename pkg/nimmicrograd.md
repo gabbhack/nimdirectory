@@ -2,7 +2,7 @@
 
 > Nim implementation of micrograd autograd engine.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimmicrograd.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimmicrograd.html)
 
 [Repository](https://github.com/soheil555/nimmicrograd)
 

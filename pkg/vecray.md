@@ -2,7 +2,7 @@
 
 > 2d/3d array and vector types with basic math for them
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vecray.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vecray.html)
 
 [Repository](https://github.com/morganholly/vecray) · [Manifest](https://github.com/morganholly/vecray/blob/HEAD/vecray.nimble)
 

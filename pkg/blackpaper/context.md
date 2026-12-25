@@ -2,7 +2,7 @@
 
 > A simple Password Strength Estimator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/blackpaper.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/blackpaper.html)
 
 [Repository](https://github.com/openpeeps/blackpaper) · [Manifest](https://github.com/openpeeps/blackpaper/blob/HEAD/blackpaper.nimble)
 

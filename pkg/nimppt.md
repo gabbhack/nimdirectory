@@ -2,7 +2,7 @@
 
 > A simple and elegant presentation generator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimppt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimppt.html)
 
 [Repository](https://github.com/HUSKI3/Nimppt) · [Manifest](https://github.com/HUSKI3/Nimppt/blob/HEAD/nimppt.nimble)
 

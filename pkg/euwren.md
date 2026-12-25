@@ -2,7 +2,7 @@
 
 > High-level Wren wrapper
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/euwren.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/euwren.html)
 
 [Repository](https://github.com/liquidev/euwren) · [Manifest](https://github.com/liquidev/euwren/blob/HEAD/euwren.nimble) · [Website](https://github.com/liquid600pgm/euwren)
 

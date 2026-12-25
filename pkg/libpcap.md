@@ -2,7 +2,7 @@
 
 > A wrapper for the libpcap library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libpcap.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libpcap.html)
 
 [Repository](https://github.com/praetoriannero/libpcap) · [Manifest](https://github.com/praetoriannero/libpcap/blob/HEAD/libpcap.nimble) · [Website](https://github.com/praetoriannero/nim_libpcap)
 

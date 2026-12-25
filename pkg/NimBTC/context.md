@@ -2,7 +2,7 @@
 
 > A BTC RPC Wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/NimBTC.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/NimBTC.html)
 
 [Repository](https://git.dog/Caroline/NimBTC)
 

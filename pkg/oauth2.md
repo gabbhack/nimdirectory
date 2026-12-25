@@ -2,7 +2,7 @@
 
 > A comprehensive OAuth2 library for Nim with support for multiple grant types, PKCE (RFC 7636), and token management utilities.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/oauth2.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/oauth2.html)
 
 [Repository](https://github.com/Niminem/OAuth2) · [Manifest](https://github.com/Niminem/OAuth2/blob/HEAD/oauth2.nimble) · [Website](https://github.com/Niminem/oauth2)
 

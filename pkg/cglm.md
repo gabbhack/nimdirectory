@@ -2,7 +2,7 @@
 
 > Nim wrapper for cglm, an optimized 3D math library written in C99
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cglm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cglm.html)
 
 [Repository](https://github.com/Niminem/cglm) · [Manifest](https://github.com/Niminem/cglm/blob/HEAD/cglm.nimble)
 

@@ -2,7 +2,7 @@
 
 > Human friendly DateTime string representations, seconds to millenniums.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/datetime2human.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/datetime2human.html)
 
 [Repository](https://github.com/juancarlospaco/nim-datetime2human) · [Manifest](https://github.com/juancarlospaco/nim-datetime2human/blob/HEAD/datetime2human.nimble)
 

@@ -2,7 +2,7 @@
 
 > Serial library for Windows.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/winserial.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/winserial.html)
 
 [Repository](https://github.com/bunkford/winserial) · [Manifest](https://github.com/bunkford/winserial/blob/HEAD/winserial.nimble) · [External documentation](https://bunkford.github.io/winserial/winserial.html)
 

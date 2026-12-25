@@ -2,7 +2,7 @@
 
 > Nim wrapper for the Chromium Embedded Framework
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimCEF.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimCEF.html)
 
 [Repository](https://github.com/jangko/nimCEF) · [Manifest](https://github.com/jangko/nimCEF/blob/HEAD/nimCEF.nimble)
 

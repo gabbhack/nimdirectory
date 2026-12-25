@@ -2,7 +2,7 @@
 
 > A Nim wrapper for the JACK client-side C API aka libjack
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jacket.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jacket.html)
 
 [Repository](https://github.com/SpotlightKid/jacket) · [Manifest](https://github.com/SpotlightKid/jacket/blob/HEAD/jacket.nimble)
 

@@ -2,7 +2,7 @@
 
 > A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/Neel.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Neel.html)
 
 [Repository](https://github.com/Niminem/Neel) · [Manifest](https://github.com/Niminem/Neel/blob/HEAD/neel.nimble)
 

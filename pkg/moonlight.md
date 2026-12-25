@@ -2,7 +2,7 @@
 
 > Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/moonlight.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/moonlight.html)
 
 [Repository](https://github.com/akvilary/moonlight) · [Manifest](https://github.com/akvilary/moonlight/blob/HEAD/moonlight.nimble)
 

@@ -2,7 +2,7 @@
 
 > Plotting tool using NiGui
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nmiline.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nmiline.html)
 
 [Repository](https://github.com/Lintfy/NmiLine) · [Manifest](https://github.com/Lintfy/NmiLine/blob/HEAD/nmiline.nimble) · [Website](https://github.com/mzteruru52/NmiLine)
 

@@ -2,7 +2,7 @@
 
 > Secure Hash Algorithm - 2, \[224, 256, 384, and 512 bits\]
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimSHA2.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimSHA2.html)
 
 [Repository](https://github.com/jangko/nimSHA2) · [Manifest](https://github.com/jangko/nimSHA2/blob/HEAD/nimSHA2.nimble)
 

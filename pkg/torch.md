@@ -2,7 +2,7 @@
 
 > A nim flavor of pytorch
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/torch.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/torch.html)
 
 [Repository](https://github.com/sinkingsugar/nimtorch) · [Manifest](https://github.com/sinkingsugar/nimtorch/blob/HEAD/torch.nimble) · [Website](https://github.com/fragcolor-xyz/nimtorch)
 

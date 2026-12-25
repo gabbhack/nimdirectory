@@ -2,7 +2,7 @@
 
 > Syntactical sugar that's too sweet for the Nim standard library.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/shakar.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shakar.html)
 
 [Repository](https://github.com/ferus-web/shakar) · [Manifest](https://github.com/ferus-web/shakar/blob/HEAD/shakar.nimble)
 

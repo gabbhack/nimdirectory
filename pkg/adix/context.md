@@ -2,7 +2,7 @@
 
 > An Adaptive Index Library For Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/adix.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/adix.html)
 
 [Repository](https://github.com/c-blake/adix) · [Manifest](https://github.com/c-blake/adix/blob/HEAD/adix.nimble)
 

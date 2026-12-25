@@ -2,7 +2,7 @@
 
 > metal bindings
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/metalx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/metalx.html)
 
 [Repository](https://github.com/elcritch/metalx) · [Manifest](https://github.com/elcritch/metalx/blob/HEAD/metalx.nimble)
 

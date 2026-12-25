@@ -2,7 +2,7 @@
 
 > Nim wrapper for distorm3 - Powerful Disassembler Library For x86/AMD64
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/distorm3.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/distorm3.html)
 
 [Repository](https://github.com/ba0f3/distorm3.nim) · [Manifest](https://github.com/ba0f3/distorm3.nim/blob/HEAD/distorm3.nimble)
 

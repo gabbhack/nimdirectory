@@ -2,7 +2,7 @@
 
 > ForestDB is fast key-value storage engine that is based on a Hierarchical B+-Tree based Trie, or HB+-Trie.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/forestdb.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/forestdb.html)
 
 [Repository](https://github.com/nimscale/forestdb)
 

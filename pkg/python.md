@@ -2,7 +2,7 @@
 
 > Wrapper to interface with Python interpreter
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/python.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/python.html)
 
 [Repository](https://github.com/nim-lang/python) · [Manifest](https://github.com/nim-lang/python/blob/HEAD/python.nimble)
 

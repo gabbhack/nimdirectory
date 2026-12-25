@@ -2,7 +2,7 @@
 
 > Twitter bot for fetching flickr images with tags
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/flickr_image_bot.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flickr_image_bot.html)
 
 [Repository](https://github.com/snus-kin/flickr-image-bot) · [Manifest](https://github.com/snus-kin/flickr-image-bot/blob/HEAD/flickr_image_bot.nimble)
 

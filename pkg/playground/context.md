@@ -2,7 +2,7 @@
 
 > Web-based playground for testing Nim code.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/playground.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/playground.html)
 
 [Repository](https://github.com/theduke/nim-playground) · [Manifest](https://github.com/theduke/nim-playground/blob/HEAD/playground.nimble)
 
