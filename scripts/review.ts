@@ -1,3 +1,4 @@
+import { DomUtils, parseDocument } from 'htmlparser2';
 import { bar, columns, crown, key, months, network, total } from './review-charts.ts';
 import { shift } from './insights-data.ts';
 import { number, percentage } from './insights-pages.ts';
@@ -29,7 +30,8 @@ function chapters(r: Review, live: ReadonlySet<string>) {
   ) {
     const graphic = `<figure class="rv-chart"><figcaption>${caption}</figcaption>${chart}<div class="rv-note">${note}</div></figure>`;
     const html = `<section class="rv-story" id="${id}"><div><h2>${esc(headline)}</h2><p>${body}</p><p>${more}</p></div>${graphic}</section>`;
-    items.push({ id, label, headline, html, graphic, description: headline + '. ' + body.replace(/<[^>]+>/g, '') });
+    const description = headline + '. ' + DomUtils.textContent(parseDocument(body));
+    items.push({ id, label, headline, html, graphic, description });
   }
   function paired(label: string, rows: Review['releases'], color: string) {
     for (const year of [0, 1] as const)
