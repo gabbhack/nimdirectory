@@ -5,7 +5,7 @@ import type { Example } from './discover-examples.ts';
 import type * as Discovery from './discover.ts';
 import { fullCatalog, initialCatalog, type Package } from './search/catalog.ts';
 import { search, type Hit, type View } from './search/providers.ts';
-import { card, deferExcerpt, excerpt, number, visible } from './search/render.ts';
+import { addSymbol, card, deferExcerpt, excerpt, number, trackKeyboardFocus, visible } from './search/render.ts';
 import { completions } from './search/suggestions.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
@@ -47,15 +47,18 @@ async function appendBatch(size = batchSize, repaint = false) {
   const cards = matches.slice(start, start + size).map((pkg, i) => {
     if ('code' in pkg) return discover.exampleCard(pkg, byId.get(pkg.package));
     if ('signature' in pkg) return discover.symbolCard(pkg);
-    if (focused && focused.dataset.package === pkg.id) return focused;
-    const row = card(pkg, {
-      term,
-      readme: view === 'readme',
-      version: version.value,
-      nimony: params.get('nimony') === '1',
-      textHits,
-      apiHits,
-    });
+    const row =
+      focused && focused.dataset.package === pkg.id
+        ? focused
+        : card(pkg, {
+            term,
+            readme: view === 'readme',
+            version: version.value,
+            nimony: params.get('nimony') === '1',
+            textHits,
+          });
+    const symbol = apiHits.get(pkg.id);
+    if (symbol && view !== 'readme') addSymbol(row, symbol);
     const hit = textHits.get(pkg);
     if (hit && !(view === 'packages' && pkg.name.toLowerCase().startsWith(term))) {
       const query = term;
@@ -185,6 +188,7 @@ async function render(typing = false) {
       let rows = result.packages;
       textHits = result.textHits;
       for (const sym of api ?? result.links ?? []) if (!apiHits.has(sym.id)) apiHits.set(sym.id, sym);
+      const keepVisible = trackKeyboardFocus();
       if (filtered) {
         const counts = (key: 'examples' | 'symbols') =>
           q ? undefined : rows.reduce((sum, p) => sum + (p[key] || 0), 0);
@@ -213,6 +217,7 @@ async function render(typing = false) {
             : '';
       if (warnings.length) status.textContent += ' · ' + warnings.join(' · ');
       const fragments = appendBatch(batchSize, true);
+      keepVisible?.();
       const canSuggest = () =>
         q &&
         suggestNow &&
