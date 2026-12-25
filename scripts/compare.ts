@@ -342,7 +342,7 @@ export function buildCompare({
         </section>
       </div>
     </div>`,
-    { script: '/js/compare-view.js', image: '/previews/compare.jpg' },
+    { script: '/js/compare-view.js' },
   );
   return { packages: featured, panels };
 }

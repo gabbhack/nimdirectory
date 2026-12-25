@@ -8,17 +8,29 @@ import { readJson, snapshotFile, decodeSnapshot } from './snapshot.ts';
 import { catalogId } from './catalog.ts';
 
 const origin = 'https://' + readFileSync('dist/CNAME', 'utf8').trim();
-function checkPreview(html: string, page: string, image: string) {
-  assert(html.includes(`<link rel="canonical" href="${origin}${page}">`), page);
-  assert(html.includes(`<meta property="og:url" content="${origin}${page}">`), page);
-  assert(html.includes(`<meta property="og:image" content="${origin}${image}">`), page);
-  assert(html.includes(`<meta name="twitter:image" content="${origin}${image}">`), page);
-  assert(existsSync('dist' + image), image);
+function checkMetadata(html: string, page: string) {
+  const head = html.split('</head>', 1)[0];
+  const title = head.match(/<title>([^<]+)<\/title>/)?.[1];
+  const description = head.match(/<meta name="description" content="([^"]*)">/)?.[1];
+  assert(title && description !== undefined, page);
+  assert(head.includes(`<link rel="canonical" href="${origin}${page}">`), page);
+  assert(head.includes(`<meta property="og:url" content="${origin}${page}">`), page);
+  assert(head.includes('<meta property="og:type" content="website">'), page);
+  assert(head.includes(`<meta property="og:title" content="${title}">`), page);
+  assert(head.includes(`<meta property="og:description" content="${description}">`), page);
+  assert(head.includes('<meta name="twitter:card" content="summary">'), page);
+  assert(head.includes(`<meta name="twitter:title" content="${title}">`), page);
+  assert(head.includes(`<meta name="twitter:description" content="${description}">`), page);
+  assert.doesNotMatch(head, /(?:property|name)="(?:og|twitter):image/, page);
+  for (const prefix of ['', origin]) {
+    assert(!head.includes(`href="${prefix}/previews/`) && !head.includes(`src="${prefix}/previews/`), page);
+  }
 }
-checkPreview(readFileSync('dist/index.html', 'utf8'), '/', '/previews/directory.jpg');
-checkPreview(readFileSync('dist/about.html', 'utf8'), '/about.html', '/previews/directory.jpg');
+assert(!existsSync('dist/previews'), 'Unexpected link preview files');
+checkMetadata(readFileSync('dist/index.html', 'utf8'), '/');
+checkMetadata(readFileSync('dist/about.html', 'utf8'), '/about.html');
 const analytics = readFileSync('dist/analytics.html', 'utf8');
-checkPreview(analytics, '/analytics.html', '/previews/analytics.jpg');
+checkMetadata(analytics, '/analytics.html');
 const packages: Package[] = JSON.parse(readFileSync('dist/js/packages.json', 'utf8'));
 const initial: { all: Package[]; nimony: Package[]; catalogId: string } = JSON.parse(
   readFileSync('dist/js/initial.json', 'utf8'),
@@ -78,7 +90,7 @@ for (const p of api) {
 }
 const readmes = packages.filter((p) => {
   const html = readFileSync(`dist/pkg/${p.id}.html`, 'utf8');
-  checkPreview(html, `/pkg/${p.id}.html`, `/previews/pkg/${p.id}.jpg`);
+  checkMetadata(html, `/pkg/${p.id}.html`);
   assert(html.includes(`data-pagefind-sort="catalog:${ids.get(p.id)}"`), `Wrong search position: ${p.id}`);
   assert(html.includes(`data-pagefind-filter="catalogId:${initial.catalogId}"`), `Wrong search catalogue: ${p.id}`);
   for (const [, target] of html.matchAll(/href="\/pkg\/([^"/]+)\.html"/g)) {
