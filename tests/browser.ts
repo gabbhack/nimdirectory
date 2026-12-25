@@ -1,5 +1,6 @@
 import type { Package } from '../src/browser/search/catalog.ts';
 import assert from 'node:assert/strict';
+import { crown } from '../scripts/review-charts.ts';
 import { verifyMarkdown } from '../scripts/verify-markdown.ts';
 import { chromium } from 'playwright';
 import { execFileSync, spawn } from 'node:child_process';
@@ -81,6 +82,10 @@ try {
   );
   assert(await $('#more').isHidden());
   assert(await $('#highlights').isVisible());
+  assert(await $('.year-link').isVisible());
+  await $('#filter-panel summary').click();
+  assert(await $('.year-link').isHidden());
+  await $('#filter-panel summary').click();
   assert.equal(await $('#highlights .ranking a').first().getAttribute('href'), '/pkg/canvas.html#releases');
   await page.setViewportSize({ width: 320, height: 800 });
   await $('label[for=rank-1]').tap();
@@ -149,6 +154,7 @@ try {
   assert.equal(await $('form[role=search] input[type=checkbox]').count(), 0);
   await search.fill('canv');
   assert(await $('#highlights').isHidden());
+  assert(await $('.year-link').isHidden());
   await $('#completions li').first().waitFor();
   await search.press('ArrowDown');
   assert.equal(await search.getAttribute('aria-activedescendant'), 'choice-0');
@@ -286,6 +292,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   assert.equal(await $('.card').count(), 3);
   assert(await $('#highlights').isHidden());
+  assert(await $('.year-link').isHidden());
   await search.fill('grap');
   await $('#completions li').filter({ hasText: 'Tag' }).first().tap();
   await page.waitForURL(/tag=graphics/);
@@ -543,10 +550,96 @@ try {
   await reader.locator('#docs-modules summary').click();
   await reader.locator('#docs-modules a').click();
   await reader.locator('.docs-list a').first().waitFor();
+  await reader.goto('/years/2026-review.html');
+  await reader.locator('[data-topic=registry]').click();
+  assert.match(await reader.locator('.rv-story').innerText(), /3,023 packages on Dec 25/);
   await staticContext.close();
   await page.goto('/docs/std/latest/');
   await $('.docs-list a').first().waitFor();
   await fits();
+  await page.goto('/');
+  await $('.year-link').click();
+  const review = '/years/2026-review';
+  await page.waitForURL('**' + review + '.html');
+  assert.match(await $('.rv-hero').innerText(), /1,897 GitHub releases/);
+  assert.equal(await $('.rv-crown rect').count(), 3060);
+  assert.equal(await $('.rv-crown a').count(), 0);
+  // The six-package fixture has no registration history. Exercise real SVG links with known identities.
+  const ids = ['canvas', 'colors', 'jsonlite', 'streams'];
+  const svg = crown({ older: ids, recent: [], live: new Set(ids) });
+  await page.route(
+    '**' + review + '.html',
+    (route) =>
+      route.fulfill({
+        contentType: 'text/html',
+        body: read('dist' + review + '.html').replace(/<svg class="rv-crown".*?<\/svg>/s, svg),
+      }),
+    { times: 1 },
+  );
+  await page.reload();
+  await $('.rv-crown a').nth(2).focus();
+  assert.equal(await $('.rv-crown a[tabindex="0"]').getAttribute('aria-label'), 'jsonlite');
+  await $('.rv-crown a').first().hover();
+  assert.equal(await $('.rv-hero figcaption').textContent(), 'canvas');
+  await $('.rv-hero h1').hover();
+  assert.equal(await $('.rv-hero figcaption').textContent(), 'jsonlite');
+  await page.keyboard.press('ArrowRight');
+  const tile = $('.rv-crown a').nth(3);
+  assert.equal(await tile.evaluate((a) => document.activeElement === a), true);
+  assert.equal(await $('.rv-hero figcaption').textContent(), await tile.getAttribute('aria-label'));
+  await page.keyboard.press('Enter');
+  await page.waitForURL('**/pkg/streams.html');
+  await page.setViewportSize({ width: 812, height: 375 });
+  await page.goto(review + '.html');
+  await $('[data-topic=registry]').click();
+  await page.waitForURL('**' + review + '/registry.html#stories');
+  await page.waitForFunction(
+    () => document.querySelector('.rv-story h2')!.getBoundingClientRect().bottom <= innerHeight,
+  );
+  assert(await $('.rv-topics').evaluate((nav) => nav.getBoundingClientRect().top >= 0));
+  await page.goto(review + '.html#nimony');
+  await page.waitForURL('**' + review + '/nimony.html#stories');
+  await page.setViewportSize({ width: 320, height: 680 });
+  await page.emulateMedia({ colorScheme: 'dark' });
+  const topics = await $('.rv-topics a').evaluateAll((links) => links.map((a) => a.getAttribute('data-topic')));
+  assert.equal(topics.length, 6);
+  for (const id of ['highlights', ...topics]) {
+    const url = review + (id === 'highlights' ? '' : '/' + id) + '.html';
+    await page.goto(url);
+    await fits();
+    const canonical = read('static/CNAME').trim();
+    const image = review + '/' + id + '.png';
+    const meta = (key: string) => $(`meta[property="${key}"],meta[name="${key}"]`).getAttribute('content');
+    assert.equal(await meta('og:url'), 'https://' + canonical + url);
+    const description = await meta('og:description');
+    assert.ok(description && !/[<>]/.test(description));
+    assert.equal(await meta('twitter:description'), description);
+    if (id === 'dependencies') assert.match(description, /unicodedb/);
+    if (id === 'nimony') assert.match(description, /37 projects, 4 owners/);
+    if (id === 'registry' || id === 'releases') {
+      const lines = await $('.rv-months div').evaluateAll((bars) =>
+        bars.map((bar) => {
+          const label = document.createRange();
+          label.selectNodeContents(bar.lastChild!);
+          return label.getClientRects().length;
+        }),
+      );
+      assert.deepEqual(lines, Array(12).fill(1));
+    }
+    assert.equal(await meta('twitter:card'), 'summary_large_image');
+    assert.equal(await meta('og:image'), 'https://' + canonical + image);
+    assert.equal(await meta('twitter:image'), await meta('og:image'));
+    assert.ok(await meta('og:image:alt'));
+    assert.equal(await meta('twitter:image:alt'), await meta('og:image:alt'));
+    const png = readFileSync('dist' + image);
+    assert.equal(png.toString('ascii', 1, 4), 'PNG');
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
+    assert.equal(await meta('og:image:width'), '1200');
+    assert.equal(await meta('og:image:height'), '630');
+  }
+  assert.match(read('dist' + review + '.csv'), /^topic,metric,period_or_package,value/);
+  assert.match(read('dist' + review + '.csv'), /nimony,projects,2026-12-25,37/);
+  assert.match(read('dist' + review + '.pdf'), /^%PDF-/);
   assert.deepEqual(errors, []);
   console.log('Search, autocomplete, package links and responsive layouts passed.');
 } finally {

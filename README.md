@@ -35,12 +35,12 @@ New projects (7–180 days old) are ranked by net stars gained in a week, fallin
 
 For detailed development and maintenance statistics each online build visits up to 160 public repositories, starting with the least recently observed. Report dates can differ. The collector requests 30/90/365-day default-branch commit totals and up to 1,000 commits from two years, within a shared 20-page extension budget. Active days and distinct linked GitHub contributor counts require complete annual data. New contributors are compared to the preceding year. Issue and pull request activity samples up to 20 items per list. Replies from someone other than the opener are checked in the first five comments and first five PR reviews. Unknown responses do not count as silence. Only aggregates persist.
 
-- Shared links use a canonical URL, Open Graph text and a Twitter summary card. `static/CNAME` determines the public origin. The site no longer serves generated JPEGs at the old `/previews/` URLs. External clients decide how to display shared links.
+- Shared links use canonical URLs from `static/CNAME`, Open Graph and Twitter cards. [State of Nim 2026](https://nimble.eu.org/years/2026-review.html) and its six chapters have individual 1200 × 630 PNG cards. Other pages use text summaries.
 - The default listing needs only `initial.json`. The full catalogue, Fuse and Pagefind load on demand. The UI never loads the history file.
 
 ## Run locally
 
-Use Node.js 24 LTS (24.2+), npm 11.19 or later, Nim 2.4.4 for its standard library and Python 3 to serve a preview.
+Use Node.js 24 LTS (24.2+), npm 11.19 or later, Nim 2.4.4 for its standard library and Python 3 to serve a preview. Rendering the 2026 review requires Chromium or Google Chrome for offline PDF and PNG exports. Set `CHROMIUM` to the executable if it lives outside `/usr/bin`.
 
 ```sh
 npm ci --ignore-scripts

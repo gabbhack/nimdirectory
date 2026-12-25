@@ -51,11 +51,7 @@ export function median(values: number[]) {
   return (sorted[Math.floor((values.length - 1) / 2)] + sorted[Math.floor(values.length / 2)]) / 2;
 }
 
-export function indexRegistry(
-  { events = [], commit, skipped }: Partial<ReturnType<typeof registryHistory>> = {},
-  day: string,
-) {
-  const records = events.filter((e) => e.day <= day);
+export function replayRegistry(records: ReturnType<typeof registryHistory>['events']) {
   const names = new Map<string, { date: string; registration: Registration; history: RegistryChange[] }>();
   const owners = new Map<string, string>(),
     changes: RegistryChange[] = [];
@@ -84,6 +80,15 @@ export function indexRegistry(
       names.set(to.name, entry);
     }
   }
+  return { names, owners, changes };
+}
+
+export function indexRegistry(
+  { events = [], commit, skipped }: Partial<ReturnType<typeof registryHistory>> = {},
+  day: string,
+) {
+  const records = events.filter((e) => e.day <= day);
+  const registry = replayRegistry(records);
   const monthly = [];
   if (records.length) {
     // Replay renames in commit order above, then count registrations by UTC date.
@@ -110,9 +115,7 @@ export function indexRegistry(
   }
   return {
     records,
-    names,
-    owners,
-    changes,
+    ...registry,
     summary: { commit, skipped, since: records[0]?.day, through: records.at(-1)?.day, monthly },
   };
 }

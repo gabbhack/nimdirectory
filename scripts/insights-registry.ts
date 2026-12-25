@@ -14,7 +14,7 @@ export interface Registration {
   owner?: string;
   tags: string[];
 }
-type Snapshot = [day: string, entries: Entry[]];
+type Snapshot = [day: string, entries: Entry[], commit?: string];
 
 const count = Schema.Int.check(Schema.isGreaterThanOrEqualTo(0));
 const list = <S extends Schema.Top>(row: S) => Schema.mutable(Schema.Array(row));
@@ -29,6 +29,7 @@ const registrySnapshot = Schema.Struct({
   skipped: count,
   events: list(
     Schema.Struct({
+      commit: Schema.optional(Schema.NonEmptyString),
       day: Schema.String.check(
         Schema.makeFilter(
           (day) =>
@@ -80,8 +81,8 @@ function registry(entries: Entry[]) {
 
 export function registryEvents(snapshots: Iterable<Snapshot>) {
   let previous = new Map<string, Registration>();
-  const events = [];
-  for (const [day, entries] of snapshots) {
+  const events: typeof registrySnapshot.Type.events = [];
+  for (const [day, entries, commit] of snapshots) {
     const { packages, aliases } = registry(entries);
     const added = new Map<string, Registration>(),
       removed = [],
@@ -105,7 +106,7 @@ export function registryEvents(snapshots: Iterable<Snapshot>) {
     }
     previous = packages;
     if (added.size || removed.length || changed.length) {
-      events.push({ day, size: packages.size, added: [...added.values()], removed, changed });
+      events.push({ commit, day, size: packages.size, added: [...added.values()], removed, changed });
     }
   }
   return events;
@@ -139,7 +140,7 @@ export function registryHistory(cwd: string) {
           skipped++; // Some early registry commits contained invalid JSON.
           continue;
         }
-        yield [new Date(1000 * Number(timestamp)).toISOString().slice(0, 10), entries];
+        yield [new Date(1000 * Number(timestamp)).toISOString().slice(0, 10), entries, hash];
       }
     }
   }

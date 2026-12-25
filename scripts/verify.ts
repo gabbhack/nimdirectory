@@ -6,6 +6,7 @@ import type { packageData } from './publish.ts';
 import { readHistory, validateHistory } from './history.ts';
 import { readJson, snapshotFile, decodeSnapshot } from './snapshot.ts';
 import { catalogId } from './catalog.ts';
+import { review2026 } from './review-model.ts';
 
 const origin = 'https://' + readFileSync('dist/CNAME', 'utf8').trim();
 function checkMetadata(html: string, page: string) {
@@ -102,6 +103,8 @@ const nimony = packages.filter((p) => p.nimony).length;
 const stats = packages.filter((p) => p.stars != null).length;
 const snapshot = decodeSnapshot(readJson(snapshotFile), origin);
 const day = snapshot.asOfUtc.slice(0, 10);
+if (day >= '2026-01-01')
+  assert.deepEqual(readJson('dist/review-2026.json'), review2026, 'The December 25 edition changed');
 const published = readHistory('dist/stats.json');
 assert(published, 'Missing history in the generated site');
 validateHistory(readHistory(), published, day);

@@ -54,6 +54,7 @@ type Options = {
   markdown?: boolean;
   head?: string;
   fullTitle?: boolean;
+  image?: { path: string; alt: string };
 };
 
 export function page(
@@ -61,7 +62,7 @@ export function page(
   title: string,
   description: string,
   content: string,
-  { script, style, markdown, head = '', fullTitle }: Options = {},
+  { script, style, markdown, head = '', fullTitle, image }: Options = {},
 ) {
   const scope = path.match(/^\/(docs|nimony)\//)?.[0] || '/';
   const alternate = markdown ? esc(path.replace(/\.html$/, '.md')) : '';
@@ -69,6 +70,7 @@ export function page(
     title: esc(fullTitle ? title : title + ' · Nim Directory'),
     description: esc(description),
     canonical: esc(origin + path.replace(/\/index\.html$/, '/')),
+    image: image && { url: esc(origin + image.path), alt: esc(image.alt) },
     buildTime: esc(timestamp.slice(0, 16).replace('T', ' ') + ' UTC'),
     head:
       `<link rel="describedby" href="${scope}llms.txt">` +
