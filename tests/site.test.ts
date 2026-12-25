@@ -48,7 +48,7 @@ test('a generated JPEG cannot replace an existing preview', async (t) => {
     process.chdir(cwd);
     rmSync(root, { force: true, recursive: true });
   });
-  beginPages();
+  beginPages('2026-12-24T00:00:00Z');
   cpSync(join(cwd, 'static'), 'dist', { recursive: true });
   mkdirSync('dist/previews', { recursive: true });
   writeFileSync('dist/previews/directory.jpg', 'existing');

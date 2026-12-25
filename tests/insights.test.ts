@@ -201,7 +201,7 @@ function prepareSite(t: TestContext, snapshots: Parameters<typeof registryEvents
   const root = mkdtempSync(join(tmpdir(), 'nim-insights-'));
   const cwd = process.cwd();
   process.chdir(root);
-  beginPages();
+  beginPages(day + 'T00:00:00Z');
   t.after(() => {
     process.chdir(cwd);
     rmSync(root, { force: true, recursive: true });
@@ -321,7 +321,7 @@ test('the offline build separates declared requirements from builds and renders 
     assert(dashboards[path].includes(`href="${base}#method"`));
   }
   rmSync('dist', { recursive: true });
-  beginPages();
+  beginPages(day + 'T00:00:00Z');
   const offline = buildInsights(context);
   assert.equal(offline.analytics.periods[0].added, null);
   assert.equal(offline.packages[0].registered, null);

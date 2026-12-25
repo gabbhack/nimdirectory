@@ -1,4 +1,4 @@
-export function buildTime(timestamp = process.env.NIMDIR_AS_OF) {
+export function buildTime(timestamp: string | undefined) {
   if (!timestamp) return new Date().toISOString();
   if (
     !/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{1,3})?Z$/.test(timestamp) ||
@@ -9,6 +9,3 @@ export function buildTime(timestamp = process.env.NIMDIR_AS_OF) {
   }
   return timestamp;
 }
-
-export const asOf = buildTime();
-export const day = asOf.slice(0, 10);

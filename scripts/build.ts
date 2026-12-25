@@ -3,7 +3,7 @@ import { readHistory } from './history.ts';
 import { collect, decodeSources, type SourcePackage } from './sources.ts';
 import { prepareCatalog } from './prepare.ts';
 import { loadDocumentation } from './docs-data.ts';
-import { asOf } from './time.ts';
+import { buildTime } from './time.ts';
 import { origin } from './site.ts';
 import { decodeSnapshot, readJson, saveSnapshot, snapshotFile, type Snapshot } from './snapshot.ts';
 
@@ -31,7 +31,7 @@ export class Sources extends Context.Service<
 export function sourceLayer(ctx: BuildContext) {
   const load =
     ctx.mode === 'collect' && !ctx.source
-      ? collect(ctx.asOfUtc).pipe(Effect.mapError(failed('collect')))
+      ? collect(ctx.asOfUtc, ctx.github).pipe(Effect.mapError(failed('collect')))
       : read('source', () => decodeSources(readJson(ctx.source ?? '.cache/sources.json')));
   return Layer.succeed(Sources, { load });
 }
@@ -77,7 +77,7 @@ if (import.meta.main) {
     build(
       {
         mode: mode === 'collect' || mode === 'prepare' ? mode : 'build',
-        asOfUtc: asOf,
+        asOfUtc: buildTime(process.env.NIMDIR_AS_OF),
         origin,
         github: process.env.NIMDIR_GITHUB === '1',
         source: process.env.NIMDIR_SOURCE || undefined,

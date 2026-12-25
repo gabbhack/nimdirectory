@@ -540,7 +540,7 @@ class CollectorError extends Data.TaggedError('CollectorError')<{ cause: unknown
 // A public listing identifies the manifest even if its body is temporarily unavailable.
 export const includeSource = (p: SourcePackage) => !p.unlisted || !!p.manifest?.name;
 
-export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
+export const collect = Effect.fnUntraced(function* (asOfUtc: string, github: boolean) {
   let previous: SourcePackage[] = [];
   if (existsSync(cache)) {
     try {
@@ -552,7 +552,6 @@ export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
   const packages = yield* Effect.provide(loadRegistry(previous), httpLive);
   const active = packages.filter((p) => !p.alias);
   const sources = sourceCache(previous);
-  const github = process.env.NIMDIR_GITHUB === '1';
   const raw = github ? active.filter((p) => !p.source?.repo) : active;
   yield* Effect.all(
     [

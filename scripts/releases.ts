@@ -1,25 +1,8 @@
 import type { Release } from './packages.ts';
-import { githubFailure } from './source-schema.ts';
+import { type decodeReleasePage, githubFailure } from './source-schema.ts';
 import type { GitHubRepository, SourcePackage, query as githubQuery } from './sources.ts';
 
-interface GitHubReleases {
-  totalCount: number;
-  pageInfo: { hasNextPage: boolean; endCursor: string | null };
-  nodes: {
-    tagName: string;
-    url: string;
-    publishedAt: string | null;
-    isDraft: boolean;
-    isPrerelease: boolean;
-    releaseAssets: { totalCount: number; nodes: { id: string; downloadCount: number }[] };
-  }[];
-}
-
-interface RepositoryPage {
-  databaseId: number;
-  visibility: string;
-  releases: GitHubReleases;
-}
+type RepositoryPage = ReturnType<typeof decodeReleasePage>;
 
 export type SourceRelease = Release & { files: Record<string, number> | null };
 
@@ -40,7 +23,7 @@ export function releasesQuery(first: number, cursor: string | null = null) {
   }`;
 }
 
-export function readReleases(repo: { releases: GitHubReleases }) {
+export function readReleases(repo: Pick<RepositoryPage, 'releases'>) {
   const { nodes, totalCount, pageInfo } = repo.releases;
   const releases: SourceRelease[] = [];
   for (const release of nodes) {
