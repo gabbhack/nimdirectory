@@ -193,9 +193,11 @@ test('GitHub ignores unrelated tree names and accepts both Git object hash lengt
   assert.equal(pkg[0].readme?.text, '# New');
 });
 
-test('GitHub distinguishes omitted tree and requested blob fields from confirmed absence', async () => {
+test('GitHub distinguishes missing response fields from unavailable trees and blobs', async () => {
   await assert.rejects(enrichBatch(packages(1), new Map(), async () => ({ p0: { ...meta(1), tree: undefined } })));
-  await enrichBatch(packages(1), new Map(), async () => ({ p0: { ...meta(1), tree: null } }));
+  const rows = packages(1);
+  await enrichBatch(rows, new Map(), async () => ({ p0: { ...meta(1), tree: null } }));
+  assert.equal(rows[0].manifestLookupFailed, true);
   for (const pfile0 of [undefined, { ...contents(1), readme: undefined }]) {
     await assert.rejects(
       enrichBatch(packages(1), new Map(), async (fields) =>
@@ -349,4 +351,24 @@ test('a failed GitHub tree refresh leaves the weekly consumer count open until t
   }
   const empty = await observe(28, await refresh({ ...meta(1), tree: { entries: [] } }), sunday);
   assert.deepEqual(empty.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+
+  for (const defaultBranchRef of [undefined, null]) {
+    const missingHead = packages(1);
+    await enrichBatch(missingHead, sourceCache(first), async ([field]) => {
+      assert(!field.includes('tree:'));
+      return { p0: { ...meta(1), defaultBranchRef, tree: undefined } };
+    });
+    const monday = await observe(28, missingHead, sunday);
+    assert.deepEqual(monday.packages?.lib.weekly, sunday.packages?.lib.weekly);
+
+    const retry = packages(1);
+    await enrichBatch(retry, sourceCache(missingHead), async ([field]) => {
+      assert(field.includes('tree:'));
+      return { p0: { ...meta(1), defaultBranchRef: head(2), tree: null } };
+    });
+    const tuesday = await observe(29, retry, monday);
+    assert.deepEqual(tuesday.packages?.lib.weekly, sunday.packages?.lib.weekly);
+    const wednesday = await observe(30, await available(2, retry), tuesday);
+    assert.deepEqual(wednesday.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-30', 1]);
+  }
 });

@@ -361,16 +361,16 @@ async function readMetadata(batch: SourcePackage[], previous: SourceCache, data:
     for (const [i, pkg] of changed.entries()) {
       const value = trees[`p${i}`];
       const repo = value !== null && decodeVisibility(value).visibility === 'PUBLIC' ? decodeTree(value) : undefined;
-      if (!repo?.tree || repo.databaseId !== pkg.github?.id) {
-        pkg.manifestLookupFailed = true;
-        continue;
-      }
-      readTree(pkg, repo.tree);
+      readTree(pkg, repo && repo.databaseId === pkg.github?.id ? repo.tree : null);
     }
   }
   function readTree(pkg: SourcePackage, tree: ReturnType<typeof decodeTree>['tree']) {
-    if (tree && pkg.github?.commit) pkg.github.treeComplete = true;
-    const entries = tree?.entries ?? [];
+    if (tree === null) {
+      pkg.manifestLookupFailed = true;
+      return;
+    }
+    if (pkg.github?.commit) pkg.github.treeComplete = true;
+    const { entries } = tree;
     const files = sourceFiles(entries, pkg.name);
     const markers = new Map([
       ['atlas.config', 'Atlas'],
