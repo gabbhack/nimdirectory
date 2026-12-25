@@ -404,12 +404,12 @@ if total == 55 {
 } else {
   print "hmm, unexpected"
 }</code></pre>
-<pre><code>clue build examples/miniscript.nim &amp;&amp; ./miniscript            <span class="hljs-comment"># embedded demo</span>
-clue build examples/miniscript.nim &amp;&amp; ./miniscript examples/fizzbuzz.ms</code></pre>
+<pre><code>nim c <span class="hljs-attr">-r</span> <span class="hljs-attr">--path</span>:src examples/miniscript.nim            <span class="hljs-comment"># embedded demo</span>
+nim c <span class="hljs-attr">-r</span> <span class="hljs-attr">--path</span>:src examples/miniscript.nim examples/fizzbuzz.ms</code></pre>
 <p>👉 Check the <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/miniscript.nim">examples/miniscript.nim</a> for the lexer, parser, AST lowering, FFI builtins (<code>print</code>, <code>len</code>) and CLI, plus the <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/fizzbuzz.ms">examples/fizzbuzz.ms</a> sample script.</p>
 <h3 id="readme-embedding-without-a-language-the-imgfilter-example">Embedding without a language: the imgfilter example</h3>
 <p>Not every embedder wants a scripting language. <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/imgfilter.c">examples/imgfilter.c</a> and <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/imgfilter.nim">examples/imgfilter.nim</a> show the C embedding API (<code>include/vancode.h</code>, mirrored by the Nim FFI client) used directly: the host hand-builds one bytecode kernel (contrast plus brightness plus clamp over an RGB framebuffer), links it once, and re-runs it per frame. The host owns the pixel buffer and verifies the first frame against its own reference implementation, writes <code>imgfilter.ppm</code>, and the per-frame timings show the kernel tiering up from the interpreter through Baseline to the optimizing JIT. Both examples build the identical instruction stream and produce byte-identical output.</p>
-<pre><code>clue build examples/imgfilter.nim &amp;&amp; ./imgfilter
+<pre><code>nim c <span class="hljs-attr">-r</span> <span class="hljs-attr">--path</span>:src examples/imgfilter.nim
 cc <span class="hljs-attr">-Iinclude</span> <span class="hljs-attr">-O2</span> examples/imgfilter.c dist/libvancode.dylib <span class="hljs-attr">-o</span> imgfilter_c &amp;&amp; ./imgfilter_c</code></pre>
 <h3 id="readme-extending-vancode-with-voodoo">Extending VanCode with Voodoo</h3>
 <p>VanCode's frontend <code>ast</code> and <code>codegen</code> are open for extension without forking:
@@ -510,10 +510,14 @@ plus a jump, so tail recursion runs in constant stack in every tier), and
 the interpreter refuses to nest past <code>maxInterpreterDepth</code> activations,
 unwinding as a catchable <code>call stack overflow</code> throw instead of
 exhausting the C stack on cold call chains.</p>
-<p>Tests: <code>clue test test_vancode</code>, <code>clue test test_jit</code>, <code>clue test test_codegen</code>, <code>clue test test_modules</code>, <code>clue test test_typed</code>
-(typed and dynamic modes: retry with
-<code>--define:features.vancode.dynamic --define:features.vancode.caseSensitive</code>),
-and <code>clue test test_core_none</code> for the <code>--mm:none</code> embed build.</p>
+<p>Tests: <code>nim c -r --path:src tests/test_vancode.nim</code>,
+<code>nim c -r --path:src tests/test_jit.nim</code>,
+<code>nim c -r --path:src tests/test_codegen.nim</code>,
+<code>nim c -r --path:src tests/test_modules.nim</code>,
+<code>nim c -r --path:src tests/test_typed.nim</code> (typed and dynamic modes: retry
+the last with <code>--define:features.vancode.dynamic --define:features.vancode.caseSensitive</code>), and
+<code>nim c -r --path:src --mm:none tests/test_core_none.nim</code> for the
+<code>--mm:none</code> embed build.</p>
 <h3 id="readme-embedding-and-native-addons">Embedding and native addons</h3>
 <p>Two ways to drive the runtime from a host:</p>
 <ul>
@@ -525,8 +529,8 @@ Carne JavaScript runtime hosts its CommonJS loader on top.</p>
 </li>
 <li><p><strong>Embedded (C/other hosts):</strong> build the C ABI library and call it like
 any C library:</p>
-<pre><code>clue build src/vancode_embed.nim <span class="hljs-attr">--app</span>:lib <span class="hljs-attr">--mm</span>:none <span class="hljs-attr">--release</span> \
-  <span class="hljs-attr">--nimMainPrefix</span>:vancode <span class="hljs-attr">--out</span>:dist/libvancode.dylib</code></pre>
+<pre><code>nim c <span class="hljs-attr">--path</span>:src <span class="hljs-attr">--app</span>:lib <span class="hljs-attr">--mm</span>:none <span class="hljs-attr">-d</span>:release \
+  <span class="hljs-attr">--nimMainPrefix</span>:vancode <span class="hljs-attr">--out</span>:dist/libvancode.dylib src/vancode_embed.nim</code></pre>
 <p>C hosts call <code>vancodeNimMain()</code> once, then create runtimes, load compiled
 modules and execute them through the stable <code>vancode_*</code> entry points
 (see <code>src/vancode/backend/embed.nim</code> and the Nim-side wrappers in
@@ -661,7 +665,7 @@ Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-25 13:45 UTC</span>
+        <span>Index updated 2026-12-25 15:47 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

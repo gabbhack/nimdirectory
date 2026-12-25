@@ -18,7 +18,7 @@ Nimble: `nimble install winmd` · Atlas: `atlas use winmd`
 - Development manifest: 0.1.0
 - Requires Nim: >= 2.2.10
 - Last commit date: 2026-09-24
-- Stars: 1
+- Stars: 2
 - Documentation: unavailable
 
 Tags: [windows](https://nimble.eu.org/categories/windows.md), [winmd](https://nimble.eu.org/categories/winmd.md), [win32](https://nimble.eu.org/categories/win32.md), [bindings](https://nimble.eu.org/categories/bindings.md), [codegen](https://nimble.eu.org/categories/codegen.md), [metadata](https://nimble.eu.org/categories/metadata.md), [windows-sdk](https://nimble.eu.org/categories/windows-sdk.md)

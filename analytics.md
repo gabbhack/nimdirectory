@@ -6,7 +6,7 @@ Active repositories are distinct non-archived GitHub repositories with a commit 
 
 Period | Active repositories | New packages | Releases | Stable | Pre-releases
 --- | --- | --- | --- | --- | ---
-7d | 109 | 12 | 80 | 76 | 4
+7d | 110 | 12 | 80 | 76 | 4
 30d | 250 | 46 | 365 | 352 | 13
 90d | 465 | 119 | 882 | 846 | 36
 1y | 858 | 435 | 1917 | 1858 | 59

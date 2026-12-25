@@ -162,7 +162,7 @@
           <dt>Author</dt> <dd>OpenPeeps</dd>
           <dt>Owner</dt> <dd><a href="/author/dfkup.html">dfkup</a></dd>
           <dt>License</dt> <dd>LGPL-3.0-or-later</dd>
-          <dt>Last commit</dt> <dd>2026-12-14</dd>
+          <dt>Last commit</dt> <dd>2026-12-25</dd>
           <dt>Stars</dt> <dd>6</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -184,7 +184,7 @@
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.0</a></li>
             
-              <li><a href="/pkg/vancode.html">vancode &gt;= 0.2.14</a></li>
+              <li><a href="/pkg/vancode.html">vancode &gt;= 0.5.0</a></li>
             
               <li><a href="/pkg/datpkgr.html">datpkgr &gt;= 0.1.9</a></li>
             
@@ -318,7 +318,7 @@
           <p align="center">
   <img src="https://raw.githubusercontent.com/dfkup/dfkup/main/.github/dfkup_logo.svg" alt="“dfkup" width="140px" loading="lazy" /><br />
   A fast scripting language<br />
-  Typed • Stack-based VM • JIT Compiler
+  Typed • Register-based VM • JIT Compiler
 </p><p align="center">
   <code>nimble install dfkup</code> / <code>clue install dfkup --build</code>
 </p><p align="center">
@@ -328,36 +328,37 @@
 <p>This is DFkup, /diː ɛf kʌp/ (or simply: "dee-ef-cup") • A functional, indent-based, scripting language, designed to be enjoyable, easy to learn and work with so you <strong>don't f*ck up!</strong></p>
 <h2 id="readme-key-features">Key Features</h2>
 <ul>
-<li>Interpreted language with runtime type checking</li>
-<li>Compiled to bytecode and executed on a Stack-based Virtual Machine</li>
-<li>JIT Compilation <a href="https://github.com/nimbase/dynasm-nim">powered by DynASM JIT</a> assembling code at runtime!</li>
+<li>Statically typed: type mismatches, unknown fields and bad calls are caught before your script runs</li>
+<li>Compiled to bytecode and executed on a register-based Virtual Machine</li>
+<li>JIT compilation that is always on — scripts start in milliseconds and hot loops get faster as they run</li>
 <li>Pratt parser for expressive and flexible syntax</li>
 <li><strong>Compilation policy</strong> settings to restrict features: deny std modules, <code>for</code> loops, conditionals, or any other language construct</li>
-<li>Control flow: <code>if</code>/<code>elif</code>/<code>else</code>, <code>for</code> loops, <code>while</code> loops</li>
-<li>Variable declarations: <code>var</code> (mutable), <code>const</code> (compile-time)</li>
-<li>Function definitions with named parameters, <code>return</code> types, and <strong>generics</strong> (<code>[T]</code>, <code>[T: string]</code>, <code>[T: array[string]]</code>, <code>[T: string, X: int]</code>)</li>
-<li>First-class function calls with positional and named arguments</li>
+<li>Control flow: <code>if</code>/<code>elif</code>/<code>else</code>, <code>for</code> loops, <code>while</code> loops, <code>break</code> / <code>continue</code></li>
+<li>Stackful coroutines with <code>async func</code>, <code>yield</code>, <code>await</code>, <code>dispatch</code> and <code>then</code>, so generators and cooperative multitasking just work</li>
+<li>Variable declarations: <code>var</code> (mutable), <code>let</code> (immutable), <code>const</code> (compile-time)</li>
+<li>Function definitions with named parameters, <code>return</code> types, and <strong>generics</strong> (<code>[T]</code>, <code>[T: string]</code>, <code>[T: array[string]]</code>, <code>[T: string, X: int]</code>) — constraints are checked at the call site</li>
+<li>First-class function calls with positional and named arguments, plus UFCS (<code>recv.method(args)</code>) when it reads better</li>
 <li>Data literals: integers, floats, strings (single/double/triple-quoted, backtick)</li>
-<li>String interpolation with $var syntax</li>
-<li>Array and object storage (JSON-like) literals</li>
+<li>String interpolation with $var syntax, and string concatenation with <code>&amp;</code></li>
+<li>Arrays (nested ones too, like <code>array[array[int]]</code>) and JSON-like object literals, plus named object types and <code>enum</code>s</li>
 <li>Built-in JSON support: parse, dump, pretty-print, field access</li>
+<li>A standard library of 39 <code>std/*</code> modules compiled into the single <code>dfkup</code> binary and loaded lazily on first <code>import</code></li>
 <li>Doc comments (<code>##</code>) and line comments (<code>#</code>)</li>
 <li>Built-in DFS (depth-first search) package manager (same engine used at <a href="https://github.com/openpeeps/clue">pkg/clue</a>)</li>
-<li>Powered by <a href="https://github.com/openpeeps/vancode">VanCode language framework</a></li>
+<li>Powered by the register-based <a href="https://github.com/openpeeps/vancode">VanCode backend</a>, compiled in-process — one binary, no sidecar libraries</li>
 <li>Written in <a href="https://github.com/nim-lang/nim">Nim</a></li>
 </ul>
 <h3 id="readme-installation">Installation</h3>
 <p>You need Nim. </p>
 <h3 id="readme-cli-usage">CLI usage</h3>
 <pre><code>A tiny scripting language. Enjoyable, easy to learn and work with so you don't f*ck up
-  (c) OpenPeeps | LGPL-3.0-or-later License
+  (c) OpenPeeps | MIT License
   Build Version: 0.1.0
 
 usage: dfkup &lt;command&gt; [args] [options]
 
 Scripting
   run &lt;script&gt;            run a .dfkup/.kup script
-          --nojit         disable the JIT compiler
   exec &lt;code&gt;             execute dfkup code inline
   conf [command]          run a config.kup, optionally executing one configured command
 
@@ -504,13 +505,11 @@ echo shout("hello")
 <p>Exported functions carry the <code>*</code> marker (<code>func shout*(s: string): string</code>).</p>
 <h3 id="readme-benchmarks">Benchmarks</h3>
 <p>Multi-language benchmark results live in <a href="https://github.com/dfkup/dfkup/blob/HEAD/benchmarks/README.md">benchmarks/README.md</a>.</p>
-<h3 id="readme-notes">Notes</h3>
-<p>DFkup is built on top of <a href="https://github.com/openpeeps/vancode">VanCode, a modular CodeGen, VM and JIT compiler</a> written in Nim. The JIT compiler is powered by a pure Nim <a href="https://github.com/nimbase/dynasm-nim">DynASM (dynamic assembler)</a>.</p>
 <h2 id="readme-roadmap">Roadmap</h2>
 <ul>
 <li><input checked disabled="disabled" type="checkbox" /> Lexer (<code>tests/test_lexer.nim</code>)</li>
 <li><input checked disabled="disabled" type="checkbox" /> Parser with AST output (<code>dfkup ast</code>, <code>tests/test_parser.nim</code>)</li>
-<li><input checked disabled="disabled" type="checkbox" /> VanCode wiring — bytecode compiler, VM and JIT, on by default (<code>--nojit</code> opts out; <code>tests/test_vm.nim</code>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> VanCode wiring — bytecode compiler, register VM and JIT, always on (<code>tests/test_vm.nim</code>)</li>
 <li><input checked disabled="disabled" type="checkbox" /> Standard library — 39 <code>std/*</code> modules compiled into the binary, initialized lazily on first import</li>
 <li><input checked disabled="disabled" type="checkbox" /> Package manager (<code>pkg/</code> imports, <code>dfkup pkg</code> on datpkgr)</li>
 <li><input checked disabled="disabled" type="checkbox" /> Test runner (<code>dfkup test</code> over <code>tests/**/*.test.kup</code>, <code>std/test</code> assertions)</li>
@@ -526,7 +525,7 @@ echo shout("hello")
 <li>👋 Wanna help? <a href="https://github.com/dfkup/dfkup/fork">Fork it!</a></li>
 </ul>
 <h3 id="readme--license">🎩 License</h3>
-<p>LGPLv3 license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
+<p>MIT license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
 Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
 
         
@@ -536,7 +535,7 @@ Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-25 13:45 UTC</span>
+        <span>Index updated 2026-12-25 15:47 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>
