@@ -359,9 +359,12 @@ async function readMetadata(batch: SourcePackage[], previous: SourceCache, data:
     );
     for (const [i, pkg] of changed.entries()) {
       const value = trees[`p${i}`];
-      if (value === null || decodeVisibility(value).visibility !== 'PUBLIC') continue;
-      const repo = decodeTree(value);
-      if (repo.databaseId === pkg.github?.id) readTree(pkg, repo.tree);
+      const repo = value !== null && decodeVisibility(value).visibility === 'PUBLIC' ? decodeTree(value) : undefined;
+      if (!repo?.tree || repo.databaseId !== pkg.github?.id) {
+        pkg.manifestLookupFailed = true;
+        continue;
+      }
+      readTree(pkg, repo.tree);
     }
   }
   function readTree(pkg: SourcePackage, tree: ReturnType<typeof decodeTree>['tree']) {
