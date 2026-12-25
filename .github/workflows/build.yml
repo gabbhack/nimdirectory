@@ -36,7 +36,14 @@ jobs:
         with:
           nim-version: '2.4.4'
           parent-nim-install-directory: ${{ runner.temp }}
-      - run: npm ci --ignore-scripts
+      - run: npm ci --ignore-scripts --no-audit
+      - name: Audit npm dependencies including development tools
+        run: |
+          # npm can reuse an outdated severity when an advisory's version range stays the same.
+          cache=$(mktemp -d -p "$RUNNER_TEMP")
+          npm audit --include=dev --audit-level=high --cache "$cache"
+      - name: Verify npm registry signatures and available provenance attestations
+        run: npm audit signatures --include=dev
       - run: npm run check
       - run: bash tests/snapshots.sh
       - run: npm test
@@ -45,6 +52,18 @@ jobs:
           NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
           node scripts/baseline.ts dist .build/fixture.json tests/baseline.json
           CHROMIUM=$(command -v google-chrome) npm run test:browser
+
+  dependency-review:
+    name: Dependency Review
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
+        with:
+          fail-on-severity: high
+          fail-on-scopes: runtime, development, unknown
+          show-openssf-scorecard: false
 
   documentation:
     needs: checks
@@ -97,7 +116,9 @@ jobs:
           revision=$(bash scripts/restore-snapshots.sh)
           test "$revision" = "$PREVIOUS"
           echo "Previous gh-pages revision $revision" >> "$GITHUB_STEP_SUMMARY"
-          gh repo clone nim-lang/packages .cache/registry -- --single-branch --no-checkout
+      - name: Read the public package registry history
+        run: |
+          git clone --single-branch --no-checkout https://github.com/nim-lang/packages.git .cache/registry
           node scripts/insights-registry.ts .cache/registry
       - name: Collect and validate the full catalogue
         env:
@@ -109,7 +130,7 @@ jobs:
         run: |
           /usr/bin/time -v npm run build
           npm run verify
-          node scripts/baseline.ts dist .build/sizes.json
+          node scripts/baseline.ts dist .build/sizes.json --sizes
       - name: Package the verified site and its recovery snapshots
         id: pack
         run: |

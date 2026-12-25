@@ -7,6 +7,13 @@ const template = document.querySelector<HTMLTemplateElement>('#card')!;
 export const number = new Intl.NumberFormat('en');
 
 function snippet(el: HTMLElement, text: string, term: string) {
+  if (!el.isConnected) return;
+  const selection = getSelection();
+  if (selection && !selection.isCollapsed && selection.containsNode(el, true)) {
+    document.addEventListener('selectionchange', () => snippet(el, text, term), { once: true });
+    return;
+  }
+  const keepVisible = trackKeyboardFocus();
   // Render only the highlight boundaries, never HTML from the search index.
   const pieces = text.split(/<\/?mark>/);
   el.className = 'excerpt';
@@ -28,6 +35,7 @@ function snippet(el: HTMLElement, text: string, term: string) {
       el.append(value.slice(0, at), mark, value.slice(at + term.length));
     }
   }
+  keepVisible?.();
 }
 
 interface Options {
@@ -36,10 +44,9 @@ interface Options {
   version: string;
   nimony: boolean;
   textHits: Map<Package, Hit>;
-  apiHits: Map<string, SymbolLink>;
 }
 
-export function card(pkg: Package, { term, readme, version, nimony, textHits, apiHits }: Options) {
+export function card(pkg: Package, { term, readme, version, nimony, textHits }: Options) {
   const el = template.content.firstElementChild?.cloneNode(true);
   if (!(el instanceof HTMLElement)) throw Error('Invalid package card template');
   el.dataset.package = pkg.id;
@@ -63,13 +70,6 @@ export function card(pkg: Package, { term, readme, version, nimony, textHits, ap
     description.append(' · #', mark);
   }
   if (readme) link.href = link.getAttribute('href') + '#readme';
-  const symbol = apiHits.get(pkg.id);
-  if (symbol && !readme) {
-    const api = document.createElement('a');
-    api.textContent = symbol.kind + ' ' + symbol.name;
-    api.href = symbol.url;
-    find('.card-footer').prepend(api);
-  }
   if (nimVersion.test(version)) {
     const badge = find('.compatibility');
     const state = compatibility(pkg, version);
@@ -123,6 +123,29 @@ export function card(pkg: Package, { term, readme, version, nimony, textHits, ap
   return el;
 }
 
+export function addSymbol(row: HTMLElement, symbol: SymbolLink) {
+  if (row.querySelector('.api-link')) return;
+  const api = document.createElement('a');
+  api.className = 'api-link';
+  api.textContent = symbol.kind + ' ' + symbol.name;
+  api.href = symbol.url;
+  row.querySelector('.card-footer')!.prepend(api);
+}
+
+// Do not pull the user back to a link they have scrolled away from.
+export function trackKeyboardFocus() {
+  const active = document.activeElement;
+  if (!active?.matches('.card :focus-visible')) return;
+  const before = active.getBoundingClientRect();
+  const limit = document.querySelector('#compare-tray:not([hidden])')?.getBoundingClientRect().top ?? innerHeight;
+  if (before.top < 0 || before.bottom > limit) return;
+  return () => {
+    const { top, bottom } = active.getBoundingClientRect();
+    if (top < 0) scrollBy(0, Math.floor(top));
+    else if (bottom > limit) scrollBy(0, Math.ceil(bottom - limit));
+  };
+}
+
 // Paint links immediately. Only fetch excerpts for the first few suggestions
 // and rows that are in or near the viewport. Never hold up a whole batch for
 // the slowest README, or update results that belong to an older query.
@@ -139,7 +162,11 @@ export const visible = new IntersectionObserver(
   { rootMargin: '250px' },
 );
 
+// A focused card can survive multiple paints of the same query, even mid-request.
+const requested = new WeakSet<HTMLElement>();
 export async function excerpt(row: HTMLElement, pkg: Package, hit: Hit, term: string) {
+  if (requested.has(row)) return;
+  requested.add(row);
   try {
     const fragment = await hit.data();
     if (!row.isConnected || fragment.meta.pid !== pkg.id) return;
@@ -153,6 +180,7 @@ export async function excerpt(row: HTMLElement, pkg: Package, hit: Hit, term: st
     }
     return fragment;
   } catch (error) {
+    requested.delete(row);
     console.warn('Could not load excerpt for', pkg.name, error);
   }
 }

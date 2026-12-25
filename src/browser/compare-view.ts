@@ -5,7 +5,7 @@ import { identifier, resolvePackageId } from './package-id.ts';
 import { copyContext } from './context.ts';
 import { nimCode } from './nim-code.ts';
 
-interface Details {
+export interface Details {
   id: string;
   version?: string;
   stable?: string;
@@ -20,7 +20,7 @@ interface Details {
   active?: number;
   external?: number | null;
   owners?: number | null;
-  coverage?: number;
+  coverage: number | null;
   docs: 'full' | 'source' | 'external' | 'failed' | 'unavailable';
   examples: { id: string; code: string }[];
   releases365?: number | null;

@@ -8,16 +8,15 @@ import { buildCompare } from './compare.ts';
 import { buildDiscovery } from './discover.ts';
 import { buildLlms } from './llms.ts';
 import { buildDocs } from './docs.ts';
-import { page, previews, beginPages, copyAssets, write } from './site.ts';
+import { page, beginPages, copyAssets, write } from './site.ts';
 import { renderReadme } from './readme.ts';
 import { repository } from './sources.ts';
 import type { Snapshot } from './snapshot.ts';
 import { rankings } from './rankings.ts';
-import { renderPreviews } from './previews.ts';
 import { packagePage } from '../src/templates/package.ts';
 import { homePage, aboutPage, ecosystemPage } from '../src/templates/directory.ts';
 
-export async function render(catalog: Snapshot) {
+export function render(catalog: Snapshot) {
   const { stats, origin, asOfUtc, registry, documentation } = catalog;
   const day = asOfUtc.slice(0, 10);
   rmSync('dist', { recursive: true, force: true });
@@ -39,10 +38,9 @@ export async function render(catalog: Snapshot) {
   );
   const docs = buildDocs({ packages: catalog.packages, origin }, documentation);
   const discovery = buildDiscovery(docs);
-  const comparison = buildCompare({ packages: discovery.packages, day, readmes });
+  const comparison = buildCompare({ ...discovery, day, readmes });
   const insights = buildInsights({ ...comparison, stats, day, feeds: true }, registry);
-  const { packages } = insights;
-  const byId = new Map(packages.map((p) => [p.id, p]));
+  const { packages, byId } = insights;
   const context = { packages, byId, stats, day, origin };
   buildLlms(context, insights, readmes);
   const panels = publish(context, insights);
@@ -75,7 +73,6 @@ export async function render(catalog: Snapshot) {
         style: '/css/analytics.css',
         head: '<link rel="stylesheet" href="/css/insights.css">',
         script: '/js/insights.js',
-        image: '/previews/analytics.jpg',
       },
     );
   }
@@ -96,16 +93,11 @@ export async function render(catalog: Snapshot) {
       {
         fullTitle: true,
         markdown: true,
-        image: '/previews/pkg/' + p.id + '.jpg',
         style: '/css/insights.css',
         script: '/js/context.js',
       },
     );
   }
-  previews.set('/previews/analytics.jpg', {
-    name: 'The Nim ecosystem',
-    description: `${packages.length.toLocaleString('en')} packages · ${stats.observed.toLocaleString('en')} GitHub repositories · Trends, adoption and releases through ${day}.`,
-  });
   const revisions = packages
     .filter((p) => !p.unlisted && p.id.length <= 128 && p.url.startsWith('https://github.com/'))
     .map((p) => [p.id, p.commit || p.stable || '']);
@@ -120,6 +112,5 @@ export async function render(catalog: Snapshot) {
     { stdio: 'inherit' },
   );
   sitemap(origin);
-  await renderPreviews(packages);
   execFileSync('node_modules/.bin/pagefind', ['--site', 'dist', '--glob', 'pkg/*.html'], { stdio: 'inherit' });
 }

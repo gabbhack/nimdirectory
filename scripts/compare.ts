@@ -2,10 +2,11 @@ import type { DiscoveryPackage } from './discover.ts';
 import type { Package } from './packages.ts';
 import { page, write, esc, packageLink } from './site.ts';
 import { dependencyGraph, footprint, metrics } from '../src/browser/compare-data.ts';
+import type { Details } from '../src/browser/compare-view.ts';
 
 export type FeaturedPackage = DiscoveryPackage & {
   alternatives: { id: string; reason: string }[];
-  transitive: number;
+  consumerIds: ReadonlySet<string>;
 };
 
 type Project = Pick<Package, 'id' | 'name' | 'tags'> &
@@ -206,7 +207,7 @@ export function recommendations(
   };
 }
 
-function packageFootprint(p: Package, info: ReturnType<typeof footprint>, impact: ReturnType<typeof footprint>) {
+function packageFootprint(p: Package, info: ReturnType<typeof footprint>, consumers: number) {
   const rows = info.unknown.includes(p.id)
     ? []
     : [
@@ -217,7 +218,7 @@ function packageFootprint(p: Package, info: ReturnType<typeof footprint>, impact
         ['Archived dependencies', info.archived.length],
         ['Unresolved requirements', info.unresolved.size],
       ];
-  rows.push(['Direct and indirect consumers', impact.all.size]);
+  rows.push(['Direct and indirect consumers', consumers]);
   return `<section class="compare-footprint"><h2>Dependency footprint</h2>
     <dl>${rows.map(([title, n]) => `<dt>${title}</dt><dd>${n}</dd>`).join('')}</dl>
     ${info.unknown.length ? '<p>Partial graph · missing manifest data</p>' : ''}
@@ -225,7 +226,7 @@ function packageFootprint(p: Package, info: ReturnType<typeof footprint>, impact
     <a href="/compare.html?packages=${encodeURIComponent(p.id)}#dependencies">Explore dependencies →</a></section>`;
 }
 
-function details(p: DiscoveryPackage, day: string) {
+function details(p: DiscoveryPackage, day: string): Details {
   const activity = p.activity;
   const lastYear = activity.releases.filter(
     (r) => r.date <= day && Date.parse(day) - Date.parse(r.date) < 365 * 86400000,
@@ -257,26 +258,27 @@ function details(p: DiscoveryPackage, day: string) {
 
 export function buildCompare({
   packages,
+  byId,
   day,
   readmes,
 }: {
   packages: DiscoveryPackage[];
+  byId: ReadonlyMap<string, DiscoveryPackage>;
   day: string;
   readmes: ReadonlyMap<string, string>;
 }) {
   const graph = dependencyGraph(packages);
-  const related = recommendations(packages, graph, new Map(packages.map((p) => [p.id, p])), day, readmes);
+  const related = recommendations(packages, graph, byId, day, readmes);
   const panels = new Map<string, string>();
   const featured = packages.map((p): FeaturedPackage => {
     const { alternatives, html } = related(p);
-    const impact = footprint(graph, p.id, 'usedBy');
-    panels.set(p.id, packageFootprint(p, footprint(graph, p.id), impact) + html);
+    const consumerIds = footprint(graph, p.id, 'usedBy').all;
+    panels.set(p.id, packageFootprint(p, footprint(graph, p.id), consumerIds.size) + html);
     write(`/js/compare~${p.id}.json`, details(p, day));
-    return { ...p, alternatives, transitive: impact.all.size };
+    return { ...p, alternatives, consumerIds };
   });
-  const byId = new Map(featured.map((p) => [p.id, p]));
   write('/js/compare.json', { day, graph: [...graph.values()] });
-  const demo = ['jester', 'prologue', 'mummy'].every((id) => byId.has(id))
+  const demo = ['jester', 'prologue', 'mummy'].every((id) => graph.has(id))
     ? ['jester', 'prologue', 'mummy']
     : packages
         .toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1))
@@ -340,7 +342,7 @@ export function buildCompare({
         </section>
       </div>
     </div>`,
-    { script: '/js/compare-view.js', image: '/previews/compare.jpg' },
+    { script: '/js/compare-view.js' },
   );
-  return { packages: featured, byId, panels };
+  return { packages: featured, panels };
 }
