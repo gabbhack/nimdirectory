@@ -1,16 +1,1 @@
-export async function load(file) {
-    const response = await fetch('/js/' + file + '.json');
-    if (!response.ok)
-        throw new Error(response.statusText);
-    return response.json();
-}
-let initial;
-let catalog;
-let api;
-let links;
-let snippets;
-export const initialCatalog = () => (initial ??= load('initial'));
-export const fullCatalog = () => (catalog ??= load('packages'));
-export const symbols = () => (api ??= load('symbols'));
-export const symbolLinks = () => (links ??= load('symbolLinks'));
-export const examples = () => (snippets ??= load('examples'));
+"use strict";export async function load(s){const t=await fetch("/js/"+s+".json");if(!t.ok)throw new Error(t.statusText);return t.json()}function o(s){let t;return()=>(t??=load(s).catch(e=>{throw t=void 0,e}),t)}export const initialCatalog=o("initial"),fullCatalog=o("packages"),symbols=o("symbols"),symbolLinks=o("symbolLinks"),examples=o("examples");

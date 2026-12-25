@@ -1,16 +1,1 @@
-let highlighter;
-export function nimCode(text) {
-    const code = document.createElement('code');
-    code.textContent = text;
-    // Match the README size limit. Keep raw code usable while loading or offline.
-    if (text.length <= 32000) {
-        highlighter ??= import('./highlight-nim.js').then((module) => module.default).catch(() => null);
-        highlighter
-            .then((hljs) => {
-            if (hljs && code.isConnected)
-                code.innerHTML = hljs.highlight(text, { language: 'nim' }).value;
-        })
-            .catch((error) => console.warn('Could not highlight Nim code', error));
-    }
-    return code;
-}
+"use strict";let i;export function nimCode(t){const n=document.createElement("code");return n.textContent=t,t.length<=32e3&&(i??=import("./highlight-nim.js").then(e=>e.default).catch(()=>null),i.then(e=>{e&&n.isConnected&&(n.innerHTML=e.highlight(t,{language:"nim"}).value)}).catch(e=>console.warn("Could not highlight Nim code",e))),n}

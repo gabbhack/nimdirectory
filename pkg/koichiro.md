@@ -17,9 +17,9 @@ Nimble: `nimble install koichiro` · Atlas: `atlas use koichiro`
 - Author: puffball1567
 - Stable release: v0.5.5
 - Latest tag: v0.5.5
-- Development manifest: 0.5.5
+- Development manifest: 0.5.6
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-24
+- Last commit date: 2026-12-25
 - Stars: 4
 - Documentation: unavailable
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.5.5 | >= 2.2.0 | Apache-2.0 | 2026-12-24 | 0
+[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.5.5 | >= 2.2.0 | Apache-2.0 | 2026-12-25 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #c | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [nimalyzer](https://nimble.eu.org/pkg/nimalyzer.md) | #cli | — | >= 1.6.10 | BSD-3-Clause | 2026-12-15 | 0
@@ -71,7 +71,7 @@ looks like, and repeats until the checks report nothing. Memory safety becomes p
 agent's write loop rather than a review after the fact, and the annotations it writes stay in
 the code as rules koichiro keeps checking.
 
-Status: v0.5.5, early development. The interfaces, the annotation vocabulary and the
+Status: v0.5.6, early development. The interfaces, the annotation vocabulary and the
 JSON output may still change.
 
 Formerly named kenbi (up to 0.3.4).
