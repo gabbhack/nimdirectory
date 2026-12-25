@@ -8,7 +8,7 @@ export async function testProgressiveSearch(page: Page) {
   const indexes: string[] = [];
   function track(request: Request) {
     const path = new URL(request.url()).pathname;
-    if (/^\/js\/(packages|symbolLinks|symbols|examples)\.json$/.test(path)) indexes.push(path);
+    if (/^\/js\/(initial|packages|symbolLinks|symbols|examples)\.json$/.test(path)) indexes.push(path);
   }
   page.on('request', track);
   const links = page.locator('.package-link');
@@ -44,6 +44,7 @@ export async function testProgressiveSearch(page: Page) {
     assert.deepEqual(await page.locator('.card:visible h2').allTextContents(), ['canvas', 'canvas']);
     assert.equal(await status.textContent(), 'Searching…');
     assert.deepEqual(indexes, packageIndexes);
+    assert.equal(await page.locator('head link[rel="preload"][href="/js/packages.json"]').count(), 1);
     symbols.resolve();
     await page.locator('[data-package=colors]').waitFor();
     assert(await links.first().evaluate((link) => document.activeElement === link));

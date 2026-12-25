@@ -1,6 +1,18 @@
 // Apply the saved preference before the first paint, even on a package page.
 const root = document.documentElement;
-if (location.pathname === '/' && location.search) root.classList.add('filtered');
+if (location.pathname === '/') {
+  if (location.search) root.classList.add('filtered');
+  // Leave filter-only URLs to the search module, which knows which catalogue they need.
+  const query = new URLSearchParams(location.search).get('q')?.trim();
+  if (!location.search || query) {
+    const link = document.createElement('link');
+    link.rel = 'preload';
+    link.as = 'fetch';
+    link.crossOrigin = 'anonymous';
+    link.href = query ? '/js/packages.json' : '/js/initial.json';
+    document.head.append(link);
+  }
+}
 root.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 try {
   const saved = localStorage.getItem('theme');

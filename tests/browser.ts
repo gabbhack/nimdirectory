@@ -69,7 +69,12 @@ try {
   const homeFiles = await page.evaluate(() =>
     performance.getEntriesByType('resource').map((r) => new URL(r.name).pathname),
   );
-  assert(homeFiles.includes('/js/initial.json'));
+  assert.equal(await $('head link[rel="preload"][as="fetch"][href="/js/initial.json"]').count(), 1);
+  const searchModules = ['/js/docs-search.js', '/js/package-id.js'];
+  for (const file of searchModules) assert.equal(await $(`head link[rel="modulepreload"][href="${file}"]`).count(), 1);
+  for (const file of ['/js/initial.json', '/js/search.js', ...searchModules]) {
+    assert.equal(homeFiles.filter((path) => path === file).length, 1, file);
+  }
   const exampleFiles = ['/js/discover.js', '/js/discover-examples.js', '/js/examples.json'];
   const importsModule = '/js/discover-imports.js';
   for (const path of [...exampleFiles, importsModule]) assert(!homeFiles.includes(path), path);

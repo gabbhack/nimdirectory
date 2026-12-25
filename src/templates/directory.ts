@@ -168,8 +168,7 @@ export function homePage(count: number, data: Rankings, symbols: number, highlig
         <time></time>
       </div>
     </article>
-  </template>
-  <script type="module" src="/js/search.js"></script>`;
+  </template>`;
 }
 
 export function ecosystemPage(count: number, data: Rankings, path: string, dashboard: string) {

@@ -54,7 +54,13 @@ export async function render(catalog: Snapshot) {
     'Nim Package Directory',
     'Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.',
     homePage(packages.length, data, docs.symbols.length, day >= '2026-12-01' && day < '2027-02-01'),
-    { fullTitle: true, style: '/css/discover.css' },
+    {
+      fullTitle: true,
+      style: '/css/discover.css',
+      script: '/js/search.js',
+      head:
+        '<link rel="modulepreload" href="/js/docs-search.js">' + '<link rel="modulepreload" href="/js/package-id.js">',
+    },
   );
   page(
     '/about.html',
