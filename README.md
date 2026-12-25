@@ -39,7 +39,7 @@ For detailed development and maintenance statistics each online build visits up 
 
 ## Run locally
 
-Use Node.js 24 LTS (24.2+), Nim 2.4.4 for its standard library and Python 3 to serve a preview.
+Use Node.js 24 LTS (24.2+), npm 11.19 or later, Nim 2.4.4 for its standard library and Python 3 to serve a preview.
 
 ```sh
 npm ci --ignore-scripts
@@ -49,6 +49,11 @@ npm run dev
 
 Open <http://127.0.0.1:8000/>. Serve `dist/` at the site root over HTTP. The preview
 replays the prepared snapshot locally and never contacts package hosts.
+
+[.npmrc](.npmrc) disables install scripts and limits dependencies to registry packages.
+When adding or updating packages, npm saves exact versions and waits seven days after release
+before selecting a new version. Review `package-lock.json` changes because `npm ci` uses the locked versions.
+For an urgent security fix, document the reason and use `--min-release-age-exclude=<package>` for that update only.
 
 | Command                           | Data                                                                                                                      |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
