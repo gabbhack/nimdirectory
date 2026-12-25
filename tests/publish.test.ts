@@ -115,7 +115,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
     examples: [],
     examplesUrl: '',
     alternatives: [],
-    transitive: 0,
+    consumerIds: new Set(),
   };
   const sibling = { ...demo, name: 'sibling', id: 'sibling', docVersions: [] };
   const other = (id: string, repoId = 0) => ({
@@ -126,7 +126,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
     activity: { ...demo.activity, repoId, releases: [{ tag: releases[0].tag, date: day, downloads: null }] },
   });
   const packages = [demo, sibling, other('second', 2), other('unknownA'), other('unknownB')];
-  const result = buildInsights({ day, stats, packages, byId: new Map(packages.map((p) => [p.id, p])) });
+  const result = buildInsights({ day, stats, packages });
   result.packages.forEach(Object.freeze);
   const panels = publish({ day, stats, origin: 'https://directory.example', packages: result.packages }, result);
   const read = (file: string) => readFileSync('dist/' + file, 'utf8');
