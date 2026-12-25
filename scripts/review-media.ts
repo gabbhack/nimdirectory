@@ -61,10 +61,14 @@ export async function renderMedia({ cards, period, hero, items, method, packages
         .rv-chart{background:#24282c;border-color:#485059;padding:24px}
         .rv-chart figcaption{font-size:19px}
         .rv-note{display:none}
-        .rv-key,.rv-bar,.rv-network strong{font-size:15px}
+        .rv-key,.rv-bar{font-size:15px}
         .rv-months {font-size:13px}
         .rv-bar svg{height:17px}
-        .rv-network svg{height:66px}
+        .feature:has(.rv-index){grid-template-columns:1fr 1.4fr}
+        .feature .rv-index {gap:0 6px}
+        .feature .rv-index figcaption{display:none}
+        .feature .rv-column a{height:28px;font-size:11.5px}
+        .feature .rv-column strong{font-size:13px}
       `,
         true,
       );
@@ -86,19 +90,23 @@ export async function renderMedia({ cards, period, hero, items, method, packages
       .sheet{padding:42px 54px;break-after:page}
       .sheet:last-child{break-after:auto}
       .byline{display:flex;justify-content:space-between;border-bottom:5px solid #ffce42;padding-bottom:15px;margin-bottom:14px}
-      .rv-story{border-top:1px solid var(--line);break-inside:avoid;padding:22px 0}
+      .rv-story,.rv-projects{border-top:1px solid var(--line);break-inside:avoid;padding:22px 0}
       .rv-period{display:none}
       .rv-hero figure{width:282px}
       .rv-story p,.rv-note,.rv-key,.rv-bar{font-size:15px}
       .rv-hero h1{font-size:45px}
       .rv-story h2{margin-top:0}
       .rv-chart{padding:15px}
-      .rv-story:last-of-type{margin-bottom:20px}
+      .rv-projects > :not(.rv-index){display:none}
+      .rv-projects{margin-bottom:20px}
+      .rv-column a{height:26px}
     `,
     );
     // Keep the text links without creating thousands of tiny PDF annotations.
     await page.evaluate(() => {
       for (const tile of document.querySelectorAll('.rv-crown a')) tile.replaceWith(...tile.childNodes);
+      for (const link of document.querySelectorAll<HTMLAnchorElement>('.rv-index a'))
+        link.href = '/years/2026-review/nimony.html' + link.hash;
     });
     write('/years/2026-review.pdf', await page.pdf({ printBackground: true, preferCSSPageSize: true, tagged: true }));
   } finally {

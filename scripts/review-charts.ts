@@ -26,28 +26,6 @@ export function bar(label: string, value: string, percent: number, color: string
     <rect class="rv-gold" x="${percent}%" width="${extra}%" height="100%"/></svg><b>${value}</b></div>`;
 }
 
-export function network() {
-  const projects = review2026.nimony.map((p) => p.id);
-  const edges = review2026.nimony.flatMap(({ id, dependencies }) => dependencies.map((to) => [id, to] as const));
-  const groups = Array.from(Map.groupBy(projects, (id) => id.split('~')[1])).sort((a, b) => b[1].length - a[1].length);
-  const charts = groups.map(([name, ids], i) => {
-    const x = (j: number) => 122 + (j - (ids.length - 1) / 2) * Math.min(72, 232 / Math.max(1, ids.length - 1));
-    const arcs = edges.flatMap(([a, b]) => {
-      if (!ids.includes(a) || !ids.includes(b)) return [];
-      const [left, right] = [x(ids.indexOf(a)), x(ids.indexOf(b))].sort((a, b) => a - b);
-      return [
-        `<path d="M${left} 47A${(right - left) / 2} ${40 * ((right - left) / 232) ** 0.65} 0 0 1 ${right} 47" fill="none" stroke="currentColor" stroke-width="1.5"><title>${esc(a.split('~')[2])} → ${esc(b.split('~')[2])}</title></path>`,
-      ];
-    });
-    const dots = ids.map(
-      (id, j) => `<circle cx="${x(j)}" cy="47" r="4"><title>${esc(id.split('~')[2])}</title></circle>`,
-    );
-    return `<div><svg class="rv-${['gold', 'green', 'blue', 'ink'][i % 4]}" viewBox="0 0 244 55" role="img" aria-label="${esc(name)} · ${ids.length} projects, ${arcs.length} dependencies">${arcs.join('')}${dots.join('')}</svg>
-      <strong>${esc(name)} <span>${ids.length}</span></strong></div>`;
-  });
-  return { owners: groups.length, edges, html: `<div class="rv-network">${charts.join('')}</div>` };
-}
-
 // Order points by distance from the jewel, then by the curve of the crown's lower band.
 export function crown(links: ReturnType<typeof reviewLinks>) {
   const outside = review2026.nimony.map((p) => p.id);

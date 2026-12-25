@@ -27,6 +27,11 @@ crown.addEventListener('keydown', (event) => {
 
 function openTopic() {
   const topic = location.hash.slice(1);
+  const example = document.getElementById(topic)?.classList.contains('rv-example') ? topic : 'example-pulse';
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('.rv-projects a[href^="#example-"]')) {
+    if (link.hash === '#' + example) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  }
   const target = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-topic]')).find(
     (a) => a.dataset.topic === topic,
   );

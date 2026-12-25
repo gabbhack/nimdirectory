@@ -1,9 +1,10 @@
 import { DomUtils, parseDocument } from 'htmlparser2';
-import { bar, columns, crown, key, months, network, total, type Months } from './review-charts.ts';
+import { bar, columns, crown, key, months, total, type Months } from './review-charts.ts';
 import { shift } from './insights-data.ts';
 import { number, percentage } from './insights-pages.ts';
 import { esc, page, write } from './site.ts';
-import { older, packages, recent, review2026 as r, type reviewLinks } from './review-model.ts';
+import { nimonyEdges, older, packages, recent, review2026 as r, type reviewLinks } from './review-model.ts';
+import { projectChapter, projectGroups } from './review-projects.ts';
 import { renderMedia } from './review-media.ts';
 
 const path = '/years/2026-review';
@@ -149,23 +150,15 @@ function chapters(live: ReadonlySet<string>) {
     `60d covers ${date(shift(commits[0].day, -89))} – ${date(shift(commits[0].day, -30))}. 30d covers ${date(shift(commits[0].day, -29))} – ${date(commits[0].day)}.`,
   );
 
-  const { owners, edges, html } = network();
   csv.push(
     `nimony,projects,${r.day},${r.nimony.length}`,
-    `nimony,resolved,${r.day},${edges.length}`,
+    `nimony,resolved,${r.day},${nimonyEdges.length}`,
     `nimony,unresolved,${r.day},${r.unresolved}`,
   );
-  for (const [a, b] of edges) csv.push(`nimony,${a},${b},1`);
-  add(
-    'nimony',
-    'Nimony',
-    `${r.nimony.length} projects, ${owners} owners`,
-    `All ${edges.length} resolved dependencies link projects under the same owner. The directory could not resolve ${r.unresolved} other references.`,
-    'All projects that declared Nimony support on Dec 25 were outside Nimble. <a href="/nimony/">Browse projects →</a>',
-    'Inside the Nimony ecosystem',
-    html,
-    'Each dot represents a project. Arcs show direct dependencies within each group.',
-  );
+  for (const [a, b] of nimonyEdges) csv.push(`nimony,${a},${b},1`);
+  for (const [category, projects] of projectGroups)
+    csv.push(`nimony,group_${category.toLowerCase().replaceAll(' ', '_')},${r.day},${projects.length}`);
+  items.push(projectChapter());
   return { items, csv: csv.join('\r\n') + '\r\n' };
 }
 
