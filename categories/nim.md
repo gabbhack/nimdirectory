@@ -12,7 +12,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [constructor](https://nimble.eu.org/pkg/constructor.md): Nim macros to aid in object construction including event programming, and constructors. · Nim >= 1.2.0
 - [niup](https://nimble.eu.org/pkg/niup.md): IUP FFI bindings · Nim >= 1.6.0
 - [nimtesseract](https://nimble.eu.org/pkg/nimtesseract.md): A wrapper to Tesseract OCR library for Nim · stable v0.3.0
-- [ned](https://nimble.eu.org/pkg/ned.md): A fast, safe code editor and Nim IDE for Termux and Linux · stable v6.59.0 · Nim >= 2.2.0
+- [ned](https://nimble.eu.org/pkg/ned.md): A fast, safe code editor and Nim IDE for Termux and Linux · stable v6.60.1 · Nim >= 2.2.0
 - [cpuwhat](https://nimble.eu.org/pkg/cpuwhat.md): Nim utilities for advanced CPU operations: CPU identification, bindings to assorted intrinsics · Nim >= 1.0.0
 - [thorvg](https://nimble.eu.org/pkg/thorvg.md): ThorVG Nim Wrapper
 - [sarcophagus](https://nimble.eu.org/pkg/sarcophagus.md): mummy higher level api wrapper · Nim >= 2.0.0

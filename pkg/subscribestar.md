@@ -18,7 +18,7 @@ Nimble: `nimble install subscribestar` · Atlas: `atlas use subscribestar`
 - Development manifest: 1.2.2
 - Requires Nim: >= 1.6.4
 - Last commit date: 2023-03-14
-- Stars: 4
+- Stars: 5
 - Documentation: unavailable
 
 Tags: [web](https://nimble.eu.org/categories/web.md), [library](https://nimble.eu.org/categories/library.md), [scraper](https://nimble.eu.org/categories/scraper.md), [data](https://nimble.eu.org/categories/data.md), [extracting](https://nimble.eu.org/categories/extracting.md)

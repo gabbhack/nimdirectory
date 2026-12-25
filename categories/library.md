@@ -337,6 +337,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [package\_visible\_types](https://nimble.eu.org/pkg/package_visible_types.md): A hacky helper lib for authoring Nim packages with package-level visiblity · Nim >= 0.18.0
 - [rclnim](https://nimble.eu.org/pkg/rclnim.md): Nim bindings for ROS2 · Nim >= 2.0
 - [shiftfields](https://nimble.eu.org/pkg/shiftfields.md): ShiftField type and sugar for c-style shift bitfields in nim. · Nim >= 1.6.6
+- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
 - [utils](https://nimble.eu.org/pkg/utils.md): Collection of string, parsing, pointer, ... utilities.
 - [argument\_parser](https://nimble.eu.org/pkg/argument_parser.md): Provides a complex command-line parser
 - [basic2d](https://nimble.eu.org/pkg/basic2d.md): Deprecated module for vector/matrices operations. · Nim >= 0.17.2
@@ -377,7 +378,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [rtmidi](https://nimble.eu.org/pkg/rtmidi.md): Nim bindings for RtMidi, a cross-platform realtime MIDI input/output library. · Nim >= 1.4.0
 - [shellopt](https://nimble.eu.org/pkg/shellopt.md): Command line argument parser in the form commonly used in ordinary shell. · Nim >= 1.6.6
 - [spacenimtraders](https://nimble.eu.org/pkg/spacenimtraders.md): A new awesome nimble package · Nim >= 1.2.0
-- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
 - [syllables](https://nimble.eu.org/pkg/syllables.md): Syllable estimation for Nim. · Nim >= 1.4.2
 - [urlon](https://nimble.eu.org/pkg/urlon.md): URL Object Notation implemented in Nim · stable v0.1 · Nim >= 1.6.6
 - [vector](https://nimble.eu.org/pkg/vector.md): Simple reallocating vector · stable v0.1.1 · Nim >= 1.2.6

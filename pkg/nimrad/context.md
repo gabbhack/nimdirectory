@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimrad](https://nimble.eu.org/pkg/nimrad.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-24 | 0
-[ned](https://nimble.eu.org/pkg/ned.md) | #ide | v6.59.0 | >= 2.2.0 | MIT | 2026-12-21 | 0
+[ned](https://nimble.eu.org/pkg/ned.md) | #ide | v6.60.1 | >= 2.2.0 | MIT | 2026-12-25 | 0
 [sdl3](https://nimble.eu.org/pkg/sdl3.md) | #sdl3 | — | >= 2.2.0 | MIT | 2026-12-17 | 1
 [nimium](https://nimble.eu.org/pkg/nimium.md) | #ide | v1.0.0 | >= 2.2.12 | MIT | 2026-12-10 | 0
 

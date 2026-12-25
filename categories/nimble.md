@@ -4,7 +4,7 @@
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [ned](https://nimble.eu.org/pkg/ned.md): A fast, safe code editor and Nim IDE for Termux and Linux · stable v6.59.0 · Nim >= 2.2.0
+- [ned](https://nimble.eu.org/pkg/ned.md): A fast, safe code editor and Nim IDE for Termux and Linux · stable v6.60.1 · Nim >= 2.2.0
 - [bump](https://nimble.eu.org/pkg/bump.md): a tiny tool to bump nimble versions · stable 1.9.0
 - [nimp](https://nimble.eu.org/pkg/nimp.md): A package manager that delegates to package authors · stable 0.3.3 · Nim >= 1.4.0
 - [nobject](https://nimble.eu.org/pkg/nobject.md): A partially compile and runtime evaluated object, inspired from .net object

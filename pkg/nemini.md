@@ -16,7 +16,6 @@ Nimble: `nimble install nemini` · Atlas: `atlas use nemini`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.3.0
-- Cached manifest: 2026-12-25T06:47:03Z
 - Requires Nim: >= 1.6.0
 - Documentation: unavailable
 

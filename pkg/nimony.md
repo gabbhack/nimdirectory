@@ -16,7 +16,7 @@ Nimble: `nimble install nimony` · Atlas: `atlas use nimony`
 - Owner: nim-lang
 - Latest tag: v0.6.4
 - Last commit date: 2026-12-25
-- Stars: 511
+- Stars: 512
 - Documentation: unavailable
 
 Tags: [nim compiler](https://nimble.eu.org/categories/x~23303a22cc5ec724e2e3.md)

@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [aporia](https://nimble.eu.org/pkg/aporia.md) | Selected | v0.4.1 | — | GPLv2 | 2018-03-19 | 0
-[ned](https://nimble.eu.org/pkg/ned.md) | #ide | v6.59.0 | >= 2.2.0 | MIT | 2026-12-21 | 0
+[ned](https://nimble.eu.org/pkg/ned.md) | #ide | v6.60.1 | >= 2.2.0 | MIT | 2026-12-25 | 0
 [nimrad](https://nimble.eu.org/pkg/nimrad.md) | #ide | — | >= 2.4.0 | MIT | 2026-12-24 | 0
 [c2nim](https://nimble.eu.org/pkg/c2nim.md) | #app | 0.9.19 | >= 1.2.0 | MIT | 2026-05-15 | 4
 

@@ -219,7 +219,7 @@
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
         <a href="#dependencies">Dependencies</a>
-        <a href="/examples/?package=vortex">Examples <span>49</span></a>
+        <a href="/examples/?package=vortex">Examples <span>50</span></a>
         
         <a href="#activity">Activity</a>
         
@@ -231,7 +231,7 @@
   <dl class="repo-metrics">
     <div><dt>Stars</dt><dd><a href="https://github.com/cryo2010/nim-vortex/stargazers">2</a></dd></div>
     <div><dt>Forks</dt><dd><a href="https://github.com/cryo2010/nim-vortex/forks">0</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/cryo2010/nim-vortex/issues">19</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/cryo2010/nim-vortex/issues">21</a></dd></div>
     <div><dt>Open PRs</dt><dd><a href="https://github.com/cryo2010/nim-vortex/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2026-07-11. <a href="/about.html#statistics">How stats are collected</a></p>
@@ -278,7 +278,7 @@
   <div class="ix"><p>Registered in Nimble on 2026-08-20.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>5</dd></div><div><dt>Median days apart</dt><dd>9</dd></div><div><dt>Days since last</dt><dd>91</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl><details><summary>Adoption history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Direct, Active, Owners, Method">
     <table><thead><tr><th scope="col">Date</th><th scope="col">Direct</th><th scope="col">Active</th><th scope="col">Owners</th><th scope="col">Method</th></tr></thead>
     <tbody><tr><td>2026-12-23</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>2026-12-24</td><td>0</td><td>0</td><td>0</td><td>4</td></tr></tbody></table>
-  </div></div></details></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>49</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  </div></div></details></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>50</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -341,6 +341,7 @@
 <p><a href="https://github.com/cryo2010/nim-vortex/actions/workflows/ci.yml"><img src="https://github.com/cryo2010/nim-vortex/actions/workflows/ci.yml/badge.svg" alt="CI" loading="lazy" /></a>
 <a href="https://github.com/cryo2010/nim-vortex/blob/HEAD/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" loading="lazy" /></a></p>
 <p>A fast HTTP/1.1-3 server for Nim, with TLS, streaming, SSE and WebSockets.</p>
+<p><strong>Documentation:</strong> <a href="https://cryo2010.github.io/nim-vortex/">https://cryo2010.github.io/nim-vortex/</a></p>
 <pre><code><span class="hljs-keyword">import</span> vortex/asyncdispatch
 
 <span class="hljs-keyword">proc</span> report(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) <span class="hljs-meta">{.async.}</span> =
@@ -440,6 +441,9 @@ You can run a <code>vortex</code> server on Windows via <a href="https://www.doc
 </blockquote>
 <h2 id="readme-install">Install</h2>
 <pre><code>nimble add https://github.com/cryo2010/nim-vortex</code></pre>
+<p><code>nimble add</code> needs a <code>.nimble</code> file in the current directory (run <code>nimble init</code>
+first). For a single-file program, use
+<code>nimble install https://github.com/cryo2010/nim-vortex</code> instead.</p>
 <h3 id="readme-installing-the-tls-stack">Installing the TLS stack</h3>
 <table>
 <thead>
@@ -596,9 +600,9 @@ throughout this document.</p>
 <pre><code><span class="hljs-keyword">var</span> config = initVortexConfig(
   address = <span class="hljs-string">"::"</span>,                 <span class="hljs-comment"># dual-stack (default); pin a family with "0.0.0.0"</span>
   numThreads = <span class="hljs-number">0</span>,                 <span class="hljs-comment"># 0 = one event loop per core</span>
-  compress = <span class="hljs-literal">true</span>,                <span class="hljs-comment"># response compression</span>
-  decompressRequest = <span class="hljs-literal">true</span>,       <span class="hljs-comment"># transparently decode gzip/br/zstd request bodies</span>
-  responseTimeout = <span class="hljs-number">30</span>,           <span class="hljs-comment"># seconds a handler may take before the conn is closed</span>
+  compress = <span class="hljs-literal">true</span>,                <span class="hljs-comment"># response compression (default: off)</span>
+  decompressRequest = <span class="hljs-literal">true</span>,       <span class="hljs-comment"># decode gzip/br/zstd request bodies (default: off)</span>
+  responseTimeout = <span class="hljs-number">30</span>,           <span class="hljs-comment"># seconds before an unanswered request gets a 503 (default: 0 = off)</span>
   writeTimeout = <span class="hljs-number">30</span>,              <span class="hljs-comment"># close a client that stops draining its response (default; 0 = off)</span>
   shutdownGrace = <span class="hljs-number">10</span>)             <span class="hljs-comment"># seconds to drain in-flight work on shutdown</span>
 config.serverHeader = <span class="hljs-string">"acme"</span>      <span class="hljs-comment"># fields are settable before serving</span>
@@ -619,7 +623,7 @@ direct client. A header from an untrusted peer is never believed. Behind an L7
 proxy that sets <code>X-Forwarded-For</code>, recover the origin client from
 <code>req.forwardedFor</code> under a trust policy you control (see <a href="#readme-requests">Requests</a>).</p>
 <h4 id="readme-compression">Compression</h4>
-<p>Vortex supports gzip, brotli and zstd compression for requests and responses whenever the libraries are linked. <strong>Request decompression</strong> is generally not recommended but handled transparently. <strong>Response compression</strong> is recommended and enabled via <code>VortexConfig.compress</code> (boolean).</p>
+<p>Vortex supports gzip, brotli and zstd compression for requests and responses when built with the matching flags (below). <strong>Request decompression</strong> is off by default and generally not recommended. <strong>Response compression</strong> is recommended and enabled via <code>VortexConfig.compress</code> (boolean).</p>
 <p>An eligible response is compressed with the best encoding <code>Accept-Encoding</code> offers, 
 adding <code>Content-Encoding</code> + <code>Vary: Accept-Encoding</code>. Negotiation honors q-values (<code>gzip;q=0</code> opts out);
 on a tie the server prefers <strong>br</strong>, then <strong>zstd</strong>, then <strong>gzip</strong>. A <code>blocking:</code> body negotiates from its own request, but a kept <code>Response</code> answered from a worker or a thread your application owns has no request to read <code>Accept-Encoding</code> from, so it negotiates nothing and goes out as identity.</p>
@@ -751,7 +755,8 @@ first TLS 1.2 suite is blacklisted is rejected at startup, naming the suite, ins
 producing a server browsers cannot talk h2 to. CBC fallbacks further down the list are fine.</p>
 <p><strong>OCSP stapling</strong>: hand clients a cached OCSP response in the handshake so they
 don't query the responder. Provide the DER bytes; vortex doesn't fetch OCSP
-itself. Responses expire in days, so refresh them out-of-band and rotate the
+itself. The staple applies to the default certificate on HTTP/1.1 and HTTP/2;
+per-host (<code>sni</code>) certificates and HTTP/3 are served without one. Responses expire in days, so refresh them out-of-band and rotate the
 staple at runtime with <code>reloadTls</code> (no restart, in-flight connections kept):</p>
 <pre><code>initVortexConfig(certFile = <span class="hljs-string">"cert.pem"</span>, keyFile = <span class="hljs-string">"key.pem"</span>,
                  ocspFile = <span class="hljs-string">"ocsp.der"</span>)        <span class="hljs-comment"># or ocspResponse = derBytes</span>
@@ -777,7 +782,7 @@ rejection when exceeded, and the handler never runs for a rejected request:</p>
 <tbody><tr>
 <td><code>maxHeaderSize</code></td>
 <td>16 KiB</td>
-<td>request line + headers combined; <code>431</code> when exceeded (also bounds the URI/path)</td>
+<td>request line + headers combined. HTTP/1.1 answers <code>431</code>, or <code>414</code> when the request line alone is too long; HTTP/2 and HTTP/3 reject the request at the protocol level, without a status</td>
 </tr>
 <tr>
 <td><code>maxHeaderCount</code></td>
@@ -787,7 +792,7 @@ rejection when exceeded, and the handler never runs for a rejected request:</p>
 <tr>
 <td><code>maxBodySize</code></td>
 <td>8 MiB</td>
-<td>request body (post-decompression); <code>413</code> when exceeded</td>
+<td>request body, before and after decompression. Over it, HTTP/1.1 answers <code>413</code> and HTTP/2 and HTTP/3 reset the stream; a body that only exceeds it once decompressed gets <code>413</code> on all three</td>
 </tr>
 <tr>
 <td><code>maxWsMessageSize</code></td>
@@ -838,8 +843,10 @@ rejection when exceeded, and the handler never runs for a rejected request:</p>
 <pre><code>app.serve(<span class="hljs-number">8080</span>, config = initVortexConfig(
   maxBodySize = <span class="hljs-number">64</span> * <span class="hljs-number">1024</span> * <span class="hljs-number">1024</span>,     <span class="hljs-comment"># allow 64 MiB uploads</span>
   maxHeaderSize = <span class="hljs-number">32</span> * <span class="hljs-number">1024</span>))</code></pre>
-<p>To accept a large upload without buffering it whole (so <code>maxBodySize</code> isn't the
-constraint), stream it instead; see <a href="#readme-upload">Upload</a>.</p>
+<p>To accept a large upload without buffering it whole, stream it; see
+<a href="#readme-upload">Upload</a>. Streaming bounds memory, but over HTTP/1.1 and HTTP/2 a request
+that declares a <code>Content-Length</code> above <code>maxBodySize</code> is still refused before the
+handler runs, so raise <code>maxBodySize</code> to admit it.</p>
 <p>Connections refused <em>before</em> a request exists (the <code>maxConnections</code> cap, a
 failed TLS session setup, a selector refusal) cannot be reported in a response,
 so they are counted instead:</p>
@@ -860,15 +867,18 @@ moves the body to a worker pool. Inside it, <code>req</code>/<code>res</code> ar
 block must call <code>res.send</code>. The block runs on another thread, so it <strong>cannot
 capture surrounding locals</strong>; instead, name the values you need in the call and
 they are <strong>moved</strong> into the worker, usable by name inside:</p>
-<pre><code><span class="hljs-keyword">proc</span> handler(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) =
+<pre><code><span class="hljs-keyword">import</span> std/tables
+
+<span class="hljs-keyword">proc</span> handler(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) =
   <span class="hljs-keyword">let</span> limit = req.query.getOrDefault(<span class="hljs-string">"limit"</span>)
   req.blocking(limit):                          <span class="hljs-comment"># `limit` moved into the worker</span>
     <span class="hljs-keyword">let</span> rows = db.getAllRows(<span class="hljs-string">sql"select … limit ?"</span>, limit)
     res.send(<span class="hljs-type">Http200</span>, rows)   <span class="hljs-comment"># seq -&gt; JSON array, application/json automatically</span></code></pre>
 <p>Pass several values (<code>req.blocking(a, b, c):</code>); they ride in as a tuple, each
-usable by name. Anything not named in the call and not read from <code>req</code> is a
-compile error (that is the guardrail that keeps loop-thread state off the
-worker). With no values, <code>req.blocking:</code> just runs the block on a worker.</p>
+usable by name. Capturing any other surrounding local is a compile error (that
+is the guardrail that keeps loop-thread state off the worker). Globals are not
+covered by it: a global used in the block, like <code>db</code> above, is shared by every
+worker, so it must be thread-safe. With no values, <code>req.blocking:</code> just runs the block on a worker.</p>
 <p>The pool is bounded by <code>workerThreads</code> (default <code>numThreads * 2</code>). By default
 work queues without limit behind busy workers; set <code>maxBlockingQueue</code> to shed
 load instead: once every worker is busy and that many tasks are already
@@ -887,7 +897,7 @@ move a <em>uniquely-owned</em> reference in, wrap it with <code>isolate(...)</co
 re-exported <code>std/isolation</code>) as a <code>var</code>; inside the block it is the plain type:</p>
 <pre><code><span class="hljs-keyword">var</span> user = isolate(loadUser(id))   <span class="hljs-comment"># compiler-checked proof of unique ownership</span>
 req.blocking(user):                <span class="hljs-comment"># allowed; `user` is a User inside the block</span>
-  render(user)</code></pre>
+  res.send(<span class="hljs-type">Http200</span>, render(user))</code></pre>
 <p>Otherwise, pass the value data the block needs and return the result rather than
 sharing a reference across the boundary.</p>
 <p><strong>In an async handler</strong> (<code>import vortex/asyncdispatch</code> or <code>vortex/chronos</code>),
@@ -921,10 +931,10 @@ later calls on <code>res</code> are no-ops. This works even when the handler ret
 without ever suspending.</p>
 <p>A detached task is not watched by the server, so nothing answers for it if it
 fails: an exception that escapes an <code>asyncCheck</code>ed (or <code>asyncSpawn</code>ed)
-producer is unhandled, and it takes the loop thread down (<code>vortex: event-loop thread exited on error</code>). That thread closes its listener as it exits, so it
-takes no new connections (a server with one loop thread refuses them), and the
-keep-alive connections it already holds hang without an answer. Catch
-errors inside the producer and answer them yourself:</p>
+producer is logged (<code>vortex: async adapter: a detached task failed (the loop carries on): ...</code>) and the loop keeps serving, but that request gets no answer
+until <code>responseTimeout</code>, which is off by default. Under <code>--panics:on</code> a failed
+<code>asyncSpawn</code>ed task aborts the process. Catch errors inside the producer and
+answer them yourself:</p>
 <pre><code><span class="hljs-keyword">proc</span> producer(res: <span class="hljs-type">Response</span>) <span class="hljs-meta">{.async.}</span> =
   <span class="hljs-keyword">try</span>:
     res.send(<span class="hljs-type">Http200</span>, await fetchReport())
@@ -1101,11 +1111,6 @@ errors inside the producer and answer them yourself:</p>
 <td><code>Last-Event-ID</code> (SSE reconnect)</td>
 </tr>
 <tr>
-<td><code>req.sendContinue()</code></td>
-<td><code>void</code></td>
-<td>send <code>100 Continue</code> (h1 streaming routes)</td>
-</tr>
-<tr>
 <td><code>req.blocking(vals…): body</code></td>
 <td><code>macro</code></td>
 <td>run <code>body</code> on the worker pool; named <code>vals</code> are moved in and usable by name (see above)</td>
@@ -1128,7 +1133,7 @@ errors inside the producer and answer them yourself:</p>
 <tr>
 <td><code>req.onBody(cb, manualAck = false)</code></td>
 <td><code>void</code></td>
-<td>register an inbound body sink (see <a href="#readme-upload">Upload</a>)</td>
+<td>register an inbound body sink (see <a href="#readme-upload">Upload</a>); on HTTP/1.1 it also answers <code>Expect: 100-continue</code></td>
 </tr>
 <tr>
 <td><code>req.ackBody(n)</code></td>
@@ -1151,7 +1156,9 @@ errors inside the producer and answer them yourself:</p>
 <td>pull the next request-body chunk (async adapter; see <a href="#readme-upload">Upload</a>)</td>
 </tr>
 </tbody></table>
-<pre><code><span class="hljs-keyword">proc</span> handler(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) =
+<pre><code><span class="hljs-keyword">import</span> std/[strutils, tables]
+
+<span class="hljs-keyword">proc</span> handler(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) =
   <span class="hljs-keyword">if</span> req.<span class="hljs-keyword">method</span> == <span class="hljs-type">HttpGet</span> <span class="hljs-keyword">and</span> req.path.startsWith(<span class="hljs-string">"/search"</span>):
     <span class="hljs-keyword">let</span> term = req.query.getOrDefault(<span class="hljs-string">"q"</span>)
     <span class="hljs-keyword">let</span> agent = req.header(<span class="hljs-string">"user-agent"</span>)
@@ -1207,7 +1214,7 @@ through a dead connection is a safe no-op.</p>
 <td>103 Early Hints with <code>Link</code> headers (RFC 8297) so the client can preload/preconnect while the handler works</td>
 </tr>
 <tr>
-<td><code>res.serveContent(body, contentType = "application/octet-stream", etag = "", lastModified = none(Time), cacheControl = "")</code></td>
+<td><code>req.serveContent(res, body, contentType = "application/octet-stream", etag = "", lastModified = none(Time), cacheControl = "")</code></td>
 <td><code>void</code></td>
 <td>serve an in-memory body with conditional requests (If-Match / If-Unmodified-Since → 412, If-None-Match / If-Modified-Since → 304, If-Range) and byte ranges (206, <code>multipart/byteranges</code>, 416); the <code>http.ServeContent</code> analog</td>
 </tr>
@@ -1337,7 +1344,9 @@ quotes are left untouched. No other decoding is done (no percent-decoding).</p>
 so the client cannot forge or alter the value; read it back with
 <code>req.cookies.signed(name, secret)</code>, which verifies the signature in constant
 time and returns <code>none</code> when the cookie is absent, unsigned, or tampered:</p>
-<pre><code>res.send(<span class="hljs-type">Http200</span>, <span class="hljs-string">"ok"</span>, @[setSignedCookie(<span class="hljs-string">"sid"</span>, sessionId, secret)])
+<pre><code><span class="hljs-keyword">import</span> std/options
+
+res.send(<span class="hljs-type">Http200</span>, <span class="hljs-string">"ok"</span>, @[setSignedCookie(<span class="hljs-string">"sid"</span>, sessionId, secret)])
 
 <span class="hljs-keyword">let</span> sid = req.cookies.signed(<span class="hljs-string">"sid"</span>, secret)   <span class="hljs-comment"># Option[string]</span>
 <span class="hljs-keyword">if</span> sid.isSome: use(sid.get)</code></pre>
@@ -1353,7 +1362,9 @@ default build and falls back to <a href="https://github.com/cheatfate/nimcrypto"
 <code>Middleware</code>: <code>proc(next: RequestHandler): RequestHandler</code>. Run code before or
 after <code>next(req, res)</code>, or skip <code>next</code> to short-circuit. Middleware run in
 registration order: the first <code>use</code>d is outermost (runs first in, last out).</p>
-<pre><code><span class="hljs-keyword">proc</span> logging(next: <span class="hljs-type">RequestHandler</span>): <span class="hljs-type">RequestHandler</span> =
+<pre><code><span class="hljs-keyword">import</span> std/[monotimes, times]
+
+<span class="hljs-keyword">proc</span> logging(next: <span class="hljs-type">RequestHandler</span>): <span class="hljs-type">RequestHandler</span> =
   <span class="hljs-keyword">let</span> inner = next
   <span class="hljs-keyword">proc</span>(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) =
     <span class="hljs-keyword">let</span> t0 = getMonoTime()
@@ -1375,7 +1386,8 @@ app.get(<span class="hljs-string">"/users/:id"</span>, getUser)
 app.serve(<span class="hljs-number">8080</span>)</code></pre>
 <p><code>use</code> is sugar over closure composition, so it is not required: since a handler
 is a plain proc, you can wrap one directly without a router:
-<code>newVortex(logging(requireAuth(handler))).serve(8080)</code>.</p>
+<code>newVortex(logging(requireAuth(handler))).serve(8080)</code>. An <code>{.async.}</code>
+handler needs wrapping first: <code>logging(requireAuth(toHandler(handler)))</code>.</p>
 <p>To contribute a header to whatever response the handler eventually sends, set
 <code>res.headers</code> before calling <code>next</code> (a <code>Response</code> is otherwise write-once via
 <code>send</code>'s <code>headers</code> argument):</p>
@@ -1386,7 +1398,8 @@ is a plain proc, you can wrap one directly without a router:
     inner(req, res)</code></pre>
 <p><code>res.headers["Name"] = v</code> overwrites by name; <code>res.headers.add("Set-Cookie", c)</code>
 keeps duplicates. The <code>send</code> call's own <code>headers</code> still win per name. <code>res.headers</code>
-is loop-thread only (buffered <code>send</code>, not <code>sendHead</code> streaming): set it before a
+applies to buffered <code>send</code> and to streamed responses (<code>sendHead</code>, <code>res.stream</code>,
+SSE) alike, and is loop-thread only: set it before a
 <code>req.blocking:</code> section, or pass headers to <code>send</code> from inside the worker. From
 any other thread it returns a scratch table, so what is written there never
 reaches the response; inside a <code>blocking:</code> body, writing the body's own
@@ -1407,7 +1420,9 @@ with 204, before the request reaches a route:</p>
   allowCredentials = <span class="hljs-literal">true</span>,              <span class="hljs-comment"># echoes the Origin (a wildcard is invalid with credentials)</span>
   maxAge = <span class="hljs-number">600</span>)))                       <span class="hljs-comment"># preflight cache seconds</span></code></pre>
 <p>A request from a disallowed origin is served normally but without CORS headers
-(its preflight gets 403). Requests with no <code>Origin</code> pass through untouched.</p>
+(its preflight gets 403). Requests with no <code>Origin</code> pass through
+untouched, except an <code>OPTIONS</code> carrying <code>Access-Control-Request-Method</code>, which
+gets the 403.</p>
 <h3 id="readme-routing">Routing</h3>
 <p><code>newVortex()</code> gives you an app (a path router): register a handler per method,
 with <code>:name</code> path parameters and a trailing <code>*</code> wildcard, then <code>serve</code>/<code>start</code>:</p>
@@ -1418,8 +1433,9 @@ with <code>:name</code> path parameters and a trailing <code>*</code> wildcard, 
 app.get(<span class="hljs-string">"/users/:id"</span>, getUser)
 app.get(<span class="hljs-string">"/static/*"</span>, staticHandler(<span class="hljs-string">"public"</span>))
 app.serve(<span class="hljs-number">8080</span>)</code></pre>
-<p>(<code>newRouter()</code> returns the same thing without the <code>serve</code>/<code>start</code> sugar; hand its
-<code>toHandler</code> to <code>newVortex</code> when you want to wire the server yourself.)</p>
+<p>(<code>newVortex()</code> with no arguments is the same as <code>newRouter()</code>; use whichever name
+reads better. Hand a router's <code>toHandler</code> and <code>streamPredicate</code> to
+<code>newVortex(handler, ...)</code> when you want to wire the server yourself.)</p>
 <p>Route parameters are stored eagerly at match time, so <code>req.param</code> / <code>req.params</code>
 work anywhere the handler does, including inside <code>blocking:</code> bodies. A path with
 no matching route gets a 404; a path that matches but not the method, a 405 with
@@ -1430,7 +1446,7 @@ to override it). Registering the same <code>(method, path)</code> twice, directl
 mount, raises <code>RouteConflictError</code> at registration rather than silently
 overwriting.</p>
 <p>Compose routers by mounting one under a prefix with <code>use</code>:</p>
-<pre><code><span class="hljs-keyword">var</span> users = newRouter()                <span class="hljs-comment"># a child router (no serve of its own)</span>
+<pre><code><span class="hljs-keyword">var</span> users = newRouter()                <span class="hljs-comment"># a child router, mounted below</span>
 users.use(requireAuth)                 <span class="hljs-comment"># scoped to this router's routes</span>
 users.get(<span class="hljs-string">"/"</span>, listUsers)
 users.get(<span class="hljs-string">"/:id"</span>, getUser)             <span class="hljs-comment"># relative to the child's own root</span>
@@ -1459,12 +1475,12 @@ HTTP/1.1, /2 and /3, plaintext or TLS. Each response includes:</p>
 <li><strong>Content-Type</strong> from a built-in extension → MIME table (text types carry
 <code>charset=utf-8</code>); unknown extensions get <code>application/octet-stream</code>.</li>
 <li><strong>Conditional requests</strong>: <code>ETag</code> + <code>Last-Modified</code>, answering <code>304 Not Modified</code> to <code>If-None-Match</code> / <code>If-Modified-Since</code> without resending the body,
-and <code>412 Precondition Failed</code> to a non-matching <code>If-Match</code> / <code>If-Unmodified- Since</code> (RFC 9110 13.2.2). (For a dynamic in-memory body, <code>res.serveContent</code>
+and <code>412 Precondition Failed</code> to a non-matching <code>If-Match</code> / <code>If-Unmodified- Since</code> (RFC 9110 13.2.2). (For a dynamic in-memory body, <code>req.serveContent</code>
 applies the same rules.)</li>
 <li><strong>Byte ranges</strong>: <code>Range</code> yields <code>206 Partial Content</code> with <code>Content-Range</code>
 (single range; <code>If-Range</code> honored), <code>416</code> when unsatisfiable, and
 <code>Accept-Ranges: bytes</code> is always advertised. (Multiple ranges on a streamed
-file serve the full <code>200</code>; <code>res.serveContent</code> emits <code>multipart/byteranges</code>.)</li>
+file serve the full <code>200</code>; <code>req.serveContent</code> emits <code>multipart/byteranges</code>.)</li>
 <li><strong>Traversal safety</strong>: the request path is percent-decoded and normalized, any
 <code>..</code> escape or NUL is refused, and the resolved path (symlinks included) must
 stay within <code>rootDir</code>.</li>
@@ -1474,15 +1490,15 @@ toggles):</p>
 <pre><code><span class="hljs-keyword">let</span> assets = staticHandler(<span class="hljs-string">"public"</span>,
                            staticOptions(index = <span class="hljs-string">"index.html"</span>,
                                          cacheControl = <span class="hljs-string">"public, max-age=3600"</span>))
-r.get(<span class="hljs-string">"/assets/*"</span>, assets)</code></pre>
+app.get(<span class="hljs-string">"/assets/*"</span>, assets)</code></pre>
 <p>To serve one specific file from any handler, use <code>res.sendFile(path)</code> (a
 trusted path, no traversal resolution):</p>
-<pre><code>r.get(<span class="hljs-string">"/favicon.ico"</span>, <span class="hljs-keyword">proc</span>(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) =
+<pre><code>app.get(<span class="hljs-string">"/favicon.ico"</span>, <span class="hljs-keyword">proc</span>(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) =
   res.sendFile(<span class="hljs-string">"public/favicon.ico"</span>))</code></pre>
-<p>Large full-file <code>GET</code> responses are <strong>streamed</strong> from the worker pool in bounded
-chunks (memory stays flat no matter how big the file is) with <code>Content-Length</code>
-preserved (length-delimited, keep-alive intact). Small files, ranges, and <code>HEAD</code>
-are read in one shot. <code>sendfile(2)</code> is intentionally not used: it composes with
+<p>Large <code>GET</code> responses, whole files and ranges over 512 KiB alike, are
+<strong>streamed</strong> from the worker pool in bounded chunks (memory stays flat no matter how big the file is) with <code>Content-Length</code>
+preserved (length-delimited, keep-alive intact). Smaller ones
+are read in one shot, and <code>HEAD</code> never reads the file. <code>sendfile(2)</code> is intentionally not used: it composes with
 neither TLS nor the readiness event loop.</p>
 <h3 id="readme-streaming">Streaming</h3>
 <p>Stream when a body is too large to buffer whole (large downloads, live feeds,
@@ -1504,8 +1520,10 @@ app.serve(<span class="hljs-number">8080</span>)                     <span class
 <p>(If you build the server by hand instead of <code>app.serve</code>, pass
 <code>router.streamPredicate</code> to <code>newVortex</code> so the loop dispatches streaming routes
 early.)</p>
-<p>The <code>req.stream</code> template is the inbound mirror of <code>res.stream</code> (its block runs
-per chunk, and aborts the response if it raises):</p>
+<p>The <code>req.stream</code> template is the inbound mirror of <code>res.stream</code>: its block runs
+per chunk. If the block raises, a streamed response already in progress is
+aborted, but a request that has not been answered stays unanswered, so catch
+errors in the block and send a status yourself:</p>
 <pre><code>req.stream(chunk, last):        <span class="hljs-comment"># sync: `last` marks the final chunk</span>
   sink(chunk)
   <span class="hljs-keyword">if</span> last: res.send(<span class="hljs-type">Http200</span>, <span class="hljs-string">"ok"</span>)</code></pre>
@@ -1515,10 +1533,17 @@ block (a <code>res.send(Http201, id)</code>/4xx <em>inside</em> wins), or the bl
 <code>500</code>, never <code>200</code>):</p>
 <pre><code><span class="hljs-keyword">proc</span> upload(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) <span class="hljs-meta">{.async.}</span> =
   req.stream(chunk):
-    await save(chunk)            <span class="hljs-comment"># -&gt; empty 200 on success</span></code></pre>
-<p>You don't need the router: <code>vortex/streaming</code> builds the same <code>streamRoute</code>
-predicate directly (<code>streamPaths(...)</code>, <code>streamAll()</code>, <code>streamWhen(pred)</code>). Works
-on HTTP/1.1 (Content-Length and chunked), HTTP/2, and HTTP/3 (<code>last</code> is true on
+    await save(chunk)            <span class="hljs-comment"># -&gt; empty 200 on success</span>
+
+app.post(<span class="hljs-string">"/upload"</span>, upload, streaming = <span class="hljs-literal">true</span>)</code></pre>
+<p>A plain sync handler does not need the router: <code>vortex/streaming</code> builds the same
+<code>streamRoute</code> predicate directly (<code>streamPaths(...)</code>, <code>streamAll()</code>,
+<code>streamWhen(pred)</code>), passed as
+<code>newVortex(handler, streamRoute = streamPaths("/upload"))</code>. The async
+<code>req.read()</code> / <code>req.stream(chunk)</code> forms do need a router route registered with
+<code>streaming = true</code>: anywhere else they see an empty body, and <code>req.stream(chunk)</code>
+then acknowledges the upload with an empty <code>200</code>.</p>
+<p>Streaming works on HTTP/1.1 (Content-Length and chunked), HTTP/2, and HTTP/3 (<code>last</code> is true on
 the final chunk). Ordinary routes are unchanged and still get <code>req.body</code>; the
 <code>streamRoute</code> predicate is only consulted when set, so a server with no streaming
 routes keeps the buffered fast path at zero cost.</p>
@@ -1583,8 +1608,8 @@ handler, which is why file serving and SSE are built on these primitives:</p>
   res.finish()                          <span class="hljs-comment"># terminate the body</span></code></pre>
 <p><code>sendHead</code> uses <code>Transfer-Encoding: chunked</code> on HTTP/1.1 and open DATA frames on
 HTTP/2 and HTTP/3 (identical framing across all three); pass <code>contentLength</code> for
-a length-delimited body instead (as file serving does), and <code>finish</code> may carry
-HTTP/1.1 trailers. On a mid-stream error call <code>res.abort()</code> rather than <code>finish</code>:
+a length-delimited body instead (as file serving does), and <code>finish</code> emits
+any <code>res.trailers</code> on all three. On a mid-stream error call <code>res.abort()</code> rather than <code>finish</code>:
 HTTP/1.1 closes the connection before the terminating chunk, HTTP/2 and HTTP/3
 reset the stream, so the client sees the transfer was cut short.</p>
 <p>A body that declared a <code>contentLength</code> and then ends at a different length is
@@ -1608,7 +1633,8 @@ reports client disconnect; <code>s.close</code> ends it (<code>s.abort</code> tr
 rest of the streaming surface these are loop-thread only: read from another
 thread, <code>s.alive</code> is false and <code>s.bufferedAmount</code> is 0, and <code>s.send</code> /
 <code>s.comment</code> assert rather than return the <code>false</code> a producer would read as
-backpressure. Hand the payload to the loop thread and send it there.
+backpressure (with assertions off, <code>-d:danger</code> or <code>--assertions:off</code>, they do
+nothing and return <code>false</code>). Hand the payload to the loop thread and send it there.
 <code>req.lastEventId</code> gives the <code>Last-Event-ID</code> a client echoes on reconnect.</p>
 <p>An empty <code>data</code> is emitted as two empty <code>data:</code> fields, so a payload-free event
 still dispatches: a client appends an LF per <code>data:</code> field and strips one
@@ -1671,9 +1697,9 @@ The message is passed in as <code>msg</code> (the body cannot capture locals); r
   ws.blocking(data):
     <span class="hljs-keyword">let</span> rows = db.getAllRows(<span class="hljs-string">sql"…"</span>)    <span class="hljs-comment"># blocking is safe here</span>
     ws.send($rows)</code></pre>
-<p>Like the HTTP <code>blocking:</code>, the connection is pinned while the body runs, so
-messages from one connection are handled one at a time and in order; different
-connections still run in parallel. For genuinely async drivers, import an async
+<p>Like the HTTP <code>blocking:</code>, the WebSocket is pinned while the body runs, so
+messages from one socket are handled one at a time and in order; different
+sockets still run in parallel. For genuinely async drivers, import an async
 adapter and use <code>ws.doAsync:</code> to <code>await</code> on the loop thread (an uncaught
 exception closes the socket with 1011):</p>
 <pre><code><span class="hljs-keyword">import</span> vortex/asyncdispatch   <span class="hljs-comment"># (or vortex/chronos)</span>
@@ -1765,7 +1791,11 @@ deployment recipes (behind a proxy, public edge, TLS/mTLS, web app, API).</li>
 </ul>
 <p>Two helpers make secure responses easy: <code>securityHeaders(...)</code> returns the OWASP
 Secure Headers baseline as a header list, and <code>setCookie(...)</code> builds a hardened
-<code>Set-Cookie</code> (see <a href="#readme-cookies">Cookies</a>):</p>
+<code>Set-Cookie</code> (see <a href="#readme-cookies">Cookies</a>). Both go in <code>res.send</code>'s <code>headers</code>:</p>
+<pre><code><span class="hljs-keyword">proc</span> handler(req: <span class="hljs-type">Request</span>, res: <span class="hljs-type">Response</span>) =
+  res.send(<span class="hljs-type">Http200</span>, <span class="hljs-string">"ok"</span>,
+           securityHeaders(hsts = req.isSecure) &amp;
+           @[setCookie(<span class="hljs-string">"sid"</span>, newSession(), maxAge = <span class="hljs-number">3600</span>)])</code></pre>
 <h2 id="readme-thanks">Thanks</h2>
 <ul>
 <li><a href="https://github.com/dom96/httpbeast">httpbeast</a> proved the
@@ -1785,7 +1815,7 @@ its worker-pool design directly shaped <code>blocking:</code>.</li>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-25 08:58 UTC</span>
+        <span>Index updated 2026-12-25 13:11 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

@@ -18,7 +18,7 @@ Nimble: `nimble install vancode` · Atlas: `atlas use vancode`
 - Latest tag: 0.4.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-24
+- Last commit date: 2026-12-25
 - Stars: 7
 - Documentation: unavailable
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[vancode](https://nimble.eu.org/pkg/vancode.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-24 | 3
+[vancode](https://nimble.eu.org/pkg/vancode.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-25 | 3
 [arturo](https://nimble.eu.org/pkg/arturo.md) | #vm | v0.11.1 | — | MIT | 2026-12-24 | 0
 [NPython](https://nimble.eu.org/pkg/NPython.md) | #vm | v0.2.2 | > 2.0.8 | MIT | 2026-09-20 | 0
 [bassy](https://nimble.eu.org/pkg/bassy.md) | #vm | v0.1.0 | >= 2.2.10 | MIT | 2026-12-10 | 0
@@ -193,9 +193,9 @@ clue build examples/miniscript.nim && ./miniscript examples/fizzbuzz.ms
 
 👉 Check the examples/miniscript.nim for the lexer, parser, AST lowering, FFI builtins (print, len) and CLI, plus the examples/fizzbuzz.ms sample script.
 
-Extending VanCode with Voodoo
+Embedding without a language: the imgfilter example
 
-VanCode's frontend ast and codegen are open for e
+Not every embedder wants a 
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/vancode/context.md)

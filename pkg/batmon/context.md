@@ -16,7 +16,6 @@ Nimble: `nimble install batmon` · Atlas: `atlas use batmon`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.2.4
-- Cached manifest: 2026-12-25T06:47:03Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

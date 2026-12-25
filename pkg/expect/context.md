@@ -16,7 +16,6 @@ Nimble: `nimble install expect` · Atlas: `atlas use expect`
 - Owner: penguinite
 - Author: penguinite
 - Development manifest: 0.2.0
-- Cached manifest: 2026-12-25T06:47:03Z
 - Requires Nim: >= 1.6.14
 - Documentation: unavailable
 

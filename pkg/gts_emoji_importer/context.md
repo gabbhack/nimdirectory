@@ -16,7 +16,6 @@ Nimble: `nimble install gts_emoji_importer` · Atlas: `atlas use gts_emoji_impor
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.1.3
-- Cached manifest: 2026-12-25T06:47:03Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

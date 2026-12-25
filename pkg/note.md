@@ -16,7 +16,6 @@ Nimble: `nimble install note` · Atlas: `atlas use note`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 1.0.1
-- Cached manifest: 2026-12-25T06:47:03Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

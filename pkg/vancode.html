@@ -170,7 +170,7 @@
           <dt>Author</dt> <dd>George Lemon</dd>
           <dt>Owner</dt> <dd><a href="/author/openpeeps.html">openpeeps</a></dd>
           <dt>License</dt> <dd>LGPL-3.0-or-later</dd>
-          <dt>Last commit</dt> <dd>2026-12-24</dd>
+          <dt>Last commit</dt> <dd>2026-12-25</dd>
           <dt>Stars</dt> <dd>7</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -407,6 +407,10 @@ if total == 55 {
 <pre><code>clue build examples/miniscript.nim &amp;&amp; ./miniscript            <span class="hljs-comment"># embedded demo</span>
 clue build examples/miniscript.nim &amp;&amp; ./miniscript examples/fizzbuzz.ms</code></pre>
 <p>👉 Check the <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/miniscript.nim">examples/miniscript.nim</a> for the lexer, parser, AST lowering, FFI builtins (<code>print</code>, <code>len</code>) and CLI, plus the <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/fizzbuzz.ms">examples/fizzbuzz.ms</a> sample script.</p>
+<h3 id="readme-embedding-without-a-language-the-imgfilter-example">Embedding without a language: the imgfilter example</h3>
+<p>Not every embedder wants a scripting language. <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/imgfilter.c">examples/imgfilter.c</a> and <a href="https://github.com/openpeeps/vancode/blob/HEAD/examples/imgfilter.nim">examples/imgfilter.nim</a> show the C embedding API (<code>include/vancode.h</code>, mirrored by the Nim FFI client) used directly: the host hand-builds one bytecode kernel (contrast plus brightness plus clamp over an RGB framebuffer), links it once, and re-runs it per frame. The host owns the pixel buffer and verifies the first frame against its own reference implementation, writes <code>imgfilter.ppm</code>, and the per-frame timings show the kernel tiering up from the interpreter through Baseline to the optimizing JIT. Both examples build the identical instruction stream and produce byte-identical output.</p>
+<pre><code>clue build examples/imgfilter.nim &amp;&amp; ./imgfilter
+cc <span class="hljs-attr">-Iinclude</span> <span class="hljs-attr">-O2</span> examples/imgfilter.c dist/libvancode.dylib <span class="hljs-attr">-o</span> imgfilter_c &amp;&amp; ./imgfilter_c</code></pre>
 <h3 id="readme-extending-vancode-with-voodoo">Extending VanCode with Voodoo</h3>
 <p>VanCode's frontend <code>ast</code> and <code>codegen</code> are open for extension without forking:
 extension points are declared with <code>extendableCase "&lt;anchor&gt;"</code>, and hosts
@@ -657,7 +661,7 @@ Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-25 08:58 UTC</span>
+        <span>Index updated 2026-12-25 13:11 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>
