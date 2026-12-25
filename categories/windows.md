@@ -41,10 +41,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [checkif](https://nimble.eu.org/pkg/checkif.md): A CLI tool to check files (and registry in Windows) · stable 1.2.0 · Nim >= 1.6.4
 - [colorizeEcho](https://nimble.eu.org/pkg/colorizeEcho.md): colorizeEcho is a package which colorize echo message on Windows command prompt. · stable v1.2 · Nim >= 1.4.0
 - [dx12](https://nimble.eu.org/pkg/dx12.md): DirectX 12 wrapper for Nim on Windows. · stable 0.1.0 · Nim >= 2.2.4
+- [winmd](https://nimble.eu.org/pkg/winmd.md): Library and tools for WinMD/ECMA-335 metadata, including a Win32 API binding generator for Nim · Nim >= 2.2.10
 - [winres](https://nimble.eu.org/pkg/winres.md): Windows resource file generator · Nim >= 1.4.2
 - [winserial](https://nimble.eu.org/pkg/winserial.md): Serial library for Windows.
 - [nimino\_wsl](https://nimble.eu.org/pkg/nimino_wsl.md): Authenticated WSL client / Windows host transport for Nimino: Nim application logic in WSL, GUI ownership in a WebView2 host process · stable v0.2.9 · Nim >= 2.2.0
-- [winmd](https://nimble.eu.org/pkg/winmd.md): Library and tools for WinMD/ECMA-335 metadata, including a Win32 API binding generator for Nim · Nim >= 2.2.10
 - [winrm](https://nimble.eu.org/pkg/winrm.md): Native WinRM client library for Nim with NTLM, Kerberos, PSRP, and WinRS support · Nim >= 1.6.0
 - [hk](https://nimble.eu.org/pkg/hk.md): Windows hotkeys + hotstrings for Nim (winim keyboard hook, optional clipboard paste mode) · Nim >= 2.0.0
 - [hostname](https://nimble.eu.org/pkg/hostname.md): Nim library to get/set a hostname · Nim >= 1.4.2

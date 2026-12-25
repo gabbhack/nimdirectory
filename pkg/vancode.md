@@ -188,14 +188,14 @@ if total == 55 {
   print "hmm, unexpected"
 }
 
-clue build examples/miniscript.nim && ./miniscript            # embedded demo
-clue build examples/miniscript.nim && ./miniscript examples/fizzbuzz.ms
+nim c -r --path:src examples/miniscript.nim            # embedded demo
+nim c -r --path:src examples/miniscript.nim examples/fizzbuzz.ms
 
 👉 Check the examples/miniscript.nim for the lexer, parser, AST lowering, FFI builtins (print, len) and CLI, plus the examples/fizzbuzz.ms sample script.
 
 Embedding without a language: the imgfilter example
 
-Not every embedder wants a 
+Not every embedder wants a scripting lang
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/vancode/context.md)

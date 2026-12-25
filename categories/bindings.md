@@ -49,11 +49,11 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [openvino](https://nimble.eu.org/pkg/openvino.md): Community-maintained Nim bindings for the OpenVINO Runtime C API. Not an official Intel or OpenVINO project. · stable v0.2.2 · Nim >= 2.0.0
 - [skia](https://nimble.eu.org/pkg/skia.md): Idiomatic Nim bindings for the Skia 2D graphics library · Nim >= 2.2.10
 - [tailwindcss](https://nimble.eu.org/pkg/tailwindcss.md): Tailwind CSS bindings for Nim · Nim >= 2.0.0
+- [winmd](https://nimble.eu.org/pkg/winmd.md): Library and tools for WinMD/ECMA-335 metadata, including a Win32 API binding generator for Nim · Nim >= 2.2.10
 - [ffi](https://nimble.eu.org/pkg/ffi.md): FFI framework with custom header generation · Nim >= 2.2.6
 - [harfbuzz](https://nimble.eu.org/pkg/harfbuzz.md): Nim bindings to HarfBuzz text shaping engine · Nim >= 2.2.10
 - [nimts](https://nimble.eu.org/pkg/nimts.md): Seamless TypeScript & WebAssembly bridge for Nim with Vite integration, sync/async loaders, and Future<->Promise bridge · stable v0.4.0 · Nim >= 2.0.0
 - [webgeolocation](https://nimble.eu.org/pkg/webgeolocation.md): Bindings to the Webgeolocation Web API · Nim >= 1.6.0
-- [winmd](https://nimble.eu.org/pkg/winmd.md): Library and tools for WinMD/ECMA-335 metadata, including a Win32 API binding generator for Nim · Nim >= 2.2.10
 - [DxLib](https://nimble.eu.org/pkg/DxLib.md): A Nim binding for DX Library · stable 3.24.4\_1 · Nim >= 1.6.12
 - [libs3](https://nimble.eu.org/pkg/libs3.md): Nim bindings and synchronous client for bji/libs3 4.1 · stable v0.1.1 · Nim >= 1.6.0
 - [nim\_opentui](https://nimble.eu.org/pkg/nim_opentui.md): Nim bindings for OpenTUI native Zig core · Nim >= 2.0.0
