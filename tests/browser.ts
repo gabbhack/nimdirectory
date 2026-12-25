@@ -575,6 +575,10 @@ try {
     const image = review + '/' + id + '.png';
     const meta = (key: string) => $(`meta[property="${key}"],meta[name="${key}"]`).getAttribute('content');
     assert.equal(await meta('og:url'), 'https://' + canonical + url);
+    const description = await meta('og:description');
+    assert.ok(description && !/[<>]/.test(description));
+    assert.equal(await meta('twitter:description'), description);
+    if (id === 'dependencies') assert.match(description, /colors/);
     assert.equal(await meta('twitter:card'), 'summary_large_image');
     assert.equal(await meta('og:image'), 'https://' + canonical + image);
     assert.equal(await meta('twitter:image'), await meta('og:image'));
