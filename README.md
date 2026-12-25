@@ -39,7 +39,7 @@ For detailed development and maintenance statistics each online build visits up 
 
 ## Run locally
 
-Use Node.js 24 LTS (24.2+), Nim 2.4.4 for its standard library and Python 3 to serve a preview.
+Use Node.js 24 LTS (24.2+), npm 11.19 or later, Nim 2.4.4 for its standard library and Python 3 to serve a preview.
 
 ```sh
 npm ci --ignore-scripts
@@ -49,6 +49,11 @@ npm run dev
 
 Open <http://127.0.0.1:8000/>. Serve `dist/` at the site root over HTTP. The preview
 replays the prepared snapshot locally and never contacts package hosts.
+
+[.npmrc](.npmrc) disables install scripts and limits dependencies to registry packages.
+When adding or updating packages, npm saves exact versions and waits seven days after release
+before selecting a new version. Review `package-lock.json` changes because `npm ci` uses the locked versions.
+For an urgent security fix, document the reason and use `--min-release-age-exclude=<package>` for that update only.
 
 | Command                           | Data                                                                                                                      |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -75,6 +80,11 @@ GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small se
 
 ## Checks and deployment
 
+`checks` runs `npm audit --include=dev --audit-level=high` and `npm audit signatures --include=dev`
+after installation. Both require network access. High and critical findings, failed signature
+or provenance checks and network errors stop the build. On pull requests, Dependency Review
+also checks changed dependencies in all scopes for high and critical vulnerabilities.
+
 ```sh
 npm run check  # TypeScript, type-aware Oxlint, Stylelint and Prettier
 bash tests/snapshots.sh
@@ -91,7 +101,7 @@ checks formatting without modifying files. All checks run as part of `npm run ch
 `tests/baseline.json` pins selected URLs, anchors, API values, release tags and search order
 for the offline fixture only. Review any changes to these facts by hand.
 Browser tests use Python 3, Chromium and the public Nim client. Run `npm run verify`
-only after a full build, before compressing history. Pull requests use offline checks.
+only after a full build, before compressing history. Pull requests build the offline fixture.
 Only [Build on master](.github/workflows/build.yml) can publish to GitHub Pages.
 A manual run builds and verifies the entire site on master with publishing off by default.
 The scheduled run and pushes to master publish automatically after all checks pass.
