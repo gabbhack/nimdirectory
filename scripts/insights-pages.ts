@@ -1,4 +1,4 @@
-import { esc, packageLink, page, previewPath } from './site.ts';
+import { esc, packageLink, page } from './site.ts';
 import {
   days,
   delta,
@@ -44,7 +44,7 @@ export function registrationLink(ctx: InsightsContext, record: Registration) {
   return pkg && ctx.registry.names.get(record.name)?.registration === record ? packageLink(pkg) : esc(record.name);
 }
 
-function insightsPage(url: string, title: string, description: string, body: string, image?: string) {
+function insightsPage(url: string, title: string, description: string, body: string) {
   page(
     url,
     title,
@@ -52,7 +52,7 @@ function insightsPage(url: string, title: string, description: string, body: str
     `<article class="ix">
     <a class="back" href="/analytics.html">← Ecosystem</a><h1>${esc(title)}</h1><p>${esc(description)}</p>
     ${body}</article>`,
-    { style, script, image, markdown: url.startsWith('/categories/') },
+    { style, script, markdown: url.startsWith('/categories/') },
   );
 }
 
@@ -165,7 +165,6 @@ export function compilePage({ tools, monthly, builds, cohorts }: InsightsContext
         table(['Compiler', 'Jobs', 'Full docs', 'Compiled', 'Tests passed'], rates) +
           '<p>Each job counts once per package, commit, compiler and platform. Percentages include only explicit results for the operation.</p>',
       ),
-    previewPath('', 'compilers'),
   );
 }
 
@@ -175,7 +174,7 @@ export function groupPages(ctx: InsightsContext, owner: boolean) {
   const sectionName = owner ? 'author' : 'categories';
   const heading = owner ? 'Repository owners' : 'Categories';
   const groups = groupStatistics(ctx, owner).map(
-    ({ group, members, repos, internal, releases, history, related, trend }, index) => {
+    ({ group, members, repos, internal, releases, history, related, trend }) => {
       const { name } = group;
       const date = (n: number) => new Date(n).toISOString().slice(0, 10);
       const rankings = grid([
@@ -254,7 +253,6 @@ export function groupPages(ctx: InsightsContext, owner: boolean) {
             table(['Package', 'Stars', 'Active repos¹', 'Last commit'], directory, 'Find a package') +
               '<p>¹ Distinct non-archived repositories requiring the package and active in the last year.</p>',
           ),
-        !owner && index < 30 ? previewPath('categories', group.slug) : undefined,
       );
       return group;
     },
@@ -618,9 +616,8 @@ export function reports(ctx: ReportContext, annual: boolean) {
     const { html, description } = reportBody(ctx, start, end, year);
     const url = `/${folder}/${key}.html`,
       title = label + ' · ' + key;
-    const image = annual || items.length < 4 ? previewPath(folder, String(key)) : undefined;
     const body = `<p>${link('/' + folder + '/', 'Archive')} · ${start} – ${end} UTC</p>` + html;
-    insightsPage(url, title, description, body, image);
+    insightsPage(url, title, description, body);
     items.push({ date: end, title, url, description });
     end = shift(start, -1);
   }

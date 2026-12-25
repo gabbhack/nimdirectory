@@ -48,11 +48,11 @@ export function inventory(root: string) {
     if (file.endsWith('.html')) {
       const doc = parseDocument(read(file));
       for (const el of DomUtils.findAll(() => true, doc.children)) {
-        const { id, name, rel, href, property, content } = el.attribs;
+        const { id, name, rel, href, content } = el.attribs;
         if (id) facts[url + '#' + id] = 'anchor';
         if (el.name === 'a' && name) facts[url + '#' + name] = 'anchor';
         if (el.name === 'link' && rel === 'canonical') facts[url + ' canonical'] = href;
-        if (el.name === 'meta' && property === 'og:image') facts[url + ' image'] = content;
+        if (el.name === 'meta' && name === 'twitter:card') facts[url + ' twitter:card'] = content;
       }
     }
   });

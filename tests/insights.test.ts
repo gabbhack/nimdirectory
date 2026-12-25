@@ -23,7 +23,7 @@ import {
   reportData,
 } from '../scripts/insights-model.ts';
 import { mergeReleases } from '../scripts/releases.ts';
-import { beginPages, previews } from '../scripts/site.ts';
+import { beginPages } from '../scripts/site.ts';
 import { parsePackages, type PackageRecord, type Activity } from '../scripts/packages.ts';
 import { buildCompare, type FeaturedPackage } from '../scripts/compare.ts';
 import { buildDiscovery } from '../scripts/discover.ts';
@@ -293,8 +293,10 @@ test('the offline build separates declared requirements from builds and renders 
   assert.deepEqual(result.analytics.builds, [
     { compiler: 'Nim 2', jobs: 1, full: 1, compiled: { attempted: 1, passed: 0 }, tests: { attempted: 0, passed: 0 } },
   ]);
-  assert.ok(previews.has('/previews/categories/node.js.jpg'));
-  assert.match(readFileSync('dist/categories/node.js.html', 'utf8'), /og:image" content="[^"]*node\.js\.jpg/);
+  const category = readFileSync('dist/categories/node.js.html', 'utf8');
+  assert.ok(category.includes('<meta property="og:title" content="node.js · Nim Directory">'));
+  assert.ok(category.includes('<meta name="twitter:card" content="summary">'));
+  assert.doesNotMatch(category, /og:image|twitter:image|\/previews\//);
   assert.equal(result.analytics.periods[0].added, 0);
   assert.equal(result.weekly[0].date, '2026-02-22');
   assert.equal(result.authors[0].stars, 90);

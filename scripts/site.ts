@@ -15,7 +15,6 @@ let timestamp: string;
 
 export function beginPages(asOfUtc: string) {
   timestamp = asOfUtc;
-  previews.clear();
 }
 
 export function write(path: string, data: unknown) {
@@ -49,16 +48,9 @@ export const esc = (value: string | number | null | undefined) =>
     .replaceAll("'", '&#39;');
 export const packageLink = (p: { id: string; name: string }) => `<a href="/pkg/${esc(p.id)}.html">${esc(p.name)}</a>`;
 
-export function previewPath(group: string, name: string) {
-  if (!/^[\w-]*$/.test(group) || !/^[\w~-][\w~.-]*$/.test(name)) throw Error('Invalid preview path');
-  return '/previews/' + (group ? group + '/' : '') + name + '.jpg';
-}
-
-export const previews = new Map<string, { name: string; description: string }>();
 type Options = {
   script?: string;
   style?: string;
-  image?: string;
   markdown?: boolean;
   head?: string;
   fullTitle?: boolean;
@@ -69,16 +61,14 @@ export function page(
   title: string,
   description: string,
   content: string,
-  { script, style, image, markdown, head = '', fullTitle }: Options = {},
+  { script, style, markdown, head = '', fullTitle }: Options = {},
 ) {
-  if (image && !fullTitle) previews.set(image, { name: title, description });
   const scope = path.match(/^\/(docs|nimony)\//)?.[0] || '/';
   const alternate = markdown ? esc(path.replace(/\.html$/, '.md')) : '';
   const input: PageInput = {
     title: esc(fullTitle ? title : title + ' · Nim Directory'),
     description: esc(description),
     canonical: esc(origin + path.replace(/\/index\.html$/, '/')),
-    image: esc(origin + (image || '/previews/directory.jpg')),
     buildTime: esc(timestamp.slice(0, 16).replace('T', ' ') + ' UTC'),
     head:
       `<link rel="describedby" href="${scope}llms.txt">` +
