@@ -14,13 +14,14 @@ export interface Hit {
   data(): Promise<Fragment>;
 }
 interface Pagefind {
+  destroy(): Promise<void>;
   search(
     text: string | null,
     options?: { sort: { catalog: string }; filters: { catalogId: string } },
   ): Promise<{ results: Hit[]; filters: { catalogId?: Record<string, number> } }>;
 }
 
-let hitMapRequest: Promise<Map<string, Package>>;
+let hitMapRequest: Promise<Map<string, Package>> | undefined;
 let fuse: Fuse<Package>;
 
 async function metadata(q: string, packages: Package[]) {
@@ -51,7 +52,11 @@ async function indexPackages(pagefind: Pagefind, packages: Package[]) {
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
   const catalogId = Array.from(digest, (b) => b.toString(16).padStart(2, '0')).join('');
   // Fetch only Pagefind IDs in canonical order, not thousands of excerpts.
-  const all = await pagefind.search(null, { sort: { catalog: 'asc' }, filters: { catalogId } });
+  const all = await pagefind.search(null, { sort: { catalog: 'asc' }, filters: { catalogId } }).catch(async (error) => {
+    // Pagefind keeps a failed initialization in its worker until the instance is destroyed.
+    await pagefind.destroy();
+    throw error;
+  });
   if (
     ids.length !== packages.length ||
     all.results.length !== ids.length ||
@@ -64,7 +69,10 @@ async function indexPackages(pagefind: Pagefind, packages: Package[]) {
 async function textSearch(q: string, packages: Package[]) {
   const url = '/pagefind/pagefind.js';
   const pagefind: Pagefind = await import(url);
-  hitMapRequest ??= indexPackages(pagefind, packages);
+  hitMapRequest ??= indexPackages(pagefind, packages).catch((error) => {
+    hitMapRequest = undefined;
+    throw error;
+  });
   const byHit = await hitMapRequest;
   const { results } = await pagefind.search(q);
   const hits = new Map<Package, Hit>();
