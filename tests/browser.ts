@@ -579,6 +579,10 @@ try {
   await page.reload();
   await $('.rv-crown a').nth(2).focus();
   assert.equal(await $('.rv-crown a[tabindex="0"]').getAttribute('aria-label'), 'jsonlite');
+  await $('.rv-crown a').first().hover();
+  assert.equal(await $('.rv-hero figcaption').textContent(), 'canvas');
+  await $('.rv-hero h1').hover();
+  assert.equal(await $('.rv-hero figcaption').textContent(), 'jsonlite');
   await page.keyboard.press('ArrowRight');
   const tile = $('.rv-crown a').nth(3);
   assert.equal(await tile.evaluate((a) => document.activeElement === a), true);

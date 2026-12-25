@@ -5,8 +5,8 @@ const tiles = Array.from(crown.querySelectorAll<SVGAElement>('a'));
 let current = 0;
 if (tiles.length) tiles[0].setAttribute('tabindex', '0');
 function highlight(event: Event) {
-  const tile = event.target instanceof Element && event.target.closest('a');
-  if (tile) caption.textContent = tile.getAttribute('aria-label')?.replaceAll('~', ' / ') ?? original;
+  const tile = (event.target instanceof Element && event.target.closest('a')) || crown.querySelector('a:focus');
+  caption.textContent = tile?.getAttribute('aria-label')?.replaceAll('~', ' / ') ?? original;
 }
 crown.addEventListener('pointerover', highlight);
 crown.addEventListener('focusin', (event) => {
@@ -16,7 +16,7 @@ crown.addEventListener('focusin', (event) => {
   tiles[current].setAttribute('tabindex', '0');
   highlight(event);
 });
-crown.addEventListener('pointerleave', () => (caption.textContent = original));
+crown.addEventListener('pointerleave', highlight);
 crown.addEventListener('focusout', () => (caption.textContent = original));
 crown.addEventListener('keydown', (event) => {
   if (!['ArrowLeft', 'ArrowUp', 'ArrowRight', 'ArrowDown'].includes(event.key)) return;
