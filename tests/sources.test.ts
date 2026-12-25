@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Effect, Layer } from 'effect';
@@ -255,4 +255,43 @@ test('failure of one raw file never rolls back a confirmed deletion of its sibli
   await Effect.runPromise(Effect.provide(enrichRaw([pkg], old), client));
   assert.equal(pkg.manifest, undefined);
   assert.deepEqual(pkg.readme, readme);
+});
+
+test('collection uses the supplied registry even when master has another registration', async (t) => {
+  const cwd = process.cwd();
+  const root = mkdtempSync(join(tmpdir(), 'nim-registry-'));
+  t.after(() => {
+    process.chdir(cwd);
+    rmSync(root, { recursive: true, force: true });
+  });
+  process.chdir(root);
+  const registryFile = join(root, 'packages.json');
+  writeFileSync(registryFile, '[{"name":"old"}]');
+  const requests: string[] = [];
+  t.mock.method(globalThis, 'fetch', async (url: string) => {
+    requests.push(url);
+    return url.endsWith('/packages.json')
+      ? Response.json([{ name: 'old' }, { name: 'new' }])
+      : Response.json({ items: [] });
+  });
+  const live = sourceLayer({
+    mode: 'collect',
+    registryFile,
+    asOfUtc: '2026-12-25T00:00:00Z',
+    origin: 'https://directory.example',
+    github: false,
+  });
+  const sources = Effect.flatMap(Sources, (service) => service.load);
+  const load = () => Effect.runPromise(Effect.provide(sources, live));
+  assert.deepEqual(
+    (await load()).map((p) => p.name),
+    ['old'],
+  );
+  assert(requests.every((url) => url.includes('/search/repositories')));
+  requests.length = 0;
+  writeFileSync(registryFile, '[]');
+  await assert.rejects(load());
+  rmSync(registryFile);
+  await assert.rejects(load());
+  assert.deepEqual(requests, []);
 });
