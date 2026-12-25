@@ -1,177 +1,148 @@
-import { Schema } from 'effect';
-import { validId } from '../src/browser/package-id.ts';
-import { compilerMajor, inside, shift, type AnalyticsPackage } from './insights-data.ts';
-import type { InsightsContext, reportData } from './insights-model.ts';
+import { indexRegistry, type AnalyticsPackage, type Registry } from './insights-data.ts';
 
-const count = Schema.Int.check(Schema.isGreaterThanOrEqualTo(0));
-const id = Schema.String.check(Schema.makeFilter(validId));
-const date = Schema.String.check(
-  Schema.makeFilter((s) => /^\d{4}-\d\d-\d\d$/.test(s) && Number.isFinite(Date.parse(s)) && shift(s, 0) === s),
-);
-const ids = Schema.Array(id);
-const pair = Schema.Tuple([count, count]);
-const ranking = Schema.Struct({ id, direct: count, reach: count });
-const schema = Schema.Struct({
-  day: date,
-  closed: Schema.Boolean,
-  releases: Schema.Array(pair),
-  publishers: count,
-  leaders: Schema.Array(Schema.Struct({ id, releases: count })),
-  streak: Schema.NullOr(Schema.Struct({ start: date, end: date, days: count, peak: date, most: count })),
-  registry: Schema.NullOr(
-    Schema.Struct({ months: Schema.Array(pair), size: count, removed: count, milestone: Schema.optional(date) }),
-  ),
-  older: ids,
-  recent: ids,
-  unknown: ids,
-  outside: ids,
-  cohorts: Schema.Array(Schema.Struct({ year: count, total: count, two: count })),
-  two: count,
-  reach: Schema.Array(ranking),
-  direct: Schema.optional(ranking),
-  commits: Schema.Array(Schema.Struct({ id, day: date, recent: count, previous: count })),
-  edges: Schema.Array(Schema.Tuple([id, id])),
-  unresolved: count,
-});
-export type Review = typeof schema.Type;
-const decode = Schema.decodeUnknownSync(schema);
-
-export function decodeReview(value: unknown): Review {
-  const r = decode(value);
-  const months = r.closed ? 12 : Number(r.day.slice(5, 7));
-  const packages = [...r.older, ...r.recent, ...r.unknown, ...r.outside];
-  const known = new Set(packages);
-  if (
-    !r.day.startsWith('2026-') ||
-    !packages.length ||
-    known.size !== packages.length ||
-    r.outside.some((p) => !p.startsWith('nimony~')) ||
-    (r.registry?.milestone && !inside(r.registry.milestone, '2026-01-01', r.closed ? '2026-12-31' : r.day)) ||
-    r.cohorts.some((c) => !c.total || c.two > c.total || c.year > 2026) ||
-    r.two > packages.length ||
-    r.releases.length !== months ||
-    (r.registry && r.registry.months.length !== months) ||
-    r.commits.some((c) => c.day > r.day || !['nim', 'nimony'].includes(c.id)) ||
-    r.reach.some((p) => !known.has(p.id) || !p.reach || p.direct > p.reach) ||
-    r.edges.some(([from, to]) => !known.has(from) || !known.has(to))
-  )
-    throw Error('Invalid 2026 review snapshot');
-  return r;
+// Editorial data from the published 06:47 UTC edition. Never rebuild these figures from the live catalogue.
+// Every project marked nimony in this edition was outside Nimble. Each row lists its direct dependencies.
+function projects(owner: string, rows: [string, number, ...string[]][]) {
+  const id = (name: string) => `nimony~${owner}~${name}`;
+  return rows.map(([name, repoId, ...dependencies]) => ({ id: id(name), repoId, dependencies: dependencies.map(id) }));
 }
 
-// The input is the annual report's UTC window, in publication order.
-export function releaseStreak(events: readonly { date: string }[]) {
-  let last = '',
-    start = '',
-    days = 0,
-    peak = '',
-    most = 0;
-  let best;
-  for (const [date, group] of Map.groupBy(events, (e) => e.date)) {
-    if (!last || shift(last, 1) !== date) {
-      days = 0;
-      start = date;
-    }
-    last = date;
-    days++;
-    if (!best || days > best.days) best = { start, end: date, days };
-    if (group.length > most) {
-      peak = date;
-      most = group.length;
-    }
-  }
-  return best ? { ...best, peak, most } : null;
-}
+const nimony = [
+  ...projects('aoughwl', [
+    ['aowlui', 1291530245, 'css', 'web'],
+    ['compress', 1294329903],
+    ['css', 1288416176],
+    ['docs', 1294225422, 'web'],
+    ['html', 1289399422],
+    ['http', 1291515245, 'compress'],
+    ['net', 1291537918, 'tcp'],
+    ['obfuscate', 1299738763],
+    ['serve', 1291529388, 'http', 'tcp', 'net', 'tls', 'compress'],
+    ['tcp', 1291538069],
+    ['tls', 1294326456, 'net', 'tcp'],
+    ['web', 1289399737, 'html', 'css'],
+    ['ws', 1294298807, 'net', 'http', 'tls'],
+  ]),
+  ...projects('gabbhack', [
+    ['sersir', 1505563380],
+    ['sersir_json', 1505493646, 'sersir'],
+    ['sersir_msgpack', 1505548336, 'sersir'],
+  ]),
+  ...projects('nim-nation', [
+    ['aegis', 1485330305],
+    ['anchor', 1485239713, 'stratus', 'vessel'],
+    ['breeze', 1485239779, 'vessel', 'stratus', 'siphon', 'tide', 'anchor', 'helm', 'sigil', 'aegis', 'oath', 'jot'],
+    ['folio', 1487556171, 'stratus'],
+    ['glyph', 1486286908],
+    ['helm', 1485239934, 'anchor', 'stratus', 'vessel', 'jot'],
+    ['jot', 1485240000],
+    ['lattice', 1486287003],
+    ['loam', 1486287094],
+    ['oath', 1485330375, 'jot', 'sigil', 'aegis'],
+    ['pulse', 1485240087, 'stratus', 'vessel', 'jot', 'glyph'],
+    ['sigil', 1485240172, 'jot'],
+    ['siphon', 1485240243],
+    ['stratus', 1481645177, 'vessel', 'jot', 'glyph'],
+    ['tide', 1485240308],
+    ['tome', 1486287178, 'lattice'],
+    ['vessel', 1485240365],
+    ['yurt', 1486287314, 'lattice'],
+  ]),
+  ...projects('planetis-m', [
+    ['dokime', 1274149055],
+    ['smartcli', 1188211904],
+    ['tsuru', 1410232621],
+  ]),
+];
 
-type Report = ReturnType<typeof reportData>;
-function calendar(ctx: InsightsContext, report: Report) {
-  const { window, summary, reg, priorEnd } = report;
-  const monthly = () => Array.from({ length: Number(priorEnd.slice(5, 7)) }, (): [number, number] => [0, 0]);
-  const releases = monthly(),
-    months = monthly();
-  for (const { date } of ctx.events) {
-    if (inside(date, '2025-01-01', priorEnd)) releases[Number(date.slice(5, 7)) - 1][0]++;
-  }
-  for (const { date } of window) releases[Number(date.slice(5, 7)) - 1][1]++;
-  const end = '2026' + priorEnd.slice(4);
-  for (const { day, added } of ctx.registry.records) {
-    if (inside(day, '2025-01-01', priorEnd)) months[Number(day.slice(5, 7)) - 1][0] += added.length;
-    if (inside(day, '2026-01-01', end)) months[Number(day.slice(5, 7)) - 1][1] += added.length;
-  }
-  const leaders = Array.from(Map.groupBy(window, (e) => e.pkg.activity.repoId).values(), (events) => ({
-    id: events[0].pkg.id,
-    releases: events.length,
-  }))
-    .sort((a, b) => b.releases - a.releases)
-    .slice(0, 3);
-  const milestone = ctx.registry.records.find((e) => e.size >= 3000)?.day;
-  const registry =
-    reg.size == null || !reg.removed
-      ? null
-      : {
-          months,
-          size: reg.size,
-          removed: reg.removed.length,
-          milestone: milestone && inside(milestone, '2026-01-01', end) ? milestone : undefined,
-        };
-  return {
-    closed: ctx.day > '2026-12-31',
-    releases,
-    publishers: summary.publishers,
-    leaders,
-    streak: releaseStreak(window),
-    registry,
-  };
-}
+export const review2026 = {
+  day: '2026-12-25',
+  revision: '53eeb4cea7ae9344294865518d17b0467e82fd8c',
+  // Each pair compares 2025 and 2026 through December 25 UTC.
+  releases: [
+    [44, 64],
+    [54, 73],
+    [67, 79],
+    [69, 84],
+    [94, 97],
+    [41, 85],
+    [79, 134],
+    [104, 213],
+    [64, 202],
+    [84, 266],
+    [57, 290],
+    [60, 310],
+  ],
+  publishers: 326,
+  leaders: [
+    { id: 'retroui', releases: 146 },
+    { id: 'merenda', releases: 91 },
+    { id: 'mq_bridge', releases: 73 },
+  ],
+  streak: { start: '2026-08-10', end: '2026-12-25', days: 138, peak: '2026-12-09', most: 22 },
+  registry: {
+    through: '2026-12-24',
+    months: [
+      [22, 24],
+      [5, 33],
+      [15, 53],
+      [24, 29],
+      [10, 19],
+      [16, 16],
+      [18, 50],
+      [14, 57],
+      [13, 40],
+      [12, 36],
+      [13, 36],
+      [20, 42],
+    ],
+    size: 3023,
+    removed: 8,
+    milestone: '2026-12-10',
+  },
+  cohorts: [
+    { year: 2022, total: 257, two: 28 },
+    { year: 2023, total: 254, two: 61 },
+    { year: 2024, total: 147, two: 94 },
+    { year: 2025, total: 180, two: 119 },
+    { year: 2026, total: 430, two: 360 },
+  ],
+  two: 761,
+  reach: [
+    { id: 'unicodedb', direct: 21, reach: 201 },
+    { id: 'regex', direct: 60, reach: 154 },
+    { id: 'cligen', direct: 114, reach: 149 },
+    { id: 'nimsimd', direct: 23, reach: 127 },
+    { id: 'results', direct: 55, reach: 124 },
+  ],
+  commits: [
+    { id: 'nim', day: '2026-12-23', recent: 184, previous: 286 },
+    { id: 'nimony', day: '2026-12-23', recent: 545, previous: 492 },
+  ],
+  nimony,
+  unresolved: 3,
+} as const;
 
-export function reviewData(ctx: InsightsContext, report: Report, saved?: Review): Review | undefined {
-  // Close the calendar once. A January catalogue cannot reconstruct December's dependency graph.
-  if (ctx.day > '2026-12-31') {
-    if (!saved || saved.closed) return saved;
-    return decodeReview({ ...saved, ...calendar(ctx, report) });
+export const recent = review2026.cohorts[4].total;
+export const older = review2026.registry.size - recent;
+export const packages = review2026.registry.size + nimony.length;
+
+// History only determines which squares can still link to their original package.
+export function reviewLinks(
+  history: Parameters<typeof indexRegistry>[0],
+  registry: Registry,
+  byId: ReadonlyMap<string, Pick<AnalyticsPackage, 'activity'>>,
+) {
+  const original = indexRegistry(history, review2026.registry.through);
+  const old: string[] = [],
+    added: string[] = [];
+  const live = new Set<string>();
+  for (const [id, entry] of original.names) {
+    (entry.date < '2026' ? old : added).push(id);
+    if (byId.has(id) && registry.names.get(id)?.registration === entry.registration) live.add(id);
   }
-  const { day, packages, byId } = ctx;
-  const registered = packages.filter((p) => p.registered);
-  const outside = packages.filter((p) => p.unlisted);
-  const keys = (rows: AnalyticsPackage[]) => rows.map((p) => p.id).sort();
-  const cohorts = Array.from(
-    Map.groupBy(registered, (p) => Number(p.registered?.slice(0, 4))),
-    ([year, group]) => ({ year, total: group.length, two: group.filter((p) => compilerMajor(p.nimMin) === 2).length }),
-  )
-    .sort((a, b) => a.year - b.year)
-    .slice(-5);
-  const ranking = packages
-    .filter((p) => p.adoption.transitive)
-    .map((p) => ({ id: p.id, direct: p.dependents.length, reach: p.adoption.transitive }));
-  const reach = ranking.sort((a, b) => b.reach - a.reach || a.id.localeCompare(b.id)).slice(0, 5);
-  const commits = ['nim', 'nimony'].flatMap((id) => {
-    const pkg = byId.get(id);
-    const { development: d, asOf } = pkg?.activity ?? {};
-    if (
-      !d ||
-      !asOf ||
-      d.commits90 < d.commits30 ||
-      pkg?.url.toLowerCase().replace(/(\.git)?\/?$/, '') !== 'https://github.com/nim-lang/' + id
-    )
-      return [];
-    return [{ id, day: asOf, recent: d.commits30, previous: d.commits90 - d.commits30 }];
-  });
-  const edges = packages.flatMap((p) =>
-    p.dependents.filter((d) => byId.get(d.id)?.unlisted).map((d) => [d.id, p.id] as const),
-  );
-  return decodeReview({
-    day,
-    ...calendar(ctx, report),
-    older: keys(registered.filter((p) => p.registered && p.registered < '2026')),
-    recent: keys(registered.filter((p) => p.registered?.startsWith('2026'))),
-    unknown: keys(packages.filter((p) => !p.registered && !p.unlisted)),
-    outside: keys(outside),
-    cohorts,
-    two: ctx.compiler.cohorts[0].counts[2],
-    reach,
-    direct: ranking.sort((a, b) => b.direct - a.direct)[0],
-    commits,
-    edges,
-    unresolved: outside.reduce((n, p) => n + p.unresolvedDirect, 0),
-  } satisfies Review);
+  for (const { id, repoId } of nimony) {
+    if (byId.get(id)?.activity.repoId === repoId) live.add(id);
+  }
+  return { older: old.sort(), recent: added.sort(), live };
 }

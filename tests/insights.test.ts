@@ -27,8 +27,8 @@ import { beginPages } from '../scripts/site.ts';
 import { parsePackages, type PackageRecord, type Activity } from '../scripts/packages.ts';
 import { buildCompare, type FeaturedPackage } from '../scripts/compare.ts';
 import { buildDiscovery } from '../scripts/discover.ts';
-import { decodeReview, reviewData } from '../scripts/review-model.ts';
-import { crown } from '../scripts/review-charts.ts';
+import { packages, review2026, reviewLinks } from '../scripts/review-model.ts';
+import { crown, network, total } from '../scripts/review-charts.ts';
 
 const day = '2026-03-01';
 const lib = { name: 'lib', url: 'https://github.com/Team/lib.git', tags: ['old'] };
@@ -448,51 +448,43 @@ test('registry replay validates change records and UTC dates before indexing', (
   assert.throws(() => decodeRegistry({ ...registry, events: [{ ...events[0], changed: [{}] }] }));
 });
 
-test('2026 highlights align both calendar windows and close once without replacing the December catalogue', () => {
-  const events = registryEvents([
-    ['2024-01-01', [lib]],
-    ['2025-12-26', [lib, { ...lib, name: 'extra' }]],
-    ['2026-12-01', [lib, { ...lib, name: 'new' }]],
-  ]);
-  const releases = [
-    '2025-12-24',
-    '2025-12-25',
-    '2026-12-01',
-    '2026-12-23',
-    '2026-12-23',
-    '2026-12-24',
-    '2026-12-31',
-    '2027-01-01',
-  ].map((date, i) => ({ tag: String(i), date }));
-  const p = fixture({ ...lib, activity: { repoId: 1, releases: mergeReleases(releases, []) } });
-  const build = (day: string, saved?: ReturnType<typeof reviewData>) => {
-    const packages = [p, fixture({ name: day.startsWith('2026') ? 'new' : 'jan', nimMin: '2.0' })];
-    const ctx = calculateInsights(
-      { packages, day, stats: { history: {}, observed: 1 } },
-      indexRegistry({ events }, day),
-    );
-    return reviewData(ctx, reportData(ctx, '2026-01-01', day < '2027' ? day : '2026-12-31', 2026), saved);
+test('the December 25 edition retains the published calendar and Nimony graph in every build', () => {
+  const r = review2026;
+  assert.equal(r.day, '2026-12-25');
+  assert.equal(packages, 3060);
+  assert.deepEqual([total(r.releases, 0), total(r.releases, 1)], [817, 1897]);
+  assert.deepEqual(r.leaders[0], { id: 'retroui', releases: 146 });
+  assert.equal(total(r.registry.months, 1), 435);
+  assert.deepEqual(r.registry.months[11], [20, 42]);
+  const ids = new Set(r.nimony.map((p) => p.id));
+  const { owners, edges } = network();
+  assert.deepEqual([ids.size, owners, edges.length], [37, 4, 49]);
+  assert(edges.every(([from, to]) => ids.has(from) && ids.has(to)));
+});
+
+test('missing repositories and reused names lose their links but retain their historical squares', () => {
+  const colors = { name: 'colors', url: 'https://github.com/original/colors' };
+  const replacement = { name: 'colors', url: 'https://github.com/other/colors' };
+  const history = {
+    events: registryEvents([
+      ['2025-03-01', [lib]],
+      ['2026-12-24', [lib, colors, { name: 'retroui' }]],
+      ['2026-12-26', [lib]],
+      ['2027-01-01', [lib, replacement]],
+    ]),
   };
-  const open = build('2026-12-24');
-  assert(open);
-  assert.deepEqual(open.streak, { start: '2026-12-23', end: '2026-12-24', days: 2, peak: '2026-12-23', most: 2 });
-  assert.deepEqual(open.releases[11], [1, 4]);
-  assert.deepEqual(open.registry?.months[11], [0, 1]);
-  assert.equal(open.cohorts.at(-1)?.two, 1);
-  assert.deepEqual(open.older, ['lib']);
-  assert.deepEqual(open.recent, ['new']);
-  assert.throws(() => decodeReview({ ...open, day: '2027-01-01' }));
-  assert.throws(() => decodeReview({ ...open, older: ['../outside'] }));
-  assert.throws(() => decodeReview({ ...open, older: open.recent }));
-  const closed = build('2027-01-01', open);
-  assert(closed?.closed);
-  assert.deepEqual(closed.releases[11], [2, 5]);
-  assert.deepEqual(closed.registry?.months[11], [1, 1]);
-  assert.deepEqual(closed.recent, open.recent);
-  assert.equal(build('2027-02-01', closed), closed);
-  assert.equal(build('2027-02-01'), undefined);
-  const svg = crown(closed, new Set(['lib']));
-  assert.equal(svg.match(/<rect /g)?.length, 2);
+  const { id, repoId } = review2026.nimony[0];
+  const byId = new Map([
+    ['lib', fixture(lib)],
+    ['colors', fixture(replacement)],
+    [id, fixture({ name: 'other', activity: { repoId: repoId + 1 } })],
+  ]);
+  const links = reviewLinks(history, indexRegistry(history, '2027-01-01'), byId);
+  assert.deepEqual(links.live, new Set(['lib']));
+  const svg = crown(links);
+  assert.equal(svg.match(/<rect /g)?.length, 3060);
   assert.match(svg, /href="\/pkg\/lib.html"/);
-  assert.doesNotMatch(svg, /new.html/);
+  assert.doesNotMatch(svg, /colors|retroui/);
+  byId.set(id, fixture({ name: 'original', activity: { repoId } }));
+  assert(reviewLinks(history, indexRegistry(history, '2027-01-02'), byId).live.has(id));
 });

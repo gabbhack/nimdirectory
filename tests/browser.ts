@@ -1,5 +1,6 @@
 import type { Package } from '../src/browser/search/catalog.ts';
 import assert from 'node:assert/strict';
+import { crown } from '../scripts/review-charts.ts';
 import { verifyMarkdown } from '../scripts/verify-markdown.ts';
 import { chromium } from 'playwright';
 import { execFileSync, spawn } from 'node:child_process';
@@ -545,7 +546,7 @@ try {
   await reader.locator('.docs-list a').first().waitFor();
   await reader.goto('/years/2026-review.html');
   await reader.locator('[data-topic=registry]').click();
-  assert.match(await reader.locator('.rv-story').innerText(), /Registry history is unavailable/);
+  assert.match(await reader.locator('.rv-story').innerText(), /3,023 packages on Dec 25/);
   await staticContext.close();
   await page.goto('/docs/std/latest/');
   await $('.docs-list a').first().waitFor();
@@ -554,13 +555,38 @@ try {
   await $('.year-link').click();
   const review = '/years/2026-review';
   await page.waitForURL('**' + review + '.html');
-  assert.equal(await $('.rv-crown a').count(), 6);
-  await $('.rv-crown a').first().focus();
+  assert.match(await $('.rv-hero').innerText(), /1,897 GitHub releases/);
+  assert.equal(await $('.rv-crown rect').count(), 3060);
+  assert.equal(await $('.rv-crown a').count(), 0);
+  // The six-package fixture has no registration history. Exercise real SVG links with known identities.
+  const ids = ['canvas', 'colors', 'jsonlite', 'streams'];
+  const svg = crown({ older: ids, recent: [], live: new Set(ids) });
+  await page.route(
+    '**' + review + '.html',
+    (route) =>
+      route.fulfill({
+        contentType: 'text/html',
+        body: read('dist' + review + '.html').replace(/<svg class="rv-crown".*?<\/svg>/s, svg),
+      }),
+    { times: 1 },
+  );
+  await page.reload();
+  await $('.rv-crown a').nth(2).focus();
+  assert.equal(await $('.rv-crown a[tabindex="0"]').getAttribute('aria-label'), 'jsonlite');
   await page.keyboard.press('ArrowRight');
-  const tile = $('.rv-crown a').nth(1);
+  const tile = $('.rv-crown a').nth(3);
+  assert.equal(await tile.evaluate((a) => document.activeElement === a), true);
   assert.equal(await $('.rv-hero figcaption').textContent(), await tile.getAttribute('aria-label'));
   await page.keyboard.press('Enter');
-  await page.waitForURL('**/pkg/*.html');
+  await page.waitForURL('**/pkg/streams.html');
+  await page.setViewportSize({ width: 812, height: 375 });
+  await page.goto(review + '.html');
+  await $('[data-topic=registry]').click();
+  await page.waitForURL('**' + review + '/registry.html#stories');
+  await page.waitForFunction(
+    () => document.querySelector('.rv-story h2')!.getBoundingClientRect().bottom <= innerHeight,
+  );
+  assert(await $('.rv-topics').evaluate((nav) => nav.getBoundingClientRect().top >= 0));
   await page.goto(review + '.html#nimony');
   await page.waitForURL('**' + review + '/nimony.html#stories');
   await page.setViewportSize({ width: 320, height: 680 });
@@ -578,7 +604,18 @@ try {
     const description = await meta('og:description');
     assert.ok(description && !/[<>]/.test(description));
     assert.equal(await meta('twitter:description'), description);
-    if (id === 'dependencies') assert.match(description, /colors/);
+    if (id === 'dependencies') assert.match(description, /unicodedb/);
+    if (id === 'nimony') assert.match(description, /37 projects, 4 owners/);
+    if (id === 'registry' || id === 'releases') {
+      const lines = await $('.rv-months div').evaluateAll((bars) =>
+        bars.map((bar) => {
+          const label = document.createRange();
+          label.selectNodeContents(bar.lastChild!);
+          return label.getClientRects().length;
+        }),
+      );
+      assert.deepEqual(lines, Array(12).fill(1));
+    }
     assert.equal(await meta('twitter:card'), 'summary_large_image');
     assert.equal(await meta('og:image'), 'https://' + canonical + image);
     assert.equal(await meta('twitter:image'), await meta('og:image'));
@@ -591,6 +628,7 @@ try {
     assert.equal(await meta('og:image:height'), '630');
   }
   assert.match(read('dist' + review + '.csv'), /^topic,metric,period_or_package,value/);
+  assert.match(read('dist' + review + '.csv'), /nimony,projects,2026-12-25,37/);
   assert.match(read('dist' + review + '.pdf'), /^%PDF-/);
   assert.deepEqual(errors, []);
   console.log('Search, autocomplete, package links and responsive layouts passed.');

@@ -1,7 +1,7 @@
 const crown = document.querySelector<SVGSVGElement>('.rv-crown')!;
 const caption = document.querySelector('.rv-hero figcaption')!;
 const original = caption.textContent;
-const tiles = Array.from(crown.querySelectorAll('a'));
+const tiles = Array.from(crown.querySelectorAll<SVGAElement>('a'));
 let current = 0;
 if (tiles.length) tiles[0].setAttribute('tabindex', '0');
 function highlight(event: Event) {
@@ -9,17 +9,20 @@ function highlight(event: Event) {
   if (tile) caption.textContent = tile.getAttribute('aria-label')?.replaceAll('~', ' / ') ?? original;
 }
 crown.addEventListener('pointerover', highlight);
-crown.addEventListener('focusin', highlight);
+crown.addEventListener('focusin', (event) => {
+  if (!(event.target instanceof SVGAElement)) return;
+  tiles[current].setAttribute('tabindex', '-1');
+  current = tiles.indexOf(event.target);
+  tiles[current].setAttribute('tabindex', '0');
+  highlight(event);
+});
 crown.addEventListener('pointerleave', () => (caption.textContent = original));
 crown.addEventListener('focusout', () => (caption.textContent = original));
 crown.addEventListener('keydown', (event) => {
   if (!['ArrowLeft', 'ArrowUp', 'ArrowRight', 'ArrowDown'].includes(event.key)) return;
   event.preventDefault();
   const step = event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 1;
-  tiles[current].setAttribute('tabindex', '-1');
-  current = (current + step + tiles.length) % tiles.length;
-  tiles[current].setAttribute('tabindex', '0');
-  tiles[current].focus();
+  tiles[(current + step + tiles.length) % tiles.length].focus();
 });
 
 function openTopic() {
