@@ -71,7 +71,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [cli\_menu](https://nimble.eu.org/pkg/cli_menu.md): A library to create interactive commandline menus without writing boilerplate code. · Nim >= 1.0.0
 - [climinesweeper](https://nimble.eu.org/pkg/climinesweeper.md): Play MineSweeper on CLI · stable v1.2.2 · Nim >= 1.6.8
 - [jsonfmt](https://nimble.eu.org/pkg/jsonfmt.md): Ridiculously simple and effective JSON formatter. · Nim >= 1.6.10
-- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.5 · Nim >= 2.2.0
+- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.6 · Nim >= 2.2.0
 - [nimagehide](https://nimble.eu.org/pkg/nimagehide.md): A library to hide data in images. Usable as library or cli tool. · Nim >= 1.0.0
 - [nimo](https://nimble.eu.org/pkg/nimo.md): nano-inspired terminal text editor written in pure Nim. · stable v0.2.0 · Nim >= 2.0.0
 - [nimver](https://nimble.eu.org/pkg/nimver.md): A package to manage semantic versioning from commit messages · stable v5.7.1 · Nim >= 2.2.12

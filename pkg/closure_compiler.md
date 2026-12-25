@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [closure\_compiler](https://nimble.eu.org/pkg/closure_compiler.md) | Selected | v0.3.6 | — | MIT | 2022-12-18 | 0
-[nim](https://nimble.eu.org/pkg/nim.md) | #compiler | — | — | MIT | 2026-12-24 | 0
+[nim](https://nimble.eu.org/pkg/nim.md) | #compiler | — | — | MIT | 2026-12-25 | 0
 [bali](https://nimble.eu.org/pkg/bali.md) | #compiler | 0.8.3 | >= 2.2.0 | LGPL-3.0 | 2026-03-05 | 0
 [llvnim](https://nimble.eu.org/pkg/llvnim.md) | #compiler | — | >= 2.2.10 | MIT | 2026-11-14 | 0
 

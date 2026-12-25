@@ -19,7 +19,7 @@ Nimble: `nimble install vortex` · Atlas: `atlas use vortex`
 - Latest tag: v0.5.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-24
+- Last commit date: 2026-12-25
 - Stars: 2
 - Documentation: unavailable
 
@@ -46,8 +46,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[vortex](https://nimble.eu.org/pkg/vortex.md) | Selected | v0.5.0 | >= 2.2.10 | MIT | 2026-12-24 | 0
-[navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-24 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | Selected | v0.5.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
+[navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [websocket](https://nimble.eu.org/pkg/websocket.md) | #http | v0.5.2 | >= 0.13.0 | MIT | 2022-12-04 | 4
 
@@ -220,8 +220,9 @@ alongside Homebrew's openssl@4, or MacPorts) still gets one. No brew link
 and no pkg-config are required: without pkg-config vortex uses the Homebrew or
 MacPorts directories directly.
 
-On Apple Silicon Homebrew installs prebuilt packages; on an Intel Mac it
-compiles these formulae, OpenSSL included, which takes several minutes.
+On Apple Silicon Homebrew installs prebuilt packages. Intel Macs have limited
+support: Homebrew compiles these formulae there, OpenSSL included, and CI does
+not test them (see TESTING.md).
 
 Nim's own std/openssl (std/net TLS in a -d:ssl program) looks for OpenSSL 3,
 1.1 or LibreSSL by versioned name, so it finds OpenSSL 4 only through an
@@ -241,8 +242,7 @@ export PKG_CONFIG_PATH=/opt/h3/lib/pkgconfig
 (cd ngtcp2 && git submodule update --init --depth 1 && autoreconf -i &&
  ./configure --prefix=/opt/h3 --enable-lib-only --with-openssl && make -j && make install)
 
-Keep PKG_CONFIG_PATH set when you build your program (add OpenSSL's
-lib/pkgconfig too if it is in its own pr
+Keep PKG_CONFIG_PATH set when you build your program (add OpenSS
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/vortex/context.md)

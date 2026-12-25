@@ -162,7 +162,7 @@
           <dt>Author</dt> <dd>Pietro Peterlongo</dd>
           <dt>Owner</dt> <dd><a href="/author/pietroppeter.html">pietroppeter</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-12-23</dd>
+          <dt>Last commit</dt> <dd>2026-12-25</dd>
           <dt>Stars</dt> <dd>4</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -313,7 +313,7 @@ yammy parses a small, friendly dialect of YAML straight into Nim types, the way
 <a href="https://github.com/treeform/jsony">jsony</a> does for JSON (it started as a port of jsony).
 No dependencies, about 2,300 lines with comments, Nim ≥ 1.6 (C), Nim 2 (JavaScript), and it also compiles with
 <a href="#readme-nimony">Nimony</a>.</p>
-<p>📚 Docs, with a live checker: <strong><a href="https://pietroppeter.github.io/yammy/">https://pietroppeter.github.io/yammy/</a></strong></p>
+<p>📚 Docs, with a live checker: <strong><a href="https://pietroppeter.github.io/yammy/">https://pietroppeter.github.io/yammy/</a></strong> · What's new: <a href="https://github.com/pietroppeter/yammy/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a></p>
 <pre><code><span class="hljs-keyword">import</span> yammy, std / options
 
 <span class="hljs-keyword">type</span>
@@ -468,15 +468,16 @@ linear in the size of the input (<a href="https://pietroppeter.github.io/yammy/p
 (December 2026) is in <a href="https://pietroppeter.github.io/claude-artifacts/yamly/">this explainer</a>.</p>
 <h2 id="readme-nimony">Nimony</h2>
 <p>yammy also compiles with <a href="https://github.com/nim-lang/nimony">Nimony</a> (the compiler that becomes
-Nim 3), from the same code: <code>parse.nim</code> and <code>dump.nim</code> import one compatibility module,
-<code>src/yammy/nimony.nim</code>, under <code>when defined(nimony)</code>. CI runs <code>tests/tboth.nim</code> on a pinned Nimony.</p>
+Nim 3), from the same code: <code>parse.nim</code> and <code>dump.nim</code> import <code>src/yammy/nimony.nim</code> under
+<code>when defined(nimony)</code>. It has no code of its own any more: since Nimony
+<a href="https://github.com/nim-lang/nimony/commit/f7b8402b">f7b8402b</a> its std has what yammy used to add.
+CI runs <code>tests/tboth.nim</code> on a pinned Nimony.</p>
 <ul>
 <li>On Nimony: every type yammy reads on Nim (integers, floats, bool, enum, char, string, <code>Option</code>,
 <code>ref</code>, objects, object variants, <code>seq</code>, <code>array</code>, <code>set</code>, tuples, <code>distinct</code>, <code>Table</code>,
-<code>OrderedTable</code>, <code>HashSet</code>) and the hooks, flow style, strict mode, front matter, several
+<code>OrderedTable</code>, <code>HashSet</code>, <code>OrderedSet</code>) and the hooks, flow style, strict mode, front matter, several
 documents, errors as data, and <code>toYaml</code> for all of them.</li>
-<li>Untyped values are Nimony's own <code>JsonTree</code> (Nim: <code>JsonNode</code>). Not yet: <code>OrderedSet</code>, which
-Nimony's std/sets doesn't have.</li>
+<li>Untyped values are Nimony's own <code>JsonTree</code> (Nim: <code>JsonNode</code>), built with its JSON builder.</li>
 <li>Nimony raises error codes, not exception objects, so <code>fromYaml(s, T)</code> raises a bare <code>ValueError</code>
 there. Use <code>validate</code>, or the overloads with <code>err</code>, to get the issue.</li>
 <li>How it works: <a href="https://pietroppeter.github.io/yammy/nimony.html">yammy on Nimony</a>.</li>
@@ -485,7 +486,8 @@ there. Use <code>validate</code>, or the overloads with <code>err</code>, to get
 <pre><code>nimble <span class="hljs-built_in">test</span>     <span class="hljs-comment"># C backend</span>
 nimble testjs   <span class="hljs-comment"># JavaScript backend (node)</span>
 nimony c <span class="hljs-attr">-r</span> <span class="hljs-attr">-p</span>:src tests/tboth.nim   <span class="hljs-comment"># Nimony</span></code></pre>
-<p>The docs are nimib pages in <a href="https://github.com/pietroppeter/yammy/blob/HEAD/docs/"><code>docs/</code></a>, built and deployed by CI.</p>
+<p>The docs are nimib pages in <a href="https://github.com/pietroppeter/yammy/blob/HEAD/docs/"><code>docs/</code></a>, built and deployed by CI.
+Every pull request adds a line to <a href="https://github.com/pietroppeter/yammy/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a> under <em>Unreleased</em>.</p>
 <p>yammy was called yamly until December 2026 (<a href="https://github.com/pietroppeter/yammy/issues/1">issue #1</a>).</p>
 
         
@@ -495,7 +497,7 @@ nimony c <span class="hljs-attr">-r</span> <span class="hljs-attr">-p</span>:src
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-25 06:47 UTC</span>
+        <span>Index updated 2026-12-25 08:58 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

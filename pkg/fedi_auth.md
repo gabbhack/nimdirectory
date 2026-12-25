@@ -16,6 +16,7 @@ Nimble: `nimble install fedi_auth` · Atlas: `atlas use fedi_auth`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.1.1
+- Cached manifest: 2026-12-25T06:47:03Z
 - Requires Nim: >= 1.6.0
 - Documentation: unavailable
 

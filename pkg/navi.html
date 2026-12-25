@@ -172,7 +172,7 @@
           <dt>Author</dt> <dd>Craig Younker</dd>
           <dt>Owner</dt> <dd><a href="/author/cryo2010.html">cryo2010</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-12-24</dd>
+          <dt>Last commit</dt> <dd>2026-12-25</dd>
           <dt>Stars</dt> <dd>1</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -511,6 +511,8 @@ that is all. Nim finds OpenSSL by name, which on its own lands on Apple's
 LibreSSL; navi records the Homebrew (both prefixes) and MacPorts OpenSSL 3
 directories in the binary as rpaths, so the same name finds OpenSSL 3 instead,
 with no <code>nim.cfg</code> or environment. A Mac without it keeps running on LibreSSL.
+Apple Silicon is what CI tests; Intel Macs have limited support (see
+<a href="https://github.com/cryo2010/nim-navi/blob/HEAD/TESTING.md#macos">TESTING.md</a>).
 Set <code>NAVI_OPENSSL_DIR</code> at build time to prefer another directory holding
 <code>libssl.3.dylib</code>, or <code>-d:naviNoOpenSSLRpath</code> to opt out. For HTTP/3, also
 <code>brew install libngtcp2 libnghttp3</code> and build with <code>-d:naviHttp3</code>; navi adds
@@ -1827,7 +1829,7 @@ multiplexing is available through a batch call:</p>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-25 06:47 UTC</span>
+        <span>Index updated 2026-12-25 08:58 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>
