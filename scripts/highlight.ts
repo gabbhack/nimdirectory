@@ -34,7 +34,7 @@ export function buildHighlighter() {
   const module = (file: string) => `(() => { const module = {};\n${read(file)}\nreturn module.exports; })()`;
   write(
     '/js/highlight-nim.js',
-    `/* ${read('LICENSE')} */
+    `/*! ${read('LICENSE')} */
 const hljs = ${module('lib/core.js')};
 hljs.registerLanguage('nim', ${module('lib/languages/nim.js')});
 export default hljs;
