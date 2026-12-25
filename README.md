@@ -77,7 +77,7 @@ GitLab.com needs **no token**. The builder batches public projects in GraphQL, p
 
 For shared runners that hit [GitLab.com rate limits](https://docs.gitlab.com/user/gitlab_com/rate_limits/#rate-limits-by-plan), optionally set `GITLAB_TOKEN` in the environment or as a **GitHub Actions repository secret**. Use an expiring [personal access token](https://docs.gitlab.com/user/profile/personal_access_tokens/) with only `read_api`, preferably from an account without private project access. The workflow only passes it to the full build on `master`, never to pull requests. Do not commit the token.
 
-GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small sets of changed files ride along with the next batch; larger sets and additional release pages are queried separately to stay within GitHub's query limits.
+GitHub GraphQL fetches metadata for 30 packages at a time. On a cache miss the collector reads the root tree directly from the default branch commit. It requests subdirectories and changed trees by that commit’s SHA. Only complete listings tied to the same repository, package, path and commit can be reused. Small sets of changed files ride along with the next batch. Larger sets and additional release pages are queried separately to stay within GitHub's query limits.
 
 ## Checks and deployment
 
@@ -89,6 +89,7 @@ also checks changed dependencies in all scopes for high and critical vulnerabili
 ```sh
 npm run check  # TypeScript, type-aware Oxlint, Stylelint and Prettier
 bash tests/snapshots.sh
+bash tests/ci.sh  # local Git remote and simulated GitHub responses
 npm test
 NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
 node scripts/baseline.ts dist .build/fixture.json tests/baseline.json
@@ -107,10 +108,24 @@ Only [Build on master](.github/workflows/build.yml) can publish to GitHub Pages.
 A manual run builds and verifies the entire site on master with publishing off by default.
 The scheduled run and pushes to master publish automatically after all checks pass.
 
-The build restores uncompressed history to `.build/restored-stats.json` from the last published
-`gh-pages` revision and receives the worker's `docs.json` for the same run and attempt.
-The deployment job checks the archive checksum and both branch revisions. To retry a failed
-full build, rerun **all jobs** so every artifact belongs to the new attempt.
+The browser job runs alongside the unit tests and static checks. Both must pass before a production build.
+On a full refresh the documentation worker and registry extractor also run in parallel. The registry cache
+key includes the last first-parent change to `packages.json` and the extractor hash. The registry job exports
+`packages.json` from that commit and passes it alongside the history in the same run artifact.
+`npm run collect` reads `NIMDIR_REGISTRY_FILE` when supplied and fails if the file is missing or invalid.
+See [the registry instructions](ANALYTICS.md#reproduce-the-registry-history) to reproduce this locally.
+
+Scheduled and manual runs always refresh the catalogue. A push to master that only changes presentation
+files can reuse the last published input for up to 24 hours. [The planner](scripts/plan-build.sh) compares
+all tracked paths outside the presentation allowlist and checks the producing master run and SHA-256
+recorded in the deployment commit. Missing, expired or mismatched inputs trigger a full refresh.
+The three-day `catalogue-<run>-<attempt>` artifact contains the prepared input for offline rendering.
+Replaying it preserves the original observation time and requires identical published history and documentation.
+
+Every production build restores history from the last published `gh-pages` revision into
+`.build/restored-stats.json`. Deployment checks the archive checksum and builds a new Git tree directly from
+the verified site. It checks both branch revisions before pushing a child of the previous deployment.
+To retry a failed full build, rerun **all jobs** so every artifact belongs to the new attempt.
 The verified `directory-<run>-<attempt>` archive includes both compressed snapshots and is
 retained for five days. Keep a separate copy before a major change. See [rollback](MIGRATION.md#rollback).
 

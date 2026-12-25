@@ -25,10 +25,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - &checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      - &node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           cache: npm
@@ -43,7 +45,17 @@ jobs:
         run: npm audit signatures --include=dev
       - run: npm run check
       - run: bash tests/snapshots.sh
+      - run: bash tests/ci.sh
       - run: npm test
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - *checkout
+      - *node
+      - uses: ./.github/actions/setup-nim
+      - run: npm ci --ignore-scripts --no-audit
       - name: Build the offline fixture, check public contracts and test in Chromium
         run: |
           NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
@@ -62,35 +74,106 @@ jobs:
           fail-on-scopes: runtime, development, unknown
           show-openssf-scorecard: false
 
-  documentation:
-    needs: checks
+  plan:
     if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      revision: ${{ steps.plan.outputs.revision }}
+      key: ${{ steps.plan.outputs.key }}
+      digest: ${{ steps.plan.outputs.digest }}
+      replay: ${{ steps.plan.outputs.replay }}
+    steps:
+      - *checkout
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/plan-build.sh
+      - name: Pass the verified input to this run
+        if: steps.plan.outputs.replay == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: catalogue-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .build/input/snapshot.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 3
+
+  documentation:
+    needs: plan
+    if: needs.plan.outputs.replay == 'false'
     uses: ./.github/workflows/docs.yml
 
+  registry:
+    needs: plan
+    if: needs.plan.outputs.replay == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - *checkout
+      - name: Identify the current packages.json revision
+        id: registry
+        run: |
+          git clone --single-branch --no-checkout https://github.com/nim-lang/packages.git .cache/registry
+          revision=$(git -C .cache/registry log --first-parent -1 --format=%H -- packages.json)
+          test -n "$revision"
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: history
+        with:
+          path: .cache/registry-history.json
+          key: registry-${{ steps.registry.outputs.revision }}-${{ hashFiles('scripts/insights-registry.ts') }}
+      - *node
+      - run: npm ci --ignore-scripts --no-audit
+        if: steps.history.outputs.cache-hit != 'true'
+      - run: node scripts/insights-registry.ts .cache/registry
+        if: steps.history.outputs.cache-hit != 'true'
+      - name: Export packages.json from the same commit as the history
+        env:
+          REVISION: ${{ steps.registry.outputs.revision }}
+        run: |
+          jq -e '.commit == env.REVISION' .cache/registry-history.json
+          git -C .cache/registry show "$REVISION:packages.json" > .cache/packages.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: registry-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            .cache/registry-history.json
+            .cache/packages.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 5
+
   build:
-    needs: documentation
-    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    needs: [checks, browser, plan, documentation, registry]
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/master' && github.event_name != 'pull_request' &&
+      needs.checks.result == 'success' && needs.browser.result == 'success' && needs.plan.result == 'success' &&
+      (needs.plan.outputs.replay == 'true' ||
+       (needs.documentation.result == 'success' && needs.registry.result == 'success'))
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
       NIMDIR_AS_OF: ${{ needs.documentation.outputs.as_of }}
+      NIMDIR_REPLAY: ${{ needs.plan.outputs.replay }}
       NIMDIR_DEPLOY: '1'
       NIMDIR_HISTORY: .build/restored-stats.json
       NIMDIR_DOCS: .build/docs.json
       NIMDIR_REGISTRY_HISTORY: .cache/registry-history.json
     outputs:
       checksum: ${{ steps.pack.outputs.checksum }}
+      input_sha: ${{ steps.pack.outputs.input_sha }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: 24
-          cache: npm
+      - *checkout
+      - *node
       - uses: ./.github/actions/setup-nim
+        if: env.NIMDIR_REPLAY == 'false'
       - run: npm ci --ignore-scripts
       - name: Reuse public source files by Git blob ID
+        if: env.NIMDIR_REPLAY == 'false'
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/sources.json
@@ -98,24 +181,37 @@ jobs:
           restore-keys: sources-v1-
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: docs-${{ github.run_id }}-${{ github.run_attempt }}
+          name: ${{ env.NIMDIR_REPLAY == 'true' && 'catalogue' || 'docs' }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: .build
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: env.NIMDIR_REPLAY == 'false'
+        with:
+          name: registry-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .cache
       - name: Restore history from the same publication as the documentation
         env:
           GH_TOKEN: ${{ github.token }}
-          PREVIOUS: ${{ needs.documentation.outputs.revision }}
+          PREVIOUS: ${{ needs.plan.outputs.revision }}
+          DOCS_REVISION: ${{ needs.documentation.outputs.revision }}
+          INPUT_SHA: ${{ needs.plan.outputs.digest }}
         run: |
+          if [[ $NIMDIR_REPLAY == true ]]; then
+            echo "$INPUT_SHA  .build/snapshot.json" | sha256sum --check
+            revision=$(bash scripts/restore-snapshots.sh --docs-only)
+            test "$revision" = "$PREVIOUS"
+            mv .cache/docs.json "$NIMDIR_DOCS"
+          else
+            test "$DOCS_REVISION" = "$PREVIOUS"
+            test -n "$NIMDIR_AS_OF"
+          fi
           test -s "$NIMDIR_DOCS"
-          test -n "$NIMDIR_AS_OF"
           revision=$(bash scripts/restore-snapshots.sh)
           test "$revision" = "$PREVIOUS"
           echo "Previous gh-pages revision $revision" >> "$GITHUB_STEP_SUMMARY"
-      - name: Read the public package registry history
-        run: |
-          git clone --single-branch --no-checkout https://github.com/nim-lang/packages.git .cache/registry
-          node scripts/insights-registry.ts .cache/registry
       - name: Collect and validate the full catalogue
+        if: env.NIMDIR_REPLAY == 'false'
         env:
+          NIMDIR_REGISTRY_FILE: .cache/packages.json
           GH_TOKEN: ${{ github.token }}
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
           NIMDIR_GITHUB: '1'
@@ -125,9 +221,19 @@ jobs:
           /usr/bin/time -v npm run build
           npm run verify
           node scripts/baseline.ts dist .build/sizes.json --sizes
+      - name: Keep the verified input for presentation changes
+        if: env.NIMDIR_REPLAY == 'false'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: catalogue-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .build/snapshot.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 3
       - name: Package the verified site and its recovery snapshots
         id: pack
         run: |
+          echo "input_sha=$(sha256sum .build/snapshot.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           gzip -c "$NIMDIR_DOCS" > dist/docs-snapshot.json.gz
           gzip -f dist/stats.json
           tar -czf directory.tar.gz -C dist .
@@ -144,17 +250,16 @@ jobs:
           compression-level: 0
 
   deploy:
-    needs: [documentation, build]
+    needs: [plan, build]
     if: >-
+      !cancelled() && needs.build.result == 'success' &&
       github.ref == 'refs/heads/master' && github.event_name != 'pull_request' &&
       (github.event_name != 'workflow_dispatch' || inputs.publish)
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
+      - *checkout
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: directory-${{ github.run_id }}-${{ github.run_attempt }}
@@ -165,16 +270,10 @@ jobs:
           sha256sum --check <<< "$CHECKSUM"
           mkdir dist
           tar -xzf directory.tar.gz -C dist
-      - name: Refuse to overwrite a newer publication or deploy an obsolete commit
+      - name: Publish the verified tree on top of the previous deployment
         env:
           GH_TOKEN: ${{ github.token }}
-          PREVIOUS: ${{ needs.documentation.outputs.revision }}
-        run: |
-          master=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/master" --jq .object.sha)
-          test "$master" = "$GITHUB_SHA"
-          test "$(bash scripts/restore-snapshots.sh --revision-only)" = "$PREVIOUS"
-      - name: Publish to GitHub Pages
-        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
-        with:
-          github_token: ${{ github.token }}
-          publish_dir: ./dist
+          PREVIOUS: ${{ needs.plan.outputs.revision }}
+          INPUT_KEY: ${{ needs.plan.outputs.key }}
+          INPUT_SHA: ${{ needs.build.outputs.input_sha }}
+        run: bash scripts/publish-pages.sh

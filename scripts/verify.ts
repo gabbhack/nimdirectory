@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
+import { isDeepStrictEqual } from 'node:util';
 import { existsSync, readFileSync } from 'node:fs';
 import { verifyMarkdown } from './verify-markdown.ts';
 import type { Package } from '../src/browser/search/catalog.ts';
 import type { packageData } from './publish.ts';
+import { readSnapshot } from './docs-data.ts';
 import { readHistory, validateHistory } from './history.ts';
 import { readJson, snapshotFile, decodeSnapshot } from './snapshot.ts';
 import { catalogId } from './catalog.ts';
@@ -107,7 +109,16 @@ if (day >= '2026-01-01')
   assert.deepEqual(readJson('dist/review-2026.json'), review2026, 'The December 25 edition changed');
 const published = readHistory('dist/stats.json');
 assert(published, 'Missing history in the generated site');
-validateHistory(readHistory(), published, day);
+const previous = readHistory();
+validateHistory(previous, published, day);
+if (process.env.NIMDIR_REPLAY === 'true') {
+  assert(isDeepStrictEqual(published, previous), 'Replay changed published history');
+  assert(process.env.NIMDIR_DOCS, 'Replay requires the published documentation');
+  assert(
+    isDeepStrictEqual(snapshot.documentation.snapshot, readSnapshot(process.env.NIMDIR_DOCS)),
+    'Replay changed documentation',
+  );
+}
 assert(
   JSON.stringify(published) === JSON.stringify(snapshot.stats),
   'Published history differs from prepared snapshot',

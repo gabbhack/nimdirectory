@@ -1,7 +1,7 @@
 // Network access is confined to the build. Never check out a repository or run
 // a package's NimScript to obtain metadata.
 import { execFile } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
 
 import { Data, Effect, Result } from 'effect';
@@ -14,6 +14,7 @@ import {
   githubFailure,
   decodeVisibility,
   decodeMetadata,
+  decodeTree,
   decodeBlobs,
   decodeFields,
   decodeReleasePage,
@@ -44,6 +45,7 @@ export interface GitHubRepository {
   name: string;
   created: string;
   commit?: string;
+  treePinned?: boolean;
   latestTag?: string;
   issues: number;
   pulls: number;
@@ -103,6 +105,7 @@ type Pending = { pkg: SourcePackage; missing: FileKey[] };
 export type SourceCache = { get(pkg: SourcePackage): SourcePackage | undefined };
 
 const registry = 'https://raw.githubusercontent.com/nim-lang/packages/master/packages.json';
+const registryLimit = 8_000_000;
 const cache = '.cache/sources.json';
 const topics = ['nimony', 'nim3'];
 
@@ -279,8 +282,21 @@ export function query(pkg: Pick<SourcePackage, 'source'>, i: number | string, fi
 }
 
 const githubBatchSize = 30;
+const treeFields = '{__typename ... on Tree{entries{name oid type}}}';
 
-function metadataQuery(batch: SourcePackage[]) {
+function treeQuery(path: string, commit: string) {
+  return `tree:object(expression:${JSON.stringify(commit + ':' + path.slice(0, -1))})${treeFields}`;
+}
+
+// Older treeComplete records were read from a moving HEAD and cannot establish absence.
+function cachedTree(pkg: SourcePackage, previous: SourceCache) {
+  const old = previous.get(pkg);
+  if (!old?.github?.commit || !old.github.treePinned || !old.tooling || old.manifestLookupFailed) return;
+  if ([old.manifest, old.readme].some((file) => file && (!file.oid || file.text == null))) return;
+  return old;
+}
+
+function metadataQuery(batch: SourcePackage[], previous: SourceCache) {
   return batch.map((pkg, i) =>
     query(
       pkg,
@@ -290,14 +306,17 @@ function metadataQuery(batch: SourcePackage[]) {
     issues(states:OPEN){totalCount} pullRequests(states:OPEN){totalCount}
     ${releasesQuery(6)}
     refs(refPrefix:"refs/tags/",first:1,orderBy:{field:TAG_COMMIT_DATE,direction:DESC}){nodes{name}}
-    defaultBranchRef{target{... on Commit{oid committedDate}}}
-    tree:object(expression:${JSON.stringify('HEAD:' + (pkg.source?.path?.slice(0, -1) ?? ''))}){... on Tree{entries{name oid type}}}
+    defaultBranchRef{target{... on Commit{oid committedDate ${pkg.source?.path || cachedTree(pkg, previous) ? '' : 'tree' + treeFields}}}}
   `,
     ),
   );
 }
 
-function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHubData) {
+type Lookup = (fields: string[], combinedFiles?: number) => Promise<GitHubData>;
+
+async function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHubData, lookup: Lookup) {
+  type TreeRequest = { pkg: SourcePackage; commit: string; path: string; child?: string };
+  const requests: TreeRequest[] = [];
   const pending: Pending[] = [];
   for (const [i, pkg] of batch.entries()) {
     const value = data[`p${i}`];
@@ -308,19 +327,73 @@ function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHu
     pkg.stars = repo.stargazerCount;
     pkg.forks = repo.forkCount;
     pkg.archived = repo.isArchived;
-    pkg.updated = repo.defaultBranchRef?.target.committedDate;
+    const commit = repo.defaultBranchRef?.target;
+    pkg.updated = commit?.committedDate;
     pkg.release = repo.latestRelease ?? undefined;
     pkg.github = {
       id: repo.databaseId,
       name: repo.nameWithOwner,
       created: repo.createdAt.slice(0, 10),
-      commit: repo.defaultBranchRef?.target.oid,
+      commit: commit?.oid,
       latestTag: repo.refs?.nodes[0]?.name,
       issues: repo.issues.totalCount,
       pulls: repo.pullRequests.totalCount,
       ...readReleases(repo),
     };
-    const entries = repo.tree?.entries || [];
+    if (!commit) {
+      pkg.manifestLookupFailed = true;
+      continue;
+    }
+    const old = cachedTree(pkg, previous);
+    const target = { pkg, commit: commit.oid, path: pkg.source?.path ?? '' };
+    if (!target.path && !old) {
+      if (commit.tree === undefined) throw Error('Missing GitHub tree field');
+      readTree(target, commit.tree);
+    } else if (old?.github?.id === pkg.github.id && old.github.commit === commit.oid) {
+      pkg.github.treePinned = true;
+      pkg.tooling = old.tooling;
+      // A new observation of the same commit counts as fresh, even for an empty file.
+      if (old.manifest) pkg.manifest = { ...old.manifest };
+      if (old.readme) pkg.readme = { ...old.readme };
+    } else {
+      requests.push(target);
+    }
+  }
+  // Batch each level and bound the number of requests even for deeply nested registry paths.
+  for (let round = 0; requests.length && round < 8; round++) {
+    const level = requests.splice(0);
+    const trees = await lookup(
+      level.map(({ pkg, path, commit }, i) => query(pkg, i, 'databaseId ' + treeQuery(path, commit))),
+    );
+    for (const [i, request] of level.entries()) {
+      const value = trees[`p${i}`];
+      const repo = value !== null && decodeVisibility(value).visibility === 'PUBLIC' ? decodeTree(value) : undefined;
+      if (repo && repo.databaseId === request.pkg.github?.id) readTree(request, repo.tree);
+      else request.pkg.manifestLookupFailed = true;
+    }
+  }
+  for (const { pkg } of requests) pkg.manifestLookupFailed = true;
+
+  function readTree({ pkg, commit, path, child }: TreeRequest, tree: ReturnType<typeof decodeTree>['tree']) {
+    if (tree === null && path) {
+      const directory = path.slice(0, -1);
+      const start = directory.lastIndexOf('/') + 1;
+      requests.push({ pkg, commit, path: directory.slice(0, start), child: directory.slice(start) });
+      return;
+    }
+    const listing = tree?.__typename === 'Tree' ? tree.entries : undefined;
+    // A file can replace a subdirectory, but it cannot be a repository root.
+    if (
+      tree === null ||
+      (!path && !listing) ||
+      (child && listing?.some((entry) => entry.name === child && entry.type === 'tree'))
+    ) {
+      pkg.manifestLookupFailed = true;
+      return;
+    }
+    if (pkg.github) pkg.github.treePinned = true;
+    // A parent can confirm deletion but its own files never belong to the package.
+    const entries = child ? [] : (listing ?? []);
     const files = sourceFiles(entries, pkg.name);
     const markers = new Map([
       ['atlas.config', 'Atlas'],
@@ -388,14 +461,14 @@ function readBlobs(pending: Pending[], data: GitHubData) {
 export async function enrichBatch(
   packages: SourcePackage[],
   previous: SourceCache,
-  lookup: (fields: string[], combinedFiles?: number) => Promise<GitHubData> = (fields) => githubData(fields),
+  lookup: Lookup = (fields) => githubData(fields),
 ) {
   let pending: Pending[] = [];
   for (let i = 0; i < packages.length; i += githubBatchSize) {
     const batch = packages.slice(i, i + githubBatchSize);
-    const data = await lookup([...metadataQuery(batch), ...blobQuery(pending)], pending.length);
+    const data = await lookup([...metadataQuery(batch, previous), ...blobQuery(pending)], pending.length);
     readBlobs(pending, data);
-    pending = readMetadata(batch, previous, data);
+    pending = await readMetadata(batch, previous, data, lookup);
     if (pending.length > 4 || (pending.length && i + batch.length === packages.length)) {
       readBlobs(pending, await lookup(blobQuery(pending)));
       pending = [];
@@ -492,9 +565,20 @@ export const enrichRaw = Effect.fnUntraced(function* (
   yield* Effect.all([enrichGitlab(gitlab, previous, wait), files], { concurrency: 2 });
 });
 
-export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage[] = []) {
-  const http = yield* Http;
-  const rows = yield* decodeRegistry(yield* http.get(registry, 8_000_000));
+class CollectorError extends Data.TaggedError('CollectorError')<{ cause: unknown }> {}
+
+export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage[] = [], registryFile?: string) {
+  const body =
+    registryFile === undefined
+      ? yield* (yield* Http).get(registry, registryLimit)
+      : yield* Effect.try({
+          try: () => {
+            if (statSync(registryFile).size > registryLimit) throw Error('Registry exceeds the size limit');
+            return readFileSync(registryFile, 'utf8');
+          },
+          catch: (cause) => new CollectorError({ cause }),
+        });
+  const rows = yield* decodeRegistry(body);
   const packages: SourcePackage[] = rows.map((pkg) => ({
     name: pkg.name,
     alias: pkg.alias,
@@ -535,12 +619,10 @@ export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage
   return packages;
 });
 
-class CollectorError extends Data.TaggedError('CollectorError')<{ cause: unknown }> {}
-
 // A public listing identifies the manifest even if its body is temporarily unavailable.
 export const includeSource = (p: SourcePackage) => !p.unlisted || !!p.manifest?.name;
 
-export const collect = Effect.fnUntraced(function* (asOfUtc: string, github: boolean) {
+export const collect = Effect.fnUntraced(function* (asOfUtc: string, github: boolean, registryFile?: string) {
   let previous: SourcePackage[] = [];
   if (existsSync(cache)) {
     try {
@@ -549,7 +631,7 @@ export const collect = Effect.fnUntraced(function* (asOfUtc: string, github: boo
       console.warn('Invalid source cache, fetching fresh metadata');
     }
   }
-  const packages = yield* Effect.provide(loadRegistry(previous), httpLive);
+  const packages = yield* Effect.provide(loadRegistry(previous, registryFile), httpLive);
   const active = packages.filter((p) => !p.alias);
   const sources = sourceCache(previous);
   const raw = github ? active.filter((p) => !p.source?.repo) : active;

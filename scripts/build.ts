@@ -14,6 +14,7 @@ export interface BuildContext {
   source?: string;
   docs?: string;
   registry?: string;
+  registryFile?: string;
   github: boolean;
 }
 
@@ -31,7 +32,7 @@ export class Sources extends Context.Service<
 export function sourceLayer(ctx: BuildContext) {
   const load =
     ctx.mode === 'collect' && !ctx.source
-      ? collect(ctx.asOfUtc, ctx.github).pipe(Effect.mapError(failed('collect')))
+      ? collect(ctx.asOfUtc, ctx.github, ctx.registryFile).pipe(Effect.mapError(failed('collect')))
       : read('source', () => decodeSources(readJson(ctx.source ?? '.cache/sources.json')));
   return Layer.succeed(Sources, { load });
 }
@@ -83,6 +84,7 @@ if (import.meta.main) {
         source: process.env.NIMDIR_SOURCE || undefined,
         docs: process.env.NIMDIR_DOCS,
         registry: process.env.NIMDIR_REGISTRY_HISTORY,
+        registryFile: process.env.NIMDIR_REGISTRY_FILE,
       },
       async (snapshot) => (await import('./render.ts')).render(snapshot),
     ),
