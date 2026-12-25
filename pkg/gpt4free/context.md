@@ -2,7 +2,7 @@
 
 > implementation of python library called as same as this one which provides free providers for AI
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gpt4free.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gpt4free.html)
 
 [Repository](https://github.com/Monsler/gpt4free) · [Manifest](https://github.com/Monsler/gpt4free/blob/HEAD/gpt4free.nimble)
 

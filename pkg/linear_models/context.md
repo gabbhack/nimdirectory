@@ -2,7 +2,7 @@
 
 > Generalized linear models in Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/linear_models.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/linear_models.html)
 
 [Repository](https://github.com/ayman-albaz/linear-models) · [Manifest](https://github.com/ayman-albaz/linear-models/blob/HEAD/linear_models.nimble)
 

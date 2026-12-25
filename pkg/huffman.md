@@ -2,7 +2,7 @@
 
 > Huffman encode/decode for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/huffman.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/huffman.html)
 
 [Repository](https://github.com/ringabout/huffman) · [Manifest](https://github.com/ringabout/huffman/blob/HEAD/huffman.nimble) · [Website](https://github.com/xzeshen/huffman)
 

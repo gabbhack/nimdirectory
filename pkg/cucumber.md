@@ -2,7 +2,7 @@
 
 > implements the cucumber BDD framework in the nim language
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cucumber.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cucumber.html)
 
 [Repository](https://github.com/shaunc/cucumber_nim) · [Manifest](https://github.com/shaunc/cucumber_nim/blob/HEAD/cucumber.nimble)
 

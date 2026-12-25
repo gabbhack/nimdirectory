@@ -2,7 +2,7 @@
 
 > Async PostgreSQL client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/async_postgres.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/async_postgres.html)
 
 [Repository](https://github.com/fox0430/async-postgres) · [Manifest](https://github.com/fox0430/async-postgres/blob/HEAD/async_postgres.nimble)
 

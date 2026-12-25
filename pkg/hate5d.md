@@ -2,7 +2,7 @@
 
 > häte5d: a lightweight moddable 2D game engine for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hate5d.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hate5d.html)
 
 [Repository](https://github.com/MarkArchive/hate5d) · [Manifest](https://github.com/MarkArchive/hate5d/blob/HEAD/hate5d.nimble)
 

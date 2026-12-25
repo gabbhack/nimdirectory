@@ -2,7 +2,7 @@
 
 > An efficient HTTP tool suite written in pure nim. Help you to write HTTP services or clients via TCP, UDP, or even Unix Domain socket, etc.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/httpkit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/httpkit.html)
 
 [Repository](https://github.com/tulayang/httpkit) · [Manifest](https://github.com/tulayang/httpkit/blob/HEAD/httpkit.nimble)
 

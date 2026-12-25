@@ -2,7 +2,7 @@
 
 > Apache Arrow columnar in-memory format for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/saezh.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/saezh.html)
 
 [Repository](https://github.com/Alex-PLACET/saezh) · [Manifest](https://github.com/Alex-PLACET/saezh/blob/HEAD/saezh.nimble)
 

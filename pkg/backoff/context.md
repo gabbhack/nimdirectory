@@ -2,7 +2,7 @@
 
 > Implementation of exponential backoff for nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/backoff.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/backoff.html)
 
 [Repository](https://github.com/CORDEA/backoff) · [Manifest](https://github.com/CORDEA/backoff/blob/HEAD/backoff.nimble)
 

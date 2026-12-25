@@ -2,7 +2,7 @@
 
 > Native WinRM client library for Nim with NTLM, Kerberos, PSRP, and WinRS support
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/winrm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/winrm.html)
 
 [Repository](https://github.com/blue0x1/nim-winrm) · [Manifest](https://github.com/blue0x1/nim-winrm/blob/HEAD/winrm.nimble)
 

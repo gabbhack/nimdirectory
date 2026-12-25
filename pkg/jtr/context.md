@@ -2,7 +2,7 @@
 
 > jtr is a commmand of JSON tree viewer with type
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jtr.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jtr.html)
 
 [Repository](https://github.com/u1and0/jtr) · [Manifest](https://github.com/u1and0/jtr/blob/HEAD/jtr.nimble)
 

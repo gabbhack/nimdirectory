@@ -2,7 +2,7 @@
 
 > Serializer and tools for flat binary files.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/flatty.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flatty.html)
 
 [Repository](https://github.com/treeform/flatty) · [Manifest](https://github.com/treeform/flatty/blob/HEAD/flatty.nimble)
 

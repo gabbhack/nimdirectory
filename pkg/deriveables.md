@@ -2,7 +2,7 @@
 
 > Small library to generate procedures with a type derivation system
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/deriveables.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/deriveables.html)
 
 [Repository](https://github.com/PMunch/deriveables) · [Manifest](https://github.com/PMunch/deriveables/blob/HEAD/deriveables.nimble)
 

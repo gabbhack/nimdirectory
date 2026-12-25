@@ -2,7 +2,7 @@
 
 > UTF-8 test cases and supporting code.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/utf8tests.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/utf8tests.html)
 
 [Repository](https://github.com/flenniken/utf8tests) · [Manifest](https://github.com/flenniken/utf8tests/blob/HEAD/utf8tests.nimble) · [External documentation](https://github.com/flenniken/utf8tests/)
 

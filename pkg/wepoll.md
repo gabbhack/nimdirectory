@@ -2,7 +2,7 @@
 
 > Windows epoll wrapper.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/wepoll.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wepoll.html)
 
 [Repository](https://github.com/ringabout/wepoll) · [Manifest](https://github.com/ringabout/wepoll/blob/HEAD/wepoll.nimble)
 

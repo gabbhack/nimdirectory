@@ -2,7 +2,7 @@
 
 > A High-Performance Terminal I/O & TUI Engine written in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/textalot.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/textalot.html)
 
 [Repository](https://github.com/erayzesen/textalot) · [Manifest](https://github.com/erayzesen/textalot/blob/HEAD/textalot.nimble)
 

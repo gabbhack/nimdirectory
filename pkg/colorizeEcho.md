@@ -2,7 +2,7 @@
 
 > colorizeEcho is a package which colorize echo message on Windows command prompt.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/colorizeEcho.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/colorizeEcho.html)
 
 [Repository](https://github.com/vxcall/colorizeEcho) · [Manifest](https://github.com/vxcall/colorizeEcho/blob/HEAD/colorizeEcho.nimble) · [Website](https://github.com/s3pt3mb3r/colorizeEcho)
 

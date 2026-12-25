@@ -2,7 +2,7 @@
 
 > A ULID implementation in Nim!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nulid.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nulid.html)
 
 [Repository](https://github.com/The-Ticking-Clockwork/NULID) · [Manifest](https://github.com/The-Ticking-Clockwork/NULID/blob/HEAD/nulid.nimble) · [External documentation](https://the-ticking-clockwork.github.io/NULID/)
 

@@ -2,7 +2,7 @@
 
 > tnim is a Nim REPL - an interactive sandbox for testing Nim code
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tnim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tnim.html)
 
 [Repository](https://github.com/jlp765/tnim) · [Manifest](https://github.com/jlp765/tnim/blob/HEAD/tnim.nimble)
 

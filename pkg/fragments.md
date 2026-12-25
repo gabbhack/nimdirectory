@@ -2,7 +2,7 @@
 
 > Our very personal collection of utilities
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fragments.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fragments.html)
 
 [Repository](https://github.com/sinkingsugar/fragments) · [Manifest](https://github.com/sinkingsugar/fragments/blob/HEAD/fragments.nimble)
 

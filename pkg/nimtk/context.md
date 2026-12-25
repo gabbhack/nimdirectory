@@ -2,7 +2,7 @@
 
 > High-level Tk wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimtk.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimtk.html)
 
 [Repository](https://github.com/neroist/nimtk) · [Manifest](https://github.com/neroist/nimtk/blob/HEAD/nimtk.nimble)
 

@@ -2,7 +2,7 @@
 
 > Pure Nim stack implementation based on sequences.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/stacks.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stacks.html)
 
 [Repository](https://github.com/rustomax/nim-stacks) · [Manifest](https://github.com/rustomax/nim-stacks/blob/HEAD/stacks.nimble)
 

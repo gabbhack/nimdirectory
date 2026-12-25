@@ -2,7 +2,7 @@
 
 > High-level wrappers for various Wayland protocols (core, fractional scale, etc.)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nayland.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nayland.html)
 
 [Repository](https://github.com/nim-windowing/nayland) · [Manifest](https://github.com/nim-windowing/nayland/blob/HEAD/nayland.nimble)
 

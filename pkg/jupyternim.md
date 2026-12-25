@@ -2,7 +2,7 @@
 
 > A Jupyter kernel for nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jupyternim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jupyternim.html)
 
 [Repository](https://github.com/stisa/jupyternim) · [Manifest](https://github.com/stisa/jupyternim/blob/HEAD/jupyternim.nimble) · [Website](https://github.com/stisa/jupyternim/blob/master/README.md) · [External documentation](https://github.com/stisa/jupyternim)
 

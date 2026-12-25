@@ -2,7 +2,7 @@
 
 > SAS compiler
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sas.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sas.html)
 
 [Repository](https://github.com/xcodz-dot/sas)
 

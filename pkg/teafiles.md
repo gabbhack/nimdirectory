@@ -2,7 +2,7 @@
 
 > TeaFiles provide fast read/write access to time series data
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/teafiles.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/teafiles.html)
 
 [Repository](https://github.com/andreaferretti/nim-teafiles) · [Manifest](https://github.com/andreaferretti/nim-teafiles/blob/HEAD/teafiles.nimble)
 

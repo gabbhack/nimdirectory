@@ -2,7 +2,7 @@
 
 > KDL 2.0 document parser with 100% spec compliance (670/670 tests)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimkdl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimkdl.html)
 
 [Repository](https://github.com/greenm01/nimkdl) · [Manifest](https://github.com/greenm01/nimkdl/blob/HEAD/nimkdl.nimble)
 

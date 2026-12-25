@@ -2,7 +2,7 @@
 
 > A D3.js wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/d3.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/d3.html)
 
 [Repository](https://github.com/hiteshjasani/nim-d3) · [Manifest](https://github.com/hiteshjasani/nim-d3/blob/HEAD/d3.nimble)
 

@@ -2,7 +2,7 @@
 
 > Bindings to MacOS and iOS frameworks
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/darwin.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/darwin.html)
 
 [Repository](https://github.com/yglukhov/darwin) · [Manifest](https://github.com/yglukhov/darwin/blob/HEAD/darwin.nimble)
 

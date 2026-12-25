@@ -2,7 +2,7 @@
 
 > Formally verified safety primitives - safe math, crypto, paths, email, network
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/proven.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/proven.html)
 
 [Repository](https://github.com/hyperpolymath/proven) · [Manifest](https://github.com/hyperpolymath/proven/blob/HEAD/bindings/nim/proven.nimble)
 

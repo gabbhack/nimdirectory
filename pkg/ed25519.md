@@ -2,7 +2,7 @@
 
 > ed25519 key crypto bindings
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ed25519.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ed25519.html)
 
 [Repository](https://github.com/niv/ed25519.nim) · [Manifest](https://github.com/niv/ed25519.nim/blob/HEAD/ed25519.nimble)
 

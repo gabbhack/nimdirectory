@@ -2,7 +2,7 @@
 
 > Nim implementation for the geohashing algorithm described in xkcd #426
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xkcdgeohash.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xkcdgeohash.html)
 
 [Repository](https://github.com/Naitsabot/xkcdgeohashing.nim) · [Manifest](https://github.com/Naitsabot/xkcdgeohashing.nim/blob/HEAD/xkcdgeohash.nimble) · [External documentation](https://naitsabot.github.io/xkcdgeohash/xkcdgeohash.html)
 

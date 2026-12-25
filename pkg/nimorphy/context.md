@@ -2,7 +2,7 @@
 
 > High-performance Russian morphological analyzer and synthesizer for Nim (Pymorphy alternative)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimorphy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimorphy.html)
 
 [Repository](https://github.com/framefrok/nimorphy) · [Manifest](https://github.com/framefrok/nimorphy/blob/HEAD/nimorphy.nimble)
 

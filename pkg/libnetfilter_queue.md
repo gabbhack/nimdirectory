@@ -2,7 +2,7 @@
 
 > libnetfilter\_queue wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libnetfilter_queue.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libnetfilter_queue.html)
 
 [Repository](https://github.com/ba0f3/libnetfilter_queue.nim) · [Manifest](https://github.com/ba0f3/libnetfilter_queue.nim/blob/HEAD/libnetfilter_queue.nimble)
 

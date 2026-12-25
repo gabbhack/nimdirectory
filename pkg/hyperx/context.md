@@ -2,7 +2,7 @@
 
 > Pure Nim http2 client and server
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hyperx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hyperx.html)
 
 [Repository](https://github.com/nitely/nim-hyperx) · [Manifest](https://github.com/nitely/nim-hyperx/blob/HEAD/hyperx.nimble)
 

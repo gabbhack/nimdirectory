@@ -2,7 +2,7 @@
 
 > Experimental cryptography library with post-quantum algorithms (ML-KEM, ML-DSA, SLH-DSA, Falcon, FrodoKEM, HQC, Classic McEliece), Ed25519, X25519, AES-GCM, ChaCha20-Poly1305, SHA-2, SHA-3, BLAKE2 an…
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pelagic.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pelagic.html)
 
 [Repository](https://github.com/DelfinVT-uwu/pelagic) · [Manifest](https://github.com/DelfinVT-uwu/pelagic/blob/HEAD/pelagic.nimble) · [External documentation](https://delfinvt-uwu.github.io/pelagic/)
 

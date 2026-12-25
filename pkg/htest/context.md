@@ -2,7 +2,7 @@
 
 > Simple library to make tests on html string using css query selectors
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/htest.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/htest.html)
 
 [Repository](https://github.com/Yandall/HTest) · [Manifest](https://github.com/Yandall/HTest/blob/HEAD/htest.nimble)
 

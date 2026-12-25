@@ -2,7 +2,7 @@
 
 > Nim wrapper for Leopard-RS: a fast library for Reed-Solomon erasure correction coding
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/leopard.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/leopard.html)
 
 [Repository](https://github.com/logos-storage/nim-leopard) · [Manifest](https://github.com/logos-storage/nim-leopard/blob/HEAD/leopard.nimble) · [Website](https://github.com/status-im/nim-leopard)
 

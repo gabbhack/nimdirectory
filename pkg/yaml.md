@@ -2,7 +2,7 @@
 
 > YAML 1.2 implementation for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/yaml.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/yaml.html)
 
 [Repository](https://github.com/flyx/NimYAML) · [Manifest](https://github.com/flyx/NimYAML/blob/HEAD/yaml.nimble) · [Website](https://flyx.github.io/NimYAML/)
 

@@ -2,7 +2,7 @@
 
 > Nim powered RISC-V virtual machine and emulator.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/niscv.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/niscv.html)
 
 [Repository](https://gitlab.com/OFThomas/niscv) · [Manifest](https://gitlab.com/OFThomas/niscv/-/blob/HEAD/niscv.nimble)
 

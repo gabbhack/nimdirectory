@@ -2,7 +2,7 @@
 
 > Basic wrapper for APIs of various Boorus
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimbooru.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbooru.html)
 
 [Repository](https://github.com/filvyb/nimbooru) · [Manifest](https://github.com/filvyb/nimbooru/blob/HEAD/nimbooru.nimble)
 

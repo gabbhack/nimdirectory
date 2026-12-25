@@ -2,7 +2,7 @@
 
 > calendar with local holidays via ip location
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ccal.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ccal.html)
 
 [Repository](https://github.com/inv2004/ccal) · [Manifest](https://github.com/inv2004/ccal/blob/HEAD/ccal.nimble)
 

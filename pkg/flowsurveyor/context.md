@@ -2,7 +2,7 @@
 
 > Flow analysis primitives for FlowBrigade Toolkit graphs and events.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/flowsurveyor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flowsurveyor.html)
 
 [Repository](https://github.com/puffball1567/flowsurveyor) · [Manifest](https://github.com/puffball1567/flowsurveyor/blob/HEAD/flowsurveyor.nimble)
 

@@ -2,7 +2,7 @@
 
 > firebird/fbclient is a Nim binding for Firebird database (available for Linux, macOS and Windows)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/firebird.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/firebird.html)
 
 [Repository](https://github.com/lipunila-sonaliwan-fr/nim.firebird) · [Manifest](https://github.com/lipunila-sonaliwan-fr/nim.firebird/blob/HEAD/firebird.nimble)
 

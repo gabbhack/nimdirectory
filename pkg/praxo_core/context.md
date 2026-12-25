@@ -2,7 +2,7 @@
 
 > Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/praxo_core.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/praxo_core.html)
 
 [Repository](https://github.com/axisvela/praxo-core-nim) · [Manifest](https://github.com/axisvela/praxo-core-nim/blob/HEAD/praxo_core.nimble) · [Website](https://axisvela.github.io/praxo-core/)
 

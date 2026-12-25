@@ -2,7 +2,7 @@
 
 > A teminal othello (reversi) in Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimothello.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimothello.html)
 
 [Repository](https://github.com/jiro4989/nimothello) · [Manifest](https://github.com/jiro4989/nimothello/blob/HEAD/nimothello.nimble)
 

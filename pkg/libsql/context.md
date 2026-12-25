@@ -2,7 +2,7 @@
 
 > Nim binding for libSQL - an open source, open contribution fork of SQLite
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libsql.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libsql.html)
 
 [Repository](https://github.com/nim-community/libsql) · [Manifest](https://github.com/nim-community/libsql/blob/HEAD/libsql.nimble) · [Website](https://github.com/bung87/libsql)
 

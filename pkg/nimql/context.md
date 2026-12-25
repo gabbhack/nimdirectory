@@ -2,7 +2,7 @@
 
 > A declarative logic interpreter written in Nim, very similar in spirit to Prolog: it is an SLD resolution engine (unification + backtracking) featuring a knowledge base of facts and rules.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimql.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimql.html)
 
 [Repository](https://github.com/lipunila-sonaliwan-fr/nim.nimql) · [Manifest](https://github.com/lipunila-sonaliwan-fr/nim.nimql/blob/HEAD/nimql.nimble)
 

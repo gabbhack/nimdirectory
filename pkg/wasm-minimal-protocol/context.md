@@ -2,7 +2,7 @@
 
 > macros and helpers to write Typst Plugin in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/wasm-minimal-protocol.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wasm-minimal-protocol.html)
 
 [Repository](https://github.com/nimpylib/wasm_minimal_protocol) · [Manifest](https://github.com/nimpylib/wasm_minimal_protocol/blob/HEAD/wasm_minimal_protocol.nimble) · [External documentation](https://wasm-minimal-protocol.nimpylib.org/)
 

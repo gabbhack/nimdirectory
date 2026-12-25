@@ -2,7 +2,7 @@
 
 > Annotation-driven static memory-safety checker for C and C++.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
 
 [Repository](https://github.com/puffball1567/koichiro) · [Manifest](https://github.com/puffball1567/koichiro/blob/HEAD/koichiro.nimble)
 
@@ -15,9 +15,9 @@ Nimble: `nimble install koichiro` · Atlas: `atlas use koichiro`
 - License: Apache-2.0
 - Owner: puffball1567
 - Author: puffball1567
-- Stable release: v0.5.4
-- Latest tag: v0.5.4
-- Development manifest: 0.5.4
+- Stable release: v0.5.5
+- Latest tag: v0.5.5
+- Development manifest: 0.5.5
 - Requires Nim: >= 2.2.0
 - Last commit date: 2026-12-24
 - Stars: 4
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.5.4 | >= 2.2.0 | Apache-2.0 | 2026-12-24 | 0
+[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.5.5 | >= 2.2.0 | Apache-2.0 | 2026-12-24 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #c | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [nimalyzer](https://nimble.eu.org/pkg/nimalyzer.md) | #cli | — | >= 1.6.10 | BSD-3-Clause | 2026-12-15 | 0
@@ -71,7 +71,7 @@ looks like, and repeats until the checks report nothing. Memory safety becomes p
 agent's write loop rather than a review after the fact, and the annotations it writes stay in
 the code as rules koichiro keeps checking.
 
-Status: v0.5.4, early development. The interfaces, the annotation vocabulary and the
+Status: v0.5.5, early development. The interfaces, the annotation vocabulary and the
 JSON output may still change.
 
 Formerly named kenbi (up to 0.3.4).
@@ -605,8 +605,9 @@ Goto vocabulary (optional — declare the structured intent of a goto)
 
 Common forward gotos are modelled automatically (no annotation): a forward cleanup
 ladder (if(!p) goto fail; … fail: free()) is analysed via join-merge, and a forward
-goto out of a loop/switch to a cleanup label is admitted. A backward goto-loop, a jump
-to a nested label, or a computed goto stays refused (UNSTRUCTURED_GOTO) — sound by
+goto out of a loop/switch to a cleanup label is admitted, as is one to a label at the end of an
+enclosing loop's body (the continue of an outer loop). A backward goto-loop, a jump
+into a nested block, or a computed goto stays refused (UNSTRUCTURED_GOTO) — sound by
 refusal. The optional vocabulary lets you declare a goto's structured meaning so koichiro
 models it and cross-checks the shape:
 
@@ -1168,7 +1169,7 @@ answer with nothing taken on trust.
 compile_commands.json, or a different target was not analysed.
 
 What koichiro cannot model it refuses rather than skips: UNSTRUCTURED_GOTO (backward gotos,
-jumps to nested labels, computed gotos), LOOP_FIXPOINT_LIMIT, UNSUPPORTED_CONSTRUCT, and
+jumps into nested blocks, computed gotos), LOOP_FIXPOINT_LIMIT, UNSUPPORTED_CONSTRUCT, and
 unverified under --safety. On large real code these refusals are part of the result — a
 function that contains one stays RED until it is restructured or declared.
 
@@ -1228,8 +1229,8 @@ operation, which is reported. See docs/ir_interchange.md.
 Tests
 
 tests/*.mc drive the engine directly (17 cases), and tests/ir/*.koir.json do so through
-the IR interchange format (103 cases). tests/c/*.c and tests/cpp/*.cpp carry
-those scenarios plus the annotation-specific checks in real C and C++ (438 cases); the runner
+the IR interchange format (104 cases). tests/c/*.c and tests/cpp/*.cpp carry
+those scenarios plus the annotation-specific checks in real C and C++ (442 cases); the runner
 lowers each through libclang and asserts the produced diagnostics — including their source
 line — against the //EXPECT CODE markers in each file (on the line itself, or
 //EXPECT CODE@LINE). A wrong line or a missing/extra

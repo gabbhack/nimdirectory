@@ -2,7 +2,7 @@
 
 > Efficiently generate permutations and combinations
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/combinatronics.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/combinatronics.html)
 
 [Repository](https://github.com/WaywardWizard/nim-combinatronics) · [Manifest](https://github.com/WaywardWizard/nim-combinatronics/blob/HEAD/combinatronics.nimble)
 

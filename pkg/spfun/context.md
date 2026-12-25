@@ -2,7 +2,7 @@
 
 > Special Functions of Stats & Physics
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/spfun.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spfun.html)
 
 [Repository](https://github.com/c-blake/spfun) · [Manifest](https://github.com/c-blake/spfun/blob/HEAD/spfun.nimble)
 

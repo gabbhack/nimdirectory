@@ -2,7 +2,7 @@
 
 > high level simple way to write PNGs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/simplepng.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simplepng.html)
 
 [Repository](https://github.com/jrenner/nim-simplepng) · [Manifest](https://github.com/jrenner/nim-simplepng/blob/HEAD/simplepng.nimble)
 

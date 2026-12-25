@@ -2,7 +2,7 @@
 
 > Tiny random number generator.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/splitmix64.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/splitmix64.html)
 
 [Repository](https://github.com/IcedQuinn/splitmix64) · [Manifest](https://github.com/IcedQuinn/splitmix64/blob/HEAD/splitmix64.nimble)
 

@@ -2,7 +2,7 @@
 
 > A dependency-free image processing library for Nim, inspired by ImageMagick
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/immaginim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/immaginim.html)
 
 [Repository](https://gitlab.com/aceoflaguna/immaginim) · [Manifest](https://gitlab.com/aceoflaguna/immaginim/-/blob/HEAD/immaginim.nimble)
 

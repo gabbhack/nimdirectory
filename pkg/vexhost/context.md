@@ -2,7 +2,7 @@
 
 > VexHost is a server/origin hoster for VEX.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vexhost.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vexhost.html)
 
 [Repository](https://github.com/roger-padrell/vexhost)
 

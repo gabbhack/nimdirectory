@@ -2,7 +2,7 @@
 
 > ClickHouse Nim interface
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/db_clickhouse.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/db_clickhouse.html)
 
 [Repository](https://github.com/leonardoce/nim-clickhouse) · [Manifest](https://github.com/leonardoce/nim-clickhouse/blob/HEAD/db_clickhouse.nimble)
 

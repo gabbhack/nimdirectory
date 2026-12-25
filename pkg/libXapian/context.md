@@ -2,7 +2,7 @@
 
 > Nim wrapper and high-level indexing/search API for Xapian >= 2.0
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libXapian.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libXapian.html)
 
 [Repository](https://github.com/Balans097/libXapian) · [Manifest](https://github.com/Balans097/libXapian/blob/HEAD/libXapian.nimble)
 

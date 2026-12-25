@@ -2,7 +2,7 @@
 
 > faker is a Nim package that generates fake data for you.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/faker.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/faker.html)
 
 [Repository](https://github.com/jiro4989/faker) · [Manifest](https://github.com/jiro4989/faker/blob/HEAD/faker.nimble)
 

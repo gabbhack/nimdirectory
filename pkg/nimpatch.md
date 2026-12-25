@@ -2,7 +2,7 @@
 
 > patches for older versions of Nim (bug fixer)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimpatch.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimpatch.html)
 
 [Repository](https://github.com/nimpylib/nimpatch) · [Manifest](https://github.com/nimpylib/nimpatch/blob/HEAD/nimpatch.nimble) · [External documentation](https://nimpatch.nimpylib.org/)
 

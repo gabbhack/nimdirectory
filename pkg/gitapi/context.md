@@ -2,7 +2,7 @@
 
 > Nim wrapper around the git version control software
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gitapi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gitapi.html)
 
 [Repository](https://github.com/achesak/nim-gitapi)
 

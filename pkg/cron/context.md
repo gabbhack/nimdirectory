@@ -2,7 +2,7 @@
 
 > Library to ease writing cron-like programs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cron.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cron.html)
 
 [Repository](https://github.com/c-blake/cron) · [Manifest](https://github.com/c-blake/cron/blob/HEAD/cron.nimble)
 

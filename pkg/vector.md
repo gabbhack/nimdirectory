@@ -2,7 +2,7 @@
 
 > Simple reallocating vector
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vector.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vector.html)
 
 [Repository](https://github.com/tontinton/vector) · [Manifest](https://github.com/tontinton/vector/blob/HEAD/vector.nimble)
 

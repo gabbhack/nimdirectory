@@ -2,7 +2,7 @@
 
 > soundex algorithm
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/soundex.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/soundex.html)
 
 [Repository](https://github.com/Kashiwara0205/soundex) · [Manifest](https://github.com/Kashiwara0205/soundex/blob/HEAD/soundex.nimble)
 

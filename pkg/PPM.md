@@ -2,7 +2,7 @@
 
 > lib for ppm image
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/PPM.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/PPM.html)
 
 [Repository](https://github.com/LemonHX/PPM-Nim) · [Manifest](https://github.com/LemonHX/PPM-Nim/blob/HEAD/PPM.nimble)
 

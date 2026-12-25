@@ -2,7 +2,7 @@
 
 > Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimlm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimlm.html)
 
 [Repository](https://github.com/lipunila-sonaliwan-fr/nim.llm) · [Manifest](https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/nimllm.nimble)
 

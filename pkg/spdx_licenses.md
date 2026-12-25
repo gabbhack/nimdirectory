@@ -2,7 +2,7 @@
 
 > A library to retrieve the list of commonly used licenses from the SPDX License List.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/spdx_licenses.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spdx_licenses.html)
 
 [Repository](https://github.com/euantorano/spdx_licenses.nim) · [Manifest](https://github.com/euantorano/spdx_licenses.nim/blob/HEAD/spdx_licenses.nimble)
 

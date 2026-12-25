@@ -2,7 +2,7 @@
 
 > A high-performance, SIMD-accelerated URL parser based on the WHATWG standard.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/url.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/url.html)
 
 [Repository](https://github.com/xTrayambak/url) · [Manifest](https://github.com/xTrayambak/url/blob/HEAD/url.nimble) · [Website](https://xtrayambak.github.io/url/)
 

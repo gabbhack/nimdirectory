@@ -2,7 +2,7 @@
 
 > nim tasks apply to git hooks
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/stage.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stage.html)
 
 [Repository](https://github.com/bung87/stage) · [Manifest](https://github.com/bung87/stage/blob/HEAD/stage.nimble)
 

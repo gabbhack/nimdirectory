@@ -2,7 +2,7 @@
 
 > Official SDL3 wrapper.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sdl3.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sdl3.html)
 
 [Repository](https://github.com/nim-lang/sdl3) · [Manifest](https://github.com/nim-lang/sdl3/blob/HEAD/sdl3.nimble)
 

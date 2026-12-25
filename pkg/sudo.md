@@ -2,7 +2,7 @@
 
 > Detect if you are running as root, restart self with sudo if needed or setup uid zero when running with the SUID flag set.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sudo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sudo.html)
 
 [Repository](https://github.com/FyraLabs/sudo.nim) · [Manifest](https://github.com/FyraLabs/sudo.nim/blob/HEAD/sudo.nimble) · [External documentation](https://fyralabs.github.io/sudo.nim/)
 

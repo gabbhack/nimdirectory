@@ -2,7 +2,7 @@
 
 > Wrapper for the Snappy-C compression library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimsnappyc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsnappyc.html)
 
 [Repository](https://github.com/NimCompression/nimsnappyc) · [Manifest](https://github.com/NimCompression/nimsnappyc/blob/HEAD/nimsnappyc.nimble)
 

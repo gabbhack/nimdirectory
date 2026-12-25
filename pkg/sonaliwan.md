@@ -2,7 +2,7 @@
 
 > Parser is a syntaxtic analyzer based on a formal grammar. It verifies that a string adheres to defined rules and generates its syntax tree. It is lightweight, extensible, and suitable for analyzing t…
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sonaliwan.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sonaliwan.html)
 
 [Repository](https://github.com/lipunila-sonaliwan-fr/nim.sonaliwan) · [Manifest](https://github.com/lipunila-sonaliwan-fr/nim.sonaliwan/blob/HEAD/sonaliwan.nimble)
 

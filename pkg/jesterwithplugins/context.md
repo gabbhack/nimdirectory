@@ -2,7 +2,7 @@
 
 > A sinatra-like web framework for Nim with plugins.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jesterwithplugins.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jesterwithplugins.html)
 
 [Repository](https://github.com/JohnAD/jesterwithplugins) · [Manifest](https://github.com/JohnAD/jesterwithplugins/blob/HEAD/jesterwithplugins.nimble)
 

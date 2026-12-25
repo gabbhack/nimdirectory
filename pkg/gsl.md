@@ -2,7 +2,7 @@
 
 > gsl C Api wrapped for nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gsl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gsl.html)
 
 [Repository](https://github.com/YesDrX/gsl-nim) · [Manifest](https://github.com/YesDrX/gsl-nim/blob/HEAD/gsl.nimble)
 

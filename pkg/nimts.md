@@ -2,7 +2,7 @@
 
 > Seamless TypeScript & WebAssembly bridge for Nim with Vite integration, sync/async loaders, and Future<->Promise bridge
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimts.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimts.html)
 
 [Repository](https://github.com/axiomantic/nimts) · [Manifest](https://github.com/axiomantic/nimts/blob/HEAD/nimts.nimble)
 

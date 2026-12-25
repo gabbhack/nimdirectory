@@ -2,7 +2,7 @@
 
 > JS & CSS validator, bundler and minifier
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/squeezy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/squeezy.html)
 
 [Repository](https://github.com/openpeeps/squeezy) · [Manifest](https://github.com/openpeeps/squeezy/blob/HEAD/squeezy.nimble)
 

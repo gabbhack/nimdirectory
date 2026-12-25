@@ -2,7 +2,7 @@
 
 > nim port of the icecream python library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/icecream.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/icecream.html)
 
 [Repository](https://github.com/hmbemba/icecream)
 

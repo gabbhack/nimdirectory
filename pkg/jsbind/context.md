@@ -2,7 +2,7 @@
 
 > Define bindings to JavaScript and Emscripten
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jsbind.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jsbind.html)
 
 [Repository](https://github.com/yglukhov/jsbind) · [Manifest](https://github.com/yglukhov/jsbind/blob/HEAD/jsbind.nimble)
 

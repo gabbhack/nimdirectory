@@ -2,7 +2,7 @@
 
 > Nim client library for TypeSafe.ai System-One (JEV) API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jev_nim_client.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jev_nim_client.html)
 
 [Repository](https://github.com/aboisvert/jev-nim-client) · [Manifest](https://github.com/aboisvert/jev-nim-client/blob/HEAD/jev_nim_client.nimble)
 

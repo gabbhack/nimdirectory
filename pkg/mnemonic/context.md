@@ -2,7 +2,7 @@
 
 > Create memorable sentences from byte sequences.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mnemonic.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mnemonic.html)
 
 [Repository](https://github.com/markspanbroek/mnemonic) · [Manifest](https://github.com/markspanbroek/mnemonic/blob/HEAD/mnemonic.nimble)
 

@@ -2,7 +2,7 @@
 
 > Utilities for and extensions to Slice/HSlice
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sliceutils.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sliceutils.html)
 
 [Repository](https://github.com/metagn/sliceutils) · [Manifest](https://github.com/metagn/sliceutils/blob/HEAD/sliceutils.nimble) · [Website](https://metagn.github.io/sliceutils/sliceutils.html)
 

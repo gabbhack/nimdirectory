@@ -2,7 +2,7 @@
 
 > Asynchronous event loop for progaming with MVC
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/asyncevents.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asyncevents.html)
 
 [Repository](https://github.com/tulayang/asyncevents)
 

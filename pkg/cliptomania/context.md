@@ -2,7 +2,7 @@
 
 > .NET-inspired lightweight clipboard library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cliptomania.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cliptomania.html)
 
 [Repository](https://github.com/Guevara-chan/Cliptomania) · [Manifest](https://github.com/Guevara-chan/Cliptomania/blob/HEAD/cliptomania.nimble)
 

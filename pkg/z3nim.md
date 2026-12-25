@@ -2,7 +2,7 @@
 
 > Z3 binding for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/z3nim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/z3nim.html)
 
 [Repository](https://github.com/Double-oxygeN/z3nim) · [Manifest](https://github.com/Double-oxygeN/z3nim/blob/HEAD/z3nim.nimble)
 

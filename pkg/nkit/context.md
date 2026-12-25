@@ -2,7 +2,7 @@
 
 > Unified APIs for Android, iOS, Linux, macOS and Windows
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nkit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nkit.html)
 
 [Repository](https://github.com/nimbase/nkit) · [Manifest](https://github.com/nimbase/nkit/blob/HEAD/nkit.nimble)
 

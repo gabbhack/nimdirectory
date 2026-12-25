@@ -2,7 +2,7 @@
 
 > A tensor (multidimensional array) library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/arraymancer.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/arraymancer.html)
 
 [Repository](https://github.com/mratsim/Arraymancer) · [Manifest](https://github.com/mratsim/Arraymancer/blob/HEAD/arraymancer.nimble) · [Website](https://mratsim.github.io/Arraymancer/)
 

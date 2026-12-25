@@ -2,7 +2,7 @@
 
 > Block copy of any text in HTML
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/htmlAntiCopy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/htmlAntiCopy.html)
 
 [Repository](https://github.com/thisago/htmlAntiCopy) · [Manifest](https://github.com/thisago/htmlAntiCopy/blob/HEAD/htmlAntiCopy.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [htmlAntiCopy](https://nimble.eu.org/pkg/htmlAntiCopy.md) | Selected | — | >= 1.5.1 | MIT | 2023-08-02 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [moonlight](https://nimble.eu.org/pkg/moonlight.md) | #html | — | >= 2.0.0 | MIT | 2026-07-10 | 0
 [harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #text | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 2
 

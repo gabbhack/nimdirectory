@@ -2,7 +2,7 @@
 
 > A simple and free whois client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/whois.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/whois.html)
 
 [Repository](https://github.com/thisago/whois) · [Manifest](https://github.com/thisago/whois/blob/HEAD/whois.nimble)
 

@@ -2,7 +2,7 @@
 
 > Frontend build tool for NIF templates and Nim application logic using Vite.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nifoy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nifoy.html)
 
 [Repository](https://github.com/puffball1567/nifoy) · [Manifest](https://github.com/puffball1567/nifoy/blob/HEAD/nifoy.nimble)
 

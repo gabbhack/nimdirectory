@@ -2,7 +2,7 @@
 
 > Deprecated module for vector/matrices operations.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/basic3d.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/basic3d.html)
 
 [Repository](https://github.com/nim-lang/basic3d) · [Manifest](https://github.com/nim-lang/basic3d/blob/HEAD/basic3d.nimble)
 

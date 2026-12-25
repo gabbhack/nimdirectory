@@ -2,7 +2,7 @@
 
 > basic toolchain to forge (cross-compile) your multi-platform nim binaries
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/forge.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/forge.html)
 
 [Repository](https://github.com/daylinmorgan/forge) · [Manifest](https://github.com/daylinmorgan/forge/blob/HEAD/forge.nimble)
 

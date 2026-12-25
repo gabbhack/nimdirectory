@@ -2,7 +2,7 @@
 
 > A cross platform encyption and serialization library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/enkodo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/enkodo.html)
 
 [Repository](https://github.com/hortinstein/enkodo) · [Manifest](https://github.com/hortinstein/enkodo/blob/HEAD/enkodo.nimble)
 

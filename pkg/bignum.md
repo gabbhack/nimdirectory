@@ -2,7 +2,7 @@
 
 > Wrapper around the GMP bindings for the Nim language.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bignum.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bignum.html)
 
 [Repository](https://github.com/SciNim/bignum) · [Manifest](https://github.com/SciNim/bignum/blob/HEAD/bignum.nimble)
 

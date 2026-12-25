@@ -2,7 +2,7 @@
 
 > Nim implementation of AWK, as formalized by the POSIX standard IEEE Std 1003.2 (in 1992).
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sawk.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sawk.html)
 
 [Repository](https://github.com/lipunila-sonaliwan-fr/nim.sawk) · [Manifest](https://github.com/lipunila-sonaliwan-fr/nim.sawk/blob/HEAD/sawk.nimble)
 

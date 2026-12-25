@@ -2,7 +2,7 @@
 
 > A tool for converting fonts to NICO Game Framework format fonts.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nico_font_tool.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nico_font_tool.html)
 
 **Archived repository.**
 

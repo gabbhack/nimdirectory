@@ -2,7 +2,7 @@
 
 > A Mozilla Readability-like content extraction library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nextract.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nextract.html)
 
 [Repository](https://github.com/nim-community/nextract) · [Manifest](https://github.com/nim-community/nextract/blob/HEAD/nextract.nimble)
 

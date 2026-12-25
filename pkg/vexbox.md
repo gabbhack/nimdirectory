@@ -2,7 +2,7 @@
 
 > VexBox is a code snapping software.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vexbox.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vexbox.html)
 
 [Repository](https://github.com/roger-padrell/vexbox)
 

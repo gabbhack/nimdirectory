@@ -2,7 +2,7 @@
 
 > scdoc to man page and reStructuredText converter
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mancia.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mancia.html)
 
 [Repository](https://github.com/heuer/mancia) · [Manifest](https://github.com/heuer/mancia/blob/HEAD/mancia.nimble) · [Website](https://mancia.readthedocs.io/)
 

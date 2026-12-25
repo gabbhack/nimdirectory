@@ -2,7 +2,7 @@
 
 > Flexible TOML serialization \[not\] relying on run-time type information
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/toml_serialization.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/toml_serialization.html)
 
 [Repository](https://github.com/status-im/nim-toml-serialization) · [Manifest](https://github.com/status-im/nim-toml-serialization/blob/HEAD/toml_serialization.nimble)
 

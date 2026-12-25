@@ -2,7 +2,7 @@
 
 > Nim port of a simple 2D physics engine
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/impulse_engine.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/impulse_engine.html)
 
 [Repository](https://github.com/matkuki/nim-impulse-engine) · [Manifest](https://github.com/matkuki/nim-impulse-engine/blob/HEAD/impulse_engine.nimble) · [Website](https://github.com/matkuki/Nim-Impulse-Engine)
 

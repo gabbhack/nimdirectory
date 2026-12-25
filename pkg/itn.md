@@ -2,7 +2,7 @@
 
 > Nim module for parsing ITN (TomTom intinerary) files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/itn.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/itn.html)
 
 [Repository](https://github.com/achesak/nim-itn)
 

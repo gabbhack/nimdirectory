@@ -2,7 +2,7 @@
 
 > Pure-nimony WebSocket (RFC 6455), server and client, over net / net-tls — framing, masking, ping/pong, close handshake, ws:// and wss://.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~ws.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~ws.html)
 
 Declared Nimony (Nim 3) support.
 

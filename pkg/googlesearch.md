@@ -2,7 +2,7 @@
 
 > library for scraping google search results
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/googlesearch.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/googlesearch.html)
 
 [Repository](https://github.com/xyb/googlesearch.nim) · [Manifest](https://github.com/xyb/googlesearch.nim/blob/HEAD/googlesearch.nimble) · [External documentation](https://xyb.github.io/googlesearch.nim/)
 

@@ -2,7 +2,7 @@
 
 > A library to handle measurement uncertainties
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/measuremancer.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/measuremancer.html)
 
 [Repository](https://github.com/SciNim/Measuremancer) · [Manifest](https://github.com/SciNim/Measuremancer/blob/HEAD/measuremancer.nimble)
 

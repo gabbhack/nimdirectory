@@ -2,7 +2,7 @@
 
 > Easter date calculation engine.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/easter.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/easter.html)
 
 [Repository](https://github.com/GeK2K/easter) · [Manifest](https://github.com/GeK2K/easter/blob/HEAD/easter.nimble)
 

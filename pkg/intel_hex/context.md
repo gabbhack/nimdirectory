@@ -2,7 +2,7 @@
 
 > Intel hex file utility library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/intel_hex.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/intel_hex.html)
 
 [Repository](https://github.com/keyme/nim_intel_hex) · [Manifest](https://github.com/keyme/nim_intel_hex/blob/HEAD/intel_hex.nimble)
 

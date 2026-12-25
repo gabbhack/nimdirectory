@@ -2,7 +2,7 @@
 
 > Text generator, based on Markov Chains (Markov text generator)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimkov.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimkov.html)
 
 [Repository](https://github.com/bit0r1n/nimkov) · [Manifest](https://github.com/bit0r1n/nimkov/blob/HEAD/nimkov.nimble) · [External documentation](https://nimkov.bitor.in/)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimkov](https://nimble.eu.org/pkg/nimkov.md) | Selected | 1.2.3 | >= 0.20.0 | MIT | 2024-06-12 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [fpdf](https://nimble.eu.org/pkg/fpdf.md) | #generator | — | >= 2.0.0 | MIT | 2026-03-24 | 0
 [booyaka](https://nimble.eu.org/pkg/booyaka.md) | #generator | — | >= 2.0.0 | AGPL-3.0-or-later | 2026-11-21 | 0
 

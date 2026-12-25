@@ -2,7 +2,7 @@
 
 > A persistent undo/redo history manager with snapshot, diff, and JSON support
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/undo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/undo.html)
 
 [Repository](https://github.com/openpeeps/undo) · [Manifest](https://github.com/openpeeps/undo/blob/HEAD/undo.nimble)
 

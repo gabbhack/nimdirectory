@@ -2,7 +2,7 @@
 
 > Implementation of wcwidth with Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/wcwidth.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wcwidth.html)
 
 [Repository](https://github.com/shoyu777/wcwidth-nim) · [Manifest](https://github.com/shoyu777/wcwidth-nim/blob/HEAD/wcwidth.nimble)
 

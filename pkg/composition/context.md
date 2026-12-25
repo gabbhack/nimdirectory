@@ -2,7 +2,7 @@
 
 > Composition pattern with event handling library in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/composition.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/composition.html)
 
 [Repository](https://github.com/DavidMeagher1/composition)
 

@@ -2,7 +2,7 @@
 
 > Incremental UTF-8 diagnostics with byte offsets, bounded error samples and line-ending statistics
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/textboundary.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/textboundary.html)
 
 [Repository](https://github.com/poyeshsoftware/textboundary) · [Manifest](https://github.com/poyeshsoftware/textboundary/blob/HEAD/textboundary.nimble)
 

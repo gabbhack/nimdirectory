@@ -2,7 +2,7 @@
 
 > timsort algorithm implemented in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/timsort2.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/timsort2.html)
 
 [Repository](https://github.com/xrfez/timsort) · [Manifest](https://github.com/xrfez/timsort/blob/HEAD/timsort2.nimble)
 

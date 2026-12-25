@@ -2,7 +2,7 @@
 
 > FIX Protocol optimized parser (Financial Information eXchange)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/newfix.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/newfix.html)
 
 [Repository](https://github.com/inv2004/newfix) · [Manifest](https://github.com/inv2004/newfix/blob/HEAD/newfix.nimble)
 

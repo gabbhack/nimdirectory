@@ -2,7 +2,7 @@
 
 > Radix tree wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimrax.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimrax.html)
 
 [Repository](https://github.com/genotrance/nimrax) · [Manifest](https://github.com/genotrance/nimrax/blob/HEAD/nimrax.nimble)
 

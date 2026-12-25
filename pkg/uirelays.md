@@ -2,7 +2,7 @@
 
 > Native Nim UI library based on "relays" (dependency injection via global callbacks). Has Windows API, X11, Cocoa and SDL 3 support.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/uirelays.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/uirelays.html)
 
 [Repository](https://github.com/nim-lang/uirelays) · [Manifest](https://github.com/nim-lang/uirelays/blob/HEAD/uirelays.nimble)
 

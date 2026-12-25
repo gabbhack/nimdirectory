@@ -2,7 +2,7 @@
 
 > Nim module for working with Firefox bookmarks
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ffbookmarks.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ffbookmarks.html)
 
 [Repository](https://github.com/achesak/nim-ffbookmarks)
 

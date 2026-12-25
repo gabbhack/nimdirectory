@@ -2,7 +2,7 @@
 
 > jieba's finalseg port to nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/finalseg.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/finalseg.html)
 
 [Repository](https://github.com/Nim-NLP/finalseg) · [Manifest](https://github.com/Nim-NLP/finalseg/blob/HEAD/finalseg.nimble) · [Website](https://github.com/bung87/finalseg)
 

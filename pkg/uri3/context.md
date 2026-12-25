@@ -2,7 +2,7 @@
 
 > nim.uri3 is a Nim module that provides improved way for working with URIs. It is based on the uri module in the Nim standard library and fork from nim-uri2
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/uri3.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/uri3.html)
 
 [Repository](https://github.com/zendbit/nim_uri3) · [Manifest](https://github.com/zendbit/nim_uri3/blob/HEAD/uri3.nimble)
 

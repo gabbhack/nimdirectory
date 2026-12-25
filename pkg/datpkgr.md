@@ -2,7 +2,7 @@
 
 > App/Lang-agnostic package manager library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/datpkgr.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/datpkgr.html)
 
 [Repository](https://github.com/openpeeps/datpkgr) · [Manifest](https://github.com/openpeeps/datpkgr/blob/HEAD/datpkgr.nimble)
 

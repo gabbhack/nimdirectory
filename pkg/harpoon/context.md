@@ -2,7 +2,7 @@
 
 > HTTP Client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/harpoon.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/harpoon.html)
 
 [Repository](https://github.com/juancarlospaco/harpoon) · [Manifest](https://github.com/juancarlospaco/harpoon/blob/HEAD/harpoon.nimble)
 

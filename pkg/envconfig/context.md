@@ -2,7 +2,7 @@
 
 > envconfig provides a function to get config objects from environment variables.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/envconfig.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/envconfig.html)
 
 [Repository](https://github.com/jiro4989/envconfig) · [Manifest](https://github.com/jiro4989/envconfig/blob/HEAD/envconfig.nimble)
 

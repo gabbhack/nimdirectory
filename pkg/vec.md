@@ -2,7 +2,7 @@
 
 > A very simple vector library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vec.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vec.html)
 
 [Repository](https://github.com/dom96/vec) · [Manifest](https://github.com/dom96/vec/blob/HEAD/vec.nimble)
 

@@ -2,7 +2,7 @@
 
 > Retained-mode, Turbo Vision-inspired TUI widget framework on chronos, with a declarative DSL and typed nim-brokers events
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/illview.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/illview.html)
 
 [Repository](https://github.com/NagyZoltanPeter/nim-illview) · [Manifest](https://github.com/NagyZoltanPeter/nim-illview/blob/HEAD/illview.nimble)
 

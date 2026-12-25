@@ -2,7 +2,7 @@
 
 > Simple UI components for the terminal.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/termui.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/termui.html)
 
 [Repository](https://github.com/jjv360/nim-termui) · [Manifest](https://github.com/jjv360/nim-termui/blob/HEAD/termui.nimble)
 

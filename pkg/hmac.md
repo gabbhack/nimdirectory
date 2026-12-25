@@ -2,7 +2,7 @@
 
 > HMAC-SHA1 and HMAC-MD5 hashing in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hmac.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hmac.html)
 
 [Repository](https://github.com/nim-community/hmac.nim) · [Manifest](https://github.com/nim-community/hmac.nim/blob/HEAD/hmac.nimble)
 

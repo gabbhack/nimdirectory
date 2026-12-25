@@ -2,7 +2,7 @@
 
 > The Nim framework for VK API.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/shizuka.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shizuka.html)
 
 [Repository](https://github.com/Ethosa/shizuka) · [Manifest](https://github.com/Ethosa/shizuka/blob/HEAD/shizuka.nimble) · [Website](https://github.com/ethosa/shizuka)
 

@@ -2,7 +2,7 @@
 
 > Nim Codegen – OAPI 3.x, C wrappers, FFI bindings & native extensions
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimbase.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbase.html)
 
 [Repository](https://github.com/nimbase/nimbase) · [Manifest](https://github.com/nimbase/nimbase/blob/HEAD/nimbase.nimble)
 

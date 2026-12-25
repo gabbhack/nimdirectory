@@ -2,7 +2,7 @@
 
 > Nimino packaging toolkit: URL/manifest wrapping, bundle metadata, and Debian/RPM/AppImage/Flatpak/NSIS/MSI generation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimino_pack.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimino_pack.html)
 
 [Repository](https://github.com/asopitech-labs/nimino) · [Manifest](https://github.com/asopitech-labs/nimino/blob/HEAD/packages/pack/nimino_pack.nimble)
 

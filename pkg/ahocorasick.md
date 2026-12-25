@@ -2,7 +2,7 @@
 
 > Aho-Corasick multi-pattern string search and replace. Zero dependencies, pure stdlib.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ahocorasick.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ahocorasick.html)
 
 [Repository](https://github.com/Uyuz-ux/ahocorasick) · [Manifest](https://github.com/Uyuz-ux/ahocorasick/blob/HEAD/ahocorasick.nimble)
 

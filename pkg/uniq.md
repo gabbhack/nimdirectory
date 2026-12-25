@@ -2,7 +2,7 @@
 
 > RFC 9562 UUID library — stack-allocated, versions 1, 3, 4, 5, 6, 7, 8
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/uniq.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/uniq.html)
 
 [Repository](https://github.com/akvilary/uniq) · [Manifest](https://github.com/akvilary/uniq/blob/HEAD/uniq.nimble)
 

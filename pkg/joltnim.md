@@ -2,7 +2,7 @@
 
 > Native Nim bindings for Jolt Physics with raw and ownership-safe high-level APIs.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/joltnim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/joltnim.html)
 
 [Repository](https://github.com/puffball1567/jolt-nim) · [Manifest](https://github.com/puffball1567/jolt-nim/blob/HEAD/joltnim.nimble)
 

@@ -2,7 +2,7 @@
 
 > Ladder logic macros for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ladder.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ladder.html)
 
 [Repository](https://gitlab.com/ryukoposting/nim-ladder) · [Manifest](https://gitlab.com/ryukoposting/nim-ladder/-/blob/HEAD/ladder.nimble)
 

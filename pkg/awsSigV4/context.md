@@ -2,7 +2,7 @@
 
 > Simple package for creating AWS Signature Version 4 (SigV4)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/awsSigV4.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/awsSigV4.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_awsSigV4) · [Manifest](https://github.com/ThomasTJdev/nim_awsSigV4/blob/HEAD/awsSigV4.nimble)
 

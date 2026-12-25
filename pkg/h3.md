@@ -2,7 +2,7 @@
 
 > Nim wrapper for H3 (v4) hierarchical hexagonal geospatial indexing.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/h3.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/h3.html)
 
 [Repository](https://github.com/ayman-albaz/nim-h3) · [Manifest](https://github.com/ayman-albaz/nim-h3/blob/HEAD/h3.nimble)
 

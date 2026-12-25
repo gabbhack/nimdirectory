@@ -2,7 +2,7 @@
 
 > a skeleton/structure for a variation on the mvc pattern, similar to dci. For command line and gui programs. it's a middle ground between rapid application development and handling software complexity.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vmvc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vmvc.html)
 
 [Repository](https://github.com/kobi2187/vmvc) · [Manifest](https://github.com/kobi2187/vmvc/blob/HEAD/vmvc.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [vmvc](https://nimble.eu.org/pkg/vmvc.md) | Selected | — | >= 0.18.1 | MIT | 2020-09-09 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | command | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | command | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [docopt](https://nimble.eu.org/pkg/docopt.md) | command | v0.6.7 | >= 0.20.0 | MIT | 2023-09-18 | 28
 [clay\_board\_style\_system](https://nimble.eu.org/pkg/clay_board_style_system.md) | gui | v0.10.0 | >= 2.2.0 | Apache-2.0 | 2026-12-21 | 0
 

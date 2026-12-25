@@ -2,7 +2,7 @@
 
 > Library for querying HTML using CSS-selectors, like JavaScripts document.querySelector
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimquery.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimquery.html)
 
 [Repository](https://github.com/GULPF/nimquery) · [Manifest](https://github.com/GULPF/nimquery/blob/HEAD/nimquery.nimble)
 

@@ -2,7 +2,7 @@
 
 > Awesome simple HTTP client for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/yahttp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/yahttp.html)
 
 [Repository](https://github.com/mishankov/yahttp) · [Manifest](https://github.com/mishankov/yahttp/blob/HEAD/yahttp.nimble) · [Website](https://github.com/mishankov/yahttp?tab=readme-ov-file#-yahttp---awesome-simple-http-client-for-nim)
 

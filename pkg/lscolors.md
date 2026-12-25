@@ -2,7 +2,7 @@
 
 > A library for colorizing paths according to LS\_COLORS
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lscolors.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lscolors.html)
 
 [Repository](https://github.com/joachimschmidt557/nim-lscolors) · [Manifest](https://github.com/joachimschmidt557/nim-lscolors/blob/HEAD/lscolors.nimble)
 

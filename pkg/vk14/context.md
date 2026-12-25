@@ -2,7 +2,7 @@
 
 > Vulkan 1.4 wrapper for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vk14.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vk14.html)
 
 [Repository](https://github.com/treeform/vk14) · [Manifest](https://github.com/treeform/vk14/blob/HEAD/vk14.nimble)
 

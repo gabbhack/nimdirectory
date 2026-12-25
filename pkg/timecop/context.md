@@ -2,7 +2,7 @@
 
 > Time travelling for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/timecop.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/timecop.html)
 
 [Repository](https://github.com/ba0f3/timecop.nim) · [Manifest](https://github.com/ba0f3/timecop.nim/blob/HEAD/timecop.nimble)
 

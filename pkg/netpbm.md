@@ -2,7 +2,7 @@
 
 > Wrapper for libnetpbm
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/netpbm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/netpbm.html)
 
 [Repository](https://github.com/barcharcraz/nim-netpbm) · [Manifest](https://github.com/barcharcraz/nim-netpbm/blob/HEAD/netpbm.nimble)
 

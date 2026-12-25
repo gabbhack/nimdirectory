@@ -2,7 +2,7 @@
 
 > HQ Trivia API wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimhq.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimhq.html)
 
 **Archived repository.**
 

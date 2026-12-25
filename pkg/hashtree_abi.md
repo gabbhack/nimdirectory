@@ -2,7 +2,7 @@
 
 > Low-level ABI package for hashtree, a SHA256 implementation specialized for merkle trees and 64-byte chunks
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hashtree_abi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hashtree_abi.html)
 
 [Repository](https://github.com/OffchainLabs/hashtree) · [Manifest](https://github.com/OffchainLabs/hashtree/blob/HEAD/hashtree_abi.nimble)
 

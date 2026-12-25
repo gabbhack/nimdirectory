@@ -2,7 +2,7 @@
 
 > Implementation of dual numbers
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dual.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dual.html)
 
 [Repository](https://github.com/drjdn/nim_dual) · [Manifest](https://github.com/drjdn/nim_dual/blob/HEAD/dual.nimble)
 

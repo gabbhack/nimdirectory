@@ -2,7 +2,7 @@
 
 > buffer
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/buffer.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/buffer.html)
 
 [Repository](https://github.com/bung87/buffer) · [Manifest](https://github.com/bung87/buffer/blob/HEAD/buffer.nimble)
 

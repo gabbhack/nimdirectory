@@ -2,7 +2,7 @@
 
 > Macro for building OOP class hierarchies based on closure methods.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/oop_utils.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/oop_utils.html)
 
 [Repository](https://github.com/bluenote10/oop_utils) · [Manifest](https://github.com/bluenote10/oop_utils/blob/HEAD/oop_utils.nimble) · [Website](https://github.com/bluenote10/closure_methods)
 

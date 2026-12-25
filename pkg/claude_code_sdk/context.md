@@ -2,7 +2,7 @@
 
 > Nim SDK for Claude Code - provides seamless integration with Claude Code functionality through a native Nim interface
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/claude_code_sdk.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/claude_code_sdk.html)
 
 [Repository](https://github.com/Apothic-AI/claude-code-sdk-nim) · [Manifest](https://github.com/Apothic-AI/claude-code-sdk-nim/blob/HEAD/claude_code_sdk.nimble)
 

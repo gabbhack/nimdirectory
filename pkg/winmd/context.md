@@ -2,7 +2,7 @@
 
 > Library and tools for WinMD/ECMA-335 metadata, including a Win32 API binding generator for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/winmd.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/winmd.html)
 
 [Repository](https://github.com/arnetheduck/nim-winmd) · [Manifest](https://github.com/arnetheduck/nim-winmd/blob/HEAD/winmd.nimble)
 

@@ -2,7 +2,7 @@
 
 > Simple validator and utils for Yubikey OTP
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/yubikey_otp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/yubikey_otp.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_yubikey_otp) · [Manifest](https://github.com/ThomasTJdev/nim_yubikey_otp/blob/HEAD/yubikey_otp.nimble)
 

@@ -2,7 +2,7 @@
 
 > PE tool based on libpe (with no S)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/peni.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/peni.html)
 
 [Repository](https://github.com/srozb/peni) · [Manifest](https://github.com/srozb/peni/blob/HEAD/peni.nimble)
 

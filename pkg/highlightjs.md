@@ -2,7 +2,7 @@
 
 > highlight.js bindings for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/highlightjs.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/highlightjs.html)
 
 [Repository](https://github.com/Ethosa/highlightjs) · [Manifest](https://github.com/Ethosa/highlightjs/blob/HEAD/highlightjs.nimble)
 

@@ -2,7 +2,7 @@
 
 > Show start/end datetime and duration of a command-line process using pipe.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chronopipe.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chronopipe.html)
 
 [Repository](https://github.com/williamd1k0/chrono) · [Manifest](https://github.com/williamd1k0/chrono/blob/HEAD/chronopipe.nimble)
 

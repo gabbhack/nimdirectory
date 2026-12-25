@@ -2,7 +2,7 @@
 
 > KDL document language Nim implementation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/kdl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kdl.html)
 
 [Repository](https://github.com/Patitotective/kdl-nim) · [Manifest](https://github.com/Patitotective/kdl-nim/blob/HEAD/kdl.nimble)
 

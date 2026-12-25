@@ -2,7 +2,7 @@
 
 > A pure implementaion of nmap for nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nim-nmap.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim-nmap.html)
 
 [Repository](https://github.com/blmvxer/nim-nmap)
 

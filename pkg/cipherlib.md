@@ -2,7 +2,7 @@
 
 > A collection of classical cipher and encoding algorithms including Caesar, ROT13, ROT47, Vigenere, Morse code and other implementations in one library for educational and practical use
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cipherlib.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cipherlib.html)
 
 [Repository](https://github.com/ph4mished/cipherlib)
 

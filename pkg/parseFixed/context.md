@@ -2,7 +2,7 @@
 
 > Parse fixed-width fields within lines of text (complementary to parsecsv)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/parseFixed.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/parseFixed.html)
 
 [Repository](https://github.com/jlp765/parsefixed) · [Manifest](https://github.com/jlp765/parsefixed/blob/HEAD/parsefixed.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [parseFixed](https://nimble.eu.org/pkg/parseFixed.md) | Selected | 0.1.2 | — | MIT | 2019-08-24 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #text | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 2
 [harfnim](https://nimble.eu.org/pkg/harfnim.md) | #text | v0.4.0 | >= 2.2.12 | MIT | 2026-12-18 | 2
 

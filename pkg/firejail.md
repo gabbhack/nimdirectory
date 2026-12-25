@@ -2,7 +2,7 @@
 
 > Firejail wrapper for Nim, Isolate your Production App before its too late!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/firejail.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/firejail.html)
 
 [Repository](https://github.com/juancarlospaco/nim-firejail) · [Manifest](https://github.com/juancarlospaco/nim-firejail/blob/HEAD/firejail.nimble)
 

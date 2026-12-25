@@ -2,7 +2,7 @@
 
 > Dimensionful types and dimensional analysis.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/metric.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/metric.html)
 
 [Repository](https://github.com/mjendrusch/metric) · [Manifest](https://github.com/mjendrusch/metric/blob/HEAD/metric.nimble)
 

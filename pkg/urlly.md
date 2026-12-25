@@ -2,7 +2,7 @@
 
 > URL and URI parsing for C and JS backend.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/urlly.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/urlly.html)
 
 [Repository](https://github.com/treeform/urlly) · [Manifest](https://github.com/treeform/urlly/blob/HEAD/urlly.nimble)
 

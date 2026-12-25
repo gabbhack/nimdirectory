@@ -2,7 +2,7 @@
 
 > A parser for Jupyter notebooks.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/holst.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/holst.html)
 
 [Repository](https://github.com/ruivieira/nim-holst) · [Manifest](https://github.com/ruivieira/nim-holst/blob/HEAD/holst.nimble) · [External documentation](https://ruivieira.github.io/nim-holst/holst.html)
 

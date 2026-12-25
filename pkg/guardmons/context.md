@@ -2,7 +2,7 @@
 
 > Cross-platform collection of OS Utilities
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/guardmons.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/guardmons.html)
 
 [Repository](https://github.com/treeform/guardmons) · [Manifest](https://github.com/treeform/guardmons/blob/HEAD/guardmons.nimble)
 

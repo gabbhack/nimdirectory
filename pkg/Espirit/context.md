@@ -2,7 +2,7 @@
 
 > Parser for Morrowind's .esp/.esm modding files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/Espirit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Espirit.html)
 
 [Repository](https://github.com/Toma400/Espirit) · [Manifest](https://github.com/Toma400/Espirit/blob/HEAD/espirit.nimble) · [Website](https://baedoor.github.io/projects/esp.html)
 

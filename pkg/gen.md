@@ -2,7 +2,7 @@
 
 > Boilerplate generator for Jester web framework
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gen.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gen.html)
 
 [Repository](https://github.com/Adeohluwa/gen) · [Manifest](https://github.com/Adeohluwa/gen/blob/HEAD/gen.nimble)
 

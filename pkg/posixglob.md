@@ -2,7 +2,7 @@
 
 > Small POSIX glob pattern matcher for Nim, backed by libc fnmatch().
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/posixglob.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/posixglob.html)
 
 [Repository](https://github.com/zystem/nim-posixglob) · [Manifest](https://github.com/zystem/nim-posixglob/blob/HEAD/posixglob.nimble)
 

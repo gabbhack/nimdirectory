@@ -2,7 +2,7 @@
 
 > PE Authenticode parser based on libyara implementation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/authenticode.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/authenticode.html)
 
 [Repository](https://github.com/srozb/authenticode) · [Manifest](https://github.com/srozb/authenticode/blob/HEAD/authenticode.nimble)
 

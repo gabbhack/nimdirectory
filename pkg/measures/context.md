@@ -2,7 +2,7 @@
 
 > General purpose measuring units datatypes with integrated conversions and definitions.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/measures.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/measures.html)
 
 [Repository](https://github.com/energy-nim/measures) · [Manifest](https://github.com/energy-nim/measures/blob/HEAD/measures.nimble)
 

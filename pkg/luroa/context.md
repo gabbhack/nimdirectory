@@ -2,7 +2,7 @@
 
 > Dual-engine AI image and video spec helpers, flat-rate plan calculator, and FFmpeg utilities for Luroa AI
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/luroa.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/luroa.html)
 
 [Repository](https://github.com/ck1387/luroa-nim) · [Manifest](https://github.com/ck1387/luroa-nim/blob/HEAD/luroa.nimble) · [Website](https://luroa.ai/)
 

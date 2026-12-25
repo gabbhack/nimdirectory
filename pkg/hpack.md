@@ -2,7 +2,7 @@
 
 > HPACK (Header Compression for HTTP/2)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hpack.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hpack.html)
 
 [Repository](https://github.com/nitely/nim-hpack) · [Manifest](https://github.com/nitely/nim-hpack/blob/HEAD/hpack.nimble)
 

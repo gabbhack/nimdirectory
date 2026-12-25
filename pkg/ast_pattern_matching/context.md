@@ -2,7 +2,7 @@
 
 > a general ast pattern matching library with a focus on correctness and good error messages
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ast_pattern_matching.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ast_pattern_matching.html)
 
 [Repository](https://github.com/nim-lang/ast-pattern-matching) · [Manifest](https://github.com/nim-lang/ast-pattern-matching/blob/HEAD/ast_pattern_matching.nimble)
 

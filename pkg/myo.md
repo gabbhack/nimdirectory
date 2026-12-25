@@ -2,7 +2,7 @@
 
 > Bindings for the Thalmic Labs Myo gesture control armband SDK.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/myo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/myo.html)
 
 [Repository](https://github.com/nimious/myo) · [Manifest](https://github.com/nimious/myo/blob/HEAD/myo.nimble)
 

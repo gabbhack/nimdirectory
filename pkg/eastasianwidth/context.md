@@ -2,7 +2,7 @@
 
 > eastasianwidth is library for EastAsianWidth.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/eastasianwidth.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/eastasianwidth.html)
 
 [Repository](https://github.com/jiro4989/eastasianwidth) · [Manifest](https://github.com/jiro4989/eastasianwidth/blob/HEAD/eastasianwidth.nimble)
 

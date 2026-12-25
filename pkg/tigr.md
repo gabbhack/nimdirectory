@@ -2,7 +2,7 @@
 
 > TIGR is a tiny cross-platform graphics library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tigr.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tigr.html)
 
 [Repository](https://github.com/Angluca/tigr-nim) · [Manifest](https://github.com/Angluca/tigr-nim/blob/HEAD/tigr.nimble) · [Website](https://github.com/angluca/tigr-nim)
 

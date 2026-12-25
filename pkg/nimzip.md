@@ -2,7 +2,7 @@
 
 > Binding for a portable, simple zip library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimzip.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimzip.html)
 
 [Repository](https://github.com/thechampagne/nimzip) · [Manifest](https://github.com/thechampagne/nimzip/blob/HEAD/nimzip.nimble)
 

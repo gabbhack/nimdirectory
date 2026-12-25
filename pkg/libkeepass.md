@@ -2,7 +2,7 @@
 
 > Library for reading KeePass files and decrypt the passwords within it
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libkeepass.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libkeepass.html)
 
 [Repository](https://github.com/PMunch/libkeepass) · [Manifest](https://github.com/PMunch/libkeepass/blob/HEAD/libkeepass.nimble)
 

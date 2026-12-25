@@ -2,7 +2,7 @@
 
 > SPHINCS⁺ stateless hash-based signature scheme
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sphincs.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sphincs.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_sphincs) · [Manifest](https://git.sr.ht/~ehmry/nim_sphincs/tree/HEAD/item/sphincs.nimble)
 

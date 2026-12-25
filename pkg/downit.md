@@ -2,7 +2,7 @@
 
 > An asynchronous donwload system.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/downit.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/downit.html)
 
 [Repository](https://github.com/Patitotective/downit) · [Manifest](https://github.com/Patitotective/downit/blob/HEAD/downit.nimble)
 

@@ -2,7 +2,7 @@
 
 > Api Calls for Ford vehicles equipped with the fordpass app.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ffpass.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ffpass.html)
 
 [Repository](https://github.com/bunkford/ffpass) · [Manifest](https://github.com/bunkford/ffpass/blob/HEAD/ffpass.nimble) · [External documentation](https://bunkford.github.io/ffpass/docs/ffpass.html)
 

@@ -2,7 +2,7 @@
 
 > Wrapper for libsvm.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libsvm_legacy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libsvm_legacy.html)
 
 [Repository](https://github.com/nim-lang/libsvm_legacy) · [Manifest](https://github.com/nim-lang/libsvm_legacy/blob/HEAD/libsvm_legacy.nimble)
 

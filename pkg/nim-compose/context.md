@@ -2,7 +2,7 @@
 
 > Composition operators for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nim-compose.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim-compose.html)
 
 [Repository](https://codeberg.org/emanresu3/nim-compose)
 

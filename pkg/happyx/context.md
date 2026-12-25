@@ -2,7 +2,7 @@
 
 > Macro-oriented full-stack web-framework written with ♥
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/happyx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/happyx.html)
 
 [Repository](https://github.com/HapticX/happyx) · [Manifest](https://github.com/HapticX/happyx/blob/HEAD/happyx.nimble)
 

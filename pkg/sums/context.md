@@ -2,7 +2,7 @@
 
 > Accurate summation functions
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sums.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sums.html)
 
 [Repository](https://github.com/planetis-m/sums) · [Manifest](https://github.com/planetis-m/sums/blob/HEAD/sums.nimble)
 

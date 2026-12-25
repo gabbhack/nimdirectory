@@ -2,7 +2,7 @@
 
 > everything search engine wrapper
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimeverything.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimeverything.html)
 
 [Repository](https://github.com/xland/nimeverything) · [Manifest](https://github.com/xland/nimeverything/blob/HEAD/nimeverything.nimble)
 

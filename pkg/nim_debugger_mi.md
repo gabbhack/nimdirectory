@@ -2,7 +2,7 @@
 
 > A gdb/lldb machine interface proxy to deal with nim symbol name mangle/demangle.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nim_debugger_mi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim_debugger_mi.html)
 
 [Repository](https://github.com/YesDrX/nimdebugger) · [Manifest](https://github.com/YesDrX/nimdebugger/blob/HEAD/nim_debugger_mi.nimble)
 

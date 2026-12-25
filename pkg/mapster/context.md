@@ -2,7 +2,7 @@
 
 > A library to quickly generate functions converting instances of type A to B
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mapster.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mapster.html)
 
 [Repository](https://github.com/PhilippMDoerner/mapster) · [Manifest](https://github.com/PhilippMDoerner/mapster/blob/HEAD/mapster.nimble)
 

@@ -2,7 +2,7 @@
 
 > DbC library for Nim providing precondition and postcondition assertions
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/assert.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/assert.html)
 
 [Repository](https://github.com/alexekdahl/assert) · [Manifest](https://github.com/alexekdahl/assert/blob/HEAD/assert.nimble)
 

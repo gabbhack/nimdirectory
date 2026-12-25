@@ -2,7 +2,7 @@
 
 > Simple method of obtaining secure random numbers from the OS
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/urand.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/urand.html)
 
 [Repository](https://github.com/Matceporial/nim-urand) · [Manifest](https://github.com/Matceporial/nim-urand/blob/HEAD/urand.nimble)
 

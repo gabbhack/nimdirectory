@@ -2,7 +2,7 @@
 
 > React.js bindings for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/react.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/react.html)
 
 [Repository](https://github.com/andreaferretti/react.nim) · [Manifest](https://github.com/andreaferretti/react.nim/blob/HEAD/react.nimble)
 

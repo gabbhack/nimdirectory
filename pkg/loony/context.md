@@ -2,7 +2,7 @@
 
 > Lock-free threadsafe MPMC with high throughput
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/loony.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/loony.html)
 
 [Repository](https://github.com/nim-works/loony) · [Manifest](https://github.com/nim-works/loony/blob/HEAD/loony.nimble) · [Website](https://github.com/shayanhabibi/loony) · [External documentation](https://github.com/shayanhabibi/loony/blob/main/README.md)
 

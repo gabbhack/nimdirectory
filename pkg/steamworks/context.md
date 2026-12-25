@@ -2,7 +2,7 @@
 
 > Steamworks SDK API for shipping games on Steam.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/steamworks.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/steamworks.html)
 
 [Repository](https://github.com/treeform/steamworks) · [Manifest](https://github.com/treeform/steamworks/blob/HEAD/steamworks.nimble)
 

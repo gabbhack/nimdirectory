@@ -2,7 +2,7 @@
 
 > A filtering SOCKS proxy server and client library written in nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimSocks.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimSocks.html)
 
 [Repository](https://github.com/enthus1ast/nimSocks) · [Manifest](https://github.com/enthus1ast/nimSocks/blob/HEAD/nimSocks.nimble)
 

@@ -2,7 +2,7 @@
 
 > Porting some Python / Kotlin features to Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pykot.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pykot.html)
 
 [Repository](https://github.com/jabbalaci/nimpykot) · [Manifest](https://github.com/jabbalaci/nimpykot/blob/HEAD/pykot.nimble)
 

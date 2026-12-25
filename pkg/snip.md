@@ -2,7 +2,7 @@
 
 > Text editor to speed up testing code snippets
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/snip.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/snip.html)
 
 [Repository](https://github.com/genotrance/snip) · [Manifest](https://github.com/genotrance/snip/blob/HEAD/snip.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [snip](https://nimble.eu.org/pkg/snip.md) | Selected | v0.2.2 | >= 0.17.3 | MIT | 2022-12-09 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #console | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #console | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [nimo](https://nimble.eu.org/pkg/nimo.md) | #editor | v0.2.0 | >= 2.0.0 | MIT | 2026-09-25 | 0
 [ned](https://nimble.eu.org/pkg/ned.md) | #editor | v6.59.0 | >= 2.2.0 | MIT | 2026-12-21 | 0
 

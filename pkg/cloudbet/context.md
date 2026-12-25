@@ -2,7 +2,7 @@
 
 > Cloudbet Virtual Crypto Casino API Client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cloudbet.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cloudbet.html)
 
 [Repository](https://github.com/juancarlospaco/cloudbet) · [Manifest](https://github.com/juancarlospaco/cloudbet/blob/HEAD/cloudbet.nimble)
 

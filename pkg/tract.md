@@ -2,7 +2,7 @@
 
 > Nim port of tract: a tiny, no-nonsense, self-contained neural network inference engine (ONNX)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tract.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tract.html)
 
 [Repository](https://github.com/bung87/tract) · [Manifest](https://github.com/bung87/tract/blob/HEAD/tract.nimble)
 
@@ -81,7 +81,11 @@ Requirements
 
 Install / use as a Nimble package
 
-Install straight from GitHub (requires Nim >= 2.0 and Nimble):
+Install from the Nimble package directory (requires Nim >= 2.0 and Nimble):
+
+nimble install tract
+
+Or install the latest development version straight from GitHub:
 
 nimble install https://github.com/bung87/tract@#head
 
@@ -90,13 +94,10 @@ From a checkout:
 nimble build          # builds the `tract` CLI
 nimble test           # runs the test suite
 
-To use it from another project, either nimble develop inside this directory
-or add it as a dependency in your .nimble file:
+To use it from another project, add it as a dependency in your .nimble file
+(or run nimble develop inside a checkout):
 
-requires "https://github.com/bung87/tract@#head"
-
-Once the package is listed in the Nimble package directory,
-requires "tract >= 0.1.0" will work as usual.
+requires "tract >= 0.3.0"
 
 Quick start
 
@@ -206,7 +207,7 @@ Loop (loop-carried values with dynamic cond; scan outputs not supported).
 SequenceEmpty, SplitToSequence, SequenceAt, SequenceInsert (append,
 1D elements) and ConcatFromSequence (axis=0) are lowered to plain tensor
 ops for append-only accumulation patterns. RandomNormalLike and
-RandomUniformLike sample from a local
+RandomUniformLike sample from a local deterministic PRNG seeded by seed.
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/tract/context.md)

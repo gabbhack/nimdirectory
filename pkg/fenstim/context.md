@@ -2,7 +2,7 @@
 
 > The most minimal cross-platform GUI library - in Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fenstim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fenstim.html)
 
 **Archived repository.**
 

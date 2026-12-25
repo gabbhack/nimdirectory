@@ -2,7 +2,7 @@
 
 > A small utility to create JSON objects written in Nim. This is inspired by jpmens/jo.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/njo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/njo.html)
 
 [Repository](https://github.com/uga-rosa/njo) · [Manifest](https://github.com/uga-rosa/njo/blob/HEAD/njo.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [njo](https://nimble.eu.org/pkg/njo.md) | Selected | — | >= 1.6.6 | MIT | 2022-07-19 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [uctl](https://nimble.eu.org/pkg/uctl.md) | #cli | — | >= 2.0.0 | MIT | 2026-02-03 | 0
 [celina](https://nimble.eu.org/pkg/celina.md) | #cli | v0.19.0 | >= 2.0.6 | MIT | 2026-12-24 | 1
 

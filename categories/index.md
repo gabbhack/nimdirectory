@@ -1,6 +1,6 @@
 # Package categories
 
-Nim Directory · 2026-12-24 UTC. Counts include Nimony projects.
+Nim Directory · 2026-12-25 UTC. Counts include Nimony projects.
 
 ## Most common tags
 

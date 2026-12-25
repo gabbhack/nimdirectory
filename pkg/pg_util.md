@@ -2,7 +2,7 @@
 
 > Postgres utility functions
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pg_util.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pg_util.html)
 
 [Repository](https://github.com/hiteshjasani/nim-pg-util) · [Manifest](https://github.com/hiteshjasani/nim-pg-util/blob/HEAD/pg_util.nimble)
 

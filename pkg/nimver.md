@@ -2,7 +2,7 @@
 
 > A package to manage semantic versioning from commit messages
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimver.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimver.html)
 
 [Repository](https://github.com/vinpogo/nimver) · [Manifest](https://github.com/vinpogo/nimver/blob/HEAD/nimver.nimble)
 

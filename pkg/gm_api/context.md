@@ -2,7 +2,7 @@
 
 > Bindings for Greasemonkey API and an userscript header generator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gm_api.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gm_api.html)
 
 [Repository](https://github.com/thisago/gm_api) · [Manifest](https://github.com/thisago/gm_api/blob/HEAD/gm_api.nimble)
 

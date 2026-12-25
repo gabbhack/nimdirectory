@@ -2,7 +2,7 @@
 
 > High level wrapper for build nginx module w/ nginx-c-function
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ngxcmod.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ngxcmod.html)
 
 [Repository](https://github.com/ba0f3/ngxcmod.nim) · [Manifest](https://github.com/ba0f3/ngxcmod.nim/blob/HEAD/ngxcmod.nimble)
 

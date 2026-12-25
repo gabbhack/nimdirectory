@@ -2,7 +2,7 @@
 
 > a down to earth webframework in nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/servy.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/servy.html)
 
 [Repository](https://github.com/xmonader/nim-servy) · [Manifest](https://github.com/xmonader/nim-servy/blob/HEAD/servy.nimble)
 

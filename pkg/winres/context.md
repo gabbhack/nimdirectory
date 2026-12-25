@@ -2,7 +2,7 @@
 
 > Windows resource file generator
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/winres.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/winres.html)
 
 [Repository](https://github.com/codehz/nim-winres) · [Manifest](https://github.com/codehz/nim-winres/blob/HEAD/winres.nimble)
 

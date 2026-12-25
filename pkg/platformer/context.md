@@ -2,7 +2,7 @@
 
 > Writing a 2D Platform Game in Nim with SDL2
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/platformer.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/platformer.html)
 
 [Repository](https://github.com/def-/nim-platformer) · [Manifest](https://github.com/def-/nim-platformer/blob/HEAD/platformer.nimble)
 

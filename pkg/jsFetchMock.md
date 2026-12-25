@@ -2,7 +2,7 @@
 
 > A simple lib to intercept Javascript fetch to capture or edit the data
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jsFetchMock.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jsFetchMock.html)
 
 [Repository](https://github.com/thisago/jsFetchMock) · [Manifest](https://github.com/thisago/jsFetchMock/blob/HEAD/jsFetchMock.nimble) · [Website](https://github.com/thisago/jsfetchMock)
 

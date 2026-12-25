@@ -2,7 +2,7 @@
 
 > Nim bindings for WSTP
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/wstp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wstp.html)
 
 [Repository](https://github.com/oskca/nim-wstp) · [Manifest](https://github.com/oskca/nim-wstp/blob/HEAD/wstp.nimble)
 

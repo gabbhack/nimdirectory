@@ -2,7 +2,7 @@
 
 > Bindings for the libui-ng C library. Fork of ui.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/uing.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/uing.html)
 
 [Repository](https://github.com/neroist/uing) · [Manifest](https://github.com/neroist/uing/blob/HEAD/uing.nimble) · [External documentation](https://neroist.github.io/uing)
 

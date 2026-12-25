@@ -2,7 +2,7 @@
 
 > Kinto Client for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/Kinto.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Kinto.html)
 
 [Repository](https://github.com/OpenSystemsLab/kinto.nim) · [Manifest](https://github.com/OpenSystemsLab/kinto.nim/blob/HEAD/kinto.nimble)
 

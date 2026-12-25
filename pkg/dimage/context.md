@@ -2,7 +2,7 @@
 
 > Pure Nim, no external dependencies, image mime type and dimension reader for images
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dimage.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dimage.html)
 
 [Repository](https://github.com/accodeing/dimage) · [Manifest](https://github.com/accodeing/dimage/blob/HEAD/dimage.nimble)
 

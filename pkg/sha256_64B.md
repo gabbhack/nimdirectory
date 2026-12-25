@@ -2,7 +2,7 @@
 
 > sha256 hash of batches of 64B blocks in parallel via pure asm lib hashtree
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sha256_64B.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sha256_64B.html)
 
 **Archived repository.**
 

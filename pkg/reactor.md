@@ -2,7 +2,7 @@
 
 > Asynchronous networking engine for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/reactor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/reactor.html)
 
 [Repository](https://github.com/zielmicha/reactor.nim) · [Manifest](https://github.com/zielmicha/reactor.nim/blob/HEAD/reactor.nimble) · [Website](https://networkos.net/nim/reactor.nim)
 

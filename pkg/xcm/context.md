@@ -2,7 +2,7 @@
 
 > Color management utility for X
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xcm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xcm.html)
 
 [Repository](https://github.com/SolitudeSF/xcm) · [Manifest](https://github.com/SolitudeSF/xcm/blob/HEAD/xcm.nimble)
 

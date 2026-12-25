@@ -2,7 +2,7 @@
 
 > Duplicate files finder
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ndf.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ndf.html)
 
 [Repository](https://github.com/rustomax/ndf) · [Manifest](https://github.com/rustomax/ndf/blob/HEAD/ndf.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim implementation of TOON (Token-Oriented Object Notation): compact, human-readable JSON serialization and parsing for AI and LLM prompt workflows.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/toon.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/toon.html)
 
 [Repository](https://github.com/copyleftdev/nim-toon) · [Manifest](https://github.com/copyleftdev/nim-toon/blob/HEAD/toon.nimble)
 

@@ -2,7 +2,7 @@
 
 > GPU-accelerated 2D/3D rendering library, built on OpenGL
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rice.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rice.html)
 
 [Repository](https://github.com/levovix0/rice) · [Manifest](https://github.com/levovix0/rice/blob/HEAD/rice.nimble)
 

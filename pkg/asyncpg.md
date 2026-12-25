@@ -2,7 +2,7 @@
 
 > Asynchronous PostgreSQL driver for Nim Language.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/asyncpg.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asyncpg.html)
 
 [Repository](https://github.com/cheatfate/asyncpg) · [Manifest](https://github.com/cheatfate/asyncpg/blob/HEAD/asyncpg.nimble)
 

@@ -2,7 +2,7 @@
 
 > A large Database of MIME types
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mimedb.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mimedb.html)
 
 [Repository](https://github.com/openpeeps/mimedb) · [Manifest](https://github.com/openpeeps/mimedb/blob/HEAD/mimedb.nimble)
 

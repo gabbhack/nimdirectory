@@ -1,6 +1,6 @@
 # ui packages
 
-53 packages · 17 active GitHub repositories in 90 days · 2026-12-24 UTC
+53 packages · 17 active GitHub repositories in 90 days · 2026-12-25 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -22,17 +22,17 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [cssgrid](https://nimble.eu.org/pkg/cssgrid.md): pure Nim CSS Grid layout engine · Nim >= 1.2
 - [progress](https://nimble.eu.org/pkg/progress.md): A simple progress bar for Nim. · stable v1.1.1 · Nim >= 0.13.0
 - [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.43.1 · Nim >= 2.2.12
-- [mui](https://nimble.eu.org/pkg/mui.md): A tiny immediate-mode UI library · Nim >= 1.6.6
 - [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.0 · Nim >= 2.4.4
+- [mui](https://nimble.eu.org/pkg/mui.md): A tiny immediate-mode UI library · Nim >= 1.6.6
 - [sigui](https://nimble.eu.org/pkg/sigui.md): Easy to use and flexible UI framework in pure Nim · stable 0.3.2 · Nim >= 2.2.12
 - [silky](https://nimble.eu.org/pkg/silky.md): Silky immediate mode UI graphics. · stable 0.1.0 · Nim >= 2.2.4
 - [textalot](https://nimble.eu.org/pkg/textalot.md): A High-Performance Terminal I/O & TUI Engine written in Nim
 - [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.19.0 · Nim >= 2.0.6
 - [fidget2](https://nimble.eu.org/pkg/fidget2.md): Cross platform UI, with Figma API and OpenGL backend. · stable 0.1.2 · Nim >= 2.2.4
 - [tigr](https://nimble.eu.org/pkg/tigr.md): TIGR is a tiny cross-platform graphics library · Nim >= 1.6.6
+- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.49 · Nim >= 2.4.4
 - [termui](https://nimble.eu.org/pkg/termui.md): Simple UI components for the terminal. · stable v0.1.11 · Nim >= 1.4.4
 - [nimbox](https://nimble.eu.org/pkg/nimbox.md): A Rustbox-inspired termbox wrapper · Nim >= 0.14.3
-- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.48 · Nim >= 2.4.4
 - [nimvcl](https://nimble.eu.org/pkg/nimvcl.md): Delphi VCL-style UI library for Nim, drawn with SDL3 · Nim >= 2.4.0
 - [nimtk](https://nimble.eu.org/pkg/nimtk.md): High-level Tk wrapper for Nim · Nim >= 2.0.0
 - [sdfy](https://nimble.eu.org/pkg/sdfy.md): A package implementing signed distance functions

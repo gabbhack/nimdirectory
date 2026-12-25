@@ -2,7 +2,7 @@
 
 > Permuted Congruential Generator (PCG) Random Number Generation (RNG) for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pcgbasic.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pcgbasic.html)
 
 [Repository](https://github.com/rockcavera/pcgbasic) · [Manifest](https://github.com/rockcavera/pcgbasic/blob/HEAD/pcgbasic.nimble)
 

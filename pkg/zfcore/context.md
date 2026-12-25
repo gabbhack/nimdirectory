@@ -2,7 +2,7 @@
 
 > zfcore is high performance asynchttpserver and web framework for nim lang
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/zfcore.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zfcore.html)
 
 [Repository](https://github.com/zendbit/nim_zfcore) · [Manifest](https://github.com/zendbit/nim_zfcore/blob/HEAD/zfcore.nimble)
 

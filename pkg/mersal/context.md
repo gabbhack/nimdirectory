@@ -2,7 +2,7 @@
 
 > Send SMS and Otp in nim, a wrapper for TextBelt's public API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mersal.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mersal.html)
 
 [Repository](https://github.com/foxoman/mersal) · [Manifest](https://github.com/foxoman/mersal/blob/HEAD/mersal.nimble) · [External documentation](https://mersal-doc.surge.sh/mersal)
 

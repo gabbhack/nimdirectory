@@ -2,7 +2,7 @@
 
 > The easiest way to interact with a graphql api
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/zuhyo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zuhyo.html)
 
 [Repository](https://github.com/arashi-software/zuhyo) · [Manifest](https://github.com/arashi-software/zuhyo/blob/HEAD/zuhyo.nimble)
 

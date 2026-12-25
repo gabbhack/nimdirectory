@@ -2,7 +2,7 @@
 
 > A Quadtree implementation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/quadtree.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/quadtree.html)
 
 [Repository](https://github.com/Nycto/QuadtreeNim) · [Manifest](https://github.com/Nycto/QuadtreeNim/blob/HEAD/quadtree.nimble)
 

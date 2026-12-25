@@ -2,7 +2,7 @@
 
 > Allocate closures on stack
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/stackclosures.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stackclosures.html)
 
 [Repository](https://github.com/guibar64/stackclosures) · [Manifest](https://github.com/guibar64/stackclosures/blob/HEAD/stackclosures.nimble)
 

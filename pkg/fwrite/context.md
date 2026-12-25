@@ -2,7 +2,7 @@
 
 > Create files of the desired size
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fwrite.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fwrite.html)
 
 [Repository](https://github.com/pdrb/nim-fwrite) · [Manifest](https://github.com/pdrb/nim-fwrite/blob/HEAD/fwrite.nimble)
 

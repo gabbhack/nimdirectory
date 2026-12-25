@@ -2,7 +2,7 @@
 
 > This is a xlsxio wrapper done Nim in mind.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xlsxio.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xlsxio.html)
 
 [Repository](https://github.com/jiiihpeeh/xlsxio-nim) · [Manifest](https://github.com/jiiihpeeh/xlsxio-nim/blob/HEAD/xlsxio.nimble)
 

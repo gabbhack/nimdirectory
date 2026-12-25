@@ -2,7 +2,7 @@
 
 > nano-inspired terminal text editor written in pure Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimo.html)
 
 [Repository](https://github.com/didvc/nimo) · [Manifest](https://github.com/didvc/nimo/blob/HEAD/nimo.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimo](https://nimble.eu.org/pkg/nimo.md) | Selected | v0.2.0 | >= 2.0.0 | MIT | 2026-09-25 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [wewbo](https://nimble.eu.org/pkg/wewbo.md) | #terminal | 1.4.1 | — | GPL-3.0 | 2026-11-08 | 0
 [nimmm](https://nimble.eu.org/pkg/nimmm.md) | #terminal | v0.5.0 | >= 1.4.4 | GPL-3.0 | 2026-11-15 | 0
 

@@ -2,7 +2,7 @@
 
 > rect is a command to crop/paste rectangle text.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rect.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rect.html)
 
 [Repository](https://github.com/jiro4989/rect) · [Manifest](https://github.com/jiro4989/rect/blob/HEAD/rect.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [rect](https://nimble.eu.org/pkg/rect.md) | Selected | v1.0.1 | >= 0.19.4 | MIT | 2019-07-24 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [ista](https://nimble.eu.org/pkg/ista.md) | #cli | — | >= 2.2.0 | GPL-2.0 | 2026-01-12 | 0
 [harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #text | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 2
 

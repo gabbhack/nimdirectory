@@ -2,7 +2,7 @@
 
 > A new awesome nimble package
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tim_sort.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tim_sort.html)
 
 [Repository](https://github.com/bung87/tim_sort) · [Manifest](https://github.com/bung87/tim_sort/blob/HEAD/tim_sort.nimble)
 

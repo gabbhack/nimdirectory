@@ -2,7 +2,7 @@
 
 > IRC client, protocol, SASL, DCC and XDCC support for the CPS Nim runtime
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cps_irc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cps_irc.html)
 
 [Repository](https://github.com/gabearro/cps-irc) · [Manifest](https://github.com/gabearro/cps-irc/blob/HEAD/cps_irc.nimble)
 

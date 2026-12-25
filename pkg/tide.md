@@ -2,7 +2,7 @@
 
 > Modular terminal editor framework
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tide.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tide.html)
 
 [Repository](https://github.com/arungeorgesaji/tide) · [Manifest](https://github.com/arungeorgesaji/tide/blob/HEAD/tide.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tide](https://nimble.eu.org/pkg/tide.md) | Selected | v1.0 | — | MIT | 2025-12-15 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [nimo](https://nimble.eu.org/pkg/nimo.md) | #editor | v0.2.0 | >= 2.0.0 | MIT | 2026-09-25 | 0
 [wewbo](https://nimble.eu.org/pkg/wewbo.md) | #terminal | 1.4.1 | — | GPL-3.0 | 2026-11-08 | 0
 

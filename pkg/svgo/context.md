@@ -2,7 +2,7 @@
 
 > SVG output from a shell.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/svgo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/svgo.html)
 
 [Repository](https://github.com/jiro4989/svgo) · [Manifest](https://github.com/jiro4989/svgo/blob/HEAD/svgo.nimble)
 

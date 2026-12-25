@@ -2,7 +2,7 @@
 
 > Helpers for supporting and simplifying import of symbols from C into Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/importc_helpers.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/importc_helpers.html)
 
 [Repository](https://github.com/fredrikhr/nim-importc-helpers) · [Manifest](https://github.com/fredrikhr/nim-importc-helpers/blob/HEAD/importc_helpers.nimble)
 

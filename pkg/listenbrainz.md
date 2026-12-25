@@ -2,7 +2,7 @@
 
 > Low-level multisync bindings to the ListenBrainz web API.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/listenbrainz.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/listenbrainz.html)
 
 [Repository](https://gitlab.com/tandy1000/listenbrainz-nim) · [Manifest](https://gitlab.com/tandy1000/listenbrainz-nim/-/blob/HEAD/listenbrainz.nimble) · [External documentation](https://tandy1000.gitlab.io/listenbrainz-nim/)
 

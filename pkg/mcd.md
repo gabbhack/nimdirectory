@@ -2,7 +2,7 @@
 
 > Application to detect which commit generates malicious code detection by antivirus software.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mcd.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mcd.html)
 
 [Repository](https://gitlab.com/malicious-commit-detector/mcd) · [Manifest](https://gitlab.com/malicious-commit-detector/mcd/-/blob/HEAD/mcd.nimble)
 

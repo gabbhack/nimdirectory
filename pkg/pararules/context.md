@@ -2,7 +2,7 @@
 
 > A rules engine
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pararules.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pararules.html)
 
 [Repository](https://github.com/paranim/pararules) · [Manifest](https://github.com/paranim/pararules/blob/HEAD/pararules.nimble)
 

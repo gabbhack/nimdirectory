@@ -2,7 +2,7 @@
 
 > High-level wrapper for Linux's kmod library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/kmod.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kmod.html)
 
 [Repository](https://github.com/alaviss/kmod) · [Manifest](https://github.com/alaviss/kmod/blob/HEAD/kmod.nimble)
 

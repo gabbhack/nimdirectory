@@ -2,7 +2,7 @@
 
 > OpenBSDs pledge(2) for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pledge.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pledge.html)
 
 [Repository](https://github.com/euantorano/pledge.nim) · [Manifest](https://github.com/euantorano/pledge.nim/blob/HEAD/pledge.nimble)
 

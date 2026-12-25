@@ -2,7 +2,7 @@
 
 > libuv bindings for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libuv.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libuv.html)
 
 [Repository](https://github.com/lcrees/libuv)
 

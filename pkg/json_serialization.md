@@ -2,7 +2,7 @@
 
 > Flexible JSON serialization not relying on run-time type information
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/json_serialization.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/json_serialization.html)
 
 [Repository](https://github.com/status-im/nim-json-serialization) · [Manifest](https://github.com/status-im/nim-json-serialization/blob/HEAD/json_serialization.nimble)
 

@@ -2,7 +2,7 @@
 
 > A simple progress bar for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/progress.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/progress.html)
 
 [Repository](https://github.com/euantorano/progress.nim) · [Manifest](https://github.com/euantorano/progress.nim/blob/HEAD/progress.nimble)
 

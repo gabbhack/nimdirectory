@@ -2,7 +2,7 @@
 
 > Really lightweight template engine
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tim.html)
 
 [Repository](https://github.com/tim-engine/tim) · [Manifest](https://github.com/tim-engine/tim/blob/HEAD/tim.nimble) · [Website](https://github.com/openpeeps/tim)
 

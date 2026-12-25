@@ -1,6 +1,6 @@
 # frontend packages
 
-20 packages · 1 active GitHub repositories in 90 days · 2026-12-24 UTC
+20 packages · 2 active GitHub repositories in 90 days · 2026-12-25 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -13,7 +13,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [html\_tools](https://nimble.eu.org/pkg/html_tools.md): HTML5 Tools for Nim, all Templates, No CSS, No Libs, No JS Framework · Nim >= 0.20.2
 - [karkas](https://nimble.eu.org/pkg/karkas.md): Layout helpers and sugar for Karax · Nim >= 2.0.0
 - [jazzy\_desktop](https://nimble.eu.org/pkg/jazzy_desktop.md): Build lightning-fast, cross-platform desktop applications using Nim and modern web technologies. · stable v0.1.1 · Nim >= 2.0.0
-- [nexum](https://nimble.eu.org/pkg/nexum.md): Compile-time reactive web framework for Nim with SSR & Islands · Nim >= 2.2.0
+- [nexum](https://nimble.eu.org/pkg/nexum.md): Compile-time reactive web framework for Nim with SSR & Islands · stable v0.3.0 · Nim >= 2.2.0
 - [react16](https://nimble.eu.org/pkg/react16.md): React.js 16.x bindings for Nim · Nim >= 1.0.0
 - [sauer](https://nimble.eu.org/pkg/sauer.md): Scaffolder for Karax. · Nim >= 2.0.8
 - [kroutes](https://nimble.eu.org/pkg/kroutes.md): Karax router supporting both client-side and server-side rendering · Nim >= 1.6.10

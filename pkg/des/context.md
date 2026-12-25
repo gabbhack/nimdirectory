@@ -2,7 +2,7 @@
 
 > 3DES native library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/des.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/des.html)
 
 [Repository](https://github.com/LucaWolf/des.nim) · [Manifest](https://github.com/LucaWolf/des.nim/blob/HEAD/des.nimble)
 

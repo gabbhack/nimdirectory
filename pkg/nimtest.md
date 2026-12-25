@@ -2,7 +2,7 @@
 
 > Simple testing framework for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimtest.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimtest.html)
 
 [Repository](https://github.com/avahe-kellenberger/nimtest) · [Manifest](https://github.com/avahe-kellenberger/nimtest/blob/HEAD/nimtest.nimble)
 

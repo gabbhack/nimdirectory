@@ -2,7 +2,7 @@
 
 > Read and write to Xiaomi IOT devices.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xiaomi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xiaomi.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_xiaomi) · [Manifest](https://github.com/ThomasTJdev/nim_xiaomi/blob/HEAD/xiaomi.nimble)
 

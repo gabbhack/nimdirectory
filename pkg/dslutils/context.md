@@ -2,7 +2,7 @@
 
 > A macro collection for creating DSL in nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dslutils.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dslutils.html)
 
 [Repository](https://github.com/codehz/dslutils) · [Manifest](https://github.com/codehz/dslutils/blob/HEAD/dslutils.nimble)
 

@@ -2,7 +2,7 @@
 
 > buju (布局) is a simple layout engine, based on layout.h
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/buju.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/buju.html)
 
 [Repository](https://github.com/haoyu234/buju) · [Manifest](https://github.com/haoyu234/buju/blob/HEAD/buju.nimble)
 

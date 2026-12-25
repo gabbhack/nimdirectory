@@ -2,7 +2,7 @@
 
 > TheCocktailDB API client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cocktaildb.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cocktaildb.html)
 
 [Repository](https://github.com/thechampagne/cocktaildb-nim) · [Manifest](https://github.com/thechampagne/cocktaildb-nim/blob/HEAD/cocktaildb.nimble)
 

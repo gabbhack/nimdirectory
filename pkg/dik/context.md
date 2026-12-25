@@ -2,7 +2,7 @@
 
 > Table implemented as optimized sorted hashed dictionary of {array\[char\]: Option\[T\]}, same size as OrderedTable
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dik.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dik.html)
 
 [Repository](https://github.com/juancarlospaco/dik) · [Manifest](https://github.com/juancarlospaco/dik/blob/HEAD/dik.nimble)
 

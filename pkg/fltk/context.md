@@ -2,7 +2,7 @@
 
 > The Fast-Light Tool Kit
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fltk.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fltk.html)
 
 [Repository](https://github.com/Skrylar/nfltk) · [Manifest](https://github.com/Skrylar/nfltk/blob/HEAD/fltk.nimble)
 

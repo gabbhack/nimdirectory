@@ -2,7 +2,7 @@
 
 > Localization package for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/loco.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/loco.html)
 
 [Repository](https://github.com/moigagoo/loco) · [Manifest](https://github.com/moigagoo/loco/blob/HEAD/loco.nimble)
 

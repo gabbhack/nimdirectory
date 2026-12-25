@@ -2,7 +2,7 @@
 
 > A SLow And Powerless programming language written in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/SLAP.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/SLAP.html)
 
 [Repository](https://github.com/bichanna/slap) · [Manifest](https://github.com/bichanna/slap/blob/HEAD/SLAP.nimble) · [Website](https://github.com/bichanna/slap/blob/master/docs/index.md#slap) · [External documentation](https://github.com/bichanna/slap/blob/master/docs/index.md#syntax)
 

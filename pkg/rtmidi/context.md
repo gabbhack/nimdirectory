@@ -2,7 +2,7 @@
 
 > Nim bindings for RtMidi, a cross-platform realtime MIDI input/output library.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rtmidi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rtmidi.html)
 
 [Repository](https://github.com/stoneface86/nim-rtmidi) · [Manifest](https://github.com/stoneface86/nim-rtmidi/blob/HEAD/rtmidi.nimble) · [External documentation](https://stoneface86.github.io/nim-rtmidi/docs/)
 

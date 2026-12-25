@@ -2,7 +2,7 @@
 
 > stdin tab completion library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/tabcompletion.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tabcompletion.html)
 
 [Repository](https://github.com/z-kk/tabcompletion) · [Manifest](https://github.com/z-kk/tabcompletion/blob/HEAD/tabcompletion.nimble)
 

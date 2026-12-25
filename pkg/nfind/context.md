@@ -2,7 +2,7 @@
 
 > glob library and find tool
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nfind.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nfind.html)
 
 [Repository](https://github.com/Graveflo/nfind) · [Manifest](https://github.com/Graveflo/nfind/blob/HEAD/nfind.nimble)
 

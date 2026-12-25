@@ -2,7 +2,7 @@
 
 > Nim port of Kiwi/C++
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/kiwiberry.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kiwiberry.html)
 
 [Repository](https://github.com/elcritch/kiwiberry) · [Manifest](https://github.com/elcritch/kiwiberry/blob/HEAD/kiwiberry.nimble)
 

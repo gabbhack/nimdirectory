@@ -2,7 +2,7 @@
 
 > Basic wrapper over std/sysrand
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rng.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rng.html)
 
 [Repository](https://codeberg.org/onbox/rng) · [Manifest](https://codeberg.org/onbox/rng/src/branch/main/rng.nimble) · [Website](https://docs.penguinite.dev/rng/)
 

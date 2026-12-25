@@ -2,7 +2,7 @@
 
 > Parse Standard SPDX Licenses from string to Enum
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/parselicense.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/parselicense.html)
 
 [Repository](https://github.com/juancarlospaco/parselicense) · [Manifest](https://github.com/juancarlospaco/parselicense/blob/HEAD/parselicense.nimble)
 

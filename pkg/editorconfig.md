@@ -2,7 +2,7 @@
 
 > A parser for EditorConfig
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/editorconfig.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/editorconfig.html)
 
 [Repository](https://github.com/fox0430/editorconfig-nim) · [Manifest](https://github.com/fox0430/editorconfig-nim/blob/HEAD/editorconfig.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [editorconfig](https://nimble.eu.org/pkg/editorconfig.md) | Selected | v0.1.1 | >= 2.0.0 | MIT | 2026-04-15 | 1
-[nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md) | #editor | v1.18.0 | >= 2.4.4 | MIT | 2026-12-23 | 0
+[nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md) | #editor | v1.18.0 | >= 2.4.4 | MIT | 2026-12-24 | 0
 [nimlsp](https://nimble.eu.org/pkg/nimlsp.md) | #editor | v0.4.8 | >= 1.0.0 | MIT | 2026-11-17 | 1
 [sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #parser | — | >= 2.0.0 | MIT | 2026-11-15 | 5
 

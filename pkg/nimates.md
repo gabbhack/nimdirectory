@@ -2,7 +2,7 @@
 
 > Client library for the Postmates API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimates.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimates.html)
 
 [Repository](https://github.com/jamesalbert/nimates) · [Manifest](https://github.com/jamesalbert/nimates/blob/HEAD/nimates.nimble)
 

@@ -2,7 +2,7 @@
 
 > Simple implementation of string slices with some of the strutils ported or wrapped to work on them. String slices offer a performance enhancement when working with large amounts of slices from one ba…
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/strslice.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/strslice.html)
 
 [Repository](https://github.com/PMunch/strslice) · [Manifest](https://github.com/PMunch/strslice/blob/HEAD/strslice.nimble)
 

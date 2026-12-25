@@ -2,7 +2,7 @@
 
 > Random curated Fonts and pastel Colors for your UI/UX design, design for non-designers.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/random_font_color.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/random_font_color.html)
 
 [Repository](https://github.com/juancarlospaco/nim-random-font-color) · [Manifest](https://github.com/juancarlospaco/nim-random-font-color/blob/HEAD/random_font_color.nimble)
 

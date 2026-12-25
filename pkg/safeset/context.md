@@ -2,7 +2,7 @@
 
 > Set that can safely add and remove elements while iterating.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/safeset.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/safeset.html)
 
 [Repository](https://github.com/avahe-kellenberger/safeset) · [Manifest](https://github.com/avahe-kellenberger/safeset/blob/HEAD/safeset.nimble)
 

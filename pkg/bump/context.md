@@ -2,7 +2,7 @@
 
 > a tiny tool to bump nimble versions
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bump.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bump.html)
 
 [Repository](https://github.com/disruptek/bump) · [Manifest](https://github.com/disruptek/bump/blob/HEAD/bump.nimble)
 

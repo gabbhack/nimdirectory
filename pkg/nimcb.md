@@ -2,7 +2,7 @@
 
 > Integrate nim projects in the C++Builder build process
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimcb.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcb.html)
 
 [Repository](https://github.com/AdrianV/nimcb) · [Manifest](https://github.com/AdrianV/nimcb/blob/HEAD/nimcb.nimble)
 

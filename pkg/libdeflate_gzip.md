@@ -2,7 +2,7 @@
 
 > A wrapper for libdeflate
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libdeflate_gzip.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libdeflate_gzip.html)
 
 [Repository](https://github.com/radekm/nim_libdeflate_gzip) · [Manifest](https://github.com/radekm/nim_libdeflate_gzip/blob/HEAD/libdeflate_gzip.nimble)
 

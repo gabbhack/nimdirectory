@@ -2,7 +2,7 @@
 
 > pnm is library for PNM (Portable AnyMap).
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pnm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pnm.html)
 
 [Repository](https://github.com/jiro4989/pnm) · [Manifest](https://github.com/jiro4989/pnm/blob/HEAD/pnm.nimble)
 

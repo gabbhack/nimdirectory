@@ -2,7 +2,7 @@
 
 > Library for parsing TOML files.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/parsetoml.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/parsetoml.html)
 
 [Repository](https://github.com/NimParsers/parsetoml) · [Manifest](https://github.com/NimParsers/parsetoml/blob/HEAD/parsetoml.nimble)
 

@@ -2,7 +2,7 @@
 
 > A simple daemon to notify you about changed to your battery's status.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/batmon.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/batmon.html)
 
 [Repository](https://codeberg.org/pswilde/batmon) · [Manifest](https://codeberg.org/pswilde/batmon/src/branch/main/batmon.nimble)
 

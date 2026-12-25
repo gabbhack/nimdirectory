@@ -2,7 +2,7 @@
 
 > A Delphi-style RAD IDE with a visual form designer for building nimvcl applications
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
 
 [Repository](https://github.com/Vyrnexis/NimRAD) · [Manifest](https://github.com/Vyrnexis/NimRAD/blob/HEAD/nimrad.nimble)
 

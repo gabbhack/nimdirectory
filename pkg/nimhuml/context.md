@@ -2,7 +2,7 @@
 
 > A Nim implementation of HUML (Human-Oriented Markup Language) parser and serializer
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimhuml.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimhuml.html)
 
 [Repository](https://github.com/vaultdmn/nimhuml) · [Manifest](https://github.com/vaultdmn/nimhuml/blob/HEAD/nimhuml.nimble) · [Website](https://github.com/w3Abhishek/nimhuml)
 

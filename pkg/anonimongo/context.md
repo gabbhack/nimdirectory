@@ -2,7 +2,7 @@
 
 > ANOther pure NIm MONGO driver.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/anonimongo.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/anonimongo.html)
 
 [Repository](https://github.com/mashingan/anonimongo) · [Manifest](https://github.com/mashingan/anonimongo/blob/HEAD/anonimongo.nimble) · [Website](https://mashingan.github.io/anonimongo/src/htmldocs/anonimongo.html)
 

@@ -2,7 +2,7 @@
 
 > Userspace SCTP bindings
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sctp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sctp.html)
 
 [Repository](https://github.com/metacontainer/sctp.nim) · [Manifest](https://github.com/metacontainer/sctp.nim/blob/HEAD/sctp.nimble)
 

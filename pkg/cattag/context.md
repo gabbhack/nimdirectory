@@ -2,7 +2,7 @@
 
 > A static HTML/XML and CSS generator from Nim code.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cattag.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cattag.html)
 
 [Repository](https://github.com/nirokay/CatTag) · [Manifest](https://github.com/nirokay/CatTag/blob/HEAD/cattag.nimble) · [External documentation](https://nirokay.github.io/nim-docs/cattag/cattag.html)
 

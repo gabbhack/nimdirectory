@@ -2,7 +2,7 @@
 
 > This module provides the feature of algebraic data type and its associated method
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/algebraicdatas.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/algebraicdatas.html)
 
 [Repository](https://github.com/chocobo333/AlgebraicDataTypes) · [Manifest](https://github.com/chocobo333/AlgebraicDataTypes/blob/HEAD/algebraicdatas.nimble)
 

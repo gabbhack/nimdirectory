@@ -2,7 +2,7 @@
 
 > Smart file/folder creation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/shmk.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shmk.html)
 
 [Repository](https://gitlab.com/thisNimAgo/mk) · [External documentation](https://gitlab.com/thisNimAgo/mk)
 

@@ -2,7 +2,7 @@
 
 > Snapshot-oriented library for small long-running Prometheus exporters
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/promlite.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/promlite.html)
 
 [Repository](https://github.com/zystem/nim-promlite) · [Manifest](https://github.com/zystem/nim-promlite/blob/HEAD/promlite.nimble)
 

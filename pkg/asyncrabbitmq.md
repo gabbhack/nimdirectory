@@ -2,7 +2,7 @@
 
 > Pure Nim asyncronous driver for RabbitMQ
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/asyncrabbitmq.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asyncrabbitmq.html)
 
 [Repository](https://github.com/Q-Master/rabbitmq.nim) · [Manifest](https://github.com/Q-Master/rabbitmq.nim/blob/HEAD/asyncrabbitmq.nimble)
 

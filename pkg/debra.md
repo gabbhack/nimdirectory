@@ -2,7 +2,7 @@
 
 > DEBRA+ safe memory reclamation for lock-free data structures.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/debra.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/debra.html)
 
 [Repository](https://github.com/elijahr/nim-debra) · [Manifest](https://github.com/elijahr/nim-debra/blob/HEAD/debra.nimble) · [External documentation](https://elijahr.github.io/nim-debra/)
 

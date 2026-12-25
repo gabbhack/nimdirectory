@@ -2,7 +2,7 @@
 
 > A better regular expression library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nre.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nre.html)
 
 [Repository](https://github.com/flaviut/nre) · [Manifest](https://github.com/flaviut/nre/blob/HEAD/nre.nimble)
 

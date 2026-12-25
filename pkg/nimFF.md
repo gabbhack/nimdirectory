@@ -2,7 +2,7 @@
 
 > Farbfeld Encoder and Decoder written in Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimFF.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimFF.html)
 
 [Repository](https://github.com/egeoz/nimFF) · [Manifest](https://github.com/egeoz/nimFF/blob/HEAD/nimFF.nimble)
 

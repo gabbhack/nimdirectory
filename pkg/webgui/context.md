@@ -2,7 +2,7 @@
 
 > Web Technologies based Crossplatform GUI, modified wrapper for modified webview.h
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/webgui.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/webgui.html)
 
 [Repository](https://github.com/juancarlospaco/webgui) · [Manifest](https://github.com/juancarlospaco/webgui/blob/HEAD/webgui.nimble)
 

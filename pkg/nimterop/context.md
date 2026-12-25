@@ -2,7 +2,7 @@
 
 > Nimterop makes C/C++ interop within Nim seamless
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimterop.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimterop.html)
 
 [Repository](https://github.com/nimterop/nimterop) · [Manifest](https://github.com/nimterop/nimterop/blob/HEAD/nimterop.nimble) · [Website](https://github.com/genotrance/nimterop)
 

@@ -2,7 +2,7 @@
 
 > libarchive wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimarchive.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimarchive.html)
 
 [Repository](https://github.com/genotrance/nimarchive) · [Manifest](https://github.com/genotrance/nimarchive/blob/HEAD/nimarchive.nimble)
 

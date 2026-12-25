@@ -2,7 +2,7 @@
 
 > Structural sharing data structure of lists and maps.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ternary_tree.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ternary_tree.html)
 
 [Repository](https://github.com/calcit-lang/ternary-tree.nim) · [Manifest](https://github.com/calcit-lang/ternary-tree.nim/blob/HEAD/ternary_tree.nimble) · [Website](https://github.com/calcit-lang/ternary-tree)
 

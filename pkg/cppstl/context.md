@@ -2,7 +2,7 @@
 
 > Bindings for the C++ Standard Template Library (STL)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cppstl.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cppstl.html)
 
 [Repository](https://github.com/Clonkk/nim-cppstl) · [Manifest](https://github.com/Clonkk/nim-cppstl/blob/HEAD/cppstl.nimble) · [Website](https://github.com/BigEpsilon/nim-cppstl)
 

@@ -2,7 +2,7 @@
 
 > High-level nim wrapper for C/C++ parsing
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hcparse.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hcparse.html)
 
 [Repository](https://github.com/haxscramper/hcparse) · [Manifest](https://github.com/haxscramper/hcparse/blob/HEAD/hcparse.nimble)
 

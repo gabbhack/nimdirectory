@@ -2,7 +2,7 @@
 
 > Nim wrapper for STE\|\|AR HPX, a high performance computing (HPC), distributed memory runtime system, providing parallelism and asynchronous global address space support.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hpx.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hpx.html)
 
 [Repository](https://github.com/ct-clmsn/nim-hpx) · [Manifest](https://github.com/ct-clmsn/nim-hpx/blob/HEAD/hpx.nimble)
 

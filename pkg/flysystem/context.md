@@ -2,7 +2,7 @@
 
 > Multi-driver Filesystem. Atomic Writes, Policy Rules, Locks, Multi-disks and more
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/flysystem.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flysystem.html)
 
 [Repository](https://github.com/openpeeps/flysystem) · [Manifest](https://github.com/openpeeps/flysystem/blob/HEAD/flysystem.nimble)
 

@@ -2,7 +2,7 @@
 
 > bindings to cimgui - https&#58;//github.com/cimgui/cimgui
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimgui.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgui.html)
 
 [Repository](https://github.com/zacharycarter/nimgui) · [Manifest](https://github.com/zacharycarter/nimgui/blob/HEAD/nimgui.nimble)
 

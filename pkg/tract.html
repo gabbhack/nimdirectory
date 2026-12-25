@@ -230,8 +230,42 @@
   <p>Repository created 2026-12-21. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
-  <div class="ix"><p>Registered in Nimble on 2026-12-24.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>2</dd></div><div><dt>Median days apart</dt><dd>3</dd></div><div><dt>Days since last</dt><dd>0</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
-  <p>No historical observations available yet.</p>
+    <figure class="chart">
+      <figcaption>Stars over time <span>Peak: 3</span></figcaption>
+      <p>Observed GitHub star count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars over time. Peak: 3. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2026-12-24: 3</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2026-12-25: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-24</span><span>2026-12-25</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-24</dt><dd>3</dd><dt>2026-12-25</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+    <figure class="chart">
+      <figcaption>Forks over time <span>Peak: 0</span></figcaption>
+      <p>Observed GitHub fork count by day (UTC).</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Forks over time. Peak: 0. Values below.">
+        
+          <rect x="1" y="100" width="8" height="0"><title>2026-12-24: 0</title></rect>
+        
+          <rect x="11" y="100" width="8" height="0"><title>2026-12-25: 0</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2026-12-24</span><span>2026-12-25</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2026-12-24</dt><dd>0</dd><dt>2026-12-25</dt><dd>0</dd></dl>
+      </details>
+    </figure>
+  
+  <div class="ix"><p>Registered in Nimble on 2026-12-24.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>2</dd></div><div><dt>Median days apart</dt><dd>3</dd></div><div><dt>Days since last</dt><dd>1</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  
 </section>
 
   <section id="releases" class="repo-panel" aria-label="GitHub releases">
@@ -270,6 +304,7 @@
         
           <h1 id="readme-tract-nim-port">tract (Nim port)</h1>
 <p><a href="https://github.com/bung87/tract/actions/workflows/ci.yml"><img src="https://github.com/bung87/tract/actions/workflows/ci.yml/badge.svg" alt="CI" loading="lazy" /></a>
+<a href="https://nimble.directory/pkg/tract"><img src="https://img.shields.io/badge/nimble-tract-yellow.svg" alt="Nimble" loading="lazy" /></a>
 <a href="https://github.com/bung87/tract/blob/HEAD/LICENSE"><img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg" alt="License" loading="lazy" /></a></p>
 <p>A tiny, no-nonsense, self-contained neural network inference engine for Nim,
 ported from Sonos' <a href="https://github.com/sonos/tract">tract</a> (Rust).</p>
@@ -290,16 +325,16 @@ models. It mirrors tract's pipeline and API style (<code>onnx().load(...)</code>
 <li>Nimble (for <code>nimble build</code> / <code>nimble test</code>)</li>
 </ul>
 <h2 id="readme-install--use-as-a-nimble-package">Install / use as a Nimble package</h2>
-<p>Install straight from GitHub (requires Nim &gt;= 2.0 and Nimble):</p>
+<p>Install from the Nimble package directory (requires Nim &gt;= 2.0 and Nimble):</p>
+<pre><code>nimble install tract</code></pre>
+<p>Or install the latest development version straight from GitHub:</p>
 <pre><code>nimble install https://github.com/bung87/tract@#<span class="hljs-built_in">head</span></code></pre>
 <p>From a checkout:</p>
 <pre><code>nimble build          <span class="hljs-comment"># builds the `tract` CLI</span>
 nimble <span class="hljs-built_in">test</span>           <span class="hljs-comment"># runs the test suite</span></code></pre>
-<p>To use it from another project, either <code>nimble develop</code> inside this directory
-or add it as a dependency in your <code>.nimble</code> file:</p>
-<pre><code>requires <span class="hljs-string">"https://github.com/bung87/tract@#head"</span></code></pre>
-<p>Once the package is listed in the <a href="https://github.com/nim-lang/packages">Nimble package directory</a>,
-<code>requires "tract &gt;= 0.1.0"</code> will work as usual.</p>
+<p>To use it from another project, add it as a dependency in your <code>.nimble</code> file
+(or run <code>nimble develop</code> inside a checkout):</p>
+<pre><code>requires <span class="hljs-string">"tract &gt;= 0.3.0"</span></code></pre>
 <h2 id="readme-quick-start">Quick start</h2>
 <pre><code><span class="hljs-keyword">import</span> tract
 
@@ -827,7 +862,7 @@ distributed under the same dual license: MIT or Apache-2.0. See <code>LICENSE</c
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-24 16:49 UTC</span>
+        <span>Index updated 2026-12-25 06:01 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

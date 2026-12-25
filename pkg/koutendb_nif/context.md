@@ -2,7 +2,7 @@
 
 > Official NIF/BIF payload adapter for KoutenDB.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/koutendb_nif.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/koutendb_nif.html)
 
 [Repository](https://github.com/puffball1567/koutendb-nif) · [Manifest](https://github.com/puffball1567/koutendb-nif/blob/HEAD/koutendb_nif.nimble)
 

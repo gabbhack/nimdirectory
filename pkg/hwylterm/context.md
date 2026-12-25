@@ -2,7 +2,7 @@
 
 > bringing some fun (hwyl) to the terminal
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/hwylterm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hwylterm.html)
 
 [Repository](https://github.com/daylinmorgan/hwylterm) · [Manifest](https://github.com/daylinmorgan/hwylterm/blob/HEAD/hwylterm.nimble) · [Website](https://hwylterm.dayl.in/) · [External documentation](https://hwylterm.dayl.in/)
 

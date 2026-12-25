@@ -2,7 +2,7 @@
 
 > A high level SQLite API for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sqliteral.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sqliteral.html)
 
 [Repository](https://github.com/olliNiinivaara/SQLiteral) · [Manifest](https://github.com/olliNiinivaara/SQLiteral/blob/HEAD/sqliteral.nimble)
 

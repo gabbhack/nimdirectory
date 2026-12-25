@@ -2,7 +2,7 @@
 
 > A curses inspired simple cross-platform console library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/illwill.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/illwill.html)
 
 [Repository](https://github.com/johnnovak/illwill) · [Manifest](https://github.com/johnnovak/illwill/blob/HEAD/illwill.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [illwill](https://nimble.eu.org/pkg/illwill.md) | Selected | — | >= 1.6.10 | WTFPL | 2026-05-15 | 15
-[moe](https://nimble.eu.org/pkg/moe.md) | #terminal | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-24 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #terminal | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [nimx](https://nimble.eu.org/pkg/nimx.md) | #ui | — | — | MIT | 2026-07-07 | 0
 [nigui](https://nimble.eu.org/pkg/nigui.md) | cross | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
 

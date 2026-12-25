@@ -2,7 +2,7 @@
 
 > Compare grocery offers by price per kilo (EUR/kg): parse Finnish prices and pack weights, rank offers cheapest first
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/kilohinta.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kilohinta.html)
 
 [Repository](https://github.com/kahvitarjous/kilohinta-nim) · [Manifest](https://github.com/kahvitarjous/kilohinta-nim/blob/HEAD/kilohinta.nimble) · [Website](https://kahvitarjous.com/kahvin-kilohinta/)
 

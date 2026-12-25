@@ -2,7 +2,7 @@
 
 > This module provides the genui macro for the Gtk2 toolkit. Genui is a way to specify graphical interfaces in a hierarchical way to more clearly show the structure of the interface as well as simplify…
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gtkgenui.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gtkgenui.html)
 
 [Repository](https://github.com/PMunch/gtkgenui) · [Manifest](https://github.com/PMunch/gtkgenui/blob/HEAD/gtkgenui.nimble)
 

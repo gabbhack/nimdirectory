@@ -2,7 +2,7 @@
 
 > zbar wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimzbar.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimzbar.html)
 
 [Repository](https://github.com/genotrance/nimzbar) · [Manifest](https://github.com/genotrance/nimzbar/blob/HEAD/nimzbar.nimble)
 

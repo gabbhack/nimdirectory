@@ -2,7 +2,7 @@
 
 > A command line interface for shortening URLs with ZWS instances
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/zws.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zws.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Nim wrapper for libpe library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libpe.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libpe.html)
 
 [Repository](https://github.com/srozb/nim-libpe) · [Manifest](https://github.com/srozb/nim-libpe/blob/HEAD/libpe.nimble)
 

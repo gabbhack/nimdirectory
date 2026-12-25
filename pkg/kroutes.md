@@ -2,7 +2,7 @@
 
 > Karax router supporting both client-side and server-side rendering
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/kroutes.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kroutes.html)
 
 [Repository](https://github.com/ryukoposting/kroutes) · [Manifest](https://github.com/ryukoposting/kroutes/blob/HEAD/kroutes.nimble)
 

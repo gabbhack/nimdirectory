@@ -2,7 +2,7 @@
 
 > Jenkins Hasher producing 32 bit digests
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jhash.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jhash.html)
 
 [Repository](https://github.com/mjfh/nim-jhash) · [Manifest](https://github.com/mjfh/nim-jhash/blob/HEAD/jhash.nimble) · [Website](https://mjfh.github.io/nim-jhash/)
 

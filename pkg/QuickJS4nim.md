@@ -2,7 +2,7 @@
 
 > A QuickJS wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/QuickJS4nim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/QuickJS4nim.html)
 
 [Repository](https://github.com/ImVexed/quickjs4nim) · [Manifest](https://github.com/ImVexed/quickjs4nim/blob/HEAD/quickjs4nim.nimble)
 

@@ -2,7 +2,7 @@
 
 > POSIX compliant command line parser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/getopty.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/getopty.html)
 
 [Repository](https://github.com/amnr/getopty) · [Manifest](https://github.com/amnr/getopty/blob/HEAD/getopty.nimble)
 

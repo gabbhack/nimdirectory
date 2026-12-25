@@ -2,7 +2,7 @@
 
 > An advanced parsing library for mathematical expressions and equations
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimkalc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimkalc.html)
 
 [Repository](https://github.com/nocturn9x/nimkalc) · [Manifest](https://github.com/nocturn9x/nimkalc/blob/HEAD/nimkalc.nimble)
 

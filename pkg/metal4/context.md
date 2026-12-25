@@ -2,7 +2,7 @@
 
 > Metal 4 bindings for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/metal4.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/metal4.html)
 
 [Repository](https://github.com/treeform/metal4) · [Manifest](https://github.com/treeform/metal4/blob/HEAD/metal4.nimble)
 

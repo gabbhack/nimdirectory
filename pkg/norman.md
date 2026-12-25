@@ -2,7 +2,7 @@
 
 > Migration manager for Norm.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/norman.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/norman.html)
 
 [Repository](https://github.com/moigagoo/norman) · [Manifest](https://github.com/moigagoo/norman/blob/HEAD/norman.nimble)
 

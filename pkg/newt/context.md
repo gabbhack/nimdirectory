@@ -2,7 +2,7 @@
 
 > Youtube downloader library and CLI.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/newt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/newt.html)
 
 [Repository](https://github.com/navid-m/newt) · [Manifest](https://github.com/navid-m/newt/blob/HEAD/newt.nimble)
 

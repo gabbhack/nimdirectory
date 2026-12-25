@@ -2,7 +2,7 @@
 
 > Low Overhead Numerical/Native IO library & tools
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nio.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nio.html)
 
 [Repository](https://github.com/c-blake/nio) · [Manifest](https://github.com/c-blake/nio/blob/HEAD/nio.nimble)
 

@@ -2,7 +2,7 @@
 
 > unicode symbols
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/figures.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/figures.html)
 
 [Repository](https://github.com/lmariscal/figures) · [Manifest](https://github.com/lmariscal/figures/blob/HEAD/figures.nimble)
 

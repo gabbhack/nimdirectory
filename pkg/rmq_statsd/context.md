@@ -2,7 +2,7 @@
 
 > Pure nim rabbitmq to statsd metrics pusher
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rmq_statsd.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rmq_statsd.html)
 
 [Repository](https://github.com/Q-Master/rmq-statsd.nim) · [Manifest](https://github.com/Q-Master/rmq-statsd.nim/blob/HEAD/rmq_statsd.nimble)
 

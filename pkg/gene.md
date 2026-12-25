@@ -2,7 +2,7 @@
 
 > Gene - a general purpose language
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/gene.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gene.html)
 
 [Repository](https://github.com/gcao/gene-new) · [Manifest](https://github.com/gcao/gene-new/blob/HEAD/gene.nimble)
 

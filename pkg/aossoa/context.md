@@ -2,7 +2,7 @@
 
 > Use a Structure of Arrays like an Array of Structures
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/aossoa.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/aossoa.html)
 
 [Repository](https://github.com/guibar64/aossoa) · [Manifest](https://github.com/guibar64/aossoa/blob/HEAD/aossoa.nimble)
 

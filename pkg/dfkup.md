@@ -2,7 +2,7 @@
 
 > A scripting language with VM + JIT compiler
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/dfkup.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dfkup.html)
 
 [Repository](https://github.com/dfkup/dfkup) · [Manifest](https://github.com/dfkup/dfkup/blob/HEAD/dfkup.nimble)
 

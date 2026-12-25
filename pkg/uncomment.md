@@ -2,7 +2,7 @@
 
 > uncomment the codes at the compile time
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/uncomment.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/uncomment.html)
 
 [Repository](https://github.com/hamidb80/uncomment) · [Manifest](https://github.com/hamidb80/uncomment/blob/HEAD/uncomment.nimble)
 

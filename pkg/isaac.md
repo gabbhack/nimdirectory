@@ -2,7 +2,7 @@
 
 > ISAAC PRNG implementation on Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/isaac.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/isaac.html)
 
 [Repository](https://github.com/pragmagic/isaac) · [Manifest](https://github.com/pragmagic/isaac/blob/HEAD/isaac.nimble)
 

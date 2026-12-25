@@ -2,7 +2,7 @@
 
 > Implements a representation of Unicode with the limited ASCII character subset in Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/punycode.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/punycode.html)
 
 [Repository](https://github.com/nim-lang/punycode) · [Manifest](https://github.com/nim-lang/punycode/blob/HEAD/punycode.nimble)
 

@@ -2,7 +2,7 @@
 
 > Timezone library compatible with the standard library.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/timezones.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/timezones.html)
 
 [Repository](https://github.com/GULPF/timezones) · [Manifest](https://github.com/GULPF/timezones/blob/HEAD/timezones.nimble)
 

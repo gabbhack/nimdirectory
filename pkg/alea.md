@@ -2,7 +2,7 @@
 
 > Define and compose random variables
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/alea.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/alea.html)
 
 [Repository](https://github.com/andreaferretti/alea) · [Manifest](https://github.com/andreaferretti/alea/blob/HEAD/alea.nimble)
 

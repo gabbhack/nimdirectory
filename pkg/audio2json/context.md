@@ -2,7 +2,7 @@
 
 > Generate sample peak data in JSON format from audio files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/audio2json.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/audio2json.html)
 
 [Repository](https://codeberg.org/SpotlightKid/audio2json)
 

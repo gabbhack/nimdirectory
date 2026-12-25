@@ -2,7 +2,7 @@
 
 > 2D Delaunay triangulations
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/delaunay.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/delaunay.html)
 
 [Repository](https://github.com/Nycto/DelaunayNim) · [Manifest](https://github.com/Nycto/DelaunayNim/blob/HEAD/delaunay.nimble)
 

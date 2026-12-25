@@ -2,7 +2,7 @@
 
 > High performance http server (https&#58;//tools.ietf.org/html/rfc2616) with persistent connection for nim language.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/zfblast.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zfblast.html)
 
 [Repository](https://github.com/zendbit/nim_zfblast) · [Manifest](https://github.com/zendbit/nim_zfblast/blob/HEAD/zfblast.nimble)
 

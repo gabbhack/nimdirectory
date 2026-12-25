@@ -2,7 +2,7 @@
 
 > Nim0 is a toy one-pass compiler for a limited subset of the Nim language, targetting a 32-bit RISC CPU. Compiled Nim0 programs can be executed in the RISC emulator. All this in 5 heavily-documented s…
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nim0.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim0.html)
 
 [Repository](https://gitlab.com/pmetras/nim0) · [Manifest](https://gitlab.com/pmetras/nim0/-/blob/HEAD/nim0.nimble) · [Website](https://pmetras.gitlab.io/nim0/) · [External documentation](https://gitlab.com/pmetras/nim0)
 

@@ -2,7 +2,7 @@
 
 > quickly generate cryptographically secure passwords and phrases
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimpass.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimpass.html)
 
 **Archived repository.**
 

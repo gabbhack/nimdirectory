@@ -2,7 +2,7 @@
 
 > Test asynchronous code
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/asynctest.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asynctest.html)
 
 [Repository](https://github.com/logos-storage/asynctest) · [Manifest](https://github.com/logos-storage/asynctest/blob/HEAD/asynctest.nimble) · [Website](https://github.com/markspanbroek/asynctest)
 

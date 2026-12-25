@@ -2,7 +2,7 @@
 
 > ⚡️ Just... yellin' for changes! File System Monitor for devs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/watchout.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/watchout.html)
 
 [Repository](https://github.com/openpeeps/watchout) · [Manifest](https://github.com/openpeeps/watchout/blob/HEAD/watchout.nimble)
 

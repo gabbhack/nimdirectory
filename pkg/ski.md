@@ -2,7 +2,7 @@
 
 > ski is library for SKI combinator.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ski.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ski.html)
 
 [Repository](https://github.com/jiro4989/ski) · [Manifest](https://github.com/jiro4989/ski/blob/HEAD/ski.nimble)
 

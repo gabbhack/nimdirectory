@@ -2,7 +2,7 @@
 
 > gitignore-respecting directory walker (ripgrep-style semantics, Nim-ish API)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimignore.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimignore.html)
 
 [Repository](https://github.com/capocasa/nimignore) · [Manifest](https://github.com/capocasa/nimignore/blob/HEAD/nimignore.nimble)
 

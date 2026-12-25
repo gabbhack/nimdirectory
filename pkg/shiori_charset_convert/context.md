@@ -2,7 +2,7 @@
 
 > The SHIORI Message charset convert utility
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/shiori_charset_convert.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shiori_charset_convert.html)
 
 [Repository](https://github.com/Narazaka/shiori_charset_convert-nim) · [Manifest](https://github.com/Narazaka/shiori_charset_convert-nim/blob/HEAD/shiori_charset_convert.nimble)
 

@@ -2,7 +2,7 @@
 
 > Bale.ai bot API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bale.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bale.html)
 
 [Repository](https://github.com/hamidb80/bale) · [Manifest](https://github.com/hamidb80/bale/blob/HEAD/bale.nimble)
 

@@ -2,7 +2,7 @@
 
 > Bindings for Closure Compiler web API.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/closure_compiler.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/closure_compiler.html)
 
 [Repository](https://github.com/yglukhov/closure_compiler) · [Manifest](https://github.com/yglukhov/closure_compiler/blob/HEAD/closure_compiler.nimble)
 

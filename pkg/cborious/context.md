@@ -2,7 +2,7 @@
 
 > A new awesome nimble package
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cborious.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cborious.html)
 
 [Repository](https://github.com/elcritch/cborious) · [Manifest](https://github.com/elcritch/cborious/blob/HEAD/cborious.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim bindings for Clutter toolkit.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimclutter.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimclutter.html)
 
 [Repository](https://github.com/KeepCoolWithCoolidge/nimclutter) · [Manifest](https://github.com/KeepCoolWithCoolidge/nimclutter/blob/HEAD/nimclutter.nimble)
 

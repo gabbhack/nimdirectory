@@ -2,7 +2,7 @@
 
 > A powerful, lightweight tool to execute code later
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/at.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/at.html)
 
 [Repository](https://github.com/capocasa/at) · [Manifest](https://github.com/capocasa/at/blob/HEAD/at.nimble) · [External documentation](https://capocasa.github.io/at/at.html)
 

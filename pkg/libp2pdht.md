@@ -2,7 +2,7 @@
 
 > DHT based on the libp2p Kademlia spec
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/libp2pdht.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libp2pdht.html)
 
 [Repository](https://github.com/logos-storage/logos-storage-nim-dht) · [Manifest](https://github.com/logos-storage/logos-storage-nim-dht/blob/HEAD/codexdht.nimble) · [Website](https://github.com/codex-storage/nim-codex-dht)
 

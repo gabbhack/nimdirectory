@@ -2,7 +2,7 @@
 
 > Smoothing functions for Regression and Density Estimation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/smoothing.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/smoothing.html)
 
 [Repository](https://github.com/paulnorrie/smoothing) · [Manifest](https://github.com/paulnorrie/smoothing/blob/HEAD/smoothing.nimble)
 

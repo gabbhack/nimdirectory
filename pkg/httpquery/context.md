@@ -2,7 +2,7 @@
 
 > A Nim library for creating and parsing RFC 3986 URL query strings
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/httpquery.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/httpquery.html)
 
 [Repository](https://github.com/AmanoTeam/httpquery) · [Manifest](https://github.com/AmanoTeam/httpquery/blob/HEAD/httpquery.nimble) · [External documentation](https://amanoteam.github.io/httpquery/docs/httpquery.html)
 

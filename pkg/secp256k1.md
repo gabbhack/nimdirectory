@@ -2,7 +2,7 @@
 
 > A wrapper for the libsecp256k1 C library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/secp256k1.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/secp256k1.html)
 
 [Repository](https://github.com/status-im/nim-secp256k1) · [Manifest](https://github.com/status-im/nim-secp256k1/blob/HEAD/secp256k1.nimble)
 

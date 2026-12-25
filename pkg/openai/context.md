@@ -2,7 +2,7 @@
 
 > Basic API handling for openAI
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/openai.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/openai.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_openai) · [Manifest](https://github.com/ThomasTJdev/nim_openai/blob/HEAD/openai.nimble)
 

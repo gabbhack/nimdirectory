@@ -2,7 +2,7 @@
 
 > A high-level, memory-safe Nim wrapper for the TinyCC (TCC) compiler engine.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nim_tcc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim_tcc.html)
 
 [Repository](https://github.com/turbomaster95/nim-tcc) · [Manifest](https://github.com/turbomaster95/nim-tcc/blob/HEAD/nim_tcc.nimble) · [External documentation](https://github.com/turbomaster95/nim-tcc)
 

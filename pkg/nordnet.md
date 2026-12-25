@@ -2,7 +2,7 @@
 
 > Scraping API for www&#46;nordnet.dk ready to integrate with Home Assistant (Hassio)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nordnet.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nordnet.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_nordnet_api) · [Manifest](https://github.com/ThomasTJdev/nim_nordnet_api/blob/HEAD/nordnet.nimble)
 

@@ -2,7 +2,7 @@
 
 > Python-like repr, ascii, hex/oct/bin, ...
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/pyrepr.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pyrepr.html)
 
 [Repository](https://github.com/nimpylib/pyrepr) · [Manifest](https://github.com/nimpylib/pyrepr/blob/HEAD/pyrepr.nimble) · [External documentation](https://pyrepr.nimpylib.org/)
 

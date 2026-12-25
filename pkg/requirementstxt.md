@@ -2,7 +2,7 @@
 
 > Python requirements.txt generic parser for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/requirementstxt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/requirementstxt.html)
 
 [Repository](https://github.com/juancarlospaco/nim-requirementstxt) · [Manifest](https://github.com/juancarlospaco/nim-requirementstxt/blob/HEAD/requirementstxt.nimble)
 

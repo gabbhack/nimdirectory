@@ -2,7 +2,7 @@
 
 > Cook all cookies of your browser
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/iecook.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/iecook.html)
 
 [Repository](https://github.com/thisago/iecook) · [Manifest](https://github.com/thisago/iecook/blob/HEAD/iecook.nimble)
 

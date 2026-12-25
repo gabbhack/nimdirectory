@@ -2,7 +2,7 @@
 
 > Pure-Nim Terminal screen and cursor manipulation library providing alternate screen buffers, raw mode toggling, and terminal geometry detection.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/terminal_screen.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/terminal_screen.html)
 
 [Repository](https://github.com/titanomachy/terminal-screen) · [Manifest](https://github.com/titanomachy/terminal-screen/blob/HEAD/terminal_screen.nimble)
 

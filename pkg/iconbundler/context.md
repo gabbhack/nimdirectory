@@ -2,7 +2,7 @@
 
 > One PNG in, every icon artifact a desktop application ships out: \_NET\_WM\_ICON, .ico/.rc/.res, hicolor sizes, .desktop entry, .icns and a macOS .app bundle.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/iconbundler.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/iconbundler.html)
 
 [Repository](https://github.com/Araq/iconbundler) · [Manifest](https://github.com/Araq/iconbundler/blob/HEAD/iconbundler.nimble)
 

@@ -2,7 +2,7 @@
 
 > QUIC transport implementation for the CPS Nim runtime
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/cps_quic.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cps_quic.html)
 
 [Repository](https://github.com/gabearro/cps-quic) · [Manifest](https://github.com/gabearro/cps-quic/blob/HEAD/cps_quic.nimble)
 

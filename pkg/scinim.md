@@ -2,7 +2,7 @@
 
 > The core types and functions of the SciNim ecosystem
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/scinim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/scinim.html)
 
 [Repository](https://github.com/SciNim/scinim) · [Manifest](https://github.com/SciNim/scinim/blob/HEAD/scinim.nimble)
 

@@ -2,7 +2,7 @@
 
 > PROXY Protocol enabler for aged programs
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/proxyproto.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/proxyproto.html)
 
 [Repository](https://github.com/ba0f3/proxyproto.nim) · [Manifest](https://github.com/ba0f3/proxyproto.nim/blob/HEAD/proxyproto.nimble) · [Website](https://github.com/ba0f3/libproxy.nim)
 

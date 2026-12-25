@@ -2,7 +2,7 @@
 
 > A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/vortex.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vortex.html)
 
 [Repository](https://github.com/cryo2010/nim-vortex) · [Manifest](https://github.com/cryo2010/nim-vortex/blob/HEAD/vortex.nimble)
 

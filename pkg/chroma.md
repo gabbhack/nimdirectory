@@ -2,7 +2,7 @@
 
 > Everything you want to do with colors.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chroma.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chroma.html)
 
 [Repository](https://github.com/treeform/chroma) · [Manifest](https://github.com/treeform/chroma/blob/HEAD/chroma.nimble)
 

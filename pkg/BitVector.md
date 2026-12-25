@@ -2,7 +2,7 @@
 
 > A high performance Nim implementation of BitVector with base SomeUnsignedInt(i.e: uint8-64) with support for slices, and seq supported operations
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/BitVector.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/BitVector.html)
 
 [Repository](https://github.com/MarcAzar/BitVector) · [Manifest](https://github.com/MarcAzar/BitVector/blob/HEAD/BitVector.nimble) · [Website](https://marcazar.github.io/BitVector)
 

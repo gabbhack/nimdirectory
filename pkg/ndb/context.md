@@ -2,7 +2,7 @@
 
 > A db\_sqlite fork with a proper typing
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ndb.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ndb.html)
 
 [Repository](https://github.com/xzfc/ndb.nim) · [Manifest](https://github.com/xzfc/ndb.nim/blob/HEAD/ndb.nimble)
 

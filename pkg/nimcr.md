@@ -2,7 +2,7 @@
 
 > A small program to make Nim shebang-able without the overhead of compiling each time
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimcr.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcr.html)
 
 [Repository](https://github.com/PMunch/nimcr) · [Manifest](https://github.com/PMunch/nimcr/blob/HEAD/nimcr.nimble)
 

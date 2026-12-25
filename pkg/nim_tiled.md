@@ -2,7 +2,7 @@
 
 > Tiled map loader for the Nim programming language
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nim_tiled.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim_tiled.html)
 
 [Repository](https://github.com/SkyVault/nim-tiled) · [Manifest](https://github.com/SkyVault/nim-tiled/blob/HEAD/nim_tiled.nimble)
 

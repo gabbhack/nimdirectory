@@ -2,7 +2,7 @@
 
 > Widget library built on Fidget written in pure Nim and OpenGL rendered
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fidgetty.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fidgetty.html)
 
 [Repository](https://github.com/elcritch/fidgetty) · [Manifest](https://github.com/elcritch/fidgetty/blob/HEAD/fidgetty.nimble) · [Website](https://github.com/elcritch/fidgets)
 

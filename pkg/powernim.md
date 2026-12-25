@@ -2,7 +2,7 @@
 
 > Basic power menu for Linux (with systemd)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/powernim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/powernim.html)
 
 [Repository](https://codeberg.org/wreed/powernim)
 

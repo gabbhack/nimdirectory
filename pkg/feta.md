@@ -2,7 +2,7 @@
 
 > A domain-specific for general purpose office automation. The language is embedded in Nim and allows for quick and easy integration of different office software environments.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/feta.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/feta.html)
 
 [Repository](https://github.com/FlorianRauls/feta) · [Manifest](https://github.com/FlorianRauls/feta/blob/HEAD/feta.nimble) · [Website](https://github.com/FlorianRauls/office-DSL-thesis)
 

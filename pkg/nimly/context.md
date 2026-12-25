@@ -2,7 +2,7 @@
 
 > Lexer Generator and Parser Generator as a Macro Library in Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimly.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimly.html)
 
 [Repository](https://github.com/loloicci/nimly) · [Manifest](https://github.com/loloicci/nimly/blob/HEAD/nimly.nimble)
 

@@ -2,7 +2,7 @@
 
 > A Nim-based, non-graphical application designed to measure the amount of time elapsed from its activation to deactivation, includes total elapsed time, lap, and split times.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimstopwatch.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimstopwatch.html)
 
 [Repository](https://github.com/twist-vector/nim-stopwatch) · [Manifest](https://github.com/twist-vector/nim-stopwatch/blob/HEAD/nimstopwatch.nimble)
 

@@ -2,7 +2,7 @@
 
 > Infer a JSON Schema (draft 2020-12) from any JSON value. No real data values are ever copied into the output — only structural and type information.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/json2schema.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/json2schema.html)
 
 [Repository](https://github.com/Luteva-ssh/json2schema) · [Manifest](https://github.com/Luteva-ssh/json2schema/blob/HEAD/json2schema.nimble)
 

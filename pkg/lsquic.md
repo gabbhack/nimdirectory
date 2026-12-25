@@ -2,7 +2,7 @@
 
 > Nim wrapper around lsquic with a Chronos-based async API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lsquic.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lsquic.html)
 
 [Repository](https://github.com/iftech/nim-lsquic) · [Manifest](https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic.nimble) · [Website](https://github.com/vacp2p/nim-lsquic)
 
@@ -52,7 +52,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lsquic](https://nimble.eu.org/pkg/lsquic.md) | Selected | v0.14.0 | >= 2.2.6 | MIT | 2026-12-22 | 1
-[nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md) | based | v1.18.0 | >= 2.4.4 | MIT | 2026-12-23 | 0
+[nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md) | based | v1.18.0 | >= 2.4.4 | MIT | 2026-12-24 | 0
 [web3](https://nimble.eu.org/pkg/web3.md) | api | v0.9.0 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 2
 [presto](https://nimble.eu.org/pkg/presto.md) | api | v0.1.3 | >= 1.6.18 | Apache-2.0 | 2026-09-04 | 2
 

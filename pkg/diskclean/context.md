@@ -2,7 +2,7 @@
 
 > Declarative disk cleanup for development projects
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/diskclean.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/diskclean.html)
 
 [Repository](https://github.com/ynishi/diskclean) · [Manifest](https://github.com/ynishi/diskclean/blob/HEAD/diskclean.nimble)
 

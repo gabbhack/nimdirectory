@@ -2,7 +2,7 @@
 
 > Background jobs for Nim 2, inspired by .NET's Hangfire. Supports PostgreSQL, MySQL/MariaDB or in-memory with a web dashboard
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/refresher.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/refresher.html)
 
 [Repository](https://gitlab.com/aceoflaguna/refresher) · [Manifest](https://gitlab.com/aceoflaguna/refresher/-/blob/HEAD/refresher.nimble) · [External documentation](https://gitlab.com/aceoflaguna/refresher/-/blob/main/DOCS.md)
 

@@ -2,7 +2,7 @@
 
 > Native WinRM shell client with NTLM, Kerberos, file transfers, in-memory operations, and multi-session support
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimrm.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimrm.html)
 
 [Repository](https://github.com/blue0x1/Nimrm) · [Manifest](https://github.com/blue0x1/Nimrm/blob/HEAD/nimrm.nimble) · [Website](https://github.com/blue0x1/nimrm)
 

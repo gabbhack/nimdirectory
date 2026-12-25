@@ -2,7 +2,7 @@
 
 > Implementation of the WHATWG-specified text encoders and decoders
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chagashi.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chagashi.html)
 
 [Repository](https://git.sr.ht/~bptato/chagashi) · [Manifest](https://git.sr.ht/~bptato/chagashi/tree/HEAD/item/chagashi.nimble)
 

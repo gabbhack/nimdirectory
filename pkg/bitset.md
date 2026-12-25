@@ -2,7 +2,7 @@
 
 > A pure nim version of C++'s std::bitset
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bitset.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bitset.html)
 
 [Repository](https://github.com/JorySchossau/bitset) · [Manifest](https://github.com/JorySchossau/bitset/blob/HEAD/bitset.nimble) · [Website](https://github.com/joryschossau/bitset)
 

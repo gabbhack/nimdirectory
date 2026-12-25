@@ -2,7 +2,7 @@
 
 > A wrapper for the graphviz c api.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimviz.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimviz.html)
 
 [Repository](https://github.com/hugh-fox/nimviz) · [Manifest](https://github.com/hugh-fox/nimviz/blob/HEAD/nimviz.nimble) · [Website](https://github.com/Rekihyt/nimviz)
 

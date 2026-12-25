@@ -2,7 +2,7 @@
 
 > Unified database connector.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/db_connector.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/db_connector.html)
 
 [Repository](https://github.com/nim-lang/db_connector) · [Manifest](https://github.com/nim-lang/db_connector/blob/HEAD/db_connector.nimble)
 

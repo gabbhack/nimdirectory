@@ -2,7 +2,7 @@
 
 > Nim library for implementing JSON-RPC clients and servers
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/json_rpc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/json_rpc.html)
 
 [Repository](https://github.com/status-im/nim-json-rpc) · [Manifest](https://github.com/status-im/nim-json-rpc/blob/HEAD/json_rpc.nimble)
 

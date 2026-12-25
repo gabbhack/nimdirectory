@@ -2,7 +2,7 @@
 
 > A dynamic preferences-system with a table-like structure for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/niprefs.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/niprefs.html)
 
 **Archived repository.**
 

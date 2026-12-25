@@ -2,7 +2,7 @@
 
 > ThorVG Nim Wrapper
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/thorvg.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/thorvg.html)
 
 [Repository](https://github.com/elcritch/thorvg-nim) · [Manifest](https://github.com/elcritch/thorvg-nim/blob/HEAD/thorvg.nimble)
 

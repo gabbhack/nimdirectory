@@ -2,7 +2,7 @@
 
 > Multi-threaded chronos HTTP server with httpx-compatible API
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/kairos.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kairos.html)
 
 [Repository](https://github.com/jmgomez/kairos) · [Manifest](https://github.com/jmgomez/kairos/blob/HEAD/kairos.nimble)
 

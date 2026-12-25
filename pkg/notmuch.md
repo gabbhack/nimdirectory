@@ -2,7 +2,7 @@
 
 > wrapper for the notmuch mail library
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/notmuch.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/notmuch.html)
 
 [Repository](https://github.com/samdmarshall/notmuch.nim) · [Manifest](https://github.com/samdmarshall/notmuch.nim/blob/HEAD/notmuch.nimble)
 

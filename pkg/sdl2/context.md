@@ -2,7 +2,7 @@
 
 > Wrapper for SDL 2.x
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sdl2.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sdl2.html)
 
 [Repository](https://github.com/nim-lang/sdl2) · [Manifest](https://github.com/nim-lang/sdl2/blob/HEAD/sdl2.nimble)
 

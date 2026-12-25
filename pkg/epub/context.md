@@ -2,7 +2,7 @@
 
 > Module for working with EPUB e-book files
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/epub.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/epub.html)
 
 [Repository](https://github.com/achesak/nim-epub)
 

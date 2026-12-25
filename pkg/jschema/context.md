@@ -2,7 +2,7 @@
 
 > spec-compliant JSON Schema (draft 2020-12) validator and builder for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jschema.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jschema.html)
 
 [Repository](https://github.com/Niminem/jschema) · [Manifest](https://github.com/Niminem/jschema/blob/HEAD/jschema.nimble)
 

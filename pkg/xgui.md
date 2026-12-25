@@ -2,7 +2,7 @@
 
 > XGui is a tool for nigui that imports xml files and turns them into nim at compile-time.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/xgui.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xgui.html)
 
 [Repository](https://github.com/thatrandomperson5/xgui-nim) · [Manifest](https://github.com/thatrandomperson5/xgui-nim/blob/HEAD/xgui.nimble)
 

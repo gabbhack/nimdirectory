@@ -2,7 +2,7 @@
 
 > A very precise musical virtual keyboard for Jack MIDI
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mash.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mash.html)
 
 [Repository](https://github.com/capocasa/mash) · [Manifest](https://github.com/capocasa/mash/blob/HEAD/mash.nimble)
 

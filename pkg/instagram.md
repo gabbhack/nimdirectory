@@ -2,7 +2,7 @@
 
 > Instagram internal web api implementation
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/instagram.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/instagram.html)
 
 [Repository](https://github.com/thisago/instagram) · [Manifest](https://github.com/thisago/instagram/blob/HEAD/instagram.nimble)
 

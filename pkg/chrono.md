@@ -2,7 +2,7 @@
 
 > Calendars, Timestamps and Timezones utilities.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chrono.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chrono.html)
 
 [Repository](https://github.com/treeform/chrono) · [Manifest](https://github.com/treeform/chrono/blob/HEAD/chrono.nimble)
 

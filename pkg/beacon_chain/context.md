@@ -2,7 +2,7 @@
 
 > An efficient Ethereum beacon chain client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/beacon_chain.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/beacon_chain.html)
 
 [Repository](https://github.com/status-im/nimbus-eth2) · [Manifest](https://github.com/status-im/nimbus-eth2/blob/HEAD/beacon_chain.nimble)
 

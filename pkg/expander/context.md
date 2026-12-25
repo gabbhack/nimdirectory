@@ -2,7 +2,7 @@
 
 > Code expander for competitive programing in Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/expander.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/expander.html)
 
 [Repository](https://github.com/soraiemame/expander) · [Manifest](https://github.com/soraiemame/expander/blob/HEAD/expander.nimble)
 

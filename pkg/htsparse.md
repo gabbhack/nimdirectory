@@ -2,7 +2,7 @@
 
 > Nim wrappers for tree-sitter parser grammars
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/htsparse.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/htsparse.html)
 
 [Repository](https://github.com/haxscramper/htsparse) · [Manifest](https://github.com/haxscramper/htsparse/blob/HEAD/htsparse.nimble)
 

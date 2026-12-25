@@ -2,7 +2,7 @@
 
 > sudoku generator in nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sudoku.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sudoku.html)
 
 [Repository](https://github.com/roberto170/sudoku) · [Manifest](https://github.com/roberto170/sudoku/blob/HEAD/sudoku.nimble)
 

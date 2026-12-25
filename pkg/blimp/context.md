@@ -2,7 +2,7 @@
 
 > Utility that helps with big files in git, very similar to git-fat, s3annnex etc.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/blimp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/blimp.html)
 
 [Repository](https://gitlab.3dicc.com/gokr/blimp.git) · [Website](https://gitlab.3dicc.com/gokr/blimp)
 

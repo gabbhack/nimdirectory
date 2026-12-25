@@ -2,7 +2,7 @@
 
 > Bindings for Whisper.cpp
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/whisper.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/whisper.html)
 
 [Repository](https://github.com/maleyva1/whisper) · [Manifest](https://github.com/maleyva1/whisper/blob/HEAD/whisper.nimble)
 

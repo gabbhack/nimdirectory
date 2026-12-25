@@ -2,7 +2,7 @@
 
 > Chronim is Chrome DevTools Protocol (CDP) for Nim lang
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/chronim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chronim.html)
 
 [Repository](https://github.com/aad1995/chronim) · [Manifest](https://github.com/aad1995/chronim/blob/HEAD/chronim.nimble)
 

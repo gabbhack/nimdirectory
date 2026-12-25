@@ -2,7 +2,7 @@
 
 > Luhn's Algorithm implementation in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/luhny.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/luhny.html)
 
 [Repository](https://github.com/sigmapie8/luhny) · [Manifest](https://github.com/sigmapie8/luhny/blob/HEAD/luhny.nimble)
 

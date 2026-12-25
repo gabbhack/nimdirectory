@@ -2,7 +2,7 @@
 
 > Wraps the bcrypt (blowfish) library for creating encrypted hashes (useful for passwords)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/bcrypt.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bcrypt.html)
 
 [Repository](https://github.com/runvnc/bcryptnim) · [Manifest](https://github.com/runvnc/bcryptnim/blob/HEAD/bcrypt.nimble) · [Website](https://www.github.com/ithkuil/bcryptnim/)
 

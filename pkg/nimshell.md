@@ -2,7 +2,7 @@
 
 > Library for shell scripting in nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimshell.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimshell.html)
 
 [Repository](https://github.com/vegansk/nimshell) · [Manifest](https://github.com/vegansk/nimshell/blob/HEAD/nimshell.nimble)
 

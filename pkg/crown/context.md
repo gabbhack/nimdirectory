@@ -2,7 +2,7 @@
 
 > Next generation meta-framework for Nim, powered by Basolato and HTMX
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/crown.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/crown.html)
 
 [Repository](https://github.com/nimmer-jp/crown) · [Manifest](https://github.com/nimmer-jp/crown/blob/HEAD/crown.nimble)
 

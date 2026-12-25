@@ -2,7 +2,7 @@
 
 > Lightweight, zero-dependency Nim library with expressive helper APIs for numbers, strings, and collections
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimtools.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimtools.html)
 
 [Repository](https://github.com/alexzzzs/NimTools)
 

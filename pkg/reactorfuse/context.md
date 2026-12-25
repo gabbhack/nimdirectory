@@ -2,7 +2,7 @@
 
 > Filesystem in userspace (FUSE) for Nim (for reactor.nim library)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/reactorfuse.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/reactorfuse.html)
 
 [Repository](https://github.com/zielmicha/reactorfuse) · [Manifest](https://github.com/zielmicha/reactorfuse/blob/HEAD/reactorfuse.nimble)
 

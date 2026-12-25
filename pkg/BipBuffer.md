@@ -2,7 +2,7 @@
 
 > A Nim implementation of Simon Cooke's Bip Buffer. A type of circular buffer ensuring contiguous blocks of memory
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/BipBuffer.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/BipBuffer.html)
 
 [Repository](https://github.com/MarcAzar/BipBuffer) · [Manifest](https://github.com/MarcAzar/BipBuffer/blob/HEAD/bipbuffer.nimble) · [Website](https://marcazar.github.io/BipBuffer)
 

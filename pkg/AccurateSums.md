@@ -2,7 +2,7 @@
 
 > Accurate Floating Point Sums and Products.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/AccurateSums.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/AccurateSums.html)
 
 [Repository](https://gitlab.com/lbartoletti/accuratesums) · [Manifest](https://gitlab.com/lbartoletti/accuratesums/-/blob/HEAD/AccurateSums.nimble)
 

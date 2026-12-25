@@ -2,7 +2,7 @@
 
 > Implementation of the Waku protocol
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/waku.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/waku.html)
 
 [Repository](https://github.com/logos-messaging/logos-delivery) · [Manifest](https://github.com/logos-messaging/logos-delivery/blob/HEAD/logos_delivery.nimble) · [Website](https://github.com/waku-org/nwaku)
 

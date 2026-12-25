@@ -2,7 +2,7 @@
 
 > fastText porting in Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/fasttext.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fasttext.html)
 
 [Repository](https://github.com/Nim-NLP/fastText) · [Manifest](https://github.com/Nim-NLP/fastText/blob/HEAD/fasttext.nimble) · [Website](https://github.com/bung87/fastText)
 

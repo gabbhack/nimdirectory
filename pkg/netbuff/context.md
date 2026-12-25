@@ -2,7 +2,7 @@
 
 > Fast and unsafe byte buffering for intensive network data transfer.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/netbuff.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/netbuff.html)
 
 [Repository](https://github.com/jakubDoka/netbuff) · [Manifest](https://github.com/jakubDoka/netbuff/blob/HEAD/netbuff.nimble)
 

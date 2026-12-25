@@ -2,7 +2,7 @@
 
 > RFC3339 (dates and times) implementation for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/rfc3339.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rfc3339.html)
 
 [Repository](https://github.com/Skrylar/rfc3339) · [Manifest](https://github.com/Skrylar/rfc3339/blob/HEAD/rfc3339.nimble)
 

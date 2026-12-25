@@ -2,7 +2,7 @@
 
 > A Nim interface for Darius Kazemi's Corpora Project
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimcorpora.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcorpora.html)
 
 [Repository](https://github.com/neroist/nimcorpora) · [Manifest](https://github.com/neroist/nimcorpora/blob/HEAD/nimcorpora.nimble) · [External documentation](https://neroist.github.io/nimcorpora/nimcorpora.html)
 

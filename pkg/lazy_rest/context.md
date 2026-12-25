@@ -2,7 +2,7 @@
 
 > Simple reST HTML generation with some extras.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/lazy_rest.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lazy_rest.html)
 
 [Repository](https://github.com/Araq/lazy_rest) · [Manifest](https://github.com/Araq/lazy_rest/blob/HEAD/lazy_rest.nimble)
 

@@ -2,7 +2,7 @@
 
 > X-Plane XPLM SDK wrapper
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/XPLM-Nim.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/XPLM-Nim.html)
 
 [Repository](https://github.com/jpoirier/XPLM-Nim) · [Manifest](https://github.com/jpoirier/XPLM-Nim/blob/HEAD/xplm.nimble)
 

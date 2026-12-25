@@ -2,7 +2,7 @@
 
 > CLI tool to get Youtube video captions (with chapters)
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ytcc.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ytcc.html)
 
 [Repository](https://github.com/thisago/ytcc) · [Manifest](https://github.com/thisago/ytcc/blob/HEAD/ytcc.nimble)
 

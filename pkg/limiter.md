@@ -2,7 +2,7 @@
 
 > A simple to use HTTP rate limiting library to limit any action during a specific period of time.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/limiter.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/limiter.html)
 
 [Repository](https://github.com/supranim/limiter) · [Manifest](https://github.com/supranim/limiter/blob/HEAD/limiter.nimble)
 

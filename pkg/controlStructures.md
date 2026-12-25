@@ -2,7 +2,7 @@
 
 > Additional control structures
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/controlStructures.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/controlStructures.html)
 
 [Repository](https://github.com/TakeYourFreedom/Additional-Control-Structures-for-Nim) · [Manifest](https://github.com/TakeYourFreedom/Additional-Control-Structures-for-Nim/blob/HEAD/controlStructures.nimble) · [Website](https://htmlpreview.github.io/?https://github.com/TakeYourFreedom/Additional-Control-Structures-for-Nim/blob/master/controlStructures.html)
 

@@ -2,7 +2,7 @@
 
 > libssh2 wrapper for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimssh2.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimssh2.html)
 
 [Repository](https://github.com/genotrance/nimssh2) · [Manifest](https://github.com/genotrance/nimssh2/blob/HEAD/nimssh2.nimble)
 

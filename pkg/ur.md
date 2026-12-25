@@ -2,7 +2,7 @@
 
 > A Universal Result macro/object that normalizes the information returned from a procedure
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ur.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ur.html)
 
 [Repository](https://github.com/JohnAD/ur) · [Manifest](https://github.com/JohnAD/ur/blob/HEAD/ur.nimble) · [External documentation](https://github.com/JohnAD/ur/blob/master/docs/ur.rst)
 

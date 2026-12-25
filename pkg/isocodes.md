@@ -2,7 +2,7 @@
 
 > ISO codes for Nim.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/isocodes.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/isocodes.html)
 
 [Repository](https://github.com/kraptor/isocodes) · [Manifest](https://github.com/kraptor/isocodes/blob/HEAD/isocodes.nimble)
 

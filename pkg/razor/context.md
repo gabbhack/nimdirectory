@@ -2,7 +2,7 @@
 
 > Library for data analysis and manipulation, equivalent to Pandas.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/razor.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/razor.html)
 
 [Repository](https://github.com/navid-m/razor) · [Manifest](https://github.com/navid-m/razor/blob/HEAD/razor.nimble)
 

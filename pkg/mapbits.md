@@ -2,7 +2,7 @@
 
 > Access bit mapped portions of bytes in binary data as int variables
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/mapbits.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mapbits.html)
 
 [Repository](https://github.com/jlp765/mapbits) · [Manifest](https://github.com/jlp765/mapbits/blob/HEAD/mapbits.nimble)
 

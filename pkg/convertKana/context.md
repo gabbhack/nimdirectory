@@ -2,7 +2,7 @@
 
 > Convert Japanese Kana
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/convertKana.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/convertKana.html)
 
 [Repository](https://github.com/z-kk/convertKana) · [Manifest](https://github.com/z-kk/convertKana/blob/HEAD/convertKana.nimble)
 

@@ -2,7 +2,7 @@
 
 > Robert Penner Easing Functions for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/easings.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/easings.html)
 
 [Repository](https://github.com/juancarlospaco/nim-easings) · [Manifest](https://github.com/juancarlospaco/nim-easings/blob/HEAD/easings.nimble)
 

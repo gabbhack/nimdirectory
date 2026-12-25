@@ -2,7 +2,7 @@
 
 > Financial Library for Nim
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/nimFinLib.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimFinLib.html)
 
 [Repository](https://github.com/qqtop/NimFinLib) · [Manifest](https://github.com/qqtop/NimFinLib/blob/HEAD/nimFinLib.nimble)
 

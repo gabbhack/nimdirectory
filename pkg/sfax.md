@@ -2,7 +2,7 @@
 
 > simple-fax.de CLI client
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/sfax.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sfax.html)
 
 [Repository](https://github.com/capocasa/sfax) · [Manifest](https://github.com/capocasa/sfax/blob/HEAD/sfax.nimble)
 

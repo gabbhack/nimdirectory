@@ -2,7 +2,7 @@
 
 > A Jester web plugin that embeds key information into a JSON object.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/jesterjson.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jesterjson.html)
 
 [Repository](https://github.com/JohnAD/jesterjson) · [Manifest](https://github.com/JohnAD/jesterjson/blob/HEAD/jesterjson.nimble)
 

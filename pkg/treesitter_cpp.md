@@ -2,7 +2,7 @@
 
 > Nim wrapper for C++ language support within tree-sitter
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/treesitter_cpp.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/treesitter_cpp.html)
 
 [Repository](https://github.com/genotrance/nimtreesitter) · [Manifest](https://github.com/genotrance/nimtreesitter/blob/HEAD/treesitter_cpp/treesitter_cpp.nimble)
 

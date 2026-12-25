@@ -2,7 +2,7 @@
 
 > Artifact and report assembly primitives for FlowBrigade Toolkit workflows.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/flowgarage.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flowgarage.html)
 
 [Repository](https://github.com/puffball1567/flowgarage) · [Manifest](https://github.com/puffball1567/flowgarage/blob/HEAD/flowgarage.nimble)
 

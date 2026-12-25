@@ -2,7 +2,7 @@
 
 > Pure Nim async client for Valkey (Redis-compatible database), forked from nim-lang/redis
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/valkey.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/valkey.html)
 
 [Repository](https://github.com/pshankinclarke/valkey-nim) · [Manifest](https://github.com/pshankinclarke/valkey-nim/blob/HEAD/valkey.nimble)
 

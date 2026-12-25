@@ -2,7 +2,7 @@
 
 > Support for ensemble file format and arithmetic using jackknife/bootstrap propagation of errors
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/ensem.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ensem.html)
 
 [Repository](https://github.com/JeffersonLab/ensem) · [Manifest](https://github.com/JeffersonLab/ensem/blob/HEAD/ensem.nimble)
 

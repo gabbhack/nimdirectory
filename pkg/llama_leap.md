@@ -2,7 +2,7 @@
 
 > Ollama API client library.
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/llama_leap.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/llama_leap.html)
 
 [Repository](https://github.com/monofuel/llama_leap) · [Manifest](https://github.com/monofuel/llama_leap/blob/HEAD/llama_leap.nimble) · [Website](https://monofuel.github.io/llama_leap/)
 

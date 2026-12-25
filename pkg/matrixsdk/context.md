@@ -2,7 +2,7 @@
 
 > A Matrix (https&#58;//matrix.org) client and appservice API wrapper for Nim!
 
-Nim Directory · 2026-12-24 UTC · [Package page](https://nimble.eu.org/pkg/matrixsdk.html)
+Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/matrixsdk.html)
 
 **Archived repository.**
 
