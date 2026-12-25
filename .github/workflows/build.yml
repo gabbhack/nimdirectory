@@ -36,7 +36,14 @@ jobs:
         with:
           nim-version: '2.4.4'
           parent-nim-install-directory: ${{ runner.temp }}
-      - run: npm ci --ignore-scripts
+      - run: npm ci --ignore-scripts --no-audit
+      - name: Audit npm dependencies including development tools
+        run: |
+          # npm can reuse an outdated severity when an advisory's version range stays the same.
+          cache=$(mktemp -d -p "$RUNNER_TEMP")
+          npm audit --include=dev --audit-level=high --cache "$cache"
+      - name: Verify npm registry signatures and available provenance attestations
+        run: npm audit signatures --include=dev
       - run: npm run check
       - run: bash tests/snapshots.sh
       - run: npm test
