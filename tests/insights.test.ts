@@ -27,8 +27,9 @@ import { beginPages } from '../scripts/site.ts';
 import { parsePackages, type PackageRecord, type Activity } from '../scripts/packages.ts';
 import { buildCompare, type FeaturedPackage } from '../scripts/compare.ts';
 import { buildDiscovery } from '../scripts/discover.ts';
-import { packages, review2026, reviewLinks, reviewRegistryCommit } from '../scripts/review-model.ts';
-import { crown, network, total } from '../scripts/review-charts.ts';
+import { nimonyEdges, packages, review2026, reviewLinks, reviewRegistryCommit } from '../scripts/review-model.ts';
+import { crown, total } from '../scripts/review-charts.ts';
+import { projectGroups } from '../scripts/review-projects.ts';
 
 const day = '2026-03-01';
 const lib = { name: 'lib', url: 'https://github.com/Team/lib.git', tags: ['old'] };
@@ -457,9 +458,18 @@ test('the December 25 edition retains the published calendar and Nimony graph in
   assert.equal(total(r.registry.months, 1), 435);
   assert.deepEqual(r.registry.months[11], [20, 42]);
   const ids = new Set(r.nimony.map((p) => p.id));
-  const { owners, edges } = network();
-  assert.deepEqual([ids.size, owners, edges.length], [37, 4, 49]);
-  assert(edges.every(([from, to]) => ids.has(from) && ids.has(to)));
+  const owners = new Set(r.nimony.map(({ id }) => id.split('~')[1])).size;
+  assert.deepEqual([ids.size, owners, nimonyEdges.length], [37, 4, 49]);
+  assert(nimonyEdges.every(([from, to]) => ids.has(from) && ids.has(to)));
+});
+
+test('the Nimony chapter groups every December 25 project exactly once', () => {
+  const names = projectGroups.flatMap(([, group]) => group.map(([name]) => name));
+  assert.deepEqual(names.sort(), review2026.nimony.map(({ id }) => id.split('~')[2]).sort());
+  assert.deepEqual(
+    projectGroups.map(([, group]) => group.length),
+    [10, 8, 6, 6, 5, 2],
+  );
 });
 
 test('the crown stops at the published commit even when later registry changes are backdated', () => {

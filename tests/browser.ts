@@ -564,6 +564,10 @@ try {
   await reader.goto('/years/2026-review.html');
   await reader.locator('[data-topic=registry]').click();
   assert.match(await reader.locator('.rv-story').innerText(), /3,023 packages on Dec 25/);
+  await reader.locator('[data-topic=nimony]').click();
+  assert.equal(await reader.locator('.rv-example:visible h3').innerText(), 'pulse');
+  await reader.locator('.rv-column a[href="#example-sersir_msgpack"]').click();
+  assert.match(await reader.locator('.rv-example:visible pre').innerText(), /fromMsgPack/);
   await staticContext.close();
   await page.goto('/docs/std/latest/');
   await $('.docs-list a').first().waitFor();
@@ -610,6 +614,11 @@ try {
   assert(await $('.rv-topics').evaluate((nav) => nav.getBoundingClientRect().top >= 0));
   await page.goto(review + '.html#nimony');
   await page.waitForURL('**' + review + '/nimony.html#stories');
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto(review + '.html');
+  await $('[data-topic=nimony]').click();
+  await $('#example-pulse pre').waitFor();
+  assert(await $('#example-pulse pre').evaluate((code) => code.getBoundingClientRect().bottom <= innerHeight));
   await page.setViewportSize({ width: 320, height: 680 });
   await page.emulateMedia({ colorScheme: 'dark' });
   const topics = await $('.rv-topics a').evaluateAll((links) => links.map((a) => a.getAttribute('data-topic')));
@@ -626,7 +635,20 @@ try {
     assert.ok(description && !/[<>]/.test(description));
     assert.equal(await meta('twitter:description'), description);
     if (id === 'dependencies') assert.match(description, /unicodedb/);
-    if (id === 'nimony') assert.match(description, /37 projects, 4 owners/);
+    if (id === 'nimony') {
+      assert.match(description, /37 projects for Nimony/);
+      assert.equal(await $('.rv-column a').count(), 37);
+      assert.equal(await $('.rv-example:visible mark').innerText(), '{.passive.}');
+      await $('.rv-features a[href="#example-lattice"]').click();
+      await $('.rv-column [href="#example-lattice"][aria-current]').waitFor();
+      assert.equal(await $('.rv-example:visible mark').innerText(), 'asJson(root)');
+      await $('.rv-column a[href="#example-tome"]').press('Enter');
+      await $('.rv-features [href="#example-tome"][aria-current]').waitFor();
+      assert.match(await $('.rv-example:visible pre').innerText(), /port = 9000/);
+      await fits();
+      await page.goBack();
+      assert.equal(await $('.rv-example:visible h3').innerText(), 'lattice');
+    }
     if (id === 'registry' || id === 'releases') {
       const lines = await $('.rv-months div').evaluateAll((bars) =>
         bars.map((bar) => {
@@ -650,6 +672,8 @@ try {
   }
   assert.match(read('dist' + review + '.csv'), /^topic,metric,period_or_package,value/);
   assert.match(read('dist' + review + '.csv'), /nimony,projects,2026-12-25,37/);
+  assert.match(read('dist' + review + '.csv'), /nimony,group_network,2026-12-25,10/);
+  assert.match(read('dist' + review + '.csv'), /nimony,resolved,2026-12-25,49/);
   assert.match(read('dist' + review + '.pdf'), /^%PDF-/);
   assert.deepEqual(errors, []);
   console.log('Search, autocomplete, package links and responsive layouts passed.');
