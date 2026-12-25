@@ -20,7 +20,7 @@ Nimble: `nimble install mummy` · Atlas: `atlas use mummy`
 - Development manifest: 0.4.8
 - Requires Nim: >= 1.6.8
 - Last commit date: 2026-04-30
-- Stars: 342
+- Stars: 343
 - Documentation: unavailable
 
 Tags: [web](https://nimble.eu.org/categories/web.md), [http](https://nimble.eu.org/categories/http.md), [server](https://nimble.eu.org/categories/server.md), [websockets](https://nimble.eu.org/categories/websockets.md)
