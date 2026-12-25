@@ -313,6 +313,7 @@ export function buildInsights(context: InsightsInput, history?: ReturnType<typeo
   const reportsContext = { ...ctx, categories: new Set(categories.map((c) => c.name)) };
   return {
     packages: ctx.packages,
+    byId: ctx.byId,
     panels,
     dashboards,
     analytics,

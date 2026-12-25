@@ -6,7 +6,6 @@ import {
   compilers,
   dependencyChanges,
   growth,
-  impact,
   inside,
   normal,
   ownerKey,
@@ -26,7 +25,6 @@ import {
 
 export interface InsightsInput {
   packages: FeaturedPackage[];
-  byId: ReadonlyMap<string, FeaturedPackage>;
   stats: Stats;
   day: string;
   feeds?: boolean;
@@ -94,7 +92,6 @@ function compilerStatistics(packages: FeaturedPackage[], stats: Stats, day: stri
 
 export function calculateInsights(context: InsightsInput, registry: Registry) {
   const { stats, day } = context;
-  const impacts = new Map(context.packages.map((p) => [p.id, impact(p, context.byId)]));
   const packages = context.packages.map((p): AnalyticsPackage => ({
     ...p,
     registered: p.unlisted ? null : registry.names.get(p.name)?.date || null,
@@ -102,7 +99,7 @@ export function calculateInsights(context: InsightsInput, registry: Registry) {
       active: p.activeDependents ?? 0,
       external: p.externalDependents ?? null,
       owners: p.externalOwners ?? null,
-      transitive: impacts.get(p.id)?.size ?? 0,
+      transitive: p.consumerIds.size,
     },
   }));
   const byId = new Map(packages.map((p) => [p.id, p]));
@@ -115,7 +112,6 @@ export function calculateInsights(context: InsightsInput, registry: Registry) {
     repos,
     events,
     registry,
-    impacts,
     changes: dependencyChanges(stats),
     months: monthlyReleases(events, day),
     compiler: compilerStatistics(packages, stats, day),
@@ -172,7 +168,7 @@ export function periodMetrics(ctx: InsightsContext) {
 export type PeriodMetrics = ReturnType<typeof periodMetrics>[number];
 
 export function groupStatistics(ctx: InsightsContext, owner: boolean) {
-  const { packages, byId, stats, day, registry, releaseByRepo, impacts } = ctx;
+  const { packages, byId, stats, day, registry, releaseByRepo } = ctx;
   const start90 = shift(day, -89),
     start365 = shift(day, -364);
   const sectionName = owner ? 'author' : 'categories';
@@ -211,7 +207,7 @@ export function groupStatistics(ctx: InsightsContext, owner: boolean) {
         active365: repos.filter((p) => active(p, start365, day)).length,
         stars: repos.length ? sum(repos.map((p) => Math.max(0, p.stars ?? 0))) : null,
         dependents: dependents.filter((id) => !ids.has(id)).length,
-        influence: unique(members.flatMap((p) => [...(impacts.get(p.id) ?? [])])).filter((id) => !ids.has(id)).length,
+        influence: unique(members.flatMap((p) => [...p.consumerIds])).filter((id) => !ids.has(id)).length,
         firstSeen: owner ? registry.owners.get(name) : undefined,
       };
       // A repository can supply several packages with different tags. Link to a member of this group.

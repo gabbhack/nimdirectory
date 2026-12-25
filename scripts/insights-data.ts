@@ -201,15 +201,6 @@ export function releaseStats(events: ReleaseEvent[]) {
   };
 }
 
-export function impact(pkg: Package, byId: ReadonlyMap<string, Package>) {
-  const ids = new Set([pkg.id]);
-  for (const id of ids) {
-    for (const edge of byId.get(id)?.dependents ?? []) if (byId.has(edge.id)) ids.add(edge.id);
-  }
-  ids.delete(pkg.id);
-  return ids;
-}
-
 export function dependencyChanges(stats: Pick<Stats, 'packages'>) {
   const changes = new Map<string, { date: string; id: string; added: boolean }[]>();
   for (const [id, { graph = [] }] of Object.entries(stats.packages || {})) {
