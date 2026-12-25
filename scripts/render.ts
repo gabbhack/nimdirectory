@@ -1,4 +1,4 @@
-import { copyFileSync, mkdirSync, rmSync } from 'node:fs';
+import { copyFileSync, globSync, mkdirSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { browse, sitemap } from './browse.ts';
 import { buildFollowing } from './follow.ts';
@@ -103,6 +103,14 @@ export function render(catalog: Snapshot) {
     .map((p) => [p.id, p.commit || p.stable || '']);
   write('/js/revisions.js', 'export const revisions = ' + JSON.stringify(Object.fromEntries(revisions)) + ';\n');
   copyAssets();
+  const assets = globSync(['dist/js/**/*.js', 'dist/css/**/*.css'], {
+    exclude: ['dist/js/fuse.js', 'dist/js/revisions.js'],
+  });
+  execFileSync(
+    'node_modules/.bin/esbuild',
+    [...assets, '--minify', '--target=es2024', '--outbase=dist', '--outdir=dist', '--allow-overwrite'],
+    { stdio: 'inherit' },
+  );
   sitemap(origin);
   execFileSync('node_modules/.bin/pagefind', ['--site', 'dist', '--glob', 'pkg/*.html'], { stdio: 'inherit' });
 }
