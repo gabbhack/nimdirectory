@@ -2,13 +2,14 @@ export interface PageInput {
   title: string;
   description: string;
   canonical: string;
+  image?: { url: string; alt: string };
   // Only these two slots contain HTML; metadata is escaped by page().
   head: string;
   content: string;
   buildTime: string;
 }
 
-export function layout({ title, description, canonical, head, content, buildTime }: PageInput) {
+export function layout({ title, description, canonical, head, content, buildTime, image }: PageInput) {
   return `<!DOCTYPE html>
 <html lang="en">
   <head>
@@ -24,8 +25,19 @@ export function layout({ title, description, canonical, head, content, buildTime
     <meta property="og:site_name" content="Nim Directory">
     <meta property="og:title" content="${title}">
     <meta property="og:description" content="${description}">
-    <meta property="og:url" content="${canonical}">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:url" content="${canonical}">${
+      image
+        ? `
+    <meta property="og:image" content="${image.url}">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="${image.alt}">
+    <meta name="twitter:image" content="${image.url}">
+    <meta name="twitter:image:alt" content="${image.alt}">`
+        : ''
+    }
+    <meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}">
     <meta name="twitter:title" content="${title}">
     <meta name="twitter:description" content="${description}">
     <link rel="icon" href="/img/crown.svg" type="image/svg+xml">

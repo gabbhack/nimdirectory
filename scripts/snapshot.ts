@@ -9,6 +9,7 @@ import { decodeRegistry } from './insights-registry.ts';
 import { decodeDocumentation, type DocumentationInput } from './docs-data.ts';
 import { webUrl } from './sources.ts';
 import { buildTime } from './time.ts';
+import { decodeReview, type Review } from './review-model.ts';
 
 const text = Schema.String;
 const count = Schema.Int.check(Schema.isGreaterThanOrEqualTo(0));
@@ -126,6 +127,7 @@ export interface Snapshot {
   stats: Stats;
   documentation: DocumentationInput;
   registry?: ReturnType<typeof decodeRegistry>;
+  review?: Review;
 }
 const decode = Schema.decodeUnknownSync(
   Schema.Struct({
@@ -136,6 +138,7 @@ const decode = Schema.decodeUnknownSync(
     stats: Schema.Unknown,
     documentation: Schema.Unknown,
     registry: Schema.optional(Schema.Unknown),
+    review: Schema.optional(Schema.Unknown),
   }),
 );
 
@@ -144,6 +147,7 @@ export function decodeSnapshot(value: unknown, origin: string): Snapshot {
   if (raw.origin !== origin) throw Error('Snapshot origin does not match static/CNAME');
   const day = buildTime(raw.asOfUtc).slice(0, 10);
   const stats = decodeStats(raw.stats, day);
+  if (raw.review !== undefined && day < '2027') throw Error('Cannot restore a review before year end');
   const packages = raw.packages;
   if (!packages.length || packages.length !== stats.coverage?.packages) throw Error('Incomplete snapshot');
   const reverse = new Map(packages.map((p) => [p.id, new Map<string, string>()]));
@@ -199,6 +203,7 @@ export function decodeSnapshot(value: unknown, origin: string): Snapshot {
     stats,
     documentation: decodeDocumentation(raw.documentation),
     registry: raw.registry === undefined ? undefined : decodeRegistry(raw.registry),
+    review: raw.review === undefined ? undefined : decodeReview(raw.review),
   };
 }
 

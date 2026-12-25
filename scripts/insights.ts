@@ -1,8 +1,10 @@
 import type { registryHistory } from './insights-registry.ts';
+import { reviewData, type Review } from './review-model.ts';
 import { esc, packageLink } from './site.ts';
 import { delta, growth, indexRegistry, inside, revivedDuring, shift, type AnalyticsPackage } from './insights-data.ts';
 import {
   calculateInsights,
+  reportData,
   periodMetrics,
   periods,
   type InsightsContext,
@@ -287,7 +289,7 @@ function dashboard(ctx: InsightsContext, metrics: PeriodMetrics, charts: string)
     ${overview(metrics)}${releases(ctx, total, charts)}${adoption(metrics.adoption)}${registryGrowth(ctx, start)}${rankings(ctx, start, period)}</div>`;
 }
 
-export function buildInsights(context: InsightsInput, history?: ReturnType<typeof registryHistory>) {
+export function buildInsights(context: InsightsInput, history?: ReturnType<typeof registryHistory>, saved?: Review) {
   const { stats, day } = context;
   const registry = indexRegistry(history, day);
   const ctx = calculateInsights(context, registry);
@@ -310,8 +312,14 @@ export function buildInsights(context: InsightsInput, history?: ReturnType<typeo
   );
   const categories = groupPages(ctx, false),
     authors = groupPages(ctx, true);
-  const reportsContext = { ...ctx, categories: new Set(categories.map((c) => c.name)) };
+  const annual =
+    day.startsWith('2026') || saved
+      ? reportData(ctx, '2026-01-01', day < '2027' ? day : '2026-12-31', 2026)
+      : undefined;
+  const review = annual && reviewData(ctx, annual, saved);
+  const reportsContext = { ...ctx, annual, categories: new Set(categories.map((c) => c.name)) };
   return {
+    review,
     packages: ctx.packages,
     byId: ctx.byId,
     panels,

@@ -14,6 +14,7 @@ export interface BuildContext {
   source?: string;
   docs?: string;
   registry?: string;
+  review?: string;
   github: boolean;
 }
 
@@ -38,6 +39,12 @@ export function sourceLayer(ctx: BuildContext) {
 
 export const prepare = Effect.fnUntraced(function* (ctx: BuildContext) {
   const previous = yield* read('history', () => readHistory());
+  const review =
+    process.env.NIMDIR_DEPLOY === '1'
+      ? (previous || process.env.NIMDIR_RESET_HISTORY === '1') && ctx.asOfUtc >= '2027-01-01'
+        ? '.build/restored-review.json'
+        : undefined
+      : ctx.review;
   const rows = yield* (yield* Sources).load;
   const online = ctx.mode === 'collect' && ctx.github && !ctx.source;
   const catalog = yield* prepareCatalog(rows, ctx.asOfUtc, previous, online);
@@ -50,6 +57,7 @@ export const prepare = Effect.fnUntraced(function* (ctx: BuildContext) {
         ...catalog,
         documentation: loadDocumentation(ctx.docs),
         registry: ctx.registry ? readJson(ctx.registry) : undefined,
+        review: review ? readJson(review) : undefined,
       },
       ctx.origin,
     ),
@@ -83,6 +91,7 @@ if (import.meta.main) {
         source: process.env.NIMDIR_SOURCE || undefined,
         docs: process.env.NIMDIR_DOCS,
         registry: process.env.NIMDIR_REGISTRY_HISTORY,
+        review: process.env.NIMDIR_REVIEW,
       },
       async (snapshot) => (await import('./render.ts')).render(snapshot),
     ),
