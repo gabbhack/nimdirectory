@@ -75,6 +75,7 @@ export interface SourcePackage {
   nimony?: boolean;
   readme?: SourceFile;
   manifest?: SourceFile;
+  manifestLookupFailed?: boolean;
   github?: GitHubRepository;
   release?: { tagName: string; url: string };
   pnakTag?: string;
@@ -476,14 +477,13 @@ export const enrichRaw = Effect.fnUntraced(function* (
         for (const name of names[key]) {
           const response = yield* Effect.result(http.get(raw + path + name, maxBytes));
           if (Result.isFailure(response)) {
+            if (response.failure.status === 404) continue;
             console.warn(`Unavailable source for ${pkg.name}: ${response.failure.message}`);
             cachedFiles(pkg, previous.get(pkg), [key]);
-            break;
-          }
-          if (response.success) {
+          } else {
             pkg[key] = { name, text: response.success };
-            break;
           }
+          break;
         }
       }
     }),
@@ -540,7 +540,7 @@ class CollectorError extends Data.TaggedError('CollectorError')<{ cause: unknown
 // A public listing identifies the manifest even if its body is temporarily unavailable.
 export const includeSource = (p: SourcePackage) => !p.unlisted || !!p.manifest?.name;
 
-export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
+export const collect = Effect.fnUntraced(function* (asOfUtc: string, github: boolean) {
   let previous: SourcePackage[] = [];
   if (existsSync(cache)) {
     try {
@@ -552,7 +552,6 @@ export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
   const packages = yield* Effect.provide(loadRegistry(previous), httpLive);
   const active = packages.filter((p) => !p.alias);
   const sources = sourceCache(previous);
-  const github = process.env.NIMDIR_GITHUB === '1';
   const raw = github ? active.filter((p) => !p.source?.repo) : active;
   yield* Effect.all(
     [
@@ -571,7 +570,8 @@ export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
     ],
     { concurrency: 2 },
   );
-  const result = packages.filter(includeSource);
+  // Keep failed topic lookups in the source cache so offline replay can protect weekly history.
+  const result = packages.filter((pkg) => includeSource(pkg) || pkg.manifestLookupFailed);
   for (const pkg of result) {
     const prior = sources.get(pkg);
     for (const key of ['manifest', 'readme'] as const) {

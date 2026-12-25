@@ -7,7 +7,7 @@ import { Context, Data, Effect, Layer, Result, Schema } from 'effect';
 import { manifestFields, prepare } from './prepare.ts';
 import { parsePackages } from './packages.ts';
 import { validName } from '../src/browser/package-id.ts';
-import { decodeSources, repository, type SourcePackage } from './sources.ts';
+import { decodeSources, includeSource, repository, type SourcePackage } from './sources.ts';
 import {
   fromSource,
   fromJsondoc,
@@ -115,7 +115,7 @@ type GitBlob = ReturnType<typeof decodeTree>['tree'][number];
 
 export function projects(sources: SourcePackage[]) {
   const packages = parsePackages(
-    sources.filter((pkg) => validName(pkg.name)).map((p) => prepare({ ...p, readme: undefined })),
+    sources.filter((pkg) => includeSource(pkg) && validName(pkg.name)).map((p) => prepare({ ...p, readme: undefined })),
   );
   const library: Project[] = [],
     nimony: Project[] = [];

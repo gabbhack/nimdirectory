@@ -22,7 +22,7 @@ test('RSS and Atom share the newest dated entries and stable identifiers', () =>
   const cwd = process.cwd();
   try {
     process.chdir(dir);
-    beginPages();
+    beginPages('2026-02-02T00:00:00Z');
     const item = {
       date: '2026-02-01',
       title: '<release>',
@@ -53,13 +53,13 @@ test('versions, feeds and analytics share merged releases and keep the latest de
   const cwd = process.cwd(),
     dir = mkdtempSync(join(tmpdir(), 'nim-publish-'));
   process.chdir(dir);
-  beginPages();
+  const day = '2026-03-01';
+  beginPages(day + 'T00:00:00Z');
   t.after(() => {
     process.chdir(cwd);
     rmSync(dir, { recursive: true, force: true });
   });
 
-  const day = '2026-03-01';
   const releases = [
     { date: '2026-02-04', tag: 'V1.0.0', downloads: 0 },
     { date: '2026-02-01', tag: 'old' },
@@ -115,7 +115,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
     examples: [],
     examplesUrl: '',
     alternatives: [],
-    transitive: 0,
+    consumerIds: new Set(),
   };
   const sibling = { ...demo, name: 'sibling', id: 'sibling', docVersions: [] };
   const other = (id: string, repoId = 0) => ({
@@ -126,7 +126,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
     activity: { ...demo.activity, repoId, releases: [{ tag: releases[0].tag, date: day, downloads: null }] },
   });
   const packages = [demo, sibling, other('second', 2), other('unknownA'), other('unknownB')];
-  const result = buildInsights({ day, stats, packages, byId: new Map(packages.map((p) => [p.id, p])) });
+  const result = buildInsights({ day, stats, packages });
   result.packages.forEach(Object.freeze);
   const panels = publish({ day, stats, origin: 'https://directory.example', packages: result.packages }, result);
   const read = (file: string) => readFileSync('dist/' + file, 'utf8');

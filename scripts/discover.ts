@@ -145,5 +145,5 @@ export function buildDiscovery({ packages: source, symbols }: { packages: Docume
     <noscript>Enable JavaScript to resolve imports.</noscript>`,
     { script: '/js/discover.js', style: '/css/discover.css' },
   );
-  return { packages, catalogId: initial.catalogId };
+  return { packages, byId, catalogId: initial.catalogId };
 }

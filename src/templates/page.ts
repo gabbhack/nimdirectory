@@ -2,14 +2,13 @@ export interface PageInput {
   title: string;
   description: string;
   canonical: string;
-  image: string;
   // Only these two slots contain HTML; metadata is escaped by page().
   head: string;
   content: string;
   buildTime: string;
 }
 
-export function layout({ title, description, canonical, image, head, content, buildTime }: PageInput) {
+export function layout({ title, description, canonical, head, content, buildTime }: PageInput) {
   return `<!DOCTYPE html>
 <html lang="en">
   <head>
@@ -26,16 +25,9 @@ export function layout({ title, description, canonical, image, head, content, bu
     <meta property="og:title" content="${title}">
     <meta property="og:description" content="${description}">
     <meta property="og:url" content="${canonical}">
-    <meta property="og:image" content="${image}">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="${title}">
-    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="${title}">
     <meta name="twitter:description" content="${description}">
-    <meta name="twitter:image" content="${image}">
-    <meta name="twitter:image:alt" content="${title}">
     <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
     <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css">

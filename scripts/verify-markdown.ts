@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { DomUtils, parseDocument } from 'htmlparser2';
 import { marked } from 'marked';
+import { checkedReleases } from './baseline.ts';
 
 const read = (path: string) => readFileSync('dist' + path, 'utf8');
 const title = (text: string) =>
@@ -63,6 +64,7 @@ export function verifyMarkdown() {
     assert.equal(title(check(info.context)), id, info.context);
     if (examples) check(`/examples/${id}.md`);
     const versions = JSON.parse(read(`/api/v1/packages/${id}/versions.json`));
+    checkedReleases(versions, id);
     for (const rev of versions.docs) {
       assert.equal(rev.markdown, rev.url + 'index.md');
       assert(card.includes(rev.markdown), `Missing API revision: ${id} ${rev.version}`);
