@@ -13,7 +13,7 @@ import { groupStatistics, reportData, type InsightsContext, type Group } from '.
 import type { Registration } from './insights-registry.ts';
 import type { Activity } from './packages.ts';
 
-type ReportContext = InsightsContext & { categories: Set<string>; annual?: ReturnType<typeof reportData> };
+type ReportContext = InsightsContext & { categories: Set<string> };
 type Cell = number | string | null | undefined;
 interface Report {
   date: string;
@@ -488,7 +488,7 @@ function reportBody(ctx: ReportContext, start: string, end: string, year: number
     perMonth,
     trend,
     nimonyProjects,
-  } = year === 2026 && ctx.annual ? ctx.annual : reportData(ctx, start, end, year);
+  } = reportData(ctx, start, end, year);
   const rising = reportRanking(ctx, start, end, year);
   const packageName = (name: string) => {
     const pkg = byId.get(name);
@@ -605,7 +605,7 @@ export function reports(ctx: ReportContext, annual: boolean) {
     events[0]?.date,
     ...ctx.revivals.map(([, date]) => date),
     day,
-    annual && ctx.annual ? '2026-12-31' : '',
+    annual && day >= '2027' ? '2026-12-31' : '',
   ]
     .filter(Boolean)
     .sort()[0];
@@ -623,7 +623,7 @@ export function reports(ctx: ReportContext, annual: boolean) {
     const url = `/${folder}/${key}.html`,
       title = label + ' · ' + key;
     const highlights =
-      year === 2026 && ctx.annual
+      year === 2026
         ? '<div class="ix-range"><nav aria-label="State of Nim 2026"><a href="/years/2026-review.html">Highlights</a><a href="/years/2026.html" aria-current="page">Full report</a></nav></div>'
         : '';
     const body = highlights + `<p>${link('/' + folder + '/', 'Archive')} · ${start} – ${end} UTC</p>` + html;
@@ -636,7 +636,7 @@ export function reports(ctx: ReportContext, annual: boolean) {
     rows
       .map(
         (item) =>
-          `<li>${link(item.url, item.title)}<span>${item.url === '/years/2026.html' && ctx.annual ? link('/years/2026-review.html', 'Explore highlights →') + ' · ' : ''}${esc(item.description)}</span></li>`,
+          `<li>${link(item.url, item.title)}<span>${item.url === '/years/2026.html' ? link('/years/2026-review.html', 'Explore highlights →') + ' · ' : ''}${esc(item.description)}</span></li>`,
       )
       .join('');
   const subscriptions = ctx.feeds && !annual ? feeds('/feed/weekly') : '';

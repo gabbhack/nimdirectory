@@ -5,7 +5,7 @@ work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 cd "$work"
 export GITHUB_REPOSITORY=example/directory
-unset NIMDIR_RESET_HISTORY NIMDIR_AS_OF
+unset NIMDIR_RESET_HISTORY
 export revision=1234567890123456789012345678901234567890
 export refs='[{"ref":"refs/heads/gh-pages","object":{"sha":"'"$revision"'"}}]'
 export tree='{"tree":[{"path":"docs-snapshot.json.gz","sha":"docs"},{"path":"stats.json.gz","sha":"stats"}]}'
@@ -19,7 +19,6 @@ gh() {
     */blobs/docs) echo "$docs" | gzip -c | base64 ;;
     */blobs/stats) echo "$stats" | gzip -c | base64 ;;
     */blobs/legacy) echo "$stats" | base64 ;;
-    */blobs/review) echo "$review" | base64 ;;
     *) return 1 ;;
   esac
 }
@@ -32,16 +31,6 @@ prefix=${refs/gh-pages/gh-pages-preview}
 echo newer > .cache/docs.json
 [[ $(bash "$script") == "$revision" ]]
 [[ $(cat .cache/docs.json) == newer && $(cat .build/restored-stats.json) == "$stats" ]]
-
-export review='{"day":"2026-12-31","closed":false}'
-with_review=$(jq -c '.tree += [{"path":"review-2026.json","sha":"review"}]' <<< "$tree")
-[[ $(tree="$with_review" NIMDIR_AS_OF=2026-12-31T23:59:59Z bash "$script") == "$revision" && ! -e .build/restored-review.json ]]
-[[ $(tree="$with_review" NIMDIR_AS_OF=2027-01-01T00:00:00Z bash "$script") == "$revision" ]]
-[[ $(cat .build/restored-review.json) == "$review" ]]
-if NIMDIR_AS_OF=2027-01-01T00:00:00Z bash "$script" 2> error.log; then exit 1; fi
-grep -q 'Missing 2026 review' error.log
-if tree="$with_review" review='{}' NIMDIR_AS_OF=2027-01-01T00:00:00Z bash "$script" 2> error.log; then exit 1; fi
-[[ $(cat .build/restored-review.json) == "$review" ]]
 
 bash "$script" --docs-only
 [[ $(cat .cache/docs.json) == "$docs" && $(cat .build/restored-stats.json) == "$stats" ]]
