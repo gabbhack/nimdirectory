@@ -32,10 +32,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - uses: jiro4989/setup-nim-action@ffdfa74c59695df1548c2048caf44dc1c60220a3 # v2.5.2
-        with:
-          nim-version: '2.4.4'
-          parent-nim-install-directory: ${{ runner.temp }}
+      - uses: ./.github/actions/setup-nim
       - run: npm ci --ignore-scripts --no-audit
       - name: Audit npm dependencies including development tools
         run: |
@@ -91,10 +88,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - uses: jiro4989/setup-nim-action@ffdfa74c59695df1548c2048caf44dc1c60220a3 # v2.5.2
-        with:
-          nim-version: '2.4.4'
-          parent-nim-install-directory: ${{ runner.temp }}
+      - uses: ./.github/actions/setup-nim
       - run: npm ci --ignore-scripts
       - name: Reuse public source files by Git blob ID
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
