@@ -35,6 +35,7 @@ Use Node 24, locked npm dependencies, Nim 2.4.4 for stdlib, Python 3 and Chromiu
 npm ci --ignore-scripts
 npm run check
 bash tests/snapshots.sh
+bash tests/ci.sh
 npm test
 NIMDIR_AS_OF=2026-12-24T00:00:00Z NIMDIR_SOURCE=tests/packages.json npm run build
 node scripts/baseline.ts dist .build/fixture.json tests/baseline.json
