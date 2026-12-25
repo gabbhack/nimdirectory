@@ -14,6 +14,18 @@ export async function testProgressiveSearch(page: Page) {
   const links = page.locator('.package-link');
   const input = page.locator('#search');
   const status = page.locator('#status');
+  const viewport = await page.evaluate(() => ({ width: innerWidth, height: innerHeight }));
+  const symbols = Promise.withResolvers<void>();
+  const canvas = { id: 'canvas', kind: 'type', name: 'CanvasError', url: '/docs/canvas/latest/#error' };
+  const colors = { id: 'colors', kind: 'type', name: 'CanvasColor', url: '/docs/colors/latest/#color' };
+  await page.route(
+    '**/js/symbolLinks.json',
+    async (route) => {
+      await symbols.promise;
+      await route.fulfill({ json: [canvas, colors] });
+    },
+    { times: 1 },
+  );
   const gate = Promise.withResolvers<void>();
   for (const path of ['/pagefind/pagefind.js', '/js/fuse.js']) {
     await page.route(
@@ -32,12 +44,40 @@ export async function testProgressiveSearch(page: Page) {
     assert.deepEqual(await page.locator('.card:visible h2').allTextContents(), ['canvas', 'canvas']);
     assert.equal(await status.textContent(), 'Searching…');
     assert.deepEqual(indexes, packageIndexes);
+    symbols.resolve();
+    await page.locator('[data-package=colors]').waitFor();
+    assert(await links.first().evaluate((link) => document.activeElement === link));
+    assert.deepEqual(await page.locator('.card-footer a[href^="/docs/"]').allTextContents(), [
+      'type CanvasError',
+      'type CanvasColor',
+    ]);
+    await page.keyboard.press('Tab');
+    assert.equal(await page.locator(':focus').getAttribute('href'), canvas.url);
+    // At this width the README count wraps the result tabs onto another line.
+    await page.setViewportSize({ width: 285, height: viewport.height });
+    await links.last().focus();
+    const bottom = await links.last().evaluate((a) => a.getBoundingClientRect().bottom);
+    await page.setViewportSize({ width: 285, height: Math.ceil(bottom) + 1 });
+    await page.locator('[data-package=colors] p').evaluate((p) => {
+      const text = p.firstChild!;
+      getSelection()!.setBaseAndExtent(text, 0, text, 'Utilities'.length);
+    });
   } finally {
+    symbols.resolve();
     gate.resolve();
   }
   await status.filter({ hasText: '3 results' }).waitFor();
   assert.deepEqual(await page.locator('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
-  assert(await links.first().evaluate((link) => document.activeElement === link));
+  await page.locator('a[href="/pkg/colors.html#readme-usage"]').waitFor();
+  assert.equal(await page.evaluate(() => getSelection()?.toString()), 'Utilities');
+  await page.evaluate(() => getSelection()?.removeAllRanges());
+  await page.locator('[data-package=colors] .excerpt mark').first().waitFor();
+  assert.equal(await page.locator(':focus').getAttribute('href'), '/pkg/colors.html#readme-usage');
+  assert(
+    await links.last().evaluate((a) => a.matches(':focus-visible') && a.getBoundingClientRect().bottom <= innerHeight),
+  );
+  await page.setViewportSize(viewport);
+  assert.equal(await page.locator('.card-footer a[href^="/docs/"]').count(), 2);
   assert.deepEqual(indexes, packageIndexes);
 
   const api = Promise.withResolvers<void>();
@@ -75,19 +115,87 @@ export async function testProgressiveSearch(page: Page) {
 
   // A README match must not hide an API match until the visitor opens the API tab.
   const link = { id: 'jsonlite', kind: 'proc', name: 'intentionally', url: '/docs/jsonlite/latest/#example' };
-  await page.route('**/js/symbolLinks.json', (route) => route.fulfill({ json: [link] }), { times: 1 });
+  const lateLinks = Promise.withResolvers<void>();
+  const fuzzy = Promise.withResolvers<void>();
+  await page.route('**/js/fuse.js', (route) => fuzzy.promise.then(() => route.continue()), { times: 1 });
+  await page.route('**/js/symbolLinks.json', (route) => lateLinks.promise.then(() => route.fulfill({ json: [link] })), {
+    times: 1,
+  });
+  // Count data() calls, since Pagefind can serve repeated reads from its own cache.
+  await page.route(
+    '**/pagefind/pagefind.js',
+    (route) =>
+      route.fulfill({
+        contentType: 'text/javascript',
+        body: `import { search as run } from './pagefind.js?real';
+          const ready = new Promise(resolve => addEventListener('show-excerpt', resolve, { once: true }));
+          let reads = 0;
+          export async function search(q, options) {
+            const response = await run(q, options);
+            for (const hit of response.results) {
+              const load = hit.data;
+              hit.data = () => {
+                document.body.dataset.reads = ++reads;
+                return ready.then(load);
+              };
+            }
+            return response;
+          }`,
+      }),
+    { times: 1 },
+  );
   await page.route(
     '**/js/symbols.json',
     (route) => route.fulfill({ json: [{ ...link, module: 'jsonlite', signature: 'proc intentionally()' }] }),
     { times: 1 },
   );
   await page.goto('/?q=intentionally');
+  await links.first().focus();
+  await page.keyboard.press('Tab');
+  const repo = page.locator('[data-package=canvas] .repo');
+  const visibleFocus = () =>
+    repo.evaluate((a) => {
+      const { top, bottom, left, width } = a.getBoundingClientRect();
+      const target = document.elementFromPoint(left + width / 2, bottom - 1);
+      return a.matches(':focus-visible') && top >= 0 && bottom <= innerHeight && a.contains(target);
+    });
+  // Place the focused link at the bottom before another card and then the excerpt arrive.
+  const bottom = await repo.evaluate((a) => a.getBoundingClientRect().bottom);
+  await page.setViewportSize({ width: viewport.width, height: Math.ceil(bottom) + 1 });
+  assert(await visibleFocus());
+  lateLinks.resolve();
+  await page.locator('[data-package=jsonlite]').waitFor();
+  assert(await visibleFocus());
+  assert.equal(await page.locator('body').getAttribute('data-reads'), '1');
+  // Open the tray without moving focus and place the link just above it.
+  await page.evaluate(() => {
+    document.querySelector<HTMLButtonElement>('[data-compare=canvas]')!.click();
+    scrollBy(0, document.getElementById('compare-tray')!.getBoundingClientRect().height);
+  });
+  assert(await page.locator('#compare-tray').isVisible());
+  assert(await visibleFocus());
+  await page.evaluate(() => dispatchEvent(new Event('show-excerpt')));
+  await page.locator('.excerpt').waitFor();
+  assert(await visibleFocus());
+  await page.keyboard.press('Shift+Tab');
+  await page.setViewportSize(viewport);
+  const selected = await page.locator('.excerpt').evaluate((p) => {
+    const selection = getSelection()!;
+    selection.selectAllChildren(p);
+    return selection.toString();
+  });
+  assert.match(selected, /intentionally/);
+  fuzzy.resolve();
   const order = async () => {
     await status.filter({ hasText: '2 results' }).waitFor();
     assert.deepEqual(await page.locator('.card h2').allTextContents(), ['jsonlite', 'canvas']);
     assert.equal(await page.locator('.card-footer a').first().getAttribute('href'), link.url);
   };
   await order();
+  assert.equal(await page.evaluate(() => getSelection()?.toString()), selected);
+  assert.equal(await page.locator(':focus').getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
+  assert.equal(await page.locator('body').getAttribute('data-reads'), '1');
+  await page.locator('#compare-tray button').click();
   await page.locator('a[data-view=api]').click();
   await page.locator('.symbol').first().waitFor();
   await page.locator('a[data-view=packages]').click();
