@@ -21,7 +21,7 @@ const suggestions = [
   ['json', 'html'],
 ];
 
-export function homePage(count: number, data: Rankings, symbols: number) {
+export function homePage(count: number, data: Rankings, symbols: number, highlights = false) {
   return `
   <h1 class="visually-hidden">Nim packages</h1>
   <form class="search" role="search" action="/">
@@ -41,6 +41,7 @@ export function homePage(count: number, data: Rankings, symbols: number) {
       .join('')}
   </div>
   <div class="discover-tools">
+    ${highlights ? '<a class="year-link" href="/years/2026-review.html">Explore the State of Nim 2026 →</a>' : ''}
     <details id="filter-panel">
       <summary>Filters<span id="filter-count"></span></summary>
       <form class="discover-fields" id="filters">

@@ -41,7 +41,7 @@ addEventListener('DOMContentLoaded', () => {
   });
   let current = location.pathname;
   if (current.startsWith('/docs/')) current = '/docs/';
-  if (current.startsWith('/analytics/')) current = '/analytics.html';
+  if (current.startsWith('/analytics/') || current.startsWith('/years/')) current = '/analytics.html';
   for (const link of nav.querySelectorAll('a')) {
     if (link.getAttribute('href') === current) link.setAttribute('aria-current', 'page');
   }

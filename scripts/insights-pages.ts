@@ -13,7 +13,7 @@ import { groupStatistics, reportData, type InsightsContext, type Group } from '.
 import type { Registration } from './insights-registry.ts';
 import type { Activity } from './packages.ts';
 
-type ReportContext = InsightsContext & { categories: Set<string> };
+type ReportContext = InsightsContext & { categories: Set<string>; annual?: ReturnType<typeof reportData> };
 type Cell = number | string | null | undefined;
 interface Report {
   date: string;
@@ -488,7 +488,7 @@ function reportBody(ctx: ReportContext, start: string, end: string, year: number
     perMonth,
     trend,
     nimonyProjects,
-  } = reportData(ctx, start, end, year);
+  } = year === 2026 && ctx.annual ? ctx.annual : reportData(ctx, start, end, year);
   const rising = reportRanking(ctx, start, end, year);
   const packageName = (name: string) => {
     const pkg = byId.get(name);
@@ -600,7 +600,13 @@ function reportBody(ctx: ReportContext, start: string, end: string, year: number
 
 export function reports(ctx: ReportContext, annual: boolean) {
   const { day, registry, events } = ctx;
-  const earliest = [registry.summary.since, events[0]?.date, ...ctx.revivals.map(([, date]) => date), day]
+  const earliest = [
+    registry.summary.since,
+    events[0]?.date,
+    ...ctx.revivals.map(([, date]) => date),
+    day,
+    annual && ctx.annual ? '2026-12-31' : '',
+  ]
     .filter(Boolean)
     .sort()[0];
   const next = new Date(day).getUTCDay();
@@ -616,14 +622,23 @@ export function reports(ctx: ReportContext, annual: boolean) {
     const { html, description } = reportBody(ctx, start, end, year);
     const url = `/${folder}/${key}.html`,
       title = label + ' · ' + key;
-    const body = `<p>${link('/' + folder + '/', 'Archive')} · ${start} – ${end} UTC</p>` + html;
+    const highlights =
+      year === 2026 && ctx.annual
+        ? '<div class="ix-range"><nav aria-label="State of Nim 2026"><a href="/years/2026-review.html">Highlights</a><a href="/years/2026.html" aria-current="page">Full report</a></nav></div>'
+        : '';
+    const body = highlights + `<p>${link('/' + folder + '/', 'Archive')} · ${start} – ${end} UTC</p>` + html;
     insightsPage(url, title, description, body);
     items.push({ date: end, title, url, description });
     end = shift(start, -1);
   }
   const years = Map.groupBy(items, (item) => item.date.slice(0, 4));
   const list = (rows: Report[]) =>
-    rows.map((item) => `<li>${link(item.url, item.title)}<span>${esc(item.description)}</span></li>`).join('');
+    rows
+      .map(
+        (item) =>
+          `<li>${link(item.url, item.title)}<span>${item.url === '/years/2026.html' && ctx.annual ? link('/years/2026-review.html', 'Explore highlights →') + ' · ' : ''}${esc(item.description)}</span></li>`,
+      )
+      .join('');
   const subscriptions = ctx.feeds && !annual ? feeds('/feed/weekly') : '';
   insightsPage(
     '/' + folder + '/index.html',

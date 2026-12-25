@@ -32,6 +32,8 @@ restore_snapshot() {
   if [[ -z "$blob" ]]; then
     if [[ "$dest" == .cache/docs.json ]]; then
       echo "Missing published documentation on gh-pages." >&2
+    elif [[ "$name" == review-2026.json ]]; then
+      echo "Missing 2026 review on gh-pages." >&2
     else
       echo "Missing published history on gh-pages. Use NIMDIR_RESET_HISTORY=1 only for an intentional reset." >&2
     fi
@@ -42,6 +44,8 @@ restore_snapshot() {
     if [[ "$name" == *.gz ]]; then gzip -dc; else cat; fi > "$dest.tmp"
   if [[ "$dest" == .build/restored-stats.json ]]; then
     jq -e '.history | type=="object" and length>0' "$dest.tmp" >/dev/null
+  elif [[ "$name" == review-2026.json ]]; then
+    jq -e '(.day | startswith("2026-")) and (.closed | type=="boolean")' "$dest.tmp" >/dev/null
   else
     jq -e '.schema == 1 and (.projects | type=="array" and length>0)' "$dest.tmp" >/dev/null
   fi
@@ -56,5 +60,8 @@ elif jq -e '.tree | any(.path == "stats.json.gz")' <<< "$tree" >/dev/null; then
   restore_snapshot stats.json.gz .build/restored-stats.json
 else
   restore_snapshot stats.json .build/restored-stats.json
+fi
+if [[ ${1:-} != --docs-only && ${NIMDIR_AS_OF:-} > 2027-01-01 ]]; then
+  restore_snapshot review-2026.json .build/restored-review.json
 fi
 echo "$pages"

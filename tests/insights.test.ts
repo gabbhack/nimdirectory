@@ -27,6 +27,8 @@ import { beginPages } from '../scripts/site.ts';
 import { parsePackages, type PackageRecord, type Activity } from '../scripts/packages.ts';
 import { buildCompare, type FeaturedPackage } from '../scripts/compare.ts';
 import { buildDiscovery } from '../scripts/discover.ts';
+import { decodeReview, reviewData } from '../scripts/review-model.ts';
+import { crown } from '../scripts/review-charts.ts';
 
 const day = '2026-03-01';
 const lib = { name: 'lib', url: 'https://github.com/Team/lib.git', tags: ['old'] };
@@ -444,4 +446,53 @@ test('registry replay validates change records and UTC dates before indexing', (
   assert.throws(() => decodeRegistry({ ...registry, skipped: -1 }));
   assert.throws(() => decodeRegistry({ ...registry, events: [{ ...events[0], day: '2026-02-29' }] }));
   assert.throws(() => decodeRegistry({ ...registry, events: [{ ...events[0], changed: [{}] }] }));
+});
+
+test('2026 highlights align both calendar windows and close once without replacing the December catalogue', () => {
+  const events = registryEvents([
+    ['2024-01-01', [lib]],
+    ['2025-12-26', [lib, { ...lib, name: 'extra' }]],
+    ['2026-12-01', [lib, { ...lib, name: 'new' }]],
+  ]);
+  const releases = [
+    '2025-12-24',
+    '2025-12-25',
+    '2026-12-01',
+    '2026-12-23',
+    '2026-12-23',
+    '2026-12-24',
+    '2026-12-31',
+    '2027-01-01',
+  ].map((date, i) => ({ tag: String(i), date }));
+  const p = fixture({ ...lib, activity: { repoId: 1, releases: mergeReleases(releases, []) } });
+  const build = (day: string, saved?: ReturnType<typeof reviewData>) => {
+    const packages = [p, fixture({ name: day.startsWith('2026') ? 'new' : 'jan', nimMin: '2.0' })];
+    const ctx = calculateInsights(
+      { packages, day, stats: { history: {}, observed: 1 } },
+      indexRegistry({ events }, day),
+    );
+    return reviewData(ctx, reportData(ctx, '2026-01-01', day < '2027' ? day : '2026-12-31', 2026), saved);
+  };
+  const open = build('2026-12-24');
+  assert(open);
+  assert.deepEqual(open.streak, { start: '2026-12-23', end: '2026-12-24', days: 2, peak: '2026-12-23', most: 2 });
+  assert.deepEqual(open.releases[11], [1, 4]);
+  assert.deepEqual(open.registry?.months[11], [0, 1]);
+  assert.equal(open.cohorts.at(-1)?.two, 1);
+  assert.deepEqual(open.older, ['lib']);
+  assert.deepEqual(open.recent, ['new']);
+  assert.throws(() => decodeReview({ ...open, day: '2027-01-01' }));
+  assert.throws(() => decodeReview({ ...open, older: ['../outside'] }));
+  assert.throws(() => decodeReview({ ...open, older: open.recent }));
+  const closed = build('2027-01-01', open);
+  assert(closed?.closed);
+  assert.deepEqual(closed.releases[11], [2, 5]);
+  assert.deepEqual(closed.registry?.months[11], [1, 1]);
+  assert.deepEqual(closed.recent, open.recent);
+  assert.equal(build('2027-02-01', closed), closed);
+  assert.equal(build('2027-02-01'), undefined);
+  const svg = crown(closed, new Set(['lib']));
+  assert.equal(svg.match(/<rect /g)?.length, 2);
+  assert.match(svg, /href="\/pkg\/lib.html"/);
+  assert.doesNotMatch(svg, /new.html/);
 });
