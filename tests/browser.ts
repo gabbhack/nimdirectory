@@ -70,9 +70,15 @@ try {
     performance.getEntriesByType('resource').map((r) => new URL(r.name).pathname),
   );
   assert.equal(await $('head link[rel="preload"][as="fetch"][href="/js/initial.json"]').count(), 1);
-  const searchModules = ['/js/docs-search.js', '/js/package-id.js'];
+  // Compare must handle clicks as soon as search inserts the first cards.
+  const startup = $('script[src="/js/compare.js"], script[src="/js/search.js"]');
+  assert.deepEqual(await startup.evaluateAll((scripts) => scripts.map((s) => s.getAttribute('src'))), [
+    '/js/compare.js',
+    '/js/search.js',
+  ]);
+  const searchModules = ['/js/search.js', '/js/docs-search.js', '/js/package-id.js'];
   for (const file of searchModules) assert.equal(await $(`head link[rel="modulepreload"][href="${file}"]`).count(), 1);
-  for (const file of ['/js/initial.json', '/js/search.js', ...searchModules]) {
+  for (const file of ['/js/initial.json', ...searchModules]) {
     assert.equal(homeFiles.filter((path) => path === file).length, 1, file);
   }
   const exampleFiles = ['/js/discover.js', '/js/discover-examples.js', '/js/examples.json'];

@@ -57,9 +57,10 @@ export async function render(catalog: Snapshot) {
     {
       fullTitle: true,
       style: '/css/discover.css',
-      script: '/js/search.js',
       head:
-        '<link rel="modulepreload" href="/js/docs-search.js">' + '<link rel="modulepreload" href="/js/package-id.js">',
+        '<link rel="modulepreload" href="/js/search.js">' +
+        '<link rel="modulepreload" href="/js/docs-search.js">' +
+        '<link rel="modulepreload" href="/js/package-id.js">',
     },
   );
   page(
