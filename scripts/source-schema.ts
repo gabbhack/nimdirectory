@@ -79,6 +79,7 @@ export const decodeRows = Schema.decodeUnknownSync(
       nimony: Schema.optional(Schema.Boolean),
       readme: Schema.optional(file),
       manifest: Schema.optional(file),
+      manifestLookupFailed: Schema.optional(Schema.Boolean),
       github: Schema.optional(github),
       release: Schema.optional(Schema.NullOr(latestRelease)),
       pnakTag: text,

@@ -1,9 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { Effect, Layer } from 'effect';
-import { Http, HttpError, maxBytes } from '../scripts/files.ts';
-import { decodeSources, enrichRaw, loadRegistry, sourceCache } from '../scripts/sources.ts';
+import { sourceLayer, Sources } from '../scripts/build.ts';
+import { projects } from '../scripts/docs-worker.ts';
+import { Http, HttpError, httpLive, maxBytes } from '../scripts/files.ts';
+import type { Stats } from '../scripts/history.ts';
+import { prepareCatalog } from '../scripts/prepare.ts';
+import { decodeSources, enrichRaw, includeSource, loadRegistry, sourceCache } from '../scripts/sources.ts';
 
 test('validate saved files and derive trusted URLs while preserving old monorepo paths', () => {
   const fixture = decodeSources(JSON.parse(readFileSync('tests/packages.json', 'utf8')));
@@ -28,6 +34,7 @@ test('validate saved files and derive trusted URLs while preserving old monorepo
     [{ ...row, name: '../demo' }],
     [{ ...row, source: { path: '../lib/' } }],
     [{ ...row, manifest: { name: '../test' } }],
+    [{ ...row, manifestLookupFailed: 'true' }],
     [{ ...row, stars: -1 }],
     [{ ...row, readme: { ...row.readme, text: 'x'.repeat(maxBytes + 1) } }],
     [{ ...row, github: { id: 1 } }],
@@ -62,6 +69,53 @@ const topicProject = (name: string) => ({
   private: false,
   archived: false,
   fork: false,
+});
+
+test('a failed unlisted lookup defers adoption on collection and replay without publishing the project', async (t) => {
+  const cwd = process.cwd();
+  const env = process.env;
+  const root = mkdtempSync(join(tmpdir(), 'nim-unlisted-'));
+  t.after(() => {
+    process.chdir(cwd);
+    process.env = env;
+    rmSync(root, { recursive: true, force: true });
+  });
+  process.env = { ...env, NIMDIR_GITHUB: '0' };
+  let manifest: Response;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) => {
+    if (url.endsWith('packages.json')) return Response.json([{ name: 'lib' }]);
+    if (url.includes('/search/repositories')) return Response.json({ items: [topicProject('app')] });
+    if (url.endsWith('/app.nimble')) return manifest;
+    return new Response(null, { status: 404 });
+  });
+  const load = Effect.flatMap(Sources, (s) => s.load);
+  const observe = async (day: string, response: Response, previous?: Stats) => {
+    process.chdir(mkdtempSync(join(root, day)));
+    manifest = response;
+    const asOfUtc = day + 'T00:00:00Z';
+    const live = sourceLayer({ mode: 'collect', asOfUtc, origin: 'https://directory.example', github: false });
+    const rows = await Effect.runPromise(Effect.provide(load, live));
+    const catalog = await Effect.runPromise(prepareCatalog(rows, asOfUtc, previous, false));
+    const replay = decodeSources(JSON.parse(readFileSync('.cache/sources.json', 'utf8')));
+    assert.deepEqual(await Effect.runPromise(prepareCatalog(replay, asOfUtc, previous, false)), catalog);
+    return { ...catalog, scheduled: projects(replay).map((p) => p.id) };
+  };
+  const sunday = await observe('2026-12-27', new Response('requires "lib"'));
+  assert.deepEqual(sunday.scheduled, ['nimony~team~app']);
+  assert.equal(sunday.stats.packages?.lib.weekly?.at(-1)?.[1], 1);
+  const monday = await observe('2026-12-28', new Response(null, { status: 503 }), sunday.stats);
+  assert.deepEqual(
+    monday.packages.map((p) => p.id),
+    ['lib'],
+  );
+  assert.deepEqual(monday.scheduled, []);
+  assert.deepEqual(monday.stats.registry?.at(-1), ['2026-12-28', 1, 0]);
+  assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+  const tuesday = await observe('2026-12-29', new Response('requires "lib"'), monday.stats);
+  assert.deepEqual(tuesday.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+  const absent = await observe('2026-12-28', new Response(null, { status: 404 }), sunday.stats);
+  assert.deepEqual(absent.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
 });
 
 test('preserve fresh topic matches and recover only missing discovery data in either topic order', async (t) => {
@@ -136,13 +190,66 @@ test('interruption stops topic discovery without starting the next search', asyn
   assert.equal(calls, 2);
 });
 
+test('raw files try alternative names only after a 404, including Nimony and README files', async (t) => {
+  const project = { name: 'demo', method: 'git', url: 'https://codeberg.org/owner/demo', nimony: true, unlisted: true };
+  let status = 200;
+  const calls: string[] = [];
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) => {
+    const name = url.split('/').at(-1) ?? '';
+    calls.push(name);
+    if (name === 'README.md') return new Response(null, { status: 404 });
+    if (name === 'readme.md') return new Response(null);
+    if (name === 'demo.nimk') return new Response('compiler = "nimony"');
+    return new Response('', { status });
+  });
+  for (status of [200, 404, 503]) {
+    calls.length = 0;
+    const [pkg] = decodeSources([project]);
+    await Effect.runPromise(Effect.provide(enrichRaw([pkg], new Map()), httpLive));
+    assert.deepEqual(calls, ['demo.nimble', ...(status === 404 ? ['demo.nimk'] : []), 'README.md', 'readme.md']);
+    assert.deepEqual(pkg.readme, { name: 'readme.md', text: '' });
+    assert.equal(includeSource(pkg), status !== 503);
+    assert.equal(pkg.manifest?.name, status === 503 ? undefined : status === 404 ? 'demo.nimk' : 'demo.nimble');
+    if (status === 200) {
+      const {
+        packages: [demo],
+      } = await Effect.runPromise(prepareCatalog([pkg], '2026-12-24T00:00:00Z', undefined, false));
+      assert.equal(demo.hasManifest, true);
+      assert.equal(demo.declaredDirect, 0);
+    }
+  }
+});
+
+test('failed raw reads preserve dated and legacy cache entries without observing a new graph', async (t) => {
+  const now = '2026-12-24T00:00:00Z';
+  const project = { name: 'demo', method: 'git', url: 'https://codeberg.org/owner/demo' };
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async () => {
+    throw new DOMException('Timed out', 'TimeoutError');
+  });
+  for (const observedAt of ['2026-12-23T00:00:00Z', undefined, now]) {
+    const [pkg] = decodeSources([project]);
+    const manifest = { name: 'demo.nimble', text: 'requires "lib"', observedAt };
+    const old = sourceCache([{ ...pkg, manifest }]);
+    await Effect.runPromise(Effect.provide(enrichRaw([pkg], old), httpLive));
+    const {
+      packages: [demo],
+      stats,
+    } = await Effect.runPromise(prepareCatalog(decodeSources([pkg]), now, undefined, false));
+    assert.deepEqual(demo.requires, ['lib']);
+    assert.equal(demo.cachedManifestAt, observedAt ?? null);
+    assert.equal(stats.coverage?.manifests, 0);
+    assert.equal(stats.packages?.demo.graph, undefined);
+  }
+});
+
 test('failure of one raw file never rolls back a confirmed deletion of its sibling', async (t) => {
   const [pkg] = decodeSources([{ name: 'demo', method: 'git', url: 'https://codeberg.org/owner/demo' }]);
   const readme = { name: 'README.md', text: 'cached', observedAt: '2026-01-01T00:00:00Z' };
   const old = sourceCache([{ ...pkg, readme, manifest: { name: 'demo.nimble', text: 'old' } }]);
   const client = Layer.succeed(Http, {
-    get: (url) =>
-      url.endsWith('.nimble') ? Effect.succeed('') : Effect.fail(new HttpError({ message: 'Temporary outage' })),
+    get: (url) => Effect.fail(new HttpError({ status: url.endsWith('.nimble') ? 404 : 503, message: 'Unavailable' })),
   });
   t.mock.method(console, 'warn', () => {});
   await Effect.runPromise(Effect.provide(enrichRaw([pkg], old), client));

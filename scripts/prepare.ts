@@ -1,7 +1,7 @@
 import { Effect } from 'effect';
 import { statistics } from './statistics.ts';
-import { repository, resolveRepos, webUrl } from './sources.ts';
-import { dependencyUrl, parseDependency, parsePackages } from './packages.ts';
+import { includeSource, repository, resolveRepos, webUrl } from './sources.ts';
+import { dependencyUrl, packageId, parseDependency, parsePackages } from './packages.ts';
 import { type Stats, updatePackageHistory, validateHistory } from './history.ts';
 import type { SourcePackage } from './sources.ts';
 import type { SourceFile } from './files.ts';
@@ -138,6 +138,10 @@ export function prepare(pkg: SourcePackage, asOfUtc?: string): PackageRecord {
       .trim(),
   );
   const manifestName = pkg.manifest?.name || '';
+  const hasManifest = pkg.manifest?.text != null;
+  const observedAt = pkg.manifest?.observedAt;
+  const cached = pkg.manifestLookupFailed || (observedAt !== undefined && observedAt !== asOfUtc);
+  const nimony = pkg.nimony || tags.some((tag) => /^(nimony|nim[ -]?3)$/.test(tag));
   const tag = manifestName.endsWith('.nimk') && /^v?\d+(?:\.\d+){1,3}$/.test(pkg.pnakTag ?? '') ? pkg.pnakTag : '';
   const pnakUrl =
     source.repo && !source.path && (manifestName.endsWith('.nimble') || tag) ? url + (tag ? `#${tag}` : '') : '';
@@ -155,10 +159,8 @@ export function prepare(pkg: SourcePackage, asOfUtc?: string): PackageRecord {
     kind,
     nimRequirement,
     nimMin,
-    nimony:
-      pkg.nimony ||
-      manifest.compiler?.toLowerCase() === 'nimony' ||
-      tags.some((tag) => /^(nimony|nim[ -]?3)$/.test(tag)),
+    nimony: nimony || manifest.compiler?.toLowerCase() === 'nimony',
+    cachedCompiler: hasManifest && cached && !nimony,
     dependencies,
     tags,
     description: pkg.description || manifest.description,
@@ -170,8 +172,9 @@ export function prepare(pkg: SourcePackage, asOfUtc?: string): PackageRecord {
     requires: manifest.requires,
     manifest: fileUrl(pkg.manifest),
     manifestName: pkg.manifest?.name,
-    cachedManifestAt: pkg.manifest?.observedAt === asOfUtc ? undefined : pkg.manifest?.observedAt,
-    hasManifest: pkg.manifest?.text != null,
+    manifestLookupFailed: pkg.manifestLookupFailed,
+    cachedManifestAt: hasManifest && cached ? (observedAt ?? null) : undefined,
+    hasManifest,
     summary: summary.length > 200 ? summary.slice(0, 199).join('') + '…' : summary.join(''),
     pnakUrl,
     missingRepo: pkg.missingRepo,
@@ -225,16 +228,21 @@ export async function checkDependencies<T extends PackageRecord>(packages: T[], 
 }
 
 export const prepareCatalog = Effect.fnUntraced(function* (
-  rows: SourcePackage[],
+  sources: SourcePackage[],
   asOfUtc: string,
   previous: Stats | undefined,
   online: boolean,
 ) {
   const day = asOfUtc.slice(0, 10);
+  const rows = sources.filter(includeSource);
+  const unavailable = sources
+    .filter((p) => p.manifestLookupFailed && !includeSource(p))
+    .map((p) => prepare(p, asOfUtc));
   const { activities, stats } = yield* Effect.tryPromise((signal) => statistics(rows, day, previous, online, signal));
   console.log(`Preparing ${rows.length} records…`);
   let packages = parsePackages(
     rows.map((pkg) => prepare({ ...pkg, activity: pkg.github && activities.get(pkg.github.id) }, asOfUtc)),
+    unavailable,
   );
   if (!packages.length) throw Error('No packages to publish');
   if (online) {
@@ -247,7 +255,7 @@ export const prepareCatalog = Effect.fnUntraced(function* (
   // Pagefind uses canonical ASCII ID positions, independently of registry order.
   packages.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   const byId = new Map(packages.map((p) => [p.id, p]));
-  const result = updatePackageHistory({ packages, byId, stats, day });
+  const result = updatePackageHistory({ packages, byId, stats, day, unlistedFailures: unavailable.map(packageId) });
   validateHistory(previous, result.stats, day);
   return { packages: result.packages, stats: result.stats };
 });

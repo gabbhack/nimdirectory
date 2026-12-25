@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { isLegacy, isSnapshot } from './history-schema.ts';
 import { readFileSync } from 'node:fs';
-import type { Package, Release } from './packages.ts';
+import { type Package, type Release, uncertainManifest } from './packages.ts';
 import type { summarize } from './maintenance.ts';
 import type { StarArchive } from './star-events.ts';
 
@@ -35,6 +35,7 @@ export interface Stats {
   observed: number;
   archive?: StarArchive;
   packages?: Record<string, { nimonySince?: string; weekly?: PackageRow[]; graph?: GraphRow[] }>;
+  hiddenDependencies?: Record<string, string[]>;
   registry?: [date: string, registered: number, nimony: number][];
   compilers?: [date: string, versions: Counts][];
   categories?: [date: string, tags: Counts][];
@@ -121,6 +122,7 @@ export function consumers(pkg: Package, byId: ReadonlyMap<string, Package>, cuto
 
 interface HistoryContext {
   packages: Package[];
+  unlistedFailures?: string[];
   byId: Map<string, Package>;
   stats: Stats;
   day: string;
@@ -154,16 +156,53 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     resolved: 0,
     maintenance: 0,
   };
-  // An unreadable or stale manifest must not lock a spurious change into the first sample of the week.
+  const previous: Record<string, string[]> = Object.assign(Object.create(null), context.stats.hiddenDependencies);
+  const hidden: Record<string, string[]> = Object.create(null);
   const uncertain = new Set<string>();
-  for (const pkg of context.packages) {
-    const unreadable = pkg.manifestName && !pkg.hasManifest;
-    if (!unreadable && pkg.cachedManifestAt === undefined) continue;
-    const previous = packageHistory[pkg.id]?.graph?.at(-1)?.[1] ?? [];
-    const cached = dependencyIds(pkg);
-    for (const id of previous) if (!cached.has(id)) uncertain.add(id);
-    for (const id of cached) if (!previous.includes(id)) uncertain.add(id);
+  function absentIds(ids: string[]) {
+    return Map.groupBy(
+      ids.filter((id) => !byId.has(id)),
+      (id) => id.toLowerCase(),
+    );
   }
+  // Either end of an edge can change ID. Match GitHub names without case and aliases exactly.
+  function formerIds(id: string, absent: Map<string, string[]>) {
+    const candidates = (name: string) => absent.get(name.toLowerCase()) ?? [];
+    const pkg = byId.get(id);
+    const former = pkg?.aliases.filter((alias) => candidates(alias).includes(alias)) ?? [];
+    const repo = /^https:\/\/github\.com\/([^/]+)\/([^/]+)$/.exec(pkg?.url ?? '');
+    if (id.startsWith('nimony~')) former.push(...candidates(id), ...candidates(id.split('~')[2]));
+    else if (repo && !pkg?.subdir) former.push(...candidates(`nimony~${repo[1]}~${repo[2]}`));
+    return former;
+  }
+  let absentConsumers: Map<string, string[]> | undefined;
+  // A cached requirement may resolve for the first time after its library is registered.
+  function deferChanges(consumer: string, pending = new Set<string>()) {
+    for (const id of previous[consumer] ?? []) pending.add(id);
+    absentConsumers ??= absentIds([...Object.keys(packageHistory), ...Object.keys(previous)]);
+    for (const id of formerIds(consumer, absentConsumers)) {
+      for (const target of previous[id] ?? []) pending.add(target);
+      for (const target of packageHistory[id]?.graph?.at(-1)?.[1] ?? []) pending.add(target);
+    }
+    for (const id of packageHistory[consumer]?.graph?.at(-1)?.[1] ?? []) {
+      uncertain.add(id);
+      pending.delete(id);
+    }
+    for (const id of pending) uncertain.add(id);
+    if (pending.size) hidden[consumer] = [...pending].sort();
+  }
+  for (const id of context.unlistedFailures ?? []) deferChanges(id);
+  for (const pkg of context.packages) {
+    if (uncertainManifest(pkg)) {
+      // Even a matching cache can predate a confirmed deletion, which has no graph row.
+      const cached = dependencyIds(pkg);
+      for (const id of pkg.uncertainDependencies ?? []) cached.add(id);
+      deferChanges(pkg.id, cached);
+    } else {
+      for (const id of pkg.uncertainDependencies ?? []) uncertain.add(id);
+    }
+  }
+  const absentTargets = absentIds([...uncertain]);
   let nimony = 0,
     registered = 0;
   const packages = context.packages.map((pkg) => {
@@ -189,7 +228,8 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     packageHistory[pkg.id] = saved;
     if (pkg.nimony) saved.nimonySince ??= day;
     const adoption = consumers(pkg, byId, cutoff, day);
-    if (!saved.weekly?.length || !uncertain.has(pkg.id)) {
+    const deferred = uncertain.has(pkg.id) || (absentTargets.size > 0 && formerIds(pkg.id, absentTargets).length > 0);
+    if (!saved.weekly?.length || !deferred) {
       const sameMethod = saved.weekly?.at(-1)?.[4] === method;
       saved.weekly = record(
         saved.weekly,
@@ -201,7 +241,13 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       coverage.manifests++;
       coverage.dependencies += pkg.declaredDirect;
       coverage.resolved += pkg.resolvedDirect;
-      const ids = [...dependencyIds(pkg)].sort();
+      const resolved = dependencyIds(pkg);
+      if (pkg.uncertainDependencies) {
+        // A new consumer can name a library before its first successful resolution.
+        const missing = [...new Set(pkg.uncertainDependencies)].filter((id) => !resolved.has(id));
+        if (missing.length) hidden[pkg.id] = missing.sort();
+      }
+      const ids = [...resolved].sort();
       const last = saved.graph?.at(-1);
       if (
         !last ||
@@ -221,6 +267,8 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
       externalOwners: adoption.owners,
     };
   });
+  if (Object.keys(hidden).length) stats.hiddenDependencies = hidden;
+  else delete stats.hiddenDependencies;
   stats.registry = record(stats.registry, [day, registered, nimony]);
   stats.compilers = record(stats.compilers, [day, compilers], month);
   stats.categories = record(stats.categories, [day, categories], week);
