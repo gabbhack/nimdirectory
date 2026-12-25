@@ -127,6 +127,7 @@ export const review2026 = {
 export const recent = review2026.cohorts[4].total;
 export const older = review2026.registry.size - recent;
 export const packages = review2026.registry.size + nimony.length;
+export const nimonyEdges = nimony.flatMap(({ id, dependencies }) => dependencies.map((to) => [id, to] as const));
 
 export const reviewRegistryCommit = '7abc7b580ea8feafbe12b4a1373960da0bd38f90';
 
