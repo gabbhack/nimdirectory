@@ -16,8 +16,8 @@ Nimble: `nimble install retroui` · Atlas: `atlas use retroui`
 - Owner: foxoman
 - Author: Sultan Al Isaiee (@foxoman) &lt;sultan@foxoman.net>
 - Stable release: v0.99.49
-- Latest tag: v0.99.49
-- Development manifest: 0.99.49
+- Latest tag: v0.99.50
+- Development manifest: 0.99.50
 - Requires Nim: >= 2.4.4
 - Last commit date: 2026-12-25
 - Stars: 31
@@ -205,7 +205,7 @@ The computer | Retro Files •, Retro Task Manager, Retro DNS •, Dhakira
 
 Sound, video, the web | Ramsa TV •, Retro Podcast •, Retro Music •, Now Playing, Retro Navigator •, Retro Communicator
 
-On a phone | Dial •, Retro Tasks, Grow, Reel
+On a phone | Dial •, Retro Tasks, Grow, Reel, Keys, a keyboard
 
 To learn from | Hello, 7GUIs, the Control Gallery •, the system's calls
 

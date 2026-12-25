@@ -8,7 +8,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimlsp](https://nimble.eu.org/pkg/nimlsp.md): Language Server Protocol implementation for Nim · stable v0.4.8 · Nim >= 1.0.0
 - [nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md): The Nim language server implementation (based on nimsuggest) · stable v1.18.0 · Nim >= 2.4.4
 - [paravim](https://nimble.eu.org/pkg/paravim.md): An embedded text editor for paranim games · Nim >= 1.2.6
-- [ned](https://nimble.eu.org/pkg/ned.md): A fast, safe code editor and Nim IDE for Termux and Linux · stable v6.59.0 · Nim >= 2.2.0
+- [ned](https://nimble.eu.org/pkg/ned.md): A fast, safe code editor and Nim IDE for Termux and Linux · stable v6.60.1 · Nim >= 2.2.0
 - [snip](https://nimble.eu.org/pkg/snip.md): Text editor to speed up testing code snippets · stable v0.2.2 · Nim >= 0.17.3
 - [pvim](https://nimble.eu.org/pkg/pvim.md): A vim-based editor · Nim >= 1.2.6
 - [nimium](https://nimble.eu.org/pkg/nimium.md): Browser-based IDE for Nim (with first-class AI chat integration) · stable v1.0.0 · Nim >= 2.2.12

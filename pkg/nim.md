@@ -18,7 +18,7 @@ Nimble: `nimble install nim` · Atlas: `atlas use nim`
 - Aliases: compiler
 - Latest tag: v2.4.4
 - Last commit date: 2026-12-25
-- Stars: 18370
+- Stars: 18372
 - Documentation: unavailable
 
 Tags: [library](https://nimble.eu.org/categories/library.md), [compiler](https://nimble.eu.org/categories/compiler.md)

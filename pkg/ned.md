@@ -15,11 +15,11 @@ Nimble: `nimble install ned` · Atlas: `atlas use ned`
 - License: MIT
 - Owner: foxoman
 - Author: Sultan Al Isaiee (@foxoman) &lt;sultan@foxoman.net>
-- Stable release: v6.59.0
-- Latest tag: v6.59.0
-- Development manifest: 6.59.0
+- Stable release: v6.60.1
+- Latest tag: v6.60.1
+- Development manifest: 6.60.1
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-21
+- Last commit date: 2026-12-25
 - Stars: 36
 - Documentation: unavailable
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[ned](https://nimble.eu.org/pkg/ned.md) | Selected | v6.59.0 | >= 2.2.0 | MIT | 2026-12-21 | 0
+[ned](https://nimble.eu.org/pkg/ned.md) | Selected | v6.60.1 | >= 2.2.0 | MIT | 2026-12-25 | 0
 [nimium](https://nimble.eu.org/pkg/nimium.md) | #editor | v1.0.0 | >= 2.2.12 | MIT | 2026-12-10 | 0
 [moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [nimrad](https://nimble.eu.org/pkg/nimrad.md) | #ide | — | >= 2.4.0 | MIT | 2026-12-24 | 0
@@ -67,7 +67,7 @@ sultan@foxoman.net
 
 Contents
 
-- What's new in 6.59 · 6.58.1 · 6.58 · 6.57 · 6.56.1 · 6.56 · 6.55 · 6.54 · 6.53 · 6.52.1 · 6.52 · 6.51 · 6.50 · 6.49 · 6.48 · 6.47.1 · 6.47 · 6.46 · 6.45 · 6.44 · 6.43.1 · 6.43 · 6.42.1 · 6.42 · 6.41.1 · 6.41 · 6.40 · 6.39 · 6.38 · 6.37 · 6.36 · 6.35 · 6.34 · 6.33 · 6.32 · older releases
+- What's new in 6.60.1 · 6.60 · 6.59 · 6.58.1 · 6.58 · 6.57 · 6.56.1 · 6.56 · 6.55 · 6.54 · 6.53 · 6.52.1 · 6.52 · 6.51 · 6.50 · 6.49 · 6.48 · 6.47.1 · 6.47 · 6.46 · 6.45 · 6.44 · 6.43.1 · 6.43 · 6.42.1 · 6.42 · 6.41.1 · 6.41 · 6.40 · 6.39 · 6.38 · 6.37 · 6.36 · 6.35 · 6.34 · 6.33 · 6.32 · older releases
 
 - Features
 
@@ -79,14 +79,28 @@ Contents
 
 - Contributing
 
-What's new in 6.59
+What's new in 6.60.1
 
-Plugins hear clicks (#15, from ljoeckel). onClick calls a plugin
-when the text of a tab is clicked or tapped, with the line and column, the button, whether it was a double or triple
-click, and the keys held. ned does what the click does first — the cursor goes there — and does not wait for the
-plugin, so clicks stay quick. For a tab of your own whose lines are things to act on: a table from a database, a
-list of results, a to-do list. The cookbook's scratch pad now ticks a - [ ] box you click:
-Events, onClick.
+Fixed: in the character picker (char-picker, one of ned's own plugins), a character put in by its code point
+(U+04FE …) is now at the top of the list with the others you used last, also when the list does not have it. It is
+shown by its name, or by what it is (a Cyrillic letter).
+
+What's new in 6.60
+
+Turn off a check you do not want, in any file (#16, from
+denise-amiga). Alt+Enter on one of ned's own problems in an HTML, CSS, JavaScript, SQL or JSON file now offers what a
+Nim file had: Turn off html-link for this project (.ned/lint.json) — and, in every file, Turn off html-link in
+every project, which writes the new setting lint.rules. A project's own .ned/lint.json goes before your setting.
+The open files follow at once, also when you edit and save .ned/lint.json yourself.
+A warning you do not want.
+
+Fewer warnings about links in an HTML page. no … beside this page is no longer said of a page whose links belong
+to a site (a <base href="https://…"> or <base href="/">), of a browser's saved copy of a page (saved from url),
+or of an <a> link without a file extension, such as 6/input — a server's address, not a file. A <base> that is
+a folder is followed.
+
+Fixed: Nim 3: install or update nimony stopped at its last step with today's nimony, which needs two more of its
+tools (arkham and nifasm) built first; and the status bar shows each step as it begins, not only after a key.
 
 Features
 
@@ -123,17 +137,7 @@ Plugins — written in NimScript (or full Nim, compiled): commands, keys, events
 signs and highlights, languages with their completions, hover, code actions, outline and snippets, formatters,
 language servers (also written in NimScript, for any editor: ned --lsp-bridge), tools for the assistant, views
 in their dock, progress and output, vim mappings, operators and text objects, timers, how indentation looks — the
-NimScript ones in one process, a dock to manage them with their versions and updates, a list to install from; each
-asks before it runs programs, changes files or uses the clipboard. Eighty-five of ned's own come with it, off until
-you turn one on. → Plugins · Tutorial · API reference
-
-Languages — syntax highlighting for Nim, C, C++, JS/TS, Rust, Go, Python, Kotlin, C#, PHP, SQL, Java, Lua,
-Ruby, shell, Markdown, JSON, YAML, TOML, HTML, CSS, Makefiles, diffs, Nim templates (.nimf), Jinja-style templates
-(Nimja's .nimja, .jinja, .j2) and more — and your
-own (languages); code inside strings and Markdown code blocks in its own colours (C in {.emit}, SQL, HTML,
-regular expressions); any language server (configure in lsp) with type definition, implementation and type
-hierarchy, document links, pull diagnostics and formatting as you type — and a second one beside it (a linter such
-as ruff), their problems and fixes merged; formatters per lan
+NimScript ones in one process, a dock to manage the
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/ned/context.md)

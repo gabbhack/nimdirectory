@@ -76,12 +76,12 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [jestercookiemsgs](https://nimble.eu.org/pkg/jestercookiemsgs.md): A Jester web plugin that allows easy message passing between pages using a browser cookie. · stable v1.0.1 · Nim >= 1.2.0
 - [jestermongopool](https://nimble.eu.org/pkg/jestermongopool.md): A Jester web plugin that gets a pooled MongoDB connection for each web query. · stable v1.0.1 · Nim >= 1.2.0
 - [nimwin](https://nimble.eu.org/pkg/nimwin.md): Platform Agnostic Windowing Library for Nim · Nim >= 1.6.6
+- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
 - [tiara](https://nimble.eu.org/pkg/tiara.md): Pure Nim UI component library for SSR-first applications · Nim >= 2.2.0
 - [hyps](https://nimble.eu.org/pkg/hyps.md): An async pub/sub client and server · stable v0.1.1 · Nim >= 2.2.0
 - [kxrouter](https://nimble.eu.org/pkg/kxrouter.md): A karax router with life-time events · stable v0.1.1 · Nim >= 2.2.0
 - [libevent](https://nimble.eu.org/pkg/libevent.md): Bindings for Libevent · Nim >= 2.0.0
 - [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
-- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
 - [tencil](https://nimble.eu.org/pkg/tencil.md): Tencil is a mustache-compatible JSON based template engine for Nim. · Nim >= 1.4.1
 - [zfplugs](https://nimble.eu.org/pkg/zfplugs.md): This is the plugins for the zfcore framework https&#58;//github.com/zendbit/nim\_zfcore · stable v0.5.5 · Nim >= 1.4.0
 - [activitypub](https://nimble.eu.org/pkg/activitypub.md): ActivityPub library in Nim · Nim >= 2.0.0

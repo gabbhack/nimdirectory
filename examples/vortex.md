@@ -70,15 +70,15 @@ app.post("/users", createUser)
 app.serve(8080)
 ```
 
-## [Example 6](https://nimble.eu.org/examples/?example=vortex-1a7a95a13ec63f83)
+## [Example 6](https://nimble.eu.org/examples/?example=vortex-a0eb0ab3a819f597)
 
 ```nim
 var config = initVortexConfig(
   address = "::",                 # dual-stack (default); pin a family with "0.0.0.0"
   numThreads = 0,                 # 0 = one event loop per core
-  compress = true,                # response compression
-  decompressRequest = true,       # transparently decode gzip/br/zstd request bodies
-  responseTimeout = 30,           # seconds a handler may take before the conn is closed
+  compress = true,                # response compression (default: off)
+  decompressRequest = true,       # decode gzip/br/zstd request bodies (default: off)
+  responseTimeout = 30,           # seconds before an unanswered request gets a 503 (default: 0 = off)
   writeTimeout = 30,              # close a client that stops draining its response (default; 0 = off)
   shutdownGrace = 10)             # seconds to drain in-flight work on shutdown
 config.serverHeader = "acme"      # fields are settable before serving
@@ -166,9 +166,11 @@ app.serve(8080, config = initVortexConfig(
 let d = srv.acceptDrops()   # total = cap + tls + register
 ```
 
-## [Example 17](https://nimble.eu.org/examples/?example=vortex-96ab99dbabc1e828)
+## [Example 17](https://nimble.eu.org/examples/?example=vortex-016f9536c79dfc21)
 
 ```nim
+import std/tables
+
 proc handler(req: Request, res: Response) =
   let limit = req.query.getOrDefault("limit")
   req.blocking(limit):                          # `limit` moved into the worker
@@ -176,12 +178,12 @@ proc handler(req: Request, res: Response) =
     res.send(Http200, rows)   # seq -> JSON array, application/json automatically
 ```
 
-## [Example 18](https://nimble.eu.org/examples/?example=vortex-ce6dfe83e9f5a00f)
+## [Example 18](https://nimble.eu.org/examples/?example=vortex-4b98f40ebdf44137)
 
 ```nim
 var user = isolate(loadUser(id))   # compiler-checked proof of unique ownership
 req.blocking(user):                # allowed; `user` is a User inside the block
-  render(user)
+  res.send(Http200, render(user))
 ```
 
 ## [Example 19](https://nimble.eu.org/examples/?example=vortex-67e0c89e290cacc5)
@@ -204,9 +206,11 @@ proc producer(res: Response) {.async.} =
     res.send(Http500, "report failed")
 ```
 
-## [Example 21](https://nimble.eu.org/examples/?example=vortex-eeb449269f63970b)
+## [Example 21](https://nimble.eu.org/examples/?example=vortex-a0576ebbf0789078)
 
 ```nim
+import std/[strutils, tables]
+
 proc handler(req: Request, res: Response) =
   if req.method == HttpGet and req.path.startsWith("/search"):
     let term = req.query.getOrDefault("q")
@@ -268,18 +272,22 @@ for v in req.cookies.all("sid"):    # client order, most-specific first
   ...
 ```
 
-## [Example 28](https://nimble.eu.org/examples/?example=vortex-97124986af9ecbe8)
+## [Example 28](https://nimble.eu.org/examples/?example=vortex-abbe540f3917ea76)
 
 ```nim
+import std/options
+
 res.send(Http200, "ok", @[setSignedCookie("sid", sessionId, secret)])
 
 let sid = req.cookies.signed("sid", secret)   # Option[string]
 if sid.isSome: use(sid.get)
 ```
 
-## [Example 29](https://nimble.eu.org/examples/?example=vortex-a73be21f28ffe45b)
+## [Example 29](https://nimble.eu.org/examples/?example=vortex-5aaaba089bd08184)
 
 ```nim
+import std/[monotimes, times]
+
 proc logging(next: RequestHandler): RequestHandler =
   let inner = next
   proc(req: Request, res: Response) =
@@ -333,10 +341,10 @@ app.get("/static/*", staticHandler("public"))
 app.serve(8080)
 ```
 
-## [Example 33](https://nimble.eu.org/examples/?example=vortex-ad676ca8bcae2106)
+## [Example 33](https://nimble.eu.org/examples/?example=vortex-c9a0030ba8e4d08b)
 
 ```nim
-var users = newRouter()                # a child router (no serve of its own)
+var users = newRouter()                # a child router, mounted below
 users.use(requireAuth)                 # scoped to this router's routes
 users.get("/", listUsers)
 users.get("/:id", getUser)             # relative to the child's own root
@@ -356,19 +364,19 @@ app.get("/assets", assets)     # /assets and /assets/ -> public/index.html
 app.get("/assets/*", assets)   # /assets/<path> -> public/<path>
 ```
 
-## [Example 35](https://nimble.eu.org/examples/?example=vortex-85487efc74bfcd5b)
+## [Example 35](https://nimble.eu.org/examples/?example=vortex-a92d147137d2cff5)
 
 ```nim
 let assets = staticHandler("public",
                            staticOptions(index = "index.html",
                                          cacheControl = "public, max-age=3600"))
-r.get("/assets/*", assets)
+app.get("/assets/*", assets)
 ```
 
-## [Example 36](https://nimble.eu.org/examples/?example=vortex-028184705016f036)
+## [Example 36](https://nimble.eu.org/examples/?example=vortex-2cbd77bd7be849fc)
 
 ```nim
-r.get("/favicon.ico", proc(req: Request, res: Response) =
+app.get("/favicon.ico", proc(req: Request, res: Response) =
   res.sendFile("public/favicon.ico"))
 ```
 
@@ -393,12 +401,14 @@ req.stream(chunk, last):        # sync: `last` marks the final chunk
   if last: res.send(Http200, "ok")
 ```
 
-## [Example 39](https://nimble.eu.org/examples/?example=vortex-0a65a4be4c7668b1)
+## [Example 39](https://nimble.eu.org/examples/?example=vortex-0190fe3ecae3ea36)
 
 ```nim
 proc upload(req: Request, res: Response) {.async.} =
   req.stream(chunk):
     await save(chunk)            # -> empty 200 on success
+
+app.post("/upload", upload, streaming = true)
 ```
 
 ## [Example 40](https://nimble.eu.org/examples/?example=vortex-b7c7412fb5e78e8e)
@@ -509,4 +519,13 @@ proc chatLeg(req: Request, res: Response) {.async.} =
     res.send(Http400, "400 Bad Request")      # not a handshake at all
 
 router.addRoute(HttpConnect, "/chat", wsToHandler(chatLeg))
+```
+
+## [Example 50](https://nimble.eu.org/examples/?example=vortex-e0f0435cb4dbbab2)
+
+```nim
+proc handler(req: Request, res: Response) =
+  res.send(Http200, "ok",
+           securityHeaders(hsts = req.isSecure) &
+           @[setCookie("sid", newSession(), maxAge = 3600)])
 ```

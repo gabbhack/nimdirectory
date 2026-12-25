@@ -18,8 +18,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [gnuplotlib](https://nimble.eu.org/pkg/gnuplotlib.md): gnuplot interface · Nim >= 1.6.0
 - [nimarrow\_glib](https://nimble.eu.org/pkg/nimarrow_glib.md): apache arrow and parquet c api bindings · Nim >= 1.0.0
 - [vqsort](https://nimble.eu.org/pkg/vqsort.md): A vectorized Quicksort (AVX2-only) · Nim >= 2.0.2
-- [narrow](https://nimble.eu.org/pkg/narrow.md): A Nim wrapper around the Apache Arrow C API. · stable v0.1.1 · Nim >= 2.2.6
 - [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
+- [narrow](https://nimble.eu.org/pkg/narrow.md): A Nim wrapper around the Apache Arrow C API. · stable v0.1.1 · Nim >= 2.2.6
 - [tagforge](https://nimble.eu.org/pkg/tagforge.md): A library made for the serialisation and deserialisation of MC NBT! · Nim >= 2.0.2
 - [tlv](https://nimble.eu.org/pkg/tlv.md): Simplified TLV parsing for nim. · Nim >= 1.6.6
 - [zxc](https://nimble.eu.org/pkg/zxc.md): Bindings to ZXC compression library · Nim >= 2.0.0
