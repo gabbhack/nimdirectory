@@ -110,8 +110,10 @@ The scheduled run and pushes to master publish automatically after all checks pa
 
 The browser job runs alongside the unit tests and static checks. Both must pass before a production build.
 On a full refresh the documentation worker and registry extractor also run in parallel. The registry cache
-key includes the last first-parent change to `packages.json` and the extractor hash. The build receives
-both inputs as artifacts of the current run and attempt.
+key includes the last first-parent change to `packages.json` and the extractor hash. The registry job exports
+`packages.json` from that commit and passes it alongside the history in the same run artifact.
+`npm run collect` reads `NIMDIR_REGISTRY_FILE` when supplied and fails if the file is missing or invalid.
+See [the registry instructions](ANALYTICS.md#reproduce-the-registry-history) to reproduce this locally.
 
 Scheduled and manual runs always refresh the catalogue. A push to master that only changes presentation
 files can reuse the last published input for up to 24 hours. [The planner](scripts/plan-build.sh) compares

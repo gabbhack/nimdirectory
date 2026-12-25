@@ -1,7 +1,7 @@
 // Network access is confined to the build. Never check out a repository or run
 // a package's NimScript to obtain metadata.
 import { execFile } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
 
 import { Data, Effect, Result } from 'effect';
@@ -105,6 +105,7 @@ type Pending = { pkg: SourcePackage; missing: FileKey[] };
 export type SourceCache = { get(pkg: SourcePackage): SourcePackage | undefined };
 
 const registry = 'https://raw.githubusercontent.com/nim-lang/packages/master/packages.json';
+const registryLimit = 8_000_000;
 const cache = '.cache/sources.json';
 const topics = ['nimony', 'nim3'];
 
@@ -541,9 +542,20 @@ export const enrichRaw = Effect.fnUntraced(function* (
   yield* Effect.all([enrichGitlab(gitlab, previous, wait), files], { concurrency: 2 });
 });
 
-export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage[] = []) {
-  const http = yield* Http;
-  const rows = yield* decodeRegistry(yield* http.get(registry, 8_000_000));
+class CollectorError extends Data.TaggedError('CollectorError')<{ cause: unknown }> {}
+
+export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage[] = [], registryFile?: string) {
+  const body =
+    registryFile === undefined
+      ? yield* (yield* Http).get(registry, registryLimit)
+      : yield* Effect.try({
+          try: () => {
+            if (statSync(registryFile).size > registryLimit) throw Error('Registry exceeds the size limit');
+            return readFileSync(registryFile, 'utf8');
+          },
+          catch: (cause) => new CollectorError({ cause }),
+        });
+  const rows = yield* decodeRegistry(body);
   const packages: SourcePackage[] = rows.map((pkg) => ({
     name: pkg.name,
     alias: pkg.alias,
@@ -584,12 +596,10 @@ export const loadRegistry = Effect.fnUntraced(function* (previous: SourcePackage
   return packages;
 });
 
-class CollectorError extends Data.TaggedError('CollectorError')<{ cause: unknown }> {}
-
 // A public listing identifies the manifest even if its body is temporarily unavailable.
 export const includeSource = (p: SourcePackage) => !p.unlisted || !!p.manifest?.name;
 
-export const collect = Effect.fnUntraced(function* (asOfUtc: string, github: boolean) {
+export const collect = Effect.fnUntraced(function* (asOfUtc: string, github: boolean, registryFile?: string) {
   let previous: SourcePackage[] = [];
   if (existsSync(cache)) {
     try {
@@ -598,7 +608,7 @@ export const collect = Effect.fnUntraced(function* (asOfUtc: string, github: boo
       console.warn('Invalid source cache, fetching fresh metadata');
     }
   }
-  const packages = yield* Effect.provide(loadRegistry(previous), httpLive);
+  const packages = yield* Effect.provide(loadRegistry(previous, registryFile), httpLive);
   const active = packages.filter((p) => !p.alias);
   const sources = sourceCache(previous);
   const raw = github ? active.filter((p) => !p.source?.repo) : active;

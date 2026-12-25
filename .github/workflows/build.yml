@@ -131,14 +131,18 @@ jobs:
         if: steps.history.outputs.cache-hit != 'true'
       - run: node scripts/insights-registry.ts .cache/registry
         if: steps.history.outputs.cache-hit != 'true'
-      - name: Match the extracted history to the registry
+      - name: Export packages.json from the same commit as the history
         env:
           REVISION: ${{ steps.registry.outputs.revision }}
-        run: jq -e '.commit == env.REVISION' .cache/registry-history.json
+        run: |
+          jq -e '.commit == env.REVISION' .cache/registry-history.json
+          git -C .cache/registry show "$REVISION:packages.json" > .cache/packages.json
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: registry-${{ github.run_id }}-${{ github.run_attempt }}
-          path: .cache/registry-history.json
+          path: |
+            .cache/registry-history.json
+            .cache/packages.json
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 5
@@ -207,6 +211,7 @@ jobs:
       - name: Collect and validate the full catalogue
         if: env.NIMDIR_REPLAY == 'false'
         env:
+          NIMDIR_REGISTRY_FILE: .cache/packages.json
           GH_TOKEN: ${{ github.token }}
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
           NIMDIR_GITHUB: '1'
