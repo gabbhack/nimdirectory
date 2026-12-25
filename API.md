@@ -39,7 +39,9 @@ Dates are UTC `YYYY-MM-DD`. Daily `points` and older `monthly` rows contain `[da
 
 Expect missing fields, nulls and empty strings for unavailable metadata. A missing resource can return an HTML 404 page. Check the HTTP status before decoding. Resolve root-relative URLs against the site origin. Consumers should tolerate additional fields and cache responses between publications.
 
-If a lookup fails, a package may still show the last available manifest. In that case `cachedManifestAt` gives its last successful lookup in UTC, or `null` if the old cache has no timestamp. The field is absent for a fresh manifest. A cached fallback does not create a new dependency graph observation or count toward fresh manifest coverage. If the cached dependencies differ from the last published graph or a listed manifest cannot be read, affected libraries with existing history wait for a successful lookup before recording their next weekly sample. Without a filename or cached copy, the snapshot cannot distinguish a failed lookup from an absent manifest.
+An empty manifest counts as read (`hasManifest=true`, `declaredDirect=0`). A 404 for every candidate filename confirms absence. With no readable copy, both absence and lookup failure yield `hasManifest=false` and null dependency counts.
+
+After a lookup failure the package may show the last available manifest. For a cached copy, `cachedManifestAt` gives its last successful lookup in UTC, or `null` if the old cache has no timestamp. The field is absent for a fresh manifest. Only fresh manifests contribute to manifest coverage and new graph observations. When a consumer's manifest lookup fails, affected libraries with existing history defer their next weekly sample. These include dependencies from past observations and any cached copy, even if the two agree.
 
 ## Markdown resources
 

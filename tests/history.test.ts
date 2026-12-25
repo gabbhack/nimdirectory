@@ -3,7 +3,11 @@ import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { Effect } from 'effect';
+import { httpLive } from '../scripts/files.ts';
 import { parsePackages } from '../scripts/packages.ts';
+import { prepareCatalog } from '../scripts/prepare.ts';
+import { decodeSources, enrichRaw, sourceCache, type SourcePackage } from '../scripts/sources.ts';
 import {
   type Point,
   type Stats,
@@ -164,6 +168,303 @@ test('versioned graph tracks changes and monthly snapshots without treating a mi
     ['2026-01-08', [], stats.method],
     ['2026-02-01', [], stats.method],
   ]);
+});
+
+test('a failed raw lookup across Monday leaves adoption open for the first successful read', async (t) => {
+  const app = { name: 'app', url: 'https://codeberg.org/owner/app', method: 'git' };
+  let manifest: Response;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) =>
+    url.endsWith('.nimble') ? manifest : new Response(null, { status: 404 }),
+  );
+  const observe = async (day: string, response: Response, previous?: Stats, cache = sourceCache([])) => {
+    manifest = response;
+    const rows = decodeSources([{ name: 'lib' }, app]);
+    await Effect.runPromise(Effect.provide(enrichRaw(rows, cache), httpLive));
+    return Effect.runPromise(prepareCatalog(decodeSources(rows), day + 'T00:00:00Z', previous, false));
+  };
+  const sunday = await observe('2026-12-27', new Response('requires "lib"'));
+  const monday = await observe('2026-12-28', new Response(null, { status: 503 }), sunday.stats);
+  assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+  assert.deepEqual(monday.stats.packages?.app.graph, sunday.stats.packages?.app.graph);
+  assert.equal(monday.stats.packages?.app.weekly?.at(-1)?.[0], '2026-12-28');
+  const recovered = await observe('2026-12-29', new Response(''), monday.stats);
+  assert.deepEqual(recovered.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 0]);
+  assert.deepEqual(recovered.stats.packages?.app.graph?.at(-1)?.slice(0, 2), ['2026-12-29', []]);
+  const repeated = await observe('2026-12-29', new Response(''), recovered.stats);
+  assert.deepEqual(repeated.stats.packages, recovered.stats.packages);
+  const absent = await observe('2026-12-28', new Response(null, { status: 404 }), sunday.stats);
+  assert.equal(absent.packages[0].hasManifest, false);
+  assert.deepEqual(absent.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  const old = sourceCache([
+    { ...app, manifest: { name: 'app.nimble', text: 'requires "lib"', observedAt: '2026-12-27T00:00:00Z' } },
+  ]);
+  const stale = await observe('2026-12-28', new Response(null, { status: 503 }), absent.stats, old);
+  assert.equal(stale.packages[0].cachedManifestAt, '2026-12-27T00:00:00Z');
+  const confirmed = await observe('2026-12-29', new Response(null, { status: 404 }), stale.stats);
+  assert.deepEqual(confirmed.stats.packages?.lib.weekly, absent.stats.packages?.lib.weekly);
+});
+
+const topic = (name: string) => ({
+  name,
+  method: 'git',
+  url: 'https://github.com/team/' + name,
+  nimony: true,
+  unlisted: true,
+});
+
+async function observeHistory(date: number, sources: SourcePackage[], previous?: Stats) {
+  const day = '2026-12-' + date;
+  const { stats } = await Effect.runPromise(prepareCatalog(sources, day + 'T00:00:00Z', previous, false));
+  return decodeStats(JSON.parse(JSON.stringify(stats)), day);
+}
+
+test('a cached manifest can identify a new library before the first resolved graph', async () => {
+  const lib = { name: 'lib' };
+  const app = { name: 'app', manifest: { name: 'app.nimble', text: 'requires "lib"' } };
+  const before = await observeHistory(26, [app]);
+  const sunday = await observeHistory(27, [lib, { ...app, manifestLookupFailed: true }], before);
+  const monday = await observeHistory(28, [lib, { name: 'app', manifestLookupFailed: true }], sunday);
+  assert.deepEqual(monday.packages?.app.graph, before.packages?.app.graph);
+  assert.deepEqual(monday.packages?.lib.weekly, [['2026-12-27', 1, 0, null, 4]]);
+  const recovered = await observeHistory(29, [lib, app], monday);
+  assert.deepEqual(recovered.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+  assert.equal(recovered.hiddenDependencies, undefined);
+  const removed = await observeHistory(29, [lib, { name: 'app' }], monday);
+  assert.deepEqual(removed.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 0]);
+  assert.equal(removed.hiddenDependencies, undefined);
+});
+
+test('a new consumer can identify an unavailable library before its first resolved graph', async () => {
+  const id = 'nimony~team~lib';
+  const lib = { ...topic('lib'), manifest: { name: 'lib.nimble', text: '' } };
+  const app = { ...topic('app'), manifest: { name: 'app.nimble', text: 'requires "gh:team/lib"' } };
+  const sunday = await observeHistory(27, [lib]);
+  const monday = await observeHistory(28, [app, { ...topic('lib'), manifestLookupFailed: true }], sunday);
+  const tuesday = await observeHistory(29, [lib, { ...topic('app'), manifestLookupFailed: true }], monday);
+  assert.deepEqual(tuesday.packages?.[id].weekly, sunday.packages?.[id].weekly);
+  const recovered = await observeHistory(30, [lib, app], tuesday);
+  assert.deepEqual(recovered.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-30', 1]);
+  assert.equal(recovered.hiddenDependencies, undefined);
+});
+
+test('a failed read during registration or a rename can hide an existing consumer', async () => {
+  const lib = { name: 'lib' };
+  const listed = { name: 'app', url: topic('app').url };
+  const mixed = { ...topic('App'), url: 'https://github.com/Team/App' };
+  const renamed = { ...listed, name: 'newApp' };
+  const manifest = { name: 'app.nimble', text: 'requires "lib"' };
+  for (const [before, after] of [
+    [topic('app'), listed],
+    [mixed, listed],
+    [mixed, topic('app')],
+    [listed, topic('app')],
+    [listed, mixed],
+    [listed, renamed],
+  ]) {
+    const registry = after === renamed ? [lib, { name: 'app', alias: renamed.name }] : [lib];
+    const earlier = await observeHistory(20, [...registry, { ...after, manifest: { ...manifest, text: '' } }]);
+    const sunday = await observeHistory(27, [lib, { ...before, manifest }], earlier);
+    const failed = [...registry, { ...after, manifestLookupFailed: true }];
+    const monday = await observeHistory(28, failed, sunday);
+    const repeated = await observeHistory(29, failed, monday);
+    assert.deepEqual(repeated.packages?.lib.weekly, sunday.packages?.lib.weekly);
+    assert.deepEqual(repeated.packages?.['nimony~Team~App']?.graph, sunday.packages?.['nimony~Team~App']?.graph);
+    const recovered = await observeHistory(30, [...registry, { ...after, manifest }], repeated);
+    assert.deepEqual(recovered.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-30', 1]);
+    assert.equal(recovered.hiddenDependencies, undefined);
+  }
+  const sunday = await observeHistory(27, [lib, { ...listed, manifest }]);
+  const separate = { ...topic('app'), url: 'https://github.com/other/app', manifestLookupFailed: true };
+  const monday = await observeHistory(28, [lib, listed, separate], sunday);
+  assert.deepEqual(monday.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+});
+
+test('a failed consumer read defers adoption when the library or both IDs change', async () => {
+  const project = { ...topic('lib'), manifest: { name: 'lib.nimble', text: '' } };
+  const listed = { name: 'lib', url: project.url };
+  const renamed = { ...listed, name: 'newLib' };
+  const app = { name: 'app', url: topic('app').url };
+  const manifest = { name: 'app.nimble', text: 'requires "gh:team/lib"' };
+  for (const [id, before, after, consumer] of [
+    ['nimony~team~lib', { ...project, url: 'https://github.com/Team/lib' }, project, app],
+    ['nimony~team~lib', listed, project, app],
+    ['lib', project, listed, topic('app')],
+    ['newLib', listed, renamed, app],
+  ] as const) {
+    const registry = after === renamed ? [after, { name: 'lib', alias: renamed.name }] : [after];
+    const earlier = await observeHistory(20, [...registry, { name: 'seed', manifest }]);
+    const sunday = await observeHistory(27, [before, { ...consumer, manifest }], earlier);
+    const monday = await observeHistory(28, [...registry, { ...app, manifestLookupFailed: true }], sunday);
+    assert.deepEqual(monday.packages?.[id].weekly, earlier.packages?.[id].weekly);
+    const recovered = await observeHistory(29, [...registry, { ...app, manifest }], monday);
+    assert.deepEqual(recovered.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+    const absent = await observeHistory(28, [...registry, app], sunday);
+    assert.deepEqual(absent.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  }
+});
+
+test('only absent registrations can explain an unreadable GitHub namesake', async () => {
+  const libraries = [{ name: 'lib' }, { name: 'other' }];
+  const sunday = await observeHistory(27, [
+    ...libraries,
+    { name: 'app', manifest: { name: 'app.nimble', text: 'requires "lib"' } },
+    { name: 'APP', manifest: { name: 'APP.nimble', text: 'requires "other"' } },
+  ]);
+  const failed = { ...topic('App'), manifestLookupFailed: true };
+  const ambiguous = await observeHistory(28, [...libraries, failed], sunday);
+  assert.deepEqual(ambiguous.packages, sunday.packages);
+  const active = await observeHistory(28, [...libraries, failed, { name: 'APP' }], sunday);
+  const alias = [
+    { name: 'app', alias: 'renamed' },
+    { name: 'renamed', manifestLookupFailed: true },
+  ];
+  const renamed = await observeHistory(28, [...libraries, ...alias], sunday);
+  for (const result of [active, renamed]) {
+    assert.deepEqual(result.packages?.lib.weekly, sunday.packages?.lib.weekly);
+    assert.deepEqual(result.packages?.other.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  }
+});
+
+test('a manifest alone can select a Nimony sibling over a registry alias', async () => {
+  const lib = { name: 'Lib', url: 'https://github.com/team/lib-classic' };
+  const project = { ...lib, manifest: { name: 'Lib.nimble', text: 'compiler = "nimony"' } };
+  const app = {
+    name: 'app',
+    url: topic('app').url,
+    manifest: { name: 'app.nimble', text: 'compiler = "nimony"\nrequires "lib"' },
+  };
+  const registry = [{ name: 'lib', alias: 'other' }, { name: 'other' }];
+  const sunday = await observeHistory(27, [...registry, project, app]);
+  assert.deepEqual(sunday.packages?.app.graph?.at(-1)?.[1], ['Lib']);
+  for (const failure of [{ manifestLookupFailed: true }, { manifest: { name: 'Lib.nimble' } }]) {
+    const monday = await observeHistory(28, [...registry, { ...lib, ...failure }, app], sunday);
+    assert.deepEqual(monday.packages?.app.graph?.at(-1)?.[1], ['other']);
+    for (const id of ['Lib', 'other']) assert.deepEqual(monday.packages?.[id].weekly, sunday.packages?.[id].weekly);
+  }
+  const cached = { ...app, manifestLookupFailed: true, manifest: { ...app.manifest, text: 'requires "lib"' } };
+  const before = await observeHistory(27, [...registry, project]);
+  const outage = await observeHistory(28, [...registry, project, cached], before);
+  const fresh = await observeHistory(29, [...registry, project, app], outage);
+  assert.deepEqual(fresh.packages?.Lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+  const tagged = await observeHistory(28, [...registry, project, { ...cached, nimony: true }], before);
+  assert.deepEqual(tagged.packages?.other.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  const absent = await observeHistory(28, [...registry, lib, app], sunday);
+  assert.deepEqual(absent.packages?.Lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  const untagged = await observeHistory(28, [...registry, { ...lib, manifest: { name: 'Lib.nimk' } }, app], sunday);
+  assert.deepEqual(untagged.packages?.Lib.weekly, absent.packages?.Lib.weekly);
+});
+
+test('losing a namesake can make an ambiguous Nimony sibling appear unique', async () => {
+  const lib = { name: 'Lib', url: 'https://github.com/team/lib-classic', nimony: true };
+  const twin = topic('lib');
+  const app = { ...topic('app'), manifest: { name: 'app.nimble', text: 'requires "Lib"' } };
+  const read = (pkg: SourcePackage, failed = false) =>
+    failed ? { ...pkg, manifestLookupFailed: true } : { ...pkg, manifest: { name: pkg.name + '.nimble', text: '' } };
+  const sunday = await observeHistory(27, [read(lib), read(twin), app]);
+  const local = 'nimony~team~lib';
+  for (const both of [false, true]) {
+    const monday = await observeHistory(28, [read(lib, true), read(twin, both), app], sunday);
+    assert.deepEqual(monday.packages?.['nimony~team~app'].graph?.at(-1)?.[1], [both ? 'Lib' : local]);
+    for (const id of ['Lib', local]) assert.deepEqual(monday.packages?.[id].weekly, sunday.packages?.[id].weekly);
+  }
+  const unchanged = await observeHistory(28, [read(lib), read(twin, true), app], sunday);
+  assert.deepEqual(unchanged.packages?.Lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 1]);
+});
+
+test('a compiler alias or direct URL can hide a Nimony sibling during an outage', async () => {
+  const id = 'nimony~team~compiler';
+  const registry = [{ name: 'nim' }, { name: 'compiler', alias: 'nim' }, { name: 'other' }];
+  const compiler = { ...topic('compiler'), manifest: { name: 'compiler.nimble', text: '' } };
+  const failed = { ...topic('compiler'), manifestLookupFailed: true };
+  const app = (text: string) => ({ ...topic('app'), manifest: { name: 'app.nimble', text } });
+  const missingApp = { ...topic('app'), manifestLookupFailed: true };
+  const observe = (day: number, lib: SourcePackage, project: SourcePackage, previous?: Stats) =>
+    Effect.runPromise(prepareCatalog([...registry, lib, project], `2026-12-${day}T00:00:00Z`, previous, false));
+  for (const name of ['compiler', 'gh:team/compiler', compiler.url]) {
+    const consumer = app(`requires "${name}"`);
+    const sunday = await observe(27, compiler, consumer);
+    const evening = await observe(27, failed, consumer, sunday.stats);
+    const monday = await observe(28, compiler, missingApp, evening.stats);
+    assert.deepEqual(monday.stats.packages?.[id].weekly, sunday.stats.packages?.[id].weekly);
+    const recovered = await observe(29, compiler, consumer, monday.stats);
+    assert.deepEqual(recovered.stats.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+    const removed = await observe(28, failed, app('requires "nim >= 2", "other"'), evening.stats);
+    assert.equal(removed.stats.hiddenDependencies, undefined);
+  }
+  const consumer = app('requires "compiler"');
+  const sunday = await observe(27, compiler, consumer);
+  const stale = { ...failed, manifest: { name: 'compiler.nimk', text: '' } };
+  const monday = await observe(28, stale, consumer, sunday.stats);
+  const current = monday.packages.find((p) => p.name === 'app');
+  assert.equal(current?.dependencies[0].id, 'nim');
+  assert.equal(current?.dependencies[0].kind, 'compiler');
+  assert.equal(current?.declaredDirect, 0);
+  assert.deepEqual(monday.stats.packages?.['nimony~team~app'].graph?.at(-1)?.[1], []);
+  assert.deepEqual(monday.stats.packages?.[id].weekly, sunday.stats.packages?.[id].weekly);
+});
+
+test('a failed Nimony sibling lookup defers weekly adoption with or without a cached manifest', async (t) => {
+  const siblings = [topic('lib'), topic('helper')];
+  let response: 'nimble' | 'nimk' | 503 | 404;
+  let appStatus: number;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (url: string) => {
+    if (url.endsWith('app.nimble')) return new Response('requires "lib", "helper", "other"', { status: appStatus });
+    if (url.endsWith('app.nimk')) return new Response(null, { status: 404 });
+    if (typeof response === 'number') return new Response(null, { status: response });
+    if (url.endsWith('.' + response)) return new Response('version = "1"');
+    return new Response(null, { status: 404 });
+  });
+  const local = ['nimony~team~helper', 'nimony~team~lib', 'other'];
+  const fallback = ['lib', 'other'];
+  for (const cached of [undefined, 'nimk', 'nimble']) {
+    const fresh = cached === 'nimble' ? 'nimk' : 'nimble';
+    const cache = sourceCache(
+      (cached ? siblings : []).map((p) => ({
+        ...p,
+        manifest: { name: p.name + '.' + cached, text: '', observedAt: '2026-12-20T00:00:00Z' },
+      })),
+    );
+    const observe = async (day: string, result: typeof response, previous?: Stats, status = 200) => {
+      response = result;
+      appStatus = status;
+      const rows = decodeSources([{ name: 'lib' }, { name: 'other' }, ...siblings, topic('app')]);
+      await Effect.runPromise(Effect.provide(enrichRaw(rows, cache), httpLive));
+      const time = day === previous?.coverage?.day ? 'T20:00:00Z' : 'T00:00:00Z';
+      const { stats } = await Effect.runPromise(prepareCatalog(rows, day + time, previous, false));
+      return decodeStats(JSON.parse(JSON.stringify(stats)), day);
+    };
+    const sunday = await observe('2026-12-27', fresh);
+    const evening = await observe('2026-12-27', 503, sunday);
+    const switched = await observe('2026-12-28', fresh, evening, 503);
+    const monday = await observe('2026-12-28', 503, sunday);
+    const repeated = await observe('2026-12-29', 503, monday);
+    const recovered = await observe('2026-12-30', fresh, repeated);
+    const alternating = await observe('2026-12-29', fresh, monday, 503);
+    const resumed = await observe('2026-12-30', fresh, alternating);
+    const removed = await observe('2026-12-29', fresh, monday, 404);
+    const app = 'nimony~team~app';
+    const expected = fresh === 'nimble' ? local : fallback;
+    assert.deepEqual(sunday.packages?.[app].graph?.at(-1)?.[1], expected);
+    assert.deepEqual(evening.packages?.[app].graph, [['2026-12-27', cached === 'nimble' ? local : fallback, 4]]);
+    assert.deepEqual(switched.hiddenDependencies, { [app]: expected.filter((id) => id !== 'other') });
+    for (const result of [sunday, resumed, recovered, removed]) assert.equal(result.hiddenDependencies, undefined);
+    assert.deepEqual(monday.packages?.[app].graph?.at(-1)?.[1], cached === 'nimble' ? local : fallback);
+    assert.deepEqual(alternating.packages?.[app].graph, monday.packages?.[app].graph);
+    assert.equal(monday.coverage?.manifests, 1);
+    for (const id of ['lib', 'nimony~team~lib', 'nimony~team~helper']) {
+      for (const outage of [switched, monday, repeated, alternating])
+        assert.deepEqual(outage.packages?.[id].weekly, sunday.packages?.[id].weekly);
+      const count = expected.includes(id) ? 1 : 0;
+      for (const result of [recovered, resumed])
+        assert.deepEqual(result.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-30', count]);
+      assert.deepEqual(removed.packages?.[id].weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 0]);
+    }
+    assert.deepEqual(monday.packages?.other.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 1]);
+    const absent = await observe('2026-12-28', 404, sunday);
+    assert.deepEqual(absent.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 1]);
+  }
 });
 
 const connection = <T = never>(
@@ -614,6 +915,7 @@ test('prepared statistics validate nested rows and belong to this exact UTC snap
   assert(decoded.packages && Object.hasOwn(decoded.packages, '__proto__'));
   assert.throws(() => decodeStats(raw, '2026-03-03'), /Stale/);
   assert.throws(() => decodeStats({ ...stats, schema: undefined }, day));
+  assert.throws(() => decodeStats({ ...stats, hiddenDependencies: { lib: [null] } }, day));
   assert.throws(() => decodeStats({ ...stats, coverage: { ...stats.coverage, manifests: '1' } }, day));
   const base = stats.history[1];
   for (const fields of [
