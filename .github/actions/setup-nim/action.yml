@@ -1,0 +1,29 @@
+name: Set up Nim
+description: Install the Linux x64 build from the Nim v2.4.4 release commit.
+runs:
+  using: composite
+  steps:
+    - id: archive
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}/nim.tar.xz
+        key: nim-${{ runner.os }}-${{ runner.arch }}-2.4.4-${{ hashFiles('.github/actions/setup-nim/action.yml') }}
+    - name: Download Nim from GitHub Releases
+      if: steps.archive.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        curl -fsSL --retry 3 --connect-timeout 10 --max-time 120 --max-filesize 33554432 \
+          -o "$RUNNER_TEMP/nim.tar.xz" \
+          https://github.com/nim-lang/nightlies/releases/download/2026-12-14-version-2-4-fb70e19b9ad56e973408e95ddbf90eced9c41ce9/nim-2.4.4-linux_x64.tar.xz
+    - name: Verify and extract Nim
+      shell: bash
+      working-directory: ${{ runner.temp }}
+      run: |
+        echo '8b6b8f7c633d2dd90051dbf22ab3b7cbac24a59d33dcf9a6426dceac2ac4ecd2  nim.tar.xz' | sha256sum --check
+        tar -xJf nim.tar.xz
+        echo "$RUNNER_TEMP/nim-2.4.4/bin" >> "$GITHUB_PATH"
+    - name: Check the compiler and its bundled standard library
+      shell: bash
+      run: |
+        nim dump --dump.format:json --skipParentCfg --skipUserCfg --skipProjCfg - |
+          jq -e --arg lib "$RUNNER_TEMP/nim-2.4.4/lib" '.version == "2.4.4" and .libpath == $lib'
