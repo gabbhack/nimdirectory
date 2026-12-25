@@ -284,7 +284,7 @@ export function query(pkg: Pick<SourcePackage, 'source'>, i: number | string, fi
 const githubBatchSize = 30;
 
 function treeQuery(path = '', rev = 'HEAD') {
-  return `tree:object(expression:${JSON.stringify(rev + ':' + path.slice(0, -1))}){... on Tree{entries{name oid type}}}`;
+  return `tree:object(expression:${JSON.stringify(rev + ':' + path.slice(0, -1))}){__typename ... on Tree{entries{name oid type}}}`;
 }
 
 // An old or incomplete listing cannot establish that a manifest is absent.
@@ -378,13 +378,19 @@ async function readMetadata(batch: SourcePackage[], previous: SourceCache, data:
       requests.push({ pkg, path: directory.slice(0, start), child: directory.slice(start) });
       return;
     }
-    if (tree === null || (child && tree.entries.some((entry) => entry.name === child && entry.type === 'tree'))) {
+    const listing = tree?.__typename === 'Tree' ? tree.entries : undefined;
+    // A file can replace a subdirectory, but it cannot be a repository root.
+    if (
+      tree === null ||
+      (!path && !listing) ||
+      (child && listing?.some((entry) => entry.name === child && entry.type === 'tree'))
+    ) {
       pkg.manifestLookupFailed = true;
       return;
     }
     if (pkg.github?.commit) pkg.github.treeComplete = true;
     // A parent can confirm deletion but its own files never belong to the package.
-    const entries = child ? [] : tree.entries;
+    const entries = child ? [] : (listing ?? []);
     const files = sourceFiles(entries, pkg.name);
     const markers = new Map([
       ['atlas.config', 'Atlas'],
