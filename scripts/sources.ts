@@ -283,8 +283,8 @@ export function query(pkg: Pick<SourcePackage, 'source'>, i: number | string, fi
 
 const githubBatchSize = 30;
 
-function treeQuery(pkg: SourcePackage, rev = 'HEAD') {
-  return `tree:object(expression:${JSON.stringify(rev + ':' + (pkg.source?.path?.slice(0, -1) ?? ''))}){... on Tree{entries{name oid type}}}`;
+function treeQuery(path = '', rev = 'HEAD') {
+  return `tree:object(expression:${JSON.stringify(rev + ':' + path.slice(0, -1))}){... on Tree{entries{name oid type}}}`;
 }
 
 // An old or incomplete listing cannot establish that a manifest is absent.
@@ -306,7 +306,7 @@ function metadataQuery(batch: SourcePackage[], previous: SourceCache) {
     ${releasesQuery(6)}
     refs(refPrefix:"refs/tags/",first:1,orderBy:{field:TAG_COMMIT_DATE,direction:DESC}){nodes{name}}
     defaultBranchRef{target{... on Commit{oid committedDate}}}
-    ${cachedTree(pkg, previous) ? '' : treeQuery(pkg)}
+    ${cachedTree(pkg, previous) ? '' : treeQuery(pkg.source?.path)}
   `,
     ),
   );
@@ -315,7 +315,8 @@ function metadataQuery(batch: SourcePackage[], previous: SourceCache) {
 type Lookup = (fields: string[], combinedFiles?: number) => Promise<GitHubData>;
 
 async function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHubData, lookup: Lookup) {
-  const changed: SourcePackage[] = [];
+  type TreeRequest = { pkg: SourcePackage; path: string; child?: string };
+  const requests: TreeRequest[] = [];
   const pending: Pending[] = [];
   for (const [i, pkg] of batch.entries()) {
     const value = data[`p${i}`];
@@ -339,9 +340,10 @@ async function readMetadata(batch: SourcePackage[], previous: SourceCache, data:
       ...readReleases(repo),
     };
     const old = cachedTree(pkg, previous);
+    const target = { pkg, path: pkg.source?.path ?? '' };
     if (!old) {
       if (repo.tree === undefined) throw Error('Missing GitHub tree field');
-      readTree(pkg, repo.tree);
+      readTree(target, repo.tree);
     } else if (old.github?.id === pkg.github.id && old.github.commit === pkg.github.commit) {
       pkg.github.treeComplete = true;
       pkg.tooling = old.tooling;
@@ -349,28 +351,40 @@ async function readMetadata(batch: SourcePackage[], previous: SourceCache, data:
       if (old.manifest) pkg.manifest = { ...old.manifest };
       if (old.readme) pkg.readme = { ...old.readme };
     } else if (pkg.github.commit) {
-      changed.push(pkg);
+      requests.push(target);
     } else {
-      readTree(pkg, null);
+      pkg.manifestLookupFailed = true;
     }
   }
-  if (changed.length) {
+  // Batch each level and bound the number of requests even for deeply nested registry paths.
+  for (let round = 0; requests.length && round < 8; round++) {
+    const level = requests.splice(0);
     const trees = await lookup(
-      changed.map((pkg, i) => query(pkg, i, 'databaseId ' + treeQuery(pkg, pkg.github?.commit))),
+      level.map(({ pkg, path }, i) => query(pkg, i, 'databaseId ' + treeQuery(path, pkg.github?.commit))),
     );
-    for (const [i, pkg] of changed.entries()) {
+    for (const [i, request] of level.entries()) {
       const value = trees[`p${i}`];
       const repo = value !== null && decodeVisibility(value).visibility === 'PUBLIC' ? decodeTree(value) : undefined;
-      readTree(pkg, repo && repo.databaseId === pkg.github?.id ? repo.tree : null);
+      if (repo && repo.databaseId === request.pkg.github?.id) readTree(request, repo.tree);
+      else request.pkg.manifestLookupFailed = true;
     }
   }
-  function readTree(pkg: SourcePackage, tree: ReturnType<typeof decodeTree>['tree']) {
-    if (tree === null) {
+  for (const { pkg } of requests) pkg.manifestLookupFailed = true;
+
+  function readTree({ pkg, path, child }: TreeRequest, tree: ReturnType<typeof decodeTree>['tree']) {
+    if (tree === null && path && pkg.github?.commit) {
+      const directory = path.slice(0, -1);
+      const start = directory.lastIndexOf('/') + 1;
+      requests.push({ pkg, path: directory.slice(0, start), child: directory.slice(start) });
+      return;
+    }
+    if (tree === null || (child && tree.entries.some((entry) => entry.name === child && entry.type === 'tree'))) {
       pkg.manifestLookupFailed = true;
       return;
     }
     if (pkg.github?.commit) pkg.github.treeComplete = true;
-    const { entries } = tree;
+    // A parent can confirm deletion but its own files never belong to the package.
+    const entries = child ? [] : tree.entries;
     const files = sourceFiles(entries, pkg.name);
     const markers = new Map([
       ['atlas.config', 'Atlas'],

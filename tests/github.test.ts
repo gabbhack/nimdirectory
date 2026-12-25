@@ -312,8 +312,14 @@ test('a changed GitHub revision refreshes files at the observed commit and rejec
   await assert.rejects(enrichBatch(packages(1), previous, async () => ({ p0: head })));
 });
 
+async function observe(day: number, rows: SourcePackage[], previous?: Stats) {
+  const sources = [{ name: 'lib' }, ...decodeSources(rows)];
+  return (await Effect.runPromise(prepareCatalog(sources, `2026-12-${day}T00:00:00Z`, previous, false))).stats;
+}
+
+const head = (id: number) => ({ target: { oid: file(id).oid, committedDate: '2026-12-01' } });
+
 test('a failed GitHub tree refresh leaves the weekly consumer count open until the next observation', async () => {
-  const head = (id: number) => ({ target: { oid: file(id).oid, committedDate: '2026-12-27' } });
   const available = async (id: number, previous: SourcePackage[]) => {
     const rows = packages(1);
     const tree = { entries: [{ ...file(id), name: 'lib0.nimble' }] };
@@ -325,12 +331,6 @@ test('a failed GitHub tree refresh leaves the weekly consumer count open until t
     return rows;
   };
   const first = await available(1, []);
-  const observe = async (day: number, rows: SourcePackage[], previous?: Stats) =>
-    (
-      await Effect.runPromise(
-        prepareCatalog([{ name: 'lib' }, ...decodeSources(rows)], `2026-12-${day}T00:00:00Z`, previous, false),
-      )
-    ).stats;
   const sunday = await observe(27, first);
   assert.equal(sunday.packages?.lib.weekly?.at(-1)?.[1], 1);
   const refresh = async (reply: unknown) => {
@@ -371,4 +371,66 @@ test('a failed GitHub tree refresh leaves the weekly consumer count open until t
     const wednesday = await observe(30, await available(2, retry), tuesday);
     assert.deepEqual(wednesday.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-30', 1]);
   }
+});
+
+const nested = (n: number) =>
+  packages(n).map((pkg) => ({ ...pkg, source: repository({ url: pkg.url, subdir: 'bindings/nim' }) }));
+
+test('a deleted GitHub subdirectory records weekly zeros only after checking its parent at the same commit', async () => {
+  const first = nested(1);
+  const manifest = { ...file(1), name: 'lib0.nimble' };
+  await enrichBatch(first, new Map(), async ([field]) =>
+    field.startsWith('p0:')
+      ? { p0: { ...meta(1), defaultBranchRef: head(1), tree: { entries: [manifest] } } }
+      : { pfile0: { ...contents(1), manifest: { ...manifest, text: 'requires "lib"' } } },
+  );
+  const before = await observe(13, first);
+  const changed = { ...meta(1), defaultBranchRef: head(2), tree: undefined };
+  const removed = nested(1);
+  await enrichBatch(removed, sourceCache(first), async ([field]) => {
+    if (field.includes('stargazerCount')) return { p0: changed };
+    if (field.includes(file(2).oid + ':bindings/nim"')) return { p0: { ...meta(1), tree: null } };
+    assert(field.includes(file(2).oid + ':bindings"'));
+    return { p0: { ...meta(1), tree: { entries: [manifest] } } };
+  });
+  const after = await observe(20, removed, before);
+  assert.equal(removed[0].manifest, undefined);
+  assert.equal(removed[0].manifestLookupFailed, undefined);
+  const unchanged = nested(1);
+  await enrichBatch(unchanged, sourceCache(decodeSources(removed)), async ([field]) => {
+    assert(!field.includes('tree:'));
+    return { p0: changed };
+  });
+  const next = await observe(27, unchanged, after);
+  assert.deepEqual(
+    next.packages?.lib.weekly?.map((row) => row.slice(0, 2)),
+    [
+      ['2026-12-13', 1],
+      ['2026-12-20', 0],
+      ['2026-12-27', 0],
+    ],
+  );
+});
+
+test('GitHub batches missing subdirectories and requires a trustworthy ancestor listing', async () => {
+  const rows = nested(6);
+  const missing = { ...meta(1), tree: null };
+  const present = { ...meta(1), tree: { entries: [{ ...file(3), name: 'nim', type: 'tree' }] } };
+  await enrichBatch(rows, new Map(), async (fields) => {
+    if (fields[0].includes('stargazerCount'))
+      return Object.fromEntries(rows.map((_, i) => ['p' + i, { ...missing, defaultBranchRef: head(2) }]));
+    if (fields.length === 6) {
+      assert(fields.every((field) => field.includes(file(2).oid + ':bindings"')));
+      return { p0: present, p1: null, p2: { visibility: 'PRIVATE' }, p3: meta(9), p4: missing, p5: missing };
+    }
+    assert.equal(fields.length, 2);
+    assert(fields.every((field) => field.includes(file(2).oid + ':"')));
+    return { p0: missing, p1: { ...meta(1), tree: { entries: [] } } };
+  });
+  for (const row of rows.slice(0, 5)) {
+    assert.equal(row.manifestLookupFailed, true);
+    assert.equal(row.github?.treeComplete, undefined);
+  }
+  assert.equal(rows[5].manifestLookupFailed, undefined);
+  assert.equal(rows[5].github?.treeComplete, true);
 });
