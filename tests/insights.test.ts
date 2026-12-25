@@ -27,6 +27,8 @@ import { beginPages } from '../scripts/site.ts';
 import { parsePackages, type PackageRecord, type Activity } from '../scripts/packages.ts';
 import { buildCompare, type FeaturedPackage } from '../scripts/compare.ts';
 import { buildDiscovery } from '../scripts/discover.ts';
+import { packages, review2026, reviewLinks, reviewRegistryCommit } from '../scripts/review-model.ts';
+import { crown, network, total } from '../scripts/review-charts.ts';
 
 const day = '2026-03-01';
 const lib = { name: 'lib', url: 'https://github.com/Team/lib.git', tags: ['old'] };
@@ -444,4 +446,71 @@ test('registry replay validates change records and UTC dates before indexing', (
   assert.throws(() => decodeRegistry({ ...registry, skipped: -1 }));
   assert.throws(() => decodeRegistry({ ...registry, events: [{ ...events[0], day: '2026-02-29' }] }));
   assert.throws(() => decodeRegistry({ ...registry, events: [{ ...events[0], changed: [{}] }] }));
+});
+
+test('the December 25 edition retains the published calendar and Nimony graph in every build', () => {
+  const r = review2026;
+  assert.equal(r.day, '2026-12-25');
+  assert.equal(packages, 3060);
+  assert.deepEqual([total(r.releases, 0), total(r.releases, 1)], [817, 1897]);
+  assert.deepEqual(r.leaders[0], { id: 'retroui', releases: 146 });
+  assert.equal(total(r.registry.months, 1), 435);
+  assert.deepEqual(r.registry.months[11], [20, 42]);
+  const ids = new Set(r.nimony.map((p) => p.id));
+  const { owners, edges } = network();
+  assert.deepEqual([ids.size, owners, edges.length], [37, 4, 49]);
+  assert(edges.every(([from, to]) => ids.has(from) && ids.has(to)));
+});
+
+test('the crown stops at the published commit even when later registry changes are backdated', () => {
+  const extra = { name: 'extra' };
+  const history = decodeRegistry({
+    commit: 'c'.repeat(40),
+    skipped: 0,
+    events: registryEvents([
+      ['2026-12-24', [lib], reviewRegistryCommit],
+      ['2026-12-25', [lib, extra], 'b'.repeat(40)],
+      ['2026-12-24', [lib, { ...extra, tags: ['new'] }], 'c'.repeat(40)],
+    ]),
+  });
+  const registry = indexRegistry(history, '2026-12-25');
+  const byId = new Map([
+    ['lib', fixture(lib)],
+    ['extra', fixture(extra)],
+  ]);
+  assert(registry.names.has('extra'));
+  const links = reviewLinks(history, registry, byId);
+  assert.deepEqual(links.recent, ['lib']);
+  assert.deepEqual(links.live, new Set(['lib']));
+  const legacy = registryEvents([['2026-12-24', [lib]]]);
+  const current = indexRegistry({ events: legacy }, '2026-12-25');
+  assert.equal(reviewLinks({ events: legacy }, current, byId).live.size, 0);
+  assert(reviewLinks({ events: legacy, commit: reviewRegistryCommit }, current, byId).live.has('lib'));
+});
+
+test('missing repositories and reused names lose their links but retain their historical squares', () => {
+  const colors = { name: 'colors', url: 'https://github.com/original/colors' };
+  const replacement = { name: 'colors', url: 'https://github.com/other/colors' };
+  const history = {
+    events: registryEvents([
+      ['2025-03-01', [lib]],
+      ['2026-12-24', [lib, colors, { name: 'retroui' }], reviewRegistryCommit],
+      ['2026-12-26', [lib]],
+      ['2027-01-01', [lib, replacement]],
+    ]),
+  };
+  const { id, repoId } = review2026.nimony[0];
+  const byId = new Map([
+    ['lib', fixture(lib)],
+    ['colors', fixture(replacement)],
+    [id, fixture({ name: 'other', activity: { repoId: repoId + 1 } })],
+  ]);
+  const links = reviewLinks(history, indexRegistry(history, '2027-01-01'), byId);
+  assert.deepEqual(links.live, new Set(['lib']));
+  const svg = crown(links);
+  assert.equal(svg.match(/<rect /g)?.length, 3060);
+  assert.match(svg, /href="\/pkg\/lib.html"/);
+  assert.doesNotMatch(svg, /colors|retroui/);
+  byId.set(id, fixture({ name: 'original', activity: { repoId } }));
+  assert(reviewLinks(history, indexRegistry(history, '2027-01-02'), byId).live.has(id));
 });

@@ -600,7 +600,13 @@ function reportBody(ctx: ReportContext, start: string, end: string, year: number
 
 export function reports(ctx: ReportContext, annual: boolean) {
   const { day, registry, events } = ctx;
-  const earliest = [registry.summary.since, events[0]?.date, ...ctx.revivals.map(([, date]) => date), day]
+  const earliest = [
+    registry.summary.since,
+    events[0]?.date,
+    ...ctx.revivals.map(([, date]) => date),
+    day,
+    annual && day >= '2027' ? '2026-12-31' : '',
+  ]
     .filter(Boolean)
     .sort()[0];
   const next = new Date(day).getUTCDay();
@@ -616,14 +622,23 @@ export function reports(ctx: ReportContext, annual: boolean) {
     const { html, description } = reportBody(ctx, start, end, year);
     const url = `/${folder}/${key}.html`,
       title = label + ' · ' + key;
-    const body = `<p>${link('/' + folder + '/', 'Archive')} · ${start} – ${end} UTC</p>` + html;
+    const highlights =
+      year === 2026
+        ? '<div class="ix-range"><nav aria-label="State of Nim 2026"><a href="/years/2026-review.html">Highlights</a><a href="/years/2026.html" aria-current="page">Full report</a></nav></div>'
+        : '';
+    const body = highlights + `<p>${link('/' + folder + '/', 'Archive')} · ${start} – ${end} UTC</p>` + html;
     insightsPage(url, title, description, body);
     items.push({ date: end, title, url, description });
     end = shift(start, -1);
   }
   const years = Map.groupBy(items, (item) => item.date.slice(0, 4));
   const list = (rows: Report[]) =>
-    rows.map((item) => `<li>${link(item.url, item.title)}<span>${esc(item.description)}</span></li>`).join('');
+    rows
+      .map(
+        (item) =>
+          `<li>${link(item.url, item.title)}<span>${item.url === '/years/2026.html' ? link('/years/2026-review.html', 'Explore highlights →') + ' · ' : ''}${esc(item.description)}</span></li>`,
+      )
+      .join('');
   const subscriptions = ctx.feeds && !annual ? feeds('/feed/weekly') : '';
   insightsPage(
     '/' + folder + '/index.html',

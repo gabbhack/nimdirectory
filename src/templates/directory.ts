@@ -21,7 +21,7 @@ const suggestions = [
   ['json', 'html'],
 ];
 
-export function homePage(count: number, data: Rankings, symbols: number) {
+export function homePage(count: number, data: Rankings, symbols: number, highlights = false) {
   return `
   <h1 class="visually-hidden">Nim packages</h1>
   <form class="search" role="search" action="/">
@@ -87,6 +87,15 @@ export function homePage(count: number, data: Rankings, symbols: number) {
     data.boards.length > 0
       ? `
     <section id="highlights" aria-label="Package rankings">
+      ${
+        highlights
+          ? `<a class="year-link" href="/years/2026-review.html">
+        <img src="/img/review-crown.svg" alt="" width="96" height="66">
+        <span><strong>State of Nim 2026</strong><small>Nimble reached 3,000 packages. See what changed in Nim and Nimony.</small></span>
+        <b>Explore highlights →</b>
+      </a>`
+          : ''
+      }
       <div class="rank-head">
         <h2>Package rankings</h2>
         <a href="/analytics.html">Explore the ecosystem →</a>

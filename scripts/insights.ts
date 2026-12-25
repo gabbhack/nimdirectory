@@ -312,6 +312,7 @@ export function buildInsights(context: InsightsInput, history?: ReturnType<typeo
     authors = groupPages(ctx, true);
   const reportsContext = { ...ctx, categories: new Set(categories.map((c) => c.name)) };
   return {
+    registry,
     packages: ctx.packages,
     byId: ctx.byId,
     panels,

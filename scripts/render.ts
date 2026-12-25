@@ -4,6 +4,8 @@ import { browse, sitemap } from './browse.ts';
 import { buildFollowing } from './follow.ts';
 import { publish } from './publish.ts';
 import { buildInsights } from './insights.ts';
+import { buildReview } from './review.ts';
+import { reviewLinks } from './review-model.ts';
 import { buildCompare } from './compare.ts';
 import { buildDiscovery } from './discover.ts';
 import { buildLlms } from './llms.ts';
@@ -16,7 +18,7 @@ import { rankings } from './rankings.ts';
 import { packagePage } from '../src/templates/package.ts';
 import { homePage, aboutPage, ecosystemPage } from '../src/templates/directory.ts';
 
-export function render(catalog: Snapshot) {
+export async function render(catalog: Snapshot) {
   const { stats, origin, asOfUtc, registry, documentation } = catalog;
   const day = asOfUtc.slice(0, 10);
   rmSync('dist', { recursive: true, force: true });
@@ -51,7 +53,7 @@ export function render(catalog: Snapshot) {
     '/index.html',
     'Nim Package Directory',
     'Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions.',
-    homePage(packages.length, data, docs.symbols.length),
+    homePage(packages.length, data, docs.symbols.length, day >= '2026-12-01' && day < '2027-02-01'),
     { fullTitle: true, style: '/css/discover.css' },
   );
   page(
@@ -103,6 +105,7 @@ export function render(catalog: Snapshot) {
     .map((p) => [p.id, p.commit || p.stable || '']);
   write('/js/revisions.js', 'export const revisions = ' + JSON.stringify(Object.fromEntries(revisions)) + ';\n');
   copyAssets();
+  if (day >= '2026-01-01') await buildReview(reviewLinks(registry, insights.registry, byId));
   const assets = globSync(['dist/js/**/*.js', 'dist/css/**/*.css'], {
     exclude: ['dist/js/fuse.js', 'dist/js/revisions.js'],
   });
