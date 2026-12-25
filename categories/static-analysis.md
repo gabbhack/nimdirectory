@@ -4,5 +4,5 @@
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.5 · Nim >= 2.2.0
+- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.6 · Nim >= 2.2.0
 - [nimaroma](https://nimble.eu.org/pkg/nimaroma.md): A Nim code-metric analyzer for cyclomatic complexity, maintainability, and Halstead volume · Nim == 2.2.10

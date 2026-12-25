@@ -170,7 +170,7 @@
           <dt>Author</dt> <dd>Craig Younker</dd>
           <dt>Owner</dt> <dd><a href="/author/cryo2010.html">cryo2010</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-12-24</dd>
+          <dt>Last commit</dt> <dd>2026-12-25</dd>
           <dt>Stars</dt> <dd>2</dd>
           
           <dt>Forks</dt> <dd>0</dd>
@@ -231,8 +231,8 @@
   <dl class="repo-metrics">
     <div><dt>Stars</dt><dd><a href="https://github.com/cryo2010/nim-vortex/stargazers">2</a></dd></div>
     <div><dt>Forks</dt><dd><a href="https://github.com/cryo2010/nim-vortex/forks">0</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/cryo2010/nim-vortex/issues">9</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/cryo2010/nim-vortex/pulls">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/cryo2010/nim-vortex/issues">19</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/cryo2010/nim-vortex/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2026-07-11. <a href="/about.html#statistics">How stats are collected</a></p>
   
@@ -482,8 +482,9 @@ the ngtcp2 library itself, so a Mac with several (a keg-only <code>openssl@3</co
 alongside Homebrew's <code>openssl@4</code>, or MacPorts) still gets one. No <code>brew link</code>
 and no pkg-config are required: without pkg-config vortex uses the Homebrew or
 MacPorts directories directly.</p>
-<p>On Apple Silicon Homebrew installs prebuilt packages; on an Intel Mac it
-compiles these formulae, OpenSSL included, which takes several minutes.</p>
+<p>On Apple Silicon Homebrew installs prebuilt packages. Intel Macs have limited
+support: Homebrew compiles these formulae there, OpenSSL included, and CI does
+not test them (see <a href="https://github.com/cryo2010/nim-vortex/blob/HEAD/TESTING.md#packaging-a-users-build">TESTING.md</a>).</p>
 <p>Nim's own std/openssl (std/net TLS in a <code>-d:ssl</code> program) looks for OpenSSL 3,
 1.1 or LibreSSL by versioned name, so it finds OpenSSL 4 only through an
 unversioned development symlink (<code>libssl.so</code> from a <code>-devel</code> package on Linux). vortex records the OpenSSL 3 kegs
@@ -1784,7 +1785,7 @@ its worker-pool design directly shaped <code>blocking:</code>.</li>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-25 06:47 UTC</span>
+        <span>Index updated 2026-12-25 08:58 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

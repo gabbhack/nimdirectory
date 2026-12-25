@@ -16,6 +16,7 @@ Nimble: `nimble install rng` · Atlas: `atlas use rng`
 - Owner: onbox
 - Author: penguinite
 - Development manifest: 0.3.0
+- Cached manifest: 2026-12-25T06:47:03Z
 - Requires Nim: >= 1.6.14
 - Documentation: unavailable
 

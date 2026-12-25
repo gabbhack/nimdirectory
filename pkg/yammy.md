@@ -19,7 +19,7 @@ Nimble: `nimble install yammy` · Atlas: `atlas use yammy`
 - Latest tag: v0.1.1
 - Development manifest: 0.1.1
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-25
 - Stars: 4
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[yammy](https://nimble.eu.org/pkg/yammy.md) | Selected | v0.1.1 | >= 1.6.0 | MIT | 2026-12-23 | 0
+[yammy](https://nimble.eu.org/pkg/yammy.md) | Selected | v0.1.1 | >= 1.6.0 | MIT | 2026-12-25 | 0
 [yaml](https://nimble.eu.org/pkg/yaml.md) | #yaml | — | >= 2.0.0 | MIT | 2026-12-01 | 21
 [openparser](https://nimble.eu.org/pkg/openparser.md) | #yaml | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
 [nimkdl](https://nimble.eu.org/pkg/nimkdl.md) | #parser | v2.2.0 | >= 2.0.0 | MIT | 2026-12-12 | 0
@@ -67,7 +67,7 @@ jsony does for JSON (it started as a port of jsony).
 No dependencies, about 2,300 lines with comments, Nim ≥ 1.6 (C), Nim 2 (JavaScript), and it also compiles with
 Nimony.
 
-📚 Docs, with a live checker: https://pietroppeter.github.io/yammy/
+📚 Docs, with a live checker: https://pietroppeter.github.io/yammy/ · What's new: CHANGELOG.md
 
 import yammy, std / options
 
@@ -183,16 +183,17 @@ Compared. The whole landscape of YAML in Nim
 Nimony
 
 yammy also compiles with Nimony (the compiler that becomes
-Nim 3), from the same code: parse.nim and dump.nim import one compatibility module,
-src/yammy/nimony.nim, under when defined(nimony). CI runs tests/tboth.nim on a pinned Nimony.
+Nim 3), from the same code: parse.nim and dump.nim import src/yammy/nimony.nim under
+when defined(nimony). It has no code of its own any more: since Nimony
+f7b8402b its std has what yammy used to add.
+CI runs tests/tboth.nim on a pinned Nimony.
 
 - On Nimony: every type yammy reads on Nim (integers, floats, bool, enum, char, string, Option,
 ref, objects, object variants, seq, array, set, tuples, distinct, Table,
-OrderedTable, HashSet) and the hooks, flow style, strict mode, front matter, several
+OrderedTable, HashSet, OrderedSet) and the hooks, flow style, strict mode, front matter, several
 documents, errors as data, and toYaml for all of them.
 
-- Untyped values are Nimony's own JsonTree (Nim: JsonNode). Not yet: OrderedSet, which
-Nimony's std/sets doesn't have.
+- Untyped values are Nimony's own JsonTree (Nim: JsonNode), built with its JSON builder.
 
 - Nimony raises error codes, not exception objects, so fromYaml(s, T) raises a bare ValueError
 there. Use validate, or the overloads with err, to get the issue.
@@ -206,6 +207,7 @@ nimble testjs   # JavaScript backend (node)
 nimony c -r -p:src tests/tboth.nim   # Nimony
 
 The docs are nimib pages in docs/, built and deployed by CI.
+Every pull request adds a line to CHANGELOG.md under Unreleased.
 
 yammy was called yamly until December 2026 (issue #1).
 ```

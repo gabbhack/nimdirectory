@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [streamhttp](https://nimble.eu.org/pkg/streamhttp.md) | Selected | — | >= 2.0.0 | MIT | 2026-09-16 | 1
-[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-24 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
 [puppy](https://nimble.eu.org/pkg/puppy.md) | #http | 2.1.2 | >= 1.2.2 | MIT | 2026-05-25 | 10
 [joubako](https://nimble.eu.org/pkg/joubako.md) | #http | v0.2.6 | >= 2.2.0 | Apache-2.0 | 2026-10-22 | 0
 

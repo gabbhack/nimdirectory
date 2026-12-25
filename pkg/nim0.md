@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nim0](https://nimble.eu.org/pkg/nim0.md) | Selected | — | >= 1.0.0 | MIT | — | 0
-[nim](https://nimble.eu.org/pkg/nim.md) | #compiler | — | — | MIT | 2026-12-24 | 0
+[nim](https://nimble.eu.org/pkg/nim.md) | #compiler | — | — | MIT | 2026-12-25 | 0
 [dfkup](https://nimble.eu.org/pkg/dfkup.md) | #compiler | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-14 | 0
 [nimibook](https://nimble.eu.org/pkg/nimibook.md) | #book | v0.4.0 | >= 2.0.0 | MIT | 2026-06-18 | 1
 

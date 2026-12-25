@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimin](https://nimble.eu.org/pkg/nimin.md) | Selected | — | — | MIT | 2026-08-20 | 0
-[nim](https://nimble.eu.org/pkg/nim.md) | binaries | — | — | MIT | 2026-12-24 | 0
+[nim](https://nimble.eu.org/pkg/nim.md) | binaries | — | — | MIT | 2026-12-25 | 0
 [ratel](https://nimble.eu.org/pkg/ratel.md) | #embedded | v0.2.1 | >= 1.6.4 | MIT | 2022-10-16 | 1
 [nesper](https://nimble.eu.org/pkg/nesper.md) | #embedded | v0.8.1 | >= 1.4.0 | Apache-2.0 | 2026-01-10 | 0
 
