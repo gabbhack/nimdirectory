@@ -25,7 +25,7 @@ const github = Schema.Struct({
   pulls: count,
   count,
   commit: Schema.optional(oid),
-  treeComplete: Schema.optional(Schema.Boolean),
+  treePinned: Schema.optional(Schema.Boolean),
   latestTag: text,
   cursor: Schema.optional(Schema.NullOr(Schema.String)),
   years: Schema.optional(counts),
@@ -197,11 +197,10 @@ export const decodeMetadata = Schema.decodeUnknownSync(
     defaultBranchRef: Schema.optional(
       Schema.NullOr(
         Schema.Struct({
-          target: Schema.Struct({ oid, committedDate: Schema.String }),
+          target: Schema.Struct({ oid, committedDate: Schema.String, tree: Schema.optional(tree) }),
         }),
       ),
     ),
-    tree: Schema.optional(tree),
   }),
 );
 const blob = Schema.optional(

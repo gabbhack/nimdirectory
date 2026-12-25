@@ -77,7 +77,7 @@ GitLab.com needs **no token**. The builder batches public projects in GraphQL, p
 
 For shared runners that hit [GitLab.com rate limits](https://docs.gitlab.com/user/gitlab_com/rate_limits/#rate-limits-by-plan), optionally set `GITLAB_TOKEN` in the environment or as a **GitHub Actions repository secret**. Use an expiring [personal access token](https://docs.gitlab.com/user/profile/personal_access_tokens/) with only `read_api`, preferably from an account without private project access. The workflow only passes it to the full build on `master`, never to pull requests. Do not commit the token.
 
-GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small sets of changed files ride along with the next batch; larger sets and additional release pages are queried separately to stay within GitHub's query limits.
+GitHub GraphQL fetches metadata for 30 packages at a time. On a cache miss the collector reads the root tree directly from the default branch commit. It requests subdirectories and changed trees by that commit’s SHA. Only complete listings tied to the same repository, package, path and commit can be reused. Small sets of changed files ride along with the next batch. Larger sets and additional release pages are queried separately to stay within GitHub's query limits.
 
 ## Checks and deployment
 
