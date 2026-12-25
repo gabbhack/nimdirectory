@@ -41,7 +41,6 @@ export function homePage(count: number, data: Rankings, symbols: number, highlig
       .join('')}
   </div>
   <div class="discover-tools">
-    ${highlights ? '<a class="year-link" href="/years/2026-review.html">Explore the State of Nim 2026 →</a>' : ''}
     <details id="filter-panel">
       <summary>Filters<span id="filter-count"></span></summary>
       <form class="discover-fields" id="filters">
@@ -88,6 +87,15 @@ export function homePage(count: number, data: Rankings, symbols: number, highlig
     data.boards.length > 0
       ? `
     <section id="highlights" aria-label="Package rankings">
+      ${
+        highlights
+          ? `<a class="year-link" href="/years/2026-review.html">
+        <img src="/img/review-crown.svg" alt="" width="96" height="66">
+        <span><strong>State of Nim 2026</strong><small>Nimble reached 3,000 packages. See what changed in Nim and Nimony.</small></span>
+        <b>Explore highlights →</b>
+      </a>`
+          : ''
+      }
       <div class="rank-head">
         <h2>Package rankings</h2>
         <a href="/analytics.html">Explore the ecosystem →</a>

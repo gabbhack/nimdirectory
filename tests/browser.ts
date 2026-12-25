@@ -82,6 +82,10 @@ try {
   );
   assert(await $('#more').isHidden());
   assert(await $('#highlights').isVisible());
+  assert(await $('.year-link').isVisible());
+  await $('#filter-panel summary').click();
+  assert(await $('.year-link').isHidden());
+  await $('#filter-panel summary').click();
   assert.equal(await $('#highlights .ranking a').first().getAttribute('href'), '/pkg/canvas.html#releases');
   await page.setViewportSize({ width: 320, height: 800 });
   await $('label[for=rank-1]').tap();
@@ -150,6 +154,7 @@ try {
   assert.equal(await $('form[role=search] input[type=checkbox]').count(), 0);
   await search.fill('canv');
   assert(await $('#highlights').isHidden());
+  assert(await $('.year-link').isHidden());
   await $('#completions li').first().waitFor();
   await search.press('ArrowDown');
   assert.equal(await search.getAttribute('aria-activedescendant'), 'choice-0');
@@ -287,6 +292,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   assert.equal(await $('.card').count(), 3);
   assert(await $('#highlights').isHidden());
+  assert(await $('.year-link').isHidden());
   await search.fill('grap');
   await $('#completions li').filter({ hasText: 'Tag' }).first().tap();
   await page.waitForURL(/tag=graphics/);
