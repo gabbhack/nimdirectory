@@ -179,10 +179,11 @@ async function render(typing = false) {
     packages = await fullCatalog();
     byId ??= new Map(packages.map((p) => [p.id, p]));
     if (!valid()) return;
-    if (view === 'api' || view === 'examples') discover ??= await import('./discover.ts');
-    if (!valid()) return;
+    const loadCards = async () => {
+      discover ??= await import('./discover.ts');
+    };
     let paint = 0;
-    await search(packages, query, view, valid, (result, pending) => {
+    await search(packages, query, view, valid, loadCards, (result, pending) => {
       const frame = ++paint;
       const { readme, api, examples, warnings } = result;
       let rows = result.packages;

@@ -1,7 +1,7 @@
 import type Fuse from '../fuse.js';
 import { examples, symbolLinks, symbols, type Package } from './catalog.ts';
 import { type ApiSymbol, type SymbolLink, apiQuery, searchSymbols } from '../docs-search.ts';
-import { searchExamples, type Example } from '../discover-examples.ts';
+import type { Example } from '../discover-examples.ts';
 import { rankPackages, type parseQuery } from '../discover-search.ts';
 
 export interface Fragment {
@@ -101,6 +101,7 @@ export async function search(
   query: ReturnType<typeof parseQuery>,
   view: View,
   current: () => boolean,
+  loadCards: () => Promise<void>,
   paint: (result: SearchResults, pending: boolean) => void,
 ) {
   const { text: q, include, filtered } = query;
@@ -144,7 +145,7 @@ export async function search(
         if (current()) result.links = searchSymbols(index, q);
         return;
       }
-      const index = await symbols();
+      const [index] = await Promise.all([symbols(), view === 'api' && loadCards()]);
       if (current())
         result.api = searchSymbols(index, q, packages).filter(
           (s) => allowed.has(s.id) || (!filtered && s.id === 'std'),
@@ -154,7 +155,11 @@ export async function search(
   if (view === 'examples') {
     tasks.push(
       request('Example search unavailable', async () => {
-        const index = await examples();
+        const [index, { searchExamples }] = await Promise.all([
+          examples(),
+          import('../discover-examples.ts'),
+          loadCards(),
+        ]);
         if (current()) result.examples = searchExamples(index, { q }).filter((row) => allowed.has(row.package));
       }),
     );
