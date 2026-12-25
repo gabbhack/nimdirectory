@@ -11,7 +11,9 @@ For a first local build, obtain the full repository history and run the extracto
 ```sh
 gh repo clone nim-lang/packages .cache/registry -- --single-branch --no-checkout
 node scripts/insights-registry.ts .cache/registry
-NIMDIR_REGISTRY_HISTORY=.cache/registry-history.json NIMDIR_GITHUB=1 npm run collect
+revision=$(jq -r .commit .cache/registry-history.json)
+git -C .cache/registry show "$revision:packages.json" > .cache/packages.json
+NIMDIR_REGISTRY_FILE=.cache/packages.json NIMDIR_REGISTRY_HISTORY=.cache/registry-history.json NIMDIR_GITHUB=1 npm run collect
 npm run build
 ```
 
