@@ -1,6 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { type SourcePackage, enrichBatch, includeSource, repository, sourceCache } from '../scripts/sources.ts';
+import {
+  type SourcePackage,
+  decodeSources,
+  enrichBatch,
+  includeSource,
+  repository,
+  sourceCache,
+} from '../scripts/sources.ts';
 import { decodeGraph, githubFailure } from '../scripts/source-schema.ts';
 
 test('GitHub keeps partial lookups and classifies actionable errors before falling back to CLI text', () => {
@@ -198,4 +205,104 @@ test('GitHub distinguishes omitted tree and requested blob fields from confirmed
       fields[0].startsWith('p0:') ? { p0: meta(1) } : { pfile0 },
     );
   }
+});
+
+test('GitHub reuses complete public trees by repository and commit while refreshing activity', async () => {
+  const branch = (id: number) => ({ target: { oid: file(id).oid, committedDate: '2026-12-25' } });
+  const first = packages(4);
+  const old = first.map((pkg, i) => ({
+    ...meta(i),
+    defaultBranchRef: branch(i),
+    tree: {
+      entries: [
+        { ...file(i), name: pkg.name + '.nimble' },
+        { ...file(i), name: 'nimble.lock' },
+      ],
+    },
+  }));
+  await enrichBatch(first, new Map(), async (fields) =>
+    Object.fromEntries(
+      old.map((repo, i) =>
+        fields[0].startsWith('p0:')
+          ? ['p' + i, repo]
+          : ['pfile' + i, { ...contents(i), manifest: { oid: file(i).oid, text: '' } }],
+      ),
+    ),
+  );
+  const prior = decodeSources(JSON.parse(JSON.stringify(first)));
+  const current = packages(4);
+  const calls: string[][] = [];
+  await enrichBatch(current, sourceCache(prior), async (fields) => {
+    calls.push(fields);
+    if (calls.length === 1)
+      return {
+        p0: { ...old[0], tree: undefined, stargazerCount: 123, issues: { totalCount: 17 } },
+        p1: { ...old[1], tree: undefined, defaultBranchRef: branch(42) },
+        p2: { ...old[2], tree: undefined, databaseId: 55 },
+        p3: { visibility: 'PRIVATE' },
+      };
+    return {
+      p0: { ...meta(1), tree: { entries: [] } },
+      p1: { ...meta(2), tree: { entries: [file(2)] } },
+    };
+  });
+  assert.equal(calls.length, 2);
+  assert(!calls[0].join('').includes('tree:'));
+  assert.equal(calls[1].length, 2);
+  assert(calls[1][0].includes(file(42).oid + ':'));
+  assert(calls[1][1].includes(file(2).oid + ':'));
+  assert.equal(current[0].stars, 123);
+  assert.equal(current[0].github?.issues, 17);
+  assert.equal(current[0].manifest?.text, '');
+  assert.notEqual(current[0].manifest, prior[0].manifest);
+  assert.deepEqual(current[0].tooling, ['Nimble']);
+  for (const row of current.slice(1)) assert.equal(row.manifest, undefined);
+  assert.equal(current[2].github?.treeComplete, undefined);
+  assert.equal(current[3].github, undefined);
+});
+
+test('GitHub retries unreadable files, absent trees and changed monorepo directories', async () => {
+  const rows = packages(3);
+  const data = Object.fromEntries(
+    rows.map((_, i) => [
+      'p' + i,
+      {
+        ...meta(i),
+        defaultBranchRef: { target: { oid: file(i).oid, committedDate: '2026-12-25' } },
+        tree: i === 1 ? null : meta(i).tree,
+      },
+    ]),
+  );
+  await enrichBatch(rows, new Map(), async (fields) =>
+    fields[0].startsWith('p0:') ? data : { pfile0: null, pfile1: contents(2) },
+  );
+  const current = packages(3);
+  current[2].source = repository({ url: current[2].url, subdir: 'other' });
+  await enrichBatch(current, sourceCache(rows), async (fields) => {
+    assert.equal(fields.filter((f) => f.includes('tree:')).length, 3);
+    return { p0: null, p1: null, p2: null };
+  });
+});
+
+test('a changed GitHub revision refreshes files at the observed commit and rejects an incomplete tree reply', async () => {
+  const prior = packages(1);
+  const pkg = { ...meta(1), defaultBranchRef: { target: { oid: file(1).oid, committedDate: '2026-12-24' } } };
+  await enrichBatch(prior, new Map(), async (fields) =>
+    fields[0].startsWith('p0:') ? { p0: pkg } : { pfile0: contents(1) },
+  );
+  const previous = sourceCache(prior);
+  const head = {
+    ...pkg,
+    tree: undefined,
+    defaultBranchRef: { target: { oid: file(2).oid, committedDate: '2026-12-25' } },
+  };
+  const rows = packages(1);
+  await enrichBatch(rows, previous, async ([field]) => {
+    if (field.includes('stargazerCount')) return { p0: head };
+    if (field.includes('tree:')) return { p0: { ...head, tree: { entries: [file(2)] } } };
+    assert(field.includes(file(2).oid));
+    return { pfile0: { ...contents(2), databaseId: 1 } };
+  });
+  assert.equal(rows[0].readme?.text, '# lib2');
+  await assert.rejects(enrichBatch(packages(1), previous, async () => ({ p0: head })));
 });

@@ -25,6 +25,7 @@ const github = Schema.Struct({
   pulls: count,
   count,
   commit: Schema.optional(oid),
+  treeComplete: Schema.optional(Schema.Boolean),
   latestTag: text,
   cursor: Schema.optional(Schema.NullOr(Schema.String)),
   years: Schema.optional(counts),
@@ -170,6 +171,12 @@ const releases = Schema.Struct({
 const refs = Schema.NullOr(Schema.Struct({ nodes: Schema.Array(Schema.Struct({ name: Schema.String })) }));
 const identity = { visibility: Schema.String, databaseId: count };
 export const decodeReleasePage = Schema.decodeUnknownSync(Schema.Struct({ ...identity, releases }));
+const tree = Schema.NullOr(
+  Schema.Struct({
+    entries: Schema.mutable(Schema.Array(Schema.Struct({ name: Schema.String, oid, type: Schema.String }))),
+  }),
+);
+export const decodeTree = Schema.decodeUnknownSync(Schema.Struct({ ...identity, tree }));
 export const decodeMetadata = Schema.decodeUnknownSync(
   Schema.Struct({
     ...identity,
@@ -190,11 +197,7 @@ export const decodeMetadata = Schema.decodeUnknownSync(
         }),
       ),
     ),
-    tree: Schema.NullOr(
-      Schema.Struct({
-        entries: Schema.mutable(Schema.Array(Schema.Struct({ name: Schema.String, oid, type: Schema.String }))),
-      }),
-    ),
+    tree: Schema.optional(tree),
   }),
 );
 const blob = Schema.optional(
