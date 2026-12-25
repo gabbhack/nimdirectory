@@ -14,6 +14,7 @@ import {
   githubFailure,
   decodeVisibility,
   decodeMetadata,
+  decodeTree,
   decodeBlobs,
   decodeFields,
   decodeReleasePage,
@@ -44,6 +45,7 @@ export interface GitHubRepository {
   name: string;
   created: string;
   commit?: string;
+  treeComplete?: boolean;
   latestTag?: string;
   issues: number;
   pulls: number;
@@ -280,7 +282,19 @@ export function query(pkg: Pick<SourcePackage, 'source'>, i: number | string, fi
 
 const githubBatchSize = 30;
 
-function metadataQuery(batch: SourcePackage[]) {
+function treeQuery(pkg: SourcePackage, rev = 'HEAD') {
+  return `tree:object(expression:${JSON.stringify(rev + ':' + (pkg.source?.path?.slice(0, -1) ?? ''))}){... on Tree{entries{name oid type}}}`;
+}
+
+// An old or incomplete listing cannot establish that a manifest is absent.
+function cachedTree(pkg: SourcePackage, previous: SourceCache) {
+  const old = previous.get(pkg);
+  if (!old?.github?.commit || !old.github.treeComplete || !old.tooling || old.manifestLookupFailed) return;
+  if ([old.manifest, old.readme].some((file) => file && (!file.oid || file.text == null))) return;
+  return old;
+}
+
+function metadataQuery(batch: SourcePackage[], previous: SourceCache) {
   return batch.map((pkg, i) =>
     query(
       pkg,
@@ -291,13 +305,16 @@ function metadataQuery(batch: SourcePackage[]) {
     ${releasesQuery(6)}
     refs(refPrefix:"refs/tags/",first:1,orderBy:{field:TAG_COMMIT_DATE,direction:DESC}){nodes{name}}
     defaultBranchRef{target{... on Commit{oid committedDate}}}
-    tree:object(expression:${JSON.stringify('HEAD:' + (pkg.source?.path?.slice(0, -1) ?? ''))}){... on Tree{entries{name oid type}}}
+    ${cachedTree(pkg, previous) ? '' : treeQuery(pkg)}
   `,
     ),
   );
 }
 
-function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHubData) {
+type Lookup = (fields: string[], combinedFiles?: number) => Promise<GitHubData>;
+
+async function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHubData, lookup: Lookup) {
+  const changed: SourcePackage[] = [];
   const pending: Pending[] = [];
   for (const [i, pkg] of batch.entries()) {
     const value = data[`p${i}`];
@@ -320,7 +337,36 @@ function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHu
       pulls: repo.pullRequests.totalCount,
       ...readReleases(repo),
     };
-    const entries = repo.tree?.entries || [];
+    const old = cachedTree(pkg, previous);
+    if (!old) {
+      if (repo.tree === undefined) throw Error('Missing GitHub tree field');
+      readTree(pkg, repo.tree);
+    } else if (old.github?.id === pkg.github.id && old.github.commit === pkg.github.commit) {
+      pkg.github.treeComplete = true;
+      pkg.tooling = old.tooling;
+      // A new observation of the same commit counts as fresh, even for an empty file.
+      if (old.manifest) pkg.manifest = { ...old.manifest };
+      if (old.readme) pkg.readme = { ...old.readme };
+    } else if (pkg.github.commit) {
+      changed.push(pkg);
+    } else {
+      readTree(pkg, null);
+    }
+  }
+  if (changed.length) {
+    const trees = await lookup(
+      changed.map((pkg, i) => query(pkg, i, 'databaseId ' + treeQuery(pkg, pkg.github?.commit))),
+    );
+    for (const [i, pkg] of changed.entries()) {
+      const value = trees[`p${i}`];
+      if (value === null || decodeVisibility(value).visibility !== 'PUBLIC') continue;
+      const repo = decodeTree(value);
+      if (repo.databaseId === pkg.github?.id) readTree(pkg, repo.tree);
+    }
+  }
+  function readTree(pkg: SourcePackage, tree: ReturnType<typeof decodeTree>['tree']) {
+    if (tree && pkg.github?.commit) pkg.github.treeComplete = true;
+    const entries = tree?.entries ?? [];
     const files = sourceFiles(entries, pkg.name);
     const markers = new Map([
       ['atlas.config', 'Atlas'],
@@ -388,14 +434,14 @@ function readBlobs(pending: Pending[], data: GitHubData) {
 export async function enrichBatch(
   packages: SourcePackage[],
   previous: SourceCache,
-  lookup: (fields: string[], combinedFiles?: number) => Promise<GitHubData> = (fields) => githubData(fields),
+  lookup: Lookup = (fields) => githubData(fields),
 ) {
   let pending: Pending[] = [];
   for (let i = 0; i < packages.length; i += githubBatchSize) {
     const batch = packages.slice(i, i + githubBatchSize);
-    const data = await lookup([...metadataQuery(batch), ...blobQuery(pending)], pending.length);
+    const data = await lookup([...metadataQuery(batch, previous), ...blobQuery(pending)], pending.length);
     readBlobs(pending, data);
-    pending = readMetadata(batch, previous, data);
+    pending = await readMetadata(batch, previous, data, lookup);
     if (pending.length > 4 || (pending.length && i + batch.length === packages.length)) {
       readBlobs(pending, await lookup(blobQuery(pending)));
       pending = [];
