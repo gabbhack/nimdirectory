@@ -172,9 +172,13 @@ const refs = Schema.NullOr(Schema.Struct({ nodes: Schema.Array(Schema.Struct({ n
 const identity = { visibility: Schema.String, databaseId: count };
 export const decodeReleasePage = Schema.decodeUnknownSync(Schema.Struct({ ...identity, releases }));
 const tree = Schema.NullOr(
-  Schema.Struct({
-    entries: Schema.mutable(Schema.Array(Schema.Struct({ name: Schema.String, oid, type: Schema.String }))),
-  }),
+  Schema.Union([
+    Schema.Struct({
+      __typename: Schema.Literal('Tree'),
+      entries: Schema.mutable(Schema.Array(Schema.Struct({ name: Schema.String, oid, type: Schema.String }))),
+    }),
+    Schema.Struct({ __typename: Schema.Literals(['Blob', 'Commit', 'Tag']) }),
+  ]),
 );
 export const decodeTree = Schema.decodeUnknownSync(Schema.Struct({ ...identity, tree }));
 export const decodeMetadata = Schema.decodeUnknownSync(
