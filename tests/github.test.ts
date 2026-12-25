@@ -1,5 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { Effect } from 'effect';
+import type { Stats } from '../scripts/history.ts';
+import { prepareCatalog } from '../scripts/prepare.ts';
 import {
   type SourcePackage,
   decodeSources,
@@ -305,4 +308,45 @@ test('a changed GitHub revision refreshes files at the observed commit and rejec
   });
   assert.equal(rows[0].readme?.text, '# lib2');
   await assert.rejects(enrichBatch(packages(1), previous, async () => ({ p0: head })));
+});
+
+test('a failed GitHub tree refresh leaves the weekly consumer count open until the next observation', async () => {
+  const head = (id: number) => ({ target: { oid: file(id).oid, committedDate: '2026-12-27' } });
+  const available = async (id: number, previous: SourcePackage[]) => {
+    const rows = packages(1);
+    const tree = { entries: [{ ...file(id), name: 'lib0.nimble' }] };
+    await enrichBatch(rows, sourceCache(previous), async ([field]) =>
+      field.startsWith('p0:')
+        ? { p0: { ...meta(1), defaultBranchRef: head(id), tree } }
+        : { pfile0: { ...contents(1), manifest: { oid: file(id).oid, text: 'requires "lib"' } } },
+    );
+    return rows;
+  };
+  const first = await available(1, []);
+  const observe = async (day: number, rows: SourcePackage[], previous?: Stats) =>
+    (
+      await Effect.runPromise(
+        prepareCatalog([{ name: 'lib' }, ...decodeSources(rows)], `2026-12-${day}T00:00:00Z`, previous, false),
+      )
+    ).stats;
+  const sunday = await observe(27, first);
+  assert.equal(sunday.packages?.lib.weekly?.at(-1)?.[1], 1);
+  const refresh = async (reply: unknown) => {
+    const rows = packages(1);
+    await enrichBatch(rows, sourceCache(first), async ([field]) => ({
+      p0: field.includes('stargazerCount') ? { ...meta(1), defaultBranchRef: head(2), tree: undefined } : reply,
+    }));
+    return rows;
+  };
+  for (const reply of [null, { visibility: 'PRIVATE' }, meta(2), { ...meta(1), tree: null }]) {
+    const rows = await refresh(reply);
+    const monday = await observe(28, rows, sunday);
+    assert.deepEqual(monday.packages?.lib.weekly, sunday.packages?.lib.weekly);
+    assert.equal(rows[0].manifestLookupFailed, true);
+    assert.equal(rows[0].manifest, undefined);
+    const tuesday = await observe(29, await available(2, rows), monday);
+    assert.deepEqual(tuesday.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+  }
+  const empty = await observe(28, await refresh({ ...meta(1), tree: { entries: [] } }), sunday);
+  assert.deepEqual(empty.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
 });
