@@ -2,7 +2,7 @@
 
 > A static code analyzer for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimalyzer.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimalyzer.html)
 
 [Repository](https://github.com/thindil/nimalyzer) · [Manifest](https://github.com/thindil/nimalyzer/blob/HEAD/nimalyzer.nimble)
 

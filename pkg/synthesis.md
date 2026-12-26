@@ -2,7 +2,7 @@
 
 > A compile-time, compact, fast, without allocation, state-machine generator.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/synthesis.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/synthesis.html)
 
 [Repository](https://github.com/mratsim/Synthesis) · [Manifest](https://github.com/mratsim/Synthesis/blob/HEAD/synthesis.nimble)
 

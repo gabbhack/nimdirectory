@@ -2,7 +2,7 @@
 
 > Simple command line arguments parsing
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simpleargs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/simpleargs.html)
 
 [Repository](https://github.com/HTGenomeAnalysisUnit/nim-simpleargs) · [Manifest](https://github.com/HTGenomeAnalysisUnit/nim-simpleargs/blob/HEAD/simpleargs.nimble)
 

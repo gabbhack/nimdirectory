@@ -2,7 +2,7 @@
 
 > Nim bindings for LV2
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lv2.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lv2.html)
 
 [Repository](https://gitlab.com/lpirl/lv2-nim) · [Manifest](https://gitlab.com/lpirl/lv2-nim/-/blob/HEAD/.nimble)
 

@@ -2,7 +2,7 @@
 
 > Bindings to ZXC compression library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zxc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/zxc.html)
 
 [Repository](https://github.com/nimbase/zxc-nim) · [Manifest](https://github.com/nimbase/zxc-nim/blob/HEAD/zxc.nimble)
 

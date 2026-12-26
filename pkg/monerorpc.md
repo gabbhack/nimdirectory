@@ -2,7 +2,7 @@
 
 > Library for interacting with Monero wallets via RPC.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/monerorpc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/monerorpc.html)
 
 [Repository](https://github.com/eversinc33/nim-monero-rpc) · [Manifest](https://github.com/eversinc33/nim-monero-rpc/blob/HEAD/monerorpc.nimble)
 

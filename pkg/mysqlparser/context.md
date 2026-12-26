@@ -2,7 +2,7 @@
 
 > An efficient packet parser for MySQL Client/Server Protocol. Help you to write Mysql communication in either BLOCKIONG-IO or NON-BLOCKING-IO.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mysqlparser.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mysqlparser.html)
 
 [Repository](https://github.com/tulayang/mysqlparser) · [Manifest](https://github.com/tulayang/mysqlparser/blob/HEAD/mysqlparser.nimble)
 

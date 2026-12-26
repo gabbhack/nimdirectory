@@ -2,7 +2,7 @@
 
 > A SAT solver written in Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sat.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sat.html)
 
 [Repository](https://github.com/nim-lang/sat) · [Manifest](https://github.com/nim-lang/sat/blob/HEAD/sat.nimble)
 

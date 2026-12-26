@@ -2,7 +2,7 @@
 
 > GPG-encrypted opaque-blob vault with hidden filenames
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimvault.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimvault.html)
 
 [Repository](https://github.com/HaoZeke/nimvault) · [Manifest](https://github.com/HaoZeke/nimvault/blob/HEAD/nimvault.nimble)
 

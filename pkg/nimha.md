@@ -2,7 +2,7 @@
 
 > Nim Home Assistant (NimHA) is a hub for combining multiple home automation devices and automating jobs
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimha.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimha.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_homeassistant) · [Manifest](https://github.com/ThomasTJdev/nim_homeassistant/blob/HEAD/nimha.nimble)
 

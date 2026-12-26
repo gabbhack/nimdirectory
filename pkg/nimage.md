@@ -2,7 +2,7 @@
 
 > The image management library written in Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimage.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimage.html)
 
 [Repository](https://github.com/Ethosa/nimage) · [Manifest](https://github.com/Ethosa/nimage/blob/HEAD/nimage.nimble) · [Website](https://github.com/ethosa/nimage)
 

@@ -2,7 +2,7 @@
 
 > A container runtime written in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nicoru.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nicoru.html)
 
 [Repository](https://github.com/fox0430/nicoru) · [Manifest](https://github.com/fox0430/nicoru/blob/HEAD/nicoru.nimble)
 

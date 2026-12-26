@@ -2,7 +2,7 @@
 
 > Nim Terminal User Interface library for plotting graphs and drawing shapes in the terminal, uses unicode chars and colours!
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/drawIt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/drawIt.html)
 
 [Repository](https://gitlab.com/OFThomas/drawIt) · [Manifest](https://gitlab.com/OFThomas/drawIt/-/blob/HEAD/drawIt.nimble)
 

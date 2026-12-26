@@ -2,7 +2,7 @@
 
 > This package tries to provide a lot of the most useful data structures and alogrithms need in the different subfield of bio informatics
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bionim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bionim.html)
 
 [Repository](https://github.com/Unaimend/bionim) · [Manifest](https://github.com/Unaimend/bionim/blob/HEAD/bionim.nimble)
 

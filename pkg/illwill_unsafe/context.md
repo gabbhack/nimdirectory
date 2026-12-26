@@ -2,7 +2,7 @@
 
 > A fork of John Novak (john@johnnovak.net)'s illwill package that is less safe numbers wise
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/illwill_unsafe.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/illwill_unsafe.html)
 
 [Repository](https://github.com/matthewjcavalier/illwill_unsafe) · [Manifest](https://github.com/matthewjcavalier/illwill_unsafe/blob/HEAD/illwill_unsafe.nimble)
 

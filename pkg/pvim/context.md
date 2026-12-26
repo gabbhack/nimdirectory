@@ -2,7 +2,7 @@
 
 > A vim-based editor
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pvim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pvim.html)
 
 [Repository](https://github.com/paranim/pvim) · [Manifest](https://github.com/paranim/pvim/blob/HEAD/pvim.nimble)
 

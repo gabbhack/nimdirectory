@@ -2,7 +2,7 @@
 
 > string interpolation, complement of std/strformat for runtime strings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/formatstr.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/formatstr.html)
 
 [Repository](https://github.com/guibar64/formatstr) · [Manifest](https://github.com/guibar64/formatstr/blob/HEAD/formatstr.nimble)
 

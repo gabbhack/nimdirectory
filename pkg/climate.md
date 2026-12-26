@@ -2,7 +2,7 @@
 
 > Library to build command-line interfaces.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/climate.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/climate.html)
 
 [Repository](https://github.com/moigagoo/climate) · [Manifest](https://github.com/moigagoo/climate/blob/HEAD/climate.nimble)
 

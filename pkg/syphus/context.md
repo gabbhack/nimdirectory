@@ -2,7 +2,7 @@
 
 > An implementation of the tabu search heuristic in Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/syphus.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/syphus.html)
 
 [Repository](https://github.com/makingspace/syphus) · [Manifest](https://github.com/makingspace/syphus/blob/HEAD/syphus.nimble) · [Website](https://github.com/makingspace/syphus-nim)
 

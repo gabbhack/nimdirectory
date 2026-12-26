@@ -2,7 +2,7 @@
 
 > Consistent Overhead Byte Stuffing for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cobs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cobs.html)
 
 [Repository](https://github.com/keyme/nim_cobs) · [Manifest](https://github.com/keyme/nim_cobs/blob/HEAD/cobs.nimble)
 

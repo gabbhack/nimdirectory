@@ -2,7 +2,7 @@
 
 > A wrapper around liblo for the Open Sound Control (OSC) protocol
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimosc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimosc.html)
 
 [Repository](https://github.com/Psirus/NimOSC) · [Manifest](https://github.com/Psirus/NimOSC/blob/HEAD/nimosc.nimble)
 

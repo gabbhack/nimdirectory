@@ -2,7 +2,7 @@
 
 > High-level wrapper for QuickJS
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/monoucha.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/monoucha.html)
 
 [Repository](https://git.sr.ht/~bptato/monoucha) · [Manifest](https://git.sr.ht/~bptato/monoucha/tree/HEAD/item/monoucha.nimble)
 

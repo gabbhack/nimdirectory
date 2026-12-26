@@ -2,7 +2,7 @@
 
 > A simple extensible i18n engine.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/barbarus.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/barbarus.html)
 
 [Repository](https://github.com/cjxgm/barbarus) · [Manifest](https://github.com/cjxgm/barbarus/blob/HEAD/barbarus.nimble)
 

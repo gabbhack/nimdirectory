@@ -2,7 +2,7 @@
 
 > Low-level Tcl & Tk bindings for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimtcl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimtcl.html)
 
 [Repository](https://github.com/neroist/nimtcl) · [Manifest](https://github.com/neroist/nimtcl/blob/HEAD/nimtcl.nimble)
 

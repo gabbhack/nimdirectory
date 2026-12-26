@@ -2,7 +2,7 @@
 
 > Port of c++ glm library with shader-like syntax
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/glm.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/glm.html)
 
 [Repository](https://github.com/stavenko/nim-glm) · [Manifest](https://github.com/stavenko/nim-glm/blob/HEAD/glm.nimble)
 

@@ -2,7 +2,7 @@
 
 > A collection of Ethereum related libraries
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/eth.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/eth.html)
 
 [Repository](https://github.com/status-im/nim-eth) · [Manifest](https://github.com/status-im/nim-eth/blob/HEAD/eth.nimble)
 

@@ -2,7 +2,7 @@
 
 > Open Any Url/File in the default App / WebBrowser.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/openurl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/openurl.html)
 
 [Repository](https://github.com/foxoman/openurl) · [Manifest](https://github.com/foxoman/openurl/blob/HEAD/openurl.nimble) · [External documentation](https://nimopenurl.surge.sh/openurl.html)
 

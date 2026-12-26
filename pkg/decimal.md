@@ -2,7 +2,7 @@
 
 > A correctly-rounded arbitrary precision decimal floating point arithmetic library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/decimal.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/decimal.html)
 
 [Repository](https://github.com/inv2004/nim-decimal) · [Manifest](https://github.com/inv2004/nim-decimal/blob/HEAD/decimal.nimble)
 

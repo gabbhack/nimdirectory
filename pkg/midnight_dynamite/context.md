@@ -2,7 +2,7 @@
 
 > Wrapper for the markdown rendering hoedown library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/midnight_dynamite.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/midnight_dynamite.html)
 
 [Repository](https://github.com/Araq/midnight_dynamite) · [Manifest](https://github.com/Araq/midnight_dynamite/blob/HEAD/midnight_dynamite.nimble)
 

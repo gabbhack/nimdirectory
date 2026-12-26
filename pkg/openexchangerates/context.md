@@ -2,7 +2,7 @@
 
 > OpenExchangeRates API Client for Nim. Works with/without SSL. Partially works with/without Free API Key.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/openexchangerates.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/openexchangerates.html)
 
 [Repository](https://github.com/juancarlospaco/nim-openexchangerates) · [Manifest](https://github.com/juancarlospaco/nim-openexchangerates/blob/HEAD/openexchangerates.nimble)
 

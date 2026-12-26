@@ -2,7 +2,7 @@
 
 > cjson wrapper for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim_cjson.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nim_cjson.html)
 
 [Repository](https://github.com/muxueqz/nim_cjson) · [Manifest](https://github.com/muxueqz/nim_cjson/blob/HEAD/nim_cjson.nimble)
 

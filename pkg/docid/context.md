@@ -2,7 +2,7 @@
 
 > Document IDs generation and validation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/docid.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/docid.html)
 
 [Repository](https://github.com/thisago/docid) · [Manifest](https://github.com/thisago/docid/blob/HEAD/docid.nimble)
 

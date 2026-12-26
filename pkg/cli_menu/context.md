@@ -2,7 +2,7 @@
 
 > A library to create interactive commandline menus without writing boilerplate code.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cli_menu.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cli_menu.html)
 
 [Repository](https://github.com/MnlPhlp/cli_menu) · [Manifest](https://github.com/MnlPhlp/cli_menu/blob/HEAD/cli_menu.nimble)
 

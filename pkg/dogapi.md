@@ -2,7 +2,7 @@
 
 > Dog API client
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dogapi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dogapi.html)
 
 [Repository](https://github.com/thechampagne/dogapi-nim) · [Manifest](https://github.com/thechampagne/dogapi-nim/blob/HEAD/dogapi.nimble)
 

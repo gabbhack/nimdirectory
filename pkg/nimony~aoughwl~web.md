@@ -2,7 +2,7 @@
 
 > HTML + validated CSS in one nimony block: a declarative DSL that builds a typed HTML tree and inline-validates every style declaration against the MDN grammar, lowering each style block to a single s…
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~web.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~web.html)
 
 Declared Nimony (Nim 3) support.
 

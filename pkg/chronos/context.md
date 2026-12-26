@@ -2,7 +2,7 @@
 
 > An efficient library for asynchronous programming
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chronos.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/chronos.html)
 
 [Repository](https://github.com/status-im/nim-chronos) · [Manifest](https://github.com/status-im/nim-chronos/blob/HEAD/chronos.nimble)
 

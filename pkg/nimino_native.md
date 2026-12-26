@@ -2,7 +2,7 @@
 
 > Thin native Window/WebView layer for Nimino: Win32 + WebView2, GTK 4 + WebKitGTK 6.0, and AppKit + WKWebView
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimino_native.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimino_native.html)
 
 [Repository](https://github.com/asopitech-labs/nimino) · [Manifest](https://github.com/asopitech-labs/nimino/blob/HEAD/packages/native/nimino_native.nimble)
 

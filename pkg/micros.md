@@ -2,7 +2,7 @@
 
 > A library that makes macros much easier, one might even say makes them micros.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/micros.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/micros.html)
 
 [Repository](https://github.com/beef331/micros) · [Manifest](https://github.com/beef331/micros/blob/HEAD/micros.nimble)
 

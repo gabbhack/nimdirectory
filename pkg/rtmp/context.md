@@ -2,7 +2,7 @@
 
 > Real-Time Messaging Protocol for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rtmp.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rtmp.html)
 
 [Repository](https://github.com/nimbase/rtmp) · [Manifest](https://github.com/nimbase/rtmp/blob/HEAD/rtmp.nimble)
 

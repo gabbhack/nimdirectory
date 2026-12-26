@@ -2,7 +2,7 @@
 
 > Lightweight and easily extendable / embeddable Lisp dialect with no VM and deterministic performance.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/m.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/m.html)
 
 [Repository](https://github.com/bk20x/M) · [Manifest](https://github.com/bk20x/M/blob/HEAD/M.nimble)
 

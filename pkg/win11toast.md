@@ -2,7 +2,7 @@
 
 > Windows 10/11 Toast Notifications for Nim using WinRT
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/win11toast.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/win11toast.html)
 
 [Repository](https://github.com/hmbemba/win11toast) · [Manifest](https://github.com/hmbemba/win11toast/blob/HEAD/win11toast.nimble)
 

@@ -2,7 +2,7 @@
 
 > Wrapper for librsvg, a Scalable Vector Graphics (SVG) rendering library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rsvg.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rsvg.html)
 
 [Repository](https://github.com/def-/nim-rsvg) · [Website](https://github.com/def-/rsvg)
 

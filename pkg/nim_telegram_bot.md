@@ -2,7 +2,7 @@
 
 > Generic Configurable Telegram Bot for Nim, with builtin basic functionality and Plugins
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim_telegram_bot.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nim_telegram_bot.html)
 
 [Repository](https://github.com/juancarlospaco/nim-telegram-bot) · [Manifest](https://github.com/juancarlospaco/nim-telegram-bot/blob/HEAD/nim_telegram_bot.nimble)
 

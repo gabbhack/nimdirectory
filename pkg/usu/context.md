@@ -2,7 +2,7 @@
 
 > usu stores usu
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/usu.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/usu.html)
 
 [Repository](https://github.com/usu-dev/usu-nim) · [Manifest](https://github.com/usu-dev/usu-nim/blob/HEAD/usu.nimble)
 

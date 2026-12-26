@@ -2,7 +2,7 @@
 
 > Wrapper for the assimp library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/assimp.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/assimp.html)
 
 [Repository](https://github.com/barcharcraz/nim-assimp)
 

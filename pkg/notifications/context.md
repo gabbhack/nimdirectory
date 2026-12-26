@@ -2,7 +2,7 @@
 
 > Library for displaying notifications on the desktop
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/notifications.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/notifications.html)
 
 [Repository](https://github.com/dom96/notifications) · [Manifest](https://github.com/dom96/notifications/blob/HEAD/notifications.nimble)
 

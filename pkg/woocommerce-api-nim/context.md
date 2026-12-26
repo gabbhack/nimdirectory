@@ -2,7 +2,7 @@
 
 > A Nim wrapper for the WooCommerce REST API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/woocommerce-api-nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/woocommerce-api-nim.html)
 
 [Repository](https://github.com/mrhdias/woocommerce-api-nim) · [Manifest](https://github.com/mrhdias/woocommerce-api-nim/blob/HEAD/woocommerce.nimble)
 

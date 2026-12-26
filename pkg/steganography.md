@@ -2,7 +2,7 @@
 
 > Steganography - hide data inside an image.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/steganography.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/steganography.html)
 
 [Repository](https://github.com/treeform/steganography) · [Manifest](https://github.com/treeform/steganography/blob/HEAD/steganography.nimble)
 

@@ -2,7 +2,7 @@
 
 > A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Neel.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/Neel.html)
 
 [Repository](https://github.com/Niminem/Neel) · [Manifest](https://github.com/Niminem/Neel/blob/HEAD/neel.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install Neel` · Atlas: `atlas use Neel`
 - Development manifest: 2.2.0
 - Requires Nim: >= 2.2.12
 - Last commit date: 2026-11-23
-- Stars: 266
+- Stars: 267
 - Documentation: unavailable
 
 Tags: [gui](https://nimble.eu.org/categories/gui.md), [nim](https://nimble.eu.org/categories/nim.md), [desktop-app](https://nimble.eu.org/categories/desktop-app.md), [electron](https://nimble.eu.org/categories/electron.md), [electron-app](https://nimble.eu.org/categories/electron-app.md), [desktop-application](https://nimble.eu.org/categories/desktop-application.md), [nim-language](https://nimble.eu.org/categories/nim-language.md), [nim-lang](https://nimble.eu.org/categories/nim-lang.md), [gui-application](https://nimble.eu.org/categories/gui-application.md)

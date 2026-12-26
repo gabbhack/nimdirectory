@@ -2,7 +2,7 @@
 
 > BSON Binary JSON Serialization
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bson.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bson.html)
 
 [Repository](https://github.com/JohnAD/bson) · [Manifest](https://github.com/JohnAD/bson/blob/HEAD/bson.nimble)
 

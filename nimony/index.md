@@ -1,6 +1,6 @@
 # Nimony (Nim 3)
 
-2026-12-25 UTC · 37 projects
+2026-12-26 UTC · 38 projects
 
 Support is declared by manifest, tag or topic, not verified by a Nimony build. Only registry packages have Nimble commands. Use the exact ID, including any `nimony~owner~` prefix.
 
@@ -10,6 +10,7 @@ Where available, copy the exact pnak requirements into your .nimble and run `pna
 - [nimony\~planetis-m\~smartcli](https://nimble.eu.org/pkg/nimony~planetis-m~smartcli.md): smartcli turns a help text block into a small CLI parser and a typed options object. (Nimony)
 - [nimony\~planetis-m\~tsuru](https://nimble.eu.org/pkg/nimony~planetis-m~tsuru.md): WebSocket and HTTP/1.1 clients for Nimony, with passive I/O, verified TLS, deadlines and streaming responses. (Nimony)
 - [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md): A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti… (Nimony)
+- [nimarray](https://nimble.eu.org/pkg/nimarray.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.1.2 · Nim >= 2.4.0
 - [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md): The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren… (Nimony)
 - [nimony\~aoughwl\~compress](https://nimble.eu.org/pkg/nimony~aoughwl~compress.md): One-shot gzip / brotli / zstd compression codecs for the aoughwl stack — encode/decode feeding the net and HTTP layers. (Nimony)
 - [nimony\~aoughwl\~docs](https://nimble.eu.org/pkg/nimony~aoughwl~docs.md): The aoughwl documentation site, authored entirely in .aowl — pure UI, no Markdown, no Jekyll: every page is a nimony module returning an HTML fragment from the aoughwl/ui pack, framed by a shared she… (Nimony)

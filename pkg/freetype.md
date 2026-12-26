@@ -2,7 +2,7 @@
 
 > wrapper for FreeType2 library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/freetype.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/freetype.html)
 
 [Repository](https://github.com/jangko/freetype) · [Manifest](https://github.com/jangko/freetype/blob/HEAD/freetype.nimble)
 

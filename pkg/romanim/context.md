@@ -2,7 +2,7 @@
 
 > Converts Roman numerals to what you understand without a blink
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/romanim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/romanim.html)
 
 [Repository](https://github.com/bichanna/romanim) · [Manifest](https://github.com/bichanna/romanim/blob/HEAD/romanim.nimble) · [Website](https://github.com/bichanna/romanim#romanim)
 

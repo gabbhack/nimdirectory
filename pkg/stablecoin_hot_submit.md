@@ -2,7 +2,7 @@
 
 > Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stablecoin_hot_submit.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stablecoin_hot_submit.html)
 
 [Repository](https://github.com/payzum-hq/nim-stablecoin-hot-submit) · [Manifest](https://github.com/payzum-hq/nim-stablecoin-hot-submit/blob/HEAD/stablecoin_hot_submit.nimble) · [Website](https://stablecoin.hot/)
 

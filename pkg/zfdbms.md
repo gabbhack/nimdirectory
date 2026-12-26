@@ -2,7 +2,7 @@
 
 > Simple database generator, connector and query tools.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zfdbms.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/zfdbms.html)
 
 [Repository](https://github.com/zendbit/nim_zfdbms) · [Manifest](https://github.com/zendbit/nim_zfdbms/blob/HEAD/zfdbms.nimble) · [External documentation](https://github.com/zendbit/nim_zfdbms/blob/main/README.md)
 

@@ -2,7 +2,7 @@
 
 > Define enums which values preserve their binary representation upon inserting or reordering
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/persistent_enums.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/persistent_enums.html)
 
 [Repository](https://github.com/yglukhov/persistent_enums) · [Manifest](https://github.com/yglukhov/persistent_enums/blob/HEAD/persistent_enums.nimble)
 

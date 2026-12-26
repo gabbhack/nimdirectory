@@ -2,7 +2,7 @@
 
 > Encode and decode text using standard international Morse code
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/morsecode.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/morsecode.html)
 
 [Repository](https://github.com/n3mu3lw/morsecode) · [Manifest](https://github.com/n3mu3lw/morsecode/blob/HEAD/morsecode.nimble) · [Website](https://github.com/nemuelw/morsecode)
 

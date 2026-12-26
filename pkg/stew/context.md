@@ -2,7 +2,7 @@
 
 > stew is collection of utilities, std library extensions and budding libraries that are frequently used at Status, but are too small to deserve their own git repository.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stew.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stew.html)
 
 [Repository](https://github.com/status-im/nim-stew) · [Manifest](https://github.com/status-im/nim-stew/blob/HEAD/stew.nimble)
 

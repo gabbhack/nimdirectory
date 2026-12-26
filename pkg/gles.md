@@ -2,7 +2,7 @@
 
 > Bindings for OpenGL ES, the embedded 3D graphics library.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gles.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gles.html)
 
 [Repository](https://github.com/nimious/gles) · [Manifest](https://github.com/nimious/gles/blob/HEAD/gles.nimble)
 

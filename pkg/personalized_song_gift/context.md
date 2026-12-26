@@ -2,7 +2,7 @@
 
 > A personalized song gift with their name in the chorus, written from your story. Brief validator and create URL builder for personalized-song-gift.com.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/personalized_song_gift.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/personalized_song_gift.html)
 
 [Repository](https://gitlab.com/daniel7dat/personalized-song-gift-sdks) · [Manifest](https://gitlab.com/daniel7dat/personalized-song-gift-sdks/-/blob/HEAD/personalized_song_gift.nimble) · [Website](https://personalized-song-gift.com/)
 

@@ -2,7 +2,7 @@
 
 > A collection of reusable modules and wrappers.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fowltek.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fowltek.html)
 
 [Repository](https://github.com/fowlmouth/nimlibs) · [Manifest](https://github.com/fowlmouth/nimlibs/blob/HEAD/fowltek.nimble)
 

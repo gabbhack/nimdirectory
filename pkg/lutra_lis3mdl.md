@@ -2,7 +2,7 @@
 
 > The LIS3MDL magnetometer, for Lutra
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lutra_lis3mdl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lutra_lis3mdl.html)
 
 [Repository](https://github.com/Lutra-Nim/Lutra-LIS3MDL) · [Manifest](https://github.com/Lutra-Nim/Lutra-LIS3MDL/blob/HEAD/lutra_lis3mdl.nimble)
 

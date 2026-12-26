@@ -2,7 +2,7 @@
 
 > Non-mature SIMD-accelerated drop-ins for std/strutils functions
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kaleidoscope.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/kaleidoscope.html)
 
 [Repository](https://github.com/xTrayambak/kaleidoscope) · [Manifest](https://github.com/xTrayambak/kaleidoscope/blob/HEAD/kaleidoscope.nimble)
 

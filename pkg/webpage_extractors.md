@@ -2,7 +2,7 @@
 
 > webpage information extractor
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/webpage_extractors.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/webpage_extractors.html)
 
 [Repository](https://github.com/bung87/webpage_extractors) · [Manifest](https://github.com/bung87/webpage_extractors/blob/HEAD/webpage_extractors.nimble)
 

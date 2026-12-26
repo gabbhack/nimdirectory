@@ -2,7 +2,7 @@
 
 > Nim bindings for the ZStandard compression library. Context-based and stream-based APIs available. Based on the zstd.cr Crystal bindings.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/remizstd.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/remizstd.html)
 
 [Repository](https://gitlab.com/RemiliaScarlet/remizstd) · [Website](https://chiselapp.com/user/MistressRemilia/repository/RemiZstd/home) · [External documentation](https://chiselapp.com/user/MistressRemilia/repository/RemiZstd/doc/trunk/www/remizstd.html)
 

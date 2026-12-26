@@ -2,7 +2,7 @@
 
 > packedjson is an alternative Nim implementation for JSON. The JSON is essentially kept as a single string in order to save memory over a more traditional tree representation.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/packedjson.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/packedjson.html)
 
 [Repository](https://github.com/Araq/packedjson) · [Manifest](https://github.com/Araq/packedjson/blob/HEAD/packedjson.nimble)
 

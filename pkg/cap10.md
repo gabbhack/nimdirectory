@@ -2,7 +2,7 @@
 
 > A tool to capture and replay command line terminal sessions
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cap10.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cap10.html)
 
 [Repository](https://github.com/crashappsec/cap10) · [Manifest](https://github.com/crashappsec/cap10/blob/HEAD/cap10.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cap10](https://nimble.eu.org/pkg/cap10.md) | Selected | — | >= 2.0.0 | Apache-2.0 | 2023-12-05 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #terminal | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #terminal | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [terminal\_graph](https://nimble.eu.org/pkg/terminal_graph.md) | #terminal | v0.1.2 | >= 2.0.0 | MIT | 2026-10-22 | 1
 [moe](https://nimble.eu.org/pkg/moe.md) | #terminal | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 

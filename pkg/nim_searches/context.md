@@ -2,7 +2,7 @@
 
 > search algorithms
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim_searches.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nim_searches.html)
 
 [Repository](https://github.com/nnahito/nim_searched) · [Manifest](https://github.com/nnahito/nim_searched/blob/HEAD/nim_searches.nimble)
 

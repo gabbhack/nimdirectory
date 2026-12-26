@@ -2,7 +2,7 @@
 
 > Bindings to Flutter's 2D vector graphics renderer
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/impeller.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/impeller.html)
 
 [Repository](https://github.com/nimbase/impeller-nim) · [Manifest](https://github.com/nimbase/impeller-nim/blob/HEAD/impeller.nimble)
 

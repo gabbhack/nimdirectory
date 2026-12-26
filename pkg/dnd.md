@@ -2,7 +2,7 @@
 
 > Drag and drop source / target
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dnd.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dnd.html)
 
 [Repository](https://github.com/adokitkat/dnd) · [Manifest](https://github.com/adokitkat/dnd/blob/HEAD/dnd.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [dnd](https://nimble.eu.org/pkg/dnd.md) | Selected | v0.7.0 | >= 1.6.2 | GPL-3.0-only | 2025-02-20 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #terminal | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #terminal | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #gtk | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 [nigui](https://nimble.eu.org/pkg/nigui.md) | #gtk | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
 

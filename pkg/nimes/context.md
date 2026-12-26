@@ -2,7 +2,7 @@
 
 > NES emulator using SDL2, also compiles to JavaScript with emscripten.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimes.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimes.html)
 
 [Repository](https://github.com/def-/nimes) · [Manifest](https://github.com/def-/nimes/blob/HEAD/nimes.nimble)
 

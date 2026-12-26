@@ -2,7 +2,7 @@
 
 > A Jester web plugin that gets a pooled MongoDB connection for each web query.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jestermongopool.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jestermongopool.html)
 
 [Repository](https://github.com/JohnAD/jestermongopool) · [Manifest](https://github.com/JohnAD/jestermongopool/blob/HEAD/jestermongopool.nimble)
 

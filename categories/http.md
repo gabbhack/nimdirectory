@@ -1,6 +1,6 @@
 # http packages
 
-78 packages · 23 active GitHub repositories in 90 days · 2026-12-25 UTC
+78 packages · 23 active GitHub repositories in 90 days · 2026-12-26 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -49,7 +49,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [libevent](https://nimble.eu.org/pkg/libevent.md): Bindings for Libevent · Nim >= 2.0.0
 - [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
 - [pyopenai](https://nimble.eu.org/pkg/pyopenai.md): An attempt to reimplement python OpenAI API bindings in nim · stable 0.2.0 · Nim ^=2.0.0
-- [serverly](https://nimble.eu.org/pkg/serverly.md): HTTP serving made eazy · stable v1.0.0 · Nim >= 2.2.0
 - [zfplugs](https://nimble.eu.org/pkg/zfplugs.md): This is the plugins for the zfcore framework https&#58;//github.com/zendbit/nim\_zfcore · stable v0.5.5 · Nim >= 1.4.0
 - [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.0.2 · Nim >= 2.0.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
@@ -78,6 +77,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimwire](https://nimble.eu.org/pkg/nimwire.md): MCP server framework for Nim
 - [pigeon](https://nimble.eu.org/pkg/pigeon.md): Define procedures on the server, call them from the browser.
 - [prx](https://nimble.eu.org/pkg/prx.md): universal proxy client and server library for Nim · Nim >= 2.0.0
+- [serverly](https://nimble.eu.org/pkg/serverly.md): HTTP serving made eazy
 - [mofuw](https://nimble.eu.org/pkg/mofuw.md): mofuw is \*MO\*re \*F\*aster, \*U\*ltra \*W\*ebserver (archived) · Nim >= 0.18.0
 - [httpauth](https://nimble.eu.org/pkg/httpauth.md): HTTP Authentication and Authorization (archived) · Nim >= 0.19.0
 - [phoon](https://nimble.eu.org/pkg/phoon.md): A web framework inspired by ExpressJS 🐇⚡ (archived) · stable 0.4.0 · Nim >= 1.6

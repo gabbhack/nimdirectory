@@ -2,7 +2,7 @@
 
 > Nim file-encryption module that uses AES256-CBC to encrypt/decrypt files.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimAesCrypt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimAesCrypt.html)
 
 [Repository](https://github.com/maxDcb/nimAesCrypt) · [Manifest](https://github.com/maxDcb/nimAesCrypt/blob/HEAD/nimAesCrypt.nimble)
 

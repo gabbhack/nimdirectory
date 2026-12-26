@@ -2,7 +2,7 @@
 
 > Syntax sugar which supports auto-dereferencing
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/autoderef.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/autoderef.html)
 
 [Repository](https://github.com/sls1005/autoderef) · [Manifest](https://github.com/sls1005/autoderef/blob/HEAD/autoderef.nimble)
 

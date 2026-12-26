@@ -2,7 +2,7 @@
 
 > Pure Nim Brotli compressor/decompressor
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nbrotli.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nbrotli.html)
 
 [Repository](https://github.com/nimbase/nbrotli) · [Manifest](https://github.com/nimbase/nbrotli/blob/HEAD/nbrotli.nimble)
 

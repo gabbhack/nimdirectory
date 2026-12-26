@@ -2,7 +2,7 @@
 
 > Ascii Text allows you to print large ASCII fonts for the console and for the web
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asciitext.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/asciitext.html)
 
 [Repository](https://github.com/Himujjal/asciitextNim) · [Manifest](https://github.com/Himujjal/asciitextNim/blob/HEAD/asciitext.nimble)
 

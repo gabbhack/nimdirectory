@@ -2,7 +2,7 @@
 
 > A tool to sort your mp3 music files based on id3 metadata
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/musicSort.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/musicSort.html)
 
 [Repository](https://github.com/CarkWilkinson/musicSort)
 

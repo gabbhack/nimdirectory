@@ -2,7 +2,7 @@
 
 > ANT: statically typed configurations for Nim (and others)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ants.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ants.html)
 
 [Repository](https://github.com/elcritch/ants) · [Manifest](https://github.com/elcritch/ants/blob/HEAD/ants.nimble)
 

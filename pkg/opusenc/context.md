@@ -2,7 +2,7 @@
 
 > Bindings to libopusenc
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/opusenc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/opusenc.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_opusenc) · [Manifest](https://git.sr.ht/~ehmry/nim_opusenc/tree/HEAD/item/opusenc.nimble)
 

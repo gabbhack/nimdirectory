@@ -2,7 +2,7 @@
 
 > Denoise and taxonomy classification algorithms ported to Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unoisenim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unoisenim.html)
 
 [Repository](https://github.com/telatin/unoisenim) · [Manifest](https://github.com/telatin/unoisenim/blob/HEAD/unoisenim.nimble) · [Website](https://telatin.github.io/unoisenim/)
 

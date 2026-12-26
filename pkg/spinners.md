@@ -2,7 +2,7 @@
 
 > Binding for libspinners an elegant terminal spinners
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spinners.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/spinners.html)
 
 [Repository](https://github.com/thechampagne/libspinners-nim) · [Manifest](https://github.com/thechampagne/libspinners-nim/blob/HEAD/spinners.nimble)
 

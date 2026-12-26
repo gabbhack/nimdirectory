@@ -2,7 +2,7 @@
 
 > A small but practical concatenative programming language and shell.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/min.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/min.html)
 
 [Repository](https://git.sr.ht/~h3rald/min) · [Manifest](https://git.sr.ht/~h3rald/min/tree/HEAD/item/min.nimble) · [Website](https://min-lang.org/)
 

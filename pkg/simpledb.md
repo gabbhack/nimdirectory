@@ -2,7 +2,7 @@
 
 > A simple NoSQL JSON document database
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simpledb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/simpledb.html)
 
 [Repository](https://github.com/jjv360/nim-simpledb) · [Manifest](https://github.com/jjv360/nim-simpledb/blob/HEAD/simpledb.nimble)
 

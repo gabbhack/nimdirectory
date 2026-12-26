@@ -2,7 +2,7 @@
 
 > Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shapeshifter-nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/shapeshifter-nim.html)
 
 [Repository](https://github.com/emilianomsilva/shapeshifter-nim) · [Manifest](https://github.com/emilianomsilva/shapeshifter-nim/blob/HEAD/shapeshifter_nim.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md) | Selected | v0.5.4 | >= 2.4.2 | MIT | 2026-12-21 | 0
-[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | #gui | — | >= 2.4.0 | MIT | 2026-12-24 | 1
+[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | #gui | — | >= 2.4.0 | MIT | 2026-12-25 | 1
 [fidget](https://nimble.eu.org/pkg/fidget.md) | #ui | 0.7.10 | >= 1.4.0 | MIT | 2026-11-15 | 2
 [nigui](https://nimble.eu.org/pkg/nigui.md) | #gui | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
 

@@ -2,7 +2,7 @@
 
 > SSH terminal for interactive sessions for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sshterm.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sshterm.html)
 
 [Repository](https://github.com/jthampton/sshterm) · [Manifest](https://github.com/jthampton/sshterm/blob/HEAD/sshterm.nimble)
 

@@ -2,7 +2,7 @@
 
 > Business Days (or Working Days) calculator.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/businessdays.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/businessdays.html)
 
 [Repository](https://github.com/GeK2K/businessdays) · [Manifest](https://github.com/GeK2K/businessdays/blob/HEAD/businessdays.nimble)
 

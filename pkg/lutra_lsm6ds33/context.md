@@ -2,7 +2,7 @@
 
 > The LSM6DS33 accelerometer and gyroscope, for Lutra
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lutra_lsm6ds33.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lutra_lsm6ds33.html)
 
 [Repository](https://github.com/Lutra-Nim/Lutra-LSM6DS33) · [Manifest](https://github.com/Lutra-Nim/Lutra-LSM6DS33/blob/HEAD/lutra_lsm6ds33.nimble)
 

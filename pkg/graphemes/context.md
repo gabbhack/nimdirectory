@@ -2,7 +2,7 @@
 
 > Grapheme aware string handling (Unicode tr29)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/graphemes.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/graphemes.html)
 
 [Repository](https://github.com/nitely/nim-graphemes) · [Manifest](https://github.com/nitely/nim-graphemes/blob/HEAD/graphemes.nimble)
 

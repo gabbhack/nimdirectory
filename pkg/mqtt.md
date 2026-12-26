@@ -2,7 +2,7 @@
 
 > MQTT wrapper for nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mqtt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mqtt.html)
 
 [Repository](https://github.com/barnybug/nim-mqtt) · [Manifest](https://github.com/barnybug/nim-mqtt/blob/HEAD/mqtt.nimble)
 

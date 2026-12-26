@@ -2,7 +2,7 @@
 
 > Text string translation from free online crowdsourced API. Tinyslation a tiny translation.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/translation.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/translation.html)
 
 [Repository](https://github.com/juancarlospaco/nim-tinyslation) · [Manifest](https://github.com/juancarlospaco/nim-tinyslation/blob/HEAD/translation.nimble)
 

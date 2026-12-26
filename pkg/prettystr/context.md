@@ -2,7 +2,7 @@
 
 > Small library for working with strings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/prettystr.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/prettystr.html)
 
 [Repository](https://github.com/prettybauble/prettystr) · [Manifest](https://github.com/prettybauble/prettystr/blob/HEAD/prettystr.nimble)
 

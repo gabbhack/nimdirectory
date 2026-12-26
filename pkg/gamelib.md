@@ -2,7 +2,7 @@
 
 > A library of functions to make creating games using Nim and SDL2 easier. This does not intend to be a full blown engine and tries to keep all the components loosely coupled so that individual parts c…
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gamelib.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gamelib.html)
 
 [Repository](https://github.com/PMunch/SDLGamelib) · [Manifest](https://github.com/PMunch/SDLGamelib/blob/HEAD/gamelib.nimble)
 

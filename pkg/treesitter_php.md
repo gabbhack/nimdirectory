@@ -2,7 +2,7 @@
 
 > Nim wrapper for PHP language support within tree-sitter
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/treesitter_php.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/treesitter_php.html)
 
 [Repository](https://github.com/genotrance/nimtreesitter) · [Manifest](https://github.com/genotrance/nimtreesitter/blob/HEAD/treesitter_php/treesitter_php.nimble)
 

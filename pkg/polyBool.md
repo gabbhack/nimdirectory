@@ -2,7 +2,7 @@
 
 > Polygon Clipper Library (Martinez Algorithm)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/polyBool.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/polyBool.html)
 
 [Repository](https://github.com/jangko/polyBool) · [Manifest](https://github.com/jangko/polyBool/blob/HEAD/polyBool.nimble)
 

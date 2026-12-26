@@ -2,7 +2,7 @@
 
 > A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti…
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~css.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~css.html)
 
 Declared Nimony (Nim 3) support.
 

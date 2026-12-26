@@ -2,7 +2,7 @@
 
 > A library for making MIDI music
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/paramidi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/paramidi.html)
 
 [Repository](https://github.com/paranim/paramidi) · [Manifest](https://github.com/paranim/paramidi/blob/HEAD/paramidi.nimble)
 

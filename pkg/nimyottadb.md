@@ -2,7 +2,7 @@
 
 > Bindings and a high-level interface with DSL for the YottaDB NoSQL database
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimyottadb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimyottadb.html)
 
 [Repository](https://github.com/ljoeckel/nim-yottadb) · [Manifest](https://github.com/ljoeckel/nim-yottadb/blob/HEAD/nimyottadb.nimble)
 

@@ -2,7 +2,7 @@
 
 > This library is a wrapper to C GDBM library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gdbmc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gdbmc.html)
 
 [Repository](https://github.com/vycb/gdbmc.nim) · [Manifest](https://github.com/vycb/gdbmc.nim/blob/HEAD/gdbmc.nimble)
 

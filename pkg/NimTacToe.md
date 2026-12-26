@@ -2,7 +2,7 @@
 
 > A new awesome nimble package
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/NimTacToe.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/NimTacToe.html)
 
 [Repository](https://github.com/JesterOrNot/Nim-Tac-Toe) · [Manifest](https://github.com/JesterOrNot/Nim-Tac-Toe/blob/HEAD/NimTacToe.nimble)
 

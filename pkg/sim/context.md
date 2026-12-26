@@ -2,7 +2,7 @@
 
 > Parse config by defining an object
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sim.html)
 
 [Repository](https://github.com/ba0f3/sim.nim) · [Manifest](https://github.com/ba0f3/sim.nim/blob/HEAD/sim.nimble)
 

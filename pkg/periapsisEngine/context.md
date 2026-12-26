@@ -2,7 +2,7 @@
 
 > A 2D game engine made by Periapsis Studios
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/periapsisEngine.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/periapsisEngine.html)
 
 [Repository](https://github.com/Periapsis-Studios/Periapsis-Engine) · [Manifest](https://github.com/Periapsis-Studios/Periapsis-Engine/blob/HEAD/periapsisEngine.nimble) · [External documentation](https://periapsis-studios.github.io/Periapsis-Engine/theindex.html)
 

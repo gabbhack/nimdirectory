@@ -2,7 +2,7 @@
 
 > Nim Game Library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimgl.html)
 
 [Repository](https://github.com/nimgl/nimgl) · [Manifest](https://github.com/nimgl/nimgl/blob/HEAD/nimgl.nimble) · [Website](https://github.com/lmariscal/nimgl)
 

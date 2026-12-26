@@ -2,7 +2,7 @@
 
 > Nim wrapper for the Genderize.io API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/genderize.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/genderize.html)
 
 [Repository](https://github.com/n3mu3lw/genderize) · [Manifest](https://github.com/n3mu3lw/genderize/blob/HEAD/genderize.nimble) · [Website](https://github.com/nemuelw/genderize)
 

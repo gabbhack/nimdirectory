@@ -2,7 +2,7 @@
 
 > A pure-Nim implementation of the D-Bus protocol with a high-level and simple client.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ybus.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ybus.html)
 
 [Repository](https://github.com/nim-windowing/ybus) · [Manifest](https://github.com/nim-windowing/ybus/blob/HEAD/ybus.nimble)
 

@@ -2,7 +2,7 @@
 
 > Low-level Nim wrapper for Chrome DevTools Protocol (CDP) v1.3 stable. Bend Chrome to your will with complete control over your browser. Scrape dynamic webpages, create browser automations, and beyond.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cdp.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cdp.html)
 
 [Repository](https://github.com/Niminem/ChromeDevToolsProtocol) · [Manifest](https://github.com/Niminem/ChromeDevToolsProtocol/blob/HEAD/cdp.nimble)
 

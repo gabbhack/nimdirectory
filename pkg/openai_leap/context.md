@@ -2,7 +2,7 @@
 
 > OpenAI ChatGPT API client library.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/openai_leap.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/openai_leap.html)
 
 [Repository](https://github.com/monofuel/openai_leap) · [Manifest](https://github.com/monofuel/openai_leap/blob/HEAD/openai_leap.nimble) · [Website](https://monofuel.github.io/openai_leap/)
 

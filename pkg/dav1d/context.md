@@ -2,7 +2,7 @@
 
 > A nimterop wrapper for the dav1d portable-and-fast AV1 video decoder
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dav1d.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dav1d.html)
 
 [Repository](https://github.com/capocasa/nim-dav1d) · [Manifest](https://github.com/capocasa/nim-dav1d/blob/HEAD/dav1d.nimble)
 

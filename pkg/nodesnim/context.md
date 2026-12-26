@@ -2,7 +2,7 @@
 
 > The Nim GUI/2D framework based on OpenGL and SDL2.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nodesnim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nodesnim.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Errorcodes maps Nim error states and POSIX and HTTP error codes to a single common enum. It can be used as an alternative to exceptions.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/errorcodes.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/errorcodes.html)
 
 [Repository](https://github.com/nim-lang/errorcodes) · [Manifest](https://github.com/nim-lang/errorcodes/blob/HEAD/errorcodes.nimble)
 

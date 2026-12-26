@@ -2,7 +2,7 @@
 
 > Nim wrapper for pl\_mpeg single header mpeg library.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mpeg.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mpeg.html)
 
 [Repository](https://github.com/treeform/mpeg) · [Manifest](https://github.com/treeform/mpeg/blob/HEAD/mpeg.nimble)
 

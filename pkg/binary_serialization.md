@@ -2,7 +2,7 @@
 
 > Binary packed serialization compatible with the status-im/nim-serialization framework
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/binary_serialization.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/binary_serialization.html)
 
 [Repository](https://github.com/status-im/nim-binary-serialization) · [Manifest](https://github.com/status-im/nim-binary-serialization/blob/HEAD/binary_serialization.nimble)
 

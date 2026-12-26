@@ -2,7 +2,7 @@
 
 > Terse and composable error handling.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sugerror.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sugerror.html)
 
 [Repository](https://github.com/Quelklef/nim-sugerror) · [Manifest](https://github.com/Quelklef/nim-sugerror/blob/HEAD/sugerror.nimble) · [Website](https://github.com/quelklef/nim-sugerror)
 

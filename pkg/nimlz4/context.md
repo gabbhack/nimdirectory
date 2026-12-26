@@ -2,7 +2,7 @@
 
 > Nim wrapper for the LZ4 library. There is also a high-level API for easy use
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimlz4.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimlz4.html)
 
 [Repository](https://github.com/dfdeshom/nimlz4) · [Manifest](https://github.com/dfdeshom/nimlz4/blob/HEAD/nimlz4.nimble)
 

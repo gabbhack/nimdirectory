@@ -2,7 +2,7 @@
 
 > RC4 library implementation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/RC4.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/RC4.html)
 
 [Repository](https://github.com/OHermesJunior/nimRC4) · [Manifest](https://github.com/OHermesJunior/nimRC4/blob/HEAD/RC4.nimble)
 

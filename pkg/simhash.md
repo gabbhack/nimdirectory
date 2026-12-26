@@ -2,7 +2,7 @@
 
 > Nim implementation of simhash algoritim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simhash.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/simhash.html)
 
 [Repository](https://github.com/Nim-NLP/simhash-nim) · [Manifest](https://github.com/Nim-NLP/simhash-nim/blob/HEAD/simhash.nimble) · [Website](https://github.com/bung87/simhash-nim)
 

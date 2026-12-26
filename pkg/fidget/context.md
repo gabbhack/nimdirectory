@@ -2,7 +2,7 @@
 
 > Figma based UI library for nim, with HTML and OpenGL backends.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fidget.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fidget.html)
 
 [Repository](https://github.com/treeform/fidget) · [Manifest](https://github.com/treeform/fidget/blob/HEAD/fidget.nimble)
 

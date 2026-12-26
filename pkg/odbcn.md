@@ -2,7 +2,7 @@
 
 > ODBC abstraction for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/odbcn.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/odbcn.html)
 
 [Repository](https://git.sr.ht/~mjaa/odbcn-nim) · [Manifest](https://git.sr.ht/~mjaa/odbcn-nim/tree/HEAD/item/odbcn.nimble) · [Website](https://sr.ht/~mjaa/odbcn-nim/) · [External documentation](https://mjaa.srht.site/odbcn-nim/odbcn.html)
 

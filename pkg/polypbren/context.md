@@ -2,7 +2,7 @@
 
 > Renormalization of colloidal charges of polydipserse dispersions using the Poisson-Boltzmann equation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/polypbren.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/polypbren.html)
 
 [Repository](https://github.com/guibar64/polypbren) · [Manifest](https://github.com/guibar64/polypbren/blob/HEAD/polypbren.nimble)
 

@@ -2,7 +2,7 @@
 
 > A pure Nim Domain Name System (DNS) client
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ndns.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ndns.html)
 
 [Repository](https://github.com/rockcavera/nim-ndns) · [Manifest](https://github.com/rockcavera/nim-ndns/blob/HEAD/ndns.nimble)
 

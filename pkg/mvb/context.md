@@ -2,7 +2,7 @@
 
 > Minimum viable bindings for OpenCV
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mvb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mvb.html)
 
 [Repository](https://github.com/tapsterbot/mvb-opencv) · [Manifest](https://github.com/tapsterbot/mvb-opencv/blob/HEAD/mvb.nimble)
 

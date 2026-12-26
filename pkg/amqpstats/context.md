@@ -2,7 +2,7 @@
 
 > Pure Nim library to read AMQP stats via management plugin API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/amqpstats.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/amqpstats.html)
 
 [Repository](https://github.com/Q-Master/amqp-stats.nim) · [Manifest](https://github.com/Q-Master/amqp-stats.nim/blob/HEAD/amqpstats.nimble)
 

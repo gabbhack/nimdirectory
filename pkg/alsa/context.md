@@ -2,7 +2,7 @@
 
 > NIM bindings for ALSA-LIB c library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/alsa.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/alsa.html)
 
 [Repository](https://gitlab.com/eagledot/nim-alsa) · [Manifest](https://gitlab.com/eagledot/nim-alsa/-/blob/HEAD/alsa.nimble)
 

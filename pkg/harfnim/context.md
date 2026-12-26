@@ -2,7 +2,7 @@
 
 > Pure Nim port of the HarfBuzz text shaping engine
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/harfnim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/harfnim.html)
 
 [Repository](https://github.com/nimbase/harfnim) · [Manifest](https://github.com/nimbase/harfnim/blob/HEAD/harfnim.nimble)
 

@@ -2,7 +2,7 @@
 
 > A macro for generating \[de\]serializers for given objects
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nesm.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nesm.html)
 
 [Repository](https://gitlab.com/xomachine/NESM) · [Manifest](https://gitlab.com/xomachine/NESM/-/blob/HEAD/nesm.nimble) · [Website](https://xomachine.gitlab.io/NESM/)
 

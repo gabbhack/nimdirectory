@@ -2,7 +2,7 @@
 
 > REXPaint .xp parser
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rexpaint.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rexpaint.html)
 
 [Repository](https://github.com/irskep/rexpaint_nim) · [Manifest](https://github.com/irskep/rexpaint_nim/blob/HEAD/rexpaint.nimble)
 

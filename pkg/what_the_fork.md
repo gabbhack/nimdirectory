@@ -2,7 +2,7 @@
 
 > What\_the\_fork is a terminal tool that analyses forks of a given github repo to extract changes like bugfixes, new features etc.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/what_the_fork.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/what_the_fork.html)
 
 [Repository](https://github.com/Luteva-ssh/what_the_fork) · [Manifest](https://github.com/Luteva-ssh/what_the_fork/blob/HEAD/what_the_fork.nimble)
 

@@ -2,7 +2,7 @@
 
 > High level GObject-Introspection based GTK4/GTK3 bindings (Nim 2.x compatible)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gintro.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gintro.html)
 
 [Repository](https://github.com/KellerKev/gintro) · [Manifest](https://github.com/KellerKev/gintro/blob/HEAD/gintro.nimble)
 

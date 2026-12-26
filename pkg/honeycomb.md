@@ -2,7 +2,7 @@
 
 > A dead simple, no-nonsense parser combinator library written in pure Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/honeycomb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/honeycomb.html)
 
 **Archived repository.**
 

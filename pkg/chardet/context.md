@@ -2,7 +2,7 @@
 
 > Character encoding detection library - a complete Nim rewrite of chardet 7.6.0
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chardet.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/chardet.html)
 
 [Repository](https://github.com/nimamasl114514/nim-chardet) · [Manifest](https://github.com/nimamasl114514/nim-chardet/blob/HEAD/chardet.nimble)
 

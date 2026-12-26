@@ -2,7 +2,7 @@
 
 > Async iterators. Able to both await futures and yield values
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asyncIters.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/asyncIters.html)
 
 [Repository](https://github.com/SirNickolas/asyncIters-Nim) · [Manifest](https://github.com/SirNickolas/asyncIters-Nim/blob/HEAD/asyncIters.nimble) · [External documentation](https://sirnickolas.github.io/asyncIters-Nim/asyncIters)
 

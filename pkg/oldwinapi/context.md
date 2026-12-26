@@ -2,7 +2,7 @@
 
 > Old Win API library for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/oldwinapi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/oldwinapi.html)
 
 [Repository](https://github.com/nim-lang/oldwinapi) · [Manifest](https://github.com/nim-lang/oldwinapi/blob/HEAD/oldwinapi.nimble)
 

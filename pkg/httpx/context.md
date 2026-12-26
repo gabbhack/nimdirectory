@@ -2,7 +2,7 @@
 
 > A super-fast epoll-backed and parallel HTTP server.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/httpx.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/httpx.html)
 
 [Repository](https://github.com/ringabout/httpx) · [Manifest](https://github.com/ringabout/httpx/blob/HEAD/httpx.nimble)
 

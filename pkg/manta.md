@@ -2,7 +2,7 @@
 
 > runtime array types with destructors
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/manta.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/manta.html)
 
 [Repository](https://github.com/holo-nim/manta) · [Manifest](https://github.com/holo-nim/manta/blob/HEAD/manta.nimble) · [Website](https://github.com/metagn/manta)
 

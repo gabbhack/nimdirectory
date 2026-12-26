@@ -2,7 +2,7 @@
 
 > Bindings for the SPF library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spf.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/spf.html)
 
 [Repository](https://github.com/nimbase/libspf-nim) · [Manifest](https://github.com/nimbase/libspf-nim/blob/HEAD/spf.nimble)
 

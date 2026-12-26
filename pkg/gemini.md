@@ -2,7 +2,7 @@
 
 > Building blocks for making async Gemini servers
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gemini.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gemini.html)
 
 [Repository](https://github.com/benob/gemini) · [Manifest](https://github.com/benob/gemini/blob/HEAD/gemini.nimble)
 

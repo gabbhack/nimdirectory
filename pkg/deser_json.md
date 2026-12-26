@@ -2,7 +2,7 @@
 
 > JSON-Binding for deser
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/deser_json.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/deser_json.html)
 
 [Repository](https://github.com/gabbhack/deser_json) · [Manifest](https://github.com/gabbhack/deser_json/blob/HEAD/deser_json.nimble)
 

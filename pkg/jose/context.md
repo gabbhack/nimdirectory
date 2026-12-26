@@ -2,7 +2,7 @@
 
 > Pure-Nim JOSE: JWS, JWE, JWK, and JWT on top of nimcypher.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jose.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jose.html)
 
 [Repository](https://github.com/nimbase/jose) · [Manifest](https://github.com/nimbase/jose/blob/HEAD/jose.nimble)
 

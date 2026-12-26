@@ -2,7 +2,7 @@
 
 > i3 IPC client library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/i3ipc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/i3ipc.html)
 
 [Repository](https://github.com/FedericoCeratto/nim-i3ipc) · [Manifest](https://github.com/FedericoCeratto/nim-i3ipc/blob/HEAD/i3ipc.nimble)
 

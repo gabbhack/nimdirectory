@@ -2,7 +2,7 @@
 
 > Simple vector library for nim-lang.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simple_vector.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/simple_vector.html)
 
 [Repository](https://github.com/Ephiiz/simple_vector) · [Manifest](https://github.com/Ephiiz/simple_vector/blob/HEAD/simple_vector.nimble)
 

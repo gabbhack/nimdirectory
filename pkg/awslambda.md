@@ -2,7 +2,7 @@
 
 > A package to compile nim functions for AWS Lambda
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/awslambda.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/awslambda.html)
 
 [Repository](https://github.com/lambci/awslambda.nim) · [Manifest](https://github.com/lambci/awslambda.nim/blob/HEAD/awslambda.nimble)
 

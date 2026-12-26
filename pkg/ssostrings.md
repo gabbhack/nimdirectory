@@ -2,7 +2,7 @@
 
 > Small String Optimized (SSO) string implementation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ssostrings.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ssostrings.html)
 
 [Repository](https://github.com/planetis-m/ssostrings) · [Manifest](https://github.com/planetis-m/ssostrings/blob/HEAD/ssostrings.nimble)
 

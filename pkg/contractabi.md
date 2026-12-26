@@ -2,7 +2,7 @@
 
 > ABI Encoding for Ethereum contracts
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/contractabi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/contractabi.html)
 
 [Repository](https://github.com/logos-storage/nim-contract-abi) · [Manifest](https://github.com/logos-storage/nim-contract-abi/blob/HEAD/contractabi.nimble) · [Website](https://github.com/status-im/nim-contract-abi)
 

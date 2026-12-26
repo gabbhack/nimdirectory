@@ -2,7 +2,7 @@
 
 > An implementation of cat in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcat.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimcat.html)
 
 [Repository](https://github.com/shakna-israel/nimcat) · [Manifest](https://github.com/shakna-israel/nimcat/blob/HEAD/nimcat.nimble)
 

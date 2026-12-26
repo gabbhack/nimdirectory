@@ -2,7 +2,7 @@
 
 > Fast 2D Delaunay triangulation. A Nim port of Mapbox/Delaunator.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/delaunator.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/delaunator.html)
 
 [Repository](https://github.com/patternspandemic/delaunator-nim) · [Manifest](https://github.com/patternspandemic/delaunator-nim/blob/HEAD/delaunator.nimble) · [External documentation](https://patternspandemic.github.io/delaunator-nim/)
 

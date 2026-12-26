@@ -2,7 +2,7 @@
 
 > Small program to draw notifications on the screen in a highly customisable way
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/notifishower.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/notifishower.html)
 
 [Repository](https://github.com/PMunch/notifishower) · [Manifest](https://github.com/PMunch/notifishower/blob/HEAD/notifishower.nimble)
 

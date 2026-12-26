@@ -2,7 +2,7 @@
 
 > CSS parser and validator
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/css.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/css.html)
 
 [Repository](https://github.com/thing-king/css) · [Manifest](https://github.com/thing-king/css/blob/HEAD/css.nimble)
 

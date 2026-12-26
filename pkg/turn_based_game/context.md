@@ -2,7 +2,7 @@
 
 > Game rules engine for simulating or playing turn-based games
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/turn_based_game.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/turn_based_game.html)
 
 [Repository](https://github.com/JohnAD/turn_based_game) · [Manifest](https://github.com/JohnAD/turn_based_game/blob/HEAD/turn_based_game.nimble) · [Website](https://github.com/JohnAD/turn_based_game/wiki)
 

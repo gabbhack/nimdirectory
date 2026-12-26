@@ -2,7 +2,7 @@
 
 > A browser automation library written in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/halonium.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/halonium.html)
 
 [Repository](https://github.com/halonium/halonium) · [Manifest](https://github.com/halonium/halonium/blob/HEAD/halonium.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install halonium` · Atlas: `atlas use halonium`
 - Development manifest: 0.2.7
 - Requires Nim: >= 1.0.6
 - Last commit date: 2024-04-09
-- Stars: 82
+- Stars: 81
 - Documentation: unavailable
 
 Tags: [selenium](https://nimble.eu.org/categories/selenium.md), [automation](https://nimble.eu.org/categories/automation.md), [web](https://nimble.eu.org/categories/web.md), [testing](https://nimble.eu.org/categories/testing.md), [test](https://nimble.eu.org/categories/test.md)

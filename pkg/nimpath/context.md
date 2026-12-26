@@ -2,7 +2,7 @@
 
 > Interface to libxml2's XPath parser
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimpath.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimpath.html)
 
 [Repository](https://github.com/weskerfoot/NimPath) · [Manifest](https://github.com/weskerfoot/NimPath/blob/HEAD/nimpath.nimble)
 

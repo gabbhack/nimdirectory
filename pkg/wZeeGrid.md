@@ -2,7 +2,7 @@
 
 > Grid plugin for wNim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wZeeGrid.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/wZeeGrid.html)
 
 [Repository](https://github.com/bunkford/wZeeGrid) · [Manifest](https://github.com/bunkford/wZeeGrid/blob/HEAD/wZeeGrid.nimble) · [External documentation](https://bunkford.github.io/wZeeGrid/wZeeGrid.html)
 

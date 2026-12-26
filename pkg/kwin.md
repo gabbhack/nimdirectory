@@ -2,7 +2,7 @@
 
 > KWin JavaScript API wrapper
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kwin.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/kwin.html)
 
 [Repository](https://github.com/reactormonk/nim-kwin)
 

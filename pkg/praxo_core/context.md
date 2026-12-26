@@ -2,7 +2,7 @@
 
 > Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/praxo_core.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/praxo_core.html)
 
 [Repository](https://github.com/axisvela/praxo-core-nim) · [Manifest](https://github.com/axisvela/praxo-core-nim/blob/HEAD/praxo_core.nimble) · [Website](https://axisvela.github.io/praxo-core/)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md) | Selected | v0.20.0 | >= 1.6.0 | MIT | 2026-12-23 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #llm | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #llm | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [chachachat](https://nimble.eu.org/pkg/chachachat.md) | #llm | — | >= 2.2.0 | MIT | 2026-09-12 | 2
 [jester](https://nimble.eu.org/pkg/jester.md) | #framework | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 

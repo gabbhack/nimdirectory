@@ -2,7 +2,7 @@
 
 > nimjson generates nim object definitions from json documents.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimjson.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimjson.html)
 
 [Repository](https://github.com/jiro4989/nimjson) · [Manifest](https://github.com/jiro4989/nimjson/blob/HEAD/nimjson.nimble)
 

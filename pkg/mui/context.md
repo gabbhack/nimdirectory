@@ -2,7 +2,7 @@
 
 > A tiny immediate-mode UI library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mui.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mui.html)
 
 [Repository](https://github.com/Angluca/mui) · [Manifest](https://github.com/Angluca/mui/blob/HEAD/mui.nimble) · [Website](https://github.com/angluca/mui)
 

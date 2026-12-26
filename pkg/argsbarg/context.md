@@ -2,7 +2,7 @@
 
 > argsbarg: schema based cli framework with zsh completions
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/argsbarg.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/argsbarg.html)
 
 [Repository](https://github.com/bdombro/nim-argsbarg) · [Manifest](https://github.com/bdombro/nim-argsbarg/blob/HEAD/argsbarg.nimble)
 

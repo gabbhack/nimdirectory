@@ -2,7 +2,7 @@
 
 > Nim Barreto-Naehrig pairing-friendly elliptic curve implementation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bncurve.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bncurve.html)
 
 [Repository](https://github.com/status-im/nim-bncurve) · [Manifest](https://github.com/status-im/nim-bncurve/blob/HEAD/bncurve.nimble)
 

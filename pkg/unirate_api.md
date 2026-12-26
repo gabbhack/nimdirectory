@@ -2,7 +2,7 @@
 
 > Official Nim client for the UniRate API — free currency exchange rates, historical data, and VAT rates.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unirate_api.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unirate_api.html)
 
 [Repository](https://github.com/UniRate-API/unirate-api-nim) · [Manifest](https://github.com/UniRate-API/unirate-api-nim/blob/HEAD/unirate_api.nimble)
 

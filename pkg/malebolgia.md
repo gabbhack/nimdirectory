@@ -2,7 +2,7 @@
 
 > Malebolgia creates new spawns. Experiments with thread pools and related APIs.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/malebolgia.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/malebolgia.html)
 
 [Repository](https://github.com/Araq/malebolgia) · [Manifest](https://github.com/Araq/malebolgia/blob/HEAD/malebolgia.nimble)
 

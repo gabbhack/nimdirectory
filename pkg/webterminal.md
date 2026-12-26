@@ -2,7 +2,7 @@
 
 > Very simple browser Javascript TTY web terminal
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/webterminal.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/webterminal.html)
 
 [Repository](https://github.com/JohnAD/webterminal) · [Manifest](https://github.com/JohnAD/webterminal/blob/HEAD/webterminal.nimble)
 

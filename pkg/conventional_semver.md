@@ -2,7 +2,7 @@
 
 > Calculate the next semver version given the git log and previous version
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/conventional_semver.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/conventional_semver.html)
 
 [Repository](https://gitlab.com/SimplyZ/conventional_semver) · [Manifest](https://gitlab.com/SimplyZ/conventional_semver/-/blob/HEAD/conventional_semver.nimble)
 

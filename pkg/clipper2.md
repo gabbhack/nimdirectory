@@ -2,7 +2,7 @@
 
 > Bindings for Clipper2Lib: Polygon Clipping and Offsetting Library from Angus Johnson
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/clipper2.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/clipper2.html)
 
 [Repository](https://github.com/scemino/clipper2) · [Manifest](https://github.com/scemino/clipper2/blob/HEAD/clipper2.nimble)
 

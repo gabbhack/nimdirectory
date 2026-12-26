@@ -2,7 +2,7 @@
 
 > Brightcove player parser
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/brightcove.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/brightcove.html)
 
 [Repository](https://github.com/thisago/brightcove) · [Manifest](https://github.com/thisago/brightcove/blob/HEAD/brightcove.nimble)
 

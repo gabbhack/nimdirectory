@@ -2,7 +2,7 @@
 
 > Convert big numbers to what's pleasant to see (an adorable, little girl, perhaps?) ... in Nim!
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/millie.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/millie.html)
 
 [Repository](https://github.com/bichanna/millie.nim) · [Manifest](https://github.com/bichanna/millie.nim/blob/HEAD/millie.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install millie` · Atlas: `atlas use millie`
 - Development manifest: 0.1.0
 - Requires Nim: >= 1.6.2
 - Last commit date: 2022-04-19
-- Stars: 13
+- Stars: 14
 - Documentation: unavailable
 
 Tags: [millify](https://nimble.eu.org/categories/millify.md), [number](https://nimble.eu.org/categories/number.md), [converter](https://nimble.eu.org/categories/converter.md), [parsing](https://nimble.eu.org/categories/parsing.md), [library](https://nimble.eu.org/categories/library.md)

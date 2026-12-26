@@ -2,7 +2,7 @@
 
 > OpenStreetMap Overpass API Lib
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/overpass.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/overpass.html)
 
 [Repository](https://github.com/juancarlospaco/nim-overpass) · [Manifest](https://github.com/juancarlospaco/nim-overpass/blob/HEAD/overpass.nimble)
 

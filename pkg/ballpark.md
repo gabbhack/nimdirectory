@@ -2,7 +2,7 @@
 
 > An amateur radio tool to get you a ballpark estimate of where a given Maidenhead grid square is.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ballpark.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ballpark.html)
 
 [Repository](https://github.com/Mihara/ballpark) · [Manifest](https://github.com/Mihara/ballpark/blob/HEAD/ballpark.nimble)
 

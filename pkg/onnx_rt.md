@@ -2,7 +2,7 @@
 
 > ONNX Runtime wrapper for Nim - High-level interface for loading and running ONNX models
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/onnx_rt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/onnx_rt.html)
 
 [Repository](https://github.com/bung87/onnxruntime) · [Manifest](https://github.com/bung87/onnxruntime/blob/HEAD/onnx_rt.nimble) · [Website](https://github.com/bung87/onnx)
 

@@ -2,7 +2,7 @@
 
 > A pretty printer for Nim types
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pretty.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pretty.html)
 
 [Repository](https://github.com/treeform/pretty) · [Manifest](https://github.com/treeform/pretty/blob/HEAD/pretty.nimble)
 

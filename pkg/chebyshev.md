@@ -2,7 +2,7 @@
 
 > Chebyshev approximation.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chebyshev.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/chebyshev.html)
 
 [Repository](https://github.com/jxy/chebyshev) · [Manifest](https://github.com/jxy/chebyshev/blob/HEAD/chebyshev.nimble)
 

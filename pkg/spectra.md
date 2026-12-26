@@ -2,7 +2,7 @@
 
 > Spectra is a simple text coloring, styling and formatting library(terminal coloring).
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spectra.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/spectra.html)
 
 [Repository](https://github.com/ph4mished/spectra)
 

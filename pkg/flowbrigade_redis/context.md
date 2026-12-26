@@ -2,7 +2,7 @@
 
 > Redis storage adapter for FlowBrigade rate limiting.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade_redis.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade_redis.html)
 
 [Repository](https://github.com/puffball1567/flowbrigade) · [Manifest](https://github.com/puffball1567/flowbrigade/blob/HEAD/packages/flowbrigade_redis/flowbrigade_redis.nimble) · [Website](https://github.com/puffball1567/flowbrigade/tree/main/packages/flowbrigade_redis)
 

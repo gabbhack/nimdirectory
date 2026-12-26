@@ -2,7 +2,7 @@
 
 > Terminal UI based cd command
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/qwertycd.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/qwertycd.html)
 
 [Repository](https://github.com/minefuto/qwertycd) · [Manifest](https://github.com/minefuto/qwertycd/blob/HEAD/qwertycd.nimble)
 

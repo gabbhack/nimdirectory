@@ -2,7 +2,7 @@
 
 > A Nim package to convert filesizes into other units, and turns filesizes into human readable strings.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/filesize.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/filesize.html)
 
 [Repository](https://github.com/sergiotapia/filesize) · [Manifest](https://github.com/sergiotapia/filesize/blob/HEAD/filesize.nimble) · [External documentation](https://github.com/sergiotapia/filesize)
 

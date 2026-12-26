@@ -2,7 +2,7 @@
 
 > Checks if a provided string is actually a correct IP address. Supports detection of Class A to D of IPv4 addresses.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/validateip.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/validateip.html)
 
 [Repository](https://github.com/theAkito/nim-validateip) · [Manifest](https://github.com/theAkito/nim-validateip/blob/HEAD/validateip.nimble)
 

@@ -2,7 +2,7 @@
 
 > Pure-Nim terminal layout library with trees for hierarchies, panels and cards, lists with indentation, callouts and banners.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/terminal_layout.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/terminal_layout.html)
 
 [Repository](https://github.com/titanomachy/terminal-layout) · [Manifest](https://github.com/titanomachy/terminal-layout/blob/HEAD/terminal_layout.nimble)
 

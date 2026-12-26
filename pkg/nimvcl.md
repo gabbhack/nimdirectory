@@ -2,7 +2,7 @@
 
 > Delphi VCL-style UI library for Nim, drawn with SDL3
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
 
 [Repository](https://github.com/Vyrnexis/nimvcl) · [Manifest](https://github.com/Vyrnexis/nimvcl/blob/HEAD/nimvcl.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install nimvcl` · Atlas: `atlas use nimvcl`
 - Latest tag: v0.10.1
 - Development manifest: 0.10.1
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-24
+- Last commit date: 2026-12-25
 - Stars: 27
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-24 | 1
+[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-25 | 1
 [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md) | #gui | v0.5.4 | >= 2.4.2 | MIT | 2026-12-21 | 0
 [sdl3\_nim](https://nimble.eu.org/pkg/sdl3_nim.md) | #sdl3 | — | >= 2.0.16 | MIT | 2026-12-21 | 2
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-24 | 0

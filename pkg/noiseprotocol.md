@@ -2,7 +2,7 @@
 
 > Noise protocol framework implementation in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/noiseprotocol.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/noiseprotocol.html)
 
 [Repository](https://github.com/kaichaosun/nim-noise) · [Manifest](https://github.com/kaichaosun/nim-noise/blob/HEAD/noiseprotocol.nimble)
 

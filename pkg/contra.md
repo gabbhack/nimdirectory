@@ -2,7 +2,7 @@
 
 > Lightweight Contract Programming, Design by Contract, on 9 LoC, NimScript, JavaScript, compile-time.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/contra.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/contra.html)
 
 [Repository](https://github.com/juancarlospaco/nim-contra) · [Manifest](https://github.com/juancarlospaco/nim-contra/blob/HEAD/contra.nimble)
 

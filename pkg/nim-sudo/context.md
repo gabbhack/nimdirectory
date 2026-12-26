@@ -2,7 +2,7 @@
 
 > Simple wrapper to execute osproc.exec\* commands with sudo.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim-sudo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nim-sudo.html)
 
 [Repository](https://github.com/vandot/nim-sudo) · [Manifest](https://github.com/vandot/nim-sudo/blob/HEAD/sudo.nimble)
 

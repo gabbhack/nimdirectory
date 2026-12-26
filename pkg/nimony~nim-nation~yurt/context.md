@@ -2,7 +2,7 @@
 
 > YAML 1.2 subset parser, writer and typed codec for Nimony
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~yurt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~yurt.html)
 
 Declared Nimony (Nim 3) support.
 

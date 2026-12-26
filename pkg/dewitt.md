@@ -2,7 +2,7 @@
 
 > Discrete Wavelet Transform (DWT - here 'dewitt') for Audio Analysis
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dewitt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dewitt.html)
 
 [Repository](https://github.com/Luteva-ssh/dewitt) · [Manifest](https://github.com/Luteva-ssh/dewitt/blob/HEAD/dewitt.nimble)
 

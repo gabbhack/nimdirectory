@@ -2,7 +2,7 @@
 
 > Windows hotkeys + hotstrings for Nim (winim keyboard hook, optional clipboard paste mode)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hk.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/hk.html)
 
 [Repository](https://github.com/hmbemba/hk) · [Manifest](https://github.com/hmbemba/hk/blob/HEAD/hk.nimble)
 

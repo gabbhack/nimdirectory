@@ -2,7 +2,7 @@
 
 > Utilities for use with IP. It has functions for IPv4, IPv6 and CIDR.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/iputils.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/iputils.html)
 
 [Repository](https://github.com/rockcavera/nim-iputils) · [Manifest](https://github.com/rockcavera/nim-iputils/blob/HEAD/iputils.nimble)
 

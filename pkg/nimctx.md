@@ -2,7 +2,7 @@
 
 > Nim Context MCP Server - Provides Nim stdlib and project dependencies context for AI assistants
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimctx.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimctx.html)
 
 [Repository](https://github.com/nim-community/nimctx) · [Manifest](https://github.com/nim-community/nimctx/blob/HEAD/nimctx.nimble)
 

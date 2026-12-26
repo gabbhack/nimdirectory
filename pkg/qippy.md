@@ -2,7 +2,7 @@
 
 > Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/qippy.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/qippy.html)
 
 [Repository](https://github.com/qouver/qippy) · [Manifest](https://github.com/qouver/qippy/blob/HEAD/qippy.nimble)
 

@@ -2,7 +2,7 @@
 
 > A Scripting ToolBox that provides a declarative DSL for ultimate productivity!
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/run_exe.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/run_exe.html)
 
 [Repository](https://github.com/V0idMatr1x/run_exe)
 

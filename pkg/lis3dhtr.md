@@ -2,7 +2,7 @@
 
 > Ratel library for the LIS3DHTR 3-axis accelerometer
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lis3dhtr.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lis3dhtr.html)
 
 [Repository](https://github.com/garrettkinman/ratel-lis3dhtr) · [Manifest](https://github.com/garrettkinman/ratel-lis3dhtr/blob/HEAD/lis3dhtr.nimble) · [Website](https://github.com/garrettkinman/ratel-LIS3DHTR)
 

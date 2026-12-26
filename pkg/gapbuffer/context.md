@@ -2,7 +2,7 @@
 
 > A simple gap buffer implementation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gapbuffer.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gapbuffer.html)
 
 [Repository](https://notabug.org/vktec/nim-gapbuffer.git) · [Website](https://notabug.org/vktec/nim-gapbuffer)
 

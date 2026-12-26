@@ -2,7 +2,7 @@
 
 > Nim wrapper of the Sophia key/value store
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sophia.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sophia.html)
 
 [Repository](https://github.com/gokr/nim-sophia) · [Manifest](https://github.com/gokr/nim-sophia/blob/HEAD/sophia.nimble)
 

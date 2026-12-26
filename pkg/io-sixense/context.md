@@ -2,7 +2,7 @@
 
 > Obsolete - please use sixense instead!
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/io-sixense.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/io-sixense.html)
 
 [Repository](https://github.com/nimious/sixense) · [Manifest](https://github.com/nimious/sixense/blob/HEAD/sixense.nimble) · [Website](https://github.com/nimious/io-sixense)
 

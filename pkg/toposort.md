@@ -2,7 +2,7 @@
 
 > Efficient topological sort using Kahn's algorithm
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/toposort.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/toposort.html)
 
 [Repository](https://github.com/ryukoposting/toposort) · [Manifest](https://github.com/ryukoposting/toposort/blob/HEAD/toposort.nimble)
 

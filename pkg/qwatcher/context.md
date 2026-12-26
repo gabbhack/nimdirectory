@@ -2,7 +2,7 @@
 
 > Monitor TCP connections and diagnose buffer and connectivity issues on Linux machines related to input and output queues
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/qwatcher.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/qwatcher.html)
 
 [Repository](https://github.com/pouriyajamshidi/qwatcher) · [Manifest](https://github.com/pouriyajamshidi/qwatcher/blob/HEAD/qwatcher.nimble)
 

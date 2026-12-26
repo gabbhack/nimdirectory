@@ -2,7 +2,7 @@
 
 > Nim port of Python's spwd module for working with the UNIX shadow password file
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spwd.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/spwd.html)
 
 [Repository](https://github.com/achesak/nim-spwd)
 

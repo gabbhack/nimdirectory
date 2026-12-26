@@ -2,7 +2,7 @@
 
 > Studio Backlot TV video extractor
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/studiobacklottv.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/studiobacklottv.html)
 
 [Repository](https://github.com/thisago/studiobacklottv) · [Manifest](https://github.com/thisago/studiobacklottv/blob/HEAD/studiobacklottv.nimble)
 

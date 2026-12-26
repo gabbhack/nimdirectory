@@ -1,10 +1,10 @@
 # Package categories
 
-Nim Directory · 2026-12-25 UTC. Counts include Nimony projects.
+Nim Directory · 2026-12-26 UTC. Counts include Nimony projects.
 
 ## Most common tags
 
-- [library](https://nimble.eu.org/categories/library.md): 659 packages
+- [library](https://nimble.eu.org/categories/library.md): 660 packages
 - [wrapper](https://nimble.eu.org/categories/wrapper.md): 263 packages
 - [cli](https://nimble.eu.org/categories/cli.md): 179 packages
 - [web](https://nimble.eu.org/categories/web.md): 135 packages

@@ -2,7 +2,7 @@
 
 > Nim REST client to Vikunja
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vikunja.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/vikunja.html)
 
 [Repository](https://github.com/ruivieira/nim-vikunja) · [Manifest](https://github.com/ruivieira/nim-vikunja/blob/HEAD/vikunja.nimble)
 

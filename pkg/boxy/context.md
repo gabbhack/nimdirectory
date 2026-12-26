@@ -2,7 +2,7 @@
 
 > 2D GPU rendering with a tiling atlas.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/boxy.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/boxy.html)
 
 [Repository](https://github.com/treeform/boxy) · [Manifest](https://github.com/treeform/boxy/blob/HEAD/boxy.nimble)
 

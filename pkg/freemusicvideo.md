@@ -2,7 +2,7 @@
 
 > Free music video maker for your own songs: upload your track and lyrics, watch every word sync on beat, and post it to YouTube, Shorts or TikTok tonight. Local LRC validator, Suno metatag cleaner & 1…
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/freemusicvideo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/freemusicvideo.html)
 
 [Repository](https://gitlab.com/daniel7dat/freemusicvideo-sdks) · [Manifest](https://gitlab.com/daniel7dat/freemusicvideo-sdks/-/blob/HEAD/freemusicvideo.nimble) · [Website](https://freemusicvideo.ai/)
 

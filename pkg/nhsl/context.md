@@ -2,7 +2,7 @@
 
 > Nim Hessian Serialization Library encodes/decodes data into the Hessian binary protocol
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nhsl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nhsl.html)
 
 [Repository](https://github.com/twist-vector/nhsl) · [Manifest](https://github.com/twist-vector/nhsl/blob/HEAD/nhsl.nimble)
 

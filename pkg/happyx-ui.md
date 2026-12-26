@@ -2,7 +2,7 @@
 
 > UI library for HappyX web framework
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/happyx-ui.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/happyx-ui.html)
 
 [Repository](https://github.com/HapticX/happyx-ui) · [Manifest](https://github.com/HapticX/happyx-ui/blob/HEAD/happyx_ui.nimble)
 

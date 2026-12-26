@@ -2,7 +2,7 @@
 
 > Immature Newsgroup NNTP server using SQLite as backend
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimnews.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimnews.html)
 
 [Repository](https://github.com/mildred/nimnews) · [Manifest](https://github.com/mildred/nimnews/blob/HEAD/nimnews.nimble)
 

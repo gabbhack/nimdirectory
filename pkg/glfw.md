@@ -2,7 +2,7 @@
 
 > A high-level GLFW 3 wrapper
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/glfw.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/glfw.html)
 
 [Repository](https://github.com/johnnovak/nim-glfw) · [Manifest](https://github.com/johnnovak/nim-glfw/blob/HEAD/glfw.nimble)
 

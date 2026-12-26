@@ -2,7 +2,7 @@
 
 > Fast as Fuck interpolated LUT generator and applier
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/clutter.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/clutter.html)
 
 [Repository](https://github.com/arashi-software/clutter) · [Manifest](https://github.com/arashi-software/clutter/blob/HEAD/clutter.nimble)
 

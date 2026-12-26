@@ -2,7 +2,7 @@
 
 > Run commands with environment variables loaded from .env files
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dotenvrun.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dotenvrun.html)
 
 [Repository](https://github.com/aboisvert/dotenv-run) · [Manifest](https://github.com/aboisvert/dotenv-run/blob/HEAD/dotenvrun.nimble)
 

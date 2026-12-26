@@ -2,7 +2,7 @@
 
 > Dead-simple, easy-to-use HTML generation macros.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/htmly.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/htmly.html)
 
 [Repository](https://codeberg.org/brulee/htmly) · [Manifest](https://codeberg.org/brulee/htmly/src/branch/main/htmly.nimble) · [Website](https://docs.penguinite.dev/htmly/)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install htmly` · Atlas: `atlas use htmly`
 - Owner: brulee
 - Author: penguinite
 - Development manifest: 0.1.0
+- Cached manifest: 2026-12-25T15:47:15Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

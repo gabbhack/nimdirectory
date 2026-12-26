@@ -2,7 +2,7 @@
 
 > LDAP client bindings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimldap.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimldap.html)
 
 [Repository](https://github.com/inv2004/nimldap) · [Manifest](https://github.com/inv2004/nimldap/blob/HEAD/nimldap.nimble)
 

@@ -2,7 +2,7 @@
 
 > Simple Role-based Access Control Library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rbac.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rbac.html)
 
 [Repository](https://github.com/ba0f3/rbac.nim) · [Manifest](https://github.com/ba0f3/rbac.nim/blob/HEAD/rbac.nimble)
 

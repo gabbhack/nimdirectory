@@ -2,7 +2,7 @@
 
 > Dependency for asyncproc and shellcmd package. Small utilities not worthing a package. Not meant to be used in production
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/aloganimisc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/aloganimisc.html)
 
 **Archived repository.**
 

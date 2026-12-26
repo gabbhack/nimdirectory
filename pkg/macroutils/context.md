@@ -2,7 +2,7 @@
 
 > A package that makes creating macros easier
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/macroutils.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/macroutils.html)
 
 [Repository](https://github.com/PMunch/macroutils) · [Manifest](https://github.com/PMunch/macroutils/blob/HEAD/macroutils.nimble)
 

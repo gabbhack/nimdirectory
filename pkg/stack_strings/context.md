@@ -2,7 +2,7 @@
 
 > Library for guaranteed zero heap allocation strings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stack_strings.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stack_strings.html)
 
 [Repository](https://github.com/termermc/nim-stack-strings) · [Manifest](https://github.com/termermc/nim-stack-strings/blob/HEAD/stack_strings.nimble) · [External documentation](https://docs.termer.net/nim/stack_strings/)
 

@@ -2,7 +2,7 @@
 
 > 128-bit integers
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nint128.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nint128.html)
 
 [Repository](https://github.com/rockcavera/nim-nint128) · [Manifest](https://github.com/rockcavera/nim-nint128/blob/HEAD/nint128.nimble)
 

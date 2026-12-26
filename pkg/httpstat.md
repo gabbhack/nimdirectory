@@ -2,7 +2,7 @@
 
 > curl statistics made simple
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/httpstat.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/httpstat.html)
 
 [Repository](https://github.com/ucpr/httpstat) · [Manifest](https://github.com/ucpr/httpstat/blob/HEAD/httpstat.nimble)
 

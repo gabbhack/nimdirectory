@@ -2,7 +2,7 @@
 
 > 🍬 General syntactic sugar
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sweet.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sweet.html)
 
 [Repository](https://github.com/FyraLabs/sweet) · [Manifest](https://github.com/FyraLabs/sweet/blob/HEAD/sweet.nimble)
 

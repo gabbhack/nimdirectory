@@ -2,7 +2,7 @@
 
 > Modular terminal editor framework
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tide.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tide.html)
 
 [Repository](https://github.com/arungeorgesaji/tide) · [Manifest](https://github.com/arungeorgesaji/tide/blob/HEAD/tide.nimble)
 

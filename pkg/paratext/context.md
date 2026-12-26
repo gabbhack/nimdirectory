@@ -2,7 +2,7 @@
 
 > A library for rendering text with paranim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/paratext.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/paratext.html)
 
 [Repository](https://github.com/paranim/paratext) · [Manifest](https://github.com/paranim/paratext/blob/HEAD/paratext.nimble)
 

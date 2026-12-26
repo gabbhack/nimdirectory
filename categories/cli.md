@@ -1,6 +1,6 @@
 # cli packages
 
-179 packages · 43 active GitHub repositories in 90 days · 2026-12-25 UTC
+179 packages · 43 active GitHub repositories in 90 days · 2026-12-26 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -61,6 +61,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [update\_nimble\_version](https://nimble.eu.org/pkg/update_nimble_version.md): Cli tool to update the nimble version of a package. · Nim >= 1.6.6
 - [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md): CLI argument parser, featureful wrapper over std/parseopt · stable v0.3.3 · Nim >= 2.2.10
 - [jtr](https://nimble.eu.org/pkg/jtr.md): jtr is a commmand of JSON tree viewer with type · stable v0.2.8 · Nim >= 1.6.6
+- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.6 · Nim >= 2.2.0
 - [maze](https://nimble.eu.org/pkg/maze.md): A command and library to generate mazes · stable 1.0.0 · Nim >= 1.0.2
 - [npg](https://nimble.eu.org/pkg/npg.md): Password generator in Nim · Nim >= 1.4.2
 - [svgo](https://nimble.eu.org/pkg/svgo.md): SVG output from a shell. · stable v0.3.1 · Nim >= 1.0.6
@@ -71,7 +72,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [cli\_menu](https://nimble.eu.org/pkg/cli_menu.md): A library to create interactive commandline menus without writing boilerplate code. · Nim >= 1.0.0
 - [climinesweeper](https://nimble.eu.org/pkg/climinesweeper.md): Play MineSweeper on CLI · stable v1.2.2 · Nim >= 1.6.8
 - [jsonfmt](https://nimble.eu.org/pkg/jsonfmt.md): Ridiculously simple and effective JSON formatter. · Nim >= 1.6.10
-- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.6 · Nim >= 2.2.0
 - [nimagehide](https://nimble.eu.org/pkg/nimagehide.md): A library to hide data in images. Usable as library or cli tool. · Nim >= 1.0.0
 - [nimo](https://nimble.eu.org/pkg/nimo.md): nano-inspired terminal text editor written in pure Nim. · stable v0.2.0 · Nim >= 2.0.0
 - [nimver](https://nimble.eu.org/pkg/nimver.md): A package to manage semantic versioning from commit messages · stable v5.7.1 · Nim >= 2.2.12

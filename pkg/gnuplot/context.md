@@ -2,7 +2,7 @@
 
 > Nim interface to gnuplot
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gnuplot.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gnuplot.html)
 
 [Repository](https://github.com/dvolk/gnuplot.nim) · [Manifest](https://github.com/dvolk/gnuplot.nim/blob/HEAD/gnuplot.nimble)
 

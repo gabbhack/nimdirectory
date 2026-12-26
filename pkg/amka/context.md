@@ -2,7 +2,7 @@
 
 > A validator for greek social security number (AMKA)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/amka.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/amka.html)
 
 [Repository](https://github.com/zoispag/amka-nim) · [Manifest](https://github.com/zoispag/amka-nim/blob/HEAD/amka.nimble)
 

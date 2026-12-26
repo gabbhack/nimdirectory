@@ -2,7 +2,7 @@
 
 > Convert epub to gpub (https&#58;//codeberg.org/oppenlab/gempub)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/epub2gpub.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/epub2gpub.html)
 
 [Repository](https://gitlab.com/mars2klb/epub2gpub) · [Manifest](https://gitlab.com/mars2klb/epub2gpub/-/blob/HEAD/epub2gpub.nimble)
 

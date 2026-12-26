@@ -2,7 +2,7 @@
 
 > Command line interface for ChatGPT
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cligpt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cligpt.html)
 
 [Repository](https://github.com/thisago/cligpt) · [Manifest](https://github.com/thisago/cligpt/blob/HEAD/cligpt.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cligpt](https://nimble.eu.org/pkg/cligpt.md) | Selected | — | >= 1.6.0 | GPL-3.0 | 2023-09-11 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [gptcli](https://nimble.eu.org/pkg/gptcli.md) | #cli | 4.0.0 | ^= 2.0.0 | GPL-3.0-or-later | 2026-06-25 | 0
 [chatgptclient](https://nimble.eu.org/pkg/chatgptclient.md) | #chat | 0.1.2 | ^= 2.0.0 | GPL-3.0-or-later | 2026-06-25 | 0
 

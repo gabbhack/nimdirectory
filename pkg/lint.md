@@ -2,7 +2,7 @@
 
 > Linting toolkit for Nim projects.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lint.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lint.html)
 
 [Repository](https://github.com/iftech/nim-lint) · [Manifest](https://github.com/iftech/nim-lint/blob/HEAD/lint.nimble)
 

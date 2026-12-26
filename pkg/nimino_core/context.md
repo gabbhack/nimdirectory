@@ -2,7 +2,7 @@
 
 > Nimino application framework: app lifecycle, typed RPC, profiles, downloads, navigation and permission policy over native WebViews
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimino_core.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimino_core.html)
 
 [Repository](https://github.com/asopitech-labs/nimino) · [Manifest](https://github.com/asopitech-labs/nimino/blob/HEAD/packages/core/nimino_core.nimble)
 

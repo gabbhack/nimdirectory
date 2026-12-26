@@ -2,7 +2,7 @@
 
 > Nim for awk programmers
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/awk.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/awk.html)
 
 [Repository](https://github.com/greencardamom/awk) · [Manifest](https://github.com/greencardamom/awk/blob/HEAD/awk.nimble)
 

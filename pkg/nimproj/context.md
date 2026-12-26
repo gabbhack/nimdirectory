@@ -2,7 +2,7 @@
 
 > Nim wrapper for the PROJ (libproj) coordinate transformation library.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimproj.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimproj.html)
 
 [Repository](https://github.com/JohnMoutafis/nimproj) · [Manifest](https://github.com/JohnMoutafis/nimproj/blob/HEAD/nimproj.nimble)
 

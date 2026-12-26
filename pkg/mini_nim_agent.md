@@ -2,7 +2,7 @@
 
 > A minimal terminal-based software engineering agent for interactive use and CI workflows
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mini_nim_agent.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mini_nim_agent.html)
 
 [Repository](https://github.com/cheeseonamonkey/mini-nim-agent) · [Manifest](https://github.com/cheeseonamonkey/mini-nim-agent/blob/HEAD/mini_nim_agent.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [mini\_nim\_agent](https://nimble.eu.org/pkg/mini_nim_agent.md) | Selected | — | >= 2.2.10 | MIT+ | 2026-12-08 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [promptmx](https://nimble.eu.org/pkg/promptmx.md) | #cli | — | >= 2.2.10 | CC BY-NC-SA 4.0 | 2026-09-06 | 0
 [datcontext](https://nimble.eu.org/pkg/datcontext.md) | #agent | — | >= 2.2.12 | MIT | 2026-11-24 | 0
 

@@ -2,7 +2,7 @@
 
 > Official Nim SDK for Free Image to Video (freeimagetovideo.ai), AI text-to-video and image-to-video with sound.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/freeimagetovideo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/freeimagetovideo.html)
 
 [Repository](https://github.com/hanshs474/fitv-nim) · [Website](https://freeimagetovideo.ai/?utm_source=nimble&utm_medium=package)
 

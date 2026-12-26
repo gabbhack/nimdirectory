@@ -2,7 +2,7 @@
 
 > Windows-friendly terminal helpers that work in both Nim and NimScript.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsterm.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimsterm.html)
 
 [Repository](https://github.com/hmbemba/nimsterm) · [Manifest](https://github.com/hmbemba/nimsterm/blob/HEAD/nimsterm.nimble)
 

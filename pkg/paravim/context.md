@@ -2,7 +2,7 @@
 
 > An embedded text editor for paranim games
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/paravim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/paravim.html)
 
 [Repository](https://github.com/paranim/paravim) · [Manifest](https://github.com/paranim/paravim/blob/HEAD/paravim.nimble)
 

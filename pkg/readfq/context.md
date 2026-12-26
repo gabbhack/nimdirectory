@@ -2,7 +2,7 @@
 
 > Wrapper for Heng Li's kseq
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/readfq.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/readfq.html)
 
 [Repository](https://github.com/andreas-wilm/nimreadfq) · [Manifest](https://github.com/andreas-wilm/nimreadfq/blob/HEAD/readfq.nimble)
 

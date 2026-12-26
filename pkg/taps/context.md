@@ -2,7 +2,7 @@
 
 > Transport Services Interface
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/taps.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/taps.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_taps) · [Manifest](https://git.sr.ht/~ehmry/nim_taps/tree/HEAD/item/taps.nimble) · [Website](https://datatracker.ietf.org/wg/taps/about/)
 

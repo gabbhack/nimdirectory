@@ -2,7 +2,7 @@
 
 > Documentation generator that produces pdf and docx from Markdown. Uses Pandoc and LaTeX behind the scenes.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/foliant.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/foliant.html)
 
 **Archived repository.**
 

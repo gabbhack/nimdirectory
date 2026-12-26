@@ -2,7 +2,7 @@
 
 > Nim wrapper for the C NanoVG antialiased vector graphics rendering library for OpenGL
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nanovg.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nanovg.html)
 
 [Repository](https://github.com/johnnovak/nim-nanovg) · [Manifest](https://github.com/johnnovak/nim-nanovg/blob/HEAD/nanovg.nimble)
 

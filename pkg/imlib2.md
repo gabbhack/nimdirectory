@@ -2,7 +2,7 @@
 
 > Simple wrapper of the Imlib2 library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/imlib2.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/imlib2.html)
 
 [Repository](https://github.com/PMunch/Imlib2) · [Manifest](https://github.com/PMunch/Imlib2/blob/HEAD/imlib2.nimble)
 

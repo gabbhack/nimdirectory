@@ -2,7 +2,7 @@
 
 > Binding for rustls a TLS library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rustls.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rustls.html)
 
 [Repository](https://github.com/thechampagne/rustls-nim) · [Manifest](https://github.com/thechampagne/rustls-nim/blob/HEAD/rustls.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [rustls](https://nimble.eu.org/pkg/rustls.md) | Selected | — | >= 1.6.0 | Apache-2.0 | 2023-04-02 | 0
-[vortex](https://nimble.eu.org/pkg/vortex.md) | tls | v0.5.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | tls | v0.5.0 | >= 2.2.10 | MIT | 2026-12-26 | 0
 [hyper](https://nimble.eu.org/pkg/hyper.md) | binding | — | >= 1.6.0 | Apache-2.0 | 2023-04-02 | 0
 [nimzip](https://nimble.eu.org/pkg/nimzip.md) | binding | — | >= 1.6.0 | MIT | 2023-10-13 | 0
 

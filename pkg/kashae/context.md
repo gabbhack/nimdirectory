@@ -2,7 +2,7 @@
 
 > Calculation caching library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kashae.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/kashae.html)
 
 [Repository](https://github.com/beef331/kashae) · [Manifest](https://github.com/beef331/kashae/blob/HEAD/kashae.nimble)
 

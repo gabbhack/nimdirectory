@@ -2,7 +2,7 @@
 
 > Crosscompile Nim source code into multiple targets on Linux with this proc.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/crosscompile.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/crosscompile.html)
 
 [Repository](https://github.com/juancarlospaco/nim-crosscompile) · [Manifest](https://github.com/juancarlospaco/nim-crosscompile/blob/HEAD/crosscompile.nimble)
 

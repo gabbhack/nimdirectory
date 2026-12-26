@@ -2,7 +2,7 @@
 
 > An interactive terminal application for streaming and downloading anime from various streaming sources.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wewbo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/wewbo.html)
 
 [Repository](https://github.com/upi-0/wewbo) · [Manifest](https://github.com/upi-0/wewbo/blob/HEAD/wewbo.nimble)
 

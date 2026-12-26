@@ -2,7 +2,7 @@
 
 > Bindings to the Webgeolocation Web API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/webgeolocation.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/webgeolocation.html)
 
 [Repository](https://github.com/maleyva1/webgeoloaction) · [Manifest](https://github.com/maleyva1/webgeoloaction/blob/HEAD/webgeolocation.nimble)
 

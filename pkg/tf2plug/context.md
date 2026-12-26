@@ -2,7 +2,7 @@
 
 > A mod manager for TF2
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tf2plug.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tf2plug.html)
 
 [Repository](https://gitlab.com/waylon531/tf2plug) · [Manifest](https://gitlab.com/waylon531/tf2plug/-/blob/HEAD/tf2plug.nimble)
 

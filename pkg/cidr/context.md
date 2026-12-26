@@ -2,7 +2,7 @@
 
 > IPv4/IPv6 CIDR notation parsing and operations for Nim. Zero dependencies, built on std/net.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cidr.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cidr.html)
 
 [Repository](https://github.com/Uyuz-ux/cidr) · [Manifest](https://github.com/Uyuz-ux/cidr/blob/HEAD/cidr.nimble)
 

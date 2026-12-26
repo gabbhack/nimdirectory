@@ -2,7 +2,7 @@
 
 > Nim interface of Google Bard free API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bard.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bard.html)
 
 **Archived repository.**
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bard](https://nimble.eu.org/pkg/bard.md) | Selected | — | >= 1.6.0 | MIT | 2023-09-18 | 1
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #ai | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #ai | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [googleTranslate](https://nimble.eu.org/pkg/googleTranslate.md) | #batchexecute | — | >= 1.4.2 | MIT | 2023-01-03 | 0
 [polyline](https://nimble.eu.org/pkg/polyline.md) | #google | v0.1.0 | >= 2.2.12 | MIT OR Apache-2.0 | 2026-10-07 | 0
 

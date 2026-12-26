@@ -2,7 +2,7 @@
 
 > Implements a simple IRC client.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/irc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/irc.html)
 
 [Repository](https://github.com/dom96/irc) · [Manifest](https://github.com/dom96/irc/blob/HEAD/irc.nimble) · [Website](https://github.com/nim-lang/irc)
 

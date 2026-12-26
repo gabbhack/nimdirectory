@@ -2,7 +2,7 @@
 
 > For karax html preview.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kview.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/kview.html)
 
 [Repository](https://github.com/planety/kview) · [Manifest](https://github.com/planety/kview/blob/HEAD/kview.nimble)
 

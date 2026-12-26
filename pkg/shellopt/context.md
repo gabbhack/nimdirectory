@@ -2,7 +2,7 @@
 
 > Command line argument parser in the form commonly used in ordinary shell.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shellopt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/shellopt.html)
 
 [Repository](https://github.com/uga-rosa/shellopt.nim) · [Manifest](https://github.com/uga-rosa/shellopt.nim/blob/HEAD/shellopt.nimble)
 

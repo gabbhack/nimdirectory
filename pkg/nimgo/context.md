@@ -2,7 +2,7 @@
 
 > Asynchronous Library Inspired by Go's goroutines, for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimgo.html)
 
 [Repository](https://github.com/Alogani/NimGo) · [Manifest](https://github.com/Alogani/NimGo/blob/HEAD/nimgo.nimble)
 

@@ -2,7 +2,7 @@
 
 > Series de Tiempo de Argentina Government MultiSync API Client for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/seriesdetiempoar.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/seriesdetiempoar.html)
 
 [Repository](https://github.com/juancarlospaco/nim-seriesdetiempoar) · [Manifest](https://github.com/juancarlospaco/nim-seriesdetiempoar/blob/HEAD/seriesdetiempoar.nimble)
 

@@ -2,7 +2,7 @@
 
 > A simple, stateless StatsD client library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/statsd_client.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/statsd_client.html)
 
 [Repository](https://github.com/FedericoCeratto/nim-statsd-client) · [Manifest](https://github.com/FedericoCeratto/nim-statsd-client/blob/HEAD/statsd_client.nimble)
 

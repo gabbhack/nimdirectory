@@ -2,7 +2,7 @@
 
 > Zero-wrapping C imports in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/futhark.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/futhark.html)
 
 [Repository](https://github.com/PMunch/futhark) · [Manifest](https://github.com/PMunch/futhark/blob/HEAD/futhark.nimble)
 

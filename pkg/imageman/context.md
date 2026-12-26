@@ -2,7 +2,7 @@
 
 > Image manipulation library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/imageman.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/imageman.html)
 
 [Repository](https://github.com/SolitudeSF/imageman) · [Manifest](https://github.com/SolitudeSF/imageman/blob/HEAD/imageman.nimble)
 

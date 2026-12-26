@@ -2,7 +2,7 @@
 
 > High level audio synthesis and sequencing library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flame.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/flame.html)
 
 [Repository](https://github.com/navid-m/flame) · [Manifest](https://github.com/navid-m/flame/blob/HEAD/flame.nimble)
 

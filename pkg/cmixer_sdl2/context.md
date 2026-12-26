@@ -2,7 +2,7 @@
 
 > Lightweight audio mixer for SDL2
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cmixer_sdl2.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cmixer_sdl2.html)
 
 [Repository](https://github.com/rxi/cmixer_sdl2-nim) · [Manifest](https://github.com/rxi/cmixer_sdl2-nim/blob/HEAD/cmixer_sdl2.nimble)
 

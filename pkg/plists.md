@@ -2,7 +2,7 @@
 
 > Generate and parse Mac OS X .plist files in Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/plists.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/plists.html)
 
 [Repository](https://github.com/yglukhov/plists) · [Manifest](https://github.com/yglukhov/plists/blob/HEAD/plists.nimble)
 

@@ -2,7 +2,7 @@
 
 > remarker\_light is a command line tool for building a remark-based slideshow page very easily.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/remarker_light.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/remarker_light.html)
 
 [Repository](https://github.com/muxueqz/remarker_light) · [Manifest](https://github.com/muxueqz/remarker_light/blob/HEAD/remarker_light.nimble)
 

@@ -2,7 +2,7 @@
 
 > \`rm\` files without fear
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/crap.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/crap.html)
 
 [Repository](https://github.com/icyphox/crap) · [Manifest](https://github.com/icyphox/crap/blob/HEAD/crap.nimble)
 

@@ -2,7 +2,7 @@
 
 > FastComments Nim SDK - A SDK for interacting with the FastComments API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fastcomments.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fastcomments.html)
 
 [Repository](https://github.com/FastComments/fastcomments-nim) · [Manifest](https://github.com/FastComments/fastcomments-nim/blob/HEAD/fastcomments.nimble)
 

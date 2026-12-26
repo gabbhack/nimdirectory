@@ -2,7 +2,7 @@
 
 > Nitro state channels in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nitro.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nitro.html)
 
 [Repository](https://github.com/logos-storage/nim-nitro) · [Manifest](https://github.com/logos-storage/nim-nitro/blob/HEAD/nitro.nimble) · [Website](https://github.com/status-im/nim-nitro)
 

@@ -2,7 +2,7 @@
 
 > Windowing library for Nim using OS native APIs.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/windy.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/windy.html)
 
 [Repository](https://github.com/treeform/windy) · [Manifest](https://github.com/treeform/windy/blob/HEAD/windy.nimble)
 

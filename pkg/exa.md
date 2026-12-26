@@ -2,7 +2,7 @@
 
 > Ergonomic database connectors for Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/exa.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/exa.html)
 
 [Repository](https://codeberg.org/brulee/exa) · [Manifest](https://codeberg.org/brulee/exa/src/branch/main/exa.nimble) · [Website](https://docs.penguinite.dev/exa/)
 

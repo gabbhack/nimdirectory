@@ -2,7 +2,7 @@
 
 > Common utils for Nimscript
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimsutils.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimsutils.html)
 
 [Repository](https://github.com/FyraLabs/nimsutils) · [Manifest](https://github.com/FyraLabs/nimsutils/blob/HEAD/nimsutils.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim wrappers for ESP-IDF (ESP32)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nesper.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nesper.html)
 
 [Repository](https://github.com/elcritch/nesper) · [Manifest](https://github.com/elcritch/nesper/blob/HEAD/nesper.nimble)
 

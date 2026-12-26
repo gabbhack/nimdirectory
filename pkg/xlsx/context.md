@@ -2,7 +2,7 @@
 
 > Read and parse Excel files
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xlsx.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/xlsx.html)
 
 [Repository](https://github.com/ringabout/xlsx) · [Manifest](https://github.com/ringabout/xlsx/blob/HEAD/xlsx.nimble)
 

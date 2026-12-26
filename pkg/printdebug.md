@@ -2,7 +2,7 @@
 
 > Print Debug for Nim, tiny 3 lines Lib, C Target
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/printdebug.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/printdebug.html)
 
 [Repository](https://github.com/juancarlospaco/nim-printdebug) · [Manifest](https://github.com/juancarlospaco/nim-printdebug/blob/HEAD/printdebug.nimble)
 

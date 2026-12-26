@@ -2,7 +2,7 @@
 
 > A Delphi-style RAD IDE with a visual form designer for building nimvcl applications
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
 
 [Repository](https://github.com/Vyrnexis/NimRAD) · [Manifest](https://github.com/Vyrnexis/NimRAD/blob/HEAD/nimrad.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install nimrad` · Atlas: `atlas use nimrad`
 - Latest tag: v0.13.1
 - Development manifest: 0.13.1
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-24
+- Last commit date: 2026-12-25
 - Stars: 45
 - Documentation: unavailable
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimrad](https://nimble.eu.org/pkg/nimrad.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-24 | 0
+[nimrad](https://nimble.eu.org/pkg/nimrad.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-25 | 0
 [ned](https://nimble.eu.org/pkg/ned.md) | #ide | v6.60.1 | >= 2.2.0 | MIT | 2026-12-25 | 0
 [sdl3](https://nimble.eu.org/pkg/sdl3.md) | #sdl3 | — | >= 2.2.0 | MIT | 2026-12-17 | 1
 [nimium](https://nimble.eu.org/pkg/nimium.md) | #ide | v1.0.0 | >= 2.2.12 | MIT | 2026-12-10 | 0

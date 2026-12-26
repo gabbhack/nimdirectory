@@ -2,7 +2,7 @@
 
 > Package to turn (nested) Nim objects to flat buffers and back.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flatBuffers.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/flatBuffers.html)
 
 [Repository](https://github.com/Vindaar/flatBuffers) · [Manifest](https://github.com/Vindaar/flatBuffers/blob/HEAD/flatBuffers.nimble)
 

@@ -2,7 +2,7 @@
 
 > Generate a shared library and bindings for many languages.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/genny.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/genny.html)
 
 [Repository](https://github.com/treeform/genny) · [Manifest](https://github.com/treeform/genny/blob/HEAD/genny.nimble)
 

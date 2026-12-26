@@ -2,7 +2,7 @@
 
 > A symbolic library written purely in Nim with the ability to compile expressions into efficient functions.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/symbolicnim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/symbolicnim.html)
 
 [Repository](https://github.com/HugoGranstrom/symbolicnim) · [Manifest](https://github.com/HugoGranstrom/symbolicnim/blob/HEAD/symbolicnim.nimble)
 

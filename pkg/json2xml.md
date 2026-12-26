@@ -2,7 +2,7 @@
 
 > Convert json to xml : JsonNode( comapatible with module json ) To XmlNode (comapatible with module xmltree)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/json2xml.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/json2xml.html)
 
 [Repository](https://github.com/MhedhebiIssam/json2xml) · [Manifest](https://github.com/MhedhebiIssam/json2xml/blob/HEAD/json2xml.nimble)
 

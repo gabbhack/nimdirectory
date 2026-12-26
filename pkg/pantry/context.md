@@ -2,7 +2,7 @@
 
 > Client library for https&#58;//getpantry.cloud/
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pantry.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pantry.html)
 
 [Repository](https://github.com/ire4ever1190/pantry-nim) · [Manifest](https://github.com/ire4ever1190/pantry-nim/blob/HEAD/pantry.nimble) · [External documentation](https://tempdocs.netlify.app/pantry/stable)
 

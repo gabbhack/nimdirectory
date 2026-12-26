@@ -2,7 +2,7 @@
 
 > Salted Challenge Response Authentication Mechanism (SCRAM)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/scram.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/scram.html)
 
 [Repository](https://github.com/nim-community/scram.nim) · [Manifest](https://github.com/nim-community/scram.nim/blob/HEAD/scram.nimble)
 

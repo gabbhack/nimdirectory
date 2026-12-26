@@ -2,7 +2,7 @@
 
 > fast interval overlaps
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lapper.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lapper.html)
 
 [Repository](https://github.com/brentp/nim-lapper) · [Manifest](https://github.com/brentp/nim-lapper/blob/HEAD/lapper.nimble)
 

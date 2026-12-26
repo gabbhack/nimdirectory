@@ -2,7 +2,7 @@
 
 > A pure-Nim port of Monocypher 4.0.3: a small, easy to use crypto library.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcypher.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimcypher.html)
 
 [Repository](https://github.com/nimbase/nimcypher) · [Manifest](https://github.com/nimbase/nimcypher/blob/HEAD/nimcypher.nimble)
 

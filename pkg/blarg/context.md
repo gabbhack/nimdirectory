@@ -2,7 +2,7 @@
 
 > A basic little argument parser
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/blarg.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/blarg.html)
 
 [Repository](https://github.com/squattingmonk/blarg) · [Manifest](https://github.com/squattingmonk/blarg/blob/HEAD/blarg.nimble)
 

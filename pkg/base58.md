@@ -2,7 +2,7 @@
 
 > Base58 encoders and decoders for Bitcoin and CryptoNote addresses.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/base58.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/base58.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_base58) · [Manifest](https://git.sr.ht/~ehmry/nim_base58/tree/HEAD/item/base58.nimble)
 

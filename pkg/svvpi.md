@@ -2,7 +2,7 @@
 
 > Wrapper for SystemVerilog VPI headers vpi\_user.h and sv\_vpi\_user.h
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/svvpi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/svvpi.html)
 
 [Repository](https://github.com/kaushalmodi/nim-svvpi) · [Manifest](https://github.com/kaushalmodi/nim-svvpi/blob/HEAD/svvpi.nimble)
 

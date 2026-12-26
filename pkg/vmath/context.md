@@ -2,7 +2,7 @@
 
 > Collection of math routines for 2d and 3d graphics.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vmath.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/vmath.html)
 
 [Repository](https://github.com/treeform/vmath) · [Manifest](https://github.com/treeform/vmath/blob/HEAD/vmath.nimble)
 

@@ -2,7 +2,7 @@
 
 > Low-level wrapper for OpenCL
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/opencl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/opencl.html)
 
 [Repository](https://github.com/nim-lang/opencl) · [Manifest](https://github.com/nim-lang/opencl/blob/HEAD/opencl.nimble)
 

@@ -2,7 +2,7 @@
 
 > DNS /etc/hosts file manager, Block 1 Million malicious domains with 1 command
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dnsprotec.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dnsprotec.html)
 
 [Repository](https://github.com/juancarlospaco/nim-dnsprotec) · [Manifest](https://github.com/juancarlospaco/nim-dnsprotec/blob/HEAD/dnsprotec.nimble)
 

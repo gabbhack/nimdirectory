@@ -2,7 +2,7 @@
 
 > important\_packages with 0 dependencies and all unittests passing
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fision.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fision.html)
 
 [Repository](https://github.com/juancarlospaco/fision) · [Manifest](https://github.com/juancarlospaco/fision/blob/HEAD/fision.nimble)
 

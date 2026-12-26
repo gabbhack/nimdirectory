@@ -2,7 +2,7 @@
 
 > Nim bindings for the GraphViz tool and the DOT graph language
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgraphviz.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimgraphviz.html)
 
 [Repository](https://github.com/Aveheuzed/nimgraphviz) · [Manifest](https://github.com/Aveheuzed/nimgraphviz/blob/HEAD/nimgraphviz.nimble)
 

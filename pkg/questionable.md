@@ -2,7 +2,7 @@
 
 > Elegant optional types
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/questionable.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/questionable.html)
 
 [Repository](https://github.com/logos-storage/questionable) · [Manifest](https://github.com/logos-storage/questionable/blob/HEAD/questionable.nimble) · [Website](https://github.com/markspanbroek/questionable)
 

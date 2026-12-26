@@ -2,7 +2,7 @@
 
 > Actors library for Nim inspired by akka-actors
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimactors.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimactors.html)
 
 [Repository](https://github.com/vegansk/nimactors) · [Manifest](https://github.com/vegansk/nimactors/blob/HEAD/nimactors.nimble)
 

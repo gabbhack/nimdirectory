@@ -2,7 +2,7 @@
 
 > Nim - Python bridge
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimpy.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimpy.html)
 
 [Repository](https://github.com/yglukhov/nimpy) · [Manifest](https://github.com/yglukhov/nimpy/blob/HEAD/nimpy.nimble)
 

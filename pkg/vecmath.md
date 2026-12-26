@@ -2,7 +2,7 @@
 
 > various vector maths utils for nimrod
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vecmath.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/vecmath.html)
 
 [Repository](https://github.com/barcharcraz/vecmath) · [Manifest](https://github.com/barcharcraz/vecmath/blob/HEAD/vecmath.nimble)
 

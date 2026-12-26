@@ -2,7 +2,7 @@
 
 > Domain Name System (DNS) protocol for Nim programming language
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dnsprotocol.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dnsprotocol.html)
 
 [Repository](https://github.com/rockcavera/nim-dnsprotocol) · [Manifest](https://github.com/rockcavera/nim-dnsprotocol/blob/HEAD/dnsprotocol.nimble)
 

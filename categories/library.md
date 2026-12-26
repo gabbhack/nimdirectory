@@ -1,6 +1,6 @@
 # library packages
 
-659 packages · 72 active GitHub repositories in 90 days · 2026-12-25 UTC
+660 packages · 73 active GitHub repositories in 90 days · 2026-12-26 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -189,12 +189,12 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nulid](https://nimble.eu.org/pkg/nulid.md): A ULID implementation in Nim! · Nim >= 2.0.0
 - [dlutils](https://nimble.eu.org/pkg/dlutils.md): Nim package for easy shared library loading. · stable v2.1.4
 - [libkeepass](https://nimble.eu.org/pkg/libkeepass.md): Library for reading KeePass files and decrypt the passwords within it · Nim >= 1.4.0
+- [millie](https://nimble.eu.org/pkg/millie.md): Convert big numbers to what's pleasant to see (an adorable, little girl, perhaps?) ... in Nim! · stable 0.1.0 · Nim >= 1.6.2
 - [nimrpc](https://nimble.eu.org/pkg/nimrpc.md): RPC implementation for Nim based on msgpack4nim
 - [nlopt](https://nimble.eu.org/pkg/nlopt.md): A wrapper for the non-linear optimization C library Nlopt · Nim >= 0.18.0
 - [stomp](https://nimble.eu.org/pkg/stomp.md): A pure-nim implementation of the STOMP protocol for machine messaging. · Nim >= 1.4.0
 - [freetype](https://nimble.eu.org/pkg/freetype.md): wrapper for FreeType2 library · Nim >= 1.2.0
 - [graphics](https://nimble.eu.org/pkg/graphics.md): Graphics module for Nim.
-- [millie](https://nimble.eu.org/pkg/millie.md): Convert big numbers to what's pleasant to see (an adorable, little girl, perhaps?) ... in Nim! · stable 0.1.0 · Nim >= 1.6.2
 - [nim\_curry](https://nimble.eu.org/pkg/nim_curry.md): Provides a macro to curry function · Nim >= 0.16.0
 - [riff](https://nimble.eu.org/pkg/riff.md): RIFF file handling for Nim · Nim >= 2.0.2
 - [sass](https://nimble.eu.org/pkg/sass.md): A wrapper for the libsass library. · Nim >= 0.18.0
@@ -485,6 +485,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [ngum](https://nimble.eu.org/pkg/ngum.md): Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI. · stable v0.4.0 · Nim >= 2.0.0
 - [nimFF](https://nimble.eu.org/pkg/nimFF.md): Farbfeld Encoder and Decoder written in Nim.
 - [nimalpm](https://nimble.eu.org/pkg/nimalpm.md): A nimrod wrapper for libalpm
+- [nimarray](https://nimble.eu.org/pkg/nimarray.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.1.2 · Nim >= 2.4.0
 - [nimbler](https://nimble.eu.org/pkg/nimbler.md): A library to help you write rest APIs · Nim >= 1.0
 - [nimfcuk](https://nimble.eu.org/pkg/nimfcuk.md): A brainfuck interpreter & compiler implemented in nim · Nim >= 1.4.2
 - [nimproj](https://nimble.eu.org/pkg/nimproj.md): Nim wrapper for the PROJ (libproj) coordinate transformation library. · stable v0.2.0 · Nim >= 2.0.0

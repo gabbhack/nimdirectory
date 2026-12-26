@@ -2,7 +2,7 @@
 
 > The Atlas Package cloner. It manages an isolated workspace that contains projects and dependencies.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/atlas.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/atlas.html)
 
 [Repository](https://github.com/nim-lang/atlas) · [Manifest](https://github.com/nim-lang/atlas/blob/HEAD/atlas.nimble)
 

@@ -2,7 +2,7 @@
 
 > Implementation of JSON5.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/samson.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/samson.html)
 
 [Repository](https://github.com/GULPF/samson) · [Manifest](https://github.com/GULPF/samson/blob/HEAD/samson.nimble)
 

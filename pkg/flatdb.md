@@ -2,7 +2,7 @@
 
 > small/tiny, flatfile, jsonl based, inprogress database for nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flatdb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/flatdb.html)
 
 [Repository](https://github.com/enthus1ast/flatdb) · [Manifest](https://github.com/enthus1ast/flatdb/blob/HEAD/flatdb.nimble)
 

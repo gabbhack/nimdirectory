@@ -2,7 +2,7 @@
 
 > Nim wrapper for rofi, open fabrics interface; provides distributed computing interface for high performance computing (HPC) environments
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nofi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nofi.html)
 
 [Repository](https://github.com/ct-clmsn/nofi) · [Manifest](https://github.com/ct-clmsn/nofi/blob/HEAD/nofi.nimble)
 

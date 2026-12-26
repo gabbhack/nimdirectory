@@ -2,7 +2,7 @@
 
 > HTML & CSS Minify Lib & App based on Regexes & parallel MultiReplaces
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/css_html_minify.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/css_html_minify.html)
 
 [Repository](https://github.com/juancarlospaco/nim-css-html-minify) · [Manifest](https://github.com/juancarlospaco/nim-css-html-minify/blob/HEAD/css_html_minify.nimble)
 

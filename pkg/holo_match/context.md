@@ -2,7 +2,7 @@
 
 > nested/overloadable pattern matching
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/holo_match.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/holo_match.html)
 
 [Repository](https://github.com/holo-nim/holo-match) · [Manifest](https://github.com/holo-nim/holo-match/blob/HEAD/holo_match.nimble) · [Website](https://holo-nim.github.io/holo-match/docs/holo_match.html)
 

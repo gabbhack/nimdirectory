@@ -2,7 +2,7 @@
 
 > A lightweight, self-contained, RESTful, searchable, multi-format NoSQL document store
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/litestore.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/litestore.html)
 
 [Repository](https://git.sr.ht/~h3rald/litestore) · [Manifest](https://git.sr.ht/~h3rald/litestore/tree/HEAD/item/litestore.nimble) · [Website](https://h3rald.com/litestore)
 

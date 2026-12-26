@@ -2,7 +2,7 @@
 
 > A tool that watches Python files and re-runs them on change.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pych.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pych.html)
 
 [Repository](https://github.com/rburmorrison/pych) · [Manifest](https://github.com/rburmorrison/pych/blob/HEAD/pych.nimble)
 

@@ -2,7 +2,7 @@
 
 > Library implementing a variation of the Simple And Efficient Data Encryption Algorithm (INTERNATIONAL JOURNAL OF SCIENTIFIC & TECHNOLOGY RESEARCH VOLUME 8, ISSUE 12, DECEMBER 2019 ISSN 2277-8616)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libsaedea.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/libsaedea.html)
 
 [Repository](https://github.com/m33m33/libsaedea) · [External documentation](https://github.com/m33m33/libsaedea/blob/master/README.md)
 

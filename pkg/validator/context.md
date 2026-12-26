@@ -2,7 +2,7 @@
 
 > Functions for string validation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/validator.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/validator.html)
 
 [Repository](https://github.com/Adeohluwa/validator) · [Manifest](https://github.com/Adeohluwa/validator/blob/HEAD/validator.nimble)
 

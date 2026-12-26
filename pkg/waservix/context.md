@@ -2,7 +2,7 @@
 
 > Client for the WAservix WhatsApp API Gateway: send WhatsApp messages from your own number
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/waservix.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/waservix.html)
 
 [Repository](https://github.com/TekservixHQ/waservix-nim) · [Manifest](https://github.com/TekservixHQ/waservix-nim/blob/HEAD/waservix.nimble)
 

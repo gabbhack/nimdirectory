@@ -2,7 +2,7 @@
 
 > Classical Graph Algos in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/grAlg.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/grAlg.html)
 
 [Repository](https://github.com/c-blake/gralg) · [Manifest](https://github.com/c-blake/gralg/blob/HEAD/grAlg.nimble)
 

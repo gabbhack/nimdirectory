@@ -2,7 +2,7 @@
 
 > AutoMagic CLI argument parsing is Cliche
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cliche.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cliche.html)
 
 [Repository](https://github.com/juancarlospaco/cliche) · [Manifest](https://github.com/juancarlospaco/cliche/blob/HEAD/cliche.nimble)
 

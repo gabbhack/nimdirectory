@@ -2,7 +2,7 @@
 
 > Nim interface to DuckDB / Quack and samples, including duQuack server.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/duquack.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/duquack.html)
 
 [Repository](https://github.com/lipunila-sonaliwan-fr/nim.duckdb) · [Manifest](https://github.com/lipunila-sonaliwan-fr/nim.duckdb/blob/HEAD/duquack.nimble)
 

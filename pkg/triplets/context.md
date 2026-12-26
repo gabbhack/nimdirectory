@@ -2,7 +2,7 @@
 
 > The Nim bindings for linksplatform/Data.Triplets.Kernel.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/triplets.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/triplets.html)
 
 [Repository](https://github.com/linksplatform/Data.Triplets) · [Manifest](https://github.com/linksplatform/Data.Triplets/blob/HEAD/triplets.nimble)
 

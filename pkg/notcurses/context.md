@@ -2,7 +2,7 @@
 
 > A low-level Nim wrapper for Notcurses: blingful TUIs and character graphics
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/notcurses.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/notcurses.html)
 
 [Repository](https://github.com/michaelsbradleyjr/nim-notcurses) · [Manifest](https://github.com/michaelsbradleyjr/nim-notcurses/blob/HEAD/notcurses.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [notcurses](https://nimble.eu.org/pkg/notcurses.md) | Selected | — | >= 1.6.0 | Apache-2.0 | 2023-07-12 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [unicodedb](https://nimble.eu.org/pkg/unicodedb.md) | character | v0.14.1 | >= 1.6.20 | MIT | 2026-12-07 | 21
 [hashtree\_abi](https://nimble.eu.org/pkg/hashtree_abi.md) | low | v0.2.6 | >= 1.6.0 | MIT | 2026-12-03 | 1
 

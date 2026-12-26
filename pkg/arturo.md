@@ -2,7 +2,7 @@
 
 > Simple, modern and portable interpreted programming language for efficient scripting
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/arturo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/arturo.html)
 
 [Repository](https://github.com/arturo-lang/arturo) · [Website](https://arturo-lang.io/) · [External documentation](https://arturo-lang.io/)
 

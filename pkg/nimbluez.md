@@ -2,7 +2,7 @@
 
 > Nim modules for access to system Bluetooth resources.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbluez.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimbluez.html)
 
 [Repository](https://github.com/Electric-Blue/NimBluez) · [Manifest](https://github.com/Electric-Blue/NimBluez/blob/HEAD/nimbluez.nimble)
 

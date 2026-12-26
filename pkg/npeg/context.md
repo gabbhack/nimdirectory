@@ -2,7 +2,7 @@
 
 > PEG (Parsing Expression Grammars) string matching library for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/npeg.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/npeg.html)
 
 [Repository](https://github.com/zevv/npeg) · [Manifest](https://github.com/zevv/npeg/blob/HEAD/npeg.nimble)
 

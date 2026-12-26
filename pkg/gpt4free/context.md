@@ -2,7 +2,7 @@
 
 > implementation of python library called as same as this one which provides free providers for AI
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gpt4free.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gpt4free.html)
 
 [Repository](https://github.com/Monsler/gpt4free) · [Manifest](https://github.com/Monsler/gpt4free/blob/HEAD/gpt4free.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gpt4free](https://nimble.eu.org/pkg/gpt4free.md) | Selected | v0.2.6 | >= 2.2.8 | MIT | 2026-03-11 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #ai | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #ai | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [chachachat](https://nimble.eu.org/pkg/chachachat.md) | #ai | — | >= 2.2.0 | MIT | 2026-09-12 | 2
 [nimgent](https://nimble.eu.org/pkg/nimgent.md) | #ai | — | >= 2.0.0 | MIT | 2026-09-18 | 0
 

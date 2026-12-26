@@ -2,7 +2,7 @@
 
 > Operations on tuples as heterogeneous record types a la Relational Algebra
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/records.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/records.html)
 
 [Repository](https://github.com/rotu/nim-records) · [Manifest](https://github.com/rotu/nim-records/blob/HEAD/records.nimble)
 

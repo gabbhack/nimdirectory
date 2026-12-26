@@ -2,7 +2,7 @@
 
 > Game framework, modular and extensible
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/c4.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/c4.html)
 
 [Repository](https://github.com/ksn-00/cat-400) · [Manifest](https://github.com/ksn-00/cat-400/blob/HEAD/c4.nimble) · [Website](https://github.com/c0ntribut0r/cat-400) · [External documentation](https://github.com/c0ntribut0r/cat-400/tree/master/docs/tutorials)
 

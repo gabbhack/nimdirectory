@@ -2,7 +2,7 @@
 
 > Quick 'n easy Nim web programming, auto compile & run .nim from the web root
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pharao.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pharao.html)
 
 [Repository](https://github.com/capocasa/pharao) · [Manifest](https://github.com/capocasa/pharao/blob/HEAD/pharao.nimble)
 

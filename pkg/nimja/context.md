@@ -2,7 +2,7 @@
 
 > typed and compiled template engine inspired by jinja2, twig and onionhammer/nim-templates for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimja.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimja.html)
 
 [Repository](https://github.com/enthus1ast/nimja) · [Manifest](https://github.com/enthus1ast/nimja/blob/HEAD/nimja.nimble)
 

@@ -2,7 +2,7 @@
 
 > A small utility to create JSON objects written in Nim. This is inspired by jpmens/jo.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/njo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/njo.html)
 
 [Repository](https://github.com/uga-rosa/njo) · [Manifest](https://github.com/uga-rosa/njo/blob/HEAD/njo.nimble)
 

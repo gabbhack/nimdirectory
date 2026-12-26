@@ -2,7 +2,7 @@
 
 > Yet Another WebDriver (YAWD) for nim lang.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/yawd.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/yawd.html)
 
 [Repository](https://github.com/zendbit/nim_yawd) · [Manifest](https://github.com/zendbit/nim_yawd/blob/HEAD/yawd.nimble)
 

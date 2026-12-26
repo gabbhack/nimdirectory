@@ -2,7 +2,7 @@
 
 > Password authentication, opaque refresh rotation and access tokens for Nimony
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~oath.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~oath.html)
 
 Declared Nimony (Nim 3) support.
 

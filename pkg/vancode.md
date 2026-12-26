@@ -2,7 +2,7 @@
 
 > A flexible AST, Codegen and Virtual Machine library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vancode.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/vancode.html)
 
 [Repository](https://github.com/openpeeps/vancode) · [Manifest](https://github.com/openpeeps/vancode/blob/HEAD/vancode.nimble)
 
@@ -15,7 +15,7 @@ Nimble: `nimble install vancode` · Atlas: `atlas use vancode`
 - License: LGPL-3.0-or-later
 - Owner: openpeeps
 - Author: George Lemon
-- Latest tag: 0.4.0
+- Latest tag: 0.5.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.0
 - Last commit date: 2026-12-25

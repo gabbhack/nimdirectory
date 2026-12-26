@@ -2,7 +2,7 @@
 
 > Wrapper for Horde3D, a small open source 3D rendering engine.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/horde3d.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/horde3d.html)
 
 [Repository](https://github.com/fowlmouth/horde3d)
 

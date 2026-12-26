@@ -2,7 +2,7 @@
 
 > A glue wrapper to do awk-style text processing with Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/naw.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/naw.html)
 
 [Repository](https://github.com/capocasa/naw) · [Manifest](https://github.com/capocasa/naw/blob/HEAD/naw.nimble)
 

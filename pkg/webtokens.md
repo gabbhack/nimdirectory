@@ -2,7 +2,7 @@
 
 > JSON Web Token Library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/webtokens.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/webtokens.html)
 
 [Repository](https://github.com/nimbase/webtokens) · [Manifest](https://github.com/nimbase/webtokens/blob/HEAD/webtokens.nimble) · [Website](https://github.com/openpeeps/webtokens)
 

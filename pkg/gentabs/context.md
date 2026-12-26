@@ -2,7 +2,7 @@
 
 > Efficient hash table that is a key-value mapping (removed from stdlib)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gentabs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gentabs.html)
 
 [Repository](https://github.com/lcrees/gentabs)
 

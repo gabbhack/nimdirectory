@@ -2,7 +2,7 @@
 
 > proc to join (and leave) a multicast group
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/multicast.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/multicast.html)
 
 [Repository](https://github.com/enthus1ast/nimMulticast) · [Manifest](https://github.com/enthus1ast/nimMulticast/blob/HEAD/multicast.nimble)
 

@@ -2,7 +2,7 @@
 
 > HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cps_http.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cps_http.html)
 
 [Repository](https://github.com/gabearro/cps-http) · [Manifest](https://github.com/gabearro/cps-http/blob/HEAD/cps_http.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install cps_http` · Atlas: `atlas use cps_http`
 - Latest tag: v2.0.2
 - Development manifest: 2.0.2
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-26
 - Stars: 3
 - Documentation: unavailable
 
@@ -50,8 +50,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_http](https://nimble.eu.org/pkg/cps_http.md) | Selected | v2.0.2 | >= 2.0.0 | MIT | 2026-12-23 | 0
-[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
+[cps\_http](https://nimble.eu.org/pkg/cps_http.md) | Selected | v2.0.2 | >= 2.0.0 | MIT | 2026-12-26 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-26 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
 
@@ -82,6 +82,8 @@ Client
 - HTTPS with configurable browser fingerprint profiles
 
 - WebSocket and Server-Sent Events clients
+
+- Reliable, ordered WebRTC data channels with HTTP or application-defined signaling
 
 - Streaming request and response bodies
 
@@ -203,6 +205,20 @@ proc echo(): CpsVoidFuture {.cps.} =
 
 runCps(echo())
 
+WebRTC data channels
+
+The client and server can exchange an SDP offer and answer over HTTP, or
+use an existing WebSocket or another signaling service. Each connection
+exposes one bidirectional binary AsyncStream. The ICE, STUN, SDP, SCTP
+and data channel logic is Nim. DTLS uses the same OpenSSL 3 backend as CPS
+TLS. There is no separate WebRTC runtime. See the client and server
+examples for signaling, address filtering and cleanup.
+Run nimble testWebRtc to exercise local peers and both runtime modes.
+
+This implementation gathers candidates before signaling. It supports
+direct UDP connections with optional STUN, without TURN relaying, media
+tracks or trickle ICE. Use authenticated signaling to protect fingerprints.
+
 TLS and HTTP/3
 
 The default TLS path uses OpenSSL. Browser-level TLS fingerprint details and
@@ -222,6 +238,12 @@ cps/httpserver | Server and router types
 cps/http/server/dsl | Declarative server DSL
 
 cps/http/client/ws | WebSocket client
+
+cps/http/client/webrtc | WebRTC initiator and HTTP offer exchange
+
+cps/http/server/webrtc | WebRTC responder and HTTP answer handler
+
+cps/http/shared/webrtc | WebRTC stream, SDP and connection lifecycle
 
 cps/http/client/sse | SSE client
 

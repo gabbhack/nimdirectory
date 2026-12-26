@@ -2,7 +2,7 @@
 
 > A portable wrapper for borg backup and restic inspired by borgmatic.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/norg.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/norg.html)
 
 [Repository](https://codeberg.org/pswilde/norgbackup) · [Manifest](https://codeberg.org/pswilde/norgbackup/src/branch/main/norg.nimble) · [Website](https://norgbackup.net/) · [External documentation](https://norgbackup.net/usage/)
 

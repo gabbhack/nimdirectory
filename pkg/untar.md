@@ -2,7 +2,7 @@
 
 > Library for decompressing tar.gz files.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/untar.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/untar.html)
 
 [Repository](https://github.com/dom96/untar) · [Manifest](https://github.com/dom96/untar/blob/HEAD/untar.nimble)
 

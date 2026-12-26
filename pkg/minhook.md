@@ -2,7 +2,7 @@
 
 > MinHook wrapper for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/minhook.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/minhook.html)
 
 [Repository](https://github.com/khchen/minhook) · [Manifest](https://github.com/khchen/minhook/blob/HEAD/minhook.nimble)
 

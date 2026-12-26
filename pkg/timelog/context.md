@@ -2,7 +2,7 @@
 
 > Simple nimble package to log monotic timings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/timelog.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/timelog.html)
 
 [Repository](https://github.com/Clonkk/timelog) · [Manifest](https://github.com/Clonkk/timelog/blob/HEAD/timelog.nimble)
 

@@ -2,7 +2,7 @@
 
 > Load Windows DLL from memory
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/memlib.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/memlib.html)
 
 [Repository](https://github.com/khchen/memlib) · [Manifest](https://github.com/khchen/memlib/blob/HEAD/memlib.nimble) · [External documentation](https://khchen.github.io/memlib)
 

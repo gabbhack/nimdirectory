@@ -2,7 +2,7 @@
 
 > A library for managing your CouchDB. Easy & comfortably to use.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/couchdb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/couchdb.html)
 
 [Repository](https://github.com/theAkito/nim-couchdb) · [Manifest](https://github.com/theAkito/nim-couchdb/blob/HEAD/couchdb.nimble)
 

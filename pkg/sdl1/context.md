@@ -2,7 +2,7 @@
 
 > SDL 1.2 wrapper for Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sdl1.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sdl1.html)
 
 [Repository](https://github.com/nim-lang/sdl1) · [Manifest](https://github.com/nim-lang/sdl1/blob/HEAD/sdl1.nimble)
 

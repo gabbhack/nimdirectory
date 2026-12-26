@@ -2,7 +2,7 @@
 
 > dumb MD4 digest calculation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/md4.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/md4.html)
 
 [Repository](https://github.com/Infinoid/md4.nim) · [Manifest](https://github.com/Infinoid/md4.nim/blob/HEAD/md4.nimble) · [Website](https://github.com/infinoid/md4.nim)
 

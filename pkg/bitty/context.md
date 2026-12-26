@@ -2,7 +2,7 @@
 
 > Utilities with dealing with 1d and 2d bit arrays.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bitty.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bitty.html)
 
 [Repository](https://github.com/treeform/bitty) · [Manifest](https://github.com/treeform/bitty/blob/HEAD/bitty.nimble)
 

@@ -2,7 +2,7 @@
 
 > A Frontend Web Framework for Nim based on Preact
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/palladian.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/palladian.html)
 
 [Repository](https://github.com/dumblepy/nim-palladian) · [Manifest](https://github.com/dumblepy/nim-palladian/blob/HEAD/palladian.nimble) · [Website](https://github.com/itsumura-h/nim-palladian)
 

@@ -2,7 +2,7 @@
 
 > Assembler for runtime code generation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/catnip.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/catnip.html)
 
 [Repository](https://github.com/RSDuck/catnip) · [Manifest](https://github.com/RSDuck/catnip/blob/HEAD/catnip.nimble)
 

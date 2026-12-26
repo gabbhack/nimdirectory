@@ -2,7 +2,7 @@
 
 > A graphics math library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/origin.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/origin.html)
 
 [Repository](https://github.com/mfiano/origin.nim)
 

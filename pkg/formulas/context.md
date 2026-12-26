@@ -2,7 +2,7 @@
 
 > Mathematical formulas
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/formulas.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/formulas.html)
 
 [Repository](https://github.com/thisago/formulas) · [Manifest](https://github.com/thisago/formulas/blob/HEAD/formulas.nimble)
 

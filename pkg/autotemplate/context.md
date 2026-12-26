@@ -2,7 +2,7 @@
 
 > Small library to automatically generate type-bound templates from files
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/autotemplate.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/autotemplate.html)
 
 [Repository](https://github.com/PMunch/autotemplate) · [Manifest](https://github.com/PMunch/autotemplate/blob/HEAD/autotemplate.nimble)
 

@@ -2,7 +2,7 @@
 
 > Unified Nim library for archives and compression: Supporting tar, zip, gz, rar, zstd, lzip zz, lz4, bz2, brotli
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/archive.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/archive.html)
 
 [Repository](https://github.com/nimbase/archive) · [Manifest](https://github.com/nimbase/archive/blob/HEAD/archive.nimble)
 

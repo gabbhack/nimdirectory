@@ -2,7 +2,7 @@
 
 > The Hundred Rabbits theme ecosystem brought to Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rabbit.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rabbit.html)
 
 [Repository](https://github.com/possdog/rabbit) · [Manifest](https://github.com/possdog/rabbit/blob/HEAD/rabbit.nimble) · [Website](https://github.com/tonogram/rabbit)
 

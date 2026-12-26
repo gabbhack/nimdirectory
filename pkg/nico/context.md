@@ -2,7 +2,7 @@
 
 > Nico game engine
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nico.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nico.html)
 
 [Repository](https://github.com/ftsf/nico) · [Manifest](https://github.com/ftsf/nico/blob/HEAD/nico.nimble)
 

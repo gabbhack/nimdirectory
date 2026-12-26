@@ -2,7 +2,7 @@
 
 > A library that implements the note.txt specification for note taking.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/notetxt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/notetxt.html)
 
 [Repository](https://github.com/mrshu/nim-notetxt) · [Manifest](https://github.com/mrshu/nim-notetxt/blob/HEAD/notetxt.nimble)
 

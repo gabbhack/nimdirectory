@@ -2,7 +2,7 @@
 
 > gnuplot interface
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gnuplotlib.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gnuplotlib.html)
 
 [Repository](https://github.com/planetis-m/gnuplot) · [Manifest](https://github.com/planetis-m/gnuplot/blob/HEAD/gnuplot.nimble) · [Website](https://github.com/planetis-m/gnuplotlib)
 

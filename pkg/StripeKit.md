@@ -2,7 +2,7 @@
 
 > Stripe API wrapper for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/StripeKit.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/StripeKit.html)
 
 [Repository](https://github.com/vfehring/StripeKit)
 

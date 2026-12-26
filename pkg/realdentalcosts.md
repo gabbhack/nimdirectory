@@ -2,7 +2,7 @@
 
 > Client for the Real Dental Costs open data API: U.S. dental price bands by state and what Medicaid paid dentists per CDT code (HHS T-MSIS 2018-2024)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/realdentalcosts.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/realdentalcosts.html)
 
 [Repository](https://github.com/shoopeur-eng/realdentalcosts-nim) · [Manifest](https://github.com/shoopeur-eng/realdentalcosts-nim/blob/HEAD/realdentalcosts.nimble) · [Website](https://realdentalcosts.com/en/api/)
 

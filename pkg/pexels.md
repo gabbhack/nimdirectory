@@ -2,7 +2,7 @@
 
 > Nim library for the Pexels API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pexels.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pexels.html)
 
 [Repository](https://github.com/openpeeps/pexels-nim) · [Manifest](https://github.com/openpeeps/pexels-nim/blob/HEAD/pexels.nimble) · [Website](https://github.com/openpeeps/nim-pexels)
 

@@ -2,7 +2,7 @@
 
 > Chart plugin for wNim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wChart.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/wChart.html)
 
 [Repository](https://github.com/bunkford/wChart) · [Manifest](https://github.com/bunkford/wChart/blob/HEAD/wChart.nimble) · [External documentation](https://bunkford.github.io/wChart/wChart.html)
 

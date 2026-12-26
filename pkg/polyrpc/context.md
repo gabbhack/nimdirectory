@@ -2,7 +2,7 @@
 
 > A system for generating remote-procedure-calls for any pair of server and client
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/polyrpc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/polyrpc.html)
 
 [Repository](https://github.com/choltreppe/polyrpc) · [Manifest](https://github.com/choltreppe/polyrpc/blob/HEAD/polyrpc.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim SDK for LLM apps and agents: one typed API across providers
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgent.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimgent.html)
 
 [Repository](https://github.com/martineastwood/nimgent) · [Manifest](https://github.com/martineastwood/nimgent/blob/HEAD/nimgent.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimgent](https://nimble.eu.org/pkg/nimgent.md) | Selected | — | >= 2.0.0 | MIT | 2026-09-18 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #ai | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #ai | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [jev\_nim\_client](https://nimble.eu.org/pkg/jev_nim_client.md) | #ai | — | >= 2.2.12 | MIT | 2026-09-30 | 1
 [chachachat](https://nimble.eu.org/pkg/chachachat.md) | #ai | — | >= 2.2.0 | MIT | 2026-09-12 | 2
 

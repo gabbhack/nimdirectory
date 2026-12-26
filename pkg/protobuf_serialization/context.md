@@ -2,7 +2,7 @@
 
 > Protobuf implementation compatible with the nim-serialization framework.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/protobuf_serialization.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/protobuf_serialization.html)
 
 [Repository](https://github.com/status-im/nim-protobuf-serialization) · [Manifest](https://github.com/status-im/nim-protobuf-serialization/blob/HEAD/protobuf_serialization.nimble)
 

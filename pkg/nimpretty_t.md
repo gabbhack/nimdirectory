@@ -2,7 +2,7 @@
 
 > Use nimpretty with tab indentation.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimpretty_t.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimpretty_t.html)
 
 [Repository](https://github.com/ttytm/nimpretty_t) · [Manifest](https://github.com/ttytm/nimpretty_t/blob/HEAD/nimpretty_t.nimble) · [Website](https://github.com/tobealive/nimpretty_t)
 

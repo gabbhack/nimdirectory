@@ -2,7 +2,7 @@
 
 > Dead simple data-oriented argument parsing for Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/easyargs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/easyargs.html)
 
 [Repository](https://github.com/nervecenter/easyargs) · [Manifest](https://github.com/nervecenter/easyargs/blob/HEAD/easyargs.nimble)
 

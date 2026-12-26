@@ -2,7 +2,7 @@
 
 > A small but powerful static site generator powered by HastyScribe and min
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hastysite.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/hastysite.html)
 
 [Repository](https://git.sr.ht/~h3rald/hastysite) · [Manifest](https://git.sr.ht/~h3rald/hastysite/tree/HEAD/item/hastysite.nimble) · [Website](https://hastysite.h3rald.com/)
 

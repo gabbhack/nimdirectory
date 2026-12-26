@@ -2,7 +2,7 @@
 
 > Last.FM API bindings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lastfm.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lastfm.html)
 
 [Repository](https://gitlab.com/tandy1000/lastfm-nim) · [Manifest](https://gitlab.com/tandy1000/lastfm-nim/-/blob/HEAD/lastfm.nimble) · [External documentation](https://tandy1000.gitlab.io/lastfm-nim/)
 

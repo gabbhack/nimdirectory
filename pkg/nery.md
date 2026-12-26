@@ -2,7 +2,7 @@
 
 > A simple library to create queries in Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nery.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nery.html)
 
 [Repository](https://github.com/David-Kunz/Nery) · [Manifest](https://github.com/David-Kunz/Nery/blob/HEAD/nery.nimble)
 

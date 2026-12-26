@@ -2,7 +2,7 @@
 
 > A Nim SDK for https&#58;//data-star.dev
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/datastar.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/datastar.html)
 
 [Repository](https://github.com/YuryKL/datastar.nim) · [Manifest](https://github.com/YuryKL/datastar.nim/blob/HEAD/datastar.nimble)
 

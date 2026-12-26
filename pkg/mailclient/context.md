@@ -2,7 +2,7 @@
 
 > IMAP and POP3 client library with sync and async API support
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mailclient.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mailclient.html)
 
 [Repository](https://github.com/akvilary/mailclient) · [Manifest](https://github.com/akvilary/mailclient/blob/HEAD/mailclient.nimble)
 

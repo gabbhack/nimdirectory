@@ -2,7 +2,7 @@
 
 > The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/threecode.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/threecode.html)
 
 [Repository](https://github.com/capocasa/3code) · [Manifest](https://github.com/capocasa/3code/blob/HEAD/threecode.nimble) · [Website](https://3code.capocasa.dev/)
 
@@ -16,10 +16,10 @@ Nimble: `nimble install threecode` · Atlas: `atlas use threecode`
 - Owner: capocasa
 - Author: Carlo Capocasa
 - Stable release: 0.9.3
-- Latest tag: 0.9.3
+- Latest tag: 0.10.0
 - Development manifest: 0.10.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-26
 - Stars: 132
 - Documentation: unavailable
 
@@ -51,7 +51,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[threecode](https://nimble.eu.org/pkg/threecode.md) | Selected | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | Selected | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [cligen](https://nimble.eu.org/pkg/cligen.md) | #terminal | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
 [moe](https://nimble.eu.org/pkg/moe.md) | #terminal | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
 [gpt4free](https://nimble.eu.org/pkg/gpt4free.md) | #ai | v0.2.6 | >= 2.2.8 | MIT | 2026-03-11 | 0

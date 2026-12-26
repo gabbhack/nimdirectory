@@ -2,7 +2,7 @@
 
 > Converts ANSI colour codes to HTML span tags with style tags
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ansitohtml.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ansitohtml.html)
 
 [Repository](https://github.com/PMunch/ansitohtml) · [Manifest](https://github.com/PMunch/ansitohtml/blob/HEAD/ansitohtml.nimble)
 

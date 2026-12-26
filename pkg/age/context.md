@@ -2,7 +2,7 @@
 
 > Version bumping tool.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/age.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/age.html)
 
 [Repository](https://github.com/attakei/age) · [Manifest](https://github.com/attakei/age/blob/HEAD/age.nimble) · [Website](https://age.attakei.dev/)
 

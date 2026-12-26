@@ -2,7 +2,7 @@
 
 > Nim bindings for ROS2
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rclnim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rclnim.html)
 
 [Repository](https://github.com/Pylgos/rclnim) · [Manifest](https://github.com/Pylgos/rclnim/blob/HEAD/rclnim.nimble)
 

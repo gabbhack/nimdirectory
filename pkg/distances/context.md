@@ -2,7 +2,7 @@
 
 > Distances is a high performance Nim library for calculating distances.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/distances.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/distances.html)
 
 [Repository](https://github.com/ayman-albaz/distances) · [Manifest](https://github.com/ayman-albaz/distances/blob/HEAD/distances.nimble)
 
