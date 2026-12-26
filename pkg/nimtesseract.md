@@ -2,7 +2,7 @@
 
 > A wrapper to Tesseract OCR library for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimtesseract.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimtesseract.html)
 
 [Repository](https://github.com/DavideGalilei/nimtesseract) · [Manifest](https://github.com/DavideGalilei/nimtesseract/blob/HEAD/nimtesseract.nimble)
 

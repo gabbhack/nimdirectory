@@ -2,7 +2,7 @@
 
 > Decision tree and Random forest CART implementation in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/decisiontree.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/decisiontree.html)
 
 [Repository](https://github.com/Michedev/DecisionTreeNim) · [Manifest](https://github.com/Michedev/DecisionTreeNim/blob/HEAD/DecisionTree.nimble)
 

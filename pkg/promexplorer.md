@@ -2,7 +2,7 @@
 
 > A simple tool to explore Prometheus exporter metrics
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/promexplorer.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/promexplorer.html)
 
 [Repository](https://github.com/marcusramberg/promexplorer) · [Manifest](https://github.com/marcusramberg/promexplorer/blob/HEAD/promexplorer.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim SDK for Emaki (emaki.ai) — Japanese-language Seedance 2.5 & 2.0 AI video generator.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/emaki.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/emaki.html)
 
 [Repository](https://github.com/hanshs474/emaki-nim) · [Website](https://emaki.ai/)
 

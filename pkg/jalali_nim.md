@@ -2,7 +2,7 @@
 
 > Jalili <=> Gregorian date converter, originally a copy of https&#58;//jdf.scr.ir/
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jalali_nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jalali_nim.html)
 
 [Repository](https://github.com/hamidb80/jalali_nim) · [Manifest](https://github.com/hamidb80/jalali_nim/blob/HEAD/jalali_nim.nimble) · [Website](https://github.com/hamidb80/jalili-nim)
 

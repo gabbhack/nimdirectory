@@ -2,7 +2,7 @@
 
 > spec-compliant SSE library in nim, stdlib only
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sse.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sse.html)
 
 [Repository](https://github.com/Niminem/sse) · [Manifest](https://github.com/Niminem/sse/blob/HEAD/sse.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sse](https://nimble.eu.org/pkg/sse.md) | Selected | — | >= 2.2.10 | MIT | 2026-08-03 | 0
-[vortex](https://nimble.eu.org/pkg/vortex.md) | #sse | v0.5.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | #sse | v0.5.0 | >= 2.2.10 | MIT | 2026-12-26 | 0
 [nimsimd](https://nimble.eu.org/pkg/nimsimd.md) | #sse | 1.3.2 | >= 1.0.0 | MIT | 2026-09-24 | 23
 [server\_sent\_events](https://nimble.eu.org/pkg/server_sent_events.md) | #server-sent-events | — | >= 2.0.0 | MIT | 2026-03-09 | 0
 

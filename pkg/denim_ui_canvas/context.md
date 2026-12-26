@@ -2,7 +2,7 @@
 
 > HTML Canvas backend for the denim ui engine
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/denim_ui_canvas.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/denim_ui_canvas.html)
 
 [Repository](https://github.com/denim-ui/denim-ui-canvas) · [Manifest](https://github.com/denim-ui/denim-ui-canvas/blob/HEAD/denim_ui_canvas.nimble) · [Website](https://github.com/nortero-code/denim-ui-canvas)
 

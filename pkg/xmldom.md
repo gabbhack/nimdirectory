@@ -2,7 +2,7 @@
 
 > Implementation of XML DOM Level 2 Core specification (https&#58;//www&#46;w3.org/TR/2000/REC-DOM-Level-2-Core-20001113/core.html)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xmldom.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/xmldom.html)
 
 [Repository](https://github.com/nim-lang/graveyard) · [Manifest](https://github.com/nim-lang/graveyard/blob/HEAD/xmldom/xmldom.nimble) · [Website](https://github.com/nim-lang/graveyard/tree/master/xmldom)
 

@@ -2,7 +2,7 @@
 
 > Library for fast packet processing
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dpdk.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dpdk.html)
 
 [Repository](https://github.com/nimscale/dpdk) · [Website](https://dpdk.org/)
 

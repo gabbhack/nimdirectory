@@ -2,7 +2,7 @@
 
 > MacOS/OSX system util wrappers for CFCore and the like
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/macosutils.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/macosutils.html)
 
 [Repository](https://github.com/elcritch/macosutils) · [Manifest](https://github.com/elcritch/macosutils/blob/HEAD/macosutils.nimble)
 

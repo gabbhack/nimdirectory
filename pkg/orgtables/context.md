@@ -2,7 +2,7 @@
 
 > A library to turn Nim data into Org tables
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/orgtables.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/orgtables.html)
 
 [Repository](https://github.com/Vindaar/orgtables) · [Manifest](https://github.com/Vindaar/orgtables/blob/HEAD/orgtables.nimble)
 

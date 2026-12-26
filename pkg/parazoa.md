@@ -2,7 +2,7 @@
 
 > Immutable, persistent data structures
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/parazoa.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/parazoa.html)
 
 [Repository](https://github.com/paranim/parazoa) · [Manifest](https://github.com/paranim/parazoa/blob/HEAD/parazoa.nimble)
 

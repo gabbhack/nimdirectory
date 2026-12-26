@@ -2,7 +2,7 @@
 
 > Formally verified safety primitives - safe math, crypto, paths, email, network
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/proven.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/proven.html)
 
 [Repository](https://github.com/hyperpolymath/proven) · [Manifest](https://github.com/hyperpolymath/proven/blob/HEAD/bindings/nim/proven.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install proven` · Atlas: `atlas use proven`
 - Latest tag: v0.9.1
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-25
+- Last commit date: 2026-12-26
 - Stars: 4
 - Documentation: unavailable
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[proven](https://nimble.eu.org/pkg/proven.md) | Selected | v1.0.0 | >= 2.0.0 | PMPL-1.0 | 2026-12-25 | 0
+[proven](https://nimble.eu.org/pkg/proven.md) | Selected | v1.0.0 | >= 2.0.0 | PMPL-1.0 | 2026-12-26 | 0
 [constantine](https://nimble.eu.org/pkg/constantine.md) | #security | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #security | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1
 [vmath](https://nimble.eu.org/pkg/vmath.md) | #math | 3.0.0 | >= 1.4.0 | MIT | 2026-09-21 | 20

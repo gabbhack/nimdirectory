@@ -2,7 +2,7 @@
 
 > A small program to make Nim shebang-able without the overhead of compiling each time. A fork of nimcr.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbang.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimbang.html)
 
 [Repository](https://github.com/jabbalaci/nimbang) · [Manifest](https://github.com/jabbalaci/nimbang/blob/HEAD/nimbang.nimble)
 

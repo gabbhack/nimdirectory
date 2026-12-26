@@ -1,6 +1,6 @@
 # c packages
 
-20 packages · 5 active GitHub repositories in 90 days · 2026-12-25 UTC
+20 packages · 5 active GitHub repositories in 90 days · 2026-12-26 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -17,8 +17,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [cdecl](https://nimble.eu.org/pkg/cdecl.md): Nim helper for using C Macros · Nim >= 1.6
 - [importc\_helpers](https://nimble.eu.org/pkg/importc_helpers.md): Helpers for supporting and simplifying import of symbols from C into Nim · Nim >= 1.0
 - [triplets](https://nimble.eu.org/pkg/triplets.md): The Nim bindings for linksplatform/Data.Triplets.Kernel. · stable csharp\_0.1.1
-- [cflags](https://nimble.eu.org/pkg/cflags.md): A C-compatible bitmask flags interface, with a subset of nim set functionality · Nim >= 2.0.0
 - [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.6 · Nim >= 2.2.0
+- [cflags](https://nimble.eu.org/pkg/cflags.md): A C-compatible bitmask flags interface, with a subset of nim set functionality · Nim >= 2.0.0
 - [nimish](https://nimble.eu.org/pkg/nimish.md): C macro for Nim. · stable v0.1.0 · Nim >= 1.2.0
 - [c\_alikes](https://nimble.eu.org/pkg/c_alikes.md): Operators, commands and functions more c-like, plus a few other utilities · Nim >= 0.14.0
 - [ffi](https://nimble.eu.org/pkg/ffi.md): FFI framework with custom header generation · Nim >= 2.2.6

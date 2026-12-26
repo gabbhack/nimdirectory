@@ -2,7 +2,7 @@
 
 > Asynchronous file I/O for chronos
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chronos_file.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/chronos_file.html)
 
 [Repository](https://github.com/fox0430/chronos-file) · [Manifest](https://github.com/fox0430/chronos-file/blob/HEAD/chronos_file.nimble)
 

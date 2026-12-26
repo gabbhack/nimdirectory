@@ -2,7 +2,7 @@
 
 > Module for working with paths that is as similar as possible to Python's pathlib
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pythonpathlib.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pythonpathlib.html)
 
 [Repository](https://github.com/achesak/nim-pythonpathlib) · [Manifest](https://github.com/achesak/nim-pythonpathlib/blob/HEAD/pythonpathlib.nimble)
 

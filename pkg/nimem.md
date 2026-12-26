@@ -2,7 +2,7 @@
 
 > Cross platform (windows, linux) library for external process memory manipulation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimem.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimem.html)
 
 [Repository](https://github.com/qb-0/Nimem) · [Manifest](https://github.com/qb-0/Nimem/blob/HEAD/nimem.nimble)
 

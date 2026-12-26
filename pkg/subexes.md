@@ -2,7 +2,7 @@
 
 > Nim support for substitution expressions
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/subexes.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/subexes.html)
 
 [Repository](https://github.com/nim-lang/graveyard) · [Manifest](https://github.com/nim-lang/graveyard/blob/HEAD/subexes/subexes.nimble) · [Website](https://github.com/nim-lang/graveyard/tree/master/subexes)
 

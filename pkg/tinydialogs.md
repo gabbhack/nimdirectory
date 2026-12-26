@@ -2,7 +2,7 @@
 
 > Tiny file dialogs Nim bindings.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tinydialogs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tinydialogs.html)
 
 [Repository](https://github.com/Patitotective/tinydialogs) · [Manifest](https://github.com/Patitotective/tinydialogs/blob/HEAD/tinydialogs.nimble)
 

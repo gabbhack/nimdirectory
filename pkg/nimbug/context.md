@@ -2,7 +2,7 @@
 
 > Nim Semi-Auto Bug Report Tool
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbug.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimbug.html)
 
 [Repository](https://github.com/juancarlospaco/nimbug) · [Manifest](https://github.com/juancarlospaco/nimbug/blob/HEAD/nimbug.nimble)
 

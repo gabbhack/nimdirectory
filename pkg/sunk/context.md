@@ -2,7 +2,7 @@
 
 > Few async tools for nim (then, catch, finally, and more)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sunk.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sunk.html)
 
 [Repository](https://github.com/archnim/sunk) · [Manifest](https://github.com/archnim/sunk/blob/HEAD/sunk.nimble)
 

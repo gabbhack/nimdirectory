@@ -2,7 +2,7 @@
 
 > A utility library to find the directory you need to app in.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/appdirs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/appdirs.html)
 
 [Repository](https://github.com/MrJohz/appdirs)
 

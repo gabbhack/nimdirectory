@@ -2,7 +2,7 @@
 
 > Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimaki.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimaki.html)
 
 [Repository](https://github.com/pietroppeter/nimaki) · [Manifest](https://github.com/pietroppeter/nimaki/blob/HEAD/nimaki.nimble) · [Website](https://pietroppeter.github.io/nimaki/)
 

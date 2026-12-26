@@ -2,7 +2,7 @@
 
 > Additions to the Nim's standard library, like boost for C++
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimboost.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimboost.html)
 
 [Repository](https://github.com/vegansk/nimboost) · [Manifest](https://github.com/vegansk/nimboost/blob/HEAD/nimboost.nimble) · [Website](https://vegansk.github.io/nimboost/)
 

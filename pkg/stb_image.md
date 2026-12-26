@@ -2,7 +2,7 @@
 
 > A wrapper for stb\_image and stb\_image\_write.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stb_image.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stb_image.html)
 
 [Repository](https://gitlab.com/define-private-public/stb_image-Nim) · [Manifest](https://gitlab.com/define-private-public/stb_image-Nim/-/blob/HEAD/stb_image.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nimphea - Elegant Nim bindings for libDaisy Hardware Abstraction Library (Daisy Audio Platform: Seed, Patch, Pod, Field, Petal, Versio)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimphea.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimphea.html)
 
 [Repository](https://github.com/Brokezawa/nimphea) · [Manifest](https://github.com/Brokezawa/nimphea/blob/HEAD/nimphea.nimble) · [Website](https://github.com/Brokezawa/Nimphea)
 

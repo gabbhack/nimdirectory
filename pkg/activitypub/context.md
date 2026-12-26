@@ -2,7 +2,7 @@
 
 > ActivityPub library in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/activitypub.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/activitypub.html)
 
 [Repository](https://github.com/nimbase/activitypub-nim) · [Manifest](https://github.com/nimbase/activitypub-nim/blob/HEAD/activitypub.nimble)
 

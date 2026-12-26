@@ -2,7 +2,7 @@
 
 > A simple colored logger from std/logging
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/colored_logger.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/colored_logger.html)
 
 [Repository](https://github.com/4zv4l/colored_logger) · [Manifest](https://github.com/4zv4l/colored_logger/blob/HEAD/colored_logger.nimble)
 

@@ -2,7 +2,7 @@
 
 > Multithreading-safe single-file in-process observability solution; logging, metrics and incident reporting
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Bigsister.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/Bigsister.html)
 
 [Repository](https://codeberg.org/olliNiinivaara/Bigsister) · [Manifest](https://codeberg.org/olliNiinivaara/Bigsister/src/branch/main/Bigsister.nimble)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install Bigsister` · Atlas: `atlas use Bigsister`
 - Owner: olliNiinivaara
 - Author: Olli Niinivaara
 - Development manifest: 1.1.0
+- Cached manifest: 2026-12-25T15:47:15Z
 - Requires Nim: >= 2.2.10
 - Documentation: unavailable
 

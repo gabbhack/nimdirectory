@@ -2,7 +2,7 @@
 
 > Nim interface to ANTLR4 listener/visitor via jsffi
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/antlr4nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/antlr4nim.html)
 
 [Repository](https://github.com/jan0sc/antlr4nim) · [Manifest](https://github.com/jan0sc/antlr4nim/blob/HEAD/antlr4nim.nimble) · [External documentation](https://jan0sc.github.io/antlr4nim.html)
 

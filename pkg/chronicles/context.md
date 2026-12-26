@@ -2,7 +2,7 @@
 
 > A crafty implementation of structured logging for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chronicles.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/chronicles.html)
 
 [Repository](https://github.com/status-im/nim-chronicles) · [Manifest](https://github.com/status-im/nim-chronicles/blob/HEAD/chronicles.nimble)
 

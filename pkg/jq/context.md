@@ -2,7 +2,7 @@
 
 > Fast JSON parser
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jq.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jq.html)
 
 [Repository](https://github.com/alialrahahleh/fjq) · [Manifest](https://github.com/alialrahahleh/fjq/blob/HEAD/jq.nimble)
 

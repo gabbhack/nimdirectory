@@ -2,7 +2,7 @@
 
 > A SQLbuilder with support for NULL values
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sqlbuilder.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sqlbuilder.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_sqlbuilder) · [Manifest](https://github.com/ThomasTJdev/nim_sqlbuilder/blob/HEAD/sqlbuilder.nimble)
 

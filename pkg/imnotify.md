@@ -2,7 +2,7 @@
 
 > A notifications library for Dear ImGui
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/imnotify.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/imnotify.html)
 
 [Repository](https://github.com/Patitotective/ImNotify) · [Manifest](https://github.com/Patitotective/ImNotify/blob/HEAD/imnotify.nimble)
 

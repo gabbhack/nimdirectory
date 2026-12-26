@@ -2,7 +2,7 @@
 
 > A build tool for Neverwinter Nights projects
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nasher.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nasher.html)
 
 [Repository](https://github.com/squattingmonk/nasher) · [Manifest](https://github.com/squattingmonk/nasher/blob/HEAD/nasher.nimble) · [Website](https://github.com/squattingmonk/nasher.nim)
 

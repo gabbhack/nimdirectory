@@ -2,7 +2,7 @@
 
 > A program to staticlly host files or directories over HTTP
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/host.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/host.html)
 
 [Repository](https://github.com/micycle8778/host) · [Manifest](https://github.com/micycle8778/host/blob/HEAD/host.nimble) · [Website](https://github.com/RainbowAsteroids/host)
 

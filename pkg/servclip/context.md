@@ -2,7 +2,7 @@
 
 > Manage your clipboard remotely
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/servclip.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/servclip.html)
 
 [Repository](https://github.com/thisago/servclip) · [Manifest](https://github.com/thisago/servclip/blob/HEAD/servclip.nimble)
 

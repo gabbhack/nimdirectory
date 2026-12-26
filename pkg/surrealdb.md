@@ -2,7 +2,7 @@
 
 > SurrealDB driver for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/surrealdb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/surrealdb.html)
 
 [Repository](https://github.com/Xkonti/surrealdb.nim) · [Manifest](https://github.com/Xkonti/surrealdb.nim/blob/HEAD/surrealdb.nimble)
 

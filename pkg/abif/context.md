@@ -2,7 +2,7 @@
 
 > Parser for ABIF traces (output of capillary DNA sequencing machines)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/abif.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/abif.html)
 
 [Repository](https://github.com/quadram-institute-bioscience/nim-abif) · [Manifest](https://github.com/quadram-institute-bioscience/nim-abif/blob/HEAD/abif.nimble) · [Website](https://quadram-institute-bioscience.github.io/nim-abif)
 

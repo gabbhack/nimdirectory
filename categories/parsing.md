@@ -1,6 +1,6 @@
 # parsing packages
 
-29 packages · 4 active GitHub repositories in 90 days · 2026-12-25 UTC
+29 packages · 4 active GitHub repositories in 90 days · 2026-12-26 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -14,8 +14,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimkalc](https://nimble.eu.org/pkg/nimkalc.md): An advanced parsing library for mathematical expressions and equations · Nim >= 1.2.0
 - [gura](https://nimble.eu.org/pkg/gura.md): Gura Configuration Language for Nim
 - [stylus](https://nimble.eu.org/pkg/stylus.md): A standards compliant CSS level 3 tokenizer and parser written in pure Nim · stable 0.1.5 · Nim >= 2.0.0
-- [sim](https://nimble.eu.org/pkg/sim.md): Parse config by defining an object · stable 0.2.2 · Nim >= 1.6.0
 - [millie](https://nimble.eu.org/pkg/millie.md): Convert big numbers to what's pleasant to see (an adorable, little girl, perhaps?) ... in Nim! · stable 0.1.0 · Nim >= 1.6.2
+- [sim](https://nimble.eu.org/pkg/sim.md): Parse config by defining an object · stable 0.2.2 · Nim >= 1.6.0
 - [csv](https://nimble.eu.org/pkg/csv.md): Library for parsing, stringifying, reading, and writing CSV (comma separated value) files
 - [textformats](https://nimble.eu.org/pkg/textformats.md): Easy specification of text formats for structured data · Nim >= 1.6.0
 - [ansiparse](https://nimble.eu.org/pkg/ansiparse.md): Library to parse ANSI escape codes · Nim >= 0.20.0

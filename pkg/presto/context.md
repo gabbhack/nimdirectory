@@ -2,7 +2,7 @@
 
 > REST API framework for Nim language
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/presto.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/presto.html)
 
 [Repository](https://github.com/status-im/nim-presto) · [Manifest](https://github.com/status-im/nim-presto/blob/HEAD/presto.nimble)
 

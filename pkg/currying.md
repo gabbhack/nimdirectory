@@ -2,7 +2,7 @@
 
 > Currying library for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/currying.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/currying.html)
 
 [Repository](https://github.com/t8m8/currying) · [Manifest](https://github.com/t8m8/currying/blob/HEAD/currying.nimble)
 

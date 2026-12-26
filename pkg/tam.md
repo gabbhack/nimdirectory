@@ -2,7 +2,7 @@
 
 > Tales of Maj'Eyal addon manager
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tam.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tam.html)
 
 [Repository](https://github.com/SolitudeSF/tam) · [Manifest](https://github.com/SolitudeSF/tam/blob/HEAD/tam.nimble)
 

@@ -2,7 +2,7 @@
 
 > A bunch of macros. sugar if you would
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimspice.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimspice.html)
 
 [Repository](https://github.com/CodeDoes/nimspice) · [Manifest](https://github.com/CodeDoes/nimspice/blob/HEAD/nimspice.nimble)
 

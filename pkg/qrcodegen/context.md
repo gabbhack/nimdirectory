@@ -2,7 +2,7 @@
 
 > QR Code Generator
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/qrcodegen.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/qrcodegen.html)
 
 [Repository](https://github.com/bunkford/qrcodegen) · [Manifest](https://github.com/bunkford/qrcodegen/blob/HEAD/qrcodegen.nimble)
 

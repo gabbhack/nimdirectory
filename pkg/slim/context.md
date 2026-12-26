@@ -2,7 +2,7 @@
 
 > nim package manager
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/slim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/slim.html)
 
 [Repository](https://github.com/bung87/slim) · [Manifest](https://github.com/bung87/slim/blob/HEAD/slim.nimble)
 

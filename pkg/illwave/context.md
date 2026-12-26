@@ -2,7 +2,7 @@
 
 > A cross-platform terminal UI library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/illwave.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/illwave.html)
 
 [Repository](https://github.com/ansiwave/illwave) · [Manifest](https://github.com/ansiwave/illwave/blob/HEAD/illwave.nimble)
 

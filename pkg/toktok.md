@@ -2,7 +2,7 @@
 
 > Generic tokenizer written in Nim language 👑 Powered by Nim's Macros
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/toktok.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/toktok.html)
 
 [Repository](https://github.com/openpeeps/toktok) · [Manifest](https://github.com/openpeeps/toktok/blob/HEAD/toktok.nimble)
 

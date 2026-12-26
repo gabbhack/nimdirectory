@@ -19,48 +19,41 @@ echo metainfo.info.pieceCount
 echo metainfo.info.infoHashHex()
 ```
 
-## [Example 2](https://nimble.eu.org/examples/?example=cps_bittorrent-9385c8fb94d37201)
+## [Example 2](https://nimble.eu.org/examples/?example=cps_bittorrent-1b481a1a745bbf40)
 
 ```nim
 import cps
 import cps/bittorrent
+import cps/io/nat
 
 proc download(path: string): CpsVoidFuture {.cps.} =
   let metainfo = parseTorrentFile(path)
 
   var config = defaultConfig()
   config.downloadDir = "downloads"
-  config.listenPort = 6881
-  config.maxPeers = 80
+  config.listenPort = 0
+  config.sharedNatMgr = newNatManager()  # No automatic port mapping.
 
   let client = newTorrentClient(metainfo, config)
-  await client.start()
+  let running = client.start()
+  while true:
+    let event = await client.events.recv()
+    case event.kind
+    of cekStarted:
+      if client.state == csSeeding: client.stop()  # Already complete on disk.
+    of cekProgress:
+      echo event.completedPieces, " / ", event.totalPieces, " pieces"
+    of cekCompleted:
+      client.stop()
+    of cekError:
+      stderr.writeLine(event.errMsg)
+    of cekStopped:
+      break
+    else:
+      discard
+  await running
 
 let transfer = download("example.torrent")
 runCps(transfer)
 transfer.read()  # Propagate any terminal error from the void future.
-```
-
-## [Example 3](https://nimble.eu.org/examples/?example=cps_bittorrent-96fb24ea3143b463)
-
-```nim
-let runFuture = client.start()
-
-while true:
-  let event = await client.events.recv()
-  case event.kind
-  of cekProgress:
-    echo event.completedPieces, " / ", event.totalPieces
-    echo event.peerCount, " peers, ", event.payloadDownloadRate, " B/s"
-  of cekCompleted:
-    echo "download complete"
-    client.stop()  # Omit to keep seeding.
-  of cekStopped:
-    break
-  of cekError:
-    echo "torrent error: ", event.errMsg
-  else:
-    discard
-
-await runFuture
 ```

@@ -2,7 +2,7 @@
 
 > Binary serialization framework
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bingo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bingo.html)
 
 [Repository](https://github.com/planetis-m/bingo) · [Manifest](https://github.com/planetis-m/bingo/blob/HEAD/bingo.nimble)
 

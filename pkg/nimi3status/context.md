@@ -2,7 +2,7 @@
 
 > Lightweight i3 status bar.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimi3status.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimi3status.html)
 
 **Archived repository.**
 

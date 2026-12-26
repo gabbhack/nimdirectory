@@ -2,7 +2,7 @@
 
 > A collection of utilities useful for implementing web standards
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ferrite.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ferrite.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Nim structs to work with Kdb in type-safe manner and low-level Nim to Kdb bindings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kdb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/kdb.html)
 
 [Repository](https://github.com/inv2004/kdb_nim) · [Manifest](https://github.com/inv2004/kdb_nim/blob/HEAD/kdb.nimble)
 

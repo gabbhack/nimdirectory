@@ -2,7 +2,7 @@
 
 > C Tox core wrapper
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/toxcore.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/toxcore.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim-toxcore) · [Manifest](https://git.sr.ht/~ehmry/nim-toxcore/tree/HEAD/item/toxcore.nimble)
 

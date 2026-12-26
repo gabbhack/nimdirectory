@@ -2,7 +2,7 @@
 
 > Morepretty - Does more than nimpretty.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/morepretty.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/morepretty.html)
 
 [Repository](https://github.com/treeform/morepretty) · [Manifest](https://github.com/treeform/morepretty/blob/HEAD/morepretty.nimble)
 

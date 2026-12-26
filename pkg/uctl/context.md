@@ -2,7 +2,7 @@
 
 > a small UNIX control & query cli, for battery status, screen brightness, console font, etc.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/uctl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/uctl.html)
 
 [Repository](https://github.com/litlighilit/uctl) · [Manifest](https://github.com/litlighilit/uctl/blob/HEAD/uctl.nimble)
 

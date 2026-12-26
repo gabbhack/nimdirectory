@@ -2,7 +2,7 @@
 
 > Central Bank of Argentina Gov API Client with debtor corporations info
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bcra.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bcra.html)
 
 [Repository](https://github.com/juancarlospaco/nim-bcra) · [Manifest](https://github.com/juancarlospaco/nim-bcra/blob/HEAD/bcra.nimble)
 

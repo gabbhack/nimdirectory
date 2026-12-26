@@ -2,7 +2,7 @@
 
 > A hybrid and asynchronous Nim wrapper for the Minecraft Server Status API.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mcsrvstat.nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mcsrvstat.nim.html)
 
 [Repository](https://github.com/hitblast/mcsrvstat.nim) · [Manifest](https://github.com/hitblast/mcsrvstat.nim/blob/HEAD/mcsrvstat.nimble)
 

@@ -2,7 +2,7 @@
 
 > Multi backend HTTP fetching
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unifetch.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unifetch.html)
 
 [Repository](https://github.com/thisago/unifetch) · [Manifest](https://github.com/thisago/unifetch/blob/HEAD/unifetch.nimble)
 

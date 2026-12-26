@@ -2,7 +2,7 @@
 
 > A library to help you write rest APIs
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbler.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimbler.html)
 
 [Repository](https://github.com/paul-nameless/nimbler) · [Manifest](https://github.com/paul-nameless/nimbler/blob/HEAD/nimbler.nimble)
 

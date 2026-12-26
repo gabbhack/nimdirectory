@@ -2,7 +2,7 @@
 
 > IceCream-style debug printing for Nim (colored, timestamp, file:line, JS + NimScript support)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ic.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ic.html)
 
 [Repository](https://github.com/hmbemba/ic) · [Manifest](https://github.com/hmbemba/ic/blob/HEAD/ic.nimble)
 

@@ -2,7 +2,7 @@
 
 > The SHIORI DLL interface
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shioridll.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/shioridll.html)
 
 [Repository](https://github.com/Narazaka/shioridll-nim) · [Manifest](https://github.com/Narazaka/shioridll-nim/blob/HEAD/shioridll.nimble)
 

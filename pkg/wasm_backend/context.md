@@ -2,7 +2,7 @@
 
 > utils to support compiling Nim to WASM target
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wasm_backend.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/wasm_backend.html)
 
 [Repository](https://github.com/nimwasm/wasm_backend) · [Manifest](https://github.com/nimwasm/wasm_backend/blob/HEAD/wasm_backend.nimble) · [Website](https://github.com/nimpylib/wasm_backend) · [External documentation](https://wasm-backend.nimpylib.org/)
 

@@ -2,7 +2,7 @@
 
 > nim Composition Space Optimization: A high-performance tool leveraging metaprogramming to implement several methods for selecting components (data dimensions) in compositional datasets, as to optimiz…
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcso.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimcso.html)
 
 [Repository](https://github.com/amkrajewski/nimCSO) · [Manifest](https://github.com/amkrajewski/nimCSO/blob/HEAD/nimcso.nimble) · [Website](https://github.com/amkrajewski/nimcso) · [External documentation](https://nimcso.phaseslab.org/)
 

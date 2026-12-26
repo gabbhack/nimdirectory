@@ -2,7 +2,7 @@
 
 > Loads environment variables from \`.env\`.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dotenv.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dotenv.html)
 
 [Repository](https://github.com/euantorano/dotenv.nim) · [Manifest](https://github.com/euantorano/dotenv.nim/blob/HEAD/dotenv.nimble)
 

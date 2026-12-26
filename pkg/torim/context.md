@@ -2,7 +2,7 @@
 
 > Updated version of tor.nim from https&#58;//github.com/FedericoCeratto/nim-tor
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/torim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/torim.html)
 
 [Repository](https://github.com/Techno-Fox/torim) · [Manifest](https://github.com/Techno-Fox/torim/blob/HEAD/torim.nimble) · [External documentation](https://github.com/Techno-Fox/torim)
 

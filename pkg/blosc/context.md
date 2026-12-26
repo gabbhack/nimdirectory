@@ -2,7 +2,7 @@
 
 > Bit Shuffling Block Compressor (C-Blosc)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/blosc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/blosc.html)
 
 [Repository](https://github.com/Vindaar/nblosc) · [Manifest](https://github.com/Vindaar/nblosc/blob/HEAD/blosc.nimble)
 

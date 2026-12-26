@@ -2,7 +2,7 @@
 
 > FictionBook2 library and tools.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fblib.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fblib.html)
 
 [Repository](https://github.com/survivorm/fblib) · [Manifest](https://github.com/survivorm/fblib/blob/HEAD/fblib.nimble)
 

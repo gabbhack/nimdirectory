@@ -2,7 +2,7 @@
 
 > A wrapper for LadybugDB: an embedded graph database built for query speed and scalability.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ladybug.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ladybug.html)
 
 [Repository](https://github.com/mahlonsmith/nim-ladybug) · [Manifest](https://github.com/mahlonsmith/nim-ladybug/blob/HEAD/ladybug.nimble) · [Website](https://ladybugdb.com/)
 

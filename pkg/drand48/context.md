@@ -2,7 +2,7 @@
 
 > Nim implementation of the standard unix drand48 pseudo random number generator
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/drand48.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/drand48.html)
 
 [Repository](https://github.com/JeffersonLab/drand48) · [Manifest](https://github.com/JeffersonLab/drand48/blob/HEAD/drand48.nimble)
 

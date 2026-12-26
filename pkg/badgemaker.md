@@ -2,7 +2,7 @@
 
 > The Nim badgemaker tool.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/badgemaker.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/badgemaker.html)
 
 [Repository](https://github.com/Ethosa/badgemaker) · [Manifest](https://github.com/Ethosa/badgemaker/blob/HEAD/badgemaker.nimble) · [Website](https://github.com/ethosa/badgemaker)
 

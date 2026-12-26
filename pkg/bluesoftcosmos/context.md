@@ -2,7 +2,7 @@
 
 > Bluesoft Cosmos extractor
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bluesoftcosmos.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bluesoftcosmos.html)
 
 [Repository](https://github.com/thisago/bluesoftcosmos) · [Manifest](https://github.com/thisago/bluesoftcosmos/blob/HEAD/bluesoftcosmos.nimble)
 

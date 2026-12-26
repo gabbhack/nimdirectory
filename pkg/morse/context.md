@@ -2,7 +2,7 @@
 
 > A simple tool for morse encoding and decoding
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/morse.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/morse.html)
 
 [Repository](https://github.com/ph4mished/morse)
 

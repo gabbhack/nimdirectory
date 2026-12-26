@@ -2,7 +2,7 @@
 
 > Infer & generate command-line interface/option/argument parsers
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cligen.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cligen.html)
 
 [Repository](https://github.com/c-blake/cligen) · [Manifest](https://github.com/c-blake/cligen/blob/HEAD/cligen.nimble)
 

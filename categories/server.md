@@ -1,6 +1,6 @@
 # server packages
 
-55 packages · 17 active GitHub repositories in 90 days · 2026-12-25 UTC
+55 packages · 17 active GitHub repositories in 90 days · 2026-12-26 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -34,7 +34,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [kairos](https://nimble.eu.org/pkg/kairos.md): Multi-threaded chronos HTTP server with httpx-compatible API · stable v0.1.1 · Nim >= 2.2.0
 - [NimpleHTTPServer](https://nimble.eu.org/pkg/NimpleHTTPServer.md): SimpleHTTPServer module based on net sockets · Nim >= 1.0.0
 - [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
-- [serverly](https://nimble.eu.org/pkg/serverly.md): HTTP serving made eazy · stable v1.0.0 · Nim >= 2.2.0
 - [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.0.2 · Nim >= 2.0.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
 - [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.0 · Nim >= 2.4.2
@@ -57,5 +56,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [envmw](https://nimble.eu.org/pkg/envmw.md): InMemory Key-Value-Store
 - [nimhttpd](https://nimble.eu.org/pkg/nimhttpd.md): A tiny static file web server. · Nim >= 1.6.12
 - [nimwire](https://nimble.eu.org/pkg/nimwire.md): MCP server framework for Nim
+- [serverly](https://nimble.eu.org/pkg/serverly.md): HTTP serving made eazy
 - [lodev](https://nimble.eu.org/pkg/lodev.md): Simple reverse proxy server for local development. (archived) · stable 0.1.4 · Nim >= 1.6.6
 - [respite](https://nimble.eu.org/pkg/respite.md): Redis protocol backed by SQLite (archived) · stable 0.1.0 · Nim >= 1.6.10

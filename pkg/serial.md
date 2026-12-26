@@ -2,7 +2,7 @@
 
 > A library to operate serial ports using pure Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/serial.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/serial.html)
 
 [Repository](https://github.com/euantorano/serial.nim) · [Manifest](https://github.com/euantorano/serial.nim/blob/HEAD/serial.nimble)
 

@@ -2,7 +2,7 @@
 
 > High-level libsodium bindings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sodium.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sodium.html)
 
 [Repository](https://github.com/zielmicha/libsodium.nim) · [Manifest](https://github.com/zielmicha/libsodium.nim/blob/HEAD/sodium.nimble)
 

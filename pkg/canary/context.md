@@ -2,7 +2,7 @@
 
 > A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/canary.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/canary.html)
 
 [Repository](https://github.com/titanomachy/canary) · [Manifest](https://github.com/titanomachy/canary/blob/HEAD/canary.nimble)
 

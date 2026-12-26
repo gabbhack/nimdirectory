@@ -2,7 +2,7 @@
 
 > USA Code.Gov MultiSync API Client for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/usagov.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/usagov.html)
 
 [Repository](https://github.com/juancarlospaco/nim-usagov) · [Manifest](https://github.com/juancarlospaco/nim-usagov/blob/HEAD/usagov.nimble)
 

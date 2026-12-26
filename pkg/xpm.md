@@ -2,7 +2,7 @@
 
 > X-Pixmap & NetPBM
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xpm.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/xpm.html)
 
 [Repository](https://github.com/juancarlospaco/xpm) · [Manifest](https://github.com/juancarlospaco/xpm/blob/HEAD/xpm.nimble)
 

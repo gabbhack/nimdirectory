@@ -2,7 +2,7 @@
 
 > Nim module that converts Markdown text to HTML using only regular expressions. Based on jbroadway's Slimdown.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/slimdown.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/slimdown.html)
 
 [Repository](https://github.com/ruivieira/nim-slimdown) · [Manifest](https://github.com/ruivieira/nim-slimdown/blob/HEAD/slimdown.nimble)
 

@@ -2,7 +2,7 @@
 
 > Easy to use Nim/Nimscript interop, for scripting logic in compiled binaries.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Nimscripter.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/Nimscripter.html)
 
 [Repository](https://github.com/beef331/nimscripter) · [Manifest](https://github.com/beef331/nimscripter/blob/HEAD/nimscripter.nimble)
 

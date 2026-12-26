@@ -2,7 +2,7 @@
 
 > TATUÍ is a ergonomic, immediate-mode Terminal User Interface library for Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tatui.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tatui.html)
 
 [Repository](https://github.com/invector-tecnologia/tatui) · [Manifest](https://github.com/invector-tecnologia/tatui/blob/HEAD/tatui.nimble)
 

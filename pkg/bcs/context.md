@@ -2,7 +2,7 @@
 
 > nim implementation of bcs serialization format
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bcs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bcs.html)
 
 [Repository](https://github.com/C-NERD/nimBcs) · [Manifest](https://github.com/C-NERD/nimBcs/blob/HEAD/bcs.nimble)
 

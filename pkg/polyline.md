@@ -2,7 +2,7 @@
 
 > Encode and decode Google's Encoded Polyline Algorithm Format
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/polyline.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/polyline.html)
 
 [Repository](https://github.com/Xenoglyphiq/polyline-nim) · [Manifest](https://github.com/Xenoglyphiq/polyline-nim/blob/HEAD/polyline.nimble)
 

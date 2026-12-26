@@ -2,7 +2,7 @@
 
 > Libravatar library for Nim, Gravatar alternative. Libravatar is an open source free federated avatar api & service.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libravatar.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/libravatar.html)
 
 [Repository](https://github.com/juancarlospaco/nim-libravatar) · [Manifest](https://github.com/juancarlospaco/nim-libravatar/blob/HEAD/libravatar.nimble)
 

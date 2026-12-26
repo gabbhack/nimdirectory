@@ -2,7 +2,7 @@
 
 > Micro benchmarking tool to measure speed of code, with the goal of optimizing it.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbench.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimbench.html)
 
 [Repository](https://github.com/ivankoster/nimbench) · [Manifest](https://github.com/ivankoster/nimbench/blob/HEAD/nimbench.nimble)
 

@@ -2,7 +2,7 @@
 
 > Method & assignment cascades for Nim, inspired by Smalltalk & Dart.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cascade.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cascade.html)
 
 [Repository](https://github.com/haltcase/cascade) · [Manifest](https://github.com/haltcase/cascade/blob/HEAD/cascade.nimble)
 

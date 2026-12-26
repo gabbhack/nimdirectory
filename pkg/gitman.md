@@ -2,7 +2,7 @@
 
 > Cross-platform git repository manager.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gitman.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gitman.html)
 
 [Repository](https://github.com/nirokay/gitman) · [Manifest](https://github.com/nirokay/gitman/blob/HEAD/gitman.nimble)
 

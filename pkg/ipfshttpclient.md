@@ -2,7 +2,7 @@
 
 > ipfs http client
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ipfshttpclient.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ipfshttpclient.html)
 
 [Repository](https://github.com/ringabout/ipfshttpclient) · [Manifest](https://github.com/ringabout/ipfshttpclient/blob/HEAD/ipfshttpclient.nimble)
 

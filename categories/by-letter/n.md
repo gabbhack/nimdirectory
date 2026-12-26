@@ -95,7 +95,7 @@
 - [nimip](https://nimble.eu.org/categories/nimip.md): 1 packages
 - [nimmm](https://nimble.eu.org/categories/nimmm.md): 1 packages
 - [nimnoise](https://nimble.eu.org/categories/nimnoise.md): 1 packages
-- [nimony](https://nimble.eu.org/categories/nimony.md): 37 packages
+- [nimony](https://nimble.eu.org/categories/nimony.md): 38 packages
 - [nimpretty](https://nimble.eu.org/categories/nimpretty.md): 3 packages
 - [nimpy](https://nimble.eu.org/categories/nimpy.md): 2 packages
 - [nimquery](https://nimble.eu.org/categories/nimquery.md): 1 packages
@@ -164,7 +164,7 @@
 - [numerical](https://nimble.eu.org/categories/numerical.md): 6 packages
 - [numerical methods](https://nimble.eu.org/categories/x~f9f39772f3953b01c2f0.md): 3 packages
 - [numnim](https://nimble.eu.org/categories/numnim.md): 1 packages
-- [numpy](https://nimble.eu.org/categories/numpy.md): 3 packages
+- [numpy](https://nimble.eu.org/categories/numpy.md): 4 packages
 - [nvg](https://nimble.eu.org/categories/nvg.md): 1 packages
 - [nvme](https://nimble.eu.org/categories/nvme.md): 1 packages
 - [nwn](https://nimble.eu.org/categories/nwn.md): 5 packages

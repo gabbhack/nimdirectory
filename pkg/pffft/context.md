@@ -2,7 +2,7 @@
 
 > The fast, small and liberally licensed pffft fast-fourier-transform (FFT) library wrapped for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pffft.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pffft.html)
 
 [Repository](https://github.com/capocasa/pffft) · [Manifest](https://github.com/capocasa/pffft/blob/HEAD/pffft.nimble)
 

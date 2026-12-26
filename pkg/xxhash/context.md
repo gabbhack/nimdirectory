@@ -2,7 +2,7 @@
 
 > xxhash wrapper for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xxhash.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/xxhash.html)
 
 [Repository](https://github.com/OpenSystemsLab/xxhash.nim) · [Manifest](https://github.com/OpenSystemsLab/xxhash.nim/blob/HEAD/xxhash.nimble)
 

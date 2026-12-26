@@ -2,7 +2,7 @@
 
 > xxhash wrapper library for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hannah.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/hannah.html)
 
 [Repository](https://github.com/sainttttt/hannah) · [Manifest](https://github.com/sainttttt/hannah/blob/HEAD/hannah.nimble)
 

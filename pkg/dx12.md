@@ -2,7 +2,7 @@
 
 > DirectX 12 wrapper for Nim on Windows.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dx12.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dx12.html)
 
 [Repository](https://github.com/treeform/dx12) · [Manifest](https://github.com/treeform/dx12/blob/HEAD/dx12.nimble)
 

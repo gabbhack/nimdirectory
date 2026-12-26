@@ -2,7 +2,7 @@
 
 > DNS resolution nimble making use of the native glibc resolv library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/resolv.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/resolv.html)
 
 [Repository](https://github.com/mildred/resolv.nim) · [Manifest](https://github.com/mildred/resolv.nim/blob/HEAD/resolv.nimble)
 

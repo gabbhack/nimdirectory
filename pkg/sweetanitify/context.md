@@ -2,7 +2,7 @@
 
 > Sweet\_Anita Translator, help spread awareness about Tourettes
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sweetanitify.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sweetanitify.html)
 
 [Repository](https://github.com/juancarlospaco/sweetanitify)
 

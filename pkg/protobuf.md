@@ -2,7 +2,7 @@
 
 > Protobuf implementation in pure Nim that leverages the power of the macro system to not depend on any external tools
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/protobuf.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/protobuf.html)
 
 [Repository](https://github.com/PMunch/protobuf-nim) · [Manifest](https://github.com/PMunch/protobuf-nim/blob/HEAD/protobuf.nimble)
 

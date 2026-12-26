@@ -2,7 +2,7 @@
 
 > A set of simple modules for writing a JavaScript 2D game.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gamelight.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gamelight.html)
 
 [Repository](https://github.com/dom96/gamelight) · [Manifest](https://github.com/dom96/gamelight/blob/HEAD/gamelight.nimble)
 

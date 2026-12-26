@@ -2,7 +2,7 @@
 
 > Nim package for easy shared library loading.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dlutils.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dlutils.html)
 
 [Repository](https://github.com/amnr/dlutils) · [Manifest](https://github.com/amnr/dlutils/blob/HEAD/dlutils.nimble)
 

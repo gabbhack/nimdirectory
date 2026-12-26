@@ -2,7 +2,7 @@
 
 > Nim bindings for the zxcvbn-c password strength estimation library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zxcvbn.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/zxcvbn.html)
 
 [Repository](https://github.com/status-im/nim-zxcvbn) · [Manifest](https://github.com/status-im/nim-zxcvbn/blob/HEAD/zxcvbn.nimble)
 

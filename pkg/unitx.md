@@ -2,7 +2,7 @@
 
 > Zero-overhead compile-time unit system with algebraic expressions
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unitx.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unitx.html)
 
 [Repository](https://github.com/5-6-1/unitx-nim) · [Manifest](https://github.com/5-6-1/unitx-nim/blob/HEAD/unitx.nimble)
 

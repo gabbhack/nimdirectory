@@ -2,7 +2,7 @@
 
 > Library for interacting with Amazon Web Services (AWS)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/aws_sdk.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/aws_sdk.html)
 
 [Repository](https://github.com/aidansteele/aws_sdk.nim) · [Manifest](https://github.com/aidansteele/aws_sdk.nim/blob/HEAD/aws_sdk.nimble)
 

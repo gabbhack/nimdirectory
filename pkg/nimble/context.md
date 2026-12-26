@@ -2,7 +2,7 @@
 
 > Nimble package manager
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimble.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimble.html)
 
 [Repository](https://github.com/nim-lang/nimble) · [Manifest](https://github.com/nim-lang/nimble/blob/HEAD/nimble.nimble)
 

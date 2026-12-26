@@ -2,7 +2,7 @@
 
 > 2d game engine for Nim, inspired by Love2d (SDL3 / SDL\_GPU)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim2d.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nim2d.html)
 
 [Repository](https://github.com/nim2d/nim2d) · [Manifest](https://github.com/nim2d/nim2d/blob/HEAD/nim2d.nimble)
 

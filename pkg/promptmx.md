@@ -2,7 +2,7 @@
 
 > Automates batch image generation in Draw Things using structured prompts, variable substitution, and unified settings for fast, repeatable creative workflows.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/promptmx.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/promptmx.html)
 
 [Repository](https://github.com/lipunila-sonaliwan-fr/nim.drawit) · [Manifest](https://github.com/lipunila-sonaliwan-fr/nim.drawit/blob/HEAD/promptmx.nimble) · [Website](https://github.com/lipunila-sonaliwan-fr/nim.drawit.git)
 

@@ -2,7 +2,7 @@
 
 > A library providing zero-cost chaining for functional abstractions in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zero_functional.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/zero_functional.html)
 
 [Repository](https://github.com/zero-functional/zero-functional) · [Manifest](https://github.com/zero-functional/zero-functional/blob/HEAD/zero_functional.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [zero\_functional](https://nimble.eu.org/pkg/zero_functional.md) | Selected | v1.3.0 | >= 1.0.0 | MIT | 2022-09-19 | 4
-[nim](https://nimble.eu.org/pkg/nim.md) | providing | — | — | MIT | 2026-12-25 | 0
+[nim](https://nimble.eu.org/pkg/nim.md) | providing | — | — | MIT | 2026-12-26 | 0
 [chain](https://nimble.eu.org/pkg/chain.md) | #chaining | — | >= 1.2.0 | MIT | 2021-06-24 | 0
 [ratel](https://nimble.eu.org/pkg/ratel.md) | zero | v0.2.1 | >= 1.6.4 | MIT | 2022-10-16 | 1
 

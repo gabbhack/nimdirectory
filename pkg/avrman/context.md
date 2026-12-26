@@ -2,7 +2,7 @@
 
 > A tool for managing nim and c projects targetting AVR microcontrollers.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/avrman.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/avrman.html)
 
 [Repository](https://github.com/Abathargh/avrman) · [Manifest](https://github.com/Abathargh/avrman/blob/HEAD/avrman.nimble)
 

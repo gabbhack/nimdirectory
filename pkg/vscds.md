@@ -2,7 +2,7 @@
 
 > &lt;VS Code Data Swapper> Easily swap between multiple data folders.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vscds.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/vscds.html)
 
 [Repository](https://github.com/doongjohn/vscds) · [Manifest](https://github.com/doongjohn/vscds/blob/HEAD/vscds.nimble)
 

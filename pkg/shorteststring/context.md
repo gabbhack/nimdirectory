@@ -2,7 +2,7 @@
 
 > word size strings stored in an integer
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shorteststring.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/shorteststring.html)
 
 [Repository](https://github.com/metagn/shorteststring) · [Manifest](https://github.com/metagn/shorteststring/blob/HEAD/shorteststring.nimble)
 

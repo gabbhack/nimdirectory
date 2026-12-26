@@ -2,7 +2,7 @@
 
 > Adds class support to Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/classes.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/classes.html)
 
 [Repository](https://github.com/jjv360/nim-classes) · [Manifest](https://github.com/jjv360/nim-classes/blob/HEAD/classes.nimble)
 

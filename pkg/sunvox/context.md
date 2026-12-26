@@ -2,7 +2,7 @@
 
 > Bindings for SunVox modular synthesizer
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sunvox.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sunvox.html)
 
 [Repository](https://github.com/exelotl/nim-sunvox) · [Manifest](https://github.com/exelotl/nim-sunvox/blob/HEAD/sunvox.nimble)
 

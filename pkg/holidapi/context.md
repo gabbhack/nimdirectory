@@ -2,7 +2,7 @@
 
 > Collection of Holiday APIs - get holidays, their dates and additional information.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/holidapi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/holidapi.html)
 
 [Repository](https://github.com/nirokay/holidapi) · [Manifest](https://github.com/nirokay/holidapi/blob/HEAD/holidapi.nimble)
 

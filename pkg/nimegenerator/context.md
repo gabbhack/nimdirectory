@@ -2,7 +2,7 @@
 
 > Random name/word generator.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimegenerator.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimegenerator.html)
 
 [Repository](https://github.com/nirokay/nimegenerator) · [Manifest](https://github.com/nirokay/nimegenerator/blob/HEAD/nimegenerator.nimble) · [External documentation](https://nirokay.github.io/nim-docs/nimegenerator/nimegenerator.html)
 

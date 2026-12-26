@@ -2,7 +2,7 @@
 
 > Bindings for libsoundio
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/soundio.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/soundio.html)
 
 [Repository](https://github.com/ul/soundio) · [Manifest](https://github.com/ul/soundio/blob/HEAD/soundio.nimble)
 

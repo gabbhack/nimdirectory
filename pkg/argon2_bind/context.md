@@ -2,7 +2,7 @@
 
 > Bindings to the high-level Argon2 C API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/argon2_bind.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/argon2_bind.html)
 
 [Repository](https://github.com/D-Nice/argon2_bind) · [Manifest](https://github.com/D-Nice/argon2_bind/blob/HEAD/argon2_bind.nimble) · [External documentation](https://d-nice.github.io/argon2_bind/)
 

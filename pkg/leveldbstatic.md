@@ -2,7 +2,7 @@
 
 > Statically linked LevelDB wrapper for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/leveldbstatic.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/leveldbstatic.html)
 
 [Repository](https://github.com/logos-storage/nim-leveldb) · [Manifest](https://github.com/logos-storage/nim-leveldb/blob/HEAD/leveldbstatic.nimble) · [Website](https://github.com/codex-storage/nim-leveldb)
 

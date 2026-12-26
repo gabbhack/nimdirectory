@@ -2,7 +2,7 @@
 
 > A high level LuaJIT bindings for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/spellua.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/spellua.html)
 
 [Repository](https://github.com/glassesneo/spellua) · [Manifest](https://github.com/glassesneo/spellua/blob/HEAD/spellua.nimble)
 

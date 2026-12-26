@@ -2,7 +2,7 @@
 
 > Interactive CLI prompt library for Nim. Simple, typed, cross-platform, still cozy.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cliprompts.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cliprompts.html)
 
 [Repository](https://github.com/indiscipline/cliprompts) · [Manifest](https://github.com/indiscipline/cliprompts/blob/HEAD/cliprompts.nimble) · [External documentation](https://indiscipline.github.io/cliprompts/)
 

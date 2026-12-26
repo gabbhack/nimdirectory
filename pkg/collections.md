@@ -2,7 +2,7 @@
 
 > Various collections and utilities
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/collections.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/collections.html)
 
 [Repository](https://github.com/zielmicha/collections.nim) · [Manifest](https://github.com/zielmicha/collections.nim/blob/HEAD/collections.nimble)
 

@@ -2,7 +2,7 @@
 
 > Seq selector in CLI
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cliSeqSelector.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cliSeqSelector.html)
 
 [Repository](https://github.com/z-kk/cliSeqSelector) · [Manifest](https://github.com/z-kk/cliSeqSelector/blob/HEAD/cliSeqSelector.nimble)
 

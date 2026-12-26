@@ -2,7 +2,7 @@
 
 > Native Nim Zend API glue for easy PHP extension development.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimzend.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimzend.html)
 
 **Archived repository.**
 

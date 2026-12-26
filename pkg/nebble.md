@@ -2,7 +2,7 @@
 
 > Nim wrapper for the Pebble smartwatch SDK
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nebble.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nebble.html)
 
 [Repository](https://github.com/Brokezawa/nebble) · [Manifest](https://github.com/Brokezawa/nebble/blob/HEAD/nebble.nimble)
 

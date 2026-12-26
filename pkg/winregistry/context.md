@@ -2,7 +2,7 @@
 
 > Deal with Windows Registry from Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/winregistry.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/winregistry.html)
 
 [Repository](https://github.com/miere43/nim-registry) · [Manifest](https://github.com/miere43/nim-registry/blob/HEAD/winregistry.nimble)
 

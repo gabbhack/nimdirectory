@@ -2,7 +2,7 @@
 
 > Canonical JSON according to RFC8785
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/canonicaljson.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/canonicaljson.html)
 
 [Repository](https://github.com/jackhftang/canonicaljson.nim) · [Manifest](https://github.com/jackhftang/canonicaljson.nim/blob/HEAD/canonicaljson.nimble)
 

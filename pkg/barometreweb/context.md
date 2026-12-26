@@ -2,7 +2,7 @@
 
 > French website-creation price barometer 2026 (103 public prices, CC BY 4.0): load, filter and summarize the open dataset
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/barometreweb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/barometreweb.html)
 
 [Repository](https://github.com/tresor4k/barometreweb) · [Manifest](https://github.com/tresor4k/barometreweb/blob/HEAD/barometreweb.nimble) · [Website](https://lescreavores.fr/prix-creation-site-internet/)
 

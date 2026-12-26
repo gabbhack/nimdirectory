@@ -2,7 +2,7 @@
 
 > A CLI tool and library for interacting with various LLMs
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/seance.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/seance.html)
 
 [Repository](https://github.com/esafak/seance) · [Manifest](https://github.com/esafak/seance/blob/HEAD/seance.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [seance](https://nimble.eu.org/pkg/seance.md) | Selected | v0.5.1 | — | MIT | 2025-08-12 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #llm | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #llm | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [mq\_bridge](https://nimble.eu.org/pkg/mq_bridge.md) | #llm | v2.2.0 | >= 2.0.0 | MIT OR Apache-2.0 | 2026-12-23 | 0
 [chachachat](https://nimble.eu.org/pkg/chachachat.md) | #llm | — | >= 2.2.0 | MIT | 2026-09-12 | 2
 

@@ -2,7 +2,7 @@
 
 > Nim bindings and synchronous client for bji/libs3 4.1
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libs3.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/libs3.html)
 
 [Repository](https://github.com/zystem/nim-libs3) · [Manifest](https://github.com/zystem/nim-libs3/blob/HEAD/libs3.nimble)
 

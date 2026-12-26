@@ -2,7 +2,7 @@
 
 > Ergonomic arbitrary precision integers wrapping GMP
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/integers.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/integers.html)
 
 [Repository](https://github.com/fsh/integers) · [Manifest](https://github.com/fsh/integers/blob/HEAD/integers.nimble) · [External documentation](https://fsh.github.io/integers/integers.html)
 

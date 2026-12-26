@@ -2,7 +2,7 @@
 
 > A small library for writing cli programs in Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/loki.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/loki.html)
 
 [Repository](https://github.com/beshrkayali/loki) · [Manifest](https://github.com/beshrkayali/loki/blob/HEAD/loki.nimble)
 

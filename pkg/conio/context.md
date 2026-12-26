@@ -2,7 +2,7 @@
 
 > .NET-inspired lightweight terminal library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/conio.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/conio.html)
 
 [Repository](https://github.com/Guevara-chan/ConIO) · [Manifest](https://github.com/Guevara-chan/ConIO/blob/HEAD/conio.nimble) · [Website](https://github.com/guevara-chan/conio)
 

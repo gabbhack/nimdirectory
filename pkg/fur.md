@@ -2,7 +2,7 @@
 
 > Fur is a pure Nim set of finite impulse response filters (FIR) for realtime use.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fur.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fur.html)
 
 [Repository](https://github.com/capocasa/fur) · [Manifest](https://github.com/capocasa/fur/blob/HEAD/fur.nimble)
 

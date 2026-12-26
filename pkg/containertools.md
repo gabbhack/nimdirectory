@@ -2,7 +2,7 @@
 
 > a library and a DSL to handle container spec files
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/containertools.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/containertools.html)
 
 [Repository](https://github.com/ilmanzo/containertools) · [Manifest](https://github.com/ilmanzo/containertools/blob/HEAD/containertools.nimble)
 

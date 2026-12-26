@@ -2,7 +2,7 @@
 
 > Nim GUI Automation Linux, simulate user interaction, mouse and keyboard.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xdo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/xdo.html)
 
 [Repository](https://github.com/juancarlospaco/nim-xdo) · [Manifest](https://github.com/juancarlospaco/nim-xdo/blob/HEAD/xdo.nimble)
 

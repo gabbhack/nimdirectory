@@ -2,7 +2,7 @@
 
 > Encode/decode arbitrary unicode bases from size 2 to 256
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nbaser.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nbaser.html)
 
 [Repository](https://github.com/D-Nice/nbaser) · [Manifest](https://github.com/D-Nice/nbaser/blob/HEAD/nbaser.nimble) · [External documentation](https://d-nice.github.io/nbaser/)
 

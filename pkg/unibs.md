@@ -2,7 +2,7 @@
 
 > binary de-/serialization that works on js, c and VM (compiletime)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unibs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unibs.html)
 
 [Repository](https://github.com/choltreppe/unibs) · [Manifest](https://github.com/choltreppe/unibs/blob/HEAD/unibs.nimble)
 

@@ -2,7 +2,7 @@
 
 > utility macros mostly for object variants
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/skinsuit.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/skinsuit.html)
 
 [Repository](https://github.com/holo-nim/skinsuit) · [Manifest](https://github.com/holo-nim/skinsuit/blob/HEAD/skinsuit.nimble) · [Website](https://github.com/metagn/skinsuit)
 

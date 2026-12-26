@@ -2,7 +2,7 @@
 
 > Hashing/Digest collection in pure Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shimsham.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/shimsham.html)
 
 [Repository](https://github.com/apense/shimsham) · [Manifest](https://github.com/apense/shimsham/blob/HEAD/shimsham.nimble)
 

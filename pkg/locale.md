@@ -2,7 +2,7 @@
 
 > A simple library for localizing Nim applications.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/locale.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/locale.html)
 
 [Repository](https://github.com/nim-community/nim-locale) · [Manifest](https://github.com/nim-community/nim-locale/blob/HEAD/locale.nimble)
 

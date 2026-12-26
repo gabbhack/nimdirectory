@@ -2,7 +2,7 @@
 
 > Nasp is a CLI tool for developing Apps Script projects on your local machine using the Nim programming language.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nasp.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nasp.html)
 
 [Repository](https://github.com/Niminem/Nasp) · [Manifest](https://github.com/Niminem/Nasp/blob/HEAD/nasp.nimble)
 

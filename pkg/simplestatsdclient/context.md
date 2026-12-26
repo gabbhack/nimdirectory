@@ -2,7 +2,7 @@
 
 > Pure nim interface library to send data to any StatsD compatible daemon
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/simplestatsdclient.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/simplestatsdclient.html)
 
 [Repository](https://github.com/Q-Master/statsdclient.nim) · [Manifest](https://github.com/Q-Master/statsdclient.nim/blob/HEAD/simplestatsdclient.nimble)
 

@@ -2,7 +2,7 @@
 
 > libgraphqlparser wrapper for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimgraphql.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimgraphql.html)
 
 [Repository](https://github.com/genotrance/nimgraphql) · [Manifest](https://github.com/genotrance/nimgraphql/blob/HEAD/nimgraphql.nimble)
 

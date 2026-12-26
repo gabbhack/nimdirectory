@@ -2,7 +2,7 @@
 
 > Operator for comparing any recursive ref object
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/receq.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/receq.html)
 
 [Repository](https://github.com/choltreppe/nim_receq) · [Manifest](https://github.com/choltreppe/nim_receq/blob/HEAD/receq.nimble)
 

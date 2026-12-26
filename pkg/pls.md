@@ -2,7 +2,7 @@
 
 > A simple but powerful task runner that lets you define your own commands by editing a YAML configuration file.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pls.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pls.html)
 
 [Repository](https://git.sr.ht/~h3rald/pls) · [Manifest](https://git.sr.ht/~h3rald/pls/tree/HEAD/item/pls.nimble) · [Website](https://h3rald.com/pls)
 

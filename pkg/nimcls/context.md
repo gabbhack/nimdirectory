@@ -2,7 +2,7 @@
 
 > Classes and dependency injection for Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcls.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimcls.html)
 
 [Repository](https://github.com/YaDev/NimCLS) · [Manifest](https://github.com/YaDev/NimCLS/blob/HEAD/nimcls.nimble)
 

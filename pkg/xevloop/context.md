@@ -2,7 +2,7 @@
 
 > Library to more easily create X11 event loops
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xevloop.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/xevloop.html)
 
 [Repository](https://github.com/PMunch/xevloop) · [Manifest](https://github.com/PMunch/xevloop/blob/HEAD/xevloop.nimble)
 

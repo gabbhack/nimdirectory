@@ -2,7 +2,7 @@
 
 > A light interface and selection of utilities for working with OpenGL and SDL2
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/glbits.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/glbits.html)
 
 [Repository](https://github.com/rlipsc/glbits) · [Manifest](https://github.com/rlipsc/glbits/blob/HEAD/glbits.nimble)
 

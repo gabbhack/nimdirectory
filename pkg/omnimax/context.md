@@ -2,7 +2,7 @@
 
 > Max wrapper for omni.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/omnimax.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/omnimax.html)
 
 [Repository](https://github.com/vitreo12/omnimax) · [Manifest](https://github.com/vitreo12/omnimax/blob/HEAD/omnimax.nimble)
 

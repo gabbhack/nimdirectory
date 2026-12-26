@@ -2,7 +2,7 @@
 
 > a skeleton/structure for a variation on the mvc pattern, similar to dci. For command line and gui programs. it's a middle ground between rapid application development and handling software complexity.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vmvc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/vmvc.html)
 
 [Repository](https://github.com/kobi2187/vmvc) · [Manifest](https://github.com/kobi2187/vmvc/blob/HEAD/vmvc.nimble)
 

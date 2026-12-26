@@ -2,7 +2,7 @@
 
 > subnet prints subnet mask in human readable.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/subnet.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/subnet.html)
 
 [Repository](https://github.com/jiro4989/subnet) · [Manifest](https://github.com/jiro4989/subnet/blob/HEAD/subnet.nimble)
 

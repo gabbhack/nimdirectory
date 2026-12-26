@@ -2,7 +2,7 @@
 
 > ZimSTD: pure Nim Zstandard compression and decompression
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zimstd.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/zimstd.html)
 
 [Repository](https://github.com/gabearro/zimstd) · [Manifest](https://github.com/gabearro/zimstd/blob/HEAD/zimstd.nimble)
 

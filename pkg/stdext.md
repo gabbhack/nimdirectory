@@ -2,7 +2,7 @@
 
 > Extends stdlib make it easy on some case
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stdext.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stdext.html)
 
 [Repository](https://github.com/zendbit/nim_stdext) · [Manifest](https://github.com/zendbit/nim_stdext/blob/HEAD/stdext.nimble)
 

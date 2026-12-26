@@ -2,7 +2,7 @@
 
 > FNV-1 and FNV-1a non-cryptographic hash functions (documentation hosted at: https&#58;//ryuk.ooo/nimdocs/fnv/fnv.html)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fnv.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fnv.html)
 
 [Repository](https://gitlab.com/ryukoposting/nim-fnv) · [Manifest](https://gitlab.com/ryukoposting/nim-fnv/-/blob/HEAD/fnv.nimble)
 

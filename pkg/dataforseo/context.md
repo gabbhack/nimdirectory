@@ -2,7 +2,7 @@
 
 > Nim client for the DataForSEO API (v3). Zero dependencies, supports both sync and async requests.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dataforseo.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dataforseo.html)
 
 [Repository](https://github.com/Niminem/DataForSEO) · [Manifest](https://github.com/Niminem/DataForSEO/blob/HEAD/dataforseo.nimble)
 

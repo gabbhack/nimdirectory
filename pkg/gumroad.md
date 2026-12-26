@@ -2,7 +2,7 @@
 
 > API client for Gumroad.com
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/gumroad.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gumroad.html)
 
 [Repository](https://github.com/nimbase/gumroad-api) · [Manifest](https://github.com/nimbase/gumroad-api/blob/HEAD/gumroad.nimble) · [Website](https://github.com/openpeeps/gumroad-nim)
 

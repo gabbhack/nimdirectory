@@ -2,7 +2,7 @@
 
 > Nim bindings for mozilla's DeepSpeech model.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/deepspeech.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/deepspeech.html)
 
 [Repository](https://gitlab.com/eagledot/nim-deepspeech) · [Manifest](https://gitlab.com/eagledot/nim-deepspeech/-/blob/HEAD/deepspeech.nimble)
 

@@ -2,7 +2,7 @@
 
 > client for sonic search backend
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sonic.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sonic.html)
 
 [Repository](https://github.com/xmonader/nim-sonic-client) · [Manifest](https://github.com/xmonader/nim-sonic-client/blob/HEAD/sonic.nimble)
 

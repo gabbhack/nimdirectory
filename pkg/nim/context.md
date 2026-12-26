@@ -2,7 +2,7 @@
 
 > Package providing the Nim compiler binaries plus all its source files that can be used as a library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nim.html)
 
 [Repository](https://github.com/nim-lang/Nim) · [Manifest](https://github.com/nim-lang/Nim/blob/HEAD/nim.nimble)
 
@@ -17,8 +17,8 @@ Nimble: `nimble install nim` · Atlas: `atlas use nim`
 - Author: Andreas Rumpf
 - Aliases: compiler
 - Latest tag: v2.4.4
-- Last commit date: 2026-12-25
-- Stars: 18373
+- Last commit date: 2026-12-26
+- Stars: 18374
 - Documentation: unavailable
 
 Tags: [library](https://nimble.eu.org/categories/library.md), [compiler](https://nimble.eu.org/categories/compiler.md)
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nim](https://nimble.eu.org/pkg/nim.md) | Selected | — | — | MIT | 2026-12-25 | 0
+[nim](https://nimble.eu.org/pkg/nim.md) | Selected | — | — | MIT | 2026-12-26 | 0
 [dfkup](https://nimble.eu.org/pkg/dfkup.md) | #compiler | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-25 | 0
 [nim\_tcc](https://nimble.eu.org/pkg/nim_tcc.md) | #compiler | — | >= 2.2.6 | MIT | 2026-03-25 | 0
 [brainfuck](https://nimble.eu.org/pkg/brainfuck.md) | #compiler | — | >= 0.10.0 | MIT | 2017-12-08 | 1

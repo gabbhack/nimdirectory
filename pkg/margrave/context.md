@@ -2,7 +2,7 @@
 
 > dialect of Markdown in pure Nim with focus on HTML output
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/margrave.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/margrave.html)
 
 [Repository](https://github.com/metagn/margrave) · [Manifest](https://github.com/metagn/margrave/blob/HEAD/margrave.nimble) · [External documentation](https://metagn.github.io/margrave/docs/margrave.html)
 

@@ -2,7 +2,7 @@
 
 > Client and server database and networking utils
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wavecore.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/wavecore.html)
 
 [Repository](https://github.com/ansiwave/wavecore) · [Manifest](https://github.com/ansiwave/wavecore/blob/HEAD/wavecore.nimble)
 

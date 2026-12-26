@@ -2,7 +2,7 @@
 
 > Schema Parser for Arguments and Commands.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sparc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sparc.html)
 
 [Repository](https://github.com/ph4mished/sparc)
 

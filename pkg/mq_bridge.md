@@ -2,7 +2,7 @@
 
 > Move messages between brokers, databases, files and HTTP; handler logic in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mq_bridge.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mq_bridge.html)
 
 [Repository](https://github.com/marcomq/mq-bridge) · [Manifest](https://github.com/marcomq/mq-bridge/blob/HEAD/bindings/nim/mq_bridge.nimble) · [Website](https://github.com/marcomq/mq-bridge/tree/main/bindings/nim)
 

@@ -2,7 +2,7 @@
 
 > Prologue middleware bridge for FlowBrigade.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade_prologue.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade_prologue.html)
 
 [Repository](https://github.com/puffball1567/flowbrigade) · [Manifest](https://github.com/puffball1567/flowbrigade/blob/HEAD/packages/flowbrigade_prologue/flowbrigade_prologue.nimble) · [Website](https://github.com/puffball1567/flowbrigade/tree/main/packages/flowbrigade_prologue)
 

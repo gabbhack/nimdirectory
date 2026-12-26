@@ -2,7 +2,7 @@
 
 > interactive command prompt
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cmd.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cmd.html)
 
 [Repository](https://github.com/samdmarshall/cmd.nim) · [Manifest](https://github.com/samdmarshall/cmd.nim/blob/HEAD/cmd.nimble)
 

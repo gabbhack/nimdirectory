@@ -2,7 +2,7 @@
 
 > Nim bindings for Apache Xerces-C++
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xerces.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/xerces.html)
 
 [Repository](https://github.com/fox0430/nim-xerces) · [Manifest](https://github.com/fox0430/nim-xerces/blob/HEAD/xerces.nimble)
 

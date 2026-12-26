@@ -2,7 +2,7 @@
 
 > RSS library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rss.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rss.html)
 
 [Repository](https://github.com/achesak/nim-rss) · [Manifest](https://github.com/achesak/nim-rss/blob/HEAD/rss.nimble)
 

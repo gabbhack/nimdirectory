@@ -2,7 +2,7 @@
 
 > Circular buffer implementation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/RingBuffer.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/RingBuffer.html)
 
 [Repository](https://github.com/megawac/RingBuffer.nim) · [Manifest](https://github.com/megawac/RingBuffer.nim/blob/HEAD/RingBuffer.nimble)
 

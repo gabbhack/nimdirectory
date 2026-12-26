@@ -2,7 +2,7 @@
 
 > MongoDb pooled driver
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mongopool.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mongopool.html)
 
 [Repository](https://github.com/JohnAD/mongopool) · [Manifest](https://github.com/JohnAD/mongopool/blob/HEAD/mongopool.nimble)
 

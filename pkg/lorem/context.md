@@ -2,7 +2,7 @@
 
 > Nim library that generates "Lorem ipsum" text.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lorem.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lorem.html)
 
 [Repository](https://github.com/neroist/lorem) · [Manifest](https://github.com/neroist/lorem/blob/HEAD/lorem.nimble) · [External documentation](https://neroist.github.io/lorem/lorem.html)
 

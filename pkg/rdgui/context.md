@@ -2,7 +2,7 @@
 
 > A modular GUI toolkit for rapid
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rdgui.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rdgui.html)
 
 [Repository](https://github.com/liquidev/rdgui) · [Manifest](https://github.com/liquidev/rdgui/blob/HEAD/rdgui.nimble) · [Website](https://github.com/liquid600pgm/rdgui)
 

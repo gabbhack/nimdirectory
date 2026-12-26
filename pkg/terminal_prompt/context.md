@@ -2,7 +2,7 @@
 
 > Pure-Nim terminal input boxes, password masking, single-select, multi-select, and confirm prompts.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/terminal_prompt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/terminal_prompt.html)
 
 [Repository](https://github.com/titanomachy/terminal-prompt) · [Manifest](https://github.com/titanomachy/terminal-prompt/blob/HEAD/terminal_prompt.nimble)
 

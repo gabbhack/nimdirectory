@@ -2,7 +2,7 @@
 
 > wrapper for communicating with InfluxDB over the REST interface
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/influx.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/influx.html)
 
 [Repository](https://github.com/samdmarshall/influx.nim) · [Manifest](https://github.com/samdmarshall/influx.nim/blob/HEAD/influx.nimble)
 

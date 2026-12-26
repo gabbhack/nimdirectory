@@ -2,7 +2,7 @@
 
 > Display interactive scrollable text (less-like)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lesster.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lesster.html)
 
 [Repository](https://github.com/telatin/lesster) · [Manifest](https://github.com/telatin/lesster/blob/HEAD/lesster.nimble) · [Website](https://telatin.github.io/lesster)
 

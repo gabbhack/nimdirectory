@@ -2,7 +2,7 @@
 
 > Event Based Programming for Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mc_events.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mc_events.html)
 
 [Repository](https://github.com/MerosCrypto/mc_events)
 

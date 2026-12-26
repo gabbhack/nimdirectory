@@ -2,7 +2,7 @@
 
 > prestodb simple connector
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/db_presto.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/db_presto.html)
 
 [Repository](https://github.com/Bennyelg/nimPresto) · [Manifest](https://github.com/Bennyelg/nimPresto/blob/HEAD/db_presto.nimble)
 

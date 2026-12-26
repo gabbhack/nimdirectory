@@ -2,7 +2,7 @@
 
 > Puyo Puyo and Nazo Puyo Application
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pon2.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pon2.html)
 
 [Repository](https://github.com/24ik/pon2) · [Manifest](https://github.com/24ik/pon2/blob/HEAD/pon2.nimble) · [Website](https://github.com/izumiya-keisuke/pon2)
 

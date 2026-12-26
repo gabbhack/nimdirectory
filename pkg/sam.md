@@ -2,7 +2,7 @@
 
 > Fast and just works JSON-Binding for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sam.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sam.html)
 
 [Repository](https://github.com/OpenSystemsLab/sam.nim) · [Manifest](https://github.com/OpenSystemsLab/sam.nim/blob/HEAD/sam.nimble)
 

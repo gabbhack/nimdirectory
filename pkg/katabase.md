@@ -2,7 +2,7 @@
 
 > Simple but flexible and powerfull ORM for Nim language. Currently support MySql/MariaDb, SqLite and PostgreSql
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/katabase.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/katabase.html)
 
 [Repository](https://github.com/zendbit/katabase) · [Manifest](https://github.com/zendbit/katabase/blob/HEAD/katabase.nimble)
 

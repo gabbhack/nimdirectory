@@ -2,7 +2,7 @@
 
 > A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sandwall.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sandwall.html)
 
 [Repository](https://github.com/capocasa/sandwall) · [Manifest](https://github.com/capocasa/sandwall/blob/HEAD/sandwall.nimble)
 

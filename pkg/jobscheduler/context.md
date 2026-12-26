@@ -2,7 +2,7 @@
 
 > A cross platform jobscheduler app made using Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jobscheduler.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jobscheduler.html)
 
 [Repository](https://github.com/YesDrX/nim-jobscheduler) · [Manifest](https://github.com/YesDrX/nim-jobscheduler/blob/HEAD/jobscheduler.nimble)
 

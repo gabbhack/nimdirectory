@@ -2,7 +2,7 @@
 
 > A Toy Shell Application
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nish.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nish.html)
 
 [Repository](https://github.com/owlinux1000/nish)
 

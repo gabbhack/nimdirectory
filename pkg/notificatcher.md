@@ -2,7 +2,7 @@
 
 > Small program to grab notifications from freedesktop and output them according to a format
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/notificatcher.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/notificatcher.html)
 
 [Repository](https://github.com/PMunch/notificatcher) · [Manifest](https://github.com/PMunch/notificatcher/blob/HEAD/notificatcher.nimble)
 

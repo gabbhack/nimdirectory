@@ -2,7 +2,7 @@
 
 > Language Server Protocol implementation for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimlsp.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimlsp.html)
 
 [Repository](https://github.com/PMunch/nimlsp) · [Manifest](https://github.com/PMunch/nimlsp/blob/HEAD/nimlsp.nimble)
 

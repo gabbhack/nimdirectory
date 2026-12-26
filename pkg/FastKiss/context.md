@@ -2,7 +2,7 @@
 
 > FastCGI Web Framework for Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/FastKiss.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/FastKiss.html)
 
 [Repository](https://github.com/mrhdias/fastkiss) · [Manifest](https://github.com/mrhdias/fastkiss/blob/HEAD/fastkiss.nimble)
 

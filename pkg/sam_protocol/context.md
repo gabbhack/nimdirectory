@@ -2,7 +2,7 @@
 
 > I2P SAM Protocol without any IO
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sam_protocol.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sam_protocol.html)
 
 [Repository](https://github.com/gabbhack/sam_protocol) · [Manifest](https://github.com/gabbhack/sam_protocol/blob/HEAD/sam_protocol.nimble) · [External documentation](https://gabb.eu.org/sam_protocol)
 

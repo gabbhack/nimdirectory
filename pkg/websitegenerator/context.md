@@ -2,7 +2,7 @@
 
 > Static html and css generator.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/websitegenerator.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/websitegenerator.html)
 
 [Repository](https://github.com/nirokay/WebsiteGenerator) · [Manifest](https://github.com/nirokay/WebsiteGenerator/blob/HEAD/websitegenerator.nimble) · [Website](https://github.com/nirokay/websitegenerator) · [External documentation](https://nirokay.github.io/nim-docs/websitegenerator/websitegenerator.html)
 

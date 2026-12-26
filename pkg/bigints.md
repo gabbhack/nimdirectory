@@ -2,7 +2,7 @@
 
 > Arbitrary-precision integers
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bigints.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bigints.html)
 
 [Repository](https://github.com/nim-lang/bigints) · [Manifest](https://github.com/nim-lang/bigints/blob/HEAD/bigints.nimble)
 

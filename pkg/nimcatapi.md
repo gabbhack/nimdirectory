@@ -2,7 +2,7 @@
 
 > nimcatapi is a library that lets you easily request images from thecatapi and/or thedogapi.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimcatapi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimcatapi.html)
 
 [Repository](https://github.com/nirokay/nimcatapi) · [Manifest](https://github.com/nirokay/nimcatapi/blob/HEAD/nimcatapi.nimble) · [External documentation](https://nirokay.github.io/nim-docs/nimcatapi/nimcatapi.html)
 

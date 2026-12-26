@@ -2,7 +2,7 @@
 
 > Internationalization at Compile Time for Nim. Macro to translate unmodified code from 1 INI file. NimScript compatible.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimterlingua.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimterlingua.html)
 
 [Repository](https://github.com/juancarlospaco/nim-nimterlingua) · [Manifest](https://github.com/juancarlospaco/nim-nimterlingua/blob/HEAD/nimterlingua.nimble) · [Website](https://github.com/juancarlospaco/nim-internimgua)
 

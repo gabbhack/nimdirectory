@@ -2,7 +2,7 @@
 
 > Hot reloading for development of applications in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fox.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fox.html)
 
 [Repository](https://github.com/navid-m/fox) · [Manifest](https://github.com/navid-m/fox/blob/HEAD/fox.nimble)
 

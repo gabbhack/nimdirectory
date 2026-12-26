@@ -2,7 +2,7 @@
 
 > Nim bindings for the LLVM-C API 23.1.1
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/llvnim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/llvnim.html)
 
 [Repository](https://github.com/xlebore3o4ka/llvnim23) · [Manifest](https://github.com/xlebore3o4ka/llvnim23/blob/HEAD/llvnim.nimble)
 

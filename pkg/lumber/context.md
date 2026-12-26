@@ -2,7 +2,7 @@
 
 > A JSON logger and prettifier CLI
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lumber.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lumber.html)
 
 [Repository](https://github.com/cryo2010/nim-lumber) · [Manifest](https://github.com/cryo2010/nim-lumber/blob/HEAD/lumber.nimble)
 

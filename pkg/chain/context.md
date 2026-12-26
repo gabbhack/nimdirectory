@@ -2,7 +2,7 @@
 
 > Nim's function chaining and method cascading
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/chain.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/chain.html)
 
 [Repository](https://github.com/khchen/chain) · [Manifest](https://github.com/khchen/chain/blob/HEAD/chain.nimble)
 

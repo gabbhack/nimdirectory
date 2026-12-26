@@ -2,7 +2,7 @@
 
 > A sugary for loop with syntax for typechecking loop variables
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/foreach.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/foreach.html)
 
 [Repository](https://github.com/disruptek/foreach) · [Manifest](https://github.com/disruptek/foreach/blob/HEAD/foreach.nimble)
 

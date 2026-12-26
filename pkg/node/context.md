@@ -2,7 +2,7 @@
 
 > Library for async programming and communication. This Library uses a future/promise, non-blocking I/O model based on libuv.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/node.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/node.html)
 
 [Repository](https://github.com/tulayang/nimnode) · [Manifest](https://github.com/tulayang/nimnode/blob/HEAD/node.nimble) · [Website](https://tulayang.github.io/node/)
 

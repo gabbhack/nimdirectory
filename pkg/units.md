@@ -2,7 +2,7 @@
 
 > Statically-typed quantity units.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/units.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/units.html)
 
 [Repository](https://github.com/Udiknedormin/NimUnits) · [Manifest](https://github.com/Udiknedormin/NimUnits/blob/HEAD/units.nimble)
 

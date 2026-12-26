@@ -2,7 +2,7 @@
 
 > Amazon Simple Storage Service (AWS S3) basic API support.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/awsS3.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/awsS3.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_awsS3) · [Manifest](https://github.com/ThomasTJdev/nim_awsS3/blob/HEAD/awsS3.nimble)
 

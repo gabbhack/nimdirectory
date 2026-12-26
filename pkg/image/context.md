@@ -2,7 +2,7 @@
 
 > Pure-Nim image encoders/decoders supporting PNG, JPEG, TIFF, WebP, GIF, OpenEXR, BMP, HEIF/HEIC and RAW formats
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/image.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/image.html)
 
 [Repository](https://github.com/nimbase/image) · [Manifest](https://github.com/nimbase/image/blob/HEAD/image.nimble)
 

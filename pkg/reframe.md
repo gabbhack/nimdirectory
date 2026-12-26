@@ -2,7 +2,7 @@
 
 > Tools for working with re-frame ClojureScript projects
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/reframe.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/reframe.html)
 
 [Repository](https://github.com/rosado/reframe.nim) · [Manifest](https://github.com/rosado/reframe.nim/blob/HEAD/reframe.nimble)
 

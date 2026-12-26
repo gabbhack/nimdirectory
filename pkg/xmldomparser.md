@@ -2,7 +2,7 @@
 
 > Parses an XML Document into a XML DOM Document representation.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/xmldomparser.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/xmldomparser.html)
 
 [Repository](https://github.com/nim-lang/graveyard) · [Manifest](https://github.com/nim-lang/graveyard/blob/HEAD/xmldomparser/xmldomparser.nimble) · [Website](https://github.com/nim-lang/graveyard/tree/master/xmldomparser)
 

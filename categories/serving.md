@@ -1,7 +1,7 @@
 # serving packages
 
-1 packages · 0 active GitHub repositories in 90 days · 2026-12-25 UTC
+1 packages · 0 active GitHub repositories in 90 days · 2026-12-26 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [serverly](https://nimble.eu.org/pkg/serverly.md): HTTP serving made eazy · stable v1.0.0 · Nim >= 2.2.0
+- [serverly](https://nimble.eu.org/pkg/serverly.md): HTTP serving made eazy

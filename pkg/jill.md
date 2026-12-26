@@ -2,7 +2,7 @@
 
 > Jill is a Nimish high-level interface to the Jack Audio Connection Kit.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jill.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jill.html)
 
 [Repository](https://github.com/capocasa/jill) · [Manifest](https://github.com/capocasa/jill/blob/HEAD/jill.nimble)
 

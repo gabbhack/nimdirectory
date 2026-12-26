@@ -2,7 +2,7 @@
 
 > Bindings to BearSSL library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bearssl.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bearssl.html)
 
 [Repository](https://github.com/status-im/nim-bearssl) · [Manifest](https://github.com/status-im/nim-bearssl/blob/HEAD/bearssl.nimble)
 

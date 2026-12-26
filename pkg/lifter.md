@@ -2,7 +2,7 @@
 
 > Lifts compile-time object to AST
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lifter.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lifter.html)
 
 [Repository](https://github.com/thing-king/lifter) · [Manifest](https://github.com/thing-king/lifter/blob/HEAD/lifter.nimble)
 

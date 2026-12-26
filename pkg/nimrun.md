@@ -2,7 +2,7 @@
 
 > Shebang frontend for running nim code as scripts. Does not require .nim extensions.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimrun.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimrun.html)
 
 [Repository](https://github.com/lee-b/nimrun) · [Manifest](https://github.com/lee-b/nimrun/blob/HEAD/nimrun.nimble)
 

@@ -2,7 +2,7 @@
 
 > Webp encoder and decoder bindings for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimwebp.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimwebp.html)
 
 [Repository](https://github.com/Tormund/nimwebp) · [Manifest](https://github.com/Tormund/nimwebp/blob/HEAD/nimwebp.nimble) · [Website](https://github.com/tormund/nimwebp)
 

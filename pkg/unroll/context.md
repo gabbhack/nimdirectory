@@ -2,7 +2,7 @@
 
 > unroll for-loops (and map into seq/array) at compile-time in nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unroll.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unroll.html)
 
 [Repository](https://github.com/choltreppe/unroll) · [Manifest](https://github.com/choltreppe/unroll/blob/HEAD/unroll.nimble)
 

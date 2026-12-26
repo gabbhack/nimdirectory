@@ -2,7 +2,7 @@
 
 > I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bearssl_tls.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bearssl_tls.html)
 
 [Repository](https://github.com/zystem/nim-bearssl-tls) · [Manifest](https://github.com/zystem/nim-bearssl-tls/blob/HEAD/bearssl_tls.nimble)
 

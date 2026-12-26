@@ -2,7 +2,7 @@
 
 > Python interpreter implemented in Nim, supporting JS backends
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/NPython.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/NPython.html)
 
 [Repository](https://github.com/nimpylib/npython) · [Manifest](https://github.com/nimpylib/npython/blob/HEAD/npython.nimble) · [Website](https://play.nimpylib.org/) · [External documentation](https://npython.nimpylib.org/)
 

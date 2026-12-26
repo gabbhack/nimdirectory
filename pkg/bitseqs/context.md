@@ -2,7 +2,7 @@
 
 > Utility for a bit manipulation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bitseqs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bitseqs.html)
 
 [Repository](https://github.com/adokitkat/bitseqs) · [Manifest](https://github.com/adokitkat/bitseqs/blob/HEAD/bitseqs.nimble) · [Website](https://github.com/adokitkat/bitfields)
 

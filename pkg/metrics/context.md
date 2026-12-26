@@ -2,7 +2,7 @@
 
 > Nim metrics client library supporting the Prometheus monitoring toolkit
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/metrics.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/metrics.html)
 
 [Repository](https://github.com/status-im/nim-metrics) · [Manifest](https://github.com/status-im/nim-metrics/blob/HEAD/metrics.nimble)
 

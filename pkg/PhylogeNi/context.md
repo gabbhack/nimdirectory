@@ -2,7 +2,7 @@
 
 > A library with some basic functions for working with phylogenetic trees.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/PhylogeNi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/PhylogeNi.html)
 
 [Repository](https://github.com/kerrycobb/PhylogeNi) · [Manifest](https://github.com/kerrycobb/PhylogeNi/blob/HEAD/phylogeni.nimble) · [External documentation](https://kerrycobb.github.io/PhylogeNi/)
 

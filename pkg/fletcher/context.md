@@ -2,7 +2,7 @@
 
 > Implementation of the Fletcher checksum algorithm.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/fletcher.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fletcher.html)
 
 [Repository](https://github.com/theAkito/nim-fletcher) · [Manifest](https://github.com/theAkito/nim-fletcher/blob/HEAD/fletcher.nimble) · [Website](https://github.com/Akito13/nim-fletcher)
 

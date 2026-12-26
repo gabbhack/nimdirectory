@@ -2,7 +2,7 @@
 
 > Game Engine
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/alasgar.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/alasgar.html)
 
 [Repository](https://github.com/abisxir/alasgar) · [Manifest](https://github.com/abisxir/alasgar/blob/HEAD/alasgar.nimble)
 

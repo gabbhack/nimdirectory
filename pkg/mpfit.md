@@ -2,7 +2,7 @@
 
 > A wrapper for the cMPFIT non-linear least squares fitting library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mpfit.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mpfit.html)
 
 [Repository](https://github.com/Vindaar/nim-mpfit) · [Manifest](https://github.com/Vindaar/nim-mpfit/blob/HEAD/mpfit.nimble)
 

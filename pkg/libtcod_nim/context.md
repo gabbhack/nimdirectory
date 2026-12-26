@@ -2,7 +2,7 @@
 
 > Wrapper of the libtcod library for the Nim language.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libtcod_nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/libtcod_nim.html)
 
 [Repository](https://github.com/Vladar4/libtcod_nim) · [Manifest](https://github.com/Vladar4/libtcod_nim/blob/HEAD/libtcod.nimble)
 

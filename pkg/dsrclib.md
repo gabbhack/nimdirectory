@@ -2,7 +2,7 @@
 
 > Cross-platform memory profiler
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dsrclib.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dsrclib.html)
 
 [Repository](https://github.com/quadram-institute-bioscience/dsrclib) · [Manifest](https://github.com/quadram-institute-bioscience/dsrclib/blob/HEAD/dsrclib.nimble)
 

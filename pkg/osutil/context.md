@@ -2,7 +2,7 @@
 
 > OS Utils for Nim, simple tiny but useful procs for OS. Turn Display OFF and set Process Name.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/osutil.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/osutil.html)
 
 [Repository](https://github.com/juancarlospaco/nim-osutil) · [Manifest](https://github.com/juancarlospaco/nim-osutil/blob/HEAD/osutil.nimble)
 

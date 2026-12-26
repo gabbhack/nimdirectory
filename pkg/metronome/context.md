@@ -2,7 +2,7 @@
 
 > Metronome is a Nim library for time-based job scheduling supporting cron jobs, systemd-style timers, interval-based timers, and one-shot tasks.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/metronome.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/metronome.html)
 
 [Repository](https://github.com/titanomachy/Metronome) · [Manifest](https://github.com/titanomachy/Metronome/blob/HEAD/metronome.nimble) · [External documentation](https://titanomachy.github.io/Metronome/metronome.html)
 

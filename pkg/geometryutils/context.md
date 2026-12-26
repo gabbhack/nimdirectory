@@ -2,7 +2,7 @@
 
 > A collection of geometry utilities for nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/geometryutils.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/geometryutils.html)
 
 [Repository](https://github.com/pseudo-random/geometryutils) · [Manifest](https://github.com/pseudo-random/geometryutils/blob/HEAD/geometryutils.nimble)
 

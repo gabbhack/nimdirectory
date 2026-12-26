@@ -2,7 +2,7 @@
 
 > Bindings for Miniz lib.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/miniz.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/miniz.html)
 
 [Repository](https://github.com/treeform/miniz) · [Manifest](https://github.com/treeform/miniz/blob/HEAD/miniz.nimble)
 

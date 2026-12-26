@@ -2,7 +2,7 @@
 
 > Zod-style schema validation and parsing for untrusted data
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bouncer.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bouncer.html)
 
 [Repository](https://github.com/DelfinVT-uwu/bouncer) · [Manifest](https://github.com/DelfinVT-uwu/bouncer/blob/HEAD/bouncer.nimble)
 

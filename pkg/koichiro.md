@@ -2,7 +2,7 @@
 
 > Annotation-driven static memory-safety checker for C and C++.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
 
 [Repository](https://github.com/puffball1567/koichiro) · [Manifest](https://github.com/puffball1567/koichiro/blob/HEAD/koichiro.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install koichiro` · Atlas: `atlas use koichiro`
 - Development manifest: 0.5.6
 - Requires Nim: >= 2.2.0
 - Last commit date: 2026-12-25
-- Stars: 4
+- Stars: 5
 - Documentation: unavailable
 
 Tags: [static-analysis](https://nimble.eu.org/categories/static-analysis.md), [memory-safety](https://nimble.eu.org/categories/memory-safety.md), [c](https://nimble.eu.org/categories/c.md), [cpp](https://nimble.eu.org/categories/cpp.md), [cli](https://nimble.eu.org/categories/cli.md)

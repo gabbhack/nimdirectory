@@ -2,7 +2,7 @@
 
 > Nim wrapper around the ngtcp2 library
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ngtcp2.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ngtcp2.html)
 
 **Archived repository.**
 

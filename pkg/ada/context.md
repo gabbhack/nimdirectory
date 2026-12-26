@@ -2,7 +2,7 @@
 
 > High-level Nim wrapper over ada-url, a high-performance, spec-compliant WHATWG URL parser written in C++.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ada.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ada.html)
 
 **Archived repository.**
 

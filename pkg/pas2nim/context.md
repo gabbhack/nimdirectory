@@ -2,7 +2,7 @@
 
 > pas2nim is a tool to translate Pascal code to Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pas2nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pas2nim.html)
 
 [Repository](https://github.com/nim-lang/pas2nim)
 

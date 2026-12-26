@@ -2,7 +2,7 @@
 
 > Cucumber Wire server for Nim step definitions
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cucumber_nim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cucumber_nim.html)
 
 [Repository](https://github.com/somenoe/cucumber-nim) · [Manifest](https://github.com/somenoe/cucumber-nim/blob/HEAD/cucumber_nim.nimble)
 

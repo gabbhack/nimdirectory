@@ -2,7 +2,7 @@
 
 > Typed HTML5 element data and builder for structured HTML
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/html.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/html.html)
 
 [Repository](https://github.com/thing-king/html) · [Manifest](https://github.com/thing-king/html/blob/HEAD/html.nimble)
 

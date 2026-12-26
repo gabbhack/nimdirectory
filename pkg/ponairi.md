@@ -2,7 +2,7 @@
 
 > Simple ORM for SQLite that can perform CRUD operations
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ponairi.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ponairi.html)
 
 [Repository](https://github.com/ire4ever1190/ponairi) · [Manifest](https://github.com/ire4ever1190/ponairi/blob/HEAD/ponairi.nimble) · [External documentation](https://tempdocs.netlify.app/ponairi/stable)
 

@@ -2,7 +2,7 @@
 
 > psutil is a cross-platform library for retrieving information on running processes and system utilization (CPU, memory, disks, network). Since 2018 maintained by Juan Carlos because was abandoned.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/psutil.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/psutil.html)
 
 [Repository](https://github.com/juancarlospaco/psutil-nim) · [Manifest](https://github.com/juancarlospaco/psutil-nim/blob/HEAD/psutil.nimble) · [Website](https://github.com/johnscillieri/psutil-nim)
 

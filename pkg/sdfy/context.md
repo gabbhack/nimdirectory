@@ -2,7 +2,7 @@
 
 > A package implementing signed distance functions
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sdfy.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sdfy.html)
 
 [Repository](https://github.com/elcritch/sdfy) · [Manifest](https://github.com/elcritch/sdfy/blob/HEAD/sdfy.nimble)
 

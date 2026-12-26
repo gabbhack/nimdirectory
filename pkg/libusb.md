@@ -2,7 +2,7 @@
 
 > Bindings for libusb, the cross-platform user library to access USB devices.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/libusb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/libusb.html)
 
 [Repository](https://github.com/nimious/libusb) · [Manifest](https://github.com/nimious/libusb/blob/HEAD/libusb.nimble)
 

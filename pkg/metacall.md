@@ -2,7 +2,7 @@
 
 > A library for interoperability between Nim and multiple programming languages
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/metacall.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/metacall.html)
 
 [Repository](https://github.com/metacall/core) · [Manifest](https://github.com/metacall/core/blob/HEAD/source/ports/nim_port/metacall.nimble) · [Website](https://metacall.io/) · [External documentation](https://github.com/metacall/core/blob/develop/source/ports/nim_port/README.md)
 

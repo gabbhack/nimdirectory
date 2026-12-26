@@ -2,7 +2,7 @@
 
 > Nim library to get/set a hostname
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/hostname.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/hostname.html)
 
 [Repository](https://github.com/rominf/nim-hostname) · [Manifest](https://github.com/rominf/nim-hostname/blob/HEAD/hostname.nimble)
 

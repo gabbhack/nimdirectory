@@ -2,7 +2,7 @@
 
 > A command lined based text editor inspired by vi/vim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/moe.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/moe.html)
 
 [Repository](https://github.com/fox0430/moe) · [Manifest](https://github.com/fox0430/moe/blob/HEAD/moe.nimble)
 

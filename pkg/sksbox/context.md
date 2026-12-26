@@ -2,7 +2,7 @@
 
 > A native-nim implementaton of the sBOX generic container format.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sksbox.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sksbox.html)
 
 [Repository](https://github.com/Skrylar/sksbox) · [Manifest](https://github.com/Skrylar/sksbox/blob/HEAD/sksbox.nimble)
 

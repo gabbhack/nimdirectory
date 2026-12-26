@@ -2,7 +2,7 @@
 
 > Easy and fast generator for valid json in nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/json_builder.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/json_builder.html)
 
 [Repository](https://github.com/undecided/json_builder) · [Manifest](https://github.com/undecided/json_builder/blob/HEAD/json_builder.nimble)
 

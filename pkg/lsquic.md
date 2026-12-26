@@ -2,7 +2,7 @@
 
 > Nim wrapper around lsquic with a Chronos-based async API
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lsquic.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lsquic.html)
 
 [Repository](https://github.com/iftech/nim-lsquic) · [Manifest](https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic.nimble) · [Website](https://github.com/vacp2p/nim-lsquic)
 

@@ -2,7 +2,7 @@
 
 > Self-hosted newsletter, drip, and transactional email system
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimletter.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimletter.html)
 
 [Repository](https://github.com/ThomasTJdev/nimletter) · [Manifest](https://github.com/ThomasTJdev/nimletter/blob/HEAD/nimletter.nimble)
 

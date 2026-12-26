@@ -2,7 +2,7 @@
 
 > encoded kmer library for fast operations on kmers up to 31
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kmer.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/kmer.html)
 
 [Repository](https://github.com/brentp/nim-kmer) · [Manifest](https://github.com/brentp/nim-kmer/blob/HEAD/kmer.nimble)
 

@@ -2,7 +2,7 @@
 
 > Opinionated code formatter
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nph.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nph.html)
 
 [Repository](https://github.com/arnetheduck/nph) · [Manifest](https://github.com/arnetheduck/nph/blob/HEAD/nph.nimble)
 

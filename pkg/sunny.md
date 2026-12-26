@@ -2,7 +2,7 @@
 
 > JSON in Nim with Go-like field tags
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sunny.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sunny.html)
 
 [Repository](https://github.com/guzba/sunny) · [Manifest](https://github.com/guzba/sunny/blob/HEAD/sunny.nimble)
 

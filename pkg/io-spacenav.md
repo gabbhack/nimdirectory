@@ -2,7 +2,7 @@
 
 > Obsolete - please use spacenav instead!
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/io-spacenav.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/io-spacenav.html)
 
 [Repository](https://github.com/nimious/spacenav) · [Manifest](https://github.com/nimious/spacenav/blob/HEAD/spacenav.nimble) · [Website](https://github.com/nimious/io-spacenav)
 

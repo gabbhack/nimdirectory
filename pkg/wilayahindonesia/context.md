@@ -2,7 +2,7 @@
 
 > Library data wilayah indonesia
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wilayahindonesia.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/wilayahindonesia.html)
 
 [Repository](https://github.com/nekoding/wilayahindonesia-nim) · [Manifest](https://github.com/nekoding/wilayahindonesia-nim/blob/HEAD/wilayahindonesia.nimble)
 

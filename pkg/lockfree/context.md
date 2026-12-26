@@ -2,7 +2,7 @@
 
 > Lock-free queues, SMR, and managed-payload types for Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lockfree.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lockfree.html)
 
 [Repository](https://github.com/elijahr/lockfree) · [Manifest](https://github.com/elijahr/lockfree/blob/HEAD/lockfree.nimble)
 

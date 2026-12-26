@@ -2,7 +2,7 @@
 
 > A high-level, minimal, opinionated windowing library written in Nim.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/surfer.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/surfer.html)
 
 [Repository](https://github.com/nim-windowing/surfer) · [Manifest](https://github.com/nim-windowing/surfer/blob/HEAD/surfer.nimble)
 

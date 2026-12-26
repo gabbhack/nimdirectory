@@ -2,7 +2,7 @@
 
 > fork of jsony for use in applications
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/holo_json.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/holo_json.html)
 
 [Repository](https://github.com/holo-nim/holo-json) · [Manifest](https://github.com/holo-nim/holo-json/blob/HEAD/holo_json.nimble)
 

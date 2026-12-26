@@ -2,7 +2,7 @@
 
 > A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vortex.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/vortex.html)
 
 [Repository](https://github.com/cryo2010/nim-vortex) · [Manifest](https://github.com/cryo2010/nim-vortex/blob/HEAD/vortex.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install vortex` · Atlas: `atlas use vortex`
 - Latest tag: v0.5.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-25
+- Last commit date: 2026-12-26
 - Stars: 2
 - Documentation: unavailable
 
@@ -36,7 +36,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## API and examples
 
-[README examples (50)](https://nimble.eu.org/examples/vortex.md)
+[README examples (51)](https://nimble.eu.org/examples/vortex.md)
 
 [Metadata and builds](https://nimble.eu.org/api/v1/packages/vortex.json) · [versions](https://nimble.eu.org/api/v1/packages/vortex/versions.json) · [symbols](https://nimble.eu.org/api/v1/packages/vortex/symbols.json) · [examples](https://nimble.eu.org/api/v1/packages/vortex/examples.json) · [dependencies](https://nimble.eu.org/api/v1/packages/vortex/dependencies.json) · [statistics](https://nimble.eu.org/api/v1/packages/vortex/statistics.json)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[vortex](https://nimble.eu.org/pkg/vortex.md) | Selected | v0.5.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | Selected | v0.5.0 | >= 2.2.10 | MIT | 2026-12-26 | 0
 [navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [websocket](https://nimble.eu.org/pkg/websocket.md) | #http | v0.5.2 | >= 0.13.0 | MIT | 2022-12-04 | 4
@@ -336,6 +336,12 @@ app.serve(8080)
 For a single handler with no routing, pass it straight to newVortex:
 newVortex(handler).serve(8080).
 
+End a server you started with close(). Dropping the last reference to it does
+not stop it: it goes on serving and is never freed. If a process starts and
+closes servers over and over, build it with -d:useMalloc: Nim's default
+allocator does not return the heap of a thread that has ended, which is some MB
+for each start and close.
+
 Usage
 
 Config
@@ -383,6 +389,9 @@ on a tie the server prefers br, then zstd, then gzip. A blocking: body negotiate
 
 The inbound direction is opt-in with config.decompressRequest: a request
 whose Content-Encoding is gzip, br, or zstd is transparently decoded into req.body.
+Streaming routes (streaming = true) are not decoded: req.onBody, req.stream and
+req.read give the encoded bytes, with Content-Encoding still in the request headers,
+so the handler decodes them and bounds the decoded size itself.
 
 var config = initVortexConfig()
 config.compress = true              # Enables response compression
@@ -622,6 +631,8 @@ endpoint cannot back up the whole server. Keep blocking: bodies bounded and
 give them their own timeouts: Nim cannot cancel a running thread, so a body
 that never returns holds its worker until shutdown, where shutdownHardTimeout
 (default shutdownGrace + 5 seconds) detaches it rather than hanging close.
+The pool keeps taking work while the server drains, so a request in flight at a
+stop request can finish, blocking calls included, within shutdownGrace.
 
 Only value data may cross to the worker. A ref, ptr, or closure (or a
 value that has one nested in a field, e.g. an object with a ref field) is
@@ -660,6 +671,47 @@ catchable under the default --panics:off) cannot fail a future, so it arrives
 as a BlockingDefectError whose message names the Defect
 ("AssertionDefect: ..."), followed by a Stack trace: line and the trace (a
 full trace on a debug build, the raise site only with stack traces off).
+
+If the request is over when the handler reaches this awaitable req.blocking,
+the block does not run and the line raises RequestGoneError. There are two
+ways to get there, and the error's answered field tells them apart:
+
+- The client left (answered is false): it disconnected, or its HTTP/2 or
+HTTP/3 stream was reset. Uncaught, the error unwinds the handler, so each
+finally runs, and sends and logs nothing.
+
+- The response is already complete (answered is true): res.send,
+res.finish, res.abort or res.sendFile came first, or a sendHead for a
+HEAD request. This holds whatever the response's size, however much of it is
+still being written, and if the client leaves before the rest is out. A
+sendFile counts from the call, whether it ends as the file, a 404 or a
+503 from a full worker pool. Uncaught, it is also logged (at most one line every few
+seconds per loop thread), because work you meant to do was dropped. Do worker
+work before answering, or run it on a thread of your own.
+
+A response that is still open (sendHead, then req.blocking, then write)
+may use it freely. Do not retry on RequestGoneError: a request that is over
+stays over, so every further call raises it again.
+
+proc upload(req: Request, res: Response) {.async.} =
+  let tmp = openTemp()
+  try:
+    while true:
+      let chunk = await req.read()
+      if chunk.len == 0: break
+      tmp.write(chunk)
+    if not req.bodyComplete:           # "" also means the body was cut short
+      res.send(Http400, "incomplete upload")   # no-op if the client left
+      return
+    let path = tmp.path
+    let digest = req.blocking(path):   # RequestGoneError if the client left
+      sha256File(path)
+    res.send(Http200, digest)
+  finally:
+    tmp.remove()                       # runs either way
+
+A request that goes away once the block was dispatched does not interrupt it:
+the block runs to its end and its result comes back as usual.
 
 An async handler does not have to answer before its future completes. It can
 hand res to a task it does not await (an asyncChecked or asyncSpawned
@@ -749,7 +801,7 @@ req.params | PathParams | all router path parameters
 
 req.param(name) | string | one router path parameter; "" if absent
 
-req.isAlive | bool | connection/stream still open; loop-thread only (false from another thread, except inside blocking:, where the connection is pinned). The other accessors follow the same rule: off the loop thread and outside the blocking: body that owns the request (a kept handle answered later, or a thread your application owns) there is no request snapshot to read, so they return their defaults rather than race the loop: "" for req.header/req.path/req.body/req.param/req.clientCertSubject, 0 for req.contentLength, HttpGet for req.method (so the method reads as GET there), false for req.isSecure/req.isWebSocketUpgrade, an empty req.url/req.query/req.params, {} for req.json, and true for res.responded (inside the blocking: body, its own res.responded reads whether the body has answered yet). The calls that write loop-owned state do nothing on any thread but the loop's, the blocking: body included: req.setParams/req.onBody/req.acceptWebSocket/req.decodeRequestBody are no-ops, and res.headers/res.trailers hand back a scratch table whose writes are discarded (from the blocking: body's own res it asserts with assertions on, the default and -d:release included, which fails the body: a 500 in the blocking: form, a BlockingDefectError at the await in the awaitable one; with assertions off, -d:danger or --assertions:off, the write is dropped; pass headers to send there)
+req.isAlive | bool | connection/stream still open; loop-thread only (false from another thread, except inside blocking:, where the connection is pinned). The other accessors follow the same rule: off the loop thread and outside the blocking: body that owns the request (a kept handle answered later, or a thread your application owns) there is no request snapshot to read, so they return their defaults rather than race the loop: "" for req.header/req.path/req.body/req.param/req.clientCertSubject, 0 for req.contentLength, HttpGet for req.method (so the method reads as GET there), false for req.isSecure/req.isWebSocketUpgrade/req.bodyComplete, an empty req.url/req.query/req.params, {} for req.json, and true for res.responded (inside the blocking: body, its own res.responded reads whether the body has answered yet). The calls that write loop-owned state do nothing on any thread but the loop's, the blocking: body included: req.setParams/req.onBody/req.acceptWebSocket/req.decodeRequestBody are no-ops, and res.headers/res.trailers hand back a scratch table whose writes are discarded (from the blocking: body's own res it asserts with assertions on, the default and -d:release included, which fails the body: a 500 in the blocking: form, a BlockingDefectError at the await in the awaitable one; with assertions off, -d:danger or --assertions:off, the write is dropped; pass headers to send there)
 
 req.response | Response | the paired write half
 
@@ -772,6 +824,8 @@ req.stream(chunk, last): body | template | consume the request body chunk by chu
 req.doAsync: body | template | run an {.async.} body on the loop thread (async adapter)
 
 req.read() | Future[string] | pull the next request-body chunk (async adapter; see Upload)
+
+req.bodyComplete | bool | did the whole body really arrive? Check it before storing or acknowledging a streamed upload: false when the client left or the body was otherwise cut short, and whenever the answer is not known (see Upload)
 
 import std/[strutils, tables]
 
@@ -1111,7 +1165,11 @@ body incrementally via req.onBody:
 proc upload(req: Request, res: Response) =
   req.onBody proc(chunk: openArray[char], last: bool) =
     sink(chunk)                     # write to disk, hash, proxy, ...
-    if last: res.send(Http200, "ok")
+    if last:
+      if req.bodyComplete:
+        commit()
+        res.send(Http200, "ok")
+      else: discardPartial()        # the client went away partway through
 
 var app = newVortex()
 app.post("/upload", upload, streaming = true)
@@ -1119,7 +1177,43 @@ app.serve(8080)                     # serve wires the streaming predicate for yo
 
 (If you build the server by hand instead of app.serve, pass
 router.streamPredicate to newVortex so the loop dispatches streaming routes
-early.)
+early. Without it the handler still works, but runs once the whole body has been
+buffered, and its sink gets the body in one call.) A streaming get route also
+serves HEAD as a streaming route.
+
+Register one sink per request. It may be registered late, after an await or
+from a timer: it is given what has already arrived at once. A second sink
+registered partway gets only the rest of the body, and one registered when the
+body has already been read, or after the request is gone or answered, gets a
+single empty last call; req.bodyComplete is false in both. Taking over from a
+sink that had not acknowledged everything (req.read, or manualAck) forgives
+that debt, so req.onBody with an empty body is how to discard the rest.
+
+A handler may answer before the whole body is in (a 403, a 413). The response is
+sent at once, the reader ends with req.bodyComplete false, and the rest of the
+upload is discarded: over HTTP/1.1 the connection then closes, over HTTP/2 and
+HTTP/3 only that stream is stopped. To keep an HTTP/1.1 connection alive, read
+the body to its end before answering.
+
+Check req.bodyComplete before you store or acknowledge an upload. The end
+of the body is always signalled (last = true, or "" from req.read()), so
+that a waiting handler is released, and that includes a body that was cut short:
+the client disconnected or reset the stream, bodyTimeout expired, the framing
+was malformed or the declared length did not match, or the server shut down.
+req.bodyComplete is true only when the body really ended. The answer holds:
+
+- in a sync onBody / req.stream callback: in every call, the last one
+included. Read it there; once the request is gone it reads false.
+
+- in an async handler: until the handler returns, also after the client has gone.
+A body that arrived whole before the disconnect stays true, even while you are
+still draining queued chunks.
+
+- inside req.blocking:: the value when the block was dispatched.
+
+- on a buffered route: true, except in a sink that was not given the body (above).
+
+When it cannot know (later than that, or on another thread) it reports false.
 
 The req.stream template is the inbound mirror of res.stream: its block runs
 per chunk. If the block raises, a streamed response already in progress is
@@ -1128,16 +1222,21 @@ errors in the block and send a status yourself:
 
 req.stream(chunk, last):        # sync: `last` marks the final chunk
   sink(chunk)
-  if last: res.send(Http200, "ok")
+  if last:
+    if req.bodyComplete: res.send(Http200, "ok")
+    else: discardPartial()
 
 With an async adapter the pull-loop form drops last and auto-acks with an
 empty 200 on a clean exit, unless the handler responded from inside the
 block (a res.send(Http201, id)/4xx inside wins), or the block raises (then
-500, never 200):
+500, never 200). A truncated body ends the loop without the 200 and without
+raising, since a client going away is not a server fault:
 
 proc upload(req: Request, res: Response) {.async.} =
   req.stream(chunk):
     await save(chunk)            # -> empty 200 on success
+  if not req.bodyComplete:       # cut short: no 200 was sent
+    await discardPartial()
 
 app.post("/upload", upload, streaming = true)
 
@@ -1150,7 +1249,7 @@ streaming = true: anywhere else they see an empty body, and req.stream(chunk)
 then acknowledges the upload with an empty 200.
 
 Streaming works on HTTP/1.1 (Content-Length and chunked), HTTP/2, and HTTP/3 (last is true on
-the final chunk). Ordinary routes are unchanged and still get req.body; the
+the final call, which comes once). Ordinary routes are unchanged and still get req.body; the
 streamRoute predicate is only consulted when set, so a server with no streaming
 routes keeps the buffered fast path at zero cost.
 
@@ -1259,6 +1358,12 @@ backpressure (with assertions off, -d:danger or --assertions:off, they do
 nothing and return false). Hand the payload to the loop thread and send it there.
 req.lastEventId gives the Last-Event-ID a client echoes on reconnect.
 
+Send a heartbeat on a stream that can go quiet, every 15 to 30 seconds say. Over
+HTTP/1.1 a client that closes its connection normally looks the same as one that
+has only finished sending and still reads, so an idle stream stays open, with
+s.alive true, until the next write finds the client gone. No timeout ends it
+either: writeTimeout runs only while output is waiting.
+
 An empty data is emitted as two empty data: fields, so a payload-free event
 still dispatches: a client appends an LF per data: field and strips one
 trailing LF before dispatch, so a single empty field would leave the data buffer
@@ -1304,7 +1409,8 @@ WebSockets
 A handler detects the upgrade and calls req.acceptWebSocket(); set onMessage
 / onClose callbacks that run on the loop thread (they may capture locals).
 ws.send / ws.close are non-blocking and safe to call from any thread, so you
-can push to a socket from a worker or a timer:
+can push to a socket from a worker or a timer (once the connection, or the whole
+server, is gone they do nothing):
 
 proc handler(req: Request, res: Response) =
   if req.isWebSocketUpgrade:
@@ -1406,7 +1512,15 @@ Works over ws:// and, with a cert, wss://. Fragmented messages are
 reassembled (bounded by maxWsMessageSize), ping/pong and the close handshake
 are handled for you, and text is validated as UTF-8. After wsPingInterval
 seconds without a frame the server pings, and closes the connection if no reply
-arrives within wsPongTimeout (set wsPingInterval = 0 to disable). Building
+arrives within wsPongTimeout (set wsPingInterval = 0 to disable). Over
+HTTP/2 and HTTP/3 a close frame the peer will not take is also given up on after
+wsPongTimeout, and onClose reports 1006. A large response on the same
+connection does not hold up a WebSocket of the same urgency. No other idle
+timeout applies to an accepted WebSocket, on any protocol. A graceful
+shutdown closes every WebSocket with 1001 (going away), after a running
+ws.blocking: body has replied (messages buffered behind it are not started);
+like any close the server starts, it does not
+wait for the peer's close frame, so onClose reports 1006. Building
 with -d:wsDeflate (links zlib) adds permessage-deflate (RFC 7692) message
 compression, negotiated automatically.
 

@@ -2,7 +2,7 @@
 
 > Nim / Python library to feed HTTP server quickly with custom messages
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/batchsend.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/batchsend.html)
 
 [Repository](https://github.com/marcomq/batchsend) · [Manifest](https://github.com/marcomq/batchsend/blob/HEAD/batchsend.nimble)
 

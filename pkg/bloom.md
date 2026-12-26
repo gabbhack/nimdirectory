@@ -2,7 +2,7 @@
 
 > Efficient Bloom filter implementation in Nim using MurmurHash3.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bloom.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bloom.html)
 
 [Repository](https://github.com/boydgreenfield/nimrod-bloom) · [Manifest](https://github.com/boydgreenfield/nimrod-bloom/blob/HEAD/bloom.nimble) · [Website](https://www.github.com/boydgreenfield/nimrod-bloom)
 

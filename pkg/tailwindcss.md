@@ -2,7 +2,7 @@
 
 > Tailwind CSS bindings for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tailwindcss.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tailwindcss.html)
 
 [Repository](https://github.com/Ethosa/tailwindcss-nim) · [Manifest](https://github.com/Ethosa/tailwindcss-nim/blob/HEAD/tailwindcss.nimble)
 

@@ -2,7 +2,7 @@
 
 > A high-performance graphics renderer made for web engines
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ferusgfx.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ferusgfx.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Copy-On-Write string implementation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cowstrings.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cowstrings.html)
 
 [Repository](https://github.com/planetis-m/cowstrings) · [Manifest](https://github.com/planetis-m/cowstrings/blob/HEAD/cowstrings.nimble)
 

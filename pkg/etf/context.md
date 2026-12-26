@@ -2,7 +2,7 @@
 
 > ETF (Erlang Term Format) library for nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/etf.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/etf.html)
 
 [Repository](https://github.com/metagn/etf) · [Manifest](https://github.com/metagn/etf/blob/HEAD/etf.nimble)
 

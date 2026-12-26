@@ -2,7 +2,7 @@
 
 > A minimalistic connection pooling package
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tinypool.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tinypool.html)
 
 [Repository](https://github.com/PhilippMDoerner/TinyPool) · [Manifest](https://github.com/PhilippMDoerner/TinyPool/blob/HEAD/tinypool.nimble)
 

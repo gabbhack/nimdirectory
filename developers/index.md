@@ -1,6 +1,6 @@
 # Nim Directory API v1
 
-Static UTF-8 files, snapshot 2026-12-25 UTC. HTTP GET only, no API key or query parameters. Resolve paths against https://nimble.eu.org. Check the HTTP status before decoding.
+Static UTF-8 files, snapshot 2026-12-26 UTC. HTTP GET only, no API key or query parameters. Resolve paths against https://nimble.eu.org. Check the HTTP status before decoding.
 
 ## Discovery
 

@@ -2,7 +2,7 @@
 
 > A string formatting library inspired by Python's \`format\`.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/strfmt.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/strfmt.html)
 
 [Repository](https://github.com/bio-nim/nim-strfmt) · [Manifest](https://github.com/bio-nim/nim-strfmt/blob/HEAD/strfmt.nimble)
 

@@ -2,7 +2,7 @@
 
 > SDK for Nuwa Build - provides compile-time metadata for Python stub generation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nuwa_sdk.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nuwa_sdk.html)
 
 [Repository](https://github.com/martineastwood/nuwa-sdk) · [Manifest](https://github.com/martineastwood/nuwa-sdk/blob/HEAD/nuwa_sdk.nimble)
 

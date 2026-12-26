@@ -2,7 +2,7 @@
 
 > Byte-ordering operations with a simple read/write API.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bight.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bight.html)
 
 [Repository](https://github.com/auxym/bight) · [Manifest](https://github.com/auxym/bight/blob/HEAD/bight.nimble) · [External documentation](https://auxym.github.io/bight/bight.html)
 

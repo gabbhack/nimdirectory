@@ -2,7 +2,7 @@
 
 > A GiantBomb-wiki wrapper for nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimbomb.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimbomb.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > A few CLI utilities
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bz.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bz.html)
 
 [Repository](https://github.com/pcarrier/bz) · [Manifest](https://github.com/pcarrier/bz/blob/HEAD/bz.nimble)
 

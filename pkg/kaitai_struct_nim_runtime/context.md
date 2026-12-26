@@ -2,7 +2,7 @@
 
 > Kaitai Struct runtime library for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/kaitai_struct_nim_runtime.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/kaitai_struct_nim_runtime.html)
 
 [Repository](https://github.com/kaitai-io/kaitai_struct_nim_runtime) · [Manifest](https://github.com/kaitai-io/kaitai_struct_nim_runtime/blob/HEAD/kaitai_struct_nim_runtime.nimble)
 

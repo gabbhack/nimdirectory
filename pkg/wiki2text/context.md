@@ -2,7 +2,7 @@
 
 > Quickly extracts natural-language text from a MediaWiki XML file.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wiki2text.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/wiki2text.html)
 
 [Repository](https://github.com/rspeer/wiki2text) · [Manifest](https://github.com/rspeer/wiki2text/blob/HEAD/wiki2text.nimble)
 

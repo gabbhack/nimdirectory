@@ -2,7 +2,7 @@
 
 > A web database manager for PostgreSQL, MySQL and MariaDB
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/Admiral.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/Admiral.html)
 
 [Repository](https://gitlab.com/aceoflaguna/admiral) · [Manifest](https://gitlab.com/aceoflaguna/admiral/-/blob/HEAD/admiral.nimble) · [External documentation](https://gitlab.com/aceoflaguna/admiral/-/blob/main/README.md)
 

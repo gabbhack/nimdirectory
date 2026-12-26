@@ -2,7 +2,7 @@
 
 > Library for working with a slack app or sending messages to a slack channel (slack.com)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/slacklib.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/slacklib.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_slacklib) · [Manifest](https://github.com/ThomasTJdev/nim_slacklib/blob/HEAD/slacklib.nimble)
 

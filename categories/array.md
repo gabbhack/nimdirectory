@@ -1,6 +1,6 @@
 # array packages
 
-14 packages · 1 active GitHub repositories in 90 days · 2026-12-25 UTC
+15 packages · 2 active GitHub repositories in 90 days · 2026-12-26 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -14,6 +14,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [arrayutils](https://nimble.eu.org/pkg/arrayutils.md): map/mapIt for arrays · Nim >= 2.0.0
 - [manta](https://nimble.eu.org/pkg/manta.md): runtime array types with destructors · Nim >= 1.6.0
 - [memviews](https://nimble.eu.org/pkg/memviews.md): Unsafe in-place slicing · Nim >= 0.20.0
+- [nimarray](https://nimble.eu.org/pkg/nimarray.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.1.2 · Nim >= 2.4.0
 - [steadytensor](https://nimble.eu.org/pkg/steadytensor.md): An ultra-light, ultra-flexible tensor library written in pure Nim. Intended for microcontrollers. · Nim >= 2.2.0
 - [vecray](https://nimble.eu.org/pkg/vecray.md): 2d/3d array and vector types with basic math for them · Nim >= 2.0.2
 - [hats](https://nimble.eu.org/pkg/hats.md): Various kinds of hashed array trees.

@@ -2,7 +2,7 @@
 
 > NBC News scraper
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nbcnews.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nbcnews.html)
 
 [Repository](https://github.com/thisago/nbcnews) · [Manifest](https://github.com/thisago/nbcnews/blob/HEAD/nbcnews.nimble)
 

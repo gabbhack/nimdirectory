@@ -2,7 +2,7 @@
 
 > Pure nim quicksort implementation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/quicksort.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/quicksort.html)
 
 [Repository](https://github.com/Q-Master/quicksort.nim) · [Manifest](https://github.com/Q-Master/quicksort.nim/blob/HEAD/quicksort.nimble)
 

@@ -2,7 +2,7 @@
 
 > Asynchronous MySQL connector written in pure Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/asyncmysql.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/asyncmysql.html)
 
 [Repository](https://github.com/tulayang/asyncmysql) · [Manifest](https://github.com/tulayang/asyncmysql/blob/HEAD/asyncmysql.nimble)
 

@@ -2,7 +2,7 @@
 
 > A nice way to manage your ImGui application's style
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/imstyle.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/imstyle.html)
 
 [Repository](https://github.com/Patitotective/ImStyle) · [Manifest](https://github.com/Patitotective/ImStyle/blob/HEAD/imstyle.nimble)
 

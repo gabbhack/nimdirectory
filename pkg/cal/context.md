@@ -2,7 +2,7 @@
 
 > A simple interactive calculator
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cal.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cal.html)
 
 [Repository](https://github.com/ringabout/cal) · [Manifest](https://github.com/ringabout/cal/blob/HEAD/cal.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim binding for ImPlot (CImPlot/ImGui/CImGui)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/implot.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/implot.html)
 
 [Repository](https://github.com/dinau/nim_implot) · [Manifest](https://github.com/dinau/nim_implot/blob/HEAD/implot.nimble)
 

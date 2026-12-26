@@ -2,7 +2,7 @@
 
 > Nim library for generating plain-text tables (with Unicode and ANSI code support)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tabulator.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tabulator.html)
 
 [Repository](https://github.com/erykjj/nim-tabulator) · [Manifest](https://github.com/erykjj/nim-tabulator/blob/HEAD/tabulator.nimble)
 

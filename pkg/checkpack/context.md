@@ -2,7 +2,7 @@
 
 > Tiny library to check if a system package is already installed.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/checkpack.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/checkpack.html)
 
 [Repository](https://gitlab.com/EchoPouet/checkpack) · [Manifest](https://gitlab.com/EchoPouet/checkpack/-/blob/HEAD/checkpack.nimble)
 

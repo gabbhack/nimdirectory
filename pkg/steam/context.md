@@ -2,7 +2,7 @@
 
 > Steam API Client for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/steam.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/steam.html)
 
 [Repository](https://github.com/juancarlospaco/nim-steam) · [Manifest](https://github.com/juancarlospaco/nim-steam/blob/HEAD/steam.nimble)
 

@@ -2,7 +2,7 @@
 
 > OpenDMARC bindings
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/opendmarc.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/opendmarc.html)
 
 [Repository](https://github.com/nimbase/libopendmarc-nim) · [Manifest](https://github.com/nimbase/libopendmarc-nim/blob/HEAD/opendmarc.nimble)
 

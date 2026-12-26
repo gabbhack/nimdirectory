@@ -2,7 +2,7 @@
 
 > Initialize a Nim package non-interactively (does not require nimble)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/ninit.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ninit.html)
 
 [Repository](https://github.com/cypherwytch/ninit) · [Manifest](https://github.com/cypherwytch/ninit/blob/HEAD/ninit.nimble)
 

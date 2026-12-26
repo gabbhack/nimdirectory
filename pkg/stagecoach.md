@@ -2,7 +2,7 @@
 
 > HTTP/1.1 server on the stagelane M:N async runtime (HTTP only on this branch)
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stagecoach.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stagecoach.html)
 
 [Repository](https://github.com/aboisvert/stagecoach) · [Manifest](https://github.com/aboisvert/stagecoach/blob/HEAD/stagecoach.nimble)
 

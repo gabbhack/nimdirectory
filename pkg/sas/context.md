@@ -2,7 +2,7 @@
 
 > SAS compiler
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sas.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sas.html)
 
 [Repository](https://github.com/xcodz-dot/sas)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sas](https://nimble.eu.org/pkg/sas.md) | Selected | — | — | MIT | — | 0
-[nim](https://nimble.eu.org/pkg/nim.md) | #compiler | — | — | MIT | 2026-12-25 | 0
+[nim](https://nimble.eu.org/pkg/nim.md) | #compiler | — | — | MIT | 2026-12-26 | 0
 [dfkup](https://nimble.eu.org/pkg/dfkup.md) | #compiler | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-25 | 0
 [cpuwhat](https://nimble.eu.org/pkg/cpuwhat.md) | #cpu | — | >= 1.0.0 | ISC | 2021-01-01 | 1
 

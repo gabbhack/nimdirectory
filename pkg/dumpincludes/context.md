@@ -2,7 +2,7 @@
 
 > See where your exe size comes from.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dumpincludes.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dumpincludes.html)
 
 [Repository](https://github.com/treeform/dumpincludes) · [Manifest](https://github.com/treeform/dumpincludes/blob/HEAD/dumpincludes.nimble)
 

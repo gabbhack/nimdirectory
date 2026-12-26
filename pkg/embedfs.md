@@ -2,7 +2,7 @@
 
 > Embed directories in executables, easily
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/embedfs.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/embedfs.html)
 
 [Repository](https://github.com/iffy/nim-embedfs) · [Manifest](https://github.com/iffy/nim-embedfs/blob/HEAD/embedfs.nimble)
 

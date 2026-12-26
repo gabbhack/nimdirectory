@@ -2,7 +2,7 @@
 
 > Convert between RGB, YIQ, HLS, and HSV color systems.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/colorsys.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/colorsys.html)
 
 [Repository](https://github.com/achesak/nim-colorsys) · [Manifest](https://github.com/achesak/nim-colorsys/blob/HEAD/colorsys.nimble)
 

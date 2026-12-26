@@ -2,7 +2,7 @@
 
 > A high-level, programmable HTTP/1.1 server for nimony — the top of the tcp to net to serve stack. Pairs transport-free http helpers with the native tcp transport: pass a handler, return a Response. K…
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~serve.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~serve.html)
 
 Declared Nimony (Nim 3) support.
 

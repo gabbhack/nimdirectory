@@ -2,7 +2,7 @@
 
 > universal proxy client and server library for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/prx.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/prx.html)
 
 [Repository](https://gitlab.com/badinteger/prx) · [Manifest](https://gitlab.com/badinteger/prx/-/blob/HEAD/prx.nimble)
 

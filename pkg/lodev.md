@@ -2,7 +2,7 @@
 
 > Simple reverse proxy server for local development.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/lodev.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lodev.html)
 
 **Archived repository.**
 

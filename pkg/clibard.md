@@ -2,7 +2,7 @@
 
 > Command line interface for Google Bard
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/clibard.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/clibard.html)
 
 **Archived repository.**
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [clibard](https://nimble.eu.org/pkg/clibard.md) | Selected | — | >= 1.6.0 | GPL-3.0-or-later | 2023-09-19 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [cligpt](https://nimble.eu.org/pkg/cligpt.md) | #cli | — | >= 1.6.0 | GPL-3.0 | 2023-09-11 | 0
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #cli | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 

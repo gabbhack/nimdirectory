@@ -2,7 +2,7 @@
 
 > A Jester web plugin that determines geographic information for each web request via API. Uses sqlite3 for a cache.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/jestergeoip.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jestergeoip.html)
 
 [Repository](https://github.com/JohnAD/jestergeoip) · [Manifest](https://github.com/JohnAD/jestergeoip/blob/HEAD/jestergeoip.nimble)
 

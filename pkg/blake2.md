@@ -2,7 +2,7 @@
 
 > blake2 - cryptographic hash function
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/blake2.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/blake2.html)
 
 [Repository](https://github.com/nim-community/blake2) · [Manifest](https://github.com/nim-community/blake2/blob/HEAD/blake2.nimble)
 

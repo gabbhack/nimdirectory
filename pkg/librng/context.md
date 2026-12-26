@@ -2,7 +2,7 @@
 
 > RNG for dummies in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/librng.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/librng.html)
 
 [Repository](https://github.com/xTrayambak/librng) · [Manifest](https://github.com/xTrayambak/librng/blob/HEAD/librng.nimble)
 

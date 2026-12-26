@@ -2,7 +2,7 @@
 
 > A Nim mini DSL to execute shell commands
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/shell.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/shell.html)
 
 [Repository](https://github.com/Vindaar/shell) · [Manifest](https://github.com/Vindaar/shell/blob/HEAD/shell.nimble)
 

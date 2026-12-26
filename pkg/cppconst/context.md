@@ -2,7 +2,7 @@
 
 > Nim wrapper for C++ const-qualified types.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/cppconst.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cppconst.html)
 
 [Repository](https://github.com/sls1005/nim-cppconst) · [Manifest](https://github.com/sls1005/nim-cppconst/blob/HEAD/cppconst.nimble)
 

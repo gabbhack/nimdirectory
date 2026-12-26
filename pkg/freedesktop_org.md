@@ -2,7 +2,7 @@
 
 > Library implementation of some Freedesktop.org standards
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/freedesktop_org.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/freedesktop_org.html)
 
 [Repository](https://git.sr.ht/~ehmry/freedesktop_org) · [Manifest](https://git.sr.ht/~ehmry/freedesktop_org/tree/HEAD/item/freedesktop_org.nimble)
 

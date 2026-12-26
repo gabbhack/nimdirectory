@@ -2,7 +2,7 @@
 
 > Helper to run nim code like a script
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimr.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimr.html)
 
 [Repository](https://github.com/Jeff-Ciesielski/nimr) · [Manifest](https://github.com/Jeff-Ciesielski/nimr/blob/HEAD/nimr.nimble)
 

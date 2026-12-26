@@ -2,7 +2,7 @@
 
 > Library to monitor file changes in a folder. A port of Dmon.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dmon.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dmon.html)
 
 [Repository](https://github.com/elcritch/dmon-nim) · [Manifest](https://github.com/elcritch/dmon-nim/blob/HEAD/dmon.nimble)
 

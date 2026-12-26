@@ -2,7 +2,7 @@
 
 > A single test file runner.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/stfrunner.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stfrunner.html)
 
 [Repository](https://github.com/flenniken/stfrunner) · [Manifest](https://github.com/flenniken/stfrunner/blob/HEAD/stfrunner.nimble)
 

@@ -2,7 +2,7 @@
 
 > Simple binary heap implementation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/binaryheap.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/binaryheap.html)
 
 [Repository](https://github.com/bluenote10/nim-heap) · [Manifest](https://github.com/bluenote10/nim-heap/blob/HEAD/binaryheap.nimble)
 

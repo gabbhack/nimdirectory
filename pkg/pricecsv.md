@@ -2,7 +2,7 @@
 
 > Easily calculate the total of all products in csv
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/pricecsv.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pricecsv.html)
 
 [Repository](https://github.com/thisago/pricecsv) · [Manifest](https://github.com/thisago/pricecsv/blob/HEAD/pricecsv.nimble)
 

@@ -2,7 +2,7 @@
 
 > A simple terminal tetris in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimtetris.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimtetris.html)
 
 [Repository](https://github.com/jiro4989/nimtetris) · [Manifest](https://github.com/jiro4989/nimtetris/blob/HEAD/nimtetris.nimble)
 

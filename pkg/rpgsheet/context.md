@@ -2,7 +2,7 @@
 
 > System-agnostic CLI/TUI for tabletop roleplaying game character sheets
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/rpgsheet.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rpgsheet.html)
 
 [Repository](https://git.skylarhill.me/skylar/rpgsheet)
 

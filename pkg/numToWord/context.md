@@ -2,7 +2,7 @@
 
 > Convert numbers to words
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/numToWord.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/numToWord.html)
 
 [Repository](https://github.com/thisago/numToWord) · [Manifest](https://github.com/thisago/numToWord/blob/HEAD/numToWord.nimble)
 

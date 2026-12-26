@@ -2,7 +2,7 @@
 
 > A command that to read novel on terminal
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/termnovel.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/termnovel.html)
 
 [Repository](https://github.com/jiro4989/termnovel) · [Manifest](https://github.com/jiro4989/termnovel/blob/HEAD/termnovel.nimble)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [termnovel](https://nimble.eu.org/pkg/termnovel.md) | Selected | 1.0.0 | >= 0.20.2 | MIT | 2019-09-23 | 0
-[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-23 | 0
+[threecode](https://nimble.eu.org/pkg/threecode.md) | #cli | 0.9.3 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [nimo](https://nimble.eu.org/pkg/nimo.md) | #cli | v0.2.0 | >= 2.0.0 | MIT | 2026-09-25 | 0
 [ttop](https://nimble.eu.org/pkg/ttop.md) | #cli | v1.8.1 | >= 2.4.4 | MIT | 2026-12-15 | 0
 

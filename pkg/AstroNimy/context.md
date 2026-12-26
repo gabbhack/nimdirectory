@@ -2,7 +2,7 @@
 
 > Astronomical library for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/AstroNimy.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/AstroNimy.html)
 
 [Repository](https://github.com/super-massive-black-holes/AstroNimy) · [Manifest](https://github.com/super-massive-black-holes/AstroNimy/blob/HEAD/AstroNimy.nimble)
 

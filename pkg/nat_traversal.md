@@ -2,7 +2,7 @@
 
 > miniupnpc and libnatpmp wrapper
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nat_traversal.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nat_traversal.html)
 
 [Repository](https://github.com/status-im/nim-nat-traversal) · [Manifest](https://github.com/status-im/nim-nat-traversal/blob/HEAD/nat_traversal.nimble)
 

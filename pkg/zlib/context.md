@@ -2,7 +2,7 @@
 
 > zlib wrapper for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/zlib.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/zlib.html)
 
 [Repository](https://github.com/status-im/nim-zlib) · [Manifest](https://github.com/status-im/nim-zlib/blob/HEAD/zlib.nimble)
 

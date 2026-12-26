@@ -2,7 +2,7 @@
 
 > Semantic versioning parser for Nim. Allows the parsing of version strings into objects and the comparing of version objects.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/semver.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/semver.html)
 
 [Repository](https://github.com/euantorano/semver.nim) · [Manifest](https://github.com/euantorano/semver.nim/blob/HEAD/semver.nimble)
 

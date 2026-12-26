@@ -2,7 +2,7 @@
 
 > An entity-component-system with a focus on compile time optimisation
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/polymorph.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/polymorph.html)
 
 [Repository](https://github.com/rlipsc/polymorph) · [Manifest](https://github.com/rlipsc/polymorph/blob/HEAD/polymorph.nimble)
 

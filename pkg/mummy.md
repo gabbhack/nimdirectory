@@ -2,7 +2,7 @@
 
 > Multithreaded HTTP + WebSocket server
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/mummy.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mummy.html)
 
 [Repository](https://github.com/guzba/mummy) · [Manifest](https://github.com/guzba/mummy/blob/HEAD/mummy.nimble)
 

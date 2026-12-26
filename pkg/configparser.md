@@ -2,7 +2,7 @@
 
 > pure Ini configurations parser
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/configparser.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/configparser.html)
 
 [Repository](https://github.com/xmonader/nim-configparser) · [Manifest](https://github.com/xmonader/nim-configparser/blob/HEAD/configparser.nimble)
 

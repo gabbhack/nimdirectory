@@ -2,7 +2,7 @@
 
 > Parsing and serializing for the TNetstring format.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/tnetstring.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tnetstring.html)
 
 [Repository](https://github.com/mahlonsmith/nim-tnetstring) · [Manifest](https://github.com/mahlonsmith/nim-tnetstring/blob/HEAD/tnetstring.nimble)
 

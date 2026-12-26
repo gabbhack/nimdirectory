@@ -2,7 +2,7 @@
 
 > A library for cleanly creating an object or tuple based on another object or tuple
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/basedOn.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/basedOn.html)
 
 [Repository](https://github.com/KaceCottam/basedOn) · [Manifest](https://github.com/KaceCottam/basedOn/blob/HEAD/basedOn.nimble)
 

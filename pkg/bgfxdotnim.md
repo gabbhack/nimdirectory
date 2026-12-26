@@ -2,7 +2,7 @@
 
 > bindings to bgfx c99 api
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/bgfxdotnim.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bgfxdotnim.html)
 
 [Repository](https://github.com/zacharycarter/bgfx.nim) · [Manifest](https://github.com/zacharycarter/bgfx.nim/blob/HEAD/bgfxdotnim.nimble)
 

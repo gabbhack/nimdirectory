@@ -2,7 +2,7 @@
 
 > Executes a program as a user different from the user running \`sue\`. The target program is \`exec\`'ed which means, that it replaces the \`sue\` process you are using to run the target program. This simul…
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/sue.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sue.html)
 
 [Repository](https://github.com/theAkito/sue) · [Manifest](https://github.com/theAkito/sue/blob/HEAD/sue.nimble)
 

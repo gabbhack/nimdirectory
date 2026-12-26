@@ -2,7 +2,7 @@
 
 > A simple cross language struct and enum file generator.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/wings.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/wings.html)
 
 [Repository](https://github.com/binhonglee/wings) · [Manifest](https://github.com/binhonglee/wings/blob/HEAD/wings.nimble)
 

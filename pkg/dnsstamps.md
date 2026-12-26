@@ -2,7 +2,7 @@
 
 > An implementation of DNS server stamps in Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/dnsstamps.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dnsstamps.html)
 
 [Repository](https://github.com/alaviss/dnsstamps) · [Manifest](https://github.com/alaviss/dnsstamps/blob/HEAD/dnsstamps.nimble)
 

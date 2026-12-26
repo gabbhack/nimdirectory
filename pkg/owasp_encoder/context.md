@@ -2,7 +2,7 @@
 
 > A Nim port of the OWASP Java Encoder library for context-aware, secure output encoding to prevent XSS attacks
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/owasp_encoder.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/owasp_encoder.html)
 
 [Repository](https://github.com/superkelvint/owasp-encoder-nim) · [Manifest](https://github.com/superkelvint/owasp-encoder-nim/blob/HEAD/owasp_encoder.nimble)
 

@@ -2,7 +2,7 @@
 
 > Prints a dot graph of a nim ast dumped using the \`dumpTree\` macro.
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/astdot.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/astdot.html)
 
 [Repository](https://github.com/hugh-fox/astdot) · [Manifest](https://github.com/hugh-fox/astdot/blob/HEAD/astdot.nimble) · [Website](https://github.com/Rekihyt/astdot)
 

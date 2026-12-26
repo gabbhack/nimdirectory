@@ -2,7 +2,7 @@
 
 > libxslxwriter wrapper for Nim
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/nimlibxlsxwriter.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimlibxlsxwriter.html)
 
 [Repository](https://github.com/ThomasTJdev/nimlibxlsxwriter) · [Manifest](https://github.com/ThomasTJdev/nimlibxlsxwriter/blob/HEAD/nimlibxlsxwriter.nimble)
 

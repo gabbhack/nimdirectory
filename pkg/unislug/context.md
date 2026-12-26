@@ -2,7 +2,7 @@
 
 > URL-safe slug generation from Unicode strings with transliteration support
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/unislug.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unislug.html)
 
 [Repository](https://github.com/akvilary/unislug) · [Manifest](https://github.com/akvilary/unislug/blob/HEAD/unislug.nimble)
 

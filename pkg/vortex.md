@@ -2,7 +2,7 @@
 
 > A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets
 
-Nim Directory · 2026-12-25 UTC · [Package page](https://nimble.eu.org/pkg/vortex.html)
+Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/vortex.html)
 
 [Repository](https://github.com/cryo2010/nim-vortex) · [Manifest](https://github.com/cryo2010/nim-vortex/blob/HEAD/vortex.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install vortex` · Atlas: `atlas use vortex`
 - Latest tag: v0.5.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-25
+- Last commit date: 2026-12-26
 - Stars: 2
 - Documentation: unavailable
 
@@ -36,7 +36,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## API and examples
 
-[README examples (50)](https://nimble.eu.org/examples/vortex.md)
+[README examples (51)](https://nimble.eu.org/examples/vortex.md)
 
 [Metadata and builds](https://nimble.eu.org/api/v1/packages/vortex.json) · [versions](https://nimble.eu.org/api/v1/packages/vortex/versions.json) · [symbols](https://nimble.eu.org/api/v1/packages/vortex/symbols.json) · [examples](https://nimble.eu.org/api/v1/packages/vortex/examples.json) · [dependencies](https://nimble.eu.org/api/v1/packages/vortex/dependencies.json) · [statistics](https://nimble.eu.org/api/v1/packages/vortex/statistics.json)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[vortex](https://nimble.eu.org/pkg/vortex.md) | Selected | v0.5.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | Selected | v0.5.0 | >= 2.2.10 | MIT | 2026-12-26 | 0
 [navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-25 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [websocket](https://nimble.eu.org/pkg/websocket.md) | #http | v0.5.2 | >= 0.13.0 | MIT | 2022-12-04 | 4
