@@ -2,7 +2,7 @@
 
 > The Hundred Rabbits theme ecosystem brought to Nim.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rabbit.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/rabbit.html)
 
 [Repository](https://github.com/possdog/rabbit) · [Manifest](https://github.com/possdog/rabbit/blob/HEAD/rabbit.nimble) · [Website](https://github.com/tonogram/rabbit)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [rabbit](https://nimble.eu.org/pkg/rabbit.md) | Selected | — | >= 1.4.0 | MIT | 2020-10-24 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [cliprompts](https://nimble.eu.org/pkg/cliprompts.md) | #color | — | >= 2.0.0 | GPL-2.0-or-later | 2026-07-31 | 0
 [nimitheme](https://nimble.eu.org/pkg/nimitheme.md) | #theme | 0.3.0 | >= 1.4.0 | MIT | 2024-06-28 | 0
 

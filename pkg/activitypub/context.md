@@ -2,7 +2,7 @@
 
 > ActivityPub library in Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/activitypub.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/activitypub.html)
 
 [Repository](https://github.com/nimbase/activitypub-nim) · [Manifest](https://github.com/nimbase/activitypub-nim/blob/HEAD/activitypub.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [activitypub](https://nimble.eu.org/pkg/activitypub.md) | Selected | — | >= 2.0.0 | MIT | 2026-09-11 | 0
-[supranim](https://nimble.eu.org/pkg/supranim.md) | #web | — | >= 2.2.10 | MIT | 2026-12-20 | 2
+[supranim](https://nimble.eu.org/pkg/supranim.md) | #web | — | >= 2.2.10 | MIT | 2026-12-20 | 1
 [whiz](https://nimble.eu.org/pkg/whiz.md) | #protocol | — | >= 2.4.0 | MIT | 2026-12-06 | 0
 [nostr](https://nimble.eu.org/pkg/nostr.md) | #social | — | >= 2.0.0 | GPL-3.0-or-later | 2023-11-01 | 0
 

@@ -2,7 +2,7 @@
 
 > A front-end web server specialized for real-time message exchange
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/caprese.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/caprese.html)
 
 [Repository](https://github.com/zenywallet/caprese) · [Manifest](https://github.com/zenywallet/caprese/blob/HEAD/caprese.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install caprese` · Atlas: `atlas use caprese`
 - Development manifest: 0.1.0
 - Requires Nim: >= 1.6.4
 - Last commit date: 2026-12-23
-- Stars: 93
+- Stars: 94
 - Documentation: unavailable
 
 Tags: [web](https://nimble.eu.org/categories/web.md), [http](https://nimble.eu.org/categories/http.md), [https](https://nimble.eu.org/categories/https.md), [ssl](https://nimble.eu.org/categories/ssl.md), [tls](https://nimble.eu.org/categories/tls.md), [websocket](https://nimble.eu.org/categories/websocket.md), [proxy](https://nimble.eu.org/categories/proxy.md), [framework](https://nimble.eu.org/categories/framework.md)

@@ -1,10 +1,10 @@
 # console packages
 
-17 packages · 2 active GitHub repositories in 90 days · 2026-12-26 UTC
+17 packages · 2 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.4.0 · Nim >= 2.2.4
+- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.5.0 · Nim >= 2.2.4
 - [illwill](https://nimble.eu.org/pkg/illwill.md): A curses inspired simple cross-platform console library for Nim · Nim >= 1.6.10
 - [wewbo](https://nimble.eu.org/pkg/wewbo.md): An interactive terminal application for streaming and downloading anime from various streaming sources. · stable 1.4.1
 - [termui](https://nimble.eu.org/pkg/termui.md): Simple UI components for the terminal. · stable v0.1.11 · Nim >= 1.4.4

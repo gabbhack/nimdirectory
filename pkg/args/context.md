@@ -2,7 +2,7 @@
 
 > argv and argc for command line arguments
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/args.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/args.html)
 
 [Repository](https://github.com/threatfender/args) · [Manifest](https://github.com/threatfender/args/blob/HEAD/args.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [args](https://nimble.eu.org/pkg/args.md) | Selected | — | >= 1.4.0 | MIT | 2025-02-02 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #cli | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 [easyargs](https://nimble.eu.org/pkg/easyargs.md) | #cli | — | >= 1.16.0 | MIT | 2026-08-22 | 0
 

@@ -2,7 +2,7 @@
 
 > Haraka v2 short-input hash function
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/haraka.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/haraka.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_haraka) · [Manifest](https://git.sr.ht/~ehmry/nim_haraka/tree/HEAD/item/haraka.nimble)
 
@@ -40,7 +40,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [haraka](https://nimble.eu.org/pkg/haraka.md) | Selected | — | >= 0.17.3 | MIT | — | 0
-[checksums](https://nimble.eu.org/pkg/checksums.md) | #hash | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 35
+[checksums](https://nimble.eu.org/pkg/checksums.md) | #hash | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 34
 [blake3](https://nimble.eu.org/pkg/blake3.md) | #hash | — | >= 2.0.0 | MIT | 2026-08-14 | 0
 [blake2](https://nimble.eu.org/pkg/blake2.md) | #hash | — | — | CC0 | 2026-02-10 | 0
 

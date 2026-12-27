@@ -2,7 +2,7 @@
 
 > A command lined based text editor inspired by vi/vim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/moe.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/moe.html)
 
 [Repository](https://github.com/fox0430/moe) · [Manifest](https://github.com/fox0430/moe/blob/HEAD/moe.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install moe` · Atlas: `atlas use moe`
 - License: GPLv3
 - Owner: fox0430
 - Author: fox0430
-- Stable release: v0.4.0
-- Latest tag: v0.4.0
+- Stable release: v0.5.0
+- Latest tag: v0.5.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.4
-- Last commit date: 2026-12-25
+- Last commit date: 2026-12-26
 - Stars: 734
 - Documentation: source
 
@@ -44,7 +44,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## API and examples
 
-Hosted API: [Latest indexed](https://nimble.eu.org/docs/moe/latest/index.md) · [devel](https://nimble.eu.org/docs/moe/devel/index.md) (failed) · [0.4.0](https://nimble.eu.org/docs/moe/0.4.0/index.md) (source) · [0.3.0](https://nimble.eu.org/docs/moe/0.3.0/index.md) (source)
+Hosted API: [Latest indexed](https://nimble.eu.org/docs/moe/latest/index.md) · [devel](https://nimble.eu.org/docs/moe/devel/index.md) (failed) · [0.5.0](https://nimble.eu.org/docs/moe/0.5.0/index.md) (failed) · [0.4.0](https://nimble.eu.org/docs/moe/0.4.0/index.md) (source) · [0.3.0](https://nimble.eu.org/docs/moe/0.3.0/index.md) (source)
 
 [Metadata and builds](https://nimble.eu.org/api/v1/packages/moe.json) · [versions](https://nimble.eu.org/api/v1/packages/moe/versions.json) · [symbols](https://nimble.eu.org/api/v1/packages/moe/symbols.json) · [examples](https://nimble.eu.org/api/v1/packages/moe/examples.json) · [dependencies](https://nimble.eu.org/api/v1/packages/moe/dependencies.json) · [statistics](https://nimble.eu.org/api/v1/packages/moe/statistics.json)
 
@@ -54,7 +54,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[moe](https://nimble.eu.org/pkg/moe.md) | Selected | v0.4.0 | >= 2.2.4 | GPLv3 | 2026-12-25 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | Selected | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-26 | 0
 [fidget](https://nimble.eu.org/pkg/fidget.md) | based | 0.7.10 | >= 1.4.0 | MIT | 2026-11-15 | 2
 [illwill](https://nimble.eu.org/pkg/illwill.md) | #console | — | >= 1.6.10 | WTFPL | 2026-05-15 | 15
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #text | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
@@ -78,7 +78,7 @@ Features
 Written in Nim
 
 - 
-Selectable buffer backend ( >= 0.5.0 )
+Selectable buffer backend
 
 - GapBuffer
 
@@ -190,7 +190,7 @@ Simple auto indent
 Incremental search
 
 - 
-Fuzzy search (WIP)
+Fuzzy search
 
 - 
 Auto save
@@ -234,7 +234,7 @@ EditorConfig support
 Macros
 
 - 
-Terminal ( >= 0.5.0 )
+Terminal
 
 - 
 Language Server Protocol (WIP)
@@ -328,31 +328,15 @@ xsel (Option on GNU/Linux)
 - 
 wl-clipboard (Option on GNU/Linux)
 
-Version <= 0.4.0 (Ncurses base)
-
-- Ncurses 6.1 or higher
-
-nimble install moe
-
-Check detail
-
-Version >= 0.5.0 (Celina base)
-
 nimble refresh               # Update the nimble package list
-nimble install -y moe@#head  # Install moe from the head of the GitHub repository
+nimble install -y moe        # Install the latest release
+nimble install -y moe@#head  # Or install from the head of the GitHub repository
 
 Check detail
 
 Usage
 
-Documents (Celina base)
-
-Documents (Ncurses base)
-
-The index.md and configfile.md in the Ncurses base documents link to the
-develop branch, which describes the Celina base. Open the files from the list
-above instead, and use the
-v0.4.0 example configuration.
+Documents
 
 Embedding Moe
 

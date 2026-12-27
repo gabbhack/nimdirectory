@@ -2,7 +2,7 @@
 
 > create db util sources from csv
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/csv2dbsrc.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/csv2dbsrc.html)
 
 [Repository](https://github.com/z-kk/csv2dbsrc) · [Manifest](https://github.com/z-kk/csv2dbsrc/blob/HEAD/csv2dbsrc.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [csv2dbsrc](https://nimble.eu.org/pkg/csv2dbsrc.md) | Selected | — | >= 2.0.0 | MIT | 2025-04-06 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #csv | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #csv | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [tabby](https://nimble.eu.org/pkg/tabby.md) | #csv | 0.6.0 | >= 1.6.0 | MIT | 2026-05-25 | 0
 [debby](https://nimble.eu.org/pkg/debby.md) | #db | 0.6.2 | >= 1.6.0 | MIT | 2026-03-05 | 1
 

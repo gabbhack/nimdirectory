@@ -2,7 +2,7 @@
 
 > Unicode text segmentation tr29
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/segmentation.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/segmentation.html)
 
 [Repository](https://github.com/nitely/nim-segmentation) · [Manifest](https://github.com/nitely/nim-segmentation/blob/HEAD/segmentation.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [segmentation](https://nimble.eu.org/pkg/segmentation.md) | Selected | v0.2.0 | >= 1.6.20 | MIT | 2026-08-30 | 1
-[normalize](https://nimble.eu.org/pkg/normalize.md) | #unicode | v0.9.0 | >= 1.0.0 | MIT | 2026-08-24 | 3
+[normalize](https://nimble.eu.org/pkg/normalize.md) | #unicode | v0.10.0 | >= 1.0.0 | MIT | 2026-12-27 | 3
 [terminal\_style](https://nimble.eu.org/pkg/terminal_style.md) | #unicode | v0.1.2 | >= 2.0.0 | MIT | 2026-10-26 | 7
 [graphemes](https://nimble.eu.org/pkg/graphemes.md) | #unicode | v0.12.0 | >= 1.0.0 | MIT | 2024-09-19 | 4
 

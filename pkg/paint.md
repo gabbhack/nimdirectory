@@ -2,7 +2,7 @@
 
 > Colorize strings in a simple and clean way
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/paint.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/paint.html)
 
 [Repository](https://github.com/pNeal0/paint) · [Manifest](https://github.com/pNeal0/paint/blob/HEAD/paint.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [paint](https://nimble.eu.org/pkg/paint.md) | Selected | — | >= 2.0.0 | MIT | 2023-11-07 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [colorize](https://nimble.eu.org/pkg/colorize.md) | #color | — | >= 0.16.0 | MIT | 2025-12-11 | 1
 [cliprompts](https://nimble.eu.org/pkg/cliprompts.md) | #color | — | >= 2.0.0 | GPL-2.0-or-later | 2026-07-31 | 0
 

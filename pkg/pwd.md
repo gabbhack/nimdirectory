@@ -2,7 +2,7 @@
 
 > Nim port of Python's pwd module for working with the UNIX password file
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pwd.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/pwd.html)
 
 [Repository](https://github.com/achesak/nim-pwd)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pwd](https://nimble.eu.org/pkg/pwd.md) | Selected | — | — | MIT | — | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #unix | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #unix | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-26 | 1
 [spwd](https://nimble.eu.org/pkg/spwd.md) | #unix | — | — | MIT | — | 0
 [nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #password | — | >= 2.2.10 | MIT | 2026-12-08 | 15
 

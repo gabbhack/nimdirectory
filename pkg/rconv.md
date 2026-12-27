@@ -2,7 +2,7 @@
 
 > Universal Rhythm-Game File parser and converter
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rconv.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/rconv.html)
 
 [Repository](https://github.com/prefixaut/rconv) · [Manifest](https://github.com/prefixaut/rconv/blob/HEAD/rconv.nimble)
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [rconv](https://nimble.eu.org/pkg/rconv.md) | Selected | v0.1.0 | >= 1.6.0 | MIT | 2022-03-27 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #parsing | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #parsing | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [clapfn](https://nimble.eu.org/pkg/clapfn.md) | #parser | — | >= 1.2.0 | MIT | 2026-07-06 | 1
 [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md) | #parser | v0.3.3 | >= 2.2.10 | GPL-2.0-or-later | 2026-04-24 | 0
 

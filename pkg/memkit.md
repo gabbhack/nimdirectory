@@ -2,7 +2,7 @@
 
 > A simple and easy-to-use memory manipulation library for Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/memkit.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/memkit.html)
 
 [Repository](https://github.com/nimamasl114514/memkit) · [Manifest](https://github.com/nimamasl114514/memkit/blob/HEAD/memkit.nimble)
 
@@ -15,9 +15,9 @@ Nimble: `nimble install memkit` · Atlas: `atlas use memkit`
 - License: MIT
 - Owner: nimamasl114514
 - Author: memkit contributors
-- Development manifest: 3.2.0
+- Development manifest: 3.2.1
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-08-05
+- Last commit date: 2026-12-26
 - Stars: 6
 - Documentation: unavailable
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[memkit](https://nimble.eu.org/pkg/memkit.md) | Selected | — | >= 1.6.0 | MIT | 2026-08-05 | 0
+[memkit](https://nimble.eu.org/pkg/memkit.md) | Selected | — | >= 1.6.0 | MIT | 2026-12-26 | 0
 [nimem](https://nimble.eu.org/pkg/nimem.md) | #memory | — | — | MIT | 2022-12-30 | 0
 [buffalo](https://nimble.eu.org/pkg/buffalo.md) | #memory | — | >= 2.4.0 | MIT | 2026-12-04 | 6
 [sharedmempool](https://nimble.eu.org/pkg/sharedmempool.md) | #memory | — | >= 0.19.0 | MIT | 2019-06-09 | 0
@@ -74,11 +74,13 @@ Features
 
 - Offset support — every read/write function accepts offset = 0
 
+- Bounds checking — MemBlock overloads reject negative offsets and overruns with MemAccessError; readCString/readWString stop at the block end; MemStream checks every read/write
+
 - MemBlock — auto-free via =destroy, no manual free() needed
 
 - MemSlice — non-owning view into a MemBlock's region
 
-- Aligned alloc — allocAligned/newMemBlockAligned for SIMD (16/32-byte alignment)
+- Aligned alloc — allocAligned/newMemBlockAligned for SIMD (16/32-byte alignment); aligned blocks are freed with freeAligned on destroy
 
 - Resize — resizeMemBlock to grow/shrink with data preservation
 
@@ -114,7 +116,7 @@ Features
 
 - Optimized I/O — small types use direct pointer dereference instead of copyMem; readCString pre-scans length before allocating
 
-- Tested — 184 unit tests, 330+ assertions, all passing on Nim 2.2.x
+- Tested — 213 unit tests, 415 assertions, all passing on Nim 2.2.x
 
 Install
 
@@ -237,10 +239,7 @@ s.pos() / s.len() / s.eof() / s.remaining()
 Snapshot
 
 snapshot(mem)               # take snapshot of MemBlock
-snapshot(addr, size)        # take snapshot of raw memory
-snap.diff(mem)              # diff with current memory -> seq[DiffEntry]
-snap.diffRegions(mem)       # diff -> seq[DiffRegion] (contiguous changes)
-snap.diffFiltered(mem, alignment=4)  # diff with alignment fi
+snapshot(addr, size)        # take 
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/memkit/context.md)

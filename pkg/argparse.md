@@ -2,7 +2,7 @@
 
 > WIP strongly-typed argument parser with sub command support
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/argparse.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/argparse.html)
 
 [Repository](https://github.com/iffy/nim-argparse) · [Manifest](https://github.com/iffy/nim-argparse/blob/HEAD/argparse.nimble) · [External documentation](https://www.iffycan.com/nim-argparse/argparse.html)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [argparse](https://nimble.eu.org/pkg/argparse.md) | Selected | — | >= 1.0.10 | MIT | 2024-08-16 | 22
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [easyargs](https://nimble.eu.org/pkg/easyargs.md) | #cli | — | >= 1.16.0 | MIT | 2026-08-22 | 0
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #cli | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 

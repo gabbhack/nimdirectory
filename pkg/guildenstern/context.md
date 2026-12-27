@@ -2,7 +2,7 @@
 
 > Modular multithreading Linux HTTP server
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/guildenstern.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/guildenstern.html)
 
 [Repository](https://github.com/olliNiinivaara/GuildenStern) · [Manifest](https://github.com/olliNiinivaara/GuildenStern/blob/HEAD/guildenstern.nimble)
 
@@ -17,11 +17,11 @@ Nimble: `nimble install guildenstern` · Atlas: `atlas use guildenstern`
 - Author: Olli
 - Stable release: 10.0.0
 - Latest tag: 10.0.0
-- Development manifest: 10.0.0
+- Development manifest: 10.1.0
 - Pre-release: 0.8
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-21
-- Stars: 97
+- Last commit date: 2026-12-26
+- Stars: 98
 - Documentation: unavailable
 
 Tags: [http](https://nimble.eu.org/categories/http.md), [server](https://nimble.eu.org/categories/server.md)
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[guildenstern](https://nimble.eu.org/pkg/guildenstern.md) | Selected | 10.0.0 | >= 2.2.0 | MIT | 2026-12-21 | 0
+[guildenstern](https://nimble.eu.org/pkg/guildenstern.md) | Selected | 10.0.0 | >= 2.2.0 | MIT | 2026-12-26 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [hyperx](https://nimble.eu.org/pkg/hyperx.md) | #http | v0.1.60 | >= 2.0.14 | MIT | 2026-10-04 | 2
 [nserve](https://nimble.eu.org/pkg/nserve.md) | #http | v1.0.4 | >= 2.0.0 | MIT | 2026-02-26 | 0
@@ -72,6 +72,14 @@ import streamserver
 proc handleRequest(http: Http) {.flow.} = http.reply "hello world"
 startStreamServer(8080, handleRequest)
 waitForShutdown()
+
+Release notes, 10.1.0 (2026-12-26)
+
+- Improved logging, error handing, and error codes
+
+- Custom work thread dispatcher instead of kernel-driven. Of little practical value, but makes Guildenstern competitive in wrk -style ("idle revving") benchmarks
+
+- Other minor improvements here and there
 
 Release notes, 10.0.0 (2026-12-20)
 

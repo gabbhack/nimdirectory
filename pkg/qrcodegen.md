@@ -2,7 +2,7 @@
 
 > QR Code Generator
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/qrcodegen.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/qrcodegen.html)
 
 [Repository](https://github.com/bunkford/qrcodegen) · [Manifest](https://github.com/bunkford/qrcodegen/blob/HEAD/qrcodegen.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [qrcodegen](https://nimble.eu.org/pkg/qrcodegen.md) | Selected | — | — | MIT | 2019-08-22 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #qr | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #qr | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [qr](https://nimble.eu.org/pkg/qr.md) | #qr | v1.4.0 | — | MIT | 2022-08-26 | 0
 [barcode](https://nimble.eu.org/pkg/barcode.md) | #barcode | — | — | MIT | 2020-01-14 | 0
 

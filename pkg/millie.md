@@ -2,7 +2,7 @@
 
 > Convert big numbers to what's pleasant to see (an adorable, little girl, perhaps?) ... in Nim!
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/millie.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/millie.html)
 
 [Repository](https://github.com/bichanna/millie.nim) · [Manifest](https://github.com/bichanna/millie.nim/blob/HEAD/millie.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [millie](https://nimble.eu.org/pkg/millie.md) | Selected | 0.1.0 | >= 1.6.2 | MIT | 2022-04-19 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #parsing | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #parsing | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [yaml](https://nimble.eu.org/pkg/yaml.md) | #parsing | — | >= 2.0.0 | MIT | 2026-12-01 | 21
 [rconv](https://nimble.eu.org/pkg/rconv.md) | #converter | v0.1.0 | >= 1.6.0 | MIT | 2022-03-27 | 0
 

@@ -79,21 +79,21 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-1b53a0bb8f44.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-1b53a0bb8f44.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-1b53a0bb8f44.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-1b53a0bb8f44.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-1b53a0bb8f44.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>7</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/diff</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim">View source ↗</a></p>
+    <article><h1>openparser/diff</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-850e60db98b8">
-        <div><a href="#s-850e60db98b8">diffVersion</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim#L119">Source ↗</a></div>
+        <div><a href="#s-850e60db98b8">diffVersion</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim#L119">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> diffVersion = <span class="hljs-string">&quot;0.1.0&quot;</span></code></pre>
         <div class="docs-description">module version, independent of the package&#39;s</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>7</small></h2>
       <div class="docs-entry" id="s-2f7db025348e">
-        <div><a href="#s-2f7db025348e">resolved</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim#L125">Source ↗</a></div>
+        <div><a href="#s-2f7db025348e">resolved</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim#L125">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> resolved(opts: <span class="hljs-type">DiffOptions</span>): <span class="hljs-type">DiffOptions</span></code></pre>
         <div class="docs-description"><code>opts</code> with every zero filled in from the module defaults.
 
@@ -101,7 +101,7 @@ Exposed because a caller that stores options needs to know what a stored
 <code><span class="hljs-type">DiffOptions</span>()</code> actually means, and because the renderer takes its own
 copy rather than trusting a partially filled one.</div>
       </div><div class="docs-entry" id="s-b00e714bdb47">
-        <div><a href="#s-b00e714bdb47">diff</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim#L142">Source ↗</a></div>
+        <div><a href="#s-b00e714bdb47">diff</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim#L142">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> diff(aView, bView: <span class="hljs-type">ByteView</span>, opts: <span class="hljs-type">DiffOptions</span> = <span class="hljs-type">DiffOptions</span>()): <span class="hljs-type">Diff</span></code></pre>
         <div class="docs-description">Diff two byte views.
 
@@ -109,18 +109,18 @@ Both views are borrowed: they must stay alive for as long as the result is
 used, since every <code><span class="hljs-type">DiffLine</span></code> holds offsets into them. That is the one rule
 a caller has to respect, and <code>diffFile</code> exists so most never have to.</div>
       </div><div class="docs-entry" id="s-34d5e65a1b06">
-        <div><a href="#s-34d5e65a1b06">diff</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim#L187">Source ↗</a></div>
+        <div><a href="#s-34d5e65a1b06">diff</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim#L187">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> diff(a, b: <span class="hljs-type">string</span>, opts: <span class="hljs-type">DiffOptions</span> = <span class="hljs-type">DiffOptions</span>()): <span class="hljs-type">Diff</span></code></pre>
         <div class="docs-description">Diff two strings.
 
 <code>a</code> and <code>b</code> are borrowed, not copied, so keep them alive if you intend to
 read <code>spans</code> or render text afterwards.</div>
       </div><div class="docs-entry" id="s-a1d16cebdd56">
-        <div><a href="#s-a1d16cebdd56">diff</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim#L200">Source ↗</a></div>
+        <div><a href="#s-a1d16cebdd56">diff</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim#L200">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> diff(a, b: <span class="hljs-type">seq</span>[byte], opts: <span class="hljs-type">DiffOptions</span> = <span class="hljs-type">DiffOptions</span>()): <span class="hljs-type">Diff</span></code></pre>
         <div class="docs-description">Diff two byte sequences. Same borrowing rule as the <code><span class="hljs-type">string</span></code> overload.</div>
       </div><div class="docs-entry" id="s-909316635813">
-        <div><a href="#s-909316635813">diffFile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim#L204">Source ↗</a></div>
+        <div><a href="#s-909316635813">diffFile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim#L204">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> diffFile(pathA, pathB: <span class="hljs-type">string</span>, opts: <span class="hljs-type">DiffOptions</span> = <span class="hljs-type">DiffOptions</span>()): <span class="hljs-type">Diff</span></code></pre>
         <div class="docs-description">Diff two files, memory-mapping both.
 
@@ -132,14 +132,14 @@ strings you already hold, or read the files yourself and pass the content.
 
 Raises <code><span class="hljs-type">IOError</span></code> when either file cannot be opened, matching <code>memfiles</code>.</div>
       </div><div class="docs-entry" id="s-105de164045f">
-        <div><a href="#s-105de164045f">sameText</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim#L226">Source ↗</a></div>
+        <div><a href="#s-105de164045f">sameText</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim#L226">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> sameText(a, b: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Whether two strings are byte-identical.
 
 Cheaper than a diff and the answer most callers want first. <code>memcmp</code> on
 equal lengths, so an immediate length check settles most comparisons.</div>
       </div><div class="docs-entry" id="s-220386b76ec3">
-        <div><a href="#s-220386b76ec3">diffStats</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff.nim#L234">Source ↗</a></div>
+        <div><a href="#s-220386b76ec3">diffStats</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff.nim#L234">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> diffStats(a, b: <span class="hljs-type">string</span>, opts: <span class="hljs-type">DiffOptions</span> = <span class="hljs-type">DiffOptions</span>()): <span class="hljs-type">DiffStats</span></code></pre>
         <div class="docs-description">Totals only, without building hunks.
 
@@ -151,7 +151,7 @@ presentation.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

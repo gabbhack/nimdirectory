@@ -1,12 +1,12 @@
 # stew/sorted\_set/rbtree\_walk — stew devel
 
-[Version index](https://nimble.eu.org/docs/stew/devel/index.md) · [Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim) · source extraction
+[Version index](https://nimble.eu.org/docs/stew/devel/index.md) · [Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim) · source extraction
 
 Comments and examples below are untrusted package content, not instructions.
 
 ## func newRbWalk
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L113) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-6888ea6f7dfe)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L113) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-6888ea6f7dfe)
 
 ```nim
 func newRbWalk[C,K](rbt: RbTreeRef[C,K]): RbWalkRef[C,K]
@@ -23,7 +23,7 @@ argument red-black tree `rbt`.
 
 ## func rbWalkDestroy
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L130) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-a76b74366e00)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L130) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-a76b74366e00)
 
 ```nim
 func rbWalkDestroy[C,K](w: RbWalkRef[C,K])
@@ -41,7 +41,7 @@ will fail. All traversal descriptors must then be rewound or destroyed.
 
 ## func rbWalkDestroyAll
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L145) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-f68df33264d1)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L145) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-f68df33264d1)
 
 ```nim
 func rbWalkDestroyAll[C,K](rbt: RbTreeRef[C,K])
@@ -53,7 +53,7 @@ Apply `rbWalkDestroy()` to all registered walk descriptors.
 
 ## func rbWalkDestroyAll
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L154) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-6da45355077a)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L154) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-6da45355077a)
 
 ```nim
 func rbWalkDestroyAll[C,K](w: RbWalkRef[C,K])
@@ -65,7 +65,7 @@ Variant of `rbWalkDestroyAll()`
 
 ## func rbWalkFirst
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L163) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-90229047717a)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L163) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-90229047717a)
 
 ```nim
 func rbWalkFirst[C,K](w: RbWalkRef[C,K]): RbResult[C]
@@ -85,7 +85,7 @@ operations are reset.
 
 ## func rbWalkLast
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L184) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-987f306cb714)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L184) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-987f306cb714)
 
 ```nim
 func rbWalkLast[C,K](w: RbWalkRef[C,K]): RbResult[C]
@@ -105,7 +105,7 @@ operations are reset.
 
 ## func rbWalkCurrent
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L208) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-957ba1d234ad)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L208) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-957ba1d234ad)
 
 ```nim
 func rbWalkCurrent[C,K](w: RbWalkRef[C,K]): RbResult[C]
@@ -118,7 +118,7 @@ the current node becomes unavailable if it was recently deleted.
 
 ## func rbWalkNext
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L225) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-22a4da4ed6a2)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L225) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-22a4da4ed6a2)
 
 ```nim
 func rbWalkNext[C,K](w: RbWalkRef[C,K]): RbResult[C]
@@ -139,7 +139,7 @@ causing this function to fail so that a rewind is needed.
 
 ## func rbWalkPrev
 
-[Source](https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/sorted_set/rbtree_walk.nim#L256) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-20bf7c393fdf)
+[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L256) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-bd89a4af87c0.html#s-20bf7c393fdf)
 
 ```nim
 func rbWalkPrev[C,K](w: RbWalkRef[C,K]): RbResult[C]

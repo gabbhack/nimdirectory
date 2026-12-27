@@ -2,7 +2,7 @@
 
 > Friendly value-or-error type
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/results.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/results.html)
 
 [Repository](https://github.com/arnetheduck/nim-results) · [Manifest](https://github.com/arnetheduck/nim-results/blob/HEAD/results.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [results](https://nimble.eu.org/pkg/results.md) | Selected | — | >= 1.2 | MIT | 2026-10-18 | 55
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #options | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #options | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [questionable](https://nimble.eu.org/pkg/questionable.md) | #result | — | — | MIT | 2025-10-22 | 6
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #option | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 

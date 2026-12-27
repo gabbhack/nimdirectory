@@ -2,7 +2,7 @@
 
 > Common unicode operations
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unicodeplus.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/unicodeplus.html)
 
 [Repository](https://github.com/nitely/nim-unicodeplus) · [Manifest](https://github.com/nitely/nim-unicodeplus/blob/HEAD/unicodeplus.nimble)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [unicodeplus](https://nimble.eu.org/pkg/unicodeplus.md) | Selected | v0.14.2 | >= 1.0 | MIT | 2026-08-24 | 3
-[normalize](https://nimble.eu.org/pkg/normalize.md) | #unicode | v0.9.0 | >= 1.0.0 | MIT | 2026-08-24 | 3
+[normalize](https://nimble.eu.org/pkg/normalize.md) | #unicode | v0.10.0 | >= 1.0.0 | MIT | 2026-12-27 | 3
 [unislug](https://nimble.eu.org/pkg/unislug.md) | #unicode | — | >= 2.0.0 | MIT | 2026-03-26 | 0
 [unicody](https://nimble.eu.org/pkg/unicody.md) | #unicode | 0.1.9 | >= 1.4.0 | MIT | 2024-12-22 | 2
 

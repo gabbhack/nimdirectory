@@ -2,7 +2,7 @@
 
 > Define procedures on the server, call them from the browser.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pigeon.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/pigeon.html)
 
 [Repository](https://github.com/dizzyliam/pigeon)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pigeon](https://nimble.eu.org/pkg/pigeon.md) | Selected | — | — | MIT | — | 0
-[supranim](https://nimble.eu.org/pkg/supranim.md) | #webdev | — | >= 2.2.10 | MIT | 2026-12-20 | 2
+[supranim](https://nimble.eu.org/pkg/supranim.md) | #webdev | — | >= 2.2.10 | MIT | 2026-12-20 | 1
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [hyperx](https://nimble.eu.org/pkg/hyperx.md) | #http | v0.1.60 | >= 2.0.14 | MIT | 2026-10-04 | 2
 

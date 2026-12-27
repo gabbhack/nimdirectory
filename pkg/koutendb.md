@@ -2,7 +2,7 @@
 
 > Locality-aware NoSQL document/vector database built around rings and orbit-inspired retrieval.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/koutendb.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/koutendb.html)
 
 [Repository](https://github.com/puffball1567/koutendb) · [Manifest](https://github.com/puffball1567/koutendb/blob/HEAD/koutendb.nimble) · [External documentation](https://puffball1567.github.io/koutendb/)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [koutendb](https://nimble.eu.org/pkg/koutendb.md) | Selected | v0.15.2 | >= 2.0.0 | Apache-2.0 | 2026-11-11 | 0
-[nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | #database | v0.5.4 | >= 2.2.4 | MIT | 2026-12-19 | 0
+[nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | #database | v0.5.4 | >= 2.2.4 | MIT | 2026-12-26 | 0
 [njsdb](https://nimble.eu.org/pkg/njsdb.md) | #database | — | >= 2.0.0 | MIT | 2026-05-03 | 0
 [simpledb](https://nimble.eu.org/pkg/simpledb.md) | #database | v0.1.2 | >= 2.0.0 | MIT | 2025-08-30 | 0
 

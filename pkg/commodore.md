@@ -2,7 +2,7 @@
 
 > Commodore is a simple CLI parsing library.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/commodore.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/commodore.html)
 
 [Repository](https://github.com/ph4mished/commodore)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [commodore](https://nimble.eu.org/pkg/commodore.md) | Selected | — | — | MIT | — | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [easyargs](https://nimble.eu.org/pkg/easyargs.md) | #cli | — | >= 1.16.0 | MIT | 2026-08-22 | 0
 [argparse](https://nimble.eu.org/pkg/argparse.md) | #cli | — | >= 1.0.10 | MIT | 2024-08-16 | 22
 

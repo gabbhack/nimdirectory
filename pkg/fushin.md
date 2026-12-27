@@ -2,7 +2,7 @@
 
 > Fetch fushinsha serif data and save as csv files
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/fushin.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/fushin.html)
 
 **Archived repository.**
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [fushin](https://nimble.eu.org/pkg/fushin.md) | Selected | v0.0.0 | >= 1.6.6 | MIT | 2023-06-24 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #parser | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #parser | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [sonaliwan](https://nimble.eu.org/pkg/sonaliwan.md) | #cli | — | >= 2.2.10 | CC BY-NC-SA 4.0 | 2026-09-06 | 0
 [tinyfetch](https://nimble.eu.org/pkg/tinyfetch.md) | #cli | 0.1.2 | >= 1.6.14 | GPL-3.0-or-later | 2026-07-28 | 0
 

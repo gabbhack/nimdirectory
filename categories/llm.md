@@ -1,17 +1,17 @@
 # llm packages
 
-17 packages · 8 active GitHub repositories in 90 days · 2026-12-26 UTC
+17 packages · 8 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.3 · Nim >= 2.0.0
+- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.4 · Nim >= 2.0.0
 - [mq\_bridge](https://nimble.eu.org/pkg/mq_bridge.md): Move messages between brokers, databases, files and HTTP; handler logic in Nim · stable v2.2.0 · Nim >= 2.0.0
 - [seance](https://nimble.eu.org/pkg/seance.md): A CLI tool and library for interacting with various LLMs · stable v0.5.1
 - [llama\_leap](https://nimble.eu.org/pkg/llama_leap.md): Ollama API client library. · Nim >= 2.0.0
 - [claude\_code\_sdk](https://nimble.eu.org/pkg/claude_code_sdk.md): Nim SDK for Claude Code - provides seamless integration with Claude Code functionality through a native Nim interface · Nim >= 2.2.4
 - [gpt4free](https://nimble.eu.org/pkg/gpt4free.md): implementation of python library called as same as this one which provides free providers for AI · stable v0.2.6 · Nim >= 2.2.8
 - [chachachat](https://nimble.eu.org/pkg/chachachat.md): Embeddable LLM chat with RAG capabilities · Nim >= 2.2.0
-- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.20.0 · Nim >= 1.6.0
+- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.21.0 · Nim >= 1.6.0
 - [cursorsdk](https://nimble.eu.org/pkg/cursorsdk.md): Cursor SDK Bridge client for the Nim programming language · stable 1.0.38.1 · Nim >= 2.2.10
 - [openai\_leap](https://nimble.eu.org/pkg/openai_leap.md): OpenAI ChatGPT API client library. · stable v16.0.0 · Nim >= 2.0.0
 - [opencode](https://nimble.eu.org/pkg/opencode.md): opencode api · Nim >= 2.0.0

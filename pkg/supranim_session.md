@@ -2,7 +2,7 @@
 
 > Auth & Session Management for Supranim apps
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/supranim_session.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/supranim_session.html)
 
 [Repository](https://github.com/supranim/session) · [Manifest](https://github.com/supranim/session/blob/HEAD/supranim_session.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [supranim\_session](https://nimble.eu.org/pkg/supranim_session.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-07 | 0
-[supranim](https://nimble.eu.org/pkg/supranim.md) | #supranim | — | >= 2.2.10 | MIT | 2026-12-20 | 2
+[supranim](https://nimble.eu.org/pkg/supranim.md) | #supranim | — | >= 2.2.10 | MIT | 2026-12-20 | 1
 [supra](https://nimble.eu.org/pkg/supra.md) | #supranim | — | >= 2.0.0 | MIT | 2026-10-19 | 1
 [twofa](https://nimble.eu.org/pkg/twofa.md) | #auth | — | >= 2.0.0 | MIT | 2026-10-13 | 1
 

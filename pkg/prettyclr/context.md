@@ -2,7 +2,7 @@
 
 > Small library for working with colors
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/prettyclr.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/prettyclr.html)
 
 [Repository](https://github.com/prettybauble/prettyclr) · [Manifest](https://github.com/prettybauble/prettyclr/blob/HEAD/prettyclr.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [prettyclr](https://nimble.eu.org/pkg/prettyclr.md) | Selected | — | — | MIT | 2022-04-30 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [prettyvec](https://nimble.eu.org/pkg/prettyvec.md) | #prettybauble | — | — | MIT | 2021-12-21 | 0
 [chroma](https://nimble.eu.org/pkg/chroma.md) | colors | v1.0.0 | >= 1.2.0 | MIT | 2026-05-25 | 21
 

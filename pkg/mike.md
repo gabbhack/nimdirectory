@@ -2,7 +2,7 @@
 
 > A very simple micro web framework
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mike.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/mike.html)
 
 [Repository](https://github.com/ire4ever1190/mike) · [Manifest](https://github.com/ire4ever1190/mike/blob/HEAD/mike.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install mike` · Atlas: `atlas use mike`
 - License: MIT
 - Owner: ire4ever1190
 - Author: Jake Leahy
-- Latest tag: 2.0.0
-- Development manifest: 2.1.0
+- Latest tag: 2.2.0
+- Development manifest: 2.2.0
 - Requires Nim: >= 2.2.4
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-27
 - Stars: 42
 - Documentation: unavailable
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[mike](https://nimble.eu.org/pkg/mike.md) | Selected | — | >= 2.2.4 | MIT | 2026-12-23 | 0
+[mike](https://nimble.eu.org/pkg/mike.md) | Selected | — | >= 2.2.4 | MIT | 2026-12-27 | 0
 [jazzy](https://nimble.eu.org/pkg/jazzy.md) | #web | v0.5.0 | >= 2.2.4 | MIT | 2026-11-23 | 1
 [jester](https://nimble.eu.org/pkg/jester.md) | #web | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 [prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4

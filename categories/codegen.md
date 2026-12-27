@@ -1,11 +1,11 @@
 # codegen packages
 
-9 packages · 6 active GitHub repositories in 90 days · 2026-12-26 UTC
+9 packages · 6 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [wings](https://nimble.eu.org/pkg/wings.md): A simple cross language struct and enum file generator. · Nim >= 1.4.0
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.10 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
 - [vancode](https://nimble.eu.org/pkg/vancode.md): A flexible AST, Codegen and Virtual Machine library · Nim >= 2.2.0
 - [voodoo](https://nimble.eu.org/pkg/voodoo.md): Working with Nim's macros is just Voodoo · Nim >= 2.0.0
 - [nimbase](https://nimble.eu.org/pkg/nimbase.md): Nim Codegen – OAPI 3.x, C wrappers, FFI bindings & native extensions · Nim >= 2.2.10

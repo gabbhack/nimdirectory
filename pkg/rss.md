@@ -2,7 +2,7 @@
 
 > RSS library
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rss.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/rss.html)
 
 [Repository](https://github.com/achesak/nim-rss) · [Manifest](https://github.com/achesak/nim-rss/blob/HEAD/rss.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [rss](https://nimble.eu.org/pkg/rss.md) | Selected | — | >= 0.18 | MIT | 2019-10-06 | 1
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #rss | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #rss | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [rssatom](https://nimble.eu.org/pkg/rssatom.md) | #rss | — | >= 1.6.10 | MIT | — | 0
 [xml](https://nimble.eu.org/pkg/xml.md) | #xml | 0.1.5 | >= 1.0.4 | MIT | 2023-05-31 | 1
 

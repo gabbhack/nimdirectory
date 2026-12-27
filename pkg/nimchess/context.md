@@ -2,7 +2,7 @@
 
 > A chess library for Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimchess.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimchess.html)
 
 [Repository](https://github.com/tsoj/nimchess) · [Manifest](https://github.com/tsoj/nimchess/blob/HEAD/nimchess.nimble) · [External documentation](https://tsoj.github.io/nimchess)
 
@@ -17,9 +17,9 @@ Nimble: `nimble install nimchess` · Atlas: `atlas use nimchess`
 - Author: Jost Triller
 - Stable release: 0.10.3
 - Latest tag: 0.10.3
-- Development manifest: 0.10.3
+- Development manifest: 0.10.4
 - Requires Nim: >= 2.2.4
-- Last commit date: 2026-12-22
+- Last commit date: 2026-12-26
 - Stars: 6
 - Documentation: external
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimchess](https://nimble.eu.org/pkg/nimchess.md) | Selected | 0.10.3 | >= 2.2.4 | LGPL-3.0-linking-exception | 2026-12-22 | 0
+[nimchess](https://nimble.eu.org/pkg/nimchess.md) | Selected | 0.10.3 | >= 2.2.4 | LGPL-3.0-linking-exception | 2026-12-26 | 0
 [gdext](https://nimble.eu.org/pkg/gdext.md) | #game | v0.17.1 | >= 2.2.0 | MIT | 2026-10-25 | 0
 [neverwinter](https://nimble.eu.org/pkg/neverwinter.md) | #game | 2.4.2 | >= 2.0.0 | MIT | 2026-12-07 | 4
 [alasgar](https://nimble.eu.org/pkg/alasgar.md) | #game | — | >= 2.2.0 | MIT | 2026-11-03 | 0

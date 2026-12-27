@@ -2,7 +2,7 @@
 
 > Simple command line arguments parsing
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/simpleargs.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/simpleargs.html)
 
 [Repository](https://github.com/HTGenomeAnalysisUnit/nim-simpleargs) · [Manifest](https://github.com/HTGenomeAnalysisUnit/nim-simpleargs/blob/HEAD/simpleargs.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [simpleargs](https://nimble.eu.org/pkg/simpleargs.md) | Selected | — | >= 1.4.8 | MIT | 2022-08-10 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #argparse | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #argparse | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [argparse](https://nimble.eu.org/pkg/argparse.md) | #argparse | — | >= 1.0.10 | MIT | 2024-08-16 | 22
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #argparse | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 

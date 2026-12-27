@@ -2,7 +2,7 @@
 
 > Bali is an embeddable JavaScript engine written in Nim from scratch.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bali.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bali.html)
 
 [Repository](https://github.com/ferus-web/bali) · [Manifest](https://github.com/ferus-web/bali/blob/HEAD/bali.nimble) · [Website](https://ferus-web.github.io/bali/)
 
@@ -64,7 +64,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bali](https://nimble.eu.org/pkg/bali.md) | Selected | 0.8.3 | >= 2.2.0 | LGPL-3.0 | 2026-03-05 | 0
-[dfkup](https://nimble.eu.org/pkg/dfkup.md) | #compiler | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-25 | 0
+[dfkup](https://nimble.eu.org/pkg/dfkup.md) | #compiler | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-26 | 0
 [duktape](https://nimble.eu.org/pkg/duktape.md) | #javascript | — | — | MIT | 2019-01-05 | 1
 [nim\_tcc](https://nimble.eu.org/pkg/nim_tcc.md) | #compiler | — | >= 2.2.6 | MIT | 2026-03-25 | 0
 

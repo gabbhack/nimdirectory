@@ -2,7 +2,7 @@
 
 > Cross platform (windows, linux) library for external process memory manipulation
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimem.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimem.html)
 
 [Repository](https://github.com/qb-0/Nimem) · [Manifest](https://github.com/qb-0/Nimem/blob/HEAD/nimem.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimem](https://nimble.eu.org/pkg/nimem.md) | Selected | — | — | MIT | 2022-12-30 | 0
-[memkit](https://nimble.eu.org/pkg/memkit.md) | #memory | — | >= 1.6.0 | MIT | 2026-08-05 | 0
+[memkit](https://nimble.eu.org/pkg/memkit.md) | #memory | — | >= 1.6.0 | MIT | 2026-12-26 | 0
 [terminal\_screen](https://nimble.eu.org/pkg/terminal_screen.md) | #manipulation | v0.1.2 | >= 2.0.0 | MIT | 2026-10-22 | 4
 [sermon](https://nimble.eu.org/pkg/sermon.md) | #memory | — | >= 0.20.2 | MIT | 2019-09-01 | 0
 

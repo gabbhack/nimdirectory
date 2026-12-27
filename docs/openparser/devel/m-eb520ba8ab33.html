@@ -79,22 +79,22 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-eb520ba8ab33.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-eb520ba8ab33.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-eb520ba8ab33.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-eb520ba8ab33.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-eb520ba8ab33.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>8</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/csv</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim">View source ↗</a></p>
+    <article><h1>openparser/csv</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>4</small></h2>
       <div class="docs-entry" id="s-eaf73356360e">
-        <div><a href="#s-eaf73356360e">CsvRowCallback</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L20">Source ↗</a></div>
+        <div><a href="#s-eaf73356360e">CsvRowCallback</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CsvRowCallback</span> = <span class="hljs-keyword">proc</span>(fields: openArray[<span class="hljs-type">CsvFieldSlice</span>], row: <span class="hljs-type">int</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.closure.}</span></code></pre>
         <div class="docs-description">Callback type for processing parsed CSV rows. <code>fields</code> is an open array of
 <code><span class="hljs-type">CsvFieldSlice</span></code> representing the fields in the row, and <code>row</code> is the 1-based row number.
 The callback should return <code><span class="hljs-literal">true</span></code> to continue parsing or <code><span class="hljs-literal">false</span></code> to stop.</div>
       </div><div class="docs-entry" id="s-03d7ec34b70c">
-        <div><a href="#s-03d7ec34b70c">CsvOptions</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L25">Source ↗</a></div>
+        <div><a href="#s-03d7ec34b70c">CsvOptions</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L25">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CsvOptions</span> = <span class="hljs-keyword">object</span>
   delimiter*: <span class="hljs-type">char</span> = &#x27;,&#x27;
   quote*: <span class="hljs-type">char</span> = &#x27;<span class="hljs-string">&quot;&#x27;
@@ -103,7 +103,7 @@ The callback should return <code><span class="hljs-literal">true</span></code> t
   batchSize*: int = 10000</span></code></pre>
         <div class="docs-description">Configuration options for CSV parsing</div>
       </div><div class="docs-entry" id="s-4f8fb11deb2f">
-        <div><a href="#s-4f8fb11deb2f">CsvFieldSlice</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L40">Source ↗</a></div>
+        <div><a href="#s-4f8fb11deb2f">CsvFieldSlice</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L40">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CsvFieldSlice</span> = <span class="hljs-keyword">object</span>
   data*: <span class="hljs-type">pointer</span>
   size*: <span class="hljs-type">int</span>
@@ -112,47 +112,47 @@ The callback should return <code><span class="hljs-literal">true</span></code> t
   quoteChar*: <span class="hljs-type">char</span></code></pre>
         <div class="docs-description">Zero-copy CSV field view into mapped memory.</div>
       </div><div class="docs-entry" id="s-2fa443488d96">
-        <div><a href="#s-2fa443488d96">CsvParseError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L53">Source ↗</a></div>
+        <div><a href="#s-2fa443488d96">CsvParseError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CsvParseError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>8</small></h2>
       <div class="docs-entry" id="s-31bf173c5f45">
-        <div><a href="#s-31bf173c5f45">defaultCsvOptions</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L55">Source ↗</a></div>
+        <div><a href="#s-31bf173c5f45">defaultCsvOptions</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L55">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> defaultCsvOptions(): <span class="hljs-type">CsvOptions</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-178eeca5b42e">
-        <div><a href="#s-178eeca5b42e">toString</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L58">Source ↗</a></div>
+        <div><a href="#s-178eeca5b42e">toString</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L58">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toString(f: <span class="hljs-type">CsvFieldSlice</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Convert a <code><span class="hljs-type">CsvFieldSlice</span></code> to a string, handling quoted fields and escaped quotes</div>
       </div><div class="docs-entry" id="s-ffbeda77e707">
-        <div><a href="#s-ffbeda77e707">$</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L83">Source ↗</a></div>
+        <div><a href="#s-ffbeda77e707">$</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L83">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `$`(f: <span class="hljs-type">CsvFieldSlice</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Stringify a <code><span class="hljs-type">CsvFieldSlice</span></code> for debugging purposes. This will show
 the raw field content including quotes and escaped quotes, which can be
 useful for diagnosing parsing issues.</div>
       </div><div class="docs-entry" id="s-9d193626f89f">
-        <div><a href="#s-9d193626f89f">asChars</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L89">Source ↗</a></div>
+        <div><a href="#s-9d193626f89f">asChars</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L89">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> asChars(mfile: <span class="hljs-type">MemFile</span>): <span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">char</span>] <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Fast raw char view over <code>mfile.mem</code> for pointer/index based parsers.</div>
       </div><div class="docs-entry" id="s-b506740538ee">
-        <div><a href="#s-b506740538ee">parseCsvBuf</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L93">Source ↗</a></div>
+        <div><a href="#s-b506740538ee">parseCsvBuf</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L93">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseCsvBuf(data: <span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">char</span>], n: <span class="hljs-type">int</span>, onRow: <span class="hljs-type">CsvRowCallback</span>, options: <span class="hljs-type">CsvOptions</span> = defaultCsvOptions())</code></pre>
         <div class="docs-description">High-performance CSV parser over a raw memory buffer. <code>fields</code>
 are valid only during callback execution (seq is reused). Powers
 <code>parseCsv</code> (mmap) and <code>parseCsvString</code> (in-memory) alike.</div>
       </div><div class="docs-entry" id="s-1ac994a2bd84">
-        <div><a href="#s-1ac994a2bd84">parseCsv</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L204">Source ↗</a></div>
+        <div><a href="#s-1ac994a2bd84">parseCsv</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L204">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseCsv(mfile: <span class="hljs-type">MemFile</span>, onRow: <span class="hljs-type">CsvRowCallback</span>, options: <span class="hljs-type">CsvOptions</span> = defaultCsvOptions())</code></pre>
         <div class="docs-description">High-performance CSV parser over memory-mapped files.
 <code>fields</code> are valid only during callback execution (seq is reused).</div>
       </div><div class="docs-entry" id="s-828d9cf91804">
-        <div><a href="#s-828d9cf91804">parseCsvString</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L211">Source ↗</a></div>
+        <div><a href="#s-828d9cf91804">parseCsvString</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L211">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseCsvString(s: <span class="hljs-type">string</span>, onRow: <span class="hljs-type">CsvRowCallback</span>, options: <span class="hljs-type">CsvOptions</span> = defaultCsvOptions())</code></pre>
         <div class="docs-description">In-memory twin of <code>parseCsv</code>: no temp file, no mmap. <code>fields</code>
 are valid only during callback execution; the input string must
 outlive the call (it always does for a synchronous parse).</div>
       </div><div class="docs-entry" id="s-7d49f4c8b54c">
-        <div><a href="#s-7d49f4c8b54c">parseFile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/csv.nim#L220">Source ↗</a></div>
+        <div><a href="#s-7d49f4c8b54c">parseFile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/csv.nim#L220">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseFile(filename: <span class="hljs-type">string</span>, onRow: <span class="hljs-type">CsvRowCallback</span>, options: <span class="hljs-type">CsvOptions</span> = defaultCsvOptions())</code></pre>
         <div class="docs-description">Convenience wrapper to parse CSV files directly from disk.</div>
       </div></section>
@@ -160,7 +160,7 @@ outlive the call (it always does for a synchronous parse).</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

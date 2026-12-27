@@ -1,7 +1,7 @@
 # memory-safety packages
 
-1 packages · 1 active GitHub repositories in 90 days · 2026-12-26 UTC
+1 packages · 1 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.6 · Nim >= 2.2.0
+- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.6.1

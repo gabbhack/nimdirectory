@@ -2,7 +2,7 @@
 
 > Multi-driver Filesystem. Atomic Writes, Policy Rules, Locks, Multi-disks and more
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/flysystem.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/flysystem.html)
 
 [Repository](https://github.com/openpeeps/flysystem) · [Manifest](https://github.com/openpeeps/flysystem/blob/HEAD/flysystem.nimble)
 
@@ -32,7 +32,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [mimedb >= 0.1.1](https://nimble.eu.org/pkg/mimedb.md)
 - [checksums >= 0.2.2](https://nimble.eu.org/pkg/checksums.md)
 
-[Direct dependents: 7](https://nimble.eu.org/api/v1/packages/flysystem/dependents.json)
+[Direct dependents: 6](https://nimble.eu.org/api/v1/packages/flysystem/dependents.json)
 
 ## API and examples
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[flysystem](https://nimble.eu.org/pkg/flysystem.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-19 | 7
+[flysystem](https://nimble.eu.org/pkg/flysystem.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-19 | 6
 [find](https://nimble.eu.org/pkg/find.md) | #filesystem | — | >= 2.0.0 | MIT | 2026-08-07 | 0
 [goldie](https://nimble.eu.org/pkg/goldie.md) | #files | 0.8.0 | >= 2.0.0 | GPL-3.0-only | 2026-12-07 | 0
 [nimongo](https://nimble.eu.org/pkg/nimongo.md) | #storage | v0.2.0 | — | MIT | 2020-10-23 | 0

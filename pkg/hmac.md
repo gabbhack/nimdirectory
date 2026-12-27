@@ -2,7 +2,7 @@
 
 > HMAC-SHA1 and HMAC-MD5 hashing in Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/hmac.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/hmac.html)
 
 [Repository](https://github.com/nim-community/hmac.nim) · [Manifest](https://github.com/nim-community/hmac.nim/blob/HEAD/hmac.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hmac](https://nimble.eu.org/pkg/hmac.md) | Selected | — | >= 2.0.0 | MIT | 2026-02-10 | 4
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #hmac | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #hmac | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [sha1](https://nimble.eu.org/pkg/sha1.md) | #hash | — | — | BSD | 2017-12-17 | 4
 [crunchy](https://nimble.eu.org/pkg/crunchy.md) | #hash | 0.1.11 | >= 1.4.8 | MIT | 2026-11-15 | 10
 

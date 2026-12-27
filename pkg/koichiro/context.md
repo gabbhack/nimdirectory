@@ -2,9 +2,9 @@
 
 > Annotation-driven static memory-safety checker for C and C++.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
 
-[Repository](https://github.com/puffball1567/koichiro) · [Manifest](https://github.com/puffball1567/koichiro/blob/HEAD/koichiro.nimble)
+[Repository](https://github.com/puffball1567/koichiro)
 
 ## Installation
 
@@ -14,12 +14,9 @@ Nimble: `nimble install koichiro` · Atlas: `atlas use koichiro`
 
 - License: Apache-2.0
 - Owner: puffball1567
-- Author: puffball1567
-- Stable release: v0.5.6
-- Latest tag: v0.5.6
-- Development manifest: 0.5.6
-- Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-25
+- Stable release: v0.6.1
+- Latest tag: v0.6.1
+- Last commit date: 2026-12-26
 - Stars: 5
 - Documentation: unavailable
 
@@ -29,8 +26,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [nim >= 2.2.0](https://nimble.eu.org/pkg/nim.md)
-- [checksums >= 0.2.2](https://nimble.eu.org/pkg/checksums.md)
+Manifest unavailable.
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/koichiro/dependents.json)
 
@@ -44,7 +40,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.5.6 | >= 2.2.0 | Apache-2.0 | 2026-12-25 | 0
+[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.6.1 | — | Apache-2.0 | 2026-12-26 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #c | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [nimalyzer](https://nimble.eu.org/pkg/nimalyzer.md) | #cli | — | >= 1.6.10 | BSD-3-Clause | 2026-12-15 | 0
@@ -71,7 +67,7 @@ looks like, and repeats until the checks report nothing. Memory safety becomes p
 agent's write loop rather than a review after the fact, and the annotations it writes stay in
 the code as rules koichiro keeps checking.
 
-Status: v0.5.6, early development. The interfaces, the annotation vocabulary and the
+Status: v0.6.1, early development. The interfaces, the annotation vocabulary and the
 JSON output may still change.
 
 Formerly named kenbi (up to 0.3.4).
@@ -269,8 +265,9 @@ tar xzf koichiro-<version>-linux-x86_64.tar.gz
 ./koichiro-<version>-linux-x86_64/koichiro --version      # prints the libclang it found
 ./koichiro-<version>-linux-x86_64/koichiro path/to/file.c
 
-The archive holds the koichiro executable, the contract package for the C library and the
-licenses; put it wherever you like. libclang is not in it — koichiro uses the one on the system.
+The archive holds the executables koichiro and koichiro-c (the C/C++ front end, which
+koichiro starts; keep the two together), the contract package for the C library and the licenses;
+put it wherever you like. libclang is not in it — koichiro uses the one on the system.
 
 The Linux binary needs glibc 2.35 or later (Ubuntu 22.04, Debian 12). For an older system, for
 macOS on Intel and for Linux on arm64 there is no prebuilt binary: build from source. The
@@ -280,11 +277,11 @@ is not part of those tests.
 
 From source:
 
-# Nim 2.2 or later: https://nim-lang.org/install.html
+# Go 1.26 or later (https://go.dev/doc/install) and a C compiler
 sudo apt-get install libclang1-14 libclang-common-14-dev
 git clone https://github.com/puffball1567/koichiro
 cd koichiro
-nimble build -d:release
+go build -o . . ./cmd/koichiro-c
 ./koichiro demo/quickstart.c
 
 Requirements
@@ -296,8 +293,8 @@ koichiro starts. The clang-c headers are not needed.
 file that includes one. Most clang/LLVM packages ship them with the library; on Debian and
 Ubuntu they are the separate package libclang-common-N-dev.
 
-- Nim >= 2.2 (installation), to build from source
-only.
+- Go >= 1.26 (installation) and a C compiler, to build from
+source only.
 
 Which libclang is loaded
 
@@ -311,21 +308,20 @@ KOICHIRO_LIBCLANG=/usr/lib/llvm-18/lib/libclang.so.1 koichiro file.c
 koichiro --version prints the libclang that was loaded; when none can be loaded koichiro lists what
 it tried and stops. The builtin headers are taken from the lib/clang/<version> directory
 beside the library that was loaded, unless the compile line has a -resource-dir of its own.
-(-d:koichiroLibclang=... at build time still sets the default for a build.)
+
+koichiro reads C and C++ through the program koichiro-c, which it looks for beside itself and then
+on PATH. Without it C and C++ files are refused (exit 2); descriptions (*.koir.json) are still
+checked.
 
 Build & test
 
-nimble build          # produces ./koichiro
-nimble test           # mini-format engine suite (no libclang needed)
-nimble testc          # libclang suite on real C / C++  (needs libclang)
-nimble testsafety     # --safety suites (needs libclang and python3)
-nimble testall        # everything
+go build -o . . ./cmd/koichiro-c        # produces ./koichiro and ./koichiro-c
+go test ./...                       # every Go suite; those on C / C++ need libclang
+python3 tests/run_all.py            # --safety suites and the demos (needs libclang and python3)
 
-# or directly:
-nim c -d:release -o:koichiro src/koichiro.nim
 ./koichiro path/to/file.c
 ./koichiro path/to/file.cpp
-./koichiro tests/t01_double_free.mc       # mini-format
+./koichiro path/to/file.koir.json
 
 Installing libclang per OS
 
@@ -370,7 +366,7 @@ koichiro --version
 
 - *.c *.cc *.cpp *.cxx → libclang front-end (C vs C++ chosen by extension).
 
-- *.mc → mini-format.
+- *.koir.json → a description (format)
 
 - For C/C++, parse flags come from compile_commands.json: pass it with
 --compile-commands=PATH, or it is auto-discovered by walking up from the
@@ -478,8 +474,12 @@ koichiro --emit-contracts --project=build/compile_commands.json > imagemagick.co
   "packages":  [ { "name": "ImageMagick", "versionDeclared": "7.1.2-27", "appliesToThisBuild": true, … } ],
   "resources": [ { "name": "magick::mem", "alloc": ["AcquireQuantumMemory", …],
                    "free": ["RelinquishMagickMemory", …], "freesFields": ["DestroyKernelInfo", …] } ],
-  "contracts": [ { "function": "DestroyKernelInfo", "effect": "@frees", "param": "$1",
+  "contracts": [ { "function": "DestroyKernelInfo", "symbol": "c:@F@DestroyKernelInfo",
+                   "effect": "@frees", "param": "$1", "parameter": "$1",
                    "declaredBy": "overlay", "implementationSeen": true, "status": "verified" } ] }
+
+symbol identifies the declaration (its clang USR, which tells C++ overloads apart) and
+parameter names the parameter by position, whatever the declaration at hand calls it.
 
 resources is the alloc → free vocabulary: a consumer told only the deallocators cannot tell
 which call handed it the obligation in the first place. And every contract carries the status
@@ -889,13 +889,6 @@ Outside a @threadsafe scope koichiro parses them and emits them with severity: "
 never gate the build — they are directives for an AI/human reviewer. // @llm <freeform>
 → LLM_REVIEW is a freeform instruction telling the reviewer what to check.
 
-Mini-format (engine fixtures)
-
-@mem <scoped::name> { size: <id>, free: <id>, owner: <id> }
-alloc <var> <resource> | copy <dst> <src> | interior <dst> <src> <off>
-use <var> | free <var> | move <var> | if / else / endif
-
-
 Detected today
 
 Deterministic (error / warning): DOUBLE_FREE, USE_AFTER_FREE,
@@ -933,8 +926,8 @@ FREE_NONHEAP (a free of a pointer into stack or other non-heap storage), BORROW_
 UNCONTRACTED_MOVE (a move out of a borrow, or into a callee that declares no intake),
 REALLOC_UNVERIFIED / REALLOC_SELF_REASSIGN (a realloc whose outcome is not settled before
 use, or whose only handle is overwritten), MISSING_COPY_CONTROL / SELF_ASSIGN_UNSAFE / DELETE_NONVIRTUAL_BASE / RAII_CONSTRUCTOR_ELSEWHERE (C++),
-UNSUPPORTED_CONSTRUCT (an allocation or release in a construct koichiro does not model, refused
-rather than dropped), plus UNKNOWN_RESOURCE / STALE_UNSAFE hygiene checks. Under the opt-in
+UNSUPPORTED_CONSTRUCT (an allocation or release in a construct koichiro does not model, or
+assembly, or a function or variable that an asm label makes another one than its name says; refused rather than dropped), plus UNKNOWN_RESOURCE / STALE_UNSAFE hygiene checks. Under the opt-in
 axes: UNVALIDATED_INDEX, UNVALIDATED_SIZE, INAPPROPRIATE_BOUND, INDEX_MAYBE_NEGATIVE,
 UNGUARDED_INVARIANT_WRITE, INVARIANT_NOT_MAINTAINED (@spatial), USE_OF_UNINITIALIZED
 (@initcheck), REF_INVALIDATED, REF_UNPROVEN, REF_RETURN_UNDECLARED, REF_RETURN_UNPROVEN, REF_NOT_PRESERVED (@refcheck), TYPE_CONFUSION (@typecheck), and UNGUARDED_ACCESS, GUARDED_ESCAPE,
@@ -1173,6 +1166,9 @@ jumps into nested blocks, computed gotos), LOOP_FIXPOINT_LIMIT, UNSUPPORTED_CONS
 unverified under --safety. On large real code these refusals are part of the result — a
 function that contains one stays RED until it is restructured or declared.
 
+A few forms of code are known to pass although they contain a defect. They are listed in
+docs/known_gaps.md.
+
 If you find a GREEN that should not be one, please report it with a minimal reproduction: that
 is the most serious kind of bug koichiro can have.
 
@@ -1181,38 +1177,36 @@ Architecture
 The analysis engine is decoupled from the front-end: it works on a front-end-agnostic IR, so
 parsing C/C++ is a replaceable part.
 
-*.c / *.cpp  ──▶ libclang front-end  ┐
-                 (src/frontend_c.nim) ├─▶ Program IR ─▶ typestate engine ─▶ diagnostics
-*.mc         ──▶ mini-format parser  ┘   (src/ir.nim)   (src/analyze.nim)
-                 (src/parse.nim)
+*.c / *.cpp  ──▶ koichiro-c (libclang)  ┐
+                 (internal/cfront)      ├─▶ Program IR ─▶ typestate engine ─▶ diagnostics
+*.koir.json  ──▶ description reader     ┘  (internal/ir)  (internal/engine)
+                 (internal/koir)
 
 
 file | role
 
-src/ir.nim | front-end-agnostic IR (Program: resources + statement tree)
+internal/ir | front-end-agnostic IR (Program: resources + statement tree)
 
-src/analyze.nim | typestate engine (origins, may-set merge, loop fixpoint, leak scan, coverage)
+internal/koir | reads and writes descriptions (*.koir.json)
 
-src/clang.nim | minimal libclang FFI (by-value structs match the C ABI)
+internal/engine | typestate engine (origins, may-set merge, loop fixpoint, leak scan, coverage)
 
-src/frontend_c.nim, src/cfront_*.nim | lower real C/C++ and the annotation comments into Program
+internal/clang | minimal libclang FFI (by-value structs match the C ABI)
 
-src/annotations/ | registry of the annotation vocabulary
+internal/cfront, cmd/koichiro-c | lower real C/C++ and the annotation comments into Program
 
-src/compile_db.nim | extract parse flags from compile_commands.json
+internal/compiledb | extract parse flags from compile_commands.json
 
-src/safety_config.nim, src/safety_check.nim | --safety: project and contract files, configured checks
+internal/safety | --safety: project and contract files, configured checks; call-closure effects, state machines and borrows
 
-src/effect_facts.nim, src/protocol_*.nim | --safety: call-closure effects, state machines and borrows
+internal/report | reports as text, JSON and SARIF
 
-src/parse.nim | mini-format parser (engine fixtures)
-
-src/koichiro.nim | CLI: dispatch by extension, print diagnostics
+main.go | CLI: options, inputs, exit status
 
 Other languages: the IR interchange format (experimental)
 
 The engine does not read source code: a front end lowers each function to koichiro's
-intermediate representation, and the engine analyses that. The C/C++ front end is built in. A
+intermediate representation, and the engine analyses that. The C/C++ front end comes with koichiro. A
 front end for another language can live outside koichiro and hand its functions over as a JSON
 file, which koichiro analyses like a C file:
 
@@ -1228,13 +1222,13 @@ operation, which is reported. See docs/ir_interchange.md.
 
 Tests
 
-tests/*.mc drive the engine directly (17 cases), and tests/ir/*.koir.json do so through
-the IR interchange format (104 cases). tests/c/*.c and tests/cpp/*.cpp carry
-those scenarios plus the annotation-specific checks in real C and C++ (442 cases); the runner
+testdata/cases/*.koir.json drive the engine through the IR interchange format (104 cases).
+tests/c/*.c and tests/cpp/*.cpp carry
+those scenarios plus the annotation-specific checks in real C and C++ (451 cases); the runner
 lowers each through libclang and asserts the produced diagnostics — including their source
 line — against the //EXPECT CODE markers in each file (on the line itself, or
 //EXPECT CODE@LINE). A wrong line or a missing/extra
-diagnostic fails the suite. tests/run_tests_project.nim checks the project-wide coverage
+diagnostic fails the suite. project_test.go checks the project-wide coverage
 result, the tests/run_tests_*.py suites check --safety end to end, and
 demo/verify_three_state.py checks the three-state corpus and the
 MCP server's material generated from it.

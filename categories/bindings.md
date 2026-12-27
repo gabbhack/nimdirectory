@@ -1,6 +1,6 @@
 # bindings packages
 
-60 packages · 19 active GitHub repositories in 90 days · 2026-12-26 UTC
+60 packages · 19 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -18,7 +18,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [mvb](https://nimble.eu.org/pkg/mvb.md): Minimum viable bindings for OpenCV · Nim >= 1.6.12
 - [nimldap](https://nimble.eu.org/pkg/nimldap.md): LDAP client bindings · Nim >= 1.6.8
 - [nimtcl](https://nimble.eu.org/pkg/nimtcl.md): Low-level Tcl & Tk bindings for Nim · Nim >= 1.6.0
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.10 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
 - [llvnim](https://nimble.eu.org/pkg/llvnim.md): Nim bindings for the LLVM-C API 23.1.1 · Nim >= 2.2.10
 - [vk14](https://nimble.eu.org/pkg/vk14.md): Vulkan 1.4 wrapper for Nim. · stable 0.1.0 · Nim >= 2.2.4
 - [metalx](https://nimble.eu.org/pkg/metalx.md): metal bindings · Nim >= 2.0.10

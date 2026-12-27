@@ -2,7 +2,7 @@
 
 > Nim bindings for Open color
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/opencolor.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/opencolor.html)
 
 [Repository](https://github.com/Double-oxygeN/opencolor.nim) · [Manifest](https://github.com/Double-oxygeN/opencolor.nim/blob/HEAD/opencolor.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [opencolor](https://nimble.eu.org/pkg/opencolor.md) | Selected | v1.9.1.1 | >= 1.4.8 | MIT | 2021-10-21 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [colorcol](https://nimble.eu.org/pkg/colorcol.md) | #color | — | >= 1.0.0 | MIT | 2025-04-03 | 0
 [nimcolor](https://nimble.eu.org/pkg/nimcolor.md) | #color | — | >= 1.6.8 | MIT | 2023-07-02 | 0
 

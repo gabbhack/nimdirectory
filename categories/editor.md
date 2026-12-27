@@ -1,10 +1,10 @@
 # editor packages
 
-14 packages · 6 active GitHub repositories in 90 days · 2026-12-26 UTC
+14 packages · 6 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.4.0 · Nim >= 2.2.4
+- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.5.0 · Nim >= 2.2.4
 - [nimlsp](https://nimble.eu.org/pkg/nimlsp.md): Language Server Protocol implementation for Nim · stable v0.4.8 · Nim >= 1.0.0
 - [nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md): The Nim language server implementation (based on nimsuggest) · stable v1.18.0 · Nim >= 2.4.4
 - [paravim](https://nimble.eu.org/pkg/paravim.md): An embedded text editor for paranim games · Nim >= 1.2.6

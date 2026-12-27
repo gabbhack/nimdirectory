@@ -79,25 +79,25 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-54e335205e6c.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-54e335205e6c.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-54e335205e6c.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-54e335205e6c.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-54e335205e6c.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>6</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/regex/lexer</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim">View source ↗</a></p>
+    <article><h1>openparser/regex/lexer</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>4</small></h2>
       <div class="docs-entry" id="s-59aaca241e18">
-        <div><a href="#s-59aaca241e18">RegexTokenKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L11">Source ↗</a></div>
+        <div><a href="#s-59aaca241e18">RegexTokenKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L11">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">RegexTokenKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-ba3255e983a2">
-        <div><a href="#s-ba3255e983a2">RegexLexer</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L33">Source ↗</a></div>
+        <div><a href="#s-ba3255e983a2">RegexLexer</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L33">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">RegexLexer</span> = <span class="hljs-keyword">object</span>
   octalEscapes*: <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-5fd582707eb1">
-        <div><a href="#s-5fd582707eb1">RegexToken</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L46">Source ↗</a></div>
+        <div><a href="#s-5fd582707eb1">RegexToken</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L46">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">RegexToken</span> <span class="hljs-meta">{.acyclic.}</span> = <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">RegexTokenKind</span>
   lexeme*: <span class="hljs-type">string</span>
@@ -106,7 +106,7 @@
   pos*: <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-ac7ecbeb36af">
-        <div><a href="#s-ac7ecbeb36af">OpenParserRegexError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L53">Source ↗</a></div>
+        <div><a href="#s-ac7ecbeb36af">OpenParserRegexError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">OpenParserRegexError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span>
   line*: <span class="hljs-type">int</span>
   col*: <span class="hljs-type">int</span>
@@ -116,28 +116,28 @@ the 1-based line/column and byte position of the failure point
 (compiler-detected errors leave them at their zero defaults).</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>6</small></h2>
       <div class="docs-entry" id="s-d855a7849927">
-        <div><a href="#s-d855a7849927">getLexeme</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L84">Source ↗</a></div>
+        <div><a href="#s-d855a7849927">getLexeme</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L84">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getLexeme(l: <span class="hljs-type">RegexLexer</span>, startPos: <span class="hljs-type">int</span>, stopPos: <span class="hljs-type">int</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Extracts the substring from startPos to stopPos as a new string</div>
       </div><div class="docs-entry" id="s-dbb970cf6dab">
-        <div><a href="#s-dbb970cf6dab">error</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L123">Source ↗</a></div>
+        <div><a href="#s-dbb970cf6dab">error</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L123">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> error(l: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexLexer</span>, msg: <span class="hljs-type">string</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-5086cfdce6c6">
-        <div><a href="#s-5086cfdce6c6">getToken</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L198">Source ↗</a></div>
+        <div><a href="#s-5086cfdce6c6">getToken</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L198">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getToken(l: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexLexer</span>): <span class="hljs-type">RegexToken</span></code></pre>
         
       </div><div class="docs-entry" id="s-67cb7775e3b1">
-        <div><a href="#s-67cb7775e3b1">initRegexLexer</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L295">Source ↗</a></div>
+        <div><a href="#s-67cb7775e3b1">initRegexLexer</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L295">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> initRegexLexer(input: <span class="hljs-type">string</span>): <span class="hljs-type">RegexLexer</span></code></pre>
         <div class="docs-description">Initialize lexer from an in-memory regex string.</div>
       </div><div class="docs-entry" id="s-86daa30218d9">
-        <div><a href="#s-86daa30218d9">initRegexLexer</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L307">Source ↗</a></div>
+        <div><a href="#s-86daa30218d9">initRegexLexer</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L307">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> initRegexLexer(mf: <span class="hljs-type">MemFile</span>): <span class="hljs-type">RegexLexer</span></code></pre>
         <div class="docs-description">Initialize lexer from a mapped file.
 Works for non-empty mappings; empty files map to len=0.</div>
       </div><div class="docs-entry" id="s-2641923aed5a">
-        <div><a href="#s-2641923aed5a">close</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/lexer.nim#L322">Source ↗</a></div>
+        <div><a href="#s-2641923aed5a">close</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/lexer.nim#L322">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> close(l: <span class="hljs-keyword">var</span> <span class="hljs-type">RegexLexer</span>)</code></pre>
         <div class="docs-description">Close mapped file if lexer owns one.</div>
       </div></section>
@@ -145,7 +145,7 @@ Works for non-empty mappings; empty files map to len=0.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

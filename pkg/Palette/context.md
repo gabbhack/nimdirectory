@@ -2,7 +2,7 @@
 
 > Color Library
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/Palette.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/Palette.html)
 
 **Archived repository.**
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [Palette](https://nimble.eu.org/pkg/Palette.md) | Selected | — | >= 1.4.0 | MIT | 2022-04-27 | 1
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [nimcolor](https://nimble.eu.org/pkg/nimcolor.md) | #color | — | >= 1.6.8 | MIT | 2023-07-02 | 0
 [opencolor](https://nimble.eu.org/pkg/opencolor.md) | #color | v1.9.1.1 | >= 1.4.8 | MIT | 2021-10-21 | 0
 

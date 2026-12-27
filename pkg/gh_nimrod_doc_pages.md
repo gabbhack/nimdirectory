@@ -2,7 +2,7 @@
 
 > Generates a GitHub documentation website for Nim projects.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gh_nimrod_doc_pages.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/gh_nimrod_doc_pages.html)
 
 [Repository](https://github.com/Araq/gh_nimrod_doc_pages) · [Manifest](https://github.com/Araq/gh_nimrod_doc_pages/blob/HEAD/gh_nimrod_doc_pages.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gh\_nimrod\_doc\_pages](https://nimble.eu.org/pkg/gh_nimrod_doc_pages.md) | Selected | — | — | MIT | 2015-05-17 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [supra](https://nimble.eu.org/pkg/supra.md) | #web | — | >= 2.0.0 | MIT | 2026-10-19 | 1
 [chopchop](https://nimble.eu.org/pkg/chopchop.md) | #web | — | >= 2.2.0 | MIT | 2026-09-29 | 1
 

@@ -79,76 +79,76 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-cafbe6ec32cf.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-cafbe6ec32cf.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-cafbe6ec32cf.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-cafbe6ec32cf.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-cafbe6ec32cf.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>13</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/bson</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim">View source ↗</a></p>
+    <article><h1>openparser/bson</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>1</small></h2>
       <div class="docs-entry" id="s-1f82131bddd8">
-        <div><a href="#s-1f82131bddd8">BSONDocument</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L25">Source ↗</a></div>
+        <div><a href="#s-1f82131bddd8">BSONDocument</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L25">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BSONDocument</span> = <span class="hljs-keyword">object</span>
   version*: <span class="hljs-type">int32</span>
   data*: <span class="hljs-type">seq</span>[byte]</code></pre>
         
       </div></section><section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-75771924606f">
-        <div><a href="#s-75771924606f">BSONDocMagic</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L35">Source ↗</a></div>
+        <div><a href="#s-75771924606f">BSONDocMagic</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L35">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">BSONDocMagic</span> = <span class="hljs-string">&quot;OPBSON1\0&quot;</span></code></pre>
         <div class="docs-description">Magic signature for BSON documents.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>13</small></h2>
       <div class="docs-entry" id="s-d1e0395ddfe8">
-        <div><a href="#s-d1e0395ddfe8">toBson</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L42">Source ↗</a></div>
+        <div><a href="#s-d1e0395ddfe8">toBson</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L42">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toBson(node: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[byte]</code></pre>
         
       </div><div class="docs-entry" id="s-7c08ae774a81">
-        <div><a href="#s-7c08ae774a81">fromBson</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L43">Source ↗</a></div>
+        <div><a href="#s-7c08ae774a81">fromBson</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L43">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fromBson(data: openArray[byte]): <span class="hljs-type">JsonNode</span></code></pre>
         
       </div><div class="docs-entry" id="s-cff388adeebb">
-        <div><a href="#s-cff388adeebb">encodeBson</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L480">Source ↗</a></div>
+        <div><a href="#s-cff388adeebb">encodeBson</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L480">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodeBson(node: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[byte]</code></pre>
         <div class="docs-description">Encode a JsonNode into BSON format. Only JObject and JArray are valid top-level types.</div>
       </div><div class="docs-entry" id="s-105dd0accb67">
-        <div><a href="#s-105dd0accb67">decodeBson</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L487">Source ↗</a></div>
+        <div><a href="#s-105dd0accb67">decodeBson</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L487">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodeBson(data: openArray[byte]): <span class="hljs-type">JsonNode</span></code></pre>
         <div class="docs-description">Decode BSON data into a JsonNode. Automatically detects object or array.</div>
       </div><div class="docs-entry" id="s-cb9e74664116">
-        <div><a href="#s-cb9e74664116">toBson</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L494">Source ↗</a></div>
+        <div><a href="#s-cb9e74664116">toBson</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L494">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toBson(node: <span class="hljs-type">JsonNode</span>): <span class="hljs-type">seq</span>[byte]</code></pre>
         <div class="docs-description">Convert a JsonNode to BSON format.</div>
       </div><div class="docs-entry" id="s-a2ea01ee9f02">
-        <div><a href="#s-a2ea01ee9f02">fromBson</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L498">Source ↗</a></div>
+        <div><a href="#s-a2ea01ee9f02">fromBson</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L498">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fromBson(data: openArray[byte]): <span class="hljs-type">JsonNode</span></code></pre>
         <div class="docs-description">Parse BSON bytes into a JsonNode.</div>
       </div><div class="docs-entry" id="s-efab0f2e3218">
-        <div><a href="#s-efab0f2e3218">fromBson</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L502">Source ↗</a></div>
+        <div><a href="#s-efab0f2e3218">fromBson</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L502">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fromBson(s: <span class="hljs-type">BSONDocument</span>): <span class="hljs-type">JsonNode</span></code></pre>
         <div class="docs-description">Parse a BSONDocument into a JsonNode.</div>
       </div><div class="docs-entry" id="s-f6610e9dd2de">
-        <div><a href="#s-f6610e9dd2de">newBSONDocument</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L506">Source ↗</a></div>
+        <div><a href="#s-f6610e9dd2de">newBSONDocument</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L506">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newBSONDocument(node: <span class="hljs-type">JsonNode</span>, version: <span class="hljs-type">int32</span> = <span class="hljs-number">1&#x27;i32</span>): <span class="hljs-type">BSONDocument</span></code></pre>
         
       </div><div class="docs-entry" id="s-20de00cd80f8">
-        <div><a href="#s-20de00cd80f8">toJsonNode</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L511">Source ↗</a></div>
+        <div><a href="#s-20de00cd80f8">toJsonNode</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L511">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toJsonNode(doc: <span class="hljs-type">BSONDocument</span>): <span class="hljs-type">JsonNode</span></code></pre>
         
       </div><div class="docs-entry" id="s-3e886c0210f7">
-        <div><a href="#s-3e886c0210f7">toBytes</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L514">Source ↗</a></div>
+        <div><a href="#s-3e886c0210f7">toBytes</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L514">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toBytes(doc: <span class="hljs-type">BSONDocument</span>): <span class="hljs-type">seq</span>[byte]</code></pre>
         
       </div><div class="docs-entry" id="s-8424329b6599">
-        <div><a href="#s-8424329b6599">fromBytes</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L526">Source ↗</a></div>
+        <div><a href="#s-8424329b6599">fromBytes</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L526">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fromBytes(data: openArray[byte]): <span class="hljs-type">BSONDocument</span></code></pre>
         
       </div><div class="docs-entry" id="s-ed6e7bf4cb4d">
-        <div><a href="#s-ed6e7bf4cb4d">writeBSONDocument</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L545">Source ↗</a></div>
+        <div><a href="#s-ed6e7bf4cb4d">writeBSONDocument</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L545">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> writeBSONDocument(path: <span class="hljs-type">string</span>, doc: <span class="hljs-type">BSONDocument</span>)</code></pre>
         <div class="docs-description">Write a BSONDocument to a file. A <code>.bson</code> extension will be added to the path</div>
       </div><div class="docs-entry" id="s-89ee3736bcf1">
-        <div><a href="#s-89ee3736bcf1">openBSONDocument</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/bson.nim#L550">Source ↗</a></div>
+        <div><a href="#s-89ee3736bcf1">openBSONDocument</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/bson.nim#L550">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> openBSONDocument(path: <span class="hljs-type">string</span>): <span class="hljs-type">BSONDocument</span></code></pre>
         <div class="docs-description">Read a BSONDocument from a file. The path should have a <code>.bson</code> extension</div>
       </div></section>
@@ -156,7 +156,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

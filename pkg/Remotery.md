@@ -2,7 +2,7 @@
 
 > Nim wrapper for (and with) Celtoys's Remotery
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/Remotery.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/Remotery.html)
 
 [Repository](https://github.com/auRose94/Nim-Remotery) · [Manifest](https://github.com/auRose94/Nim-Remotery/blob/HEAD/Remotery.nimble) · [Website](https://github.com/Halsys/Nim-Remotery)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [Remotery](https://nimble.eu.org/pkg/Remotery.md) | Selected | — | >= 0.14.2 | Apache-2.0 | 2016-08-30 | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #cuda | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #cuda | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [hippo](https://nimble.eu.org/pkg/hippo.md) | #cuda | v0.8.0 | >= 2.1.9 | MIT | 2026-12-11 | 0
 [torch](https://nimble.eu.org/pkg/torch.md) | #cuda | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 

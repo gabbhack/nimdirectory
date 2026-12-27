@@ -2,7 +2,7 @@
 
 > A rules engine
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pararules.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/pararules.html)
 
 [Repository](https://github.com/paranim/pararules) · [Manifest](https://github.com/paranim/pararules/blob/HEAD/pararules.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pararules](https://nimble.eu.org/pkg/pararules.md) | Selected | 1.4.0 | >= 1.2.6 | Public Domain | 2023-10-05 | 2
-[flysystem](https://nimble.eu.org/pkg/flysystem.md) | rules | — | >= 2.0.0 | MIT | 2026-11-19 | 7
+[flysystem](https://nimble.eu.org/pkg/flysystem.md) | rules | — | >= 2.0.0 | MIT | 2026-11-19 | 6
 [nimja](https://nimble.eu.org/pkg/nimja.md) | engine | — | >= 1.4.8 | MIT | 2026-11-04 | 6
 [alasgar](https://nimble.eu.org/pkg/alasgar.md) | engine | — | >= 2.2.0 | MIT | 2026-11-03 | 0
 

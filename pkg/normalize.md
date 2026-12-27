@@ -2,7 +2,7 @@
 
 > Unicode normalization forms (tr15)
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/normalize.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/normalize.html)
 
 [Repository](https://github.com/nitely/nim-normalize) · [Manifest](https://github.com/nitely/nim-normalize/blob/HEAD/normalize.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install normalize` · Atlas: `atlas use normalize`
 - License: MIT
 - Owner: nitely
 - Author: Esteban Castro Borsani (@nitely)
-- Stable release: v0.9.0
-- Latest tag: v0.9.0
-- Development manifest: 0.9.0
+- Stable release: v0.10.0
+- Latest tag: v0.10.0
+- Development manifest: 0.10.0
 - Requires Nim: >= 1.0.0
-- Last commit date: 2026-08-24
+- Last commit date: 2026-12-27
 - Stars: 23
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[normalize](https://nimble.eu.org/pkg/normalize.md) | Selected | v0.9.0 | >= 1.0.0 | MIT | 2026-08-24 | 3
+[normalize](https://nimble.eu.org/pkg/normalize.md) | Selected | v0.10.0 | >= 1.0.0 | MIT | 2026-12-27 | 3
 [segmentation](https://nimble.eu.org/pkg/segmentation.md) | #unicode | v0.2.0 | >= 1.6.20 | MIT | 2026-08-30 | 1
 [unicodeplus](https://nimble.eu.org/pkg/unicodeplus.md) | #unicode | v0.14.2 | >= 1.0 | MIT | 2026-08-24 | 3
 [unislug](https://nimble.eu.org/pkg/unislug.md) | #unicode | — | >= 2.0.0 | MIT | 2026-03-26 | 0

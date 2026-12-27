@@ -2,7 +2,7 @@
 
 > Library for attaching files to emails.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mime.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/mime.html)
 
 **Archived repository.**
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [mime](https://nimble.eu.org/pkg/mime.md) | Selected | — | >= 1.2.0 | MIT | 2026-11-06 | 1
-[flysystem](https://nimble.eu.org/pkg/flysystem.md) | #mime | — | >= 2.0.0 | MIT | 2026-11-19 | 7
+[flysystem](https://nimble.eu.org/pkg/flysystem.md) | #mime | — | >= 2.0.0 | MIT | 2026-11-19 | 6
 [mimedb](https://nimble.eu.org/pkg/mimedb.md) | #mime | — | >= 2.0.0 | MIT | 2026-11-15 | 6
 [mailclient](https://nimble.eu.org/pkg/mailclient.md) | #email | — | >= 2.0.0 | MIT | 2026-03-26 | 0
 

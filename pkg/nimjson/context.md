@@ -2,7 +2,7 @@
 
 > nimjson generates nim object definitions from json documents.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimjson.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimjson.html)
 
 [Repository](https://github.com/jiro4989/nimjson) · [Manifest](https://github.com/jiro4989/nimjson/blob/HEAD/nimjson.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimjson](https://nimble.eu.org/pkg/nimjson.md) | Selected | v3.3.0 | >= 1.4.0 | MIT | 2026-04-19 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [json\_schema\_import](https://nimble.eu.org/pkg/json_schema_import.md) | #json | 0.7.0 | >= 2.0.0 | MIT | 2026-09-20 | 0
 [jtr](https://nimble.eu.org/pkg/jtr.md) | #cli | v0.2.8 | >= 1.6.6 | MIT | 2026-04-14 | 0
 

@@ -79,23 +79,23 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-5741fbdd9463.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-5741fbdd9463.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-5741fbdd9463.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-5741fbdd9463.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-5741fbdd9463.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>7</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/diff/anchor</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim">View source ↗</a></p>
+    <article><h1>openparser/diff/anchor</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>1</small></h2>
       <div class="docs-entry" id="s-75e9538ff538">
-        <div><a href="#s-75e9538ff538">Anchor</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim#L41">Source ↗</a></div>
+        <div><a href="#s-75e9538ff538">Anchor</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim#L41">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Anchor</span> = <span class="hljs-keyword">object</span>
   aIdx*: <span class="hljs-type">int</span>
   bIdx*: <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">A line paired across both sides, safe to treat as a fixed point.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>7</small></h2>
       <div class="docs-entry" id="s-8aca1dae2955">
-        <div><a href="#s-8aca1dae2955">monotonic</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim#L63">Source ↗</a></div>
+        <div><a href="#s-8aca1dae2955">monotonic</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim#L63">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> monotonic(anchors: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">Anchor</span>])</code></pre>
         <div class="docs-description">Drop anchors that would cross an earlier one.
 
@@ -103,11 +103,11 @@ The recursion in <code>anchoredDiff</code> walks both sides forwards, so the anc
 have to increase on both sides or a gap would be walked backwards. Cheap
 enough to apply unconditionally.</div>
       </div><div class="docs-entry" id="s-0eab92838dbd">
-        <div><a href="#s-0eab92838dbd">uniqueAnchors</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim#L79">Source ↗</a></div>
+        <div><a href="#s-0eab92838dbd">uniqueAnchors</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim#L79">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> uniqueAnchors(a, b: <span class="hljs-type">LineIndex</span>, aLo, aHi, bLo, bHi: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Anchor</span>]</code></pre>
         <div class="docs-description">Lines occurring exactly once in each range, in ascending index order.</div>
       </div><div class="docs-entry" id="s-fbfe88a521a6">
-        <div><a href="#s-fbfe88a521a6">histogramAnchors</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim#L94">Source ↗</a></div>
+        <div><a href="#s-fbfe88a521a6">histogramAnchors</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim#L94">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> histogramAnchors(a, b: <span class="hljs-type">LineIndex</span>, aLo, aHi, bLo, bHi: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Anchor</span>]</code></pre>
         <div class="docs-description">The rarest lines present on both sides, matched greedily.
 
@@ -116,21 +116,21 @@ line appearing once anchors ahead of one appearing fifty times. Each
 position is consumed at most once, which is what stops a repeated line
 from anchoring the same place twice.</div>
       </div><div class="docs-entry" id="s-805e48077933">
-        <div><a href="#s-805e48077933">anchoredDiff</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim#L131">Source ↗</a></div>
+        <div><a href="#s-805e48077933">anchoredDiff</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim#L131">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> anchoredDiff(a, b: <span class="hljs-type">LineIndex</span>, aLo, aHi, bLo, bHi, maxD: <span class="hljs-type">int</span>, anchors: <span class="hljs-type">seq</span>[<span class="hljs-type">Anchor</span>], ops: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">LineOp</span>], truncated: <span class="hljs-keyword">var</span> <span class="hljs-type">bool</span>)</code></pre>
         <div class="docs-description">Myers across each gap between anchors, emitting the anchors themselves.
 Shared by both strategies, which differ only in how <code>anchors</code> was chosen.</div>
       </div><div class="docs-entry" id="s-716180e8d0a5">
-        <div><a href="#s-716180e8d0a5">anchoredWhole</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim#L147">Source ↗</a></div>
+        <div><a href="#s-716180e8d0a5">anchoredWhole</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim#L147">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> anchoredWhole(a, b: <span class="hljs-type">LineIndex</span>, opts: <span class="hljs-type">DiffOptions</span>, anchors: <span class="hljs-type">seq</span>[<span class="hljs-type">Anchor</span>]): (<span class="hljs-type">seq</span>[<span class="hljs-type">LineOp</span>], <span class="hljs-type">bool</span>)</code></pre>
         <div class="docs-description"><code>anchoredDiff</code> over both whole files, with the no-anchors fallback that
 keeps a strategy honest: with nothing to anchor on, it *is* Myers.</div>
       </div><div class="docs-entry" id="s-1da692e39dc3">
-        <div><a href="#s-1da692e39dc3">patienceDiff</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim#L162">Source ↗</a></div>
+        <div><a href="#s-1da692e39dc3">patienceDiff</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim#L162">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> patienceDiff(a, b: <span class="hljs-type">LineIndex</span>, opts: <span class="hljs-type">DiffOptions</span>): (<span class="hljs-type">seq</span>[<span class="hljs-type">LineOp</span>], <span class="hljs-type">bool</span>)</code></pre>
         <div class="docs-description">Unique-line anchoring, then Myers inside each gap.</div>
       </div><div class="docs-entry" id="s-3d813f00642d">
-        <div><a href="#s-3d813f00642d">histogramDiff</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/anchor.nim#L167">Source ↗</a></div>
+        <div><a href="#s-3d813f00642d">histogramDiff</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/anchor.nim#L167">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> histogramDiff(a, b: <span class="hljs-type">LineIndex</span>, opts: <span class="hljs-type">DiffOptions</span>): (<span class="hljs-type">seq</span>[<span class="hljs-type">LineOp</span>], <span class="hljs-type">bool</span>)</code></pre>
         <div class="docs-description">Rarest-line anchoring, then Myers inside each gap.
 
@@ -141,7 +141,7 @@ every line repeats and patience therefore finds nothing to anchor on.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

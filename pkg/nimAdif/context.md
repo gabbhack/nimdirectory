@@ -2,7 +2,7 @@
 
 > An Amateur Data Interchange Format (ADIF) formatter and parser.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimAdif.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimAdif.html)
 
 [Repository](https://github.com/clzls/nimAdif) · [Manifest](https://github.com/clzls/nimAdif/blob/HEAD/nimAdif.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimAdif](https://nimble.eu.org/pkg/nimAdif.md) | Selected | 0.1.2 | >= 2.0.2 | MIT | 2024-10-09 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #parser | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #parser | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [nph](https://nimble.eu.org/pkg/nph.md) | #formatter | v0.7.0 | >= 2.2.0 & < 2.3 | MIT | 2026-12-05 | 0
 [sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #parser | — | >= 2.0.0 | MIT | 2026-11-15 | 5
 

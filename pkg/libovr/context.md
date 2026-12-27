@@ -2,7 +2,7 @@
 
 > Nim bindings for libOVR (Oculus Rift)
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/libovr.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/libovr.html)
 
 [Repository](https://github.com/bluenote10/nim-ovr) · [Manifest](https://github.com/bluenote10/nim-ovr/blob/HEAD/libovr.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [libovr](https://nimble.eu.org/pkg/libovr.md) | Selected | — | — | MIT | 2015-06-01 | 0
-[nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | bindings | v0.5.4 | >= 2.2.4 | MIT | 2026-12-19 | 0
+[nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | bindings | v0.5.4 | >= 2.2.4 | MIT | 2026-12-26 | 0
 [yyjson](https://nimble.eu.org/pkg/yyjson.md) | bindings | — | >= 2.0.0 | MIT | 2026-09-23 | 0
 [deepspeech](https://nimble.eu.org/pkg/deepspeech.md) | bindings | — | >= 1.0.0 | MIT | — | 0
 

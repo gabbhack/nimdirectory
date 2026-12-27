@@ -2,7 +2,7 @@
 
 > Frontend build tool for NIF templates and Nim application logic using Vite.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nifoy.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nifoy.html)
 
 [Repository](https://github.com/puffball1567/nifoy) · [Manifest](https://github.com/puffball1567/nifoy/blob/HEAD/nifoy.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nifoy](https://nimble.eu.org/pkg/nifoy.md) | Selected | v0.2.1 | >= 2.2.0 | MIT | 2026-12-15 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #nif | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #nif | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [nimts](https://nimble.eu.org/pkg/nimts.md) | #vite | v0.4.0 | >= 2.0.0 | MIT | 2026-12-14 | 0
 [jazzy\_desktop](https://nimble.eu.org/pkg/jazzy_desktop.md) | #frontend | v0.1.1 | >= 2.0.0 | MIT | 2026-07-17 | 0
 

@@ -2,7 +2,7 @@
 
 > Provides a complex command-line parser
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/argument_parser.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/argument_parser.html)
 
 [Repository](https://github.com/Xe/argument_parser) · [Manifest](https://github.com/Xe/argument_parser/blob/HEAD/argument_parser.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [argument\_parser](https://nimble.eu.org/pkg/argument_parser.md) | Selected | — | — | MIT | 2015-08-24 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [commandeer](https://nimble.eu.org/pkg/commandeer.md) | #command-line | 0.11.0 | >= 0.16.0 | MIT | 2018-01-02 | 2
 [docopt](https://nimble.eu.org/pkg/docopt.md) | #command-line | v0.6.7 | >= 0.20.0 | MIT | 2023-09-18 | 28
 

@@ -2,7 +2,7 @@
 
 > Convert json to xml : JsonNode( comapatible with module json ) To XmlNode (comapatible with module xmltree)
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/json2xml.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/json2xml.html)
 
 [Repository](https://github.com/MhedhebiIssam/json2xml) · [Manifest](https://github.com/MhedhebiIssam/json2xml/blob/HEAD/json2xml.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [json2xml](https://nimble.eu.org/pkg/json2xml.md) | Selected | — | >= 0.10.0 | MIT | 2021-11-25 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [xml](https://nimble.eu.org/pkg/xml.md) | #xml | 0.1.5 | >= 1.0.4 | MIT | 2023-05-31 | 1
 [jsony](https://nimble.eu.org/pkg/jsony.md) | #json | 1.1.6 | >= 1.4.0 | MIT | 2026-10-28 | 44
 

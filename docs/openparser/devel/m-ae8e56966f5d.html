@@ -79,31 +79,31 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-ae8e56966f5d.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-ae8e56966f5d.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-ae8e56966f5d.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-ae8e56966f5d.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-ae8e56966f5d.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>7</small></li><li><a href="#kind-proc">Procedures</a><small>7</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/css/ast</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim">View source ↗</a></p>
+    <article><h1>openparser/css/ast</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>7</small></h2>
       <div class="docs-entry" id="s-cbf025a90fce">
-        <div><a href="#s-cbf025a90fce">CssNodeKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L14">Source ↗</a></div>
+        <div><a href="#s-cbf025a90fce">CssNodeKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L14">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssNodeKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         <div class="docs-description">The kind of CSS node, representing different components
 of a CSS stylesheet.</div>
       </div><div class="docs-entry" id="s-9b8cf66a318b">
-        <div><a href="#s-9b8cf66a318b">CSSSelectorKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L25">Source ↗</a></div>
+        <div><a href="#s-9b8cf66a318b">CSSSelectorKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L25">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CSSSelectorKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         <div class="docs-description">The kind of CSS selector, representing different
 types of selectors in CSS.</div>
       </div><div class="docs-entry" id="s-3036e4e61f5d">
-        <div><a href="#s-3036e4e61f5d">CssValueKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L37">Source ↗</a></div>
+        <div><a href="#s-3036e4e61f5d">CssValueKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L37">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssValueKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         <div class="docs-description">The kind of CSS value, representing different types
 of values in CSS declarations.</div>
       </div><div class="docs-entry" id="s-7c9bc0ffa7a6">
-        <div><a href="#s-7c9bc0ffa7a6">CssValue</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L53">Source ↗</a></div>
+        <div><a href="#s-7c9bc0ffa7a6">CssValue</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssValue</span> <span class="hljs-meta">{.acyclic.}</span> = <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">CssValueKind</span>
   funcName*: <span class="hljs-type">string</span>
@@ -127,7 +127,7 @@ of values in CSS declarations.</div>
         <div class="docs-description">The representation of a CSS value, which can be a function, number, dimension,
 percentage, string, URL, identifier, hash, important flag, block, preserved value, or comment.</div>
       </div><div class="docs-entry" id="s-aa3185520478">
-        <div><a href="#s-aa3185520478">CssNode</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L89">Source ↗</a></div>
+        <div><a href="#s-aa3185520478">CssNode</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L89">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssNode</span> <span class="hljs-meta">{.acyclic.}</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">CssNodeKind</span>
   rules*: <span class="hljs-type">seq</span>[<span class="hljs-type">CssNode</span>]
@@ -149,12 +149,12 @@ percentage, string, URL, identifier, hash, important flag, block, preserved valu
         <div class="docs-description">The representation of a CSS node, which can be a stylesheet, rule set, selector,
 declaration, comment, at-rule, or value.</div>
       </div><div class="docs-entry" id="s-63bc4af440bb">
-        <div><a href="#s-63bc4af440bb">CssStyleSheet</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L117">Source ↗</a></div>
+        <div><a href="#s-63bc4af440bb">CssStyleSheet</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L117">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssStyleSheet</span> = <span class="hljs-keyword">object</span>
   nodes*: <span class="hljs-type">seq</span>[<span class="hljs-type">CssNode</span>]</code></pre>
         <div class="docs-description">The representation of a CSS stylesheet, which contains a sequence of CSS nodes.</div>
       </div><div class="docs-entry" id="s-010d21bd10a9">
-        <div><a href="#s-010d21bd10a9">CSSOpts</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L168">Source ↗</a></div>
+        <div><a href="#s-010d21bd10a9">CSSOpts</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L168">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CSSOpts</span> = <span class="hljs-keyword">object</span>
   preserveComments*: <span class="hljs-type">bool</span>
   minify*: <span class="hljs-type">bool</span>
@@ -163,32 +163,32 @@ declaration, comment, at-rule, or value.</div>
 minify the output, and the indentation level.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>7</small></h2>
       <div class="docs-entry" id="s-7c59f9205d38">
-        <div><a href="#s-7c59f9205d38">serializeComponentList</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L122">Source ↗</a></div>
+        <div><a href="#s-7c59f9205d38">serializeComponentList</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L122">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> serializeComponentList(nodes: <span class="hljs-type">seq</span>[<span class="hljs-type">CssValue</span>]): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-9779b90b5013">
-        <div><a href="#s-9779b90b5013">serializeComponentValue</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L124">Source ↗</a></div>
+        <div><a href="#s-9779b90b5013">serializeComponentValue</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L124">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> serializeComponentValue(val: <span class="hljs-type">CssValue</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Serializes a CssValue into its string representation.</div>
       </div><div class="docs-entry" id="s-358281e33c71">
-        <div><a href="#s-358281e33c71">serializeComponentList</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L151">Source ↗</a></div>
+        <div><a href="#s-358281e33c71">serializeComponentList</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L151">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> serializeComponentList(nodes: <span class="hljs-type">seq</span>[<span class="hljs-type">CssValue</span>]): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-fe9a36a74ff8">
-        <div><a href="#s-fe9a36a74ff8">defaultOpts</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L181">Source ↗</a></div>
+        <div><a href="#s-fe9a36a74ff8">defaultOpts</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L181">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> defaultOpts: <span class="hljs-type">CSSOpts</span></code></pre>
         <div class="docs-description">Returns the default options for serializing CSS nodes, with an
 indentation of 2 spaces and comments preserved.</div>
       </div><div class="docs-entry" id="s-89ecff65d30e">
-        <div><a href="#s-89ecff65d30e">toString</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L187">Source ↗</a></div>
+        <div><a href="#s-89ecff65d30e">toString</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L187">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toString(val: <span class="hljs-type">CssValue</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Serialize CSSValue</div>
       </div><div class="docs-entry" id="s-cf0b247f7595">
-        <div><a href="#s-cf0b247f7595">toString</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L191">Source ↗</a></div>
+        <div><a href="#s-cf0b247f7595">toString</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L191">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toString(node: <span class="hljs-type">CssNode</span>, pos: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, opts = defaultOpts()): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Transform <code><span class="hljs-type">CSSNode</span></code> to stringified representation</div>
       </div><div class="docs-entry" id="s-6e519caeabb6">
-        <div><a href="#s-6e519caeabb6">$</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/ast.nim#L285">Source ↗</a></div>
+        <div><a href="#s-6e519caeabb6">$</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/ast.nim#L285">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `$`(style: <span class="hljs-type">CssStyleSheet</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Transform CSSStyleSheet to stringified CSS representation</div>
       </div></section>
@@ -196,7 +196,7 @@ indentation of 2 spaces and comments preserved.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

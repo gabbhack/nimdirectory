@@ -2,7 +2,7 @@
 
 > Delphi VCL-style UI library for Nim, drawn with SDL3
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
 
 [Repository](https://github.com/Vyrnexis/nimvcl) · [Manifest](https://github.com/Vyrnexis/nimvcl/blob/HEAD/nimvcl.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install nimvcl` · Atlas: `atlas use nimvcl`
 - License: MIT
 - Owner: Vyrnexis
 - Author: Vyrnexis
-- Latest tag: v0.10.1
-- Development manifest: 0.10.1
+- Latest tag: v0.11.1
+- Development manifest: 0.11.1
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-25
+- Last commit date: 2026-12-27
 - Stars: 27
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-25 | 1
+[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-27 | 1
 [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md) | #gui | v0.5.4 | >= 2.4.2 | MIT | 2026-12-21 | 0
 [sdl3\_nim](https://nimble.eu.org/pkg/sdl3_nim.md) | #sdl3 | — | >= 2.0.16 | MIT | 2026-12-21 | 2
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
@@ -65,14 +65,22 @@ events, actions, menus, and a form macro that works like a .dfm checked by
 the compiler. Forms can also live in text form files, in NIF (.nif),
 which is what the visual designer edits.
 
-Status: version 0.10.1. The API can still change before 1.0; see the
+Status: version 0.11.1. The API can still change before 1.0; see the
 Component Reference and
 changelog. Source: https://github.com/Vyrnexis/nimvcl.
 
 The companion IDE, a Delphi 7-style RAD environment with a visual form designer
 built on nimvcl, is NimRAD.
 
-Run the gallery yourself: nim c -r examples/showcase.nim.
+Data binding | Grid editors in the dark theme
+
+ | 
+
+Code completion | Custom painting
+
+ | 
+
+Browse all 12 showcase pages or run nim c -r examples/showcase.nim from a checkout.
 
 Features
 
@@ -102,15 +110,18 @@ SpinEdit, FloatSpinEdit, FileNameEdit, DirectoryEdit, DateEdit, CalendarView,
 ComboBox, ListBox, CheckListBox, RadioGroup, CheckGroup, ListView, TreeView,
 DrawGrid and StringGrid, TrackBar, ProgressBar, BusyIndicator, Toast,
 ScrollBar, ScrollBox, Splitter, StatusBar, ToolBar, PageControl and
-TabControl, FlowPanel, GridPanel, PaintBox, Image, Shape, SimpleChart,
+TabControl, FlowPanel, GridPanel, PaintBox, ImageControl, Shape, SimpleChart,
 RichView (with parseMarkdown), Bevel, live-linked Frame, and non-visual
-DataModule.
+DataModule. New in 0.11.0: LinkLabel, SearchEdit, ShortcutEdit, MaskEdit,
+TimeEdit, RangeSlider, ValueListEditor, ShellTreeView, ShellListView,
+TaskDialog, PrintDialog, and the non-visual Printer, FormStorage, DataSource
+and Validator.
 
 - CodeEdit: a source code editor with a gutter (line numbers, fold markers,
 breakpoint and bookmark icons), built-in Nim, JSON, XML, HTML, CSS and
 Markdown syntax highlighting that follows the theme, code folding, bracket
-matching, a find and replace bar, auto-indent and a buffer that opens a
-100 MB file in about a second.
+matching, completion, word wrap, a minimap, and a find and replace bar.
+File handling covers UTF-8, UTF-16 and legacy encodings.
 CodeEdit also has sticky scroll (the headers of the enclosing blocks stay
 pinned at the top), and DiffView shows two texts side by side with shared
 scrolling, syntax colours and highlighted word changes.
@@ -128,7 +139,7 @@ buttons, check boxes and shortcuts.
 
 - Desktop integration: TrayIcon (native Linux StatusNotifierItem + dbusmenu
 with submenus, per-item icons and left-click, plus SDL3 fallback), Notifier
-(Linux D-Bus org.freedesktop.Notifications with dynamic libdbus-1),
+(D-Bus on Linux, toasts on Windows, plain banners on macOS),
 Application.appId, Application.stayAliveWhenHidden, and
 Form.bringToFront with optional XDG activation token.
 
@@ -182,21 +193,7 @@ form MainForm:
     onClick = proc(sender: Control) = showMessage("Hello")
 
 when isMainModule:
-  Application.run(newMainForm())
-
-The same without the macro:
-
-import nimvcl
-
-let form = newForm(nil, 400, 300)
-form.caption = "Demo"
-let ok = newButton(form, "&OK")
-ok.align = alBottom
-ok.onClick = proc(sender: Control) = showMessage("Hello")
-Application.run(form)
-
-import nimvcl brings in everything. Single modules can be imported instead
-(nimvcl/controls/listbox, ...) for faster builds; nimvcl
+  Application.run(newMainForm(
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/nimvcl/context.md)

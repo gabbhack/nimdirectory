@@ -2,7 +2,7 @@
 
 > Non-mature ICU 76.x bindings in Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/icu4nim.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/icu4nim.html)
 
 [Repository](https://github.com/ferus-web/icu4nim) · [Manifest](https://github.com/ferus-web/icu4nim/blob/HEAD/icu4nim.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [icu4nim](https://nimble.eu.org/pkg/icu4nim.md) | Selected | — | >= 2.2.0 | MIT | 2025-02-15 | 1
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #i18n | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #i18n | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [i18n](https://nimble.eu.org/pkg/i18n.md) | #i18n | — | — | MIT | 2020-06-30 | 0
 [harfbuzz](https://nimble.eu.org/pkg/harfbuzz.md) | #unicode | — | >= 2.2.10 | MIT | 2026-10-26 | 1
 

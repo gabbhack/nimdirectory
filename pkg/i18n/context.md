@@ -2,7 +2,7 @@
 
 > Bring a gettext-like internationalisation module to Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/i18n.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/i18n.html)
 
 [Repository](https://github.com/Parashurama/nim-i18n) · [Manifest](https://github.com/Parashurama/nim-i18n/blob/HEAD/i18n.nimble)
 
@@ -39,7 +39,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [i18n](https://nimble.eu.org/pkg/i18n.md) | Selected | — | — | MIT | 2020-06-30 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #gettext | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #gettext | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [gettext\_i18n](https://nimble.eu.org/pkg/gettext_i18n.md) | #gettext | v0.6.0 | >= 2.0.0 | MIT | 2026-12-20 | 0
 [oris](https://nimble.eu.org/pkg/oris.md) | #i18n | — | >= 2.0.0 | MIT | 2026-06-08 | 0
 

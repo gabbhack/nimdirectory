@@ -79,42 +79,42 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-8d9ef2ee2fae.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-8d9ef2ee2fae.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-8d9ef2ee2fae.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-8d9ef2ee2fae.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-8d9ef2ee2fae.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-type">Types</a><small>10</small></li><li><a href="#kind-proc">Procedures</a><small>4</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/feed</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim">View source ↗</a></p>
+    <article><h1>openparser/feed</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-82f99263f650">
-        <div><a href="#s-82f99263f650">AtomNs</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L15">Source ↗</a></div>
+        <div><a href="#s-82f99263f650">AtomNs</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L15">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">AtomNs</span> = <span class="hljs-string">&quot;http://www.w3.org/2005/Atom&quot;</span></code></pre>
         
       </div></section><section id="kind-type"><h2>Types <small>10</small></h2>
       <div class="docs-entry" id="s-cb0e5acc60ee">
-        <div><a href="#s-cb0e5acc60ee">AtomParsingError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L18">Source ↗</a></div>
+        <div><a href="#s-cb0e5acc60ee">AtomParsingError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L18">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomParsingError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         
       </div><div class="docs-entry" id="s-85a3fed12fe8">
-        <div><a href="#s-85a3fed12fe8">AtomValidationError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L19">Source ↗</a></div>
+        <div><a href="#s-85a3fed12fe8">AtomValidationError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L19">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomValidationError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         
       </div><div class="docs-entry" id="s-acfdb82fb64a">
-        <div><a href="#s-acfdb82fb64a">AtomText</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L21">Source ↗</a></div>
+        <div><a href="#s-acfdb82fb64a">AtomText</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L21">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomText</span> = <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">string</span>
   value*: <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Atom text construct: text|html|xhtml (stored as string payload)</div>
       </div><div class="docs-entry" id="s-b70299ca54ba">
-        <div><a href="#s-b70299ca54ba">AtomPerson</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L26">Source ↗</a></div>
+        <div><a href="#s-b70299ca54ba">AtomPerson</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomPerson</span> = <span class="hljs-keyword">object</span>
   name*: <span class="hljs-type">string</span>
   uri*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
   email*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">Represents a person construct in Atom, which can be an author or contributor.</div>
       </div><div class="docs-entry" id="s-9a45b26779c7">
-        <div><a href="#s-9a45b26779c7">AtomLink</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L32">Source ↗</a></div>
+        <div><a href="#s-9a45b26779c7">AtomLink</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomLink</span> = <span class="hljs-keyword">object</span>
   href*: <span class="hljs-type">string</span>
   rel*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
@@ -124,14 +124,14 @@
   length*: <span class="hljs-type">Option</span>[<span class="hljs-type">int</span>]</code></pre>
         <div class="docs-description">Represents a link construct in Atom, which can be associated with feeds or entries.</div>
       </div><div class="docs-entry" id="s-6a00cca55acb">
-        <div><a href="#s-6a00cca55acb">AtomCategory</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L41">Source ↗</a></div>
+        <div><a href="#s-6a00cca55acb">AtomCategory</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L41">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomCategory</span> = <span class="hljs-keyword">object</span>
   term*: <span class="hljs-type">string</span>
   scheme*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
   label*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">Represents a category construct in Atom, which can be used to categorize feeds or entries.</div>
       </div><div class="docs-entry" id="s-578ee47521fe">
-        <div><a href="#s-578ee47521fe">AtomGenerator</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L47">Source ↗</a></div>
+        <div><a href="#s-578ee47521fe">AtomGenerator</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L47">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomGenerator</span> = <span class="hljs-keyword">object</span>
   value*: <span class="hljs-type">string</span>
   uri*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
@@ -139,7 +139,7 @@
         <div class="docs-description">Represents the generator construct in Atom, which
 identifies the software used to generate the feed.</div>
       </div><div class="docs-entry" id="s-35ae7185fb02">
-        <div><a href="#s-35ae7185fb02">AtomContent</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L54">Source ↗</a></div>
+        <div><a href="#s-35ae7185fb02">AtomContent</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L54">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomContent</span> = <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
   src*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
@@ -147,7 +147,7 @@ identifies the software used to generate the feed.</div>
         <div class="docs-description">Represents the content construct in Atom, which can be
 used to include the main content of an entry.</div>
       </div><div class="docs-entry" id="s-6b1b7601a863">
-        <div><a href="#s-6b1b7601a863">AtomEntry</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L61">Source ↗</a></div>
+        <div><a href="#s-6b1b7601a863">AtomEntry</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L61">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomEntry</span> = <span class="hljs-keyword">object</span>
   id*: <span class="hljs-type">string</span>
   title*: <span class="hljs-type">AtomText</span>
@@ -162,7 +162,7 @@ used to include the main content of an entry.</div>
   published*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">Represents an individual entry in an Atom feed, containing metadata and content about the entry.</div>
       </div><div class="docs-entry" id="s-ac735a399409">
-        <div><a href="#s-ac735a399409">AtomFeed</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L75">Source ↗</a></div>
+        <div><a href="#s-ac735a399409">AtomFeed</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L75">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AtomFeed</span> = <span class="hljs-keyword">object</span>
   id*: <span class="hljs-type">string</span>
   title*: <span class="hljs-type">AtomText</span>
@@ -182,19 +182,19 @@ used to include the main content of an entry.</div>
         <div class="docs-description">Represents an Atom feed, containing metadata about the feed and a sequence of entries.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>4</small></h2>
       <div class="docs-entry" id="s-70b1cbe87f73">
-        <div><a href="#s-70b1cbe87f73">parseAtom</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L281">Source ↗</a></div>
+        <div><a href="#s-70b1cbe87f73">parseAtom</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L281">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseAtom(xml: <span class="hljs-type">string</span>): <span class="hljs-type">AtomFeed</span></code></pre>
         <div class="docs-description">Parses an Atom feed from the given XML string and returns an AtomFeed object.</div>
       </div><div class="docs-entry" id="s-e281c7a23803">
-        <div><a href="#s-e281c7a23803">readAtom</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L321">Source ↗</a></div>
+        <div><a href="#s-e281c7a23803">readAtom</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L321">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readAtom(filePath: <span class="hljs-type">string</span>): <span class="hljs-type">AtomFeed</span></code></pre>
         <div class="docs-description">Reads an Atom feed from the specified file path and parses it into an AtomFeed object.</div>
       </div><div class="docs-entry" id="s-a2a4a13d80f6">
-        <div><a href="#s-a2a4a13d80f6">fetchAtom</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L325">Source ↗</a></div>
+        <div><a href="#s-a2a4a13d80f6">fetchAtom</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L325">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fetchAtom(url: <span class="hljs-type">string</span>): <span class="hljs-type">AtomFeed</span></code></pre>
         <div class="docs-description">Fetches an Atom feed from the specified URL and parses it into an AtomFeed object.</div>
       </div><div class="docs-entry" id="s-9a998b786029">
-        <div><a href="#s-9a998b786029">toAtomXml</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/feed.nim#L330">Source ↗</a></div>
+        <div><a href="#s-9a998b786029">toAtomXml</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/feed.nim#L330">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toAtomXml(feed: <span class="hljs-type">AtomFeed</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Converts an AtomFeed object back to XML string</div>
       </div></section>
@@ -202,7 +202,7 @@ used to include the main content of an entry.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

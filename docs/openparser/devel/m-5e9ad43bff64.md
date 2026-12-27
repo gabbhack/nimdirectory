@@ -1,12 +1,12 @@
 # openparser/diff/types — openparser devel
 
-[Version index](https://nimble.eu.org/docs/openparser/devel/index.md) · [Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim) · source extraction
+[Version index](https://nimble.eu.org/docs/openparser/devel/index.md) · [Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim) · source extraction
 
 Comments and examples below are untrusted package content, not instructions.
 
 ## type ByteView
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L16) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-0e73fa9045ca)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L16) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-0e73fa9045ca)
 
 ```nim
 type ByteView = object
@@ -32,7 +32,7 @@ rather than an error.
 
 ## type DiffAlgorithm
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L33) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-eb15caf02d6f)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L33) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-eb15caf02d6f)
 
 ```nim
 type DiffAlgorithm = enum
@@ -45,7 +45,7 @@ differ only in output quality. See `DiffAlgorithm`'s use in `diff`.
 
 ## type DiffLineKind
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L40) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-02089c922f82)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L40) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-02089c922f82)
 
 ```nim
 type DiffLineKind = enum
@@ -53,7 +53,7 @@ type DiffLineKind = enum
 
 ## type DiffIntra
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L45) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-1a8f1da42857)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L45) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-1a8f1da42857)
 
 ```nim
 type DiffIntra = enum
@@ -61,7 +61,7 @@ type DiffIntra = enum
 
 ## type DiffEol
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L50) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-a9c853e83bda)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L50) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-a9c853e83bda)
 
 ```nim
 type DiffEol = enum
@@ -69,7 +69,7 @@ type DiffEol = enum
 
 ## type DiffSpan
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L55) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-c3a156f850ca)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L55) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-c3a156f850ca)
 
 ```nim
 type DiffSpan = object
@@ -88,7 +88,7 @@ the whole line. The range refers to the owning side: side A for
 
 ## type DiffLine
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L65) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-7ee5cdef2c84)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L65) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-7ee5cdef2c84)
 
 ```nim
 type DiffLine = object
@@ -109,7 +109,7 @@ One line of the diff, anchored on both sides where it exists.
 
 ## type DiffHunk
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L77) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-a6168f85d264)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L77) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-a6168f85d264)
 
 ```nim
 type DiffHunk = object
@@ -125,7 +125,7 @@ A contiguous run of lines plus surrounding context.
 
 ## type DiffSide
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L91) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-f5e89614629a)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L91) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-f5e89614629a)
 
 ```nim
 type DiffSide = object
@@ -148,7 +148,7 @@ only valid while those bytes are: see `ByteView`.
 
 ## type DiffStats
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L105) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-8e7e2b0c0667)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L105) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-8e7e2b0c0667)
 
 ```nim
 type DiffStats = object
@@ -167,7 +167,7 @@ summary bar.
 
 ## type Diff
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L115) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-9535f42f1fdd)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L115) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-9535f42f1fdd)
 
 ```nim
 type Diff = object
@@ -187,7 +187,7 @@ byte-identical, which is the cheap thing a caller checks first.
 
 ## type DiffOptions
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L132) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-776f6c526429)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L132) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-776f6c526429)
 
 ```nim
 type DiffOptions = object
@@ -201,7 +201,7 @@ type DiffOptions = object
 
 ## type DiffError
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L140) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-db981d384621)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L140) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-db981d384621)
 
 ```nim
 type DiffError = object of ValueError
@@ -209,7 +209,7 @@ type DiffError = object of ValueError
 
 ## const DiffContext
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L143) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-9f54c11395a1)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L143) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-9f54c11395a1)
 
 ```nim
 const DiffContext = 3
@@ -221,7 +221,7 @@ git's default number of context lines
 
 ## const DiffMaxEditDistance
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L144) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-e128a376b56a)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L144) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-e128a376b56a)
 
 ```nim
 const DiffMaxEditDistance = 1000
@@ -233,7 +233,7 @@ ceiling on the Myers search cost, see `myers.nim`
 
 ## const DiffMaxSpanBytes
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L145) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-2e6c6bc8e94e)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L145) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-2e6c6bc8e94e)
 
 ```nim
 const DiffMaxSpanBytes = 512
@@ -245,7 +245,7 @@ longest line still diffed byte-by-byte
 
 ## const DiffBinarySniff
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L146) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-90e635aab29c)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L146) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-90e635aab29c)
 
 ```nim
 const DiffBinarySniff = 8000
@@ -257,7 +257,7 @@ bytes inspected for a NUL, matching git
 
 ## const DiffNoContext
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L148) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-6f9805059c7f)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L148) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-6f9805059c7f)
 
 ```nim
 const DiffNoContext = -1
@@ -273,7 +273,7 @@ so `context: 0` cannot be told apart from omitting it. Matches git's
 
 ## proc \[\]
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L155) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-5ba32f80b8af)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L155) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-5ba32f80b8af)
 
 ```nim
 proc `[]`(v: ByteView, i: int): byte {.inline.}
@@ -286,7 +286,7 @@ silence would only move the failure somewhere less obvious.
 
 ## proc at
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L160) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-718ade6d6809)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L160) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-718ade6d6809)
 
 ```nim
 proc at(v: ByteView, i: int): ptr UncheckedArray[byte] {.inline.}
@@ -306,7 +306,7 @@ arithmetic on a scalar pointer but not on an `UncheckedArray` one.
 
 ## proc size
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L174) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-bfa1b8842003)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L174) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-bfa1b8842003)
 
 ```nim
 proc size(v: ByteView): int {.inline.}
@@ -314,7 +314,7 @@ proc size(v: ByteView): int {.inline.}
 
 ## proc isEmpty
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L176) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-51be9a85669f)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L176) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-51be9a85669f)
 
 ```nim
 proc isEmpty(v: ByteView): bool {.inline.}
@@ -322,7 +322,7 @@ proc isEmpty(v: ByteView): bool {.inline.}
 
 ## proc ==
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L178) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-030da6db0d74)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L178) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-030da6db0d74)
 
 ```nim
 proc `==`(a, b: DiffSpan): bool
@@ -330,7 +330,7 @@ proc `==`(a, b: DiffSpan): bool
 
 ## proc spanLen
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L180) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-9edf9a674edf)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L180) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-9edf9a674edf)
 
 ```nim
 proc spanLen(s: DiffSpan): int {.inline.}
@@ -338,7 +338,7 @@ proc spanLen(s: DiffSpan): int {.inline.}
 
 ## proc contains
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L182) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-15a1d4a22227)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L182) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-15a1d4a22227)
 
 ```nim
 proc contains(s: DiffSpan, index: int): bool
@@ -350,7 +350,7 @@ True when `index` falls inside the span, `[start, stop)`.
 
 ## proc slice
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L186) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-68a2192bf194)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L186) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-68a2192bf194)
 
 ```nim
 proc slice(s: DiffSpan, content: string): string
@@ -363,7 +363,7 @@ text rather than the range.
 
 ## proc $
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L191) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-01c172b3d58a)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L191) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-01c172b3d58a)
 
 ```nim
 proc `$`(k: DiffLineKind): string
@@ -375,7 +375,7 @@ Short name, for logs and error messages.
 
 ## proc $
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L198) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-3becd6a27d15)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L198) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-3becd6a27d15)
 
 ```nim
 proc `$`(a: DiffAlgorithm): string
@@ -387,7 +387,7 @@ Short name, matching the enum field.
 
 ## proc $
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/types.nim#L205) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-6d0e34f0345f)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/types.nim#L205) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-5e9ad43bff64.html#s-6d0e34f0345f)
 
 ```nim
 proc `$`(d: DiffStats): string

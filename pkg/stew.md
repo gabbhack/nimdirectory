@@ -2,7 +2,7 @@
 
 > stew is collection of utilities, std library extensions and budding libraries that are frequently used at Status, but are too small to deserve their own git repository.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stew.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/stew.html)
 
 [Repository](https://github.com/status-im/nim-stew) · [Manifest](https://github.com/status-im/nim-stew/blob/HEAD/stew.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install stew` · Atlas: `atlas use stew`
 - Latest tag: v0.7.0
 - Development manifest: 0.7.0
 - Requires Nim: >= 2.0.14
-- Last commit date: 2026-12-22
+- Last commit date: 2026-12-26
 - Stars: 155
 - Documentation: source
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[stew](https://nimble.eu.org/pkg/stew.md) | Selected | v0.6.5 | >= 2.0.14 | Apache-2.0 | 2026-12-22 | 54
+[stew](https://nimble.eu.org/pkg/stew.md) | Selected | v0.6.5 | >= 2.0.14 | Apache-2.0 | 2026-12-26 | 54
 [c\_alikes](https://nimble.eu.org/pkg/c_alikes.md) | #bitwise | — | >= 0.14.0 | MIT | 2018-08-17 | 1
 [bight](https://nimble.eu.org/pkg/bight.md) | #endianness | — | >= 1.6.0 | MIT | 2025-11-16 | 0
 [distributions](https://nimble.eu.org/pkg/distributions.md) | their | — | >= 2.0.0 | Apache-2.0 License | 2026-08-02 | 2

@@ -79,79 +79,79 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-e76e2ea2f725.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-e76e2ea2f725.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-e76e2ea2f725.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-e76e2ea2f725.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-e76e2ea2f725.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-const">Constants</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>9</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/css/validator</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim">View source ↗</a></p>
+    <article><h1>openparser/css/validator</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-87677a7ae718">
-        <div><a href="#s-87677a7ae718">ValidationError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L5">Source ↗</a></div>
+        <div><a href="#s-87677a7ae718">ValidationError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L5">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ValidationError</span> = <span class="hljs-keyword">object</span>
   message*: <span class="hljs-type">string</span>
   property*: <span class="hljs-type">string</span>
   value*: <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-07b8f1bcd0ef">
-        <div><a href="#s-07b8f1bcd0ef">ValidationResult</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L10">Source ↗</a></div>
+        <div><a href="#s-07b8f1bcd0ef">ValidationResult</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L10">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ValidationResult</span> = <span class="hljs-keyword">object</span>
   valid*: <span class="hljs-type">bool</span>
   errors*: <span class="hljs-type">seq</span>[<span class="hljs-type">ValidationError</span>]</code></pre>
         
       </div></section><section id="kind-const"><h2>Constants <small>4</small></h2>
       <div class="docs-entry" id="s-51d920d92fd0">
-        <div><a href="#s-51d920d92fd0">CssWideKeywords</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L55">Source ↗</a></div>
+        <div><a href="#s-51d920d92fd0">CssWideKeywords</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L55">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CssWideKeywords</span> = [<span class="hljs-string">&quot;inherit&quot;</span>, <span class="hljs-string">&quot;initial&quot;</span>, <span class="hljs-string">&quot;unset&quot;</span>, <span class="hljs-string">&quot;revert&quot;</span>, <span class="hljs-string">&quot;revert-layer&quot;</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-f7408eb42a48">
-        <div><a href="#s-f7408eb42a48">UniversalFunctions</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L56">Source ↗</a></div>
+        <div><a href="#s-f7408eb42a48">UniversalFunctions</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L56">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UniversalFunctions</span> = [<span class="hljs-string">&quot;var&quot;</span>, <span class="hljs-string">&quot;env&quot;</span>, <span class="hljs-string">&quot;calc&quot;</span>, <span class="hljs-string">&quot;clamp&quot;</span>, <span class="hljs-string">&quot;min&quot;</span>, <span class="hljs-string">&quot;max&quot;</span>, <span class="hljs-string">&quot;round&quot;</span>, <span class="hljs-string">&quot;mod&quot;</span>, <span class="hljs-string">&quot;rem&quot;</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-411fa118c37f">
-        <div><a href="#s-411fa118c37f">MathFunctions</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L57">Source ↗</a></div>
+        <div><a href="#s-411fa118c37f">MathFunctions</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L57">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">MathFunctions</span> = [<span class="hljs-string">&quot;calc&quot;</span>, <span class="hljs-string">&quot;clamp&quot;</span>, <span class="hljs-string">&quot;min&quot;</span>, <span class="hljs-string">&quot;max&quot;</span>, <span class="hljs-string">&quot;round&quot;</span>, <span class="hljs-string">&quot;mod&quot;</span>, <span class="hljs-string">&quot;rem&quot;</span>, <span class="hljs-string">&quot;abs&quot;</span>, <span class="hljs-string">&quot;sign&quot;</span>, <span class="hljs-string">&quot;sin&quot;</span>, <span class="hljs-string">&quot;cos&quot;</span>, <span class="hljs-string">&quot;tan&quot;</span>, <span class="hljs-string">&quot;asin&quot;</span>, <span class="hljs-string">&quot;acos&quot;</span>, <span class="hljs-string">&quot;atan&quot;</span>, <span class="hljs-string">&quot;atan2&quot;</span>, <span class="hljs-string">&quot;pow&quot;</span>, <span class="hljs-string">&quot;sqrt&quot;</span>, <span class="hljs-string">&quot;hypot&quot;</span>, <span class="hljs-string">&quot;log&quot;</span>, <span class="hljs-string">&quot;exp&quot;</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-27e98e9a1674">
-        <div><a href="#s-27e98e9a1674">MaxRecursionDepth</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L60">Source ↗</a></div>
+        <div><a href="#s-27e98e9a1674">MaxRecursionDepth</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L60">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">MaxRecursionDepth</span> = <span class="hljs-number">32</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>9</small></h2>
       <div class="docs-entry" id="s-97f02d65a8bf">
-        <div><a href="#s-97f02d65a8bf">matchValue</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L93">Source ↗</a></div>
+        <div><a href="#s-97f02d65a8bf">matchValue</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L93">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> matchValue(data: <span class="hljs-type">CssData</span>, val: <span class="hljs-type">CssValue</span>, syn: <span class="hljs-type">SyntaxNode</span>, depth: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-3a46f123b299">
-        <div><a href="#s-3a46f123b299">matchSequence</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L94">Source ↗</a></div>
+        <div><a href="#s-3a46f123b299">matchSequence</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L94">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> matchSequence(data: <span class="hljs-type">CssData</span>, vals: <span class="hljs-type">seq</span>[<span class="hljs-type">CssValue</span>], syn: <span class="hljs-type">SyntaxNode</span>, depth: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>): <span class="hljs-keyword">tuple</span>[matched: <span class="hljs-type">bool</span>, consumed: <span class="hljs-type">int</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-dacb945eea34">
-        <div><a href="#s-dacb945eea34">matchType</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L96">Source ↗</a></div>
+        <div><a href="#s-dacb945eea34">matchType</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L96">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> matchType(data: <span class="hljs-type">CssData</span>, val: <span class="hljs-type">CssValue</span>, typeName: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-771aa129d42b">
-        <div><a href="#s-771aa129d42b">validate</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L418">Source ↗</a></div>
+        <div><a href="#s-771aa129d42b">validate</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L418">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> validate(data: <span class="hljs-type">CssData</span>, property: <span class="hljs-type">string</span>, values: <span class="hljs-type">seq</span>[<span class="hljs-type">CssValue</span>]): <span class="hljs-type">ValidationResult</span></code></pre>
         
       </div><div class="docs-entry" id="s-a5188e70b2c4">
-        <div><a href="#s-a5188e70b2c4">validate</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L437">Source ↗</a></div>
+        <div><a href="#s-a5188e70b2c4">validate</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L437">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> validate(data: <span class="hljs-type">CssData</span>, property: <span class="hljs-type">string</span>, rawValue: <span class="hljs-type">string</span>, components: <span class="hljs-type">seq</span>[<span class="hljs-type">CssValue</span>]): <span class="hljs-type">ValidationResult</span></code></pre>
         
       </div><div class="docs-entry" id="s-2d36dc20f62d">
-        <div><a href="#s-2d36dc20f62d">validateDeclaration</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L441">Source ↗</a></div>
+        <div><a href="#s-2d36dc20f62d">validateDeclaration</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L441">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> validateDeclaration(data: <span class="hljs-type">CssData</span>, node: <span class="hljs-type">CssNode</span>): <span class="hljs-type">ValidationResult</span></code></pre>
         
       </div><div class="docs-entry" id="s-c17781459c87">
-        <div><a href="#s-c17781459c87">validateRuleSet</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L446">Source ↗</a></div>
+        <div><a href="#s-c17781459c87">validateRuleSet</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L446">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> validateRuleSet(data: <span class="hljs-type">CssData</span>, node: <span class="hljs-type">CssNode</span>): <span class="hljs-type">ValidationResult</span></code></pre>
         
       </div><div class="docs-entry" id="s-8f233466d968">
-        <div><a href="#s-8f233466d968">validateAtRule</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L455">Source ↗</a></div>
+        <div><a href="#s-8f233466d968">validateAtRule</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L455">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> validateAtRule(data: <span class="hljs-type">CssData</span>, node: <span class="hljs-type">CssNode</span>): <span class="hljs-type">ValidationResult</span></code></pre>
         
       </div><div class="docs-entry" id="s-1be304eeab0e">
-        <div><a href="#s-1be304eeab0e">validateStyleSheet</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/validator.nim#L468">Source ↗</a></div>
+        <div><a href="#s-1be304eeab0e">validateStyleSheet</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/validator.nim#L468">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> validateStyleSheet(data: <span class="hljs-type">CssData</span>, style: <span class="hljs-type">CssStyleSheet</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">ValidationResult</span>]</code></pre>
         
       </div></section>
@@ -159,7 +159,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

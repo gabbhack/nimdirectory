@@ -79,34 +79,34 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-c9324537c91a.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-c9324537c91a.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-c9324537c91a.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-c9324537c91a.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-c9324537c91a.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-proc">Procedures</a><small>6</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/diff/ops</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/ops.nim">View source ↗</a></p>
+    <article><h1>openparser/diff/ops</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/ops.nim">View source ↗</a></p>
     
     
     <section id="kind-proc"><h2>Procedures <small>6</small></h2>
       <div class="docs-entry" id="s-7d85fb481a52">
-        <div><a href="#s-7d85fb481a52">lineOf</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/ops.nim#L20">Source ↗</a></div>
+        <div><a href="#s-7d85fb481a52">lineOf</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/ops.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> lineOf(kind: <span class="hljs-type">DiffLineKind</span>): <span class="hljs-type">char</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">The sign a unified diff prints for a line kind.</div>
       </div><div class="docs-entry" id="s-68c56a9592ea">
-        <div><a href="#s-68c56a9592ea">fillLine</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/ops.nim#L27">Source ↗</a></div>
+        <div><a href="#s-68c56a9592ea">fillLine</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/ops.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fillLine(a, b: <span class="hljs-type">LineIndex</span>, op: <span class="hljs-type">LineOp</span>, line: <span class="hljs-keyword">var</span> <span class="hljs-type">DiffLine</span>)</code></pre>
         <div class="docs-description">Populate one <code><span class="hljs-type">DiffLine</span></code> from a script step.
 
 A step that does not consume a side records -1 rather than a stale index,
 so a consumer can test one field instead of cross-checking <code>kind</code>.</div>
       </div><div class="docs-entry" id="s-9e5ba54a7a23">
-        <div><a href="#s-9e5ba54a7a23">makeHunk</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/ops.nim#L52">Source ↗</a></div>
+        <div><a href="#s-9e5ba54a7a23">makeHunk</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/ops.nim#L52">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> makeHunk(a, b: <span class="hljs-type">LineIndex</span>, ops: <span class="hljs-type">seq</span>[<span class="hljs-type">LineOp</span>], startPos, endPos: <span class="hljs-type">int</span>, opts: <span class="hljs-type">DiffOptions</span>): <span class="hljs-type">DiffHunk</span></code></pre>
         <div class="docs-description">One hunk covering script positions <code>startPos .. endPos</code>.
 
 Declared before <code>buildHunks</code> because that proc calls it and Nim resolves
 calls in file order.</div>
       </div><div class="docs-entry" id="s-4ee1884959c6">
-        <div><a href="#s-4ee1884959c6">buildHunks</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/ops.nim#L163">Source ↗</a></div>
+        <div><a href="#s-4ee1884959c6">buildHunks</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/ops.nim#L163">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> buildHunks(a, b: <span class="hljs-type">LineIndex</span>, ops: <span class="hljs-type">seq</span>[<span class="hljs-type">LineOp</span>], opts: <span class="hljs-type">DiffOptions</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">DiffHunk</span>]</code></pre>
         <div class="docs-description">Group the script into hunks, keeping <code>context</code> equal lines on each side.
 
@@ -114,7 +114,7 @@ Two changes separated by no more than <code><span class="hljs-number">2</span> *
 hunk, which is what <code>git</code> does and what stops a widely spaced set of
 edits from rendering as dozens of overlapping windows.</div>
       </div><div class="docs-entry" id="s-6afe852ed09b">
-        <div><a href="#s-6afe852ed09b">computeStats</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/ops.nim#L209">Source ↗</a></div>
+        <div><a href="#s-6afe852ed09b">computeStats</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/ops.nim#L209">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> computeStats(hunks: <span class="hljs-type">seq</span>[<span class="hljs-type">DiffHunk</span>]): <span class="hljs-type">DiffStats</span></code></pre>
         <div class="docs-description">Totals for a summary view: line counts and content bytes.
 
@@ -123,7 +123,7 @@ changed&quot; matches a two-way diff instead of counting one edit as a removal
 plus an unrelated addition. The pairing is the same adjacency <code>makeHunk</code>
 uses, so the two views cannot disagree.</div>
       </div><div class="docs-entry" id="s-b6df1ade5d40">
-        <div><a href="#s-b6df1ade5d40">isIdentical</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/ops.nim#L246">Source ↗</a></div>
+        <div><a href="#s-b6df1ade5d40">isIdentical</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/ops.nim#L246">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isIdentical(d: <span class="hljs-type">Diff</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Whether the two inputs matched exactly.
 
@@ -138,7 +138,7 @@ input means the diff was skipped, not that the bytes matched; and
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

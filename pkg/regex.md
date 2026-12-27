@@ -2,7 +2,7 @@
 
 > Linear time regex matching
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/regex.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/regex.html)
 
 [Repository](https://github.com/nitely/nim-regex) · [Manifest](https://github.com/nitely/nim-regex/blob/HEAD/regex.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [regex](https://nimble.eu.org/pkg/regex.md) | Selected | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #regex | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #regex | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [tinyre](https://nimble.eu.org/pkg/tinyre.md) | #regex | — | >= 2.0.0 | MIT | 2026-07-31 | 3
 [goldie](https://nimble.eu.org/pkg/goldie.md) | #regex | 0.8.0 | >= 2.0.0 | GPL-3.0-only | 2026-12-07 | 0
 

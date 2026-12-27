@@ -2,7 +2,7 @@
 
 > gettext-style i18n modelled on WordPress l10n
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gettext_i18n.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/gettext_i18n.html)
 
 [Repository](https://github.com/Latz/nim_gettext_i18n) · [Manifest](https://github.com/Latz/nim_gettext_i18n/blob/HEAD/gettext_i18n.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gettext\_i18n](https://nimble.eu.org/pkg/gettext_i18n.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-20 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #gettext | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #gettext | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [i18n](https://nimble.eu.org/pkg/i18n.md) | #gettext | — | — | MIT | 2020-06-30 | 0
 [ni18n](https://nimble.eu.org/pkg/ni18n.md) | #i18n | v0.1.0 | >= 1.0.0 | MIT | 2023-03-01 | 0
 

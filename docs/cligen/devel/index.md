@@ -2,7 +2,7 @@
 
 Reference: [cligen](https://nimble.eu.org/docs/cligen/devel/) · full · 312 indexed declarations
 
-Commit: fdc2a6f91efe13d769a47174f64e48d289224954 · Compiler: 2.4.4 · Coverage: 63%
+Commit: 6d243cbe4463dc099d31924c4a7a88d9a52033c3 · Compiler: 2.4.4 · Coverage: 63%
 
 ## Declared requirements
 

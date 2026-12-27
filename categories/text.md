@@ -1,11 +1,11 @@
 # text packages
 
-37 packages · 10 active GitHub repositories in 90 days · 2026-12-26 UTC
+37 packages · 10 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [pixie](https://nimble.eu.org/pkg/pixie.md): Full-featured 2d graphics library for Nim. · stable 6.1.0 · Nim >= 2.0.0
-- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.4.0 · Nim >= 2.2.4
+- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.5.0 · Nim >= 2.2.4
 - [typography](https://nimble.eu.org/pkg/typography.md): Fonts, Typesetting and Rasterization. · stable 0.7.14 · Nim >= 1.4.0
 - [wiki2text](https://nimble.eu.org/pkg/wiki2text.md): Quickly extracts natural-language text from a MediaWiki XML file.
 - [nimtesseract](https://nimble.eu.org/pkg/nimtesseract.md): A wrapper to Tesseract OCR library for Nim · stable v0.3.0

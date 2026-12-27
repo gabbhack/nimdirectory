@@ -2,7 +2,7 @@
 
 > AutoMagic CLI argument parsing is Cliche
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cliche.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/cliche.html)
 
 [Repository](https://github.com/juancarlospaco/cliche) · [Manifest](https://github.com/juancarlospaco/cliche/blob/HEAD/cliche.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cliche](https://nimble.eu.org/pkg/cliche.md) | Selected | — | >= 1.6.0 | MIT | 2026-09-18 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md) | #cli | v0.3.3 | >= 2.2.10 | GPL-2.0-or-later | 2026-04-24 | 0
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #cli | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 

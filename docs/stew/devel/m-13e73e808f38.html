@@ -83,47 +83,47 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-func">Functions</a><small>7</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/stew/devel/">Module index</a></details>
     </aside>
-    <article><h1>stew/base10</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim">View source ↗</a></p>
+    <article><h1>stew/base10</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-7581f91f525e">
-        <div><a href="#s-7581f91f525e">Base10</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L19">Source ↗</a></div>
+        <div><a href="#s-7581f91f525e">Base10</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L19">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base10</span> = <span class="hljs-keyword">object</span></code></pre>
         
       </div><div class="docs-entry" id="s-19aa2d70bafd">
-        <div><a href="#s-19aa2d70bafd">Base10Buf</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L38">Source ↗</a></div>
+        <div><a href="#s-19aa2d70bafd">Base10Buf</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L38">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base10Buf</span>[T: <span class="hljs-type">SomeUnsignedInt</span>] = <span class="hljs-keyword">object</span>
   data*: <span class="hljs-type">array</span>[maxLen(<span class="hljs-type">Base10</span>, T), byte]
   len*: <span class="hljs-type">int8</span></code></pre>
         
       </div></section><section id="kind-func"><h2>Functions <small>7</small></h2>
       <div class="docs-entry" id="s-5eafe4e886aa">
-        <div><a href="#s-5eafe4e886aa">maxLen</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L21">Source ↗</a></div>
+        <div><a href="#s-5eafe4e886aa">maxLen</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L21">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> maxLen(T: typedesc[<span class="hljs-type">Base10</span>], I: <span class="hljs-keyword">type</span>): <span class="hljs-type">int8</span></code></pre>
         <div class="docs-description">The maximum number of bytes needed to encode any value of type I</div>
       </div><div class="docs-entry" id="s-fedcb3aec07d">
-        <div><a href="#s-fedcb3aec07d">decode</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L42">Source ↗</a></div>
+        <div><a href="#s-fedcb3aec07d">decode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L42">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> decode[A: byte|<span class="hljs-type">char</span>, T: <span class="hljs-type">SomeUnsignedInt</span>]( B: typedesc[<span class="hljs-type">Base10</span>], t: typedesc[T], src: openArray[A]): <span class="hljs-type">Result</span>[T, <span class="hljs-type">cstring</span>]</code></pre>
         <div class="docs-description">Convert base10 encoded string or array of bytes to unsigned integer.</div>
       </div><div class="docs-entry" id="s-65f852ed9e15">
-        <div><a href="#s-65f852ed9e15">encodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L65">Source ↗</a></div>
+        <div><a href="#s-65f852ed9e15">encodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L65">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> encodedLength(B: typedesc[<span class="hljs-type">Base10</span>], value: <span class="hljs-type">SomeUnsignedInt</span>): <span class="hljs-type">int8</span></code></pre>
         <div class="docs-description">Procedure returns number of characters needed to encode integer <code>value</code>.</div>
       </div><div class="docs-entry" id="s-ffd47ed9484d">
-        <div><a href="#s-ffd47ed9484d">encode</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L178">Source ↗</a></div>
+        <div><a href="#s-ffd47ed9484d">encode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L178">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> encode[A: byte|<span class="hljs-type">char</span>](B: typedesc[<span class="hljs-type">Base10</span>], value: <span class="hljs-type">SomeUnsignedInt</span>, output: <span class="hljs-keyword">var</span> openArray[A]): <span class="hljs-type">Result</span>[<span class="hljs-type">int8</span>, <span class="hljs-type">cstring</span>]</code></pre>
         <div class="docs-description">Encode integer value to array of characters or bytes.</div>
       </div><div class="docs-entry" id="s-e1c6e4d1eab7">
-        <div><a href="#s-e1c6e4d1eab7">toString</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L183">Source ↗</a></div>
+        <div><a href="#s-e1c6e4d1eab7">toString</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L183">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> toString(B: typedesc[<span class="hljs-type">Base10</span>], value: <span class="hljs-type">SomeUnsignedInt</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Encode integer value <code>value</code> to string.</div>
       </div><div class="docs-entry" id="s-a76b1a62011f">
-        <div><a href="#s-a76b1a62011f">toBytes</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L190">Source ↗</a></div>
+        <div><a href="#s-a76b1a62011f">toBytes</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L190">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> toBytes[I: <span class="hljs-type">SomeUnsignedInt</span>](B: typedesc[<span class="hljs-type">Base10</span>], v: I): <span class="hljs-type">Base10Buf</span>[I] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-368c94d309bc">
-        <div><a href="#s-368c94d309bc">toBytes</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/base10.nim#L196">Source ↗</a></div>
+        <div><a href="#s-368c94d309bc">toBytes</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base10.nim#L196">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> toBytes[I: <span class="hljs-type">SomeUnsignedInt</span>](v: I, B: typedesc[<span class="hljs-type">Base10</span>]): <span class="hljs-type">Base10Buf</span>[I] <span class="hljs-meta">{.</span></code></pre>
         
       </div></section>
@@ -131,7 +131,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

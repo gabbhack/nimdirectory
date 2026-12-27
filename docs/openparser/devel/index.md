@@ -1,8 +1,8 @@
 # openparser devel API
 
-Reference: [openparser](https://nimble.eu.org/docs/openparser/devel/) · source · 1763 indexed declarations
+Reference: [openparser](https://nimble.eu.org/docs/openparser/devel/) · source · 1794 indexed declarations
 
-Commit: 3a577d9247622b62bcf05dc411f66d982470df82 · Compiler: unknown · Coverage: 43%
+Commit: ae3cd9685bdf436687732b9d2be1afa400d54ba4 · Compiler: unknown · Coverage: 42%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 
@@ -67,7 +67,7 @@ Isolated builds without dependencies. Not run means unknown.
 - [openparser/gettext/po](https://nimble.eu.org/docs/openparser/devel/m-fd2fdb255c47.md): 22 declarations
 - [openparser/html](https://nimble.eu.org/docs/openparser/devel/m-7a82200e7740.md): 38 declarations
 - [openparser/ical](https://nimble.eu.org/docs/openparser/devel/m-40d2ecae35ca.md): 51 declarations
-- [openparser/json](https://nimble.eu.org/docs/openparser/devel/m-20059f0d48c3.md): 96 declarations
+- [openparser/json](https://nimble.eu.org/docs/openparser/devel/m-20059f0d48c3.md): 100 declarations
 - [openparser/mime](https://nimble.eu.org/docs/openparser/devel/m-d9f6e87a2986.md): 102 declarations
 - [openparser/nanoid](https://nimble.eu.org/docs/openparser/devel/m-3f92a4407498.md): 10 declarations
 - [openparser/nif](https://nimble.eu.org/docs/openparser/devel/m-8108542200a4.md): 2 declarations
@@ -113,12 +113,12 @@ Isolated builds without dependencies. Not run means unknown.
 - [openparser/svg/path](https://nimble.eu.org/docs/openparser/devel/m-ea98bfef3f12.md): 3 declarations
 - [openparser/svg/serializer](https://nimble.eu.org/docs/openparser/devel/m-8d4a7c919a51.md): 6 declarations
 - [openparser/svg/types](https://nimble.eu.org/docs/openparser/devel/m-58d6d52af25f.md): 16 declarations
-- [openparser/toml](https://nimble.eu.org/docs/openparser/devel/m-a9ca47cc2158.md): 89 declarations
+- [openparser/toml](https://nimble.eu.org/docs/openparser/devel/m-a9ca47cc2158.md): 107 declarations
 - [openparser/uuid](https://nimble.eu.org/docs/openparser/devel/m-f0f976a6d635.md): 36 declarations
 - [openparser/vcard](https://nimble.eu.org/docs/openparser/devel/m-f60b0cb5e1c9.md): 61 declarations
-- [openparser/xml](https://nimble.eu.org/docs/openparser/devel/m-f892b2ac6700.md): 117 declarations
-- [openparser/yaml](https://nimble.eu.org/docs/openparser/devel/m-cd7c95572ed3.md): 90 declarations
+- [openparser/xml](https://nimble.eu.org/docs/openparser/devel/m-f892b2ac6700.md): 122 declarations
+- [openparser/yaml](https://nimble.eu.org/docs/openparser/devel/m-cd7c95572ed3.md): 94 declarations
 
 ## API diff
 
-0.4.11 → devel: 0 added, 0 removed, 0 changed. [0.4.11](https://nimble.eu.org/docs/openparser/0.4.11/index.md) → [devel](https://nimble.eu.org/docs/openparser/devel/index.md)
+0.4.12 → devel: 0 added, 0 removed, 0 changed. [0.4.12](https://nimble.eu.org/docs/openparser/0.4.12/index.md) → [devel](https://nimble.eu.org/docs/openparser/devel/index.md)

@@ -248,14 +248,22 @@ api.config.retry.statuses = @[429, 503]           # response statuses that trigg
 api.config.retry.maxDelay = 30_000                # cap the wait between attempts (ms)
 ```
 
-## [Example 22](https://nimble.eu.org/examples/?example=navi-9bc3b94dc30e645f)
+## [Example 22](https://nimble.eu.org/examples/?example=navi-ebca3a6772a0f093)
+
+```nim
+let api = newNavi()
+api.config.retry.limit = 0
+api.config.retry.noReplay = true   # each request is sent at most once, or raises
+```
+
+## [Example 23](https://nimble.eu.org/examples/?example=navi-9bc3b94dc30e645f)
 
 ```nim
 let api = newNavi()
 api.config.timeouts.total = 5000  # 5s; 0 (default) disables. Raises TimeoutError.
 ```
 
-## [Example 23](https://nimble.eu.org/examples/?example=navi-735c8b9838ec3398)
+## [Example 24](https://nimble.eu.org/examples/?example=navi-735c8b9838ec3398)
 
 ```nim
 let api = newNavi()
@@ -263,7 +271,7 @@ api.config.timeouts.attempt = 2_000   # give up on one try after 2s and retry
 api.config.timeouts.total   = 10_000  # but never spend more than 10s overall
 ```
 
-## [Example 24](https://nimble.eu.org/examples/?example=navi-e2ea0340dbb4691f)
+## [Example 25](https://nimble.eu.org/examples/?example=navi-e2ea0340dbb4691f)
 
 ```nim
 let api = newNavi()
@@ -272,14 +280,14 @@ api.config.timeouts.read    = 5_000   # stall waiting for a response chunk
 api.config.timeouts.total   = 30_000  # whole request, including retries/redirects
 ```
 
-## [Example 25](https://nimble.eu.org/examples/?example=navi-d3f72251c37e3917)
+## [Example 26](https://nimble.eu.org/examples/?example=navi-d3f72251c37e3917)
 
 ```nim
 let res = api.get("/search", params = @{"q": "http client", "page": "2"})
 # GET /search?q=http+client&page=2
 ```
 
-## [Example 26](https://nimble.eu.org/examples/?example=navi-341f2f0d61071609)
+## [Example 27](https://nimble.eu.org/examples/?example=navi-341f2f0d61071609)
 
 ```nim
 let token = newCancelToken()
@@ -288,14 +296,14 @@ let res = api.get("https://slow.example", cancel=token)
 token.cancel()
 ```
 
-## [Example 27](https://nimble.eu.org/examples/?example=navi-9a24ad4eb9822de6)
+## [Example 28](https://nimble.eu.org/examples/?example=navi-9a24ad4eb9822de6)
 
 ```nim
 let api = newNavi()
 api.config.maxResponseBytes = 10 * 1024 * 1024   # 10 MiB; 0 (default) is unlimited
 ```
 
-## [Example 28](https://nimble.eu.org/examples/?example=navi-fe9dd3dd35c43c5b)
+## [Example 29](https://nimble.eu.org/examples/?example=navi-fe9dd3dd35c43c5b)
 
 ```nim
 let api = newNavi()
@@ -315,7 +323,7 @@ for c in api.cookies:
 echo api.jar
 ```
 
-## [Example 29](https://nimble.eu.org/examples/?example=navi-359c197d3dd00719)
+## [Example 30](https://nimble.eu.org/examples/?example=navi-359c197d3dd00719)
 
 ```nim
 proc trace(prefix: string): NaviMiddleware =       # sync (import navi)
@@ -329,7 +337,7 @@ let api = newNavi()
 api.config.middleware = @[trace("api")]
 ```
 
-## [Example 30](https://nimble.eu.org/examples/?example=navi-b7904fb6db859141)
+## [Example 31](https://nimble.eu.org/examples/?example=navi-b7904fb6db859141)
 
 ```nim
 proc cache(ctx: NaviContext) =
@@ -339,7 +347,7 @@ proc cache(ctx: NaviContext) =
     store[ctx.req.url] = ctx.res
 ```
 
-## [Example 31](https://nimble.eu.org/examples/?example=navi-ac3162fddffbef17)
+## [Example 32](https://nimble.eu.org/examples/?example=navi-ac3162fddffbef17)
 
 ```nim
 proc refreshToken(ctx: NaviContext): Future[void] {.async.} =
@@ -347,7 +355,7 @@ proc refreshToken(ctx: NaviContext): Future[void] {.async.} =
   await ctx.next()
 ```
 
-## [Example 32](https://nimble.eu.org/examples/?example=navi-b5c9ef76a9b1a8bd)
+## [Example 33](https://nimble.eu.org/examples/?example=navi-b5c9ef76a9b1a8bd)
 
 ```nim
 import navi
@@ -359,7 +367,7 @@ api.config.middleware = @[
   mw.cache()]                       # RFC 9111 response cache (in-memory)
 ```
 
-## [Example 33](https://nimble.eu.org/examples/?example=navi-847248ff143cacb4)
+## [Example 34](https://nimble.eu.org/examples/?example=navi-847248ff143cacb4)
 
 ```nim
 config.maxIdleConnsPerHost = 4
@@ -367,7 +375,14 @@ config.maxIdleConns = 100
 config.idleConnTimeout = 90_000   # ms
 ```
 
-## [Example 34](https://nimble.eu.org/examples/?example=navi-f2a2acb7fb7c26ee)
+## [Example 35](https://nimble.eu.org/examples/?example=navi-aa47074e5b8a5875)
+
+```nim
+config.h2StreamWindow = 256 * 1024         # 16384 to 2^31-1
+config.h2ConnWindow = 16 * 1024 * 1024     # 65535 to 2^31-1
+```
+
+## [Example 36](https://nimble.eu.org/examples/?example=navi-f2a2acb7fb7c26ee)
 
 ```nim
 let api = newNavi()
@@ -378,7 +393,7 @@ proc saveChunk(chunk: string) =
 let res = await api.get(url, sink = saveChunk)
 ```
 
-## [Example 35](https://nimble.eu.org/examples/?example=navi-70971310bd037137)
+## [Example 37](https://nimble.eu.org/examples/?example=navi-70971310bd037137)
 
 ```nim
 let api = newNavi()
@@ -389,7 +404,7 @@ res.each(chunk):
   await saveChunk(chunk)
 ```
 
-## [Example 36](https://nimble.eu.org/examples/?example=navi-c42635c95c53f942)
+## [Example 38](https://nimble.eu.org/examples/?example=navi-c42635c95c53f942)
 
 ```nim
 var file = open("out.bin", fmWrite)
@@ -400,7 +415,7 @@ if res.status == 200:
 file.close()
 ```
 
-## [Example 37](https://nimble.eu.org/examples/?example=navi-f605509a5591b948)
+## [Example 39](https://nimble.eu.org/examples/?example=navi-f605509a5591b948)
 
 ```nim
 let res = await api.stream.get("https://example.com/large")
@@ -408,7 +423,7 @@ res.each(chunk):
   await sink.write(chunk)
 ```
 
-## [Example 38](https://nimble.eu.org/examples/?example=navi-05a21d85ee5e80d4)
+## [Example 40](https://nimble.eu.org/examples/?example=navi-05a21d85ee5e80d4)
 
 ```nim
 var file = open("out.bin", fmWrite)
@@ -419,20 +434,20 @@ file.close()
 if res.bodyTruncated: echo "stopped early"
 ```
 
-## [Example 39](https://nimble.eu.org/examples/?example=navi-00e0400fe6e8437b)
+## [Example 41](https://nimble.eu.org/examples/?example=navi-00e0400fe6e8437b)
 
 ```nim
 let res = api.get("url", sink = proc(chunk: string) = process(chunk))
 ```
 
-## [Example 40](https://nimble.eu.org/examples/?example=navi-4b7ea0319c37b311)
+## [Example 42](https://nimble.eu.org/examples/?example=navi-4b7ea0319c37b311)
 
 ```nim
 let res = await api.get("url", sink = proc(chunk: string): Future[bool] {.async.} =
   await outFile.write(chunk); return true)
 ```
 
-## [Example 41](https://nimble.eu.org/examples/?example=navi-9d3953e5aae26c59)
+## [Example 43](https://nimble.eu.org/examples/?example=navi-9d3953e5aae26c59)
 
 ```nim
 let parts = @["hello ", "streaming ", "world"]
@@ -444,7 +459,7 @@ discard api.request(POST, "https://example.com/upload",
       inc i)
 ```
 
-## [Example 42](https://nimble.eu.org/examples/?example=navi-7d17e656272c86e0)
+## [Example 44](https://nimble.eu.org/examples/?example=navi-7d17e656272c86e0)
 
 ```nim
 let parts = @["hello ", "", "streaming ", "world"]   # the empty chunk is skipped
@@ -453,7 +468,7 @@ let it = iterator (): string {.closure.} =
 discard api.request(POST, "https://example.com/upload", body = it)
 ```
 
-## [Example 43](https://nimble.eu.org/examples/?example=navi-abe56a9d04dcc86f)
+## [Example 45](https://nimble.eu.org/examples/?example=navi-abe56a9d04dcc86f)
 
 ```nim
 proc pipe() {.async.} =
@@ -464,7 +479,7 @@ proc pipe() {.async.} =
     body = proc(): Future[string] {.async.} = return await src.readChunk())
 ```
 
-## [Example 44](https://nimble.eu.org/examples/?example=navi-33eea75cfec60638)
+## [Example 46](https://nimble.eu.org/examples/?example=navi-33eea75cfec60638)
 
 ```nim
 type Note = object
@@ -472,7 +487,22 @@ type Note = object
 discard api.post("https://example.com/notes", body = Note(title: "hi", body: "there"))
 ```
 
-## [Example 45](https://nimble.eu.org/examples/?example=navi-1085945228b1ebdc)
+## [Example 47](https://nimble.eu.org/examples/?example=navi-e96113ae7e3b3836)
+
+```nim
+proc forward(inbound: Inbound) {.async.} =
+  let res = await api.stream.post("https://origin.example/rpc",
+    headers = inbound.headers,
+    body = proc(): Future[string] {.async.} = return await inbound.nextChunk(),
+    trailersAtEnd = proc(): Headers = inbound.trailers)   # known only at the end
+  await inbound.reply(res.status, res.headers)
+  res.each(chunk):
+    await inbound.write(chunk)
+  await inbound.finish(res.trailers)
+  if not res.bodySent: log "the origin answered without taking the whole body"
+```
+
+## [Example 48](https://nimble.eu.org/examples/?example=navi-1085945228b1ebdc)
 
 ```nim
 let api = newNavi()
@@ -482,7 +512,7 @@ let res = api.request(POST, "https://example.com/upload",
   body = openFileProducer("big.bin"))     # never pulled if the server refuses first
 ```
 
-## [Example 46](https://nimble.eu.org/examples/?example=navi-ea7bc2739e32fa9a)
+## [Example 49](https://nimble.eu.org/examples/?example=navi-ea7bc2739e32fa9a)
 
 ```nim
 let s = await api.sse("https://example.com/events")   # sync: no await
@@ -492,7 +522,7 @@ s.each(ev):
 s.close()
 ```
 
-## [Example 47](https://nimble.eu.org/examples/?example=navi-932641aaded973c4)
+## [Example 50](https://nimble.eu.org/examples/?example=navi-932641aaded973c4)
 
 ```nim
 let ws = api.websocket("wss://example.com/socket")   # sync
@@ -506,7 +536,7 @@ of wmClose:          echo "closed: ", msg.closeCode
 ws.close()                             # sends a close frame (default code 1000)
 ```
 
-## [Example 48](https://nimble.eu.org/examples/?example=navi-576d05f7015c4a3b)
+## [Example 51](https://nimble.eu.org/examples/?example=navi-576d05f7015c4a3b)
 
 ```nim
 let ws = await api.websocket("wss://example.com/socket")
@@ -515,14 +545,14 @@ let msg = await ws.receive()
 await ws.close()
 ```
 
-## [Example 49](https://nimble.eu.org/examples/?example=navi-e7516bac7388c2bf)
+## [Example 52](https://nimble.eu.org/examples/?example=navi-e7516bac7388c2bf)
 
 ```nim
 let ws = api.websocket("wss://example.com/socket",
                        maxMessageBytes = 8 * 1024 * 1024, keepAlive = 30_000)
 ```
 
-## [Example 50](https://nimble.eu.org/examples/?example=navi-d46b0ebe1342cec2)
+## [Example 53](https://nimble.eu.org/examples/?example=navi-d46b0ebe1342cec2)
 
 ```nim
 var cfg = initNaviConfig()
@@ -531,7 +561,7 @@ let api = newNavi(cfg)
 let ws = await api.websocket("wss://example.com/socket")
 ```
 
-## [Example 51](https://nimble.eu.org/examples/?example=navi-df610e632a072365)
+## [Example 54](https://nimble.eu.org/examples/?example=navi-df610e632a072365)
 
 ```nim
 let reader = ws.stream()               # sync; `await ws.stream()` on the async clients
@@ -543,7 +573,7 @@ ws.stream(writer):
     writer.write(chunk)                # `await writer.write(chunk)` on the async clients
 ```
 
-## [Example 52](https://nimble.eu.org/examples/?example=navi-f1eae9fa0b84866c)
+## [Example 55](https://nimble.eu.org/examples/?example=navi-f1eae9fa0b84866c)
 
 ```nim
 let reader = ws.stream()
@@ -551,7 +581,7 @@ if reader.kind == wmClose:
   echo "peer closed: ", reader.closeCode        # 1005 / 1006 / whatever it sent
 ```
 
-## [Example 53](https://nimble.eu.org/examples/?example=navi-b04109cc94a004c9)
+## [Example 56](https://nimble.eu.org/examples/?example=navi-b04109cc94a004c9)
 
 ```nim
 var config = initNaviConfig()
@@ -561,13 +591,13 @@ let api = newNavi(config)
 api.config.auth = bearerAuth("token")  # or basicAuth("user", "pass"); safe any time
 ```
 
-## [Example 54](https://nimble.eu.org/examples/?example=navi-aca1511d47240563)
+## [Example 57](https://nimble.eu.org/examples/?example=navi-aca1511d47240563)
 
 ```nim
 config.proxy = "socks5://user:pass@127.0.0.1:1080"   # SOCKS5 with auth
 ```
 
-## [Example 55](https://nimble.eu.org/examples/?example=navi-a75d1003f90325c0)
+## [Example 58](https://nimble.eu.org/examples/?example=navi-a75d1003f90325c0)
 
 ```nim
 var cfg = initNaviConfig()
@@ -576,14 +606,14 @@ cfg.prefixUrl = "http://localhost"       # host is only for the Host header
 let info = newNavi(cfg).get("/v1.45/info")
 ```
 
-## [Example 56](https://nimble.eu.org/examples/?example=navi-522e3a1fe3f10020)
+## [Example 59](https://nimble.eu.org/examples/?example=navi-522e3a1fe3f10020)
 
 ```nim
 let res = api.get("https://nghttp2.org/")
 echo res.httpVersion   # "HTTP/2" or "HTTP/1.1"
 ```
 
-## [Example 57](https://nimble.eu.org/examples/?example=navi-c454ba67d54ea7a6)
+## [Example 60](https://nimble.eu.org/examples/?example=navi-c454ba67d54ea7a6)
 
 ```nim
 import navi/asyncdispatch
@@ -600,7 +630,7 @@ proc main() {.async.} =
 waitFor main()
 ```
 
-## [Example 58](https://nimble.eu.org/examples/?example=navi-c18f637b1f22a00d)
+## [Example 61](https://nimble.eu.org/examples/?example=navi-c18f637b1f22a00d)
 
 ```nim
 import navi

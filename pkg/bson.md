@@ -2,7 +2,7 @@
 
 > BSON Binary JSON Serialization
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bson.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bson.html)
 
 [Repository](https://github.com/JohnAD/bson) · [Manifest](https://github.com/JohnAD/bson/blob/HEAD/bson.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bson](https://nimble.eu.org/pkg/bson.md) | Selected | v1.1.2 | >= 1.0.0 | MIT | 2020-02-06 | 1
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #bson | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #bson | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [flatty](https://nimble.eu.org/pkg/flatty.md) | #serialize | 0.4.0 | >= 2.0.0 | MIT | 2026-08-13 | 12
 [json\_serialization](https://nimble.eu.org/pkg/json_serialization.md) | #json | v0.5.1 | >= 2.0.16 | Apache-2.0 | 2026-12-05 | 9
 

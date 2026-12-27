@@ -1,8 +1,8 @@
 # stew devel API
 
-Reference: [stew](https://nimble.eu.org/docs/stew/devel/) · source · 674 indexed declarations
+Reference: [stew](https://nimble.eu.org/docs/stew/devel/) · source · 676 indexed declarations
 
-Commit: c9fc4ee4fa05babfb586b463fae38d22188d60be · Compiler: unknown · Coverage: 58%
+Commit: ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3 · Compiler: unknown · Coverage: 58%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 
@@ -28,7 +28,7 @@ unittest2 >= 0.3.0
 - [stew/base10](https://nimble.eu.org/docs/stew/devel/m-13e73e808f38.md): 9 declarations
 - [stew/base32](https://nimble.eu.org/docs/stew/devel/m-9e984ff0451c.md): 26 declarations
 - [stew/base36](https://nimble.eu.org/docs/stew/devel/m-4d9b3475d92a.md): 15 declarations
-- [stew/base58](https://nimble.eu.org/docs/stew/devel/m-5bfcbb45048c.md): 16 declarations
+- [stew/base58](https://nimble.eu.org/docs/stew/devel/m-5bfcbb45048c.md): 18 declarations
 - [stew/base64](https://nimble.eu.org/docs/stew/devel/m-94b59a7d9fc7.md): 19 declarations
 - [stew/bitops2](https://nimble.eu.org/docs/stew/devel/m-a4c45d70cf13.md): 45 declarations
 - [stew/bitseqs](https://nimble.eu.org/docs/stew/devel/m-96ad8f884fb7.md): 28 declarations
@@ -76,4 +76,11 @@ unittest2 >= 0.3.0
 
 ## API diff
 
-0.7.0 → devel: 0 added, 0 removed, 0 changed. [0.7.0](https://nimble.eu.org/docs/stew/0.7.0/index.md) → [devel](https://nimble.eu.org/docs/stew/devel/index.md)
+0.7.0 → devel: 2 added, 0 removed, 1 changed. [0.7.0](https://nimble.eu.org/docs/stew/0.7.0/index.md) → [devel](https://nimble.eu.org/docs/stew/devel/index.md)
+
+```diff
+- stew/base58.nim: type Base58C = BTCBase58 | FLCBase58
++ stew/base58.nim: type Base58C = BTCBase58 | XRPBase58 | FLCBase58
++ stew/base58.nim: type XRPBase58 = object
++ stew/base58.nim: const XRPAlphabet = newAlphabet58("rpshnaf39wBUDNEGHJKLM4PQRST7V" &
+```

@@ -79,20 +79,20 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-c1dad1d66df2.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-c1dad1d66df2.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-c1dad1d66df2.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-c1dad1d66df2.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-c1dad1d66df2.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/regex/prefilter</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/prefilter.nim">View source ↗</a></p>
+    <article><h1>openparser/regex/prefilter</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/prefilter.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-ba8bf0148c96">
-        <div><a href="#s-ba8bf0148c96">PrefilterKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/prefilter.nim#L13">Source ↗</a></div>
+        <div><a href="#s-ba8bf0148c96">PrefilterKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/prefilter.nim#L13">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PrefilterKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-a4260f9784c7">
-        <div><a href="#s-a4260f9784c7">Prefilter</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/prefilter.nim#L27">Source ↗</a></div>
+        <div><a href="#s-a4260f9784c7">Prefilter</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/prefilter.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Prefilter</span> <span class="hljs-meta">{.acyclic.}</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">PrefilterKind</span>
   byte1*: <span class="hljs-type">char</span>
@@ -114,7 +114,7 @@
         
       </div></section><section id="kind-proc"><h2>Procedures <small>2</small></h2>
       <div class="docs-entry" id="s-2985b2e57c7b">
-        <div><a href="#s-2985b2e57c7b">extractPrefilter</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/prefilter.nim#L658">Source ↗</a></div>
+        <div><a href="#s-2985b2e57c7b">extractPrefilter</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/prefilter.nim#L658">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> extractPrefilter(prog: <span class="hljs-type">Program</span>): <span class="hljs-type">Prefilter</span></code></pre>
         <div class="docs-description">Prefilter with a nullability guard. A nullable pattern can match
 empty at a skipped offset, so every position must be verified: only
@@ -126,7 +126,7 @@ Programs using (?i)/(?m)/(?s) semantics get no prefilter at all:
 candidate generation is byte-exact (literal scans, first-byte
 hints), which is unsound once case folding or line anchors apply.</div>
       </div><div class="docs-entry" id="s-004f4729b7f5">
-        <div><a href="#s-004f4729b7f5">nextCandidate</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/prefilter.nim#L678">Source ↗</a></div>
+        <div><a href="#s-004f4729b7f5">nextCandidate</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/prefilter.nim#L678">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> nextCandidate(pf: <span class="hljs-type">Prefilter</span>, input: <span class="hljs-type">string</span>, pos, inputLen: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Given a prefilter and an input position, return the next position at
 or after pos that could possibly match, or inputLen+1 if no such position exists.</div>
@@ -135,7 +135,7 @@ or after pos that could possibly match, or inputLen+1 if no such position exists
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

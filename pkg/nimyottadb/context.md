@@ -2,7 +2,7 @@
 
 > Bindings and a high-level interface with DSL for the YottaDB NoSQL database
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimyottadb.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimyottadb.html)
 
 [Repository](https://github.com/ljoeckel/nim-yottadb) · [Manifest](https://github.com/ljoeckel/nim-yottadb/blob/HEAD/nimyottadb.nimble)
 
@@ -17,9 +17,9 @@ Nimble: `nimble install nimyottadb` · Atlas: `atlas use nimyottadb`
 - Author: Lothar Joeckel
 - Stable release: v0.5.4
 - Latest tag: v0.5.4
-- Development manifest: 0.5.4
+- Development manifest: 0.5.5
 - Requires Nim: >= 2.2.4
-- Last commit date: 2026-12-19
+- Last commit date: 2026-12-26
 - Stars: 12
 - Documentation: unavailable
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | Selected | v0.5.4 | >= 2.2.4 | MIT | 2026-12-19 | 0
+[nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | Selected | v0.5.4 | >= 2.2.4 | MIT | 2026-12-26 | 0
 [koutendb](https://nimble.eu.org/pkg/koutendb.md) | #database | v0.15.2 | >= 2.0.0 | Apache-2.0 | 2026-11-11 | 0
 [njsdb](https://nimble.eu.org/pkg/njsdb.md) | #database | — | >= 2.0.0 | MIT | 2026-05-03 | 0
 [lowdb](https://nimble.eu.org/pkg/lowdb.md) | #database | — | >= 2.0.0 | MIT | 2026-04-26 | 3

@@ -2,7 +2,7 @@
 
 > JSON in Nim with Go-like field tags
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sunny.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/sunny.html)
 
 [Repository](https://github.com/guzba/sunny) · [Manifest](https://github.com/guzba/sunny/blob/HEAD/sunny.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sunny](https://nimble.eu.org/pkg/sunny.md) | Selected | 0.1.10 | >= 2.0.0 | MIT | 2024-10-09 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [jsony](https://nimble.eu.org/pkg/jsony.md) | #json | 1.1.6 | >= 1.4.0 | MIT | 2026-10-28 | 44
 [json\_serialization](https://nimble.eu.org/pkg/json_serialization.md) | #json | v0.5.1 | >= 2.0.16 | Apache-2.0 | 2026-12-05 | 9
 

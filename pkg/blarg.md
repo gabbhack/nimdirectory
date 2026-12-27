@@ -2,7 +2,7 @@
 
 > A basic little argument parser
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/blarg.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/blarg.html)
 
 [Repository](https://github.com/squattingmonk/blarg) · [Manifest](https://github.com/squattingmonk/blarg/blob/HEAD/blarg.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [blarg](https://nimble.eu.org/pkg/blarg.md) | Selected | — | >= 1.6.0 | MIT | 2023-01-01 | 1
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #command-line | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 [easyargs](https://nimble.eu.org/pkg/easyargs.md) | #command-line | — | >= 1.16.0 | MIT | 2026-08-22 | 0
 

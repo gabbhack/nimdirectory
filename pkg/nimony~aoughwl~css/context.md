@@ -2,7 +2,7 @@
 
 > A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti…
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~css.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~css.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -55,7 +55,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md) | Selected | — | Nimony | MIT | 2026-10-08 | 2
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #parser | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #parser | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [bowdy](https://nimble.eu.org/pkg/bowdy.md) | #css | 0.3.0 | >= 2.0.0 | LGPL-3.0-or-later | 2026-10-06 | 0
 [squeezy](https://nimble.eu.org/pkg/squeezy.md) | #css | — | >= 2.0.0 | MIT | 2026-12-16 | 2
 

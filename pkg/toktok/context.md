@@ -2,7 +2,7 @@
 
 > Generic tokenizer written in Nim language 👑 Powered by Nim's Macros
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/toktok.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/toktok.html)
 
 [Repository](https://github.com/openpeeps/toktok) · [Manifest](https://github.com/openpeeps/toktok/blob/HEAD/toktok.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [toktok](https://nimble.eu.org/pkg/toktok.md) | Selected | 0.1.1 | >= 1.4.0 | MIT | 2026-06-12 | 1
-[dfkup](https://nimble.eu.org/pkg/dfkup.md) | #lexer | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-25 | 0
+[dfkup](https://nimble.eu.org/pkg/dfkup.md) | #lexer | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-26 | 0
 [voodoo](https://nimble.eu.org/pkg/voodoo.md) | #macros | — | >= 2.0.0 | MIT | 2026-10-13 | 8
 [nimly](https://nimble.eu.org/pkg/nimly.md) | #lexer | — | >= 1.4.0 | MIT | 2022-02-21 | 1
 

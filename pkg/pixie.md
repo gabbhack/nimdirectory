@@ -2,7 +2,7 @@
 
 > Full-featured 2d graphics library for Nim.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pixie.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/pixie.html)
 
 [Repository](https://github.com/treeform/pixie) · [Manifest](https://github.com/treeform/pixie/blob/HEAD/pixie.nimble)
 
@@ -55,7 +55,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pixie](https://nimble.eu.org/pkg/pixie.md) | Selected | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #svg | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #svg | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #vector | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [fpdf](https://nimble.eu.org/pkg/fpdf.md) | #images | — | >= 2.0.0 | MIT | 2026-03-24 | 0
 

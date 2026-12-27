@@ -2,7 +2,7 @@
 
 > A fast Hyper Server & Web Framework
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/supranim.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/supranim.html)
 
 [Repository](https://github.com/supranim/supranim) · [Manifest](https://github.com/supranim/supranim/blob/HEAD/supranim.nimble)
 
@@ -41,7 +41,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [mimedb >= 0.1.1](https://nimble.eu.org/pkg/mimedb.md)
 - [flysystem >= 0.2.3](https://nimble.eu.org/pkg/flysystem.md)
 
-[Direct dependents: 2](https://nimble.eu.org/api/v1/packages/supranim/dependents.json)
+[Direct dependents: 1](https://nimble.eu.org/api/v1/packages/supranim/dependents.json)
 
 ## API and examples
 
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[supranim](https://nimble.eu.org/pkg/supranim.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-20 | 2
+[supranim](https://nimble.eu.org/pkg/supranim.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-20 | 1
 [jester](https://nimble.eu.org/pkg/jester.md) | #framework | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 [supra](https://nimble.eu.org/pkg/supra.md) | #framework | — | >= 2.0.0 | MIT | 2026-10-19 | 1
 [jazzy](https://nimble.eu.org/pkg/jazzy.md) | #framework | v0.5.0 | >= 2.2.4 | MIT | 2026-11-23 | 1

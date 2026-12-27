@@ -1,10 +1,10 @@
 # ai packages
 
-30 packages · 10 active GitHub repositories in 90 days · 2026-12-26 UTC
+30 packages · 10 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.3 · Nim >= 2.0.0
+- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.4 · Nim >= 2.0.0
 - [steady](https://nimble.eu.org/pkg/steady.md): An ahead-of-time TinyML inference compiler and runtime in pure Nim, for microcontrollers. · Nim >= 2.2.0
 - [nimcso](https://nimble.eu.org/pkg/nimcso.md): nim Composition Space Optimization: A high-performance tool leveraging metaprogramming to implement several methods for selecting components (data dimensions) in compositional datasets, as to optimiz… · stable v0.6.6 · Nim >= 2.0.0
 - [nimplex](https://nimble.eu.org/pkg/nimplex.md): NIM simPLEX: A concise scientific Nim library (with CLI and Python binding) providing samplings, uniform grids, and traversal graphs in compositional (simplex) spaces. · stable v0.8.0 · Nim >= 2.0.0
@@ -14,7 +14,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [gpt4free](https://nimble.eu.org/pkg/gpt4free.md): implementation of python library called as same as this one which provides free providers for AI · stable v0.2.6 · Nim >= 2.2.8
 - [chachachat](https://nimble.eu.org/pkg/chachachat.md): Embeddable LLM chat with RAG capabilities · Nim >= 2.2.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
-- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.20.0 · Nim >= 1.6.0
+- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.21.0 · Nim >= 1.6.0
 - [cursorsdk](https://nimble.eu.org/pkg/cursorsdk.md): Cursor SDK Bridge client for the Nim programming language · stable 1.0.38.1 · Nim >= 2.2.10
 - [opencode](https://nimble.eu.org/pkg/opencode.md): opencode api · Nim >= 2.0.0
 - [openvino](https://nimble.eu.org/pkg/openvino.md): Community-maintained Nim bindings for the OpenVINO Runtime C API. Not an official Intel or OpenVINO project. · stable v0.2.2 · Nim >= 2.0.0

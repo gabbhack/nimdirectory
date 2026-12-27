@@ -2,7 +2,7 @@
 
 > Google Trends RSS
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gtrends.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/gtrends.html)
 
 [Repository](https://github.com/thisago/gtrends) · [Manifest](https://github.com/thisago/gtrends/blob/HEAD/gtrends.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gtrends](https://nimble.eu.org/pkg/gtrends.md) | Selected | — | >= 1.6.0 | MIT | 2023-07-14 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #rss | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #rss | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [polyline](https://nimble.eu.org/pkg/polyline.md) | #google | v0.1.0 | >= 2.2.12 | MIT OR Apache-2.0 | 2026-10-07 | 0
 [googleapi](https://nimble.eu.org/pkg/googleapi.md) | #google | 0.2.0 | >= 1.0.0 | MIT | 2023-11-03 | 1
 

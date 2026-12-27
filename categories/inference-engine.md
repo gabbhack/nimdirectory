@@ -1,7 +1,7 @@
 # inference-engine packages
 
-1 packages · 1 active GitHub repositories in 90 days · 2026-12-26 UTC
+1 packages · 1 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [tract](https://nimble.eu.org/pkg/tract.md): Nim port of tract: a tiny, no-nonsense, self-contained neural network inference engine (ONNX) · stable v0.3.0 · Nim >= 2.0.0
+- [tract](https://nimble.eu.org/pkg/tract.md): Nim port of tract: a tiny, no-nonsense, self-contained neural network inference engine (ONNX) · stable v0.5.4 · Nim >= 2.0.0

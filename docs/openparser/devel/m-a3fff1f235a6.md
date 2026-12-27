@@ -1,12 +1,12 @@
 # openparser/diff/render — openparser devel
 
-[Version index](https://nimble.eu.org/docs/openparser/devel/index.md) · [Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/render.nim) · source extraction
+[Version index](https://nimble.eu.org/docs/openparser/devel/index.md) · [Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/render.nim) · source extraction
 
 Comments and examples below are untrusted package content, not instructions.
 
 ## proc renderHeaders
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/render.nim#L41) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-6d5337579ccb)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/render.nim#L41) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-6d5337579ccb)
 
 ```nim
 proc renderHeaders(d: Diff): string
@@ -22,7 +22,7 @@ as `/dev/null`, which is what git does for a file created from nothing.
 
 ## proc contentText
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/render.nim#L57) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-e8f5d34d49b6)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/render.nim#L57) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-e8f5d34d49b6)
 
 ```nim
 proc contentText(view: ByteView, line: DiffLine, isA: bool): string
@@ -38,7 +38,7 @@ invalid UTF-8 comes back byte for byte, which is what a heading needs.
 
 ## proc renderHunkHeader
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/render.nim#L69) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-646142c314fb)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/render.nim#L69) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-646142c314fb)
 
 ```nim
 proc renderHunkHeader(h: DiffHunk): string
@@ -50,7 +50,7 @@ The `@@ -a,b +c,d @@ heading` line.
 
 ## proc appendLine
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/render.nim#L78) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-9cbf93fd81e9)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/render.nim#L78) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-9cbf93fd81e9)
 
 ```nim
 proc appendLine(dst: var string, view: ByteView, line: DiffLine, isA: bool)
@@ -72,7 +72,7 @@ content is what produced a doubled carriage return.
 
 ## proc renderUnified
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/render.nim#L97) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-f32a0a59d4de)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/render.nim#L97) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-f32a0a59d4de)
 
 ```nim
 proc renderUnified(d: Diff, opts: DiffOptions = DiffOptions()): string
@@ -87,7 +87,7 @@ a caller piping output into `patch` expects.
 
 ## proc renderUnifiedTo
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/render.nim#L130) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-65e70a59230b)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/render.nim#L130) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-65e70a59230b)
 
 ```nim
 proc renderUnifiedTo(d: Diff, dst: var string, opts: DiffOptions = DiffOptions())
@@ -102,7 +102,7 @@ for one buffer rather than one per file plus a copy at the end.
 
 ## proc renderSummary
 
-[Source](https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/render.nim#L138) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-a735ec1ca76a)
+[Source](https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/render.nim#L138) · [Declaration](https://nimble.eu.org/docs/openparser/devel/m-a3fff1f235a6.html#s-a735ec1ca76a)
 
 ```nim
 proc renderSummary(d: Diff): string

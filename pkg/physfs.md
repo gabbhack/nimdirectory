@@ -2,7 +2,7 @@
 
 > A library to provide abstract access to various archives.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/physfs.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/physfs.html)
 
 [Repository](https://github.com/fowlmouth/physfs)
 
@@ -39,7 +39,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [physfs](https://nimble.eu.org/pkg/physfs.md) | Selected | — | — | WTFPL | 2014-05-07 | 0
-[flysystem](https://nimble.eu.org/pkg/flysystem.md) | #filesystem | — | >= 2.0.0 | MIT | 2026-11-19 | 7
+[flysystem](https://nimble.eu.org/pkg/flysystem.md) | #filesystem | — | >= 2.0.0 | MIT | 2026-11-19 | 6
 [watchout](https://nimble.eu.org/pkg/watchout.md) | #filesystem | — | >= 2.0.0 | MIT | 2026-09-29 | 2
 [find](https://nimble.eu.org/pkg/find.md) | #filesystem | — | >= 2.0.0 | MIT | 2026-08-07 | 0
 

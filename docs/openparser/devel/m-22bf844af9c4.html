@@ -79,31 +79,31 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-22bf844af9c4.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-22bf844af9c4.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-22bf844af9c4.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-22bf844af9c4.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-22bf844af9c4.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-proc">Procedures</a><small>4</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/private/lexutils</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/private/lexutils.nim">View source ↗</a></p>
+    <article><h1>openparser/private/lexutils</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/private/lexutils.nim">View source ↗</a></p>
     
     
     <section id="kind-proc"><h2>Procedures <small>4</small></h2>
       <div class="docs-entry" id="s-e9a1f681504b">
-        <div><a href="#s-e9a1f681504b">charAt</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/private/lexutils.nim#L1">Source ↗</a></div>
+        <div><a href="#s-e9a1f681504b">charAt</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/private/lexutils.nim#L1">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> charAt[T](l: T, idx: <span class="hljs-type">int</span>): <span class="hljs-type">char</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-6ff3f8fe4688">
-        <div><a href="#s-6ff3f8fe4688">advance</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/private/lexutils.nim#L8">Source ↗</a></div>
+        <div><a href="#s-6ff3f8fe4688">advance</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/private/lexutils.nim#L8">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> advance[T](l: <span class="hljs-keyword">var</span> T)</code></pre>
         <div class="docs-description">Advances the lexer&#39;s position by one character,
 updating the current character and column.</div>
       </div><div class="docs-entry" id="s-27e82741b8c6">
-        <div><a href="#s-27e82741b8c6">skipWhitespace</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/private/lexutils.nim#L19">Source ↗</a></div>
+        <div><a href="#s-27e82741b8c6">skipWhitespace</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/private/lexutils.nim#L19">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> skipWhitespace[T](l: <span class="hljs-keyword">var</span> T)</code></pre>
         <div class="docs-description">A generic procedure to skip whitespace characters in a lexer.
 
 It advances the lexer&#39;s position until it encounters a non-whitespace character</div>
       </div><div class="docs-entry" id="s-85d2d5fdf39f">
-        <div><a href="#s-85d2d5fdf39f">getContext</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/private/lexutils.nim#L29">Source ↗</a></div>
+        <div><a href="#s-85d2d5fdf39f">getContext</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/private/lexutils.nim#L29">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getContext[T](l: T, posOverride: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>, maxContext: <span class="hljs-type">int</span> = <span class="hljs-number">80</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Show a window around the error position, capped to <code>maxContext</code> chars on each side.
 Prevents dumping entire minified files on error.</div>
@@ -112,7 +112,7 @@ Prevents dumping entire minified files on error.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

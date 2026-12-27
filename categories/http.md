@@ -1,6 +1,6 @@
 # http packages
 
-78 packages · 23 active GitHub repositories in 90 days · 2026-12-26 UTC
+78 packages · 23 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -50,7 +50,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
 - [pyopenai](https://nimble.eu.org/pkg/pyopenai.md): An attempt to reimplement python OpenAI API bindings in nim · stable 0.2.0 · Nim ^=2.0.0
 - [zfplugs](https://nimble.eu.org/pkg/zfplugs.md): This is the plugins for the zfcore framework https&#58;//github.com/zendbit/nim\_zfcore · stable v0.5.5 · Nim >= 1.4.0
-- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.0.2 · Nim >= 2.0.0
+- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.4 · Nim >= 2.0.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
 - [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.0 · Nim >= 2.4.2
 - [batchsend](https://nimble.eu.org/pkg/batchsend.md): Nim / Python library to feed HTTP server quickly with custom messages · Nim >= 1.2.10

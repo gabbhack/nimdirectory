@@ -2,7 +2,7 @@
 
 > Low-level ABI package for hashtree, a SHA256 implementation specialized for merkle trees and 64-byte chunks
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/hashtree_abi.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/hashtree_abi.html)
 
 [Repository](https://github.com/OffchainLabs/hashtree) · [Manifest](https://github.com/OffchainLabs/hashtree/blob/HEAD/hashtree_abi.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hashtree\_abi](https://nimble.eu.org/pkg/hashtree_abi.md) | Selected | v0.2.6 | >= 1.6.0 | MIT | 2026-12-03 | 1
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #hash | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #hash | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [crunchy](https://nimble.eu.org/pkg/crunchy.md) | #hash | 0.1.11 | >= 1.4.8 | MIT | 2026-11-15 | 10
 [serialization](https://nimble.eu.org/pkg/serialization.md) | #serialization | v0.5.5 | >= 2.0.16 | Apache-2.0 | 2026-10-18 | 14
 

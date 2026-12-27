@@ -2,7 +2,7 @@
 
 > Simplified handling of command line options and config files
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/confutils.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/confutils.html)
 
 [Repository](https://github.com/status-im/nim-confutils) · [Manifest](https://github.com/status-im/nim-confutils/blob/HEAD/confutils.nimble)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [confutils](https://nimble.eu.org/pkg/confutils.md) | Selected | v0.2.0 | >= 2.2.10 | Apache-2.0 | 2026-10-20 | 5
-[cligen](https://nimble.eu.org/pkg/cligen.md) | command | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | command | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [config](https://nimble.eu.org/pkg/config.md) | #configuration | — | >= 1.6.0 | BSD-3-Clause | 2026-12-09 | 0
 [nimhuml](https://nimble.eu.org/pkg/nimhuml.md) | #configuration | v0.2.0 | >= 2.0.0 | MIT | 2026-03-15 | 0
 

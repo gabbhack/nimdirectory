@@ -2,7 +2,7 @@
 
 > Thin Nim bindings for yyjson with a small idiomatic high-level API
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/yyjson.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/yyjson.html)
 
 [Repository](https://github.com/zystem/nim-yyjson) · [Manifest](https://github.com/zystem/nim-yyjson/blob/HEAD/yyjson.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [yyjson](https://nimble.eu.org/pkg/yyjson.md) | Selected | — | >= 2.0.0 | MIT | 2026-09-23 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [joltnim](https://nimble.eu.org/pkg/joltnim.md) | #bindings | v0.2.0 | >= 2.0.0 | MIT | 2026-09-04 | 0
 [harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #bindings | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 2
 

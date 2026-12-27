@@ -2,7 +2,7 @@
 
 > A fast and simple command line argument parser inspired by Python's argparse.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/clapfn.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/clapfn.html)
 
 [Repository](https://github.com/oliverdelancey/clapfn) · [Manifest](https://github.com/oliverdelancey/clapfn/blob/HEAD/clapfn.nimble) · [Website](https://github.com/oliversandli/clapfn)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [clapfn](https://nimble.eu.org/pkg/clapfn.md) | Selected | — | >= 1.2.0 | MIT | 2026-07-06 | 1
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [nclap](https://nimble.eu.org/pkg/nclap.md) | #cli | — | >= 2.0.4 | MIT | 2026-11-08 | 0
 [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md) | #cli | v0.3.3 | >= 2.2.10 | GPL-2.0-or-later | 2026-04-24 | 0
 

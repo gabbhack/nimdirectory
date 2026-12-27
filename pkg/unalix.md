@@ -2,7 +2,7 @@
 
 > Small, dependency-free, fast Nim package (and CLI tool) for removing tracking fields from URLs.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/unalix.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/unalix.html)
 
 **Archived repository.**
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [unalix](https://nimble.eu.org/pkg/unalix.md) | Selected | v0.8 | >= 1.4.0 | LGPL-3.0 | 2022-03-02 | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #security | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #security | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [chalk](https://nimble.eu.org/pkg/chalk.md) | #security | v1.2.0 | >= 2.0.8 | GPLv3 | 2026-12-08 | 0
 [gdext](https://nimble.eu.org/pkg/gdext.md) | cli | v0.17.1 | >= 2.2.0 | MIT | 2026-10-25 | 0
 

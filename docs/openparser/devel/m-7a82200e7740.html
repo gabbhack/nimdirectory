@@ -79,30 +79,30 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-7a82200e7740.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-7a82200e7740.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-7a82200e7740.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-7a82200e7740.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-7a82200e7740.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>11</small></li><li><a href="#kind-const">Constants</a><small>8</small></li><li><a href="#kind-iterator">Iterators</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>17</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/html</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim">View source ↗</a></p>
+    <article><h1>openparser/html</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>11</small></h2>
       <div class="docs-entry" id="s-bb7a1ccbd87b">
-        <div><a href="#s-bb7a1ccbd87b">HtmlTag</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L23">Source ↗</a></div>
+        <div><a href="#s-bb7a1ccbd87b">HtmlTag</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlTag</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-052337f53deb">
-        <div><a href="#s-052337f53deb">HtmlInnerText</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L157">Source ↗</a></div>
+        <div><a href="#s-052337f53deb">HtmlInnerText</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L157">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlInnerText</span> = <span class="hljs-keyword">object</span>
   text*: <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Represents the text content of an HTML node, including whitespace
 and special characters.</div>
       </div><div class="docs-entry" id="s-78b0d11f508a">
-        <div><a href="#s-78b0d11f508a">HtmlNodeKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L164">Source ↗</a></div>
+        <div><a href="#s-78b0d11f508a">HtmlNodeKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L164">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlNodeKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         <div class="docs-description">Represents the type of an HTML node in the parse tree</div>
       </div><div class="docs-entry" id="s-1d71d271847a">
-        <div><a href="#s-1d71d271847a">HtmlNode</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L168">Source ↗</a></div>
+        <div><a href="#s-1d71d271847a">HtmlNode</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L168">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlNode</span> <span class="hljs-meta">{.acyclic.}</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">HtmlNodeKind</span>
   tag*: <span class="hljs-type">HtmlTag</span>
@@ -112,25 +112,25 @@ and special characters.</div>
   comment*: <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Represents a node in the HTML parse tree</div>
       </div><div class="docs-entry" id="s-fa9c25f5dc1d">
-        <div><a href="#s-fa9c25f5dc1d">HtmlDocument</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L182">Source ↗</a></div>
+        <div><a href="#s-fa9c25f5dc1d">HtmlDocument</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L182">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlDocument</span> = <span class="hljs-keyword">object</span>
   nodes*: <span class="hljs-type">seq</span>[<span class="hljs-type">HtmlNode</span>]</code></pre>
         <div class="docs-description">Represents the root of the HTML parse tree, containing all top-level nodes.</div>
       </div><div class="docs-entry" id="s-64dfdb07231c">
-        <div><a href="#s-64dfdb07231c">HtmlTokenKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L264">Source ↗</a></div>
+        <div><a href="#s-64dfdb07231c">HtmlTokenKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L264">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlTokenKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-e49e0b144b87">
-        <div><a href="#s-e49e0b144b87">HtmlLexer</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L279">Source ↗</a></div>
+        <div><a href="#s-e49e0b144b87">HtmlLexer</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L279">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlLexer</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">The lexer is responsible for tokenizing the input HTML string</div>
       </div><div class="docs-entry" id="s-eb419ba7c347">
-        <div><a href="#s-eb419ba7c347">HtmlToken</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L289">Source ↗</a></div>
+        <div><a href="#s-eb419ba7c347">HtmlToken</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L289">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlToken</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Represents a single token produced by the lexer, with its kind,
 value and position for error reporting.</div>
       </div><div class="docs-entry" id="s-10b7f2c04c50">
-        <div><a href="#s-10b7f2c04c50">HtmlParserPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L296">Source ↗</a></div>
+        <div><a href="#s-10b7f2c04c50">HtmlParserPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L296">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlParserPolicy</span> = <span class="hljs-keyword">object</span>
   allowSelfClosingTags*: <span class="hljs-type">bool</span>
   allowUnclosedTags*: <span class="hljs-type">bool</span>
@@ -152,126 +152,126 @@ value and position for error reporting.</div>
         <div class="docs-description">The parsing policy controls how the parser handles various HTML
 constructs and errors.</div>
       </div><div class="docs-entry" id="s-eff529ad5fc0">
-        <div><a href="#s-eff529ad5fc0">HtmlParser</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L334">Source ↗</a></div>
+        <div><a href="#s-eff529ad5fc0">HtmlParser</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L334">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlParser</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">The parser maintains the current state of parsing, including the lexer,
 current and lookahead tokens, the document being built, and the parsing policy</div>
       </div><div class="docs-entry" id="s-58560e25048f">
-        <div><a href="#s-58560e25048f">HtmlParserError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L346">Source ↗</a></div>
+        <div><a href="#s-58560e25048f">HtmlParserError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L346">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HtmlParserError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         <div class="docs-description">Represents an error that occurs during HTML parsing</div>
       </div></section><section id="kind-const"><h2>Constants <small>8</small></h2>
       <div class="docs-entry" id="s-5671e3829c1c">
-        <div><a href="#s-5671e3829c1c">htmlTagsSelfClosing</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L137">Source ↗</a></div>
+        <div><a href="#s-5671e3829c1c">htmlTagsSelfClosing</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L137">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> htmlTagsSelfClosing = {tagArea, tagBase, tagBr, tagCol, tagEmbed, tagHr, tagImg, tagInput, tagLink, tagMeta, tagParam, tagSource, tagTrack, tagWbr}</code></pre>
         <div class="docs-description">The set of HTML tags that are self-closing (void elements) and do not have closing tags or children.</div>
       </div><div class="docs-entry" id="s-7e45b505788d">
-        <div><a href="#s-7e45b505788d">htmlTagsInlineElements</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L140">Source ↗</a></div>
+        <div><a href="#s-7e45b505788d">htmlTagsInlineElements</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L140">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> htmlTagsInlineElements = {tagA, tagAbbr, tagB, tagBdi, tagBdo, tagBr, tagCite, tagCode, tagData, tagDfn, tagEm, tagI, tagImg, tagKbd, tagLabel, tagMark, tagQ, tagRp, tagRt, tagS, tagSamp, tagSmall, tagSpan, tagStrong, tagSub, tagSup, tagU, tagVar}</code></pre>
         <div class="docs-description">The set of HTML tags that are considered inline elements and typically do not start on a new line.</div>
       </div><div class="docs-entry" id="s-b13c019953af">
-        <div><a href="#s-b13c019953af">htmlTagsBlockElements</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L145">Source ↗</a></div>
+        <div><a href="#s-b13c019953af">htmlTagsBlockElements</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L145">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> htmlTagsBlockElements = {tagAddress, tagArticle, tagAside, tagAudio, tagBlockquote, tagBody, tagButton, tagCanvas, tagCaption, tagCite, tagColgroup, tagData, tagDatalist, tagDd, tagDel, tagDetails, tagDfn, tagDialog, tagDiv, tagDl, tagDt, tagFieldset, tagFigcaption, tagFigure, tagFooter, tagForm, tagH1, tagH2, tagH3, tagH4, tagH5, tagH6, tagHead, tagHeader, tagHtml, tagIframe, tagIns, tagLabel, tagLegend, tagLi, tagMain, tagMap, tagMeta, tagMeter, tagNav, tagNoscript, tagObject, tagOl, tagOptgroup, tagOption, tagOutput, tagP, tagPicture, tagPre, tagProgress, tagQ, tagRp, tagRt, tagRuby, tagS, tagSamp, tagScript, tagSection, tagSelect, tagSmall, tagSource, tagSpan, tagStrong, tagStyle, tagSub, tagSummary, tagSup, tagTable, tagTbody, tagTd, tagTemplate, tagTextarea, tagTfoot, tagTh, tagThead, tagTime, tagTitle, tagTr, tagTrack, tagU, tagUl, tagVar, tagVideo, tagWbr, tagSlot}</code></pre>
         <div class="docs-description">The set of HTML tags that are considered block-level elements and typically start on a new line and take up the full width available.</div>
       </div><div class="docs-entry" id="s-a27c204bbd54">
-        <div><a href="#s-a27c204bbd54">invalidToken</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L350">Source ↗</a></div>
+        <div><a href="#s-a27c204bbd54">invalidToken</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L350">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> invalidToken = <span class="hljs-string">&quot;Invalid token `$1`&quot;</span></code></pre>
         
       </div><div class="docs-entry" id="s-9096ce3ac5bd">
-        <div><a href="#s-9096ce3ac5bd">errorEndOfFile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L351">Source ↗</a></div>
+        <div><a href="#s-9096ce3ac5bd">errorEndOfFile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L351">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> errorEndOfFile = <span class="hljs-string">&quot;Unexpected EOF while parsing `$1`&quot;</span></code></pre>
         
       </div><div class="docs-entry" id="s-bce390a21f95">
-        <div><a href="#s-bce390a21f95">unexpectedToken</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L352">Source ↗</a></div>
+        <div><a href="#s-bce390a21f95">unexpectedToken</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L352">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> unexpectedToken = <span class="hljs-string">&quot;Unexpected token `$1`&quot;</span></code></pre>
         
       </div><div class="docs-entry" id="s-7f817de9ba90">
-        <div><a href="#s-7f817de9ba90">unexpectedTokenExpected</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L353">Source ↗</a></div>
+        <div><a href="#s-7f817de9ba90">unexpectedTokenExpected</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L353">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> unexpectedTokenExpected = <span class="hljs-string">&quot;Got `$1`, expected $2&quot;</span></code></pre>
         
       </div><div class="docs-entry" id="s-b013120d669a">
-        <div><a href="#s-b013120d669a">unexpectedChar</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L354">Source ↗</a></div>
+        <div><a href="#s-b013120d669a">unexpectedChar</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L354">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> unexpectedChar = <span class="hljs-string">&quot;Unexpected character `$1`&quot;</span></code></pre>
         
       </div></section><section id="kind-iterator"><h2>Iterators <small>2</small></h2>
       <div class="docs-entry" id="s-e4f6fee2e9d1">
-        <div><a href="#s-e4f6fee2e9d1">items</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L186">Source ↗</a></div>
+        <div><a href="#s-e4f6fee2e9d1">items</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L186">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> items(node: <span class="hljs-type">HtmlNode</span>): <span class="hljs-type">HtmlNode</span></code></pre>
         <div class="docs-description">Yield each child of a tag node.
 <code><span class="hljs-keyword">for</span> child <span class="hljs-keyword">in</span> node</code> resolves to this iterator.</div>
       </div><div class="docs-entry" id="s-9aca1b19baaf">
-        <div><a href="#s-9aca1b19baaf">pairs</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L193">Source ↗</a></div>
+        <div><a href="#s-9aca1b19baaf">pairs</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L193">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> pairs(node: <span class="hljs-type">HtmlNode</span>): (<span class="hljs-type">int</span>, <span class="hljs-type">HtmlNode</span>)</code></pre>
         <div class="docs-description">Yield <code>(index, child)</code> for each child of a tag node.
 <code><span class="hljs-keyword">for</span> i, child <span class="hljs-keyword">in</span> node</code> resolves to this iterator.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>17</small></h2>
       <div class="docs-entry" id="s-aa8a97b27dd1">
-        <div><a href="#s-aa8a97b27dd1">isInline</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L200">Source ↗</a></div>
+        <div><a href="#s-aa8a97b27dd1">isInline</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L200">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isInline(node: <span class="hljs-type">HtmlNode</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns true if the given HTML node is an inline element.</div>
       </div><div class="docs-entry" id="s-987468d49b60">
-        <div><a href="#s-987468d49b60">isInline</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L204">Source ↗</a></div>
+        <div><a href="#s-987468d49b60">isInline</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L204">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isInline(tag: <span class="hljs-type">HtmlTag</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns true if the given HTML tag is an inline element.</div>
       </div><div class="docs-entry" id="s-d98ea781769b">
-        <div><a href="#s-d98ea781769b">isBlock</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L208">Source ↗</a></div>
+        <div><a href="#s-d98ea781769b">isBlock</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L208">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isBlock(node: <span class="hljs-type">HtmlNode</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns true if the given HTML node is a block-level element.</div>
       </div><div class="docs-entry" id="s-f6988df77a39">
-        <div><a href="#s-f6988df77a39">isBlock</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L212">Source ↗</a></div>
+        <div><a href="#s-f6988df77a39">isBlock</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L212">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isBlock(tag: <span class="hljs-type">HtmlTag</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns true if the given HTML tag is a block-level element.</div>
       </div><div class="docs-entry" id="s-911052638a47">
-        <div><a href="#s-911052638a47">isSelfClosing</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L216">Source ↗</a></div>
+        <div><a href="#s-911052638a47">isSelfClosing</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L216">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isSelfClosing(node: <span class="hljs-type">HtmlNode</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns true if the given HTML node is a self-closing (void) element.</div>
       </div><div class="docs-entry" id="s-463e58fee77d">
-        <div><a href="#s-463e58fee77d">isSelfClosing</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L220">Source ↗</a></div>
+        <div><a href="#s-463e58fee77d">isSelfClosing</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L220">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isSelfClosing(tag: <span class="hljs-type">HtmlTag</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns true if the given HTML tag is a self-closing (void) element.</div>
       </div><div class="docs-entry" id="s-1875f86b8e59">
-        <div><a href="#s-1875f86b8e59">toString</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L224">Source ↗</a></div>
+        <div><a href="#s-1875f86b8e59">toString</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L224">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toString(tag: <span class="hljs-type">HtmlTag</span>, closing: <span class="hljs-keyword">static</span> <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Converts an HtmlTag enum value to HTML tag string (e.g., tagA -&gt; &quot;&lt;a&gt;&quot; or &quot;&lt;/a&gt;&quot; if <code>closing</code> is true)</div>
       </div><div class="docs-entry" id="s-f1a42c33b094">
-        <div><a href="#s-f1a42c33b094">getHtmlTag</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L231">Source ↗</a></div>
+        <div><a href="#s-f1a42c33b094">getHtmlTag</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L231">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getHtmlTag(tagName: <span class="hljs-type">string</span>): <span class="hljs-type">HtmlTag</span></code></pre>
         <div class="docs-description">Converts a tag name string to the corresponding <code><span class="hljs-type">HtmlTag</span></code>.
 If the tag name is not recognized, returns <code>tagUnknown</code>.</div>
       </div><div class="docs-entry" id="s-521d02a4684b">
-        <div><a href="#s-521d02a4684b">innerText</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L236">Source ↗</a></div>
+        <div><a href="#s-521d02a4684b">innerText</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L236">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> innerText(node: <span class="hljs-type">HtmlNode</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Gets the inner text of <code>node</code></div>
       </div><div class="docs-entry" id="s-521164891d64">
-        <div><a href="#s-521164891d64">innerText</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L251">Source ↗</a></div>
+        <div><a href="#s-521164891d64">innerText</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L251">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> innerText(doc: <span class="hljs-type">HtmlDocument</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Gets the inner text of the entire document by concatenating the inner text of all top-level nodes</div>
       </div><div class="docs-entry" id="s-54f92b84c5dc">
-        <div><a href="#s-54f92b84c5dc">error</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L410">Source ↗</a></div>
+        <div><a href="#s-54f92b84c5dc">error</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L410">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> error(l: <span class="hljs-keyword">var</span> <span class="hljs-type">HtmlLexer</span>, msg: <span class="hljs-type">string</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-ea33301e2e4f">
-        <div><a href="#s-ea33301e2e4f">error</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L415">Source ↗</a></div>
+        <div><a href="#s-ea33301e2e4f">error</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L415">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> error(p: <span class="hljs-keyword">var</span> <span class="hljs-type">HtmlParser</span>, msg: <span class="hljs-type">string</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-91cd5cc90164">
-        <div><a href="#s-91cd5cc90164">advance</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L563">Source ↗</a></div>
+        <div><a href="#s-91cd5cc90164">advance</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L563">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> advance(p: <span class="hljs-keyword">var</span> <span class="hljs-type">HtmlParser</span>): <span class="hljs-type">HtmlToken</span> <span class="hljs-meta">{.discardable.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-c259dc8f6c65">
-        <div><a href="#s-c259dc8f6c65">expectWalk</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L570">Source ↗</a></div>
+        <div><a href="#s-c259dc8f6c65">expectWalk</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L570">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> expectWalk(p: <span class="hljs-keyword">var</span> <span class="hljs-type">HtmlParser</span>, expectedKind: <span class="hljs-type">HtmlTokenKind</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-0873d23ccd34">
-        <div><a href="#s-0873d23ccd34">defaulHtmlParsingPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L717">Source ↗</a></div>
+        <div><a href="#s-0873d23ccd34">defaulHtmlParsingPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L717">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> defaulHtmlParsingPolicy(): <span class="hljs-type">HtmlParserPolicy</span></code></pre>
         
       </div><div class="docs-entry" id="s-eeef0c53f961">
-        <div><a href="#s-eeef0c53f961">defaulHtmlParsingPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L736">Source ↗</a></div>
+        <div><a href="#s-eeef0c53f961">defaulHtmlParsingPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L736">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> defaulHtmlParsingPolicy: <span class="hljs-type">HtmlParserPolicy</span></code></pre>
         <div class="docs-description">Returns a default HTML parser policy with common settings for typical HTML parsing.</div>
       </div><div class="docs-entry" id="s-4ddcae53998f">
-        <div><a href="#s-4ddcae53998f">parseHtml</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/html.nim#L758">Source ↗</a></div>
+        <div><a href="#s-4ddcae53998f">parseHtml</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/html.nim#L758">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseHtml(input: <span class="hljs-type">string</span>, policy: <span class="hljs-type">HtmlParserPolicy</span> = defaulHtmlParsingPolicy()): <span class="hljs-type">HtmlDocument</span></code></pre>
         <div class="docs-description">Parses the given HTML string according to the specified policy
 and returns the root node of the resulting parse tree.</div>
@@ -280,7 +280,7 @@ and returns the root node of the resulting parse tree.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

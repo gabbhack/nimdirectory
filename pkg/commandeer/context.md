@@ -2,7 +2,7 @@
 
 > Provides a small command line parsing DSL (domain specific language)
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/commandeer.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/commandeer.html)
 
 [Repository](https://github.com/fenekku/commandeer) · [Manifest](https://github.com/fenekku/commandeer/blob/HEAD/commandeer.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [commandeer](https://nimble.eu.org/pkg/commandeer.md) | Selected | 0.11.0 | >= 0.16.0 | MIT | 2018-01-02 | 2
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #command-line | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 [easyargs](https://nimble.eu.org/pkg/easyargs.md) | #command-line | — | >= 1.16.0 | MIT | 2026-08-22 | 0
 

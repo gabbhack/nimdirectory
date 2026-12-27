@@ -79,59 +79,59 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-68216b4ca5f4.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-68216b4ca5f4.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-68216b4ca5f4.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-68216b4ca5f4.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-68216b4ca5f4.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-func">Functions</a><small>8</small></li><li><a href="#kind-proc">Procedures</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/qr/galois</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim">View source ↗</a></p>
+    <article><h1>openparser/qr/galois</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-4d6bb76ae106">
-        <div><a href="#s-4d6bb76ae106">GfPoly</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L18">Source ↗</a></div>
+        <div><a href="#s-4d6bb76ae106">GfPoly</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L18">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">GfPoly</span> = <span class="hljs-number">0x11D&#x27;u32</span></code></pre>
         <div class="docs-description">QR field primitive polynomial.</div>
       </div></section><section id="kind-func"><h2>Functions <small>8</small></h2>
       <div class="docs-entry" id="s-7b1dd4d6647a">
-        <div><a href="#s-7b1dd4d6647a">gfMul</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L39">Source ↗</a></div>
+        <div><a href="#s-7b1dd4d6647a">gfMul</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> gfMul(a, b: <span class="hljs-type">uint8</span>): <span class="hljs-type">uint8</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Multiplication in GF(256).</div>
       </div><div class="docs-entry" id="s-da590972e66f">
-        <div><a href="#s-da590972e66f">gfDiv</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L43">Source ↗</a></div>
+        <div><a href="#s-da590972e66f">gfDiv</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L43">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> gfDiv(a, b: <span class="hljs-type">uint8</span>): <span class="hljs-type">uint8</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Division in GF(256). Raises QrError on division by zero.</div>
       </div><div class="docs-entry" id="s-1bf501461d6f">
-        <div><a href="#s-1bf501461d6f">gfInv</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L50">Source ↗</a></div>
+        <div><a href="#s-1bf501461d6f">gfInv</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> gfInv(a: <span class="hljs-type">uint8</span>): <span class="hljs-type">uint8</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Multiplicative inverse.</div>
       </div><div class="docs-entry" id="s-f340ffb03efc">
-        <div><a href="#s-f340ffb03efc">gfPow</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L54">Source ↗</a></div>
+        <div><a href="#s-f340ffb03efc">gfPow</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L54">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> gfPow(a: <span class="hljs-type">uint8</span>, n: <span class="hljs-type">int</span>): <span class="hljs-type">uint8</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Alpha power. Exponents wrap modulo 255, negatives included.</div>
       </div><div class="docs-entry" id="s-8f333efa8b17">
-        <div><a href="#s-8f333efa8b17">polyMul</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L64">Source ↗</a></div>
+        <div><a href="#s-8f333efa8b17">polyMul</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L64">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> polyMul(p, q: openArray[<span class="hljs-type">uint8</span>]): <span class="hljs-type">seq</span>[<span class="hljs-type">uint8</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-b70228e98823">
-        <div><a href="#s-b70228e98823">polyEval</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L70">Source ↗</a></div>
+        <div><a href="#s-b70228e98823">polyEval</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L70">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> polyEval(p: openArray[<span class="hljs-type">uint8</span>], x: <span class="hljs-type">uint8</span>): <span class="hljs-type">uint8</span></code></pre>
         <div class="docs-description">Evaluates the polynomial at <code>x</code> using Horner&#39;s method.</div>
       </div><div class="docs-entry" id="s-56830c54fad9">
-        <div><a href="#s-56830c54fad9">rsGeneratorPoly</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L87">Source ↗</a></div>
+        <div><a href="#s-56830c54fad9">rsGeneratorPoly</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L87">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rsGeneratorPoly(nsym: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">uint8</span>]</code></pre>
         <div class="docs-description">Generator polynomial prod_{i=0}^{nsym-1}(x - alpha^i), highest degree first.</div>
       </div><div class="docs-entry" id="s-fb61da3b3001">
-        <div><a href="#s-fb61da3b3001">rsIsValid</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L201">Source ↗</a></div>
+        <div><a href="#s-fb61da3b3001">rsIsValid</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L201">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rsIsValid(codewords: openArray[<span class="hljs-type">uint8</span>], nsym: <span class="hljs-type">int</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">True when the codewords carry no detectable errors.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>2</small></h2>
       <div class="docs-entry" id="s-0bed809b3e04">
-        <div><a href="#s-0bed809b3e04">rsEncodeParity</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L94">Source ↗</a></div>
+        <div><a href="#s-0bed809b3e04">rsEncodeParity</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L94">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> rsEncodeParity(data: openArray[<span class="hljs-type">uint8</span>], nsym: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">uint8</span>]</code></pre>
         <div class="docs-description">Systematic Reed-Solomon parity (<code>nsym</code> bytes) for <code>data</code>.
 Append the parity to <code>data</code> to obtain full codewords.</div>
       </div><div class="docs-entry" id="s-aaa32e8ed8f1">
-        <div><a href="#s-aaa32e8ed8f1">rsDecode</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/galois.nim#L208">Source ↗</a></div>
+        <div><a href="#s-aaa32e8ed8f1">rsDecode</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/galois.nim#L208">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> rsDecode(codewords: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">uint8</span>], nsym: <span class="hljs-type">int</span>, erasures: openArray[<span class="hljs-type">int</span>] = []) <span class="hljs-meta">{.raises: [QrError].}</span></code></pre>
         <div class="docs-description">Corrects declared erasures plus random errors in place, within the
 budget 2*errors + erasures &lt;= nsym. Positions are byte indices from
@@ -141,7 +141,7 @@ the start of <code>codewords</code>. Raises QrError when uncorrectable.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

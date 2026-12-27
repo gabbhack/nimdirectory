@@ -79,48 +79,48 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-133c9cbe46d2.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-133c9cbe46d2.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-133c9cbe46d2.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-133c9cbe46d2.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-133c9cbe46d2.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-func">Functions</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>6</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/qr/rmqr</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim">View source ↗</a></p>
+    <article><h1>openparser/qr/rmqr</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>1</small></h2>
       <div class="docs-entry" id="s-35ac88ff5237">
-        <div><a href="#s-35ac88ff5237">RmqrSpec</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim#L24">Source ↗</a></div>
+        <div><a href="#s-35ac88ff5237">RmqrSpec</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim#L24">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">RmqrSpec</span> = <span class="hljs-keyword">tuple</span>[ver: <span class="hljs-type">int</span>, ec: <span class="hljs-type">QrEcLevel</span>]</code></pre>
         
       </div></section><section id="kind-func"><h2>Functions <small>1</small></h2>
       <div class="docs-entry" id="s-b8ffbbd22811">
-        <div><a href="#s-b8ffbbd22811">rmqrSizeName</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim#L30">Source ↗</a></div>
+        <div><a href="#s-b8ffbbd22811">rmqrSizeName</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim#L30">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rmqrSizeName(ver: <span class="hljs-type">int</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Canonical designation such as &quot;R11x139&quot;.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>6</small></h2>
       <div class="docs-entry" id="s-030dd81d0be6">
-        <div><a href="#s-030dd81d0be6">encodeRmqrMatrix</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim#L249">Source ↗</a></div>
+        <div><a href="#s-030dd81d0be6">encodeRmqrMatrix</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim#L249">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodeRmqrMatrix(segments: <span class="hljs-type">seq</span>[<span class="hljs-type">QrSegment</span>], ver: <span class="hljs-type">int</span>, ec: <span class="hljs-type">QrEcLevel</span>, ): <span class="hljs-type">QrMatrix</span> <span class="hljs-meta">{.raises: [QrError].}</span></code></pre>
         <div class="docs-description">Renders an rMQR symbol from explicit segments at a fixed version.</div>
       </div><div class="docs-entry" id="s-de28cee6fe5e">
-        <div><a href="#s-de28cee6fe5e">encodeRmqr</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim#L308">Source ↗</a></div>
+        <div><a href="#s-de28cee6fe5e">encodeRmqr</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim#L308">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodeRmqr(text: <span class="hljs-type">string</span>, ec = ecMedium, version = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">QrMatrix</span></code></pre>
         
       </div><div class="docs-entry" id="s-90a9c5b6b941">
-        <div><a href="#s-90a9c5b6b941">readRmqrFormat</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim#L346">Source ↗</a></div>
+        <div><a href="#s-90a9c5b6b941">readRmqrFormat</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim#L346">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readRmqrFormat(m: <span class="hljs-type">QrMatrix</span>): <span class="hljs-keyword">tuple</span>[spec: <span class="hljs-type">RmqrSpec</span>, valid: <span class="hljs-type">bool</span>]</code></pre>
         <div class="docs-description">Recovers both 18-bit format words, unmasking and matching against
 the valid sequences; tolerates a few flipped modules per copy.</div>
       </div><div class="docs-entry" id="s-35e3e6e6bbb4">
-        <div><a href="#s-35e3e6e6bbb4">extractRmqrCodewords</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim#L394">Source ↗</a></div>
+        <div><a href="#s-35e3e6e6bbb4">extractRmqrCodewords</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim#L394">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> extractRmqrCodewords(m: <span class="hljs-type">QrMatrix</span>, ver: <span class="hljs-type">int</span>, ): <span class="hljs-type">seq</span>[<span class="hljs-type">uint8</span>] <span class="hljs-meta">{.raises: [QrError].}</span></code></pre>
         <div class="docs-description">Zigzag walk with on-the-fly unmasking returning the full codeword
 stream (interleaved data and parity).</div>
       </div><div class="docs-entry" id="s-a5d1a7307fc1">
-        <div><a href="#s-a5d1a7307fc1">parseRmqrSegments</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim#L474">Source ↗</a></div>
+        <div><a href="#s-a5d1a7307fc1">parseRmqrSegments</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim#L474">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseRmqrSegments(data: openArray[<span class="hljs-type">uint8</span>], ver: <span class="hljs-type">int</span>, res: <span class="hljs-keyword">var</span> <span class="hljs-type">QrDecodeResult</span>) <span class="hljs-meta">{.raises: [QrError, ValueError].}</span></code></pre>
         <div class="docs-description">Parses segment headers and payloads using rMQR widths.</div>
       </div><div class="docs-entry" id="s-962af62c16a5">
-        <div><a href="#s-962af62c16a5">decodeRmqrMatrix</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/rmqr.nim#L578">Source ↗</a></div>
+        <div><a href="#s-962af62c16a5">decodeRmqrMatrix</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/rmqr.nim#L578">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodeRmqrMatrix(m: <span class="hljs-type">QrMatrix</span>): <span class="hljs-type">QrDecodeResult</span></code></pre>
         <div class="docs-description">Decodes an rMQR module grid of any of the 32 standard sizes.</div>
       </div></section>
@@ -128,7 +128,7 @@ stream (interleaved data and parity).</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

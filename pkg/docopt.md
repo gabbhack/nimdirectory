@@ -2,7 +2,7 @@
 
 > Command-line args parser based on Usage message
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/docopt.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/docopt.html)
 
 [Repository](https://github.com/docopt/docopt.nim) · [Manifest](https://github.com/docopt/docopt.nim/blob/HEAD/docopt.nimble)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [docopt](https://nimble.eu.org/pkg/docopt.md) | Selected | v0.6.7 | >= 0.20.0 | MIT | 2023-09-18 | 28
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #command-line | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 [commandeer](https://nimble.eu.org/pkg/commandeer.md) | #command-line | 0.11.0 | >= 0.16.0 | MIT | 2018-01-02 | 2
 

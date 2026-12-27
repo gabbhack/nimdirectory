@@ -2,7 +2,7 @@
 
 > A collection of utilities useful for implementing web standards
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ferrite.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/ferrite.html)
 
 **Archived repository.**
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ferrite](https://nimble.eu.org/pkg/ferrite.md) | Selected | — | >= 2.2.0 | MIT | 2026-05-29 | 2
-[stew](https://nimble.eu.org/pkg/stew.md) | collection | v0.6.5 | >= 2.0.14 | Apache-2.0 | 2026-12-22 | 54
+[stew](https://nimble.eu.org/pkg/stew.md) | collection | v0.6.5 | >= 2.0.14 | Apache-2.0 | 2026-12-26 | 54
 [terminal\_style](https://nimble.eu.org/pkg/terminal_style.md) | #unicode | v0.1.2 | >= 2.0.0 | MIT | 2026-10-26 | 7
 [httputils](https://nimble.eu.org/pkg/httputils.md) | utilities | v0.6.0 | >= 2.0.14 | Apache-2.0 | 2026-10-06 | 5
 

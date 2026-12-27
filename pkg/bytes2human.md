@@ -2,7 +2,7 @@
 
 > Convert bytes to kilobytes, megabytes, gigabytes, etc.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bytes2human.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bytes2human.html)
 
 [Repository](https://github.com/juancarlospaco/nim-bytes2human) · [Manifest](https://github.com/juancarlospaco/nim-bytes2human/blob/HEAD/bytes2human.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bytes2human](https://nimble.eu.org/pkg/bytes2human.md) | Selected | — | >= 1.0.0 | LGPLv3 | 2021-02-11 | 0
-[stew](https://nimble.eu.org/pkg/stew.md) | #bytes | v0.6.5 | >= 2.0.14 | Apache-2.0 | 2026-12-22 | 54
+[stew](https://nimble.eu.org/pkg/stew.md) | #bytes | v0.6.5 | >= 2.0.14 | Apache-2.0 | 2026-12-26 | 54
 [filesize](https://nimble.eu.org/pkg/filesize.md) | #size | — | >= 2.0.4 | MIT | 2026-12-19 | 0
 [datetime2human](https://nimble.eu.org/pkg/datetime2human.md) | #human | — | >= 1.2.4 | LGPLv3 | 2023-10-12 | 1
 

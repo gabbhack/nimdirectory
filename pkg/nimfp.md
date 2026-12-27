@@ -2,7 +2,7 @@
 
 > Nim functional programming library
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimfp.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimfp.html)
 
 [Repository](https://github.com/vegansk/nimfp) · [Manifest](https://github.com/vegansk/nimfp/blob/HEAD/nimfp.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimfp](https://nimble.eu.org/pkg/nimfp.md) | Selected | v0.4.0 | >= 0.19.0 | MIT | 2019-03-25 | 4
-[arturo](https://nimble.eu.org/pkg/arturo.md) | #functional | v0.11.1 | — | MIT | 2026-12-24 | 0
+[arturo](https://nimble.eu.org/pkg/arturo.md) | #functional | v0.11.1 | — | MIT | 2026-12-26 | 0
 [zero\_functional](https://nimble.eu.org/pkg/zero_functional.md) | #functional | v1.3.0 | >= 1.0.0 | MIT | 2022-09-19 | 4
 [results](https://nimble.eu.org/pkg/results.md) | #functional | — | >= 1.2 | MIT | 2026-10-18 | 55
 

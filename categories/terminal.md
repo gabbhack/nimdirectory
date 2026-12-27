@@ -1,14 +1,14 @@
 # terminal packages
 
-81 packages · 24 active GitHub repositories in 90 days · 2026-12-26 UTC
+81 packages · 24 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.4.0 · Nim >= 2.2.4
+- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.5.0 · Nim >= 2.2.4
 - [cligen](https://nimble.eu.org/pkg/cligen.md): Infer & generate command-line interface/option/argument parsers · stable 1.13.2 · Nim >= 1.4.0
 - [nimwave](https://nimble.eu.org/pkg/nimwave.md): A TUI -> GUI library · stable 1.2.1 · Nim >= 1.6.4
 - [illwill](https://nimble.eu.org/pkg/illwill.md): A curses inspired simple cross-platform console library for Nim · Nim >= 1.6.10
-- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.3 · Nim >= 2.0.0
+- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.4 · Nim >= 2.0.0
 - [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.19.3 · Nim >= 2.0.0
 - [lc](https://nimble.eu.org/pkg/lc.md): A post-modern, "multi-dimensional" configurable ls/file lister · stable 0.21.5 · Nim >= 1.6.0
 - [suru](https://nimble.eu.org/pkg/suru.md): A tqdm-style progress bar in Nim · Nim >= 1.4.0

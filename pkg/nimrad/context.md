@@ -2,7 +2,7 @@
 
 > A Delphi-style RAD IDE with a visual form designer for building nimvcl applications
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
 
 [Repository](https://github.com/Vyrnexis/NimRAD) · [Manifest](https://github.com/Vyrnexis/NimRAD/blob/HEAD/nimrad.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install nimrad` · Atlas: `atlas use nimrad`
 - License: MIT
 - Owner: Vyrnexis
 - Author: Vyrnexis
-- Latest tag: v0.13.1
-- Development manifest: 0.13.1
+- Latest tag: v0.14.0
+- Development manifest: 0.14.0
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-25
+- Last commit date: 2026-12-26
 - Stars: 45
 - Documentation: unavailable
 
@@ -29,7 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.4.0](https://nimble.eu.org/pkg/nim.md)
-- [nimvcl >= 0.10.1 & < 0.11.0](https://nimble.eu.org/pkg/nimvcl.md)
+- [nimvcl >= 0.11.0 & < 0.12.0](https://nimble.eu.org/pkg/nimvcl.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/nimrad/dependents.json)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimrad](https://nimble.eu.org/pkg/nimrad.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-25 | 0
+[nimrad](https://nimble.eu.org/pkg/nimrad.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-26 | 0
 [ned](https://nimble.eu.org/pkg/ned.md) | #ide | v6.60.1 | >= 2.2.0 | MIT | 2026-12-25 | 0
 [sdl3](https://nimble.eu.org/pkg/sdl3.md) | #sdl3 | — | >= 2.2.0 | MIT | 2026-12-17 | 1
 [nimium](https://nimble.eu.org/pkg/nimium.md) | #ide | v1.0.0 | >= 2.2.12 | MIT | 2026-12-10 | 0
@@ -72,8 +72,8 @@ build and run the program with one key. Forms are saved as plain-text .nif
 runtime. (NimRAD was called nimvcl-ide before 0.2.0; see
 Upgrading.)
 
-Status: version 0.13.1, built on nimvcl 0.10.1 (nimrad.nimble requires
->= 0.10.1 & < 0.11.0), with optional nimlangserver LSP integration (and on-demand nimsuggest fallback). Linux is the supported platform; Windows and macOS are
+Status: version 0.14.0, built on nimvcl 0.11.0 (nimrad.nimble requires
+>= 0.11.0 & < 0.12.0), with optional nimlangserver LSP integration (and on-demand nimsuggest fallback). Linux is the supported platform; Windows and macOS are
 experimental. New to it? Start with the tutorial; the
 user guide covers the rest, and the online
 nimvcl Component Reference documents every
@@ -93,6 +93,11 @@ component or the form for Cut/Copy/Paste/Delete, Z-order, Align/Size/Tab Order,
 Revert to Inherited and View Code. Forms are saved as .nif (NIF) files; a
 project with older Delphi-style .nfm forms is offered a conversion when it
 opens (also Project > Convert Forms to NIF...).
+
+- Data entry without glue code: link fields, lists and grids to a DataSource
+in the Object Inspector, check input with Validator and MaskEdit, and let
+FormStorage remember the window. The contact-book example
+shows them together.
 
 - Tool Palette search (Ctrl+Alt+C): filter by prefix, substring, camel-hump
 initials (SG for StringGrid) or keyword alias; Enter drops the match.
@@ -262,6 +267,9 @@ command typed with a leading space is never recorded.
 coding agent are noticed at once; deleted files offer Recreate, Locate or Close.
 
 Safety nets
+
+- Folder trust: opening somebody else's folder runs nothing in it until you say that
+you trust it, and all NimRAD windows follow the last answer. See Folder trust.
 
 - Recovery of unsaved work: unsaved units are copied outside the project; after
 a crash, Recover Unsaved Changes offers Restore, Save as Copy or Discard.
@@ -448,6 +456,8 @@ Documentation
 - Tutorial: your first application
 
 - User guide
+
+- Examples: small projects to open in NimRAD
 
 - Module layout and roadmap (developer notes)
 

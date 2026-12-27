@@ -2,7 +2,7 @@
 
 > Easily calculate the total of all products in csv
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pricecsv.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/pricecsv.html)
 
 [Repository](https://github.com/thisago/pricecsv) · [Manifest](https://github.com/thisago/pricecsv/blob/HEAD/pricecsv.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pricecsv](https://nimble.eu.org/pkg/pricecsv.md) | Selected | 0.7.1 | >= 1.5.1 | gpl-3.0 | 2022-09-21 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #csv | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #csv | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [tabby](https://nimble.eu.org/pkg/tabby.md) | #csv | 0.6.0 | >= 1.6.0 | MIT | 2026-05-25 | 0
 [kilohinta](https://nimble.eu.org/pkg/kilohinta.md) | #calculator | v1.0.0 | >= 1.6.0 | MIT | 2026-12-22 | 0
 

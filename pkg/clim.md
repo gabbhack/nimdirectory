@@ -2,7 +2,7 @@
 
 > Yet another CLI option parser generator for Nim.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/clim.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/clim.html)
 
 [Repository](https://github.com/therebe4/clim) · [Manifest](https://github.com/therebe4/clim/blob/HEAD/clim.nimble) · [Website](https://github.com/xjzh123/clim)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [clim](https://nimble.eu.org/pkg/clim.md) | Selected | — | >= 2.0.0 | MIT | 2023-10-22 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md) | #cli | v0.3.3 | >= 2.2.10 | GPL-2.0-or-later | 2026-04-24 | 0
 [cliche](https://nimble.eu.org/pkg/cliche.md) | #cli | — | >= 1.6.0 | MIT | 2026-09-18 | 0
 

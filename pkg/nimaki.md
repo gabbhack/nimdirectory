@@ -2,7 +2,7 @@
 
 > Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimaki.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimaki.html)
 
 [Repository](https://github.com/pietroppeter/nimaki) · [Manifest](https://github.com/pietroppeter/nimaki/blob/HEAD/nimaki.nimble) · [Website](https://pietroppeter.github.io/nimaki/)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install nimaki` · Atlas: `atlas use nimaki`
 - Latest tag: v0.4.0
 - Development manifest: 0.4.0
 - Requires Nim: >= 2.2.4
-- Last commit date: 2026-12-22
+- Last commit date: 2026-12-26
 - Stars: 5
 - Documentation: unavailable
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimaki](https://nimble.eu.org/pkg/nimaki.md) | Selected | v0.4.0 | >= 2.2.4 | MIT | 2026-12-22 | 0
+[nimaki](https://nimble.eu.org/pkg/nimaki.md) | Selected | v0.4.0 | >= 2.2.4 | MIT | 2026-12-26 | 0
 [iconim](https://nimble.eu.org/pkg/iconim.md) | #svg | — | >= 1.6.10 | MIT | 2026-09-01 | 1
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #svg | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
 [nimsvg](https://nimble.eu.org/pkg/nimsvg.md) | #svg | — | >= 1.2 | MIT | 2021-06-10 | 2

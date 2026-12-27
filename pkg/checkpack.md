@@ -2,7 +2,7 @@
 
 > Tiny library to check if a system package is already installed.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/checkpack.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/checkpack.html)
 
 [Repository](https://gitlab.com/EchoPouet/checkpack) · [Manifest](https://gitlab.com/EchoPouet/checkpack/-/blob/HEAD/checkpack.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [checkpack](https://nimble.eu.org/pkg/checkpack.md) | Selected | — | >= 1.2.0 | MIT | — | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | tiny | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | tiny | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [watchout](https://nimble.eu.org/pkg/watchout.md) | system | — | >= 2.0.0 | MIT | 2026-09-29 | 2
 [pkginfo](https://nimble.eu.org/pkg/pkginfo.md) | tiny | — | >= 1.6.4 | MIT | 2026-09-14 | 0
 

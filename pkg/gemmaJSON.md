@@ -2,7 +2,7 @@
 
 > json parsing library based on bindings of simdjson
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/gemmaJSON.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/gemmaJSON.html)
 
 [Repository](https://github.com/sainttttt/gemmaJSON) · [Manifest](https://github.com/sainttttt/gemmaJSON/blob/HEAD/gemmaJSON.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gemmaJSON](https://nimble.eu.org/pkg/gemmaJSON.md) | Selected | — | >= 2.0.0 | MIT | 2024-07-04 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #simd | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #simd | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [url](https://nimble.eu.org/pkg/url.md) | #simd | 0.1.9 | >= 2.2.0 | BSD-3-Clause | 2026-12-17 | 1
 [nimsimd](https://nimble.eu.org/pkg/nimsimd.md) | #simd | 1.3.2 | >= 1.0.0 | MIT | 2026-09-24 | 23
 

@@ -2,7 +2,7 @@
 
 > A simple timing library for benchmarking code and other things.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/stopwatch.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/stopwatch.html)
 
 [Repository](https://gitlab.com/define-private-public/stopwatch) · [Manifest](https://gitlab.com/define-private-public/stopwatch/-/blob/HEAD/stopwatch.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [stopwatch](https://nimble.eu.org/pkg/stopwatch.md) | Selected | — | >= 0.19.0 | MIT | — | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #benchmarking | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #benchmarking | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-26 | 1
 [nimbench](https://nimble.eu.org/pkg/nimbench.md) | #timer | v0.2.1 | >= 0.13.0 | Apache Version 2.0 | 2020-04-28 | 0
 [nimstopwatch](https://nimble.eu.org/pkg/nimstopwatch.md) | #timer | — | — | LGPL | 2015-11-24 | 0
 

@@ -2,7 +2,7 @@
 
 > Lightweight, efficient, and dependency-free cryptographic and mathematical utilities in pure Nim.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/mathcrypto.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/mathcrypto.html)
 
 [Repository](https://github.com/n40y/mathcrypto) · [Manifest](https://github.com/n40y/mathcrypto/blob/HEAD/mathcrypto.nimble) · [Website](https://n40y.github.io/mathcrypto/mathcrypto.html)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [mathcrypto](https://nimble.eu.org/pkg/mathcrypto.md) | Selected | — | >= 2.0.0 | MIT | 2026-09-03 | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #cryptography | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #cryptography | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [special\_functions](https://nimble.eu.org/pkg/special_functions.md) | #math | — | >= 2.0.0 | Apache-2.0 License | 2026-07-18 | 2
 [pelagic](https://nimble.eu.org/pkg/pelagic.md) | #cryptography | — | >= 2.0.0 | Apache-2.0 | 2026-12-05 | 0
 

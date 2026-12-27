@@ -2,7 +2,7 @@
 
 > Finds files and directories based on different criteria via an intuitive fluent interface
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/find.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/find.html)
 
 [Repository](https://github.com/openpeeps/find) · [Manifest](https://github.com/openpeeps/find/blob/HEAD/find.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [find](https://nimble.eu.org/pkg/find.md) | Selected | — | >= 2.0.0 | MIT | 2026-08-07 | 0
-[flysystem](https://nimble.eu.org/pkg/flysystem.md) | #files | — | >= 2.0.0 | MIT | 2026-11-19 | 7
+[flysystem](https://nimble.eu.org/pkg/flysystem.md) | #files | — | >= 2.0.0 | MIT | 2026-11-19 | 6
 [shirabe](https://nimble.eu.org/pkg/shirabe.md) | #find | v0.3.0 | >= 2.0.10 | MIT | 2026-12-19 | 1
 [finder](https://nimble.eu.org/pkg/finder.md) | #finder | — | >= 1.2.0 | MIT | 2024-08-08 | 1
 

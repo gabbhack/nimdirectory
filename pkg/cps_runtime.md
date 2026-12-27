@@ -2,7 +2,7 @@
 
 > Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cps_runtime.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/cps_runtime.html)
 
 [Repository](https://github.com/gabearro/cps-runtime) · [Manifest](https://github.com/gabearro/cps-runtime/blob/HEAD/cps_runtime.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install cps_runtime` · Atlas: `atlas use cps_runtime`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v2.0.2
-- Latest tag: v2.0.2
-- Development manifest: 2.0.2
+- Stable release: v2.1.3
+- Latest tag: v2.1.3
+- Development manifest: 2.1.3
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-27
 - Stars: 15
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | Selected | v2.0.2 | >= 2.0.0 | MIT | 2026-12-23 | 5
+[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | Selected | v2.1.3 | >= 2.0.0 | MIT | 2026-12-27 | 5
 [weave](https://nimble.eu.org/pkg/weave.md) | #runtime | v0.4.10 | >= 1.2.0 | MIT or Apache License 2.0 | 2023-12-09 | 4
 [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md) | #runtime | — | >= 2.2.0 | MIT | 2026-12-16 | 0
 [cozytaskpool](https://nimble.eu.org/pkg/cozytaskpool.md) | #multithreading | — | >= 1.6.8 | GPL-2.0-or-later | 2026-04-02 | 0
@@ -93,7 +93,7 @@ Requirements
 
 Install
 
-nimble install https://github.com/gabearro/cps-runtime@#v1.1.1
+nimble install https://github.com/gabearro/cps-runtime@2.1.0
 
 Hello async
 
@@ -184,6 +184,22 @@ outside the runtime's owner-affine APIs.
 
 Core single-threaded programs do not need to import cps/mt.
 
+Worker-local continuations and callbacks pinned by their owner share a
+first-in, first-out queue. It grows for bursts and releases large buffers
+when the worker becomes idle. Workers take turns among this queue, work
+from other threads and CPU jobs. Socket callbacks can yield the rest of
+a ready batch when timers or posted callbacks need service. See
+Scheduling under load.
+
+On macOS, programs that open many short-lived sockets can check
+loop.socketReleaseLoad() before scheduling more work. For a shared limit,
+call tryAcquireSocketCredit on the owning I/O loop before opening a
+socket. If it returns false, yield or cancel the operation. Balance each
+successful acquisition with releaseSocketCredit after closing the socket
+or failing to open it. This is cooperative admission. Existing callers
+can still close without a credit, and synchronous closes remain available
+for immediate port reuse.
+
 Isolated reactor pools
 
 cps/reactorpool keeps each runtime, selector, future, callback, and
@@ -257,9 +273,7 @@ nimble docs writes the generated API reference to
 docs/api/theindex.html.
 
 Tests are standalone Nim programs and use assert plus explicit
-PASS: ... output. There is no external test framework.
-
-License
-
-MIT
+PASS:
 ```
+
+Excerpt only. [Full context](https://nimble.eu.org/pkg/cps_runtime/context.md)

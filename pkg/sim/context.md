@@ -2,7 +2,7 @@
 
 > Parse config by defining an object
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sim.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/sim.html)
 
 [Repository](https://github.com/ba0f3/sim.nim) · [Manifest](https://github.com/ba0f3/sim.nim/blob/HEAD/sim.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sim](https://nimble.eu.org/pkg/sim.md) | Selected | 0.2.2 | >= 1.6.0 | MIT | 2025-12-23 | 1
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #parser | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #parser | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [config](https://nimble.eu.org/pkg/config.md) | #config | — | >= 1.6.0 | BSD-3-Clause | 2026-12-09 | 0
 [nimkdl](https://nimble.eu.org/pkg/nimkdl.md) | #config | v2.2.0 | >= 2.0.0 | MIT | 2026-12-12 | 0
 

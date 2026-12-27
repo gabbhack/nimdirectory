@@ -2,7 +2,7 @@
 
 > Color printing interface for nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimcolor.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimcolor.html)
 
 [Repository](https://github.com/JessaTehCrow/NimColor) · [Manifest](https://github.com/JessaTehCrow/NimColor/blob/HEAD/nimcolor.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimcolor](https://nimble.eu.org/pkg/nimcolor.md) | Selected | — | >= 1.6.8 | MIT | 2023-07-02 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [cliprompts](https://nimble.eu.org/pkg/cliprompts.md) | #color | — | >= 2.0.0 | GPL-2.0-or-later | 2026-07-31 | 0
 [colorcol](https://nimble.eu.org/pkg/colorcol.md) | #color | — | >= 1.0.0 | MIT | 2025-04-03 | 0
 

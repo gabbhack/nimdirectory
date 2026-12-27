@@ -2,7 +2,7 @@
 
 > A simple Password Strength Estimator
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/blackpaper.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/blackpaper.html)
 
 [Repository](https://github.com/openpeeps/blackpaper) · [Manifest](https://github.com/openpeeps/blackpaper/blob/HEAD/blackpaper.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [blackpaper](https://nimble.eu.org/pkg/blackpaper.md) | Selected | — | >= 2.2.10 | MIT | 2026-09-12 | 3
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #simd | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #simd | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [zxcvbn](https://nimble.eu.org/pkg/zxcvbn.md) | #security | — | >= 1.6.16 | Apache-2.0 | 2026-10-06 | 1
 [nimsimd](https://nimble.eu.org/pkg/nimsimd.md) | #simd | 1.3.2 | >= 1.0.0 | MIT | 2026-09-24 | 23
 

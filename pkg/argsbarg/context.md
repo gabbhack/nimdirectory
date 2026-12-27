@@ -2,7 +2,7 @@
 
 > argsbarg: schema based cli framework with zsh completions
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/argsbarg.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/argsbarg.html)
 
 [Repository](https://github.com/bdombro/nim-argsbarg) · [Manifest](https://github.com/bdombro/nim-argsbarg/blob/HEAD/argsbarg.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [argsbarg](https://nimble.eu.org/pkg/argsbarg.md) | Selected | v2.1.2 | >= 2.0.0 | MIT | 2026-04-19 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [celina](https://nimble.eu.org/pkg/celina.md) | #cli | v0.19.0 | >= 2.0.6 | MIT | 2026-12-24 | 1
 [nimbra](https://nimble.eu.org/pkg/nimbra.md) | #cli | — | >= 2.2.10 | MIT | 2026-12-21 | 0
 

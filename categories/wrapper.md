@@ -1,6 +1,6 @@
 # wrapper packages
 
-263 packages · 24 active GitHub repositories in 90 days · 2026-12-26 UTC
+263 packages · 24 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -84,10 +84,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [mvb](https://nimble.eu.org/pkg/mvb.md): Minimum viable bindings for OpenCV · Nim >= 1.6.12
 - [nats](https://nimble.eu.org/pkg/nats.md): Nim wrapper for the nats.c - NATS client library · stable v3.0.0 · Nim >= 0.19.0
 - [nimtcl](https://nimble.eu.org/pkg/nimtcl.md): Low-level Tcl & Tk bindings for Nim · Nim >= 1.6.0
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.10 · Nim >= 2.2.12
+- [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md): ONNX Runtime wrapper for Nim - High-level interface for loading and running ONNX models · Nim >= 2.2.0
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
 - [integers](https://nimble.eu.org/pkg/integers.md): Ergonomic arbitrary precision integers wrapping GMP · Nim >= 1.6
 - [nat\_traversal](https://nimble.eu.org/pkg/nat_traversal.md): miniupnpc and libnatpmp wrapper · Nim >= 1.6.16
-- [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md): ONNX Runtime wrapper for Nim - High-level interface for loading and running ONNX models · Nim >= 2.2.0
 - [sophia](https://nimble.eu.org/pkg/sophia.md): Nim wrapper of the Sophia key/value store
 - [soundio](https://nimble.eu.org/pkg/soundio.md): Bindings for libsoundio · Nim >= 0.18.0
 - [tinyfiledialogs](https://nimble.eu.org/pkg/tinyfiledialogs.md): TinyFileDialogs for Nim. · Nim >= 1.6.0

@@ -2,7 +2,7 @@
 
 > Embedded Postgres in a Box
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/greskewel.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/greskewel.html)
 
 [Repository](https://github.com/openpeeps/greskewel) · [Manifest](https://github.com/openpeeps/greskewel/blob/HEAD/greskewel.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [greskewel](https://nimble.eu.org/pkg/greskewel.md) | Selected | — | >= 2.0.0 | MIT | 2026-06-26 | 0
-[pgxcrown](https://nimble.eu.org/pkg/pgxcrown.md) | #postgres | v0.33.1 | >= 2.0.0 | MIT | 2026-12-18 | 1
+[pgxcrown](https://nimble.eu.org/pkg/pgxcrown.md) | #postgres | v0.34.0 | >= 2.0.0 | MIT | 2026-12-27 | 1
 [gatabase](https://nimble.eu.org/pkg/gatabase.md) | #postgres | — | >= 1.2.6 | MIT | 2022-10-10 | 0
 [allographer](https://nimble.eu.org/pkg/allographer.md) | #postgres | v0.32.1 | >= 2.0.0 | MIT | 2026-04-04 | 0
 

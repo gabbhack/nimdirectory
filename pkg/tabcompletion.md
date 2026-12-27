@@ -2,7 +2,7 @@
 
 > stdin tab completion library
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/tabcompletion.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/tabcompletion.html)
 
 [Repository](https://github.com/z-kk/tabcompletion) · [Manifest](https://github.com/z-kk/tabcompletion/blob/HEAD/tabcompletion.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tabcompletion](https://nimble.eu.org/pkg/tabcompletion.md) | Selected | — | >= 1.2.0 | MIT | 2022-10-15 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #completion | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #completion | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [noise](https://nimble.eu.org/pkg/noise.md) | #readline | v0.1.10 | — | MIT | 2025-12-08 | 4
 [argsbarg](https://nimble.eu.org/pkg/argsbarg.md) | #completion | v2.1.2 | >= 2.0.0 | MIT | 2026-04-19 | 0
 

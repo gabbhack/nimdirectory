@@ -2,7 +2,7 @@
 
 > Library for parsing TOML files.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/parsetoml.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/parsetoml.html)
 
 [Repository](https://github.com/NimParsers/parsetoml) · [Manifest](https://github.com/NimParsers/parsetoml/blob/HEAD/parsetoml.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [parsetoml](https://nimble.eu.org/pkg/parsetoml.md) | Selected | v0.7.1 | >= 0.18.0 | MIT | 2025-01-12 | 19
-[openparser](https://nimble.eu.org/pkg/openparser.md) | toml | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | toml | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [npeg](https://nimble.eu.org/pkg/npeg.md) | parsing | — | >= 0.19.0 | MIT | 2024-08-22 | 16
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #parse | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 

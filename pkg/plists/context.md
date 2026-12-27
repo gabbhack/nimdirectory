@@ -2,7 +2,7 @@
 
 > Generate and parse Mac OS X .plist files in Nim.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/plists.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/plists.html)
 
 [Repository](https://github.com/yglukhov/plists) · [Manifest](https://github.com/yglukhov/plists/blob/HEAD/plists.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [plists](https://nimble.eu.org/pkg/plists.md) | Selected | — | — | MIT | 2020-06-03 | 2
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #plist | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #plist | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [libplist](https://nimble.eu.org/pkg/libplist.md) | #property | — | >= 0.16.0 | MIT | 2019-02-15 | 0
 [datastructures](https://nimble.eu.org/pkg/datastructures.md) | #list | — | >= 1.2.18 | MIT | 2026-07-17 | 0
 

@@ -2,7 +2,7 @@
 
 > rssatom is a package designed to read and create RSS and Atom feeds
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/rssatom.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/rssatom.html)
 
 [Repository](https://codeberg.org/samsamros/rssatom) · [Manifest](https://codeberg.org/samsamros/rssatom/src/branch/main/rssatom.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [rssatom](https://nimble.eu.org/pkg/rssatom.md) | Selected | — | >= 1.6.10 | MIT | — | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #rss | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #rss | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [rss](https://nimble.eu.org/pkg/rss.md) | #rss | — | >= 0.18 | MIT | 2019-10-06 | 1
 [gtrends](https://nimble.eu.org/pkg/gtrends.md) | #rss | — | >= 1.6.0 | MIT | 2023-07-14 | 0
 

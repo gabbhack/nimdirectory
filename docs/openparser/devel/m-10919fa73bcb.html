@@ -79,16 +79,16 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-10919fa73bcb.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-10919fa73bcb.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-10919fa73bcb.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-10919fa73bcb.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-10919fa73bcb.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>5</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/diff/source</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/source.nim">View source ↗</a></p>
+    <article><h1>openparser/diff/source</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/source.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>1</small></h2>
       <div class="docs-entry" id="s-48a09861e672">
-        <div><a href="#s-48a09861e672">FileView</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/source.nim#L29">Source ↗</a></div>
+        <div><a href="#s-48a09861e672">FileView</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/source.nim#L29">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FileView</span> = <span class="hljs-keyword">object</span>
   path*: <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Owns a memory mapping and hands out views into it. Released by
@@ -99,19 +99,19 @@ The mapping stays open for the lifetime of this object on purpose: a
 otherwise be left dangling.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>5</small></h2>
       <div class="docs-entry" id="s-14111a231ff7">
-        <div><a href="#s-14111a231ff7">view</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/source.nim#L40">Source ↗</a></div>
+        <div><a href="#s-14111a231ff7">view</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/source.nim#L40">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> view(s: <span class="hljs-type">string</span>): <span class="hljs-type">ByteView</span></code></pre>
         <div class="docs-description">View a string&#39;s bytes without copying them.
 
 <code>s</code> must stay alive for as long as the view is used. An empty string
 yields an empty view rather than a nil dereference.</div>
       </div><div class="docs-entry" id="s-fc132ab0c963">
-        <div><a href="#s-fc132ab0c963">view</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/source.nim#L50">Source ↗</a></div>
+        <div><a href="#s-fc132ab0c963">view</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/source.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> view(s: <span class="hljs-type">seq</span>[byte]): <span class="hljs-type">ByteView</span></code></pre>
         <div class="docs-description">View a byte sequence&#39;s storage without copying it. Same ownership rule
 as the <code><span class="hljs-type">string</span></code> overload.</div>
       </div><div class="docs-entry" id="s-cdc2bbcea665">
-        <div><a href="#s-cdc2bbcea665">openFile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/source.nim#L58">Source ↗</a></div>
+        <div><a href="#s-cdc2bbcea665">openFile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/source.nim#L58">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> openFile(path: <span class="hljs-type">string</span>): <span class="hljs-type">FileView</span></code></pre>
         <div class="docs-description">Memory-map <code>path</code> read-only.
 
@@ -119,12 +119,12 @@ A missing or unreadable file raises <code><span class="hljs-type">IOError</span>
 raises. Deliberately not a <code><span class="hljs-type">DiffError</span></code>: failing to open a file is not a
 malformed diff, and a caller already handles <code><span class="hljs-type">IOError</span></code> everywhere else.</div>
       </div><div class="docs-entry" id="s-208b69583ea1">
-        <div><a href="#s-208b69583ea1">deinit</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/source.nim#L68">Source ↗</a></div>
+        <div><a href="#s-208b69583ea1">deinit</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/source.nim#L68">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> deinit(f: <span class="hljs-keyword">var</span> <span class="hljs-type">FileView</span>)</code></pre>
         <div class="docs-description">Unmap the file. Every <code><span class="hljs-type">ByteView</span></code> taken from this object is dead after
 this call, so it must not run while one is still in use.</div>
       </div><div class="docs-entry" id="s-333ae813eda2">
-        <div><a href="#s-333ae813eda2">view</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/source.nim#L76">Source ↗</a></div>
+        <div><a href="#s-333ae813eda2">view</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/source.nim#L76">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> view(f: <span class="hljs-type">FileView</span>): <span class="hljs-type">ByteView</span></code></pre>
         <div class="docs-description">View the mapped bytes. Empty for an unopened or empty file.</div>
       </div></section>
@@ -132,7 +132,7 @@ this call, so it must not run while one is still in use.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

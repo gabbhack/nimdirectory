@@ -2,7 +2,7 @@
 
 > Utility macros for easier handling of options in Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/optionsutils.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/optionsutils.html)
 
 [Repository](https://github.com/PMunch/nim-optionsutils) · [Manifest](https://github.com/PMunch/nim-optionsutils/blob/HEAD/optionsutils.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [optionsutils](https://nimble.eu.org/pkg/optionsutils.md) | Selected | — | >= 0.20.0 | MIT | 2021-03-02 | 3
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #options | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #options | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [results](https://nimble.eu.org/pkg/results.md) | #options | — | >= 1.2 | MIT | 2026-10-18 | 55
 [proven](https://nimble.eu.org/pkg/proven.md) | #safety | v1.0.0 | >= 2.0.0 | PMPL-1.0 | 2026-12-26 | 0
 

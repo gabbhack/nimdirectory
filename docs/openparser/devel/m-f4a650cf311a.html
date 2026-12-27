@@ -79,61 +79,61 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-f4a650cf311a.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-f4a650cf311a.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-f4a650cf311a.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-f4a650cf311a.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-f4a650cf311a.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>8</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/qr/read</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim">View source ↗</a></p>
+    <article><h1>openparser/qr/read</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-09dce6963bbf">
-        <div><a href="#s-09dce6963bbf">Point2</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L20">Source ↗</a></div>
+        <div><a href="#s-09dce6963bbf">Point2</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Point2</span> = <span class="hljs-keyword">tuple</span>[x, y: <span class="hljs-type">float64</span>]</code></pre>
         <div class="docs-description">Sub-pixel image coordinate.</div>
       </div><div class="docs-entry" id="s-e2fc10bb55a5">
-        <div><a href="#s-e2fc10bb55a5">FinderCandidate</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L23">Source ↗</a></div>
+        <div><a href="#s-e2fc10bb55a5">FinderCandidate</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FinderCandidate</span> = <span class="hljs-keyword">object</span>
   center*: <span class="hljs-type">Point2</span>
   moduleSize*: <span class="hljs-type">float64</span></code></pre>
         <div class="docs-description">A located finder-like ring with its estimated module pitch.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>8</small></h2>
       <div class="docs-entry" id="s-e2c46b64c0ed">
-        <div><a href="#s-e2c46b64c0ed">otsuThreshold</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L28">Source ↗</a></div>
+        <div><a href="#s-e2c46b64c0ed">otsuThreshold</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L28">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> otsuThreshold(img: <span class="hljs-type">GrayImage</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">Global Otsu threshold over the pixel histogram.</div>
       </div><div class="docs-entry" id="s-b9d6b591edae">
-        <div><a href="#s-b9d6b591edae">binarizeAdaptive</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L76">Source ↗</a></div>
+        <div><a href="#s-b9d6b591edae">binarizeAdaptive</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L76">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> binarizeAdaptive(img: <span class="hljs-type">GrayImage</span>, windowDiv = <span class="hljs-number">16</span>, bias = <span class="hljs-number">4</span>): <span class="hljs-type">QrMatrix</span></code></pre>
         <div class="docs-description">Hybrid binarization: a pixel is dark when it sits below the local
 mean (handles uneven lighting) or below the global Otsu threshold
 (keeps large solid areas from collapsing onto their own mean).</div>
       </div><div class="docs-entry" id="s-92ad65b4fbf8">
-        <div><a href="#s-92ad65b4fbf8">binarizeOtsu</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L103">Source ↗</a></div>
+        <div><a href="#s-92ad65b4fbf8">binarizeOtsu</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L103">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> binarizeOtsu(img: <span class="hljs-type">GrayImage</span>): <span class="hljs-type">QrMatrix</span></code></pre>
         <div class="docs-description">Global Otsu binarization; fast and ideal for clean renders.</div>
       </div><div class="docs-entry" id="s-87839c149ba3">
-        <div><a href="#s-87839c149ba3">horizontalCandidates</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L125">Source ↗</a></div>
+        <div><a href="#s-87839c149ba3">horizontalCandidates</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L125">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> horizontalCandidates(m: <span class="hljs-type">QrMatrix</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">FinderCandidate</span>]</code></pre>
         <div class="docs-description">Scans every row for light-dark-light-dark-light run sequences whose
 lengths match the 1:1:3:1:1 finder profile.</div>
       </div><div class="docs-entry" id="s-1fda16c1eb62">
-        <div><a href="#s-1fda16c1eb62">verticalVerify</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L158">Source ↗</a></div>
+        <div><a href="#s-1fda16c1eb62">verticalVerify</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L158">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> verticalVerify(m: <span class="hljs-type">QrMatrix</span>, c: <span class="hljs-type">FinderCandidate</span>): <span class="hljs-type">FinderCandidate</span></code></pre>
         <div class="docs-description">Walks the full vertical 1:1:3:1:1 profile through the candidate
 centre and returns the refined candidate, or a zeroed one when the
 column does not match.</div>
       </div><div class="docs-entry" id="s-34d3ebeb74bd">
-        <div><a href="#s-34d3ebeb74bd">dedupe</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L205">Source ↗</a></div>
+        <div><a href="#s-34d3ebeb74bd">dedupe</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L205">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dedupe(cands: <span class="hljs-type">seq</span>[<span class="hljs-type">FinderCandidate</span>]): <span class="hljs-type">seq</span>[<span class="hljs-type">FinderCandidate</span>]</code></pre>
         <div class="docs-description">Merges candidates closer than two module pitches into the largest.</div>
       </div><div class="docs-entry" id="s-cb1bd9752f68">
-        <div><a href="#s-cb1bd9752f68">affineFromFinders</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L227">Source ↗</a></div>
+        <div><a href="#s-cb1bd9752f68">affineFromFinders</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L227">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> affineFromFinders(topLeft: <span class="hljs-type">Point2</span>; topRight: <span class="hljs-type">Point2</span>; bottomLeft: <span class="hljs-type">Point2</span>; size: <span class="hljs-type">int</span>): <span class="hljs-type">AffineMap</span></code></pre>
         <div class="docs-description">Solves the exact affine transform mapping the three finder centres
 (3.5, 3.5), (size-3.5, 3.5), (3.5, size-3.5) to their image points.</div>
       </div><div class="docs-entry" id="s-e006ecac1524">
-        <div><a href="#s-e006ecac1524">sampleSymbol</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/read.nim#L242">Source ↗</a></div>
+        <div><a href="#s-e006ecac1524">sampleSymbol</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/read.nim#L242">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> sampleSymbol(img: <span class="hljs-type">GrayImage</span>, a: <span class="hljs-type">AffineMap</span>, size: <span class="hljs-type">int</span>, threshold: <span class="hljs-type">float</span>): <span class="hljs-type">QrMatrix</span></code></pre>
         <div class="docs-description">Samples every module centre through the affine map using bilinear
 interpolation against <code>threshold</code>.</div>
@@ -142,7 +142,7 @@ interpolation against <code>threshold</code>.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

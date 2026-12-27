@@ -2,7 +2,7 @@
 
 > Interactive CLI prompt library for Nim. Simple, typed, cross-platform, still cozy.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/cliprompts.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/cliprompts.html)
 
 [Repository](https://github.com/indiscipline/cliprompts) · [Manifest](https://github.com/indiscipline/cliprompts/blob/HEAD/cliprompts.nimble) · [External documentation](https://indiscipline.github.io/cliprompts/)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cliprompts](https://nimble.eu.org/pkg/cliprompts.md) | Selected | — | >= 2.0.0 | GPL-2.0-or-later | 2026-07-31 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [celina](https://nimble.eu.org/pkg/celina.md) | #cli | v0.19.0 | >= 2.0.6 | MIT | 2026-12-24 | 1
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #cli | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 

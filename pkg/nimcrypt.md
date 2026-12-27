@@ -2,7 +2,7 @@
 
 > Implementation of Unix crypt with support for Crypt-MD5, Crypt-SHA256 and Crypt-SHA512
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypt.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypt.html)
 
 [Repository](https://github.com/napalu/nimcrypt) · [Manifest](https://github.com/napalu/nimcrypt/blob/HEAD/nimcrypt.nimble) · [External documentation](https://github.com/napalu/nimcrypt)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimcrypt](https://nimble.eu.org/pkg/nimcrypt.md) | Selected | — | >= 1.2.0 | MIT | 2023-08-15 | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #security | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #security | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [hmac](https://nimble.eu.org/pkg/hmac.md) | #md5 | — | >= 2.0.0 | MIT | 2026-02-10 | 4
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #security | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1
 

@@ -2,7 +2,7 @@
 
 > B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context)
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bu.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bu.html)
 
 [Repository](https://github.com/c-blake/bu) · [Manifest](https://github.com/c-blake/bu/blob/HEAD/bu.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install bu` · Atlas: `atlas use bu`
 - Latest tag: 0.19.3
 - Development manifest: 0.19.3
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-24
+- Last commit date: 2026-12-26
 - Stars: 77
 - Documentation: unavailable
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[bu](https://nimble.eu.org/pkg/bu.md) | Selected | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | Selected | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-26 | 1
 [procs](https://nimble.eu.org/pkg/procs.md) | #unix | 0.8.15 | >= 1.6.0 | MIT | 2026-12-08 | 0
 [sue](https://nimble.eu.org/pkg/sue.md) | #posix | — | >= 1.2.6 | GPL-3.0-or-later | 2022-04-26 | 0
 [nife](https://nimble.eu.org/pkg/nife.md) | #unix | v.0.1.2 | >= 1.6.0 | GPL-3.0-only | 2026-12-01 | 0

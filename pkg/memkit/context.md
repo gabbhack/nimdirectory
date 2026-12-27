@@ -2,7 +2,7 @@
 
 > A simple and easy-to-use memory manipulation library for Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/memkit.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/memkit.html)
 
 [Repository](https://github.com/nimamasl114514/memkit) · [Manifest](https://github.com/nimamasl114514/memkit/blob/HEAD/memkit.nimble)
 
@@ -15,9 +15,9 @@ Nimble: `nimble install memkit` · Atlas: `atlas use memkit`
 - License: MIT
 - Owner: nimamasl114514
 - Author: memkit contributors
-- Development manifest: 3.2.0
+- Development manifest: 3.2.1
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-08-05
+- Last commit date: 2026-12-26
 - Stars: 6
 - Documentation: unavailable
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[memkit](https://nimble.eu.org/pkg/memkit.md) | Selected | — | >= 1.6.0 | MIT | 2026-08-05 | 0
+[memkit](https://nimble.eu.org/pkg/memkit.md) | Selected | — | >= 1.6.0 | MIT | 2026-12-26 | 0
 [nimem](https://nimble.eu.org/pkg/nimem.md) | #memory | — | — | MIT | 2022-12-30 | 0
 [buffalo](https://nimble.eu.org/pkg/buffalo.md) | #memory | — | >= 2.4.0 | MIT | 2026-12-04 | 6
 [sharedmempool](https://nimble.eu.org/pkg/sharedmempool.md) | #memory | — | >= 0.19.0 | MIT | 2019-06-09 | 0
@@ -74,11 +74,13 @@ Features
 
 - Offset support — every read/write function accepts offset = 0
 
+- Bounds checking — MemBlock overloads reject negative offsets and overruns with MemAccessError; readCString/readWString stop at the block end; MemStream checks every read/write
+
 - MemBlock — auto-free via =destroy, no manual free() needed
 
 - MemSlice — non-owning view into a MemBlock's region
 
-- Aligned alloc — allocAligned/newMemBlockAligned for SIMD (16/32-byte alignment)
+- Aligned alloc — allocAligned/newMemBlockAligned for SIMD (16/32-byte alignment); aligned blocks are freed with freeAligned on destroy
 
 - Resize — resizeMemBlock to grow/shrink with data preservation
 
@@ -114,7 +116,7 @@ Features
 
 - Optimized I/O — small types use direct pointer dereference instead of copyMem; readCString pre-scans length before allocating
 
-- Tested — 184 unit tests, 330+ assertions, all passing on Nim 2.2.x
+- Tested — 213 unit tests, 415 assertions, all passing on Nim 2.2.x
 
 Install
 
@@ -344,7 +346,7 @@ Optimization | Description
 
 scanFirst* zero-alloc | Returns pointer directly, no seq[ScanResult] construction
 
-scanValue stack buffer | Uses 64-byte stack array instead of heap seq for pattern conversion
+scanValue stack buffer | Uses a stack array[sizeof(T), byte] (any T) instead of heap seq for pattern conversion
 
 Direct pointer read/write | 1/2/4/8-byte types use cast[ptr T][] instead of copyMem
 
@@ -377,7 +379,7 @@ memkit/
 │   ├── membit.nim      # bit-level read/write (readBit, writeBits, BitField, flipBits)
 │   └── memkit.nim      # main module
 ├── tests/
-│   └── test_all.nim    # 184 unit tests, 330+ assertions
+│   └── test_all.nim    # 213 unit tests, 415 assertions
 ├── examples/
 │   ├── demo.nim        # basic demo
 │   ├── advanced.nim    # v3.0 features demo
@@ -419,11 +421,13 @@ nim c --os:linux --cpu:amd64 --path:src tests/test_all.nim
 
 - 偏移参数 — 所有读写函数原生支持 offset = 0
 
+- 边界检查 — MemBlock 重载拒绝负偏移与越界 (MemAccessError)；readCString/readWString 读到块尾为止；MemStream 每次读写都查越界
+
 - MemBlock — 通过 =destroy 自动释放，无需手动 free()
 
 - MemSlice — 非拥有式内存切片, 共享父 MemBlock 的底层内存
 
-- 对齐分配 — allocAligned/newMemBlockAligned 支持 16/32 字节对齐 (SIMD 友好)
+- 对齐分配 — allocAligned/newMemBlockAligned 支持 16/32 字节对齐 (SIMD 友好)；对齐 MemBlock 析构时自动走 freeAligned
 
 - 动态调整 — resizeMemBlock 支持扩容/缩容, 保留原有数据
 
@@ -459,7 +463,7 @@ nim c --os:linux --cpu:amd64 --path:src tests/test_all.nim
 
 - I/O 优化 — 小类型使用直接指针解引用替代 copyMem；readCString 先扫描长度再分配
 
-- 经过测试 — 184 个单元测试，330+ 个断言，在 Nim 2.2.x 上全部通过
+- 经过测试 — 213 个单元测试，415 个断言，在 Nim 2.2.x 上全部通过
 
 安装
 
@@ -689,7 +693,7 @@ memkit v3.2 引入零分配模式，适用于高频搜索和读取场景:
 
 scanFirst* 零分配 | 直接返回 pointer，不构造 seq[ScanResult]
 
-scanValue 栈缓冲区 | 使用 64 字节栈 array 替代堆 seq 进行模式转换
+scanValue 栈缓冲区 | 使用按 sizeof(T) 定长的栈 array 替代堆 seq 进行模式转换
 
 直接指针读写 | 1/2/4/8 字节类型使用 cast[ptr T][] 替代 copyMem
 
@@ -722,7 +726,7 @@ memkit/
 │   ├── membit.nim      # 位级读写 (readBit, writeBits, BitField, flipBits)
 │   └── memkit.nim      # 主模块
 ├── tests/
-│   └── test_all.nim    # 184 个单元测试, 330+ 个断言
+│   └── test_all.nim    # 213 个单元测试, 415 个断言
 ├── examples/
 │   ├── demo.nim        # 基础演示
 │   ├── advanced.nim    # v3.0 新功能演示

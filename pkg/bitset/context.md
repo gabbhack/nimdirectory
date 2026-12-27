@@ -2,7 +2,7 @@
 
 > A pure nim version of C++'s std::bitset
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/bitset.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bitset.html)
 
 [Repository](https://github.com/JorySchossau/bitset) · [Manifest](https://github.com/JorySchossau/bitset/blob/HEAD/bitset.nimble) · [Website](https://github.com/joryschossau/bitset)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bitset](https://nimble.eu.org/pkg/bitset.md) | Selected | — | >= 1.5.1 | MIT | 2020-11-09 | 0
-[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #stdlib | — | >= 1.7.3 | MIT | 2026-02-11 | 22
+[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #stdlib | — | >= 1.7.3 | MIT | 2026-02-11 | 23
 [smtp](https://nimble.eu.org/pkg/smtp.md) | #stdlib | — | >= 0.15.0 | MIT | 2026-06-22 | 5
 [nimline](https://nimble.eu.org/pkg/nimline.md) | #c++ | — | >= 1.0.6 | MIT | 2020-02-19 | 0
 

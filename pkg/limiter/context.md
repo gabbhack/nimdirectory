@@ -2,7 +2,7 @@
 
 > A simple to use HTTP rate limiting library to limit any action during a specific period of time.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/limiter.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/limiter.html)
 
 [Repository](https://github.com/supranim/limiter) · [Manifest](https://github.com/supranim/limiter/blob/HEAD/limiter.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [limiter](https://nimble.eu.org/pkg/limiter.md) | Selected | — | >= 1.4.0 | MIT | 2026-04-12 | 0
-[supranim](https://nimble.eu.org/pkg/supranim.md) | #http | — | >= 2.2.10 | MIT | 2026-12-20 | 2
+[supranim](https://nimble.eu.org/pkg/supranim.md) | #http | — | >= 2.2.10 | MIT | 2026-12-20 | 1
 [nimony\~aoughwl\~http](https://nimble.eu.org/pkg/nimony~aoughwl~http.md) | #http | — | Nimony | MIT | 2026-11-19 | 2
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 

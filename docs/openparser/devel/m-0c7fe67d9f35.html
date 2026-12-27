@@ -79,30 +79,30 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-0c7fe67d9f35.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-0c7fe67d9f35.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-0c7fe67d9f35.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-0c7fe67d9f35.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-0c7fe67d9f35.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>6</small></li><li><a href="#kind-proc">Procedures</a><small>10</small></li><li><a href="#kind-iterator">Iterators</a><small>3</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/svg/ast</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim">View source ↗</a></p>
+    <article><h1>openparser/svg/ast</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>6</small></h2>
       <div class="docs-entry" id="s-7e9e7731d429">
-        <div><a href="#s-7e9e7731d429">SvgTag</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L10">Source ↗</a></div>
+        <div><a href="#s-7e9e7731d429">SvgTag</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L10">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SvgTag</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-3d1417adf09e">
-        <div><a href="#s-3d1417adf09e">SvgNodeKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L92">Source ↗</a></div>
+        <div><a href="#s-3d1417adf09e">SvgNodeKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L92">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SvgNodeKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-8524facd5cb1">
-        <div><a href="#s-8524facd5cb1">SvgPathSeg</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L98">Source ↗</a></div>
+        <div><a href="#s-8524facd5cb1">SvgPathSeg</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L98">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SvgPathSeg</span> = <span class="hljs-keyword">object</span>
   cmd*: <span class="hljs-type">char</span>
   args*: <span class="hljs-type">seq</span>[<span class="hljs-type">float</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-b87a2492f79c">
-        <div><a href="#s-b87a2492f79c">SvgCommonAttrs</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L102">Source ↗</a></div>
+        <div><a href="#s-b87a2492f79c">SvgCommonAttrs</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L102">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SvgCommonAttrs</span> = <span class="hljs-keyword">object</span>
   id*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
   className*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
@@ -121,7 +121,7 @@
   visibility*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-6181e9c17ed6">
-        <div><a href="#s-6181e9c17ed6">SvgNode</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L119">Source ↗</a></div>
+        <div><a href="#s-6181e9c17ed6">SvgNode</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L119">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SvgNode</span> <span class="hljs-meta">{.acyclic.}</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">SvgNodeKind</span>
   tag*: <span class="hljs-type">SvgTag</span>
@@ -151,7 +151,7 @@
   cdata*: <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-b7caf91a1ca0">
-        <div><a href="#s-b7caf91a1ca0">SvgDocument</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L164">Source ↗</a></div>
+        <div><a href="#s-b7caf91a1ca0">SvgDocument</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L164">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SvgDocument</span> = <span class="hljs-keyword">object</span>
   root*: <span class="hljs-type">SvgNode</span>
   prolog*: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
@@ -159,58 +159,58 @@
         
       </div></section><section id="kind-proc"><h2>Procedures <small>10</small></h2>
       <div class="docs-entry" id="s-105c43110415">
-        <div><a href="#s-105c43110415">getSvgTag</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L169">Source ↗</a></div>
+        <div><a href="#s-105c43110415">getSvgTag</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L169">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getSvgTag(name: <span class="hljs-type">string</span>): <span class="hljs-type">SvgTag</span></code></pre>
         
       </div><div class="docs-entry" id="s-5494f1578e23">
-        <div><a href="#s-5494f1578e23">newSvgElement</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L176">Source ↗</a></div>
+        <div><a href="#s-5494f1578e23">newSvgElement</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L176">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newSvgElement(tag: <span class="hljs-type">SvgTag</span>, rawTag: <span class="hljs-type">string</span> = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">SvgNode</span></code></pre>
         
       </div><div class="docs-entry" id="s-4f3a4ff4bc19">
-        <div><a href="#s-4f3a4ff4bc19">newSvgText</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L179">Source ↗</a></div>
+        <div><a href="#s-4f3a4ff4bc19">newSvgText</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L179">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newSvgText(t: <span class="hljs-type">string</span>): <span class="hljs-type">SvgNode</span></code></pre>
         
       </div><div class="docs-entry" id="s-467234d6db5c">
-        <div><a href="#s-467234d6db5c">newSvgComment</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L180">Source ↗</a></div>
+        <div><a href="#s-467234d6db5c">newSvgComment</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L180">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newSvgComment(c: <span class="hljs-type">string</span>): <span class="hljs-type">SvgNode</span></code></pre>
         
       </div><div class="docs-entry" id="s-e054abf0f986">
-        <div><a href="#s-e054abf0f986">newSvgCdata</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L181">Source ↗</a></div>
+        <div><a href="#s-e054abf0f986">newSvgCdata</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L181">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newSvgCdata(c: <span class="hljs-type">string</span>): <span class="hljs-type">SvgNode</span></code></pre>
         
       </div><div class="docs-entry" id="s-09a7a61e7ba4">
-        <div><a href="#s-09a7a61e7ba4">tagName</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L183">Source ↗</a></div>
+        <div><a href="#s-09a7a61e7ba4">tagName</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L183">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> tagName(node: <span class="hljs-type">SvgNode</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-ff4577d61389">
-        <div><a href="#s-ff4577d61389">[]</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L187">Source ↗</a></div>
+        <div><a href="#s-ff4577d61389">[]</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L187">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `[]`(node: <span class="hljs-type">SvgNode</span>, idx: <span class="hljs-type">int</span>): <span class="hljs-type">SvgNode</span></code></pre>
         
       </div><div class="docs-entry" id="s-49495ad5252d">
-        <div><a href="#s-49495ad5252d">len</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L189">Source ↗</a></div>
+        <div><a href="#s-49495ad5252d">len</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L189">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> len(node: <span class="hljs-type">SvgNode</span>): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-2ff308db991c">
-        <div><a href="#s-2ff308db991c">addChild</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L191">Source ↗</a></div>
+        <div><a href="#s-2ff308db991c">addChild</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L191">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addChild(parent, child: <span class="hljs-type">SvgNode</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-cb5dafc96c81">
-        <div><a href="#s-cb5dafc96c81">findChild</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L195">Source ↗</a></div>
+        <div><a href="#s-cb5dafc96c81">findChild</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L195">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> findChild(parent: <span class="hljs-type">SvgNode</span>, tag: <span class="hljs-type">SvgTag</span>): <span class="hljs-type">SvgNode</span></code></pre>
         
       </div></section><section id="kind-iterator"><h2>Iterators <small>3</small></h2>
       <div class="docs-entry" id="s-39884ebd4f16">
-        <div><a href="#s-39884ebd4f16">items</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L201">Source ↗</a></div>
+        <div><a href="#s-39884ebd4f16">items</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L201">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> items(parent: <span class="hljs-type">SvgNode</span>): <span class="hljs-type">SvgNode</span></code></pre>
         <div class="docs-description">Yield each child of an element node.
 <code><span class="hljs-keyword">for</span> child <span class="hljs-keyword">in</span> node</code> resolves to this iterator.</div>
       </div><div class="docs-entry" id="s-a028a02945b8">
-        <div><a href="#s-a028a02945b8">pairs</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L208">Source ↗</a></div>
+        <div><a href="#s-a028a02945b8">pairs</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L208">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> pairs(parent: <span class="hljs-type">SvgNode</span>): (<span class="hljs-type">int</span>, <span class="hljs-type">SvgNode</span>)</code></pre>
         <div class="docs-description">Yield <code>(index, child)</code> for each child of an element node.
 <code><span class="hljs-keyword">for</span> i, child <span class="hljs-keyword">in</span> node</code> resolves to this iterator.</div>
       </div><div class="docs-entry" id="s-53a32d830a07">
-        <div><a href="#s-53a32d830a07">findAll</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/svg/ast.nim#L215">Source ↗</a></div>
+        <div><a href="#s-53a32d830a07">findAll</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/svg/ast.nim#L215">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> findAll(parent: <span class="hljs-type">SvgNode</span>, tag: <span class="hljs-type">SvgTag</span>): <span class="hljs-type">SvgNode</span></code></pre>
         <div class="docs-description">Yield each direct child element with the given tag.</div>
       </div></section>
@@ -218,7 +218,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

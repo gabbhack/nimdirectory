@@ -2,7 +2,7 @@
 
 > colorizeEcho is a package which colorize echo message on Windows command prompt.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/colorizeEcho.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/colorizeEcho.html)
 
 [Repository](https://github.com/vxcall/colorizeEcho) · [Manifest](https://github.com/vxcall/colorizeEcho/blob/HEAD/colorizeEcho.nimble) · [Website](https://github.com/s3pt3mb3r/colorizeEcho)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [colorizeEcho](https://nimble.eu.org/pkg/colorizeEcho.md) | Selected | v1.2 | >= 1.4.0 | MIT | 2022-07-18 | 1
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #color | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [winim](https://nimble.eu.org/pkg/winim.md) | #windows | — | >= 2.0.0 | MIT | 2026-08-31 | 20
 [cliprompts](https://nimble.eu.org/pkg/cliprompts.md) | #color | — | >= 2.0.0 | GPL-2.0-or-later | 2026-07-31 | 0
 

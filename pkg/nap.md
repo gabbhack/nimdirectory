@@ -2,7 +2,7 @@
 
 > Argument parser
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nap.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nap.html)
 
 [Repository](https://github.com/Merkoba/nap) · [Manifest](https://github.com/Merkoba/nap/blob/HEAD/nap.nimble) · [Website](https://github.com/madprops/nap)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nap](https://nimble.eu.org/pkg/nap.md) | Selected | v5.2.0 | >= 2.0.0 | MIT | 2026-12-07 | 2
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #arguments | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #arguments | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [easyargs](https://nimble.eu.org/pkg/easyargs.md) | #arguments | — | >= 1.16.0 | MIT | 2026-08-22 | 0
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #arguments | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 

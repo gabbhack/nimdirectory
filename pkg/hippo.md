@@ -2,7 +2,7 @@
 
 > HIP / CUDA programming library for Nim.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/hippo.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/hippo.html)
 
 [Repository](https://github.com/monofuel/hippo) · [Manifest](https://github.com/monofuel/hippo/blob/HEAD/hippo.nimble) · [Website](https://monofuel.github.io/hippo/)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hippo](https://nimble.eu.org/pkg/hippo.md) | Selected | v0.8.0 | >= 2.1.9 | MIT | 2026-12-11 | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #cuda | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #cuda | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [nimcuda](https://nimble.eu.org/pkg/nimcuda.md) | #cuda | — | >= 1.4.0 | Apache-2.0 | 2024-11-30 | 3
 [shady](https://nimble.eu.org/pkg/shady.md) | #gpu | 0.1.5 | >= 1.1.4 | MIT | 2026-12-12 | 3
 

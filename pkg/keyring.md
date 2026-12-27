@@ -2,7 +2,7 @@
 
 > Cross-platform access to OS keychain
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/keyring.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/keyring.html)
 
 [Repository](https://github.com/iffy/nim-keyring) · [Manifest](https://github.com/iffy/nim-keyring/blob/HEAD/keyring.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [keyring](https://nimble.eu.org/pkg/keyring.md) | Selected | — | >= 1.0.2 | MIT | 2024-02-23 | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #security | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #security | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [chalk](https://nimble.eu.org/pkg/chalk.md) | #security | v1.2.0 | >= 2.0.8 | GPLv3 | 2026-12-08 | 0
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #security | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1
 

@@ -2,7 +2,7 @@
 
 > Binding and utilities for scrypt
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/scrypt.nim.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/scrypt.nim.html)
 
 [Repository](https://bitbucket.org/BitPuffin/scrypt.nim)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [scrypt.nim](https://nimble.eu.org/pkg/scrypt.nim.md) | Selected | — | — | CC0 | — | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #crypto | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #crypto | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #crypto | — | >= 2.2.10 | MIT | 2026-12-08 | 15
 [bcrypt](https://nimble.eu.org/pkg/bcrypt.md) | #crypto | — | — | BSD | 2026-02-24 | 2
 

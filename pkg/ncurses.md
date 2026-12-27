@@ -2,7 +2,7 @@
 
 > A wrapper for NCurses
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ncurses.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/ncurses.html)
 
 [Repository](https://github.com/walkre-niboshi/nim-ncurses) · [Manifest](https://github.com/walkre-niboshi/nim-ncurses/blob/HEAD/ncurses.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ncurses](https://nimble.eu.org/pkg/ncurses.md) | Selected | — | >= 0.19.0 | MIT | 2020-05-01 | 1
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #terminal | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #terminal | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
 [illwill](https://nimble.eu.org/pkg/illwill.md) | #terminal | — | >= 1.6.10 | WTFPL | 2026-05-15 | 15
 

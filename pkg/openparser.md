@@ -2,7 +2,7 @@
 
 > Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/openparser.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/openparser.html)
 
 [Repository](https://github.com/openpeeps/openparser) · [Manifest](https://github.com/openpeeps/openparser/blob/HEAD/openparser.nimble)
 
@@ -16,10 +16,10 @@ Nimble: `nimble install openparser` · Atlas: `atlas use openparser`
 - Owner: openpeeps
 - Author: George Lemon
 - Stable release: 0.4.0
-- Latest tag: 0.4.11
-- Development manifest: 0.4.11
+- Latest tag: 0.4.12
+- Development manifest: 0.4.12
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-22
+- Last commit date: 2026-12-26
 - Stars: 16
 - Documentation: source
 
@@ -38,7 +38,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## API and examples
 
-Hosted API: [Latest indexed](https://nimble.eu.org/docs/openparser/latest/index.md) · [devel](https://nimble.eu.org/docs/openparser/devel/index.md) (source) · [0.4.11](https://nimble.eu.org/docs/openparser/0.4.11/index.md) (source) · [0.4.10](https://nimble.eu.org/docs/openparser/0.4.10/index.md) (source)
+Hosted API: [Latest indexed](https://nimble.eu.org/docs/openparser/latest/index.md) · [devel](https://nimble.eu.org/docs/openparser/devel/index.md) (source) · [0.4.12](https://nimble.eu.org/docs/openparser/0.4.12/index.md) (source) · [0.4.11](https://nimble.eu.org/docs/openparser/0.4.11/index.md) (source) · [0.4.10](https://nimble.eu.org/docs/openparser/0.4.10/index.md) (source)
 
 [README examples (28)](https://nimble.eu.org/examples/openparser.md)
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[openparser](https://nimble.eu.org/pkg/openparser.md) | Selected | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | Selected | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [yaml](https://nimble.eu.org/pkg/yaml.md) | #yaml | — | >= 2.0.0 | MIT | 2026-12-01 | 21
 [regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
 [chroma](https://nimble.eu.org/pkg/chroma.md) | #colors | v1.0.0 | >= 1.2.0 | MIT | 2026-05-25 | 21

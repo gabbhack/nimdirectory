@@ -2,7 +2,7 @@
 
 > A scripting language with VM + JIT compiler
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/dfkup.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/dfkup.html)
 
 [Repository](https://github.com/dfkup/dfkup) · [Manifest](https://github.com/dfkup/dfkup/blob/HEAD/dfkup.nimble)
 
@@ -16,9 +16,9 @@ Nimble: `nimble install dfkup` · Atlas: `atlas use dfkup`
 - Owner: dfkup
 - Author: OpenPeeps
 - Latest tag: 0.1.0
-- Development manifest: 0.1.1
+- Development manifest: 0.2.0
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-25
+- Last commit date: 2026-12-26
 - Stars: 6
 - Documentation: unavailable
 
@@ -29,22 +29,21 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.2.0](https://nimble.eu.org/pkg/nim.md)
-- [vancode >= 0.5.0](https://nimble.eu.org/pkg/vancode.md)
+- [vancode >= 0.5.3](https://nimble.eu.org/pkg/vancode.md)
 - [datpkgr >= 0.1.9](https://nimble.eu.org/pkg/datpkgr.md)
 - [semver >= 1.2.3](https://nimble.eu.org/pkg/semver.md)
 - [dynasm >= 0.1.0](https://nimble.eu.org/pkg/dynasm.md)
 - [openparser >= 0.3.10](https://nimble.eu.org/pkg/openparser.md)
 - [voodoo >= 0.2.3](https://nimble.eu.org/pkg/voodoo.md)
 - [marvdown >= 0.2.4](https://nimble.eu.org/pkg/marvdown.md)
-- [supranim](https://nimble.eu.org/pkg/supranim.md)
 - [blackpaper >= 0.2.0](https://nimble.eu.org/pkg/blackpaper.md)
 - [nimcypher >= 0.2.5](https://nimble.eu.org/pkg/nimcypher.md)
 - [twofa >= 0.1.0](https://nimble.eu.org/pkg/twofa.md)
 - [powpow >= 0.2.2](https://nimble.eu.org/pkg/powpow.md)
+- [db\_connector >= 0.1.0](https://nimble.eu.org/pkg/db_connector.md)
 - [chopchop >= 0.1.0](https://nimble.eu.org/pkg/chopchop.md)
 - [chachachat >= 0.1.0](https://nimble.eu.org/pkg/chachachat.md)
 - [bigints >= 1.0.0](https://nimble.eu.org/pkg/bigints.md)
-- [flysystem >= 0.2.2](https://nimble.eu.org/pkg/flysystem.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/dfkup/dependents.json)
 
@@ -58,7 +57,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[dfkup](https://nimble.eu.org/pkg/dfkup.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-25 | 0
+[dfkup](https://nimble.eu.org/pkg/dfkup.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-26 | 0
 [bali](https://nimble.eu.org/pkg/bali.md) | #jit | 0.8.3 | >= 2.2.0 | LGPL-3.0 | 2026-03-05 | 0
 [nim](https://nimble.eu.org/pkg/nim.md) | #compiler | — | — | MIT | 2026-12-26 | 0
 [nim\_tcc](https://nimble.eu.org/pkg/nim_tcc.md) | #jit | — | >= 2.2.6 | MIT | 2026-03-25 | 0
@@ -138,7 +137,6 @@ usage: dfkup <command> [args] [options]
 
 Scripting
   run <script>            run a .dfkup/.kup script
-  exec <code>             execute dfkup code inline
   conf [command]          run a config.kup, optionally executing one configured command
 
 Packages

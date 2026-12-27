@@ -121,9 +121,13 @@ Isolated builds without dependencies. Not run means unknown.
 
 ## API diff
 
-0.4.10 → devel: 0 added, 0 removed, 1 changed. [0.4.10](https://nimble.eu.org/docs/openparser/0.4.10/index.md) → [devel](https://nimble.eu.org/docs/openparser/devel/index.md)
+0.4.10 → devel: 31 added, 0 removed, 4 changed. [0.4.10](https://nimble.eu.org/docs/openparser/0.4.10/index.md) → [devel](https://nimble.eu.org/docs/openparser/devel/index.md)
 
 ```diff
+- src/openparser/toml.nim: proc parseHook[N: static[int]; T](p: var TomlParser, v: var array[N, T])
++ src/openparser/toml.nim: proc parseHook[N, T](p: var TomlParser, v: var array[N, T])
+- src/openparser/xml.nim: proc parseHook[N: static[int]; T](p: var XmlParser, v: var array[N, T])
++ src/openparser/xml.nim: proc parseHook[N, T](p: var XmlParser, v: var array[N, T])
 - src/openparser/yaml.nim: type YamlToken = ref object
   kind*: YamlTokenKind
   value*: string
@@ -143,4 +147,37 @@ Isolated builds without dependencies. Not run means unknown.
   vpos*: int
   vlen*: int
   id*: int
+- src/openparser/yaml.nim: proc parseHook[N: static[int]; T](p: var YamlParser, v: var array[N, T])
++ src/openparser/yaml.nim: proc parseHook[N, T](p: var YamlParser, v: var array[N, T])
++ src/openparser/json.nim: proc dumpHook[T](s: var string, arr: seq[T])
++ src/openparser/json.nim: proc parseHook(parser: var JsonParser, v: var JsonNode)
++ src/openparser/json.nim: proc parseHook[T: distinct](parser: var JsonParser, v: var T)
++ src/openparser/json.nim: proc parseHook[T](parser: var JsonParser, v: var Option[T])
++ src/openparser/toml.nim: proc parseHook(p: var TomlParser, v: var string)
++ src/openparser/toml.nim: proc parseHook(p: var TomlParser, v: var bool)
++ src/openparser/toml.nim: proc parseHook[T: Integers](p: var TomlParser, v: var T)
++ src/openparser/toml.nim: proc parseHook[T: float|float32|float64](p: var TomlParser, v: var T)
++ src/openparser/toml.nim: proc parseHook(p: var TomlParser, v: var DateTime)
++ src/openparser/toml.nim: proc parseHook[T: enum](p: var TomlParser, v: var T)
++ src/openparser/toml.nim: proc parseHook[T: distinct](p: var TomlParser, v: var T)
++ src/openparser/toml.nim: proc parseHook(p: var TomlParser, v: var char)
++ src/openparser/toml.nim: proc parseHook[T](p: var TomlParser, v: var seq[T])
++ src/openparser/toml.nim: proc parseHook[N, T](p: var TomlParser, v: var array[N, T])
++ src/openparser/toml.nim: proc parseHook[T](p: var TomlParser, v: var set[T])
++ src/openparser/toml.nim: proc parseHook[T](p: var TomlParser, v: var Option[T])
++ src/openparser/toml.nim: proc parseHook(p: var TomlParser, v: var JsonNode)
++ src/openparser/toml.nim: proc parseHook[T: tuple](p: var TomlParser, v: var T)
++ src/openparser/toml.nim: proc parseHook[K: string, V](p: var TomlParser, v: var AnyTable[K, V])
++ src/openparser/toml.nim: proc parseHook[T](p: var TomlParser, v: var CritBitTree[T])
++ src/openparser/toml.nim: proc parseHook[T: object](p: var TomlParser, v: var T)
++ src/openparser/toml.nim: proc parseHook[T: ref object](p: var TomlParser, v: var T)
++ src/openparser/xml.nim: proc parseHook[T: distinct](p: var XmlParser, v: var T)
++ src/openparser/xml.nim: proc parseHook[T](p: var XmlParser, v: var Option[T])
++ src/openparser/xml.nim: proc parseHook[N, T](p: var XmlParser, v: var array[N, T])
++ src/openparser/xml.nim: proc parseHook[T](p: var XmlParser, v: var CritBitTree[T])
++ src/openparser/xml.nim: proc parseHook(p: var XmlParser, v: var XmlNode)
++ src/openparser/yaml.nim: proc parseHook[T: Integers](p: var YamlParser, v: var T)
++ src/openparser/yaml.nim: proc parseHook[N, T](p: var YamlParser, v: var array[N, T])
++ src/openparser/yaml.nim: proc parseHook[T: object](p: var YamlParser, v: var T)
++ src/openparser/yaml.nim: proc parseHook(p: var YamlParser, v: var JsonNode)
 ```

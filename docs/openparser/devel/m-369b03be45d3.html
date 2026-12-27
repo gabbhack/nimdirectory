@@ -79,16 +79,16 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-369b03be45d3.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-369b03be45d3.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-369b03be45d3.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-369b03be45d3.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-369b03be45d3.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>3</small></li><li><a href="#kind-proc">Procedures</a><small>7</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/diff/lines</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim">View source ↗</a></p>
+    <article><h1>openparser/diff/lines</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>3</small></h2>
       <div class="docs-entry" id="s-3c003dec6f80">
-        <div><a href="#s-3c003dec6f80">LineSpan</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L28">Source ↗</a></div>
+        <div><a href="#s-3c003dec6f80">LineSpan</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L28">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LineSpan</span> = <span class="hljs-keyword">object</span>
   byteStart*: <span class="hljs-type">int</span>
   contentLen*: <span class="hljs-type">int</span>
@@ -100,7 +100,7 @@
 renderer can reproduce the file byte for byte and annotate a missing
 final newline without re-inspecting the source.</div>
       </div><div class="docs-entry" id="s-bb02b77cb9d9">
-        <div><a href="#s-bb02b77cb9d9">LineIndex</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L39">Source ↗</a></div>
+        <div><a href="#s-bb02b77cb9d9">LineIndex</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LineIndex</span> = <span class="hljs-keyword">object</span>
   view*: <span class="hljs-type">ByteView</span>
   lines*: <span class="hljs-type">seq</span>[<span class="hljs-type">LineSpan</span>]
@@ -115,14 +115,14 @@ the index borrows that view. Cost is one <code><span class="hljs-type">LineSpan<
 of one <code><span class="hljs-type">string</span></code> per line, and the index stays valid exactly as long as
 its view does.</div>
       </div><div class="docs-entry" id="s-b56880ac4feb">
-        <div><a href="#s-b56880ac4feb">LineTables</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L53">Source ↗</a></div>
+        <div><a href="#s-b56880ac4feb">LineTables</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LineTables</span> = <span class="hljs-keyword">object</span>
   a*: <span class="hljs-type">LineIndex</span>
   b*: <span class="hljs-type">LineIndex</span></code></pre>
         <div class="docs-description">Both inputs indexed at once: the shape the diff core consumes.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>7</small></h2>
       <div class="docs-entry" id="s-23a8ad19ca34">
-        <div><a href="#s-23a8ad19ca34">indexLines</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L58">Source ↗</a></div>
+        <div><a href="#s-23a8ad19ca34">indexLines</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L58">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> indexLines(v: <span class="hljs-type">ByteView</span>, sniff = <span class="hljs-type">DiffBinarySniff</span>): <span class="hljs-type">LineIndex</span></code></pre>
         <div class="docs-description">Scan a view once, recording a <code><span class="hljs-type">LineSpan</span></code> per line.
 
@@ -130,20 +130,20 @@ The table is sized from a byte heuristic rather than grown a line at a
 time. Text lines average tens of bytes, so <code>bytes / <span class="hljs-number">32</span></code> is a close first
 guess and one allocation usually covers the whole file.</div>
       </div><div class="docs-entry" id="s-c699fb72f94a">
-        <div><a href="#s-c699fb72f94a">lineCount</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L105">Source ↗</a></div>
+        <div><a href="#s-c699fb72f94a">lineCount</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L105">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> lineCount(ix: <span class="hljs-type">LineIndex</span>): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-fb594fed7ed1">
-        <div><a href="#s-fb594fed7ed1">isLastUnterminated</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L107">Source ↗</a></div>
+        <div><a href="#s-fb594fed7ed1">isLastUnterminated</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L107">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isLastUnterminated(ix: <span class="hljs-type">LineIndex</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Whether the final line lacks a terminator, the only case worth
 annotating in the output.</div>
       </div><div class="docs-entry" id="s-549a36f43b88">
-        <div><a href="#s-549a36f43b88">eolOf</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L112">Source ↗</a></div>
+        <div><a href="#s-549a36f43b88">eolOf</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L112">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> eolOf(ix: <span class="hljs-type">LineIndex</span>, idx: <span class="hljs-type">int</span>): <span class="hljs-type">DiffEol</span></code></pre>
         <div class="docs-description">Terminator style of line <code>idx</code>, or <code>eolNone</code> when out of range.</div>
       </div><div class="docs-entry" id="s-7f2f4512fbf9">
-        <div><a href="#s-7f2f4512fbf9">linesEqual</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L116">Source ↗</a></div>
+        <div><a href="#s-7f2f4512fbf9">linesEqual</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L116">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> linesEqual(a: <span class="hljs-type">LineIndex</span>, aIdx: <span class="hljs-type">int</span>, b: <span class="hljs-type">LineIndex</span>, bIdx: <span class="hljs-type">int</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Whether two lines are identical in content *and* termination.
 
@@ -158,7 +158,7 @@ copied into strings merely to be tested. Indices are bounds-checked
 because a caller deep in a recursion can legitimately arrive at a range
 where one side is exhausted.</div>
       </div><div class="docs-entry" id="s-11d5377c5b15">
-        <div><a href="#s-11d5377c5b15">contentOf</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L137">Source ↗</a></div>
+        <div><a href="#s-11d5377c5b15">contentOf</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L137">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> contentOf(ix: <span class="hljs-type">LineIndex</span>, idx: <span class="hljs-type">int</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Copy one line&#39;s content as a <code><span class="hljs-type">string</span></code>.
 
@@ -166,7 +166,7 @@ Only for keys that must outlive the borrow, namely the patience and
 histogram anchor tables. Comparing lines never goes through here, since
 that is the one allocation this design is built to avoid.</div>
       </div><div class="docs-entry" id="s-9374b029966d">
-        <div><a href="#s-9374b029966d">keyOf</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/diff/lines.nim#L146">Source ↗</a></div>
+        <div><a href="#s-9374b029966d">keyOf</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/diff/lines.nim#L146">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> keyOf(ix: <span class="hljs-type">LineIndex</span>, idx: <span class="hljs-type">int</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Line content plus a terminator marker, as a hashable key.
 
@@ -180,7 +180,7 @@ unambiguous for any content at all, and keeps <code>keyOf</code> agreeing with
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

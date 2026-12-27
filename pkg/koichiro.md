@@ -2,9 +2,9 @@
 
 > Annotation-driven static memory-safety checker for C and C++.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
 
-[Repository](https://github.com/puffball1567/koichiro) · [Manifest](https://github.com/puffball1567/koichiro/blob/HEAD/koichiro.nimble)
+[Repository](https://github.com/puffball1567/koichiro)
 
 ## Installation
 
@@ -14,12 +14,9 @@ Nimble: `nimble install koichiro` · Atlas: `atlas use koichiro`
 
 - License: Apache-2.0
 - Owner: puffball1567
-- Author: puffball1567
-- Stable release: v0.5.6
-- Latest tag: v0.5.6
-- Development manifest: 0.5.6
-- Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-25
+- Stable release: v0.6.1
+- Latest tag: v0.6.1
+- Last commit date: 2026-12-26
 - Stars: 5
 - Documentation: unavailable
 
@@ -29,8 +26,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [nim >= 2.2.0](https://nimble.eu.org/pkg/nim.md)
-- [checksums >= 0.2.2](https://nimble.eu.org/pkg/checksums.md)
+Manifest unavailable.
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/koichiro/dependents.json)
 
@@ -44,7 +40,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.5.6 | >= 2.2.0 | Apache-2.0 | 2026-12-25 | 0
+[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.6.1 | — | Apache-2.0 | 2026-12-26 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #c | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [nimalyzer](https://nimble.eu.org/pkg/nimalyzer.md) | #cli | — | >= 1.6.10 | BSD-3-Clause | 2026-12-15 | 0
@@ -71,7 +67,7 @@ looks like, and repeats until the checks report nothing. Memory safety becomes p
 agent's write loop rather than a review after the fact, and the annotations it writes stay in
 the code as rules koichiro keeps checking.
 
-Status: v0.5.6, early development. The interfaces, the annotation vocabulary and the
+Status: v0.6.1, early development. The interfaces, the annotation vocabulary and the
 JSON output may still change.
 
 Formerly named kenbi (up to 0.3.4).

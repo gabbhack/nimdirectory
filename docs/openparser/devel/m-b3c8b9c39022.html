@@ -79,20 +79,20 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-b3c8b9c39022.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-b3c8b9c39022.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-b3c8b9c39022.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-b3c8b9c39022.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-b3c8b9c39022.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>6</small></li><li><a href="#kind-proc">Procedures</a><small>9</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/css/parser</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim">View source ↗</a></p>
+    <article><h1>openparser/css/parser</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>6</small></h2>
       <div class="docs-entry" id="s-14b176052ee2">
-        <div><a href="#s-14b176052ee2">CssTokenKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L23">Source ↗</a></div>
+        <div><a href="#s-14b176052ee2">CssTokenKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssTokenKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-ce58d61312b3">
-        <div><a href="#s-ce58d61312b3">CssToken</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L58">Source ↗</a></div>
+        <div><a href="#s-ce58d61312b3">CssToken</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L58">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssToken</span> = <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">CssTokenKind</span>
   value*: <span class="hljs-type">string</span>
@@ -100,7 +100,7 @@
   spaceBefore*: <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-893763a8665e">
-        <div><a href="#s-893763a8665e">CssLexer</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L69">Source ↗</a></div>
+        <div><a href="#s-893763a8665e">CssLexer</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L69">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssLexer</span> = <span class="hljs-keyword">object</span>
   input*: <span class="hljs-type">string</span>
   data*: <span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">char</span>]
@@ -110,7 +110,7 @@
         <div class="docs-description">A simple CSS lexer that tokenizes CSS input according to the
 CSS Syntax Level 3 specification.</div>
       </div><div class="docs-entry" id="s-9a8d6de5550f">
-        <div><a href="#s-9a8d6de5550f">CssPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L79">Source ↗</a></div>
+        <div><a href="#s-9a8d6de5550f">CssPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L79">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssPolicy</span> = <span class="hljs-keyword">object</span>
   allowedProperties*: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
   blockedProperties*: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
@@ -124,7 +124,7 @@ CSS Syntax Level 3 specification.</div>
   strictMode*: <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Fine-grained parsing policy for CSS validation/filtering.</div>
       </div><div class="docs-entry" id="s-76544d46aede">
-        <div><a href="#s-76544d46aede">CssParser</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L96">Source ↗</a></div>
+        <div><a href="#s-76544d46aede">CssParser</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L96">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CssParser</span> = <span class="hljs-keyword">object</span>
   lexer*: <span class="hljs-type">CssLexer</span>
   curr*, next*: <span class="hljs-type">CssToken</span>
@@ -132,16 +132,16 @@ CSS Syntax Level 3 specification.</div>
   depth*: <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-1d3a273378ce">
-        <div><a href="#s-1d3a273378ce">CSSParseError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L102">Source ↗</a></div>
+        <div><a href="#s-1d3a273378ce">CSSParseError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L102">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CSSParseError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>9</small></h2>
       <div class="docs-entry" id="s-094209dcd683">
-        <div><a href="#s-094209dcd683">error</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L107">Source ↗</a></div>
+        <div><a href="#s-094209dcd683">error</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L107">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> error(p: <span class="hljs-keyword">var</span> <span class="hljs-type">CssParser</span>, msg: <span class="hljs-type">string</span>, tok: <span class="hljs-type">CssToken</span> = p.curr)</code></pre>
         
       </div><div class="docs-entry" id="s-413efe5c7ee5">
-        <div><a href="#s-413efe5c7ee5">defaultPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L117">Source ↗</a></div>
+        <div><a href="#s-413efe5c7ee5">defaultPolicy</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L117">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> defaultPolicy: <span class="hljs-type">CssPolicy</span></code></pre>
         <div class="docs-description">Returns the default CSS policy, which allows all properties, at-rules,
 and functions, and does not limit nesting depth.
@@ -149,31 +149,31 @@ and functions, and does not limit nesting depth.
 For stricter parsing, you can create a custom policy with specific
 allowed/blocked lists and options</div>
       </div><div class="docs-entry" id="s-967a8b78b58c">
-        <div><a href="#s-967a8b78b58c">isInList</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L127">Source ↗</a></div>
+        <div><a href="#s-967a8b78b58c">isInList</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L127">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isInList(list: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>], name: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Check if a name is in a list of strings, case-insensitively.</div>
       </div><div class="docs-entry" id="s-66e13bfe602d">
-        <div><a href="#s-66e13bfe602d">isPropertyAllowed</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L134">Source ↗</a></div>
+        <div><a href="#s-66e13bfe602d">isPropertyAllowed</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L134">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isPropertyAllowed(policy: <span class="hljs-type">CssPolicy</span>, name: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Check if a property is allowed according to the policy.</div>
       </div><div class="docs-entry" id="s-9661be22ce52">
-        <div><a href="#s-9661be22ce52">isAtRuleAllowed</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L141">Source ↗</a></div>
+        <div><a href="#s-9661be22ce52">isAtRuleAllowed</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L141">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isAtRuleAllowed(policy: <span class="hljs-type">CssPolicy</span>, name: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Check if an at-rule is allowed according to the policy.</div>
       </div><div class="docs-entry" id="s-9f0751088af8">
-        <div><a href="#s-9f0751088af8">isFunctionAllowed</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L148">Source ↗</a></div>
+        <div><a href="#s-9f0751088af8">isFunctionAllowed</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L148">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isFunctionAllowed(policy: <span class="hljs-type">CssPolicy</span>, name: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Check if a function is allowed according to the policy.</div>
       </div><div class="docs-entry" id="s-72bc5c065025">
-        <div><a href="#s-72bc5c065025">validateValue</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L155">Source ↗</a></div>
+        <div><a href="#s-72bc5c065025">validateValue</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L155">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> validateValue(val: <span class="hljs-type">CssValue</span>, policy: <span class="hljs-type">CssPolicy</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Recursively check that all functions in a value are allowed.</div>
       </div><div class="docs-entry" id="s-9da60c4992e9">
-        <div><a href="#s-9da60c4992e9">nextToken</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L269">Source ↗</a></div>
+        <div><a href="#s-9da60c4992e9">nextToken</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L269">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> nextToken(l: <span class="hljs-keyword">var</span> <span class="hljs-type">CssLexer</span>): <span class="hljs-type">CssToken</span></code></pre>
         
       </div><div class="docs-entry" id="s-8a888bbea1c1">
-        <div><a href="#s-8a888bbea1c1">parseCss</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/css/parser.nim#L967">Source ↗</a></div>
+        <div><a href="#s-8a888bbea1c1">parseCss</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/css/parser.nim#L967">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseCss(input: <span class="hljs-type">string</span>, policy: <span class="hljs-type">CssPolicy</span> = defaultPolicy()): <span class="hljs-type">CssStyleSheet</span></code></pre>
         <div class="docs-description">Parse a CSS string into an AST</div>
       </div></section>
@@ -181,7 +181,7 @@ allowed/blocked lists and options</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

@@ -2,7 +2,7 @@
 
 > SPHINCS⁺ stateless hash-based signature scheme
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/sphincs.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/sphincs.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_sphincs) · [Manifest](https://git.sr.ht/~ehmry/nim_sphincs/tree/HEAD/item/sphincs.nimble)
 
@@ -40,7 +40,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sphincs](https://nimble.eu.org/pkg/sphincs.md) | Selected | — | >= 0.17.3 | MIT | — | 0
-[checksums](https://nimble.eu.org/pkg/checksums.md) | #crypto | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 35
+[checksums](https://nimble.eu.org/pkg/checksums.md) | #crypto | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 34
 [nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 47
 [nimSHA2](https://nimble.eu.org/pkg/nimSHA2.md) | #crypto | — | >= 0.11.2 | MIT | 2021-09-09 | 7
 

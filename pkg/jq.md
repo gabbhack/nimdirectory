@@ -2,7 +2,7 @@
 
 > Fast JSON parser
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jq.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/jq.html)
 
 [Repository](https://github.com/alialrahahleh/fjq) · [Manifest](https://github.com/alialrahahleh/fjq/blob/HEAD/jq.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jq](https://nimble.eu.org/pkg/jq.md) | Selected | — | >= 1.6.6 | BSD-3-Clause | 2022-09-18 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [jsony](https://nimble.eu.org/pkg/jsony.md) | #json | 1.1.6 | >= 1.4.0 | MIT | 2026-10-28 | 44
 [nimhuml](https://nimble.eu.org/pkg/nimhuml.md) | #json | v0.2.0 | >= 2.0.0 | MIT | 2026-03-15 | 0
 

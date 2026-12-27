@@ -2,7 +2,7 @@
 
 > Command line argument parser in the form commonly used in ordinary shell.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/shellopt.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/shellopt.html)
 
 [Repository](https://github.com/uga-rosa/shellopt.nim) · [Manifest](https://github.com/uga-rosa/shellopt.nim/blob/HEAD/shellopt.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [shellopt](https://nimble.eu.org/pkg/shellopt.md) | Selected | — | >= 1.6.6 | MIT | 2022-07-27 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [clapfn](https://nimble.eu.org/pkg/clapfn.md) | #cli | — | >= 1.2.0 | MIT | 2026-07-06 | 1
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #cli | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 

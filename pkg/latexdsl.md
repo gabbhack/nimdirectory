@@ -2,7 +2,7 @@
 
 > A DSL to generate LaTeX from Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/latexdsl.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/latexdsl.html)
 
 [Repository](https://github.com/Vindaar/LatexDSL) · [Manifest](https://github.com/Vindaar/LatexDSL/blob/HEAD/latexdsl.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [latexdsl](https://nimble.eu.org/pkg/latexdsl.md) | Selected | — | >= 1.4.0 | MIT | 2026-02-20 | 1
-[nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | #dsl | v0.5.4 | >= 2.2.4 | MIT | 2026-12-19 | 0
+[nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | #dsl | v0.5.4 | >= 2.2.4 | MIT | 2026-12-26 | 0
 [rosencrantz](https://nimble.eu.org/pkg/rosencrantz.md) | #dsl | — | >= 0.19.0 | MIT | 2020-01-17 | 1
 [jester](https://nimble.eu.org/pkg/jester.md) | #dsl | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 

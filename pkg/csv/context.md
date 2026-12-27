@@ -2,7 +2,7 @@
 
 > Library for parsing, stringifying, reading, and writing CSV (comma separated value) files
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/csv.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/csv.html)
 
 [Repository](https://github.com/achesak/nim-csv) · [Manifest](https://github.com/achesak/nim-csv/blob/HEAD/csv.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [csv](https://nimble.eu.org/pkg/csv.md) | Selected | — | — | MIT | 2018-08-20 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #csv | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #csv | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [tabby](https://nimble.eu.org/pkg/tabby.md) | #csv | 0.6.0 | >= 1.6.0 | MIT | 2026-05-25 | 0
 [csvtable](https://nimble.eu.org/pkg/csvtable.md) | #csv | — | >= 0.18.1 | MIT | 2020-04-15 | 0
 

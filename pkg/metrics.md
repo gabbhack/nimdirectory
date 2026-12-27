@@ -2,7 +2,7 @@
 
 > Nim metrics client library supporting the Prometheus monitoring toolkit
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/metrics.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/metrics.html)
 
 [Repository](https://github.com/status-im/nim-metrics) · [Manifest](https://github.com/status-im/nim-metrics/blob/HEAD/metrics.nimble)
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [metrics](https://nimble.eu.org/pkg/metrics.md) | Selected | v0.2.3 | >= 2.0.6 | Apache-2.0 | 2026-12-23 | 7
-[promlite](https://nimble.eu.org/pkg/promlite.md) | #metrics | v0.3.1 | >= 2.2.12 | MIT | 2026-12-24 | 0
+[promlite](https://nimble.eu.org/pkg/promlite.md) | #metrics | v0.3.1 | >= 2.2.12 | MIT | 2026-12-26 | 0
 [statsd\_client](https://nimble.eu.org/pkg/statsd_client.md) | #metrics | — | >= 0.15.2 | LGPLv3 | 2019-04-26 | 0
 [prometheus](https://nimble.eu.org/pkg/prometheus.md) | #metrics | — | >= 0.19.4 | MIT | 2020-07-23 | 0
 

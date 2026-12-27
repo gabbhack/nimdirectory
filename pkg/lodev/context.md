@@ -2,7 +2,7 @@
 
 > Simple reverse proxy server for local development.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/lodev.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/lodev.html)
 
 **Archived repository.**
 
@@ -22,7 +22,7 @@ Nimble: `nimble install lodev` · Atlas: `atlas use lodev`
 - Development manifest: 0.1.4
 - Requires Nim: >= 1.6.6
 - Last commit date: 2026-11-17
-- Stars: 27
+- Stars: 26
 - Documentation: unavailable
 
 Tags: [cert](https://nimble.eu.org/categories/cert.md), [ca](https://nimble.eu.org/categories/ca.md), [dns](https://nimble.eu.org/categories/dns.md), [server](https://nimble.eu.org/categories/server.md), [proxy](https://nimble.eu.org/categories/proxy.md), [https](https://nimble.eu.org/categories/https.md), [developer-tools](https://nimble.eu.org/categories/developer-tools.md)

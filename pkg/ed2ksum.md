@@ -2,7 +2,7 @@
 
 > ED2Ksum hash calculation
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ed2ksum.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/ed2ksum.html)
 
 [Repository](https://github.com/Infinoid/ed2ksum.nim) · [Manifest](https://github.com/Infinoid/ed2ksum.nim/blob/HEAD/ed2ksum.nimble) · [Website](https://github.com/infinoid/ed2ksum.nim)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ed2ksum](https://nimble.eu.org/pkg/ed2ksum.md) | Selected | 1.0.0 | >= 2.2.0 | MIT | 2025-03-19 | 0
-[checksums](https://nimble.eu.org/pkg/checksums.md) | #hash | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 35
+[checksums](https://nimble.eu.org/pkg/checksums.md) | #hash | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 34
 [blake3](https://nimble.eu.org/pkg/blake3.md) | #hash | — | >= 2.0.0 | MIT | 2026-08-14 | 0
 [blake2](https://nimble.eu.org/pkg/blake2.md) | #hash | — | — | CC0 | 2026-02-10 | 0
 

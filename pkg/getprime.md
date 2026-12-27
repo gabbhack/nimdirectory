@@ -2,7 +2,7 @@
 
 > Generate random prime numbers, and do prime number tests. Note: don't support prime numbers larger than approximately 3037000499 (sqrt(int.high)).
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/getprime.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/getprime.html)
 
 [Repository](https://github.com/therebe4/getprime) · [Manifest](https://github.com/therebe4/getprime/blob/HEAD/getprime.nimble) · [Website](https://github.com/xjzh123/getprime)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [getprime](https://nimble.eu.org/pkg/getprime.md) | Selected | — | >= 1.0.0 | MIT | 2023-09-23 | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #math | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #math | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [statistical\_tests](https://nimble.eu.org/pkg/statistical_tests.md) | #math | — | >= 2.0.0 | Apache-2.0 License | 2026-08-02 | 0
 [sysrandom](https://nimble.eu.org/pkg/sysrandom.md) | #random | — | >= 0.16.0 | BSD-3-Clause | 2018-10-03 | 2
 

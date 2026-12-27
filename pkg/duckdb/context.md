@@ -2,7 +2,7 @@
 
 > Bindings for DuckDB analytical database
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/duckdb.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/duckdb.html)
 
 [Repository](https://github.com/nimbase/duckdb-nim) · [Manifest](https://github.com/nimbase/duckdb-nim/blob/HEAD/duckdb.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [duckdb](https://nimble.eu.org/pkg/duckdb.md) | Selected | — | >= 2.2.0 | MIT | 2026-10-22 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #sql | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #sql | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [ormin](https://nimble.eu.org/pkg/ormin.md) | #db | — | >= 2.0.0 | MIT | 2026-10-22 | 1
 [nio](https://nimble.eu.org/pkg/nio.md) | #sql | 0.8.0 | >= 1.6.12 | MIT | 2026-12-21 | 2
 

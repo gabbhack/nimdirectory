@@ -2,7 +2,7 @@
 
 > Library to build command-line interfaces.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/climate.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/climate.html)
 
 [Repository](https://github.com/moigagoo/climate) · [Manifest](https://github.com/moigagoo/climate/blob/HEAD/climate.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [climate](https://nimble.eu.org/pkg/climate.md) | Selected | — | >= 1.6.2 | MIT | 2025-10-30 | 2
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #cli | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #cli | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 

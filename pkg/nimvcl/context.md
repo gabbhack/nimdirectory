@@ -2,7 +2,7 @@
 
 > Delphi VCL-style UI library for Nim, drawn with SDL3
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
 
 [Repository](https://github.com/Vyrnexis/nimvcl) · [Manifest](https://github.com/Vyrnexis/nimvcl/blob/HEAD/nimvcl.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install nimvcl` · Atlas: `atlas use nimvcl`
 - License: MIT
 - Owner: Vyrnexis
 - Author: Vyrnexis
-- Latest tag: v0.10.1
-- Development manifest: 0.10.1
+- Latest tag: v0.11.1
+- Development manifest: 0.11.1
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-25
+- Last commit date: 2026-12-27
 - Stars: 27
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-25 | 1
+[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-27 | 1
 [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md) | #gui | v0.5.4 | >= 2.4.2 | MIT | 2026-12-21 | 0
 [sdl3\_nim](https://nimble.eu.org/pkg/sdl3_nim.md) | #sdl3 | — | >= 2.0.16 | MIT | 2026-12-21 | 2
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
@@ -65,14 +65,22 @@ events, actions, menus, and a form macro that works like a .dfm checked by
 the compiler. Forms can also live in text form files, in NIF (.nif),
 which is what the visual designer edits.
 
-Status: version 0.10.1. The API can still change before 1.0; see the
+Status: version 0.11.1. The API can still change before 1.0; see the
 Component Reference and
 changelog. Source: https://github.com/Vyrnexis/nimvcl.
 
 The companion IDE, a Delphi 7-style RAD environment with a visual form designer
 built on nimvcl, is NimRAD.
 
-Run the gallery yourself: nim c -r examples/showcase.nim.
+Data binding | Grid editors in the dark theme
+
+ | 
+
+Code completion | Custom painting
+
+ | 
+
+Browse all 12 showcase pages or run nim c -r examples/showcase.nim from a checkout.
 
 Features
 
@@ -102,15 +110,18 @@ SpinEdit, FloatSpinEdit, FileNameEdit, DirectoryEdit, DateEdit, CalendarView,
 ComboBox, ListBox, CheckListBox, RadioGroup, CheckGroup, ListView, TreeView,
 DrawGrid and StringGrid, TrackBar, ProgressBar, BusyIndicator, Toast,
 ScrollBar, ScrollBox, Splitter, StatusBar, ToolBar, PageControl and
-TabControl, FlowPanel, GridPanel, PaintBox, Image, Shape, SimpleChart,
+TabControl, FlowPanel, GridPanel, PaintBox, ImageControl, Shape, SimpleChart,
 RichView (with parseMarkdown), Bevel, live-linked Frame, and non-visual
-DataModule.
+DataModule. New in 0.11.0: LinkLabel, SearchEdit, ShortcutEdit, MaskEdit,
+TimeEdit, RangeSlider, ValueListEditor, ShellTreeView, ShellListView,
+TaskDialog, PrintDialog, and the non-visual Printer, FormStorage, DataSource
+and Validator.
 
 - CodeEdit: a source code editor with a gutter (line numbers, fold markers,
 breakpoint and bookmark icons), built-in Nim, JSON, XML, HTML, CSS and
 Markdown syntax highlighting that follows the theme, code folding, bracket
-matching, a find and replace bar, auto-indent and a buffer that opens a
-100 MB file in about a second.
+matching, completion, word wrap, a minimap, and a find and replace bar.
+File handling covers UTF-8, UTF-16 and legacy encodings.
 CodeEdit also has sticky scroll (the headers of the enclosing blocks stay
 pinned at the top), and DiffView shows two texts side by side with shared
 scrolling, syntax colours and highlighted word changes.
@@ -128,7 +139,7 @@ buttons, check boxes and shortcuts.
 
 - Desktop integration: TrayIcon (native Linux StatusNotifierItem + dbusmenu
 with submenus, per-item icons and left-click, plus SDL3 fallback), Notifier
-(Linux D-Bus org.freedesktop.Notifications with dynamic libdbus-1),
+(D-Bus on Linux, toasts on Windows, plain banners on macOS),
 Application.appId, Application.stayAliveWhenHidden, and
 Form.bringToFront with optional XDG activation token.
 
@@ -195,7 +206,8 @@ ok.align = alBottom
 ok.onClick = proc(sender: Control) = showMessage("Hello")
 Application.run(form)
 
-import nimvcl brings in everything. Single modules can be imported instead
+The umbrella import includes the standard controls. For the Object Inspector,
+also import nimvcl/controls/inspector. Single modules can be imported instead
 (nimvcl/controls/listbox, ...) for faster builds; nimvcl/prelude is the
 small set that handler code needs (forms, dialogs, colours, timers, clipboard),
 see Imports and the prelude.
@@ -246,7 +258,7 @@ driver cannot create windows, so use SDL_VIDEO_DRIVER=dummy there (what
 CI does; scripts/test.sh keeps a driver you already set).
 
 - Verified on Windows 11: native file dialogs and HiDPI scaling (100–150%).
-Not yet verified: clipboard, IME and popup windows on Windows, and all GUI
+Not yet verified: IME and popup windows on Windows, and all GUI
 checks on macOS.
 
 - Install SDL3, SDL3_ttf and SDL3_image:
@@ -267,15 +279,16 @@ Documentation
 Start at the documentation index.
 
 The online Component Reference lists every
-registered class with live light and dark screenshots, properties, events and an
-example. It is generated from the property registry; build it locally into
-build/docs_site with nimble gendocs.
+registered class with properties, events and runnable examples in both the
+form DSL and imperative Nim. Visual controls have light and dark previews.
+Run nimble gendocs and open build/docs_site/index.html to browse it locally.
 
 - Getting started: install, first window, tests.
 
 - Guide: application and forms,
 layout,
 events and input,
+drag and drop,
 actions,
 threads and timers,
 painting, theming,
@@ -285,15 +298,16 @@ the form macro,
 form files and the property registry,
 docking, design mode.
 
-- Components: one page each, from Label to
-TreeView; see the
-component list.
+- Component guides cover common properties,
+keyboard behaviour and working with related controls.
 
-- Every module starts with a comment that documents its behaviour.
+- Filter a list by name and price
+combines SearchEdit, RangeSlider and ListBox.
 
 Demos
 
-nim c -r examples/settings_demo.nim   # a preferences app using (nearly) every control
+nim c -r examples/settings_demo.nim   # a preferences app with multiple pages
+nim c -r examples/core_demo.nim       # custom controls, focus, timers and a modal form
 nim c -r examples/std_demo.nim        # the standard controls
 nim c -r examples/menu_demo.nim       # menus, popups, hints
 nim c -r examples/controls_demo.nim   # basic controls
@@ -309,7 +323,10 @@ nim c -r examples/nif_demo.nim        # a form loaded from a .nif file at compil
 nim c -r examples/designer_demo.nim   # design mode on a form
 nim c -r examples/dock_demo.nim       # docking: split, tab and float panels
 nim c -r examples/pickers_demo.nim    # colour picker, swatch grid, colour and font dialogs
+nim c -r examples/canvas_demo.nim     # drawing on a Canvas
+nim c -r examples/crud_demo.nim       # 100,000 customers in a ListView, with an edit form
 nim c -r examples/diff_demo.nim       # side-by-side DiffView with change navigation
+nim c -r examples/window_demo.nim     # errors, links, wait cursor, full screen, opacity, dropped files and text
 nim c -r examples/tray_demo.nim       # tray icon (ImageList + PopupMenu), notifications, ToggleSwitch, SegmentedControl, RichView
 nim c -r examples/showcase.nim        # the component gallery
 

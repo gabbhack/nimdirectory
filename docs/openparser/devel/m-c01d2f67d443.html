@@ -79,34 +79,34 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-c01d2f67d443.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-c01d2f67d443.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-c01d2f67d443.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-c01d2f67d443.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-c01d2f67d443.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-proc">Procedures</a><small>5</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/qr/aqr</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/aqr.nim">View source ↗</a></p>
+    <article><h1>openparser/qr/aqr</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/aqr.nim">View source ↗</a></p>
     
     
     <section id="kind-proc"><h2>Procedures <small>5</small></h2>
       <div class="docs-entry" id="s-da254b8e7029">
-        <div><a href="#s-da254b8e7029">aqrOuterSize</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/aqr.nim#L40">Source ↗</a></div>
+        <div><a href="#s-da254b8e7029">aqrOuterSize</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/aqr.nim#L40">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> aqrOuterSize(coreSize: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Total side length of an AQR symbol whose core has <code>coreSize</code> modules.</div>
       </div><div class="docs-entry" id="s-949b633908cd">
-        <div><a href="#s-949b633908cd">encodeAqr</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/aqr.nim#L69">Source ↗</a></div>
+        <div><a href="#s-949b633908cd">encodeAqr</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/aqr.nim#L69">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodeAqr(mainPayload: <span class="hljs-type">string</span>, ringPayload: <span class="hljs-type">string</span>, ec = ecMedium, version = <span class="hljs-number">0</span>): <span class="hljs-type">QrMatrix</span> <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-c6a972ada09c">
-        <div><a href="#s-c6a972ada09c">readAqrRing</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/aqr.nim#L151">Source ↗</a></div>
+        <div><a href="#s-c6a972ada09c">readAqrRing</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/aqr.nim#L151">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readAqrRing(m: <span class="hljs-type">QrMatrix</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.raises: [QrError].}</span></code></pre>
         <div class="docs-description">Recovers the ring payload of an AQR symbol produced by this module.
 Returns &quot;&quot; when no consistent ring is found.</div>
       </div><div class="docs-entry" id="s-752b091117cf">
-        <div><a href="#s-752b091117cf">aqrCore</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/aqr.nim#L161">Source ↗</a></div>
+        <div><a href="#s-752b091117cf">aqrCore</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/aqr.nim#L161">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> aqrCore(m: <span class="hljs-type">QrMatrix</span>): <span class="hljs-type">QrMatrix</span> <span class="hljs-meta">{.raises: [QrError].}</span></code></pre>
         <div class="docs-description">Crops the Model 2 core out of an AQR symbol so it can be passed to
 <code>decodeQrMatrix</code>.</div>
       </div><div class="docs-entry" id="s-823cfbea1097">
-        <div><a href="#s-823cfbea1097">decodeAqrCore</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/qr/aqr.nim#L174">Source ↗</a></div>
+        <div><a href="#s-823cfbea1097">decodeAqrCore</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/qr/aqr.nim#L174">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodeAqrCore(m: <span class="hljs-type">QrMatrix</span>): <span class="hljs-type">QrDecodeResult</span> <span class="hljs-meta">{.raises: [QrError].}</span></code></pre>
         <div class="docs-description">Decodes the Model 2 core of an AQR symbol.</div>
       </div></section>
@@ -114,7 +114,7 @@ Returns &quot;&quot; when no consistent ring is found.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

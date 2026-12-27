@@ -2,7 +2,7 @@
 
 > Nim binding to libfswatch
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/libfswatch.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/libfswatch.html)
 
 [Repository](https://github.com/paul-nameless/nim-fswatch) · [Manifest](https://github.com/paul-nameless/nim-fswatch/blob/HEAD/libfswatch.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [libfswatch](https://nimble.eu.org/pkg/libfswatch.md) | Selected | — | >= 1.0.6 | MIT | 2020-04-28 | 0
-[flysystem](https://nimble.eu.org/pkg/flysystem.md) | #fs | — | >= 2.0.0 | MIT | 2026-11-19 | 7
+[flysystem](https://nimble.eu.org/pkg/flysystem.md) | #fs | — | >= 2.0.0 | MIT | 2026-11-19 | 6
 [watchout](https://nimble.eu.org/pkg/watchout.md) | #fswatch | — | >= 2.0.0 | MIT | 2026-09-29 | 2
 [find](https://nimble.eu.org/pkg/find.md) | #fs | — | >= 2.0.0 | MIT | 2026-08-07 | 0
 

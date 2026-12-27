@@ -79,26 +79,26 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-98fbe39705a0.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-98fbe39705a0.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-98fbe39705a0.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-98fbe39705a0.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-98fbe39705a0.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>6</small></li><li><a href="#kind-proc">Procedures</a><small>9</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/gettext/mo</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim">View source ↗</a></p>
+    <article><h1>openparser/gettext/mo</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>6</small></h2>
       <div class="docs-entry" id="s-465ab7c89006">
-        <div><a href="#s-465ab7c89006">MoParseError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L4">Source ↗</a></div>
+        <div><a href="#s-465ab7c89006">MoParseError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L4">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MoParseError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         
       </div><div class="docs-entry" id="s-6bea7ce34adc">
-        <div><a href="#s-6bea7ce34adc">MoSpan</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L6">Source ↗</a></div>
+        <div><a href="#s-6bea7ce34adc">MoSpan</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L6">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MoSpan</span> = <span class="hljs-keyword">object</span>
   a*: <span class="hljs-type">int</span>
   b*: <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-a19c8d654a80">
-        <div><a href="#s-a19c8d654a80">MoMessage</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L10">Source ↗</a></div>
+        <div><a href="#s-a19c8d654a80">MoMessage</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L10">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MoMessage</span> = <span class="hljs-keyword">object</span>
   msgctxt*: <span class="hljs-type">MoSpan</span>
   msgid*: <span class="hljs-type">MoSpan</span>
@@ -106,7 +106,7 @@
   forms*: <span class="hljs-type">seq</span>[<span class="hljs-type">MoSpan</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-3feb5903043c">
-        <div><a href="#s-3feb5903043c">MoCatalog</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L16">Source ↗</a></div>
+        <div><a href="#s-3feb5903043c">MoCatalog</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L16">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MoCatalog</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   mf*: <span class="hljs-type">MemFile</span>
   data*: <span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">char</span>]
@@ -123,7 +123,7 @@
   index*: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">int</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-c039b56ac23a">
-        <div><a href="#s-c039b56ac23a">MoCompiledMessage</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L230">Source ↗</a></div>
+        <div><a href="#s-c039b56ac23a">MoCompiledMessage</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L230">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MoCompiledMessage</span> = <span class="hljs-keyword">object</span>
   msgctxt*: <span class="hljs-type">string</span>
   msgid*: <span class="hljs-type">string</span>
@@ -131,7 +131,7 @@
   forms*: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-d208ae1ab9ea">
-        <div><a href="#s-d208ae1ab9ea">MoCompiledCatalog</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L236">Source ↗</a></div>
+        <div><a href="#s-d208ae1ab9ea">MoCompiledCatalog</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L236">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MoCompiledCatalog</span> = <span class="hljs-keyword">object</span>
   headers*: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">string</span>]
   nplurals*: <span class="hljs-type">int</span>
@@ -141,39 +141,39 @@
         
       </div></section><section id="kind-proc"><h2>Procedures <small>9</small></h2>
       <div class="docs-entry" id="s-aa3f170c0621">
-        <div><a href="#s-aa3f170c0621">toString</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L42">Source ↗</a></div>
+        <div><a href="#s-aa3f170c0621">toString</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L42">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toString(cat: <span class="hljs-type">MoCatalog</span>; s: <span class="hljs-type">MoSpan</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-a04f954d4f92">
-        <div><a href="#s-a04f954d4f92">openMoCatalog</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L115">Source ↗</a></div>
+        <div><a href="#s-a04f954d4f92">openMoCatalog</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L115">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> openMoCatalog(path: <span class="hljs-type">string</span>): <span class="hljs-type">MoCatalog</span></code></pre>
         <div class="docs-description">Open and parse a GNU MO file. Throws MoParseError on failure.</div>
       </div><div class="docs-entry" id="s-19e3bc7fbd4a">
-        <div><a href="#s-19e3bc7fbd4a">close</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L187">Source ↗</a></div>
+        <div><a href="#s-19e3bc7fbd4a">close</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L187">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> close(cat: <span class="hljs-keyword">var</span> <span class="hljs-type">MoCatalog</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-89330e356b8b">
-        <div><a href="#s-89330e356b8b">translate</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L196">Source ↗</a></div>
+        <div><a href="#s-89330e356b8b">translate</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L196">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> translate(cat: <span class="hljs-type">MoCatalog</span>; msgid: <span class="hljs-type">string</span>; msgctxt = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-280f4d465a46">
-        <div><a href="#s-280f4d465a46">form</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L206">Source ↗</a></div>
+        <div><a href="#s-280f4d465a46">form</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L206">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> form(cat: <span class="hljs-type">MoCatalog</span>; msgid: <span class="hljs-type">string</span>; formIdx: <span class="hljs-type">int</span>; msgctxt = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Raw form access (plural index chosen by caller).</div>
       </div><div class="docs-entry" id="s-3b972ae4b4b9">
-        <div><a href="#s-3b972ae4b4b9">compileMo</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L448">Source ↗</a></div>
+        <div><a href="#s-3b972ae4b4b9">compileMo</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L448">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> compileMo(cat: <span class="hljs-type">MoCatalog</span>): <span class="hljs-type">MoCompiledCatalog</span></code></pre>
         
       </div><div class="docs-entry" id="s-5e1e343dff5b">
-        <div><a href="#s-5e1e343dff5b">pluralIndex</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L479">Source ↗</a></div>
+        <div><a href="#s-5e1e343dff5b">pluralIndex</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L479">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> pluralIndex(cc: <span class="hljs-type">MoCompiledCatalog</span>; n: <span class="hljs-type">int</span>): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-cccfacf256be">
-        <div><a href="#s-cccfacf256be">translate</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L486">Source ↗</a></div>
+        <div><a href="#s-cccfacf256be">translate</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L486">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> translate(cc: <span class="hljs-type">MoCompiledCatalog</span>; msgid: <span class="hljs-type">string</span>; msgctxt = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-38ab3379e55e">
-        <div><a href="#s-38ab3379e55e">ntranslate</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/gettext/mo.nim#L493">Source ↗</a></div>
+        <div><a href="#s-38ab3379e55e">ntranslate</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/gettext/mo.nim#L493">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> ntranslate(cc: <span class="hljs-type">MoCompiledCatalog</span>; singular, plural: <span class="hljs-type">string</span>; n: <span class="hljs-type">int</span>; msgctxt = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span></code></pre>
         
       </div></section>
@@ -181,7 +181,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

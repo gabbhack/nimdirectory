@@ -1,6 +1,6 @@
 # library packages
 
-660 packages · 73 active GitHub repositories in 90 days · 2026-12-26 UTC
+660 packages · 72 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -14,7 +14,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [spry](https://nimble.eu.org/pkg/spry.md): A Smalltalk and Rebol inspired language implemented as an AST interpreter
 - [wNim](https://nimble.eu.org/pkg/wNim.md): Nim's Windows GUI Framework. · Nim >= 1.4.0
 - [NimData](https://nimble.eu.org/pkg/NimData.md): DataFrame API enabling fast out-of-core data analytics · Nim >= 1.0.0
-- [libp2p](https://nimble.eu.org/pkg/libp2p.md): libp2p implementation in Nim · stable v2.5.3 · Nim >= 2.2.14
+- [libp2p](https://nimble.eu.org/pkg/libp2p.md): libp2p implementation in Nim · stable v2.5.4 · Nim >= 2.2.14
 - [ui](https://nimble.eu.org/pkg/ui.md): A wrapper for libui · Nim >= 0.19.4
 - [dimscord](https://nimble.eu.org/pkg/dimscord.md): A Discord Bot & REST Library. · stable v1.8.0 · Nim >= 2.0.6
 - [docopt](https://nimble.eu.org/pkg/docopt.md): Command-line args parser based on Usage message · stable v0.6.7 · Nim >= 0.20.0
@@ -161,7 +161,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [delaunay](https://nimble.eu.org/pkg/delaunay.md): 2D Delaunay triangulations · Nim >= 1.2.0
 - [fftw3](https://nimble.eu.org/pkg/fftw3.md): Bindings to the FFTW library · stable v0.5.3 · Nim >= 1.2.0
 - [mpfit](https://nimble.eu.org/pkg/mpfit.md): A wrapper for the cMPFIT non-linear least squares fitting library · Nim >= 0.18.1
-- [pgxcrown](https://nimble.eu.org/pkg/pgxcrown.md): Build Postgres extensions in Nim. · stable v0.33.1 · Nim >= 2.0.0
+- [pgxcrown](https://nimble.eu.org/pkg/pgxcrown.md): Build Postgres extensions in Nim. · stable v0.34.0 · Nim >= 2.0.0
 - [twitter](https://nimble.eu.org/pkg/twitter.md): Low-level twitter API wrapper library for Nim. · stable 2.0.0
 - [aossoa](https://nimble.eu.org/pkg/aossoa.md): Use a Structure of Arrays like an Array of Structures · Nim >= 1.2.0
 - [d3](https://nimble.eu.org/pkg/d3.md): A D3.js wrapper for Nim · Nim >= 0.20.0
@@ -220,7 +220,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [asciitext](https://nimble.eu.org/pkg/asciitext.md): Ascii Text allows you to print large ASCII fonts for the console and for the web · Nim >= 1.2.6
 - [autotemplate](https://nimble.eu.org/pkg/autotemplate.md): Small library to automatically generate type-bound templates from files · Nim >= 1.6.0
 - [clibpp](https://nimble.eu.org/pkg/clibpp.md): Easy way to 'Mock' C++ interface
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.10 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
 - [github\_api](https://nimble.eu.org/pkg/github_api.md): Nim wrapper for the GitHub API · Nim >= 0.17.2
 - [integers](https://nimble.eu.org/pkg/integers.md): Ergonomic arbitrary precision integers wrapping GMP · Nim >= 1.6
 - [nat\_traversal](https://nimble.eu.org/pkg/nat_traversal.md): miniupnpc and libnatpmp wrapper · Nim >= 1.6.16
@@ -439,6 +439,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [joyent\_http\_parser](https://nimble.eu.org/pkg/joyent_http_parser.md): Wrapper for high performance HTTP parsing library. · Nim >= 0.17.2
 - [keycard-sdk](https://nimble.eu.org/pkg/keycard-sdk.md): Nim SDK to interact with the Status Keycard · stable 0.2.0 · Nim >= 1.6.14
 - [lis3dhtr](https://nimble.eu.org/pkg/lis3dhtr.md): Ratel library for the LIS3DHTR 3-axis accelerometer · Nim >= 1.6.10
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.2.0 · Nim >= 2.4.0
 - [nhsl](https://nimble.eu.org/pkg/nhsl.md): Nim Hessian Serialization Library encodes/decodes data into the Hessian binary protocol
 - [nshout](https://nimble.eu.org/pkg/nshout.md): Nim bindings for libshout
 - [nssh](https://nimble.eu.org/pkg/nssh.md): Pure Nim SSH client and server · Nim >= 2.2.10
@@ -485,7 +486,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [ngum](https://nimble.eu.org/pkg/ngum.md): Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI. · stable v0.4.0 · Nim >= 2.0.0
 - [nimFF](https://nimble.eu.org/pkg/nimFF.md): Farbfeld Encoder and Decoder written in Nim.
 - [nimalpm](https://nimble.eu.org/pkg/nimalpm.md): A nimrod wrapper for libalpm
-- [nimarray](https://nimble.eu.org/pkg/nimarray.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.1.2 · Nim >= 2.4.0
 - [nimbler](https://nimble.eu.org/pkg/nimbler.md): A library to help you write rest APIs · Nim >= 1.0
 - [nimfcuk](https://nimble.eu.org/pkg/nimfcuk.md): A brainfuck interpreter & compiler implemented in nim · Nim >= 1.4.2
 - [nimproj](https://nimble.eu.org/pkg/nimproj.md): Nim wrapper for the PROJ (libproj) coordinate transformation library. · stable v0.2.0 · Nim >= 2.0.0

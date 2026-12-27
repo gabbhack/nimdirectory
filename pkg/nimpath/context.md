@@ -2,7 +2,7 @@
 
 > Interface to libxml2's XPath parser
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nimpath.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimpath.html)
 
 [Repository](https://github.com/weskerfoot/NimPath) · [Manifest](https://github.com/weskerfoot/NimPath/blob/HEAD/nimpath.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimpath](https://nimble.eu.org/pkg/nimpath.md) | Selected | v0.1.10 | >= 1.6.10 | MIT | 2023-07-12 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #parser | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #parser | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [xml](https://nimble.eu.org/pkg/xml.md) | #parser | 0.1.5 | >= 1.0.4 | MIT | 2023-05-31 | 1
 [sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #parser | — | >= 2.0.0 | MIT | 2026-11-15 | 5
 

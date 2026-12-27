@@ -2,7 +2,7 @@
 
 > A loose, direct to object json parser with hooks.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/jsony.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/jsony.html)
 
 [Repository](https://github.com/treeform/jsony) · [Manifest](https://github.com/treeform/jsony/blob/HEAD/jsony.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jsony](https://nimble.eu.org/pkg/jsony.md) | Selected | 1.1.6 | >= 1.4.0 | MIT | 2026-10-28 | 44
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [json\_serialization](https://nimble.eu.org/pkg/json_serialization.md) | #json | v0.5.1 | >= 2.0.16 | Apache-2.0 | 2026-12-05 | 9
 [json\_rpc](https://nimble.eu.org/pkg/json_rpc.md) | #json | v0.8.0 | >= 2.2.14 | Apache-2.0 | 2026-12-16 | 5
 

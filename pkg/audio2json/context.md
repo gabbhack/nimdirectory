@@ -2,7 +2,7 @@
 
 > Generate sample peak data in JSON format from audio files
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/audio2json.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/audio2json.html)
 
 [Repository](https://codeberg.org/SpotlightKid/audio2json)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [audio2json](https://nimble.eu.org/pkg/audio2json.md) | Selected | — | — | MIT | — | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [audio](https://nimble.eu.org/pkg/audio.md) | #audio | — | >= 2.4.0 | MPL-2.0 | 2026-12-23 | 0
 [clap](https://nimble.eu.org/pkg/clap.md) | #audio | — | >= 2.0.2 | MIT | 2026-07-04 | 0
 

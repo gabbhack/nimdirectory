@@ -76,9 +76,11 @@ unittest2 >= 0.3.0
 
 ## API diff
 
-0.6.5 → devel: 8 added, 2 removed, 1 changed. [0.6.5](https://nimble.eu.org/docs/stew/0.6.5/index.md) → [devel](https://nimble.eu.org/docs/stew/devel/index.md)
+0.6.5 → devel: 10 added, 2 removed, 2 changed. [0.6.5](https://nimble.eu.org/docs/stew/0.6.5/index.md) → [devel](https://nimble.eu.org/docs/stew/devel/index.md)
 
 ```diff
+- stew/base58.nim: type Base58C = BTCBase58 | FLCBase58
++ stew/base58.nim: type Base58C = BTCBase58 | XRPBase58 | FLCBase58
 - stew/evalonce.nim: macro evalOnceAs(exp, alias: untyped): untyped
 + stew/evalonce.nim: macro evalOnceAs(exp: typed, alias: untyped{nkIdent}): untyped
 - stew/arraybuf.nim: template data(bParam: ArrayBuf): openArray
@@ -91,4 +93,6 @@ unittest2 >= 0.3.0
 + stew/arraybuf.nim: template find[N, T](b: ArrayBuf[N, T], item: T): int
 + stew/arraybuf.nim: template contains[N, T](b: ArrayBuf[N, T], item: T): bool
 + stew/arraybuf.nim: template `@`[N, T](b: ArrayBuf[N, T]): seq[T]
++ stew/base58.nim: type XRPBase58 = object
++ stew/base58.nim: const XRPAlphabet = newAlphabet58("rpshnaf39wBUDNEGHJKLM4PQRST7V" &
 ```

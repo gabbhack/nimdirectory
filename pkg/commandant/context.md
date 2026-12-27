@@ -2,7 +2,7 @@
 
 > Commandant is a simple to use library for parsing command line arguments. Commandant is ideal for writing terminal applications, with support for flags, options, subcommands, and custom exit options.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/commandant.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/commandant.html)
 
 [Repository](https://github.com/casey-SK/commandant) · [Manifest](https://github.com/casey-SK/commandant/blob/HEAD/commandant.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [commandant](https://nimble.eu.org/pkg/commandant.md) | Selected | 0.15.0 | >= 1.0.0 | MIT | 2021-08-15 | 1
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [argparse](https://nimble.eu.org/pkg/argparse.md) | #cli | — | >= 1.0.10 | MIT | 2024-08-16 | 22
 [easyargs](https://nimble.eu.org/pkg/easyargs.md) | #command-line | — | >= 1.16.0 | MIT | 2026-08-22 | 0
 

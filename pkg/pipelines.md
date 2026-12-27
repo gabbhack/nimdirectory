@@ -2,7 +2,7 @@
 
 > A tiny framework & language for crafting massively parallel data pipelines
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/pipelines.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/pipelines.html)
 
 [Repository](https://github.com/calebwin/pipelines) · [Manifest](https://github.com/calebwin/pipelines/blob/HEAD/pipelines.nimble) · [External documentation](https://github.com/calebwin/pipelines)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pipelines](https://nimble.eu.org/pkg/pipelines.md) | Selected | v0.1.0 | >= 0.17.2 | MIT | 2019-10-18 | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #pipeline | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-24 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #pipeline | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-26 | 1
 [nimcso](https://nimble.eu.org/pkg/nimcso.md) | #data | v0.6.6 | >= 2.0.0 | MIT | 2026-02-21 | 0
 [nimpy](https://nimble.eu.org/pkg/nimpy.md) | #python | — | >= 1.0 | MIT | 2026-12-14 | 14
 

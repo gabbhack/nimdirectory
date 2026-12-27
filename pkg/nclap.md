@@ -2,7 +2,7 @@
 
 > A simple clap-like command line argument parser written in Nim
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/nclap.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nclap.html)
 
 [Repository](https://github.com/aintea4/nclap) · [Manifest](https://github.com/aintea4/nclap/blob/HEAD/nclap.nimble) · [Website](https://github.com/AinTEAsports/nclap)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nclap](https://nimble.eu.org/pkg/nclap.md) | Selected | — | >= 2.0.4 | MIT | 2026-11-08 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md) | #cli | v0.3.3 | >= 2.2.10 | GPL-2.0-or-later | 2026-04-24 | 0
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #cli | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 

@@ -1,13 +1,13 @@
 # cli packages
 
-179 packages · 43 active GitHub repositories in 90 days · 2026-12-26 UTC
+179 packages · 43 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.4.0 · Nim >= 2.2.4
+- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.5.0 · Nim >= 2.2.4
 - [cligen](https://nimble.eu.org/pkg/cligen.md): Infer & generate command-line interface/option/argument parsers · stable 1.13.2 · Nim >= 1.4.0
 - [ttop](https://nimble.eu.org/pkg/ttop.md): Monitoring tool with historical snapshots · stable v1.8.1 · Nim >= 2.4.4
-- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.3 · Nim >= 2.0.0
+- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.4 · Nim >= 2.0.0
 - [argparse](https://nimble.eu.org/pkg/argparse.md): WIP strongly-typed argument parser with sub command support · Nim >= 1.0.10
 - [cliche](https://nimble.eu.org/pkg/cliche.md): AutoMagic CLI argument parsing is Cliche · Nim >= 1.6.0
 - [lc](https://nimble.eu.org/pkg/lc.md): A post-modern, "multi-dimensional" configurable ls/file lister · stable 0.21.5 · Nim >= 1.6.0
@@ -61,7 +61,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [update\_nimble\_version](https://nimble.eu.org/pkg/update_nimble_version.md): Cli tool to update the nimble version of a package. · Nim >= 1.6.6
 - [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md): CLI argument parser, featureful wrapper over std/parseopt · stable v0.3.3 · Nim >= 2.2.10
 - [jtr](https://nimble.eu.org/pkg/jtr.md): jtr is a commmand of JSON tree viewer with type · stable v0.2.8 · Nim >= 1.6.6
-- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.6 · Nim >= 2.2.0
+- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.6.1
 - [maze](https://nimble.eu.org/pkg/maze.md): A command and library to generate mazes · stable 1.0.0 · Nim >= 1.0.2
 - [npg](https://nimble.eu.org/pkg/npg.md): Password generator in Nim · Nim >= 1.4.2
 - [svgo](https://nimble.eu.org/pkg/svgo.md): SVG output from a shell. · stable v0.3.1 · Nim >= 1.0.6

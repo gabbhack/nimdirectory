@@ -1,6 +1,6 @@
 # python packages
 
-30 packages · 7 active GitHub repositories in 90 days · 2026-12-26 UTC
+30 packages · 7 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -18,7 +18,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [NPython](https://nimble.eu.org/pkg/NPython.md): Python interpreter implemented in Nim, supporting JS backends · stable v0.2.2 · Nim > 2.0.8
 - [pythonize](https://nimble.eu.org/pkg/pythonize.md): A higher-level wrapper for the Python Programing Language
 - [py2nim](https://nimble.eu.org/pkg/py2nim.md): Py2Nim is a tool to translate Python code to Nim. The output is human-readable Nim code, meant to be tweaked by hand after the translation process. · stable v0.1.3 · Nim >= 1.6.0
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.10 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
 - [pythonfile](https://nimble.eu.org/pkg/pythonfile.md): Wrapper of the file procedures to provide an interface as similar as possible to that of Python
 - [metar](https://nimble.eu.org/pkg/metar.md): Read metadata from jpeg and tiff images. · stable v0.1.26 · Nim >= 2.2.4
 - [pythonpathlib](https://nimble.eu.org/pkg/pythonpathlib.md): Module for working with paths that is as similar as possible to Python's pathlib

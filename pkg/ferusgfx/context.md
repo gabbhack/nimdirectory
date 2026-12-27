@@ -2,7 +2,7 @@
 
 > A high-performance graphics renderer made for web engines
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/ferusgfx.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/ferusgfx.html)
 
 **Archived repository.**
 
@@ -55,7 +55,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ferusgfx](https://nimble.eu.org/pkg/ferusgfx.md) | Selected | 1.0.23 | >= 2.0.0 | MIT | 2026-05-29 | 0
-[constantine](https://nimble.eu.org/pkg/constantine.md) | #gpu | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-07 | 0
+[constantine](https://nimble.eu.org/pkg/constantine.md) | #gpu | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [silky](https://nimble.eu.org/pkg/silky.md) | #graphics | 0.1.0 | >= 2.2.4 | MIT | 2026-12-14 | 2
 [boxy](https://nimble.eu.org/pkg/boxy.md) | #graphics | 0.7.0 | >= 1.2.2 | MIT | 2026-11-15 | 1
 

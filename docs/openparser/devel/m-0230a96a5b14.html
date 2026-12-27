@@ -79,73 +79,73 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-0230a96a5b14.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-0230a96a5b14.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-0230a96a5b14.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-0230a96a5b14.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-0230a96a5b14.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>3</small></li><li><a href="#kind-const">Constants</a><small>7</small></li><li><a href="#kind-proc">Procedures</a><small>3</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/fuzzy</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim">View source ↗</a></p>
+    <article><h1>openparser/fuzzy</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>3</small></h2>
       <div class="docs-entry" id="s-eeb3444f9513">
-        <div><a href="#s-eeb3444f9513">FuzzyMatch</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L55">Source ↗</a></div>
+        <div><a href="#s-eeb3444f9513">FuzzyMatch</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L55">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FuzzyMatch</span> = <span class="hljs-keyword">object</span>
   text*: <span class="hljs-type">string</span>
   score*: <span class="hljs-type">float32</span>
   positions*: <span class="hljs-type">seq</span>[<span class="hljs-type">int</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-7221f5b58a84">
-        <div><a href="#s-7221f5b58a84">FuzzyOptions</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L60">Source ↗</a></div>
+        <div><a href="#s-7221f5b58a84">FuzzyOptions</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L60">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FuzzyOptions</span> = <span class="hljs-keyword">object</span>
   caseSensitive*: <span class="hljs-type">bool</span>
   limit*: <span class="hljs-type">int</span>
   minScore*: <span class="hljs-type">float32</span></code></pre>
         
       </div><div class="docs-entry" id="s-0f72090007b1">
-        <div><a href="#s-0f72090007b1">FuzzyError</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L65">Source ↗</a></div>
+        <div><a href="#s-0f72090007b1">FuzzyError</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L65">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FuzzyError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">ValueError</span></code></pre>
         
       </div></section><section id="kind-const"><h2>Constants <small>7</small></h2>
       <div class="docs-entry" id="s-851d7df86123">
-        <div><a href="#s-851d7df86123">FuzzyScoreExact</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L68">Source ↗</a></div>
+        <div><a href="#s-851d7df86123">FuzzyScoreExact</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L68">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FuzzyScoreExact</span> = <span class="hljs-number">16</span>.<span class="hljs-number">0&#x27;f32</span></code></pre>
         <div class="docs-description">case-exact character hit</div>
       </div><div class="docs-entry" id="s-0b085210f0b0">
-        <div><a href="#s-0b085210f0b0">FuzzyScoreFold</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L69">Source ↗</a></div>
+        <div><a href="#s-0b085210f0b0">FuzzyScoreFold</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L69">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FuzzyScoreFold</span> = <span class="hljs-number">8</span>.<span class="hljs-number">0&#x27;f32</span></code></pre>
         <div class="docs-description">case-folded character hit</div>
       </div><div class="docs-entry" id="s-a2e9f2bf0df8">
-        <div><a href="#s-a2e9f2bf0df8">FuzzyBonusConsecutive</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L70">Source ↗</a></div>
+        <div><a href="#s-a2e9f2bf0df8">FuzzyBonusConsecutive</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L70">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FuzzyBonusConsecutive</span> = <span class="hljs-number">12</span>.<span class="hljs-number">0&#x27;f32</span></code></pre>
         <div class="docs-description">per char continuing a run</div>
       </div><div class="docs-entry" id="s-8454244375f9">
-        <div><a href="#s-8454244375f9">FuzzyBonusWordStart</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L71">Source ↗</a></div>
+        <div><a href="#s-8454244375f9">FuzzyBonusWordStart</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L71">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FuzzyBonusWordStart</span> = <span class="hljs-number">10</span>.<span class="hljs-number">0&#x27;f32</span></code></pre>
         <div class="docs-description">hit at pos 0, after a separator, camel hump</div>
       </div><div class="docs-entry" id="s-a44f542db0ef">
-        <div><a href="#s-a44f542db0ef">FuzzyPenaltyGap</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L72">Source ↗</a></div>
+        <div><a href="#s-a44f542db0ef">FuzzyPenaltyGap</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L72">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FuzzyPenaltyGap</span> = <span class="hljs-number">3</span>.<span class="hljs-number">0&#x27;f32</span></code></pre>
         <div class="docs-description">per skipped byte between hits</div>
       </div><div class="docs-entry" id="s-69465ab0cea5">
-        <div><a href="#s-69465ab0cea5">FuzzyPenaltyLeading</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L73">Source ↗</a></div>
+        <div><a href="#s-69465ab0cea5">FuzzyPenaltyLeading</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L73">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FuzzyPenaltyLeading</span> = <span class="hljs-number">1</span>.<span class="hljs-number">0&#x27;f32</span></code></pre>
         <div class="docs-description">per byte before the first hit</div>
       </div><div class="docs-entry" id="s-7a40330cd304">
-        <div><a href="#s-7a40330cd304">FuzzyUnreachable</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L216">Source ↗</a></div>
+        <div><a href="#s-7a40330cd304">FuzzyUnreachable</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L216">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FuzzyUnreachable</span> = low(<span class="hljs-type">float32</span>) / <span class="hljs-number">2&#x27;f32</span></code></pre>
         <div class="docs-description">Sentinel for &quot;no alignment ends here&quot;. Far enough below any real score
 that adding a bonus to it can never look like a match.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>3</small></h2>
       <div class="docs-entry" id="s-fe9da67e23ab">
-        <div><a href="#s-fe9da67e23ab">findCharScalar</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L104">Source ↗</a></div>
+        <div><a href="#s-fe9da67e23ab">findCharScalar</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L104">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> findCharScalar(text: <span class="hljs-type">string</span>, start: <span class="hljs-type">int</span>, a, b: <span class="hljs-type">char</span>, useAlt: <span class="hljs-type">bool</span>): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-7820d08ab54c">
-        <div><a href="#s-7820d08ab54c">fuzzyScore</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L373">Source ↗</a></div>
+        <div><a href="#s-7820d08ab54c">fuzzyScore</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L373">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fuzzyScore(query, candidate: <span class="hljs-type">string</span>, opts: <span class="hljs-type">FuzzyOptions</span> = <span class="hljs-type">FuzzyOptions</span>()</code></pre>
         
       </div><div class="docs-entry" id="s-38532eff1269">
-        <div><a href="#s-38532eff1269">fuzzySearch</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/fuzzy.nim#L401">Source ↗</a></div>
+        <div><a href="#s-38532eff1269">fuzzySearch</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/fuzzy.nim#L401">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fuzzySearch(query: <span class="hljs-type">string</span>, candidates: openArray[<span class="hljs-type">string</span>], opts: <span class="hljs-type">FuzzyOptions</span> = <span class="hljs-type">FuzzyOptions</span>()): <span class="hljs-type">seq</span>[<span class="hljs-type">FuzzyMatch</span>]</code></pre>
         <div class="docs-description">Rank all candidates, best first. With <code>limit &gt; <span class="hljs-number">0</span></code> only the top-N
 are kept via a bounded heap instead of a full sort.</div>
@@ -154,7 +154,7 @@ are kept via a bounded heap instead of a full sort.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

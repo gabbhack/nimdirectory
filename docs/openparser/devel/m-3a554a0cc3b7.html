@@ -79,20 +79,20 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/openparser/devel/">openparser devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.11/m-3a554a0cc3b7.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-3a554a0cc3b7.html">0.4.10</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/openparser/0.4.12/m-3a554a0cc3b7.html">0.4.12</a><a href="/docs/openparser/0.4.11/m-3a554a0cc3b7.html">0.4.11</a><a href="/docs/openparser/0.4.10/m-3a554a0cc3b7.html">0.4.10</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>12</small></li><li><a href="#kind-proc">Procedures</a><small>12</small></li><li><a href="#kind-const">Constants</a><small>1</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 88</summary><a href="/docs/openparser/devel/">Module index</a></details>
     </aside>
-    <article><h1>openparser/regex/compiler</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim">View source ↗</a></p>
+    <article><h1>openparser/regex/compiler</h1><p>Source index · <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>12</small></h2>
       <div class="docs-entry" id="s-412f572f9ce6">
-        <div><a href="#s-412f572f9ce6">OpCode</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L15">Source ↗</a></div>
+        <div><a href="#s-412f572f9ce6">OpCode</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L15">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">OpCode</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-00abd8079993">
-        <div><a href="#s-00abd8079993">Instr</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L41">Source ↗</a></div>
+        <div><a href="#s-00abd8079993">Instr</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L41">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Instr</span> = <span class="hljs-keyword">object</span>
   op*: <span class="hljs-type">OpCode</span>
   arg1*: <span class="hljs-type">int</span>
@@ -100,7 +100,7 @@
   neg*: <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-df525ec1be6f">
-        <div><a href="#s-df525ec1be6f">CompiledClass</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L48">Source ↗</a></div>
+        <div><a href="#s-df525ec1be6f">CompiledClass</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L48">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CompiledClass</span> = <span class="hljs-keyword">object</span>
   negated*: <span class="hljs-type">bool</span>
   caseInsensitive*: <span class="hljs-type">bool</span>
@@ -108,22 +108,22 @@
   bitmap*: <span class="hljs-type">array</span>[<span class="hljs-number">32</span>, <span class="hljs-type">uint8</span>]</code></pre>
         <div class="docs-description">Stored separately; instructions reference by index</div>
       </div><div class="docs-entry" id="s-455dc7370994">
-        <div><a href="#s-455dc7370994">PatternShape</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L55">Source ↗</a></div>
+        <div><a href="#s-455dc7370994">PatternShape</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L55">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PatternShape</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-8c5b6804d9ef">
-        <div><a href="#s-8c5b6804d9ef">AssertTestKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L73">Source ↗</a></div>
+        <div><a href="#s-8c5b6804d9ef">AssertTestKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L73">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AssertTestKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-af6ebad68a17">
-        <div><a href="#s-af6ebad68a17">AssertTest</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L80">Source ↗</a></div>
+        <div><a href="#s-af6ebad68a17">AssertTest</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L80">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AssertTest</span> = <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">AssertTestKind</span>
   arg1*: <span class="hljs-type">int</span>
   cls*: <span class="hljs-type">CompiledClass</span></code></pre>
         
       </div><div class="docs-entry" id="s-aba54ac89462">
-        <div><a href="#s-aba54ac89462">Program</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L85">Source ↗</a></div>
+        <div><a href="#s-aba54ac89462">Program</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L85">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Program</span> = <span class="hljs-keyword">object</span>
   instrs*: <span class="hljs-type">seq</span>[<span class="hljs-type">Instr</span>]
   classes*: <span class="hljs-type">seq</span>[<span class="hljs-type">CompiledClass</span>]
@@ -138,23 +138,23 @@
   hasBackref*: <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-378141570725">
-        <div><a href="#s-378141570725">Regex</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L114">Source ↗</a></div>
+        <div><a href="#s-378141570725">Regex</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L114">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Regex</span> = <span class="hljs-type">Program</span></code></pre>
         
       </div><div class="docs-entry" id="s-9d800c70d83f">
-        <div><a href="#s-9d800c70d83f">RegexCompiler</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L116">Source ↗</a></div>
+        <div><a href="#s-9d800c70d83f">RegexCompiler</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L116">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">RegexCompiler</span> = <span class="hljs-keyword">object</span></code></pre>
         
       </div><div class="docs-entry" id="s-c677aa97fea5">
-        <div><a href="#s-c677aa97fea5">SkipLoopKind</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L119">Source ↗</a></div>
+        <div><a href="#s-c677aa97fea5">SkipLoopKind</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L119">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SkipLoopKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-59cb17a91983">
-        <div><a href="#s-59cb17a91983">SkipLoop</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L128">Source ↗</a></div>
+        <div><a href="#s-59cb17a91983">SkipLoop</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L128">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SkipLoop</span> = <span class="hljs-keyword">tuple</span>[kind: <span class="hljs-type">SkipLoopKind</span>, stopCh: <span class="hljs-type">char</span>, exit: <span class="hljs-type">int</span>, ok: <span class="hljs-type">bool</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-b1f6befcb524">
-        <div><a href="#s-b1f6befcb524">CompileResult</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L864">Source ↗</a></div>
+        <div><a href="#s-b1f6befcb524">CompileResult</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L864">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CompileResult</span> = <span class="hljs-keyword">object</span>
   ok*: <span class="hljs-type">bool</span>
   prog*: <span class="hljs-type">Program</span>
@@ -163,21 +163,21 @@
 regex error that compilation raised.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>12</small></h2>
       <div class="docs-entry" id="s-c3f833b2b064">
-        <div><a href="#s-c3f833b2b064">skipLoopInfo</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L139">Source ↗</a></div>
+        <div><a href="#s-c3f833b2b064">skipLoopInfo</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L139">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> skipLoopInfo(prog: <span class="hljs-type">Program</span>, pc: <span class="hljs-type">int</span>): <span class="hljs-type">SkipLoop</span></code></pre>
         <div class="docs-description">Given a consuming PC parked in the PcSet (interpreter) or heading a
 loop body (JIT), look backwards to see if it&#39;s the body of a simple
 greedy loop. Returns the loop kind and the exit pc when the pattern
 matches.</div>
       </div><div class="docs-entry" id="s-550df1c07740">
-        <div><a href="#s-550df1c07740">skipLoopIsSafe</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L205">Source ↗</a></div>
+        <div><a href="#s-550df1c07740">skipLoopIsSafe</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L205">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> skipLoopIsSafe(prog: <span class="hljs-type">Program</span>, loop: <span class="hljs-type">SkipLoop</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">The SIMD jump is sound (interpreter) when the loop&#39;s exit successor
 can handle the character at the jump position — epsilon transitions
 are always safe (the NFA follows them), and consuming instructions
 are safe only if they match the stop character.</div>
       </div><div class="docs-entry" id="s-4522a13b7eba">
-        <div><a href="#s-4522a13b7eba">progCanBeEmpty</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L227">Source ↗</a></div>
+        <div><a href="#s-4522a13b7eba">progCanBeEmpty</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L227">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> progCanBeEmpty(prog: <span class="hljs-type">Program</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">True when opMatch is reachable from pc 0 without consuming input.
 A nullable pattern can match empty at a skipped offset, so position
@@ -185,46 +185,46 @@ skipping (prefilters, shape fast paths) is unsound for it: every
 position must be verified. Computed once per compilation; DFS over
 the instruction stream following epsilon edges only.</div>
       </div><div class="docs-entry" id="s-9a16590b50c0">
-        <div><a href="#s-9a16590b50c0">buildClassBitmap</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L285">Source ↗</a></div>
+        <div><a href="#s-9a16590b50c0">buildClassBitmap</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L285">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> buildClassBitmap(cls: <span class="hljs-keyword">var</span> <span class="hljs-type">CompiledClass</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Populate cls.bitmap from cls.items. Called once at compile time.</div>
       </div><div class="docs-entry" id="s-bcdfa8e0267d">
-        <div><a href="#s-bcdfa8e0267d">groupName</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L791">Source ↗</a></div>
+        <div><a href="#s-bcdfa8e0267d">groupName</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L791">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> groupName(prog: <span class="hljs-type">Program</span>, name: <span class="hljs-type">string</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">1-based index of the capture group called <code>name</code>, or -1 if none.</div>
       </div><div class="docs-entry" id="s-c860f1240aef">
-        <div><a href="#s-c860f1240aef">compile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L831">Source ↗</a></div>
+        <div><a href="#s-c860f1240aef">compile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L831">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> compile(ast: <span class="hljs-type">RegexNode</span>, numCaptures: <span class="hljs-type">int</span>): <span class="hljs-type">Program</span></code></pre>
         <div class="docs-description">Compile from AST. numCaptures is needed to allocate capture slots, but
 is not stored in the Program itself (since it can be derived from the Save instructions)</div>
       </div><div class="docs-entry" id="s-266a0fa9ed10">
-        <div><a href="#s-266a0fa9ed10">compile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L849">Source ↗</a></div>
+        <div><a href="#s-266a0fa9ed10">compile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L849">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> compile(input: <span class="hljs-type">string</span>; opts: <span class="hljs-type">RegexOptions</span>): <span class="hljs-type">Program</span></code></pre>
         <div class="docs-description">Compile directly from pattern string with initial flags.</div>
       </div><div class="docs-entry" id="s-84e9395a582a">
-        <div><a href="#s-84e9395a582a">compile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L855">Source ↗</a></div>
+        <div><a href="#s-84e9395a582a">compile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L855">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> compile(input: <span class="hljs-type">string</span>): <span class="hljs-type">Program</span></code></pre>
         <div class="docs-description">Convenience wrapper: compile directly from pattern string.</div>
       </div><div class="docs-entry" id="s-bc555b7bfe8f">
-        <div><a href="#s-bc555b7bfe8f">re</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L859">Source ↗</a></div>
+        <div><a href="#s-bc555b7bfe8f">re</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L859">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> re(input: <span class="hljs-type">string</span>): <span class="hljs-type">Program</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Convenience wrapper: compile directly from pattern string.</div>
       </div><div class="docs-entry" id="s-7518ec13f8fb">
-        <div><a href="#s-7518ec13f8fb">tryCompile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L871">Source ↗</a></div>
+        <div><a href="#s-7518ec13f8fb">tryCompile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L871">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> tryCompile(input: <span class="hljs-type">string</span>; opts: <span class="hljs-type">RegexOptions</span>): <span class="hljs-type">CompileResult</span></code></pre>
         <div class="docs-description">Compile without raising: catches <code><span class="hljs-type">OpenParserRegexError</span></code> and
 returns it in the result instead.</div>
       </div><div class="docs-entry" id="s-06b88ba982bf">
-        <div><a href="#s-06b88ba982bf">tryCompile</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L881">Source ↗</a></div>
+        <div><a href="#s-06b88ba982bf">tryCompile</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L881">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> tryCompile(input: <span class="hljs-type">string</span>): <span class="hljs-type">CompileResult</span></code></pre>
         
       </div><div class="docs-entry" id="s-341314373cce">
-        <div><a href="#s-341314373cce">disassemble</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L887">Source ↗</a></div>
+        <div><a href="#s-341314373cce">disassemble</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L887">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> disassemble(prog: <span class="hljs-type">Program</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Disassemble instruction stream into human-readable form.</div>
       </div></section><section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-7e45952ec49d">
-        <div><a href="#s-7e45952ec49d">MaxProgramInstrs</a> <a href="https://github.com/openpeeps/openparser/blob/3a577d9247622b62bcf05dc411f66d982470df82/src/openparser/regex/compiler.nim#L259">Source ↗</a></div>
+        <div><a href="#s-7e45952ec49d">MaxProgramInstrs</a> <a href="https://github.com/openpeeps/openparser/blob/ae3cd9685bdf436687732b9d2be1afa400d54ba4/src/openparser/regex/compiler.nim#L259">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">MaxProgramInstrs</span> = <span class="hljs-number">1_000_000</span></code></pre>
         <div class="docs-description">Maximum compiled program size; guards against quantifier-expansion
 blowups (e.g. <code>(a{<span class="hljs-number">1000</span>}){<span class="hljs-number">1000</span>}</code>) exhausting memory at compile time.</div>
@@ -233,7 +233,7 @@ blowups (e.g. <code>(a{<span class="hljs-number">1000</span>}){<span class="hljs
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

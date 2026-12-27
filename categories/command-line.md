@@ -1,10 +1,10 @@
 # command-line packages
 
-41 packages · 8 active GitHub repositories in 90 days · 2026-12-26 UTC
+41 packages · 8 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.4.0 · Nim >= 2.2.4
+- [moe](https://nimble.eu.org/pkg/moe.md): A command lined based text editor inspired by vi/vim · stable v0.5.0 · Nim >= 2.2.4
 - [cligen](https://nimble.eu.org/pkg/cligen.md): Infer & generate command-line interface/option/argument parsers · stable 1.13.2 · Nim >= 1.4.0
 - [docopt](https://nimble.eu.org/pkg/docopt.md): Command-line args parser based on Usage message · stable v0.6.7 · Nim >= 0.20.0
 - [commandeer](https://nimble.eu.org/pkg/commandeer.md): Provides a small command line parsing DSL (domain specific language) · stable 0.11.0 · Nim >= 0.16.0

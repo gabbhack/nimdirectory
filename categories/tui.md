@@ -1,12 +1,12 @@
 # tui packages
 
-31 packages · 14 active GitHub repositories in 90 days · 2026-12-26 UTC
+31 packages · 14 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [nimwave](https://nimble.eu.org/pkg/nimwave.md): A TUI -> GUI library · stable 1.2.1 · Nim >= 1.6.4
 - [ttop](https://nimble.eu.org/pkg/ttop.md): Monitoring tool with historical snapshots · stable v1.8.1 · Nim >= 2.4.4
-- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.3 · Nim >= 2.0.0
+- [threecode](https://nimble.eu.org/pkg/threecode.md): The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan. · stable 0.9.4 · Nim >= 2.0.0
 - [wewbo](https://nimble.eu.org/pkg/wewbo.md): An interactive terminal application for streaming and downloading anime from various streaming sources. · stable 1.4.1
 - [nimmm](https://nimble.eu.org/pkg/nimmm.md): A terminal file manager written in nim · stable v0.5.0 · Nim >= 1.4.4
 - [textalot](https://nimble.eu.org/pkg/textalot.md): A High-Performance Terminal I/O & TUI Engine written in Nim

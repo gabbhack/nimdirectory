@@ -1,12 +1,12 @@
 # unicode packages
 
-29 packages · 10 active GitHub repositories in 90 days · 2026-12-26 UTC
+29 packages · 11 active GitHub repositories in 90 days · 2026-12-27 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [terminaltables](https://nimble.eu.org/pkg/terminaltables.md): terminal tables · Nim >= 0.19.4
 - [unicodedb](https://nimble.eu.org/pkg/unicodedb.md): Unicode Character Database (UCD) access for Nim · stable v0.14.1 · Nim >= 1.6.20
-- [normalize](https://nimble.eu.org/pkg/normalize.md): Unicode normalization forms (tr15) · stable v0.9.0 · Nim >= 1.0.0
+- [normalize](https://nimble.eu.org/pkg/normalize.md): Unicode normalization forms (tr15) · stable v0.10.0 · Nim >= 1.0.0
 - [ustring](https://nimble.eu.org/pkg/ustring.md): utf-8 string · stable 0.2.2 · Nim >= 0.20.0
 - [graphemes](https://nimble.eu.org/pkg/graphemes.md): Grapheme aware string handling (Unicode tr29) · stable v0.12.0 · Nim >= 1.0.0
 - [segmentation](https://nimble.eu.org/pkg/segmentation.md): Unicode text segmentation tr29 · stable v0.2.0 · Nim >= 1.6.20

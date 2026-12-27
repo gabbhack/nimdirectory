@@ -83,12 +83,12 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-func">Functions</a><small>13</small></li><li><a href="#kind-template">Templates</a><small>8</small></li><li><a href="#kind-iterator">Iterators</a><small>5</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/stew/devel/">Module index</a></details>
     </aside>
-    <article><h1>stew/bitseqs</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim">View source ↗</a></p>
+    <article><h1>stew/bitseqs</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-b6773510c77c">
-        <div><a href="#s-b6773510c77c">BitSeq</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L9">Source ↗</a></div>
+        <div><a href="#s-b6773510c77c">BitSeq</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L9">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BitSeq</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">Bytes</span></code></pre>
         <div class="docs-description">TODO
 
@@ -109,115 +109,115 @@ This will reduce the complexity of the code here, but
 we&#39;ll have to define serialization routines for all the
 formats where such values appear (SSZ, JSON, YAML, etc).</div>
       </div><div class="docs-entry" id="s-5604eeb75225">
-        <div><a href="#s-5604eeb75225">BitArray</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L29">Source ↗</a></div>
+        <div><a href="#s-5604eeb75225">BitArray</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L29">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BitArray</span>[bits: <span class="hljs-keyword">static</span> <span class="hljs-type">int</span>] = <span class="hljs-keyword">object</span>
   bytes*: <span class="hljs-type">array</span>[(bits + <span class="hljs-number">7</span>) <span class="hljs-keyword">div</span> <span class="hljs-number">8</span>, byte]</code></pre>
         
       </div></section><section id="kind-func"><h2>Functions <small>13</small></h2>
       <div class="docs-entry" id="s-9c29b737b7dd">
-        <div><a href="#s-9c29b737b7dd">bitsLen</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L32">Source ↗</a></div>
+        <div><a href="#s-9c29b737b7dd">bitsLen</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> bitsLen(bytes: openArray[byte]): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-adb9cc5069c3">
-        <div><a href="#s-adb9cc5069c3">add</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L46">Source ↗</a></div>
+        <div><a href="#s-adb9cc5069c3">add</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L46">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> add(s: <span class="hljs-keyword">var</span> <span class="hljs-type">BitSeq</span>, value: <span class="hljs-type">bool</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-d584d7fcffbd">
-        <div><a href="#s-d584d7fcffbd">[]</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L176">Source ↗</a></div>
+        <div><a href="#s-d584d7fcffbd">[]</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L176">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `[]`(s: <span class="hljs-type">BitSeq</span>, pos: <span class="hljs-type">Natural</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-387a6f759d73">
-        <div><a href="#s-387a6f759d73">[]=</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L180">Source ↗</a></div>
+        <div><a href="#s-387a6f759d73">[]=</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L180">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `[]=`(s: <span class="hljs-keyword">var</span> <span class="hljs-type">BitSeq</span>, pos: <span class="hljs-type">Natural</span>, value: <span class="hljs-type">bool</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-75f70c746af2">
-        <div><a href="#s-75f70c746af2">setBit</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L184">Source ↗</a></div>
+        <div><a href="#s-75f70c746af2">setBit</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L184">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> setBit(s: <span class="hljs-keyword">var</span> <span class="hljs-type">BitSeq</span>, pos: <span class="hljs-type">Natural</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-cd98154df338">
-        <div><a href="#s-cd98154df338">clearBit</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L188">Source ↗</a></div>
+        <div><a href="#s-cd98154df338">clearBit</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L188">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> clearBit(s: <span class="hljs-keyword">var</span> <span class="hljs-type">BitSeq</span>, pos: <span class="hljs-type">Natural</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-5a4ff1967028">
-        <div><a href="#s-5a4ff1967028">init</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L192">Source ↗</a></div>
+        <div><a href="#s-5a4ff1967028">init</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L192">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> init(T: <span class="hljs-keyword">type</span> <span class="hljs-type">BitSeq</span>, len: <span class="hljs-type">int</span>): T</code></pre>
         
       </div><div class="docs-entry" id="s-d111627c26ae">
-        <div><a href="#s-d111627c26ae">init</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L196">Source ↗</a></div>
+        <div><a href="#s-d111627c26ae">init</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L196">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> init(T: <span class="hljs-keyword">type</span> <span class="hljs-type">BitArray</span>): T</code></pre>
         
       </div><div class="docs-entry" id="s-0012f6c180e0">
-        <div><a href="#s-0012f6c180e0">$</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L230">Source ↗</a></div>
+        <div><a href="#s-0012f6c180e0">$</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L230">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `$`(a: <span class="hljs-type">BitSeq</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-2d4501d3f145">
-        <div><a href="#s-2d4501d3f145">combine</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L237">Source ↗</a></div>
+        <div><a href="#s-2d4501d3f145">combine</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L237">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> combine(tgt: <span class="hljs-keyword">var</span> <span class="hljs-type">BitSeq</span>, src: <span class="hljs-type">BitSeq</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-560fa3447bfb">
-        <div><a href="#s-560fa3447bfb">overlaps</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L242">Source ↗</a></div>
+        <div><a href="#s-560fa3447bfb">overlaps</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L242">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> overlaps(a, b: <span class="hljs-type">BitSeq</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-d1c762559f8f">
-        <div><a href="#s-d1c762559f8f">isSubsetOf</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L247">Source ↗</a></div>
+        <div><a href="#s-d1c762559f8f">isSubsetOf</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L247">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> isSubsetOf(a, b: <span class="hljs-type">BitSeq</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-0c347b2cef76">
-        <div><a href="#s-0c347b2cef76">isZeros</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L255">Source ↗</a></div>
+        <div><a href="#s-0c347b2cef76">isZeros</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L255">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> isZeros(x: <span class="hljs-type">BitSeq</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div></section><section id="kind-template"><h2>Templates <small>8</small></h2>
       <div class="docs-entry" id="s-306c6e5e2246">
-        <div><a href="#s-306c6e5e2246">len</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L40">Source ↗</a></div>
+        <div><a href="#s-306c6e5e2246">len</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L40">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> len(s: <span class="hljs-type">BitSeq</span>): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-d9987d8e6393">
-        <div><a href="#s-d9987d8e6393">len</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L43">Source ↗</a></div>
+        <div><a href="#s-d9987d8e6393">len</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L43">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> len(a: <span class="hljs-type">BitArray</span>): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-ed0e2115c99c">
-        <div><a href="#s-ed0e2115c99c">[]</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L200">Source ↗</a></div>
+        <div><a href="#s-ed0e2115c99c">[]</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L200">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> `[]`(a: <span class="hljs-type">BitArray</span>, pos: <span class="hljs-type">Natural</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-165d49fb7f78">
-        <div><a href="#s-165d49fb7f78">[]=</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L203">Source ↗</a></div>
+        <div><a href="#s-165d49fb7f78">[]=</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L203">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> `[]=`(a: <span class="hljs-keyword">var</span> <span class="hljs-type">BitArray</span>, pos: <span class="hljs-type">Natural</span>, value: <span class="hljs-type">bool</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-9149cfd3b4d9">
-        <div><a href="#s-9149cfd3b4d9">setBit</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L206">Source ↗</a></div>
+        <div><a href="#s-9149cfd3b4d9">setBit</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L206">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> setBit(a: <span class="hljs-keyword">var</span> <span class="hljs-type">BitArray</span>, pos: <span class="hljs-type">Natural</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-4f3129b106f0">
-        <div><a href="#s-4f3129b106f0">clearBit</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L209">Source ↗</a></div>
+        <div><a href="#s-4f3129b106f0">clearBit</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L209">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> clearBit(a: <span class="hljs-keyword">var</span> <span class="hljs-type">BitArray</span>, pos: <span class="hljs-type">Natural</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-b4b5dc86e645">
-        <div><a href="#s-b4b5dc86e645">cmp</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L224">Source ↗</a></div>
+        <div><a href="#s-b4b5dc86e645">cmp</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L224">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> cmp(a, b: <span class="hljs-type">BitSeq</span>): <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-3cbcf0008cdf">
-        <div><a href="#s-3cbcf0008cdf">==</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L227">Source ↗</a></div>
+        <div><a href="#s-3cbcf0008cdf">==</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L227">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> `==`(a, b: <span class="hljs-type">BitSeq</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div></section><section id="kind-iterator"><h2>Iterators <small>5</small></h2>
       <div class="docs-entry" id="s-7ad910b151c6">
-        <div><a href="#s-7ad910b151c6">words</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L156">Source ↗</a></div>
+        <div><a href="#s-7ad910b151c6">words</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L156">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> words(x: <span class="hljs-keyword">var</span> <span class="hljs-type">BitSeq</span>): <span class="hljs-keyword">var</span> <span class="hljs-type">uint</span></code></pre>
         
       </div><div class="docs-entry" id="s-ebb70730184c">
-        <div><a href="#s-ebb70730184c">words</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L160">Source ↗</a></div>
+        <div><a href="#s-ebb70730184c">words</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L160">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> words(x: <span class="hljs-type">BitSeq</span>): <span class="hljs-type">uint</span></code></pre>
         
       </div><div class="docs-entry" id="s-f8ea63f9968e">
-        <div><a href="#s-f8ea63f9968e">words</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L164">Source ↗</a></div>
+        <div><a href="#s-f8ea63f9968e">words</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L164">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> words(a, b: <span class="hljs-type">BitSeq</span>): (<span class="hljs-type">uint</span>, <span class="hljs-type">uint</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-4a8e5673f56b">
-        <div><a href="#s-4a8e5673f56b">words</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L168">Source ↗</a></div>
+        <div><a href="#s-4a8e5673f56b">words</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L168">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> words(a: <span class="hljs-keyword">var</span> <span class="hljs-type">BitSeq</span>, b: <span class="hljs-type">BitSeq</span>): (<span class="hljs-keyword">var</span> <span class="hljs-type">uint</span>, <span class="hljs-type">uint</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-4a82cf104e8a">
-        <div><a href="#s-4a82cf104e8a">words</a> <a href="https://github.com/status-im/nim-stew/blob/c9fc4ee4fa05babfb586b463fae38d22188d60be/stew/bitseqs.nim#L172">Source ↗</a></div>
+        <div><a href="#s-4a82cf104e8a">words</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/bitseqs.nim#L172">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> words(a, b: <span class="hljs-keyword">var</span> <span class="hljs-type">BitSeq</span>): (<span class="hljs-keyword">var</span> <span class="hljs-type">uint</span>, <span class="hljs-keyword">var</span> <span class="hljs-type">uint</span>)</code></pre>
         
       </div></section>
@@ -225,7 +225,7 @@ formats where such values appear (SSZ, JSON, YAML, etc).</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-26 05:54 UTC</span>
+        <span>Index updated 2026-12-27 05:46 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

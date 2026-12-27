@@ -2,7 +2,7 @@
 
 > Create SVG-files with QR-codes from strings.
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/qr.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/qr.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_qr) · [Manifest](https://github.com/ThomasTJdev/nim_qr/blob/HEAD/qr.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [qr](https://nimble.eu.org/pkg/qr.md) | Selected | v1.4.0 | — | MIT | 2022-08-26 | 0
-[openparser](https://nimble.eu.org/pkg/openparser.md) | #qr | 0.4.0 | >= 2.2.10 | MIT | 2026-12-22 | 42
+[openparser](https://nimble.eu.org/pkg/openparser.md) | #qr | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [twofa](https://nimble.eu.org/pkg/twofa.md) | #qr | — | >= 2.0.0 | MIT | 2026-10-13 | 1
 [QRgen](https://nimble.eu.org/pkg/QRgen.md) | #qr | v3.1.0 | >= 1.6.0 | MIT | 2024-01-29 | 2
 

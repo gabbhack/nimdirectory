@@ -2,7 +2,7 @@
 
 > A fresh command-line argument parsing library
 
-Nim Directory · 2026-12-26 UTC · [Package page](https://nimble.eu.org/pkg/argumint.html)
+Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/argumint.html)
 
 [Repository](https://github.com/squattingmonk/argumint) · [Manifest](https://github.com/squattingmonk/argumint/blob/HEAD/argumint.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [argumint](https://nimble.eu.org/pkg/argumint.md) | Selected | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
-[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-23 | 114
+[cligen](https://nimble.eu.org/pkg/cligen.md) | #cli | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [easyargs](https://nimble.eu.org/pkg/easyargs.md) | #cli | — | >= 1.16.0 | MIT | 2026-08-22 | 0
 [argparse](https://nimble.eu.org/pkg/argparse.md) | #cli | — | >= 1.0.10 | MIT | 2024-08-16 | 22
 
