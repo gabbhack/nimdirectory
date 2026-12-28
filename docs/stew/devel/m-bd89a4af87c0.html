@@ -79,16 +79,16 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/stew/devel/">stew devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/stew/0.7.0/m-bd89a4af87c0.html">0.7.0</a><a href="/docs/stew/0.6.5/m-bd89a4af87c0.html">0.6.5</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/stew/0.7.1/m-bd89a4af87c0.html">0.7.1</a><a href="/docs/stew/0.7.0/m-bd89a4af87c0.html">0.7.0</a><a href="/docs/stew/0.6.5/m-bd89a4af87c0.html">0.6.5</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-func">Functions</a><small>9</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/stew/devel/">Module index</a></details>
     </aside>
-    <article><h1>stew/sorted_set/rbtree_walk</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim">View source ↗</a></p>
+    <article><h1>stew/sorted_set/rbtree_walk</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim">View source ↗</a></p>
     
     
     <section id="kind-func"><h2>Functions <small>9</small></h2>
       <div class="docs-entry" id="s-6888ea6f7dfe">
-        <div><a href="#s-6888ea6f7dfe">newRbWalk</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L113">Source ↗</a></div>
+        <div><a href="#s-6888ea6f7dfe">newRbWalk</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L113">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> newRbWalk[C,K](rbt: <span class="hljs-type">RbTreeRef</span>[C,K]): <span class="hljs-type">RbWalkRef</span>[C,K]</code></pre>
         <div class="docs-description">Generic red-black tree function, creates a new traversal descriptor on the
 argument red-black tree <code>rbt</code>.
@@ -97,7 +97,7 @@ argument red-black tree <code>rbt</code>.
   <code>jsw_rbtnew()</code> from jsw_rbtree.c from captured C library
   <code>jsw_rbtree.zip &lt;https://web.archive.org/web/<span class="hljs-number">20160428112900</span>/http://eternallyconfuzzled.com/libs/jsw_rbtree.zip&gt;</code>_.</div>
       </div><div class="docs-entry" id="s-a76b74366e00">
-        <div><a href="#s-a76b74366e00">rbWalkDestroy</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L130">Source ↗</a></div>
+        <div><a href="#s-a76b74366e00">rbWalkDestroy</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L130">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rbWalkDestroy[C,K](w: <span class="hljs-type">RbWalkRef</span>[C,K])</code></pre>
         <div class="docs-description">Explicit destructor for current walk descriptor <code>w</code>. Clears the descriptor
 argument <code>w</code>.
@@ -107,15 +107,15 @@ are executed while traversals are open. These insert/delete functions
 modify the tree so that <code>rbWalkThis()</code>, <code>rbWalkPrev()</code>, etc. operations
 will fail. All traversal descriptors must then be rewound or destroyed.</div>
       </div><div class="docs-entry" id="s-f68df33264d1">
-        <div><a href="#s-f68df33264d1">rbWalkDestroyAll</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L145">Source ↗</a></div>
+        <div><a href="#s-f68df33264d1">rbWalkDestroyAll</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L145">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rbWalkDestroyAll[C,K](rbt: <span class="hljs-type">RbTreeRef</span>[C,K])</code></pre>
         <div class="docs-description">Apply <code>rbWalkDestroy()</code> to all registered walk descriptors.</div>
       </div><div class="docs-entry" id="s-6da45355077a">
-        <div><a href="#s-6da45355077a">rbWalkDestroyAll</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L154">Source ↗</a></div>
+        <div><a href="#s-6da45355077a">rbWalkDestroyAll</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L154">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rbWalkDestroyAll[C,K](w: <span class="hljs-type">RbWalkRef</span>[C,K])</code></pre>
         <div class="docs-description">Variant of <code>rbWalkDestroyAll()</code></div>
       </div><div class="docs-entry" id="s-90229047717a">
-        <div><a href="#s-90229047717a">rbWalkFirst</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L163">Source ↗</a></div>
+        <div><a href="#s-90229047717a">rbWalkFirst</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L163">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rbWalkFirst[C,K](w: <span class="hljs-type">RbWalkRef</span>[C,K]): <span class="hljs-type">RbResult</span>[C]</code></pre>
         <div class="docs-description">Move to the beginning of the tree (*smallest* item) and return the
 corresponding data container of type <code>C</code>.
@@ -127,7 +127,7 @@ operations are reset.
   <code>jsw_rbtfirst()</code> from jsw_rbtree.c from captured C library
   <code>jsw_rbtree.zip &lt;https://web.archive.org/web/<span class="hljs-number">20160428112900</span>/http://eternallyconfuzzled.com/libs/jsw_rbtree.zip&gt;</code>_.</div>
       </div><div class="docs-entry" id="s-987f306cb714">
-        <div><a href="#s-987f306cb714">rbWalkLast</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L184">Source ↗</a></div>
+        <div><a href="#s-987f306cb714">rbWalkLast</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L184">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rbWalkLast[C,K](w: <span class="hljs-type">RbWalkRef</span>[C,K]): <span class="hljs-type">RbResult</span>[C]</code></pre>
         <div class="docs-description">Move to the end of the tree (*greatest* item) and return the corresponding
 data container of type <code>C</code>.
@@ -139,12 +139,12 @@ operations are reset.
   <code>jsw_rbtlast()</code> from jsw_rbtree.c from captured C library
   <code>jsw_rbtree.zip &lt;https://web.archive.org/web/<span class="hljs-number">20160428112900</span>/http://eternallyconfuzzled.com/libs/jsw_rbtree.zip&gt;</code>_.</div>
       </div><div class="docs-entry" id="s-957ba1d234ad">
-        <div><a href="#s-957ba1d234ad">rbWalkCurrent</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L208">Source ↗</a></div>
+        <div><a href="#s-957ba1d234ad">rbWalkCurrent</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L208">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rbWalkCurrent[C,K](w: <span class="hljs-type">RbWalkRef</span>[C,K]): <span class="hljs-type">RbResult</span>[C]</code></pre>
         <div class="docs-description">Retrieves the data container of type <code>C</code> for the current node. Note that
 the current node becomes unavailable if it was recently deleted.</div>
       </div><div class="docs-entry" id="s-22a4da4ed6a2">
-        <div><a href="#s-22a4da4ed6a2">rbWalkNext</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L225">Source ↗</a></div>
+        <div><a href="#s-22a4da4ed6a2">rbWalkNext</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L225">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rbWalkNext[C,K](w: <span class="hljs-type">RbWalkRef</span>[C,K]): <span class="hljs-type">RbResult</span>[C]</code></pre>
         <div class="docs-description">Traverse to the next value in ascending order and return the corresponding
 data container of type <code>C</code>. If this is the first call after <code>newRbWalk()</code>,
@@ -157,7 +157,7 @@ causing this function to fail so that a rewind is needed.
   <code>jsw_rbtnext()</code> from jsw_rbtree.c from captured C library
   <code>jsw_rbtree.zip &lt;https://web.archive.org/web/<span class="hljs-number">20160428112900</span>/http://eternallyconfuzzled.com/libs/jsw_rbtree.zip&gt;</code>_.</div>
       </div><div class="docs-entry" id="s-20bf7c393fdf">
-        <div><a href="#s-20bf7c393fdf">rbWalkPrev</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/sorted_set/rbtree_walk.nim#L256">Source ↗</a></div>
+        <div><a href="#s-20bf7c393fdf">rbWalkPrev</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/sorted_set/rbtree_walk.nim#L256">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> rbWalkPrev[C,K](w: <span class="hljs-type">RbWalkRef</span>[C,K]): <span class="hljs-type">RbResult</span>[C]</code></pre>
         <div class="docs-description">Traverse to the next value in descending order and return the
 corresponding data container of type <code>C</code>. If this is the first call
@@ -174,7 +174,7 @@ causing this function to fail so that a rewind is needed.
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-27 05:46 UTC</span>
+        <span>Index updated 2026-12-28 06:35 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

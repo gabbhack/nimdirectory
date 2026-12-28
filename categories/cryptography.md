@@ -1,6 +1,6 @@
 # cryptography packages
 
-28 packages · 9 active GitHub repositories in 90 days · 2026-12-27 UTC
+28 packages · 9 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -10,7 +10,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [steganography](https://nimble.eu.org/pkg/steganography.md): Steganography - hide data inside an image. · stable 0.2.0 · Nim >= 1.4.0
 - [blscurve](https://nimble.eu.org/pkg/blscurve.md): Nim implementation of Barreto-Lynn-Scott (BLS) curve BLS12-381. · Nim >= 2.0.14
 - [intops](https://nimble.eu.org/pkg/intops.md): Core arithmetic operations for CPU-sized integers. · Nim >= 1.6.16
-- [secp256k1](https://nimble.eu.org/pkg/secp256k1.md): A wrapper for the libsecp256k1 C library · stable v0.8.0.8.0 · Nim >= 2.2.0
+- [secp256k1](https://nimble.eu.org/pkg/secp256k1.md): A wrapper for the libsecp256k1 C library · stable v0.9.0.8.0 · Nim >= 2.2.0
 - [quickcrypt](https://nimble.eu.org/pkg/quickcrypt.md): A library for quickly and easily encrypting strings & files. User-friendly and highly compatible. · Nim >= 1.4.0
 - [keccak\_tiny](https://nimble.eu.org/pkg/keccak_tiny.md): A wrapper for the keccak-tiny C library · Nim >= 0.17.0
 - [nimcrypt](https://nimble.eu.org/pkg/nimcrypt.md): Implementation of Unix crypt with support for Crypt-MD5, Crypt-SHA256 and Crypt-SHA512 · Nim >= 1.2.0

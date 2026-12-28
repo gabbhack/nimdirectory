@@ -2,7 +2,7 @@
 
 > SimpleHTTPServer module based on net sockets
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/NimpleHTTPServer.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/NimpleHTTPServer.html)
 
 [Repository](https://github.com/Hydra820/NimpleHTTPServer) · [Manifest](https://github.com/Hydra820/NimpleHTTPServer/blob/HEAD/NimpleHTTPServer.nimble)
 

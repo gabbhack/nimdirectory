@@ -79,93 +79,93 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/stew/devel/">stew devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/stew/0.7.0/m-9e984ff0451c.html">0.7.0</a><a href="/docs/stew/0.6.5/m-9e984ff0451c.html">0.6.5</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/stew/0.7.1/m-9e984ff0451c.html">0.7.1</a><a href="/docs/stew/0.7.0/m-9e984ff0451c.html">0.7.0</a><a href="/docs/stew/0.6.5/m-9e984ff0451c.html">0.6.5</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>15</small></li><li><a href="#kind-func">Functions</a><small>7</small></li><li><a href="#kind-const">Constants</a><small>4</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/stew/devel/">Module index</a></details>
     </aside>
-    <article><h1>stew/base32</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim">View source ↗</a></p>
+    <article><h1>stew/base32</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>15</small></h2>
       <div class="docs-entry" id="s-58e598471f38">
-        <div><a href="#s-58e598471f38">Base32Status</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L13">Source ↗</a></div>
+        <div><a href="#s-58e598471f38">Base32Status</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L13">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32Status</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-7f8a9f081368">
-        <div><a href="#s-7f8a9f081368">Base32Alphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L19">Source ↗</a></div>
+        <div><a href="#s-7f8a9f081368">Base32Alphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L19">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32Alphabet</span> = <span class="hljs-keyword">object</span>
   decode*: <span class="hljs-type">array</span>[<span class="hljs-number">128</span>, <span class="hljs-type">int8</span>]
   encode*: <span class="hljs-type">array</span>[<span class="hljs-number">32</span>, <span class="hljs-type">uint8</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-1ab2fda01aee">
-        <div><a href="#s-1ab2fda01aee">Base32Upper</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L23">Source ↗</a></div>
+        <div><a href="#s-1ab2fda01aee">Base32Upper</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32Upper</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use RFC4648 alphabet in uppercase without padding</div>
       </div><div class="docs-entry" id="s-a561ee2c5c96">
-        <div><a href="#s-a561ee2c5c96">Base32Lower</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L25">Source ↗</a></div>
+        <div><a href="#s-a561ee2c5c96">Base32Lower</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L25">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32Lower</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use RFC4648 alphabet in lowercase without padding</div>
       </div><div class="docs-entry" id="s-8a915ea3a987">
-        <div><a href="#s-8a915ea3a987">Base32UpperPad</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L27">Source ↗</a></div>
+        <div><a href="#s-8a915ea3a987">Base32UpperPad</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32UpperPad</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use RFC4648 alphabet in uppercase with padding</div>
       </div><div class="docs-entry" id="s-f55bb36e397a">
-        <div><a href="#s-f55bb36e397a">Base32LowerPad</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L29">Source ↗</a></div>
+        <div><a href="#s-f55bb36e397a">Base32LowerPad</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L29">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32LowerPad</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use RFC4648 alphabet in lowercase with padding</div>
       </div><div class="docs-entry" id="s-cfcc1b82540f">
-        <div><a href="#s-cfcc1b82540f">HexBase32Upper</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L31">Source ↗</a></div>
+        <div><a href="#s-cfcc1b82540f">HexBase32Upper</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HexBase32Upper</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use RFC4648-HEX alphabet in uppercase without padding</div>
       </div><div class="docs-entry" id="s-b4ead3d9803d">
-        <div><a href="#s-b4ead3d9803d">HexBase32Lower</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L33">Source ↗</a></div>
+        <div><a href="#s-b4ead3d9803d">HexBase32Lower</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L33">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HexBase32Lower</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use RFC4648-HEX alphabet in lowercase without padding</div>
       </div><div class="docs-entry" id="s-92deb64b52c0">
-        <div><a href="#s-92deb64b52c0">HexBase32UpperPad</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L35">Source ↗</a></div>
+        <div><a href="#s-92deb64b52c0">HexBase32UpperPad</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L35">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HexBase32UpperPad</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use RFC4648-HEX alphabet in uppercase with padding</div>
       </div><div class="docs-entry" id="s-88294a276c45">
-        <div><a href="#s-88294a276c45">HexBase32LowerPad</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L37">Source ↗</a></div>
+        <div><a href="#s-88294a276c45">HexBase32LowerPad</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L37">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HexBase32LowerPad</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use RFC4648-HEX alphabet in lowercase with padding</div>
       </div><div class="docs-entry" id="s-66116cdceabe">
-        <div><a href="#s-66116cdceabe">Base32</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L39">Source ↗</a></div>
+        <div><a href="#s-66116cdceabe">Base32</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32</span> = <span class="hljs-type">Base32Upper</span></code></pre>
         <div class="docs-description">By default we are using RFC4648 alphabet in uppercase without padding</div>
       </div><div class="docs-entry" id="s-7150151369ea">
-        <div><a href="#s-7150151369ea">Base32PadTypes</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L41">Source ↗</a></div>
+        <div><a href="#s-7150151369ea">Base32PadTypes</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L41">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32PadTypes</span> = <span class="hljs-type">Base32UpperPad</span> | <span class="hljs-type">Base32LowerPad</span> |</code></pre>
         
       </div><div class="docs-entry" id="s-32875514f3cc">
-        <div><a href="#s-32875514f3cc">Base32NoPadTypes</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L44">Source ↗</a></div>
+        <div><a href="#s-32875514f3cc">Base32NoPadTypes</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L44">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32NoPadTypes</span> = <span class="hljs-type">Base32Upper</span> | <span class="hljs-type">Base32Lower</span> | <span class="hljs-type">HexBase32Upper</span> |</code></pre>
         
       </div><div class="docs-entry" id="s-7338bc8ceb14">
-        <div><a href="#s-7338bc8ceb14">Base32Types</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L47">Source ↗</a></div>
+        <div><a href="#s-7338bc8ceb14">Base32Types</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L47">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32Types</span> = <span class="hljs-type">Base32NoPadTypes</span> | <span class="hljs-type">Base32PadTypes</span></code></pre>
         <div class="docs-description">Supported types</div>
       </div><div class="docs-entry" id="s-6c5c1e26280f">
-        <div><a href="#s-6c5c1e26280f">Base32Error</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L50">Source ↗</a></div>
+        <div><a href="#s-6c5c1e26280f">Base32Error</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base32Error</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         <div class="docs-description">Base32 specific exception type</div>
       </div></section><section id="kind-func"><h2>Functions <small>7</small></h2>
       <div class="docs-entry" id="s-b1926b592130">
-        <div><a href="#s-b1926b592130">newAlphabet32</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L53">Source ↗</a></div>
+        <div><a href="#s-b1926b592130">newAlphabet32</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> newAlphabet32(s: <span class="hljs-type">string</span>): <span class="hljs-type">Base32Alphabet</span></code></pre>
         
       </div><div class="docs-entry" id="s-132025e373d0">
-        <div><a href="#s-132025e373d0">encodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L68">Source ↗</a></div>
+        <div><a href="#s-132025e373d0">encodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L68">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> encodedLength(btype: typedesc[<span class="hljs-type">Base32Types</span>], length: <span class="hljs-type">int</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">Return estimated length of Base32 encoded value for plain length
 <code>length</code>.</div>
       </div><div class="docs-entry" id="s-9b22393803c7">
-        <div><a href="#s-9b22393803c7">decodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L79">Source ↗</a></div>
+        <div><a href="#s-9b22393803c7">decodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L79">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> decodedLength(btype: typedesc[<span class="hljs-type">Base32Types</span>], length: <span class="hljs-type">int</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">Return estimated length of decoded value of Base32 encoded value of length
 <code>length</code>.</div>
       </div><div class="docs-entry" id="s-7d870885cdb3">
-        <div><a href="#s-7d870885cdb3">encode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L135">Source ↗</a></div>
+        <div><a href="#s-7d870885cdb3">encode</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L135">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> encode(btype: typedesc[<span class="hljs-type">Base32Types</span>], inbytes: openArray[byte], outstr: <span class="hljs-keyword">var</span> openArray[<span class="hljs-type">char</span>], outlen: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>): <span class="hljs-type">Base32Status</span></code></pre>
         <div class="docs-description">Encode array of bytes <code>inbytes</code> using Base32 encoding and store
 result to <code>outstr</code>. On success <code><span class="hljs-type">Base32Status</span>.<span class="hljs-type">Success</span></code> will be returned
@@ -174,12 +174,12 @@ and <code>outlen</code> will be set to number of characters stored inside of
 <code><span class="hljs-type">Base32Status</span>.<span class="hljs-type">Overrun</span></code> will be returned and <code>outlen</code> will be set to
 number of characters required.</div>
       </div><div class="docs-entry" id="s-bf64f2d83241">
-        <div><a href="#s-bf64f2d83241">encode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L186">Source ↗</a></div>
+        <div><a href="#s-bf64f2d83241">encode</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L186">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> encode(btype: typedesc[<span class="hljs-type">Base32Types</span>], inbytes: openArray[byte]): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Encode array of bytes <code>inbytes</code> using Base32 encoding and return
 encoded string.</div>
       </div><div class="docs-entry" id="s-7829df95b52e">
-        <div><a href="#s-7829df95b52e">decode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L200">Source ↗</a></div>
+        <div><a href="#s-7829df95b52e">decode</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L200">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> decode[T: byte|<span class="hljs-type">char</span>](btype: typedesc[<span class="hljs-type">Base32Types</span>], instr: openArray[T], outbytes: <span class="hljs-keyword">var</span> openArray[byte], outlen: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>): <span class="hljs-type">Base32Status</span></code></pre>
         <div class="docs-description">Decode Base32 string and store array of bytes to <code>outbytes</code>. On success
 <code><span class="hljs-type">Base32Status</span>.<span class="hljs-type">Success</span></code> will be returned and <code>outlen</code> will be set
@@ -189,24 +189,24 @@ to number of bytes stored.
 <code><span class="hljs-type">Base32Status</span>.<span class="hljs-type">Overrun</span></code> will be returned and <code>outlen</code> will be set to
 number of bytes required.</div>
       </div><div class="docs-entry" id="s-dc06baec0572">
-        <div><a href="#s-dc06baec0572">decode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L273">Source ↗</a></div>
+        <div><a href="#s-dc06baec0572">decode</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L273">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> decode[T: byte|<span class="hljs-type">char</span>](btype: typedesc[<span class="hljs-type">Base32Types</span>], instr: openArray[T]): <span class="hljs-type">seq</span>[byte]</code></pre>
         <div class="docs-description">Decode Base32 string <code>instr</code> and return sequence of bytes as result.</div>
       </div></section><section id="kind-const"><h2>Constants <small>4</small></h2>
       <div class="docs-entry" id="s-7ab62762060b">
-        <div><a href="#s-7ab62762060b">RFCUpperCaseAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L63">Source ↗</a></div>
+        <div><a href="#s-7ab62762060b">RFCUpperCaseAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L63">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">RFCUpperCaseAlphabet</span> = newAlphabet32(<span class="hljs-string">&quot;ABCDEFGHIJKLMNOPQRSTUVWXYZ234567&quot;</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-3379e0fcee35">
-        <div><a href="#s-3379e0fcee35">RFCLowerCaseAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L64">Source ↗</a></div>
+        <div><a href="#s-3379e0fcee35">RFCLowerCaseAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L64">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">RFCLowerCaseAlphabet</span> = newAlphabet32(<span class="hljs-string">&quot;abcdefghijklmnopqrstuvwxyz234567&quot;</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-dc6479588e13">
-        <div><a href="#s-dc6479588e13">HEXUpperCaseAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L65">Source ↗</a></div>
+        <div><a href="#s-dc6479588e13">HEXUpperCaseAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L65">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HEXUpperCaseAlphabet</span> = newAlphabet32(<span class="hljs-string">&quot;0123456789ABCDEFGHIJKLMNOPQRSTUV&quot;</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-af873bfbdb8b">
-        <div><a href="#s-af873bfbdb8b">HEXLowerCaseAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base32.nim#L66">Source ↗</a></div>
+        <div><a href="#s-af873bfbdb8b">HEXLowerCaseAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base32.nim#L66">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HEXLowerCaseAlphabet</span> = newAlphabet32(<span class="hljs-string">&quot;0123456789abcdefghijklmnopqrstuv&quot;</span>)</code></pre>
         
       </div></section>
@@ -214,7 +214,7 @@ number of bytes required.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-27 05:46 UTC</span>
+        <span>Index updated 2026-12-28 06:35 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

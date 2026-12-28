@@ -2,7 +2,7 @@
 
 > This project is intended to parse Texas Railroad Commission data provided in an unsuitable and non-transparent format. As of 2024, this code is able to parse Drilling Permit Master and Trailer and Un…
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/well_parser.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/well_parser.html)
 
 [Repository](https://codeberg.org/samsamros/RRC-permits) · [Manifest](https://codeberg.org/samsamros/RRC-permits/src/branch/main/well_parser.nimble)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install well_parser` · Atlas: `atlas use well_parser`
 - Owner: samsamros
 - Author: Empower, LLC
 - Development manifest: 0.2.1
+- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 2.0
 - Documentation: unavailable
 

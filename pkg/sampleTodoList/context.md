@@ -2,7 +2,7 @@
 
 > Sample Todo List Application
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/sampleTodoList.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/sampleTodoList.html)
 
 [Repository](https://github.com/momeemt/SampleTodoList)
 

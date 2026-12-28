@@ -79,65 +79,65 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/stew/devel/">stew devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/stew/0.7.0/m-5bfcbb45048c.html">0.7.0</a><a href="/docs/stew/0.6.5/m-5bfcbb45048c.html">0.6.5</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/stew/0.7.1/m-5bfcbb45048c.html">0.7.1</a><a href="/docs/stew/0.7.0/m-5bfcbb45048c.html">0.7.0</a><a href="/docs/stew/0.6.5/m-5bfcbb45048c.html">0.6.5</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>8</small></li><li><a href="#kind-func">Functions</a><small>7</small></li><li><a href="#kind-const">Constants</a><small>3</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 51</summary><a href="/docs/stew/devel/">Module index</a></details>
     </aside>
-    <article><h1>stew/base58</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim">View source ↗</a></p>
+    <article><h1>stew/base58</h1><p>Source index · <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>8</small></h2>
       <div class="docs-entry" id="s-a87924bad633">
-        <div><a href="#s-a87924bad633">Base58Status</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L16">Source ↗</a></div>
+        <div><a href="#s-a87924bad633">Base58Status</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L16">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base58Status</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-d947cbc41dcc">
-        <div><a href="#s-d947cbc41dcc">Base58Alphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L22">Source ↗</a></div>
+        <div><a href="#s-d947cbc41dcc">Base58Alphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L22">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base58Alphabet</span> = <span class="hljs-keyword">object</span>
   decode*: <span class="hljs-type">array</span>[<span class="hljs-number">128</span>, <span class="hljs-type">int8</span>]
   encode*: <span class="hljs-type">array</span>[<span class="hljs-number">58</span>, <span class="hljs-type">uint8</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-2a778ea2d03d">
-        <div><a href="#s-2a778ea2d03d">BTCBase58</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L26">Source ↗</a></div>
+        <div><a href="#s-2a778ea2d03d">BTCBase58</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BTCBase58</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use Bitcoin alphabet</div>
       </div><div class="docs-entry" id="s-00598da4cd2d">
-        <div><a href="#s-00598da4cd2d">XRPBase58</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L28">Source ↗</a></div>
+        <div><a href="#s-00598da4cd2d">XRPBase58</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L28">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">XRPBase58</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use XRP Ledger alphabet</div>
       </div><div class="docs-entry" id="s-bf90f2d6f38a">
-        <div><a href="#s-bf90f2d6f38a">FLCBase58</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L30">Source ↗</a></div>
+        <div><a href="#s-bf90f2d6f38a">FLCBase58</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L30">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FLCBase58</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Type to use Flickr alphabet</div>
       </div><div class="docs-entry" id="s-1b32f965325f">
-        <div><a href="#s-1b32f965325f">Base58</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L32">Source ↗</a></div>
+        <div><a href="#s-1b32f965325f">Base58</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base58</span> = <span class="hljs-type">BTCBase58</span></code></pre>
         <div class="docs-description">By default we are using Bitcoin alphabet</div>
       </div><div class="docs-entry" id="s-c51a0302bf75">
-        <div><a href="#s-c51a0302bf75">Base58C</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L34">Source ↗</a></div>
+        <div><a href="#s-c51a0302bf75">Base58C</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L34">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base58C</span> = <span class="hljs-type">BTCBase58</span> | <span class="hljs-type">XRPBase58</span> | <span class="hljs-type">FLCBase58</span></code></pre>
         <div class="docs-description">Supported types</div>
       </div><div class="docs-entry" id="s-b8cdec8d3d33">
-        <div><a href="#s-b8cdec8d3d33">Base58Error</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L37">Source ↗</a></div>
+        <div><a href="#s-b8cdec8d3d33">Base58Error</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L37">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Base58Error</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         <div class="docs-description">Base58 specific exception type</div>
       </div></section><section id="kind-func"><h2>Functions <small>7</small></h2>
       <div class="docs-entry" id="s-20282577e5c0">
-        <div><a href="#s-20282577e5c0">newAlphabet58</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L40">Source ↗</a></div>
+        <div><a href="#s-20282577e5c0">newAlphabet58</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L40">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> newAlphabet58(s: <span class="hljs-type">string</span>): <span class="hljs-type">Base58Alphabet</span></code></pre>
         
       </div><div class="docs-entry" id="s-7b72ffecf0ef">
-        <div><a href="#s-7b72ffecf0ef">encodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L57">Source ↗</a></div>
+        <div><a href="#s-7b72ffecf0ef">encodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L57">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> encodedLength(btype: typedesc[<span class="hljs-type">Base58C</span>], length: <span class="hljs-type">int</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">Return estimated length of Base58 encoded value for plain length
 <code>length</code>.</div>
       </div><div class="docs-entry" id="s-004bca61f875">
-        <div><a href="#s-004bca61f875">decodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L62">Source ↗</a></div>
+        <div><a href="#s-004bca61f875">decodedLength</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L62">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> decodedLength(btype: typedesc[<span class="hljs-type">Base58C</span>], length: <span class="hljs-type">int</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">Return estimated length of decoded value of Base58 encoded value of length
 <code>length</code>.</div>
       </div><div class="docs-entry" id="s-6a80c17cc5b1">
-        <div><a href="#s-6a80c17cc5b1">encode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L88">Source ↗</a></div>
+        <div><a href="#s-6a80c17cc5b1">encode</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L88">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> encode(btype: typedesc[<span class="hljs-type">Base58C</span>], inbytes: openArray[byte], outstr: <span class="hljs-keyword">var</span> openArray[<span class="hljs-type">char</span>], outlen: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>): <span class="hljs-type">Base58Status</span></code></pre>
         <div class="docs-description">Encode array of bytes <code>inbytes</code> using Base58 encoding and store
 result to <code>outstr</code>. On success <code><span class="hljs-type">Base58Status</span>.<span class="hljs-type">Success</span></code> will be returned
@@ -148,12 +148,12 @@ upper bound of number of characters required.
 
 <code>outstr</code> must not overlap with <code>inbytes</code>.</div>
       </div><div class="docs-entry" id="s-bf8a968566d2">
-        <div><a href="#s-bf8a968566d2">encode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L141">Source ↗</a></div>
+        <div><a href="#s-bf8a968566d2">encode</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L141">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> encode(btype: typedesc[<span class="hljs-type">Base58C</span>], inbytes: openArray[byte]): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Encode array of bytes <code>inbytes</code> using Base58 encoding and return
 encoded string.</div>
       </div><div class="docs-entry" id="s-cea7e0acccdd">
-        <div><a href="#s-cea7e0acccdd">decode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L153">Source ↗</a></div>
+        <div><a href="#s-cea7e0acccdd">decode</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L153">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> decode[T: byte|<span class="hljs-type">char</span>](btype: typedesc[<span class="hljs-type">Base58C</span>], instr: openArray[T], outbytes: <span class="hljs-keyword">var</span> openArray[byte], outlen: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>): <span class="hljs-type">Base58Status</span></code></pre>
         <div class="docs-description">Decode Base58 string and store array of bytes to <code>outbytes</code>. On success
 <code><span class="hljs-type">Base58Status</span>.<span class="hljs-type">Success</span></code> will be returned and <code>outlen</code> will be set
@@ -171,20 +171,20 @@ If length of <code>outbytes</code> is not enough to store decoded bytes, then
 <code><span class="hljs-type">Base58Status</span>.<span class="hljs-type">Overrun</span></code> will be returned and <code>outlen</code> will be set to
 number of bytes required.</div>
       </div><div class="docs-entry" id="s-338d191392ac">
-        <div><a href="#s-338d191392ac">decode</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L216">Source ↗</a></div>
+        <div><a href="#s-338d191392ac">decode</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L216">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> decode(btype: typedesc[<span class="hljs-type">Base58C</span>], instr: <span class="hljs-type">string</span>): <span class="hljs-type">seq</span>[byte]</code></pre>
         <div class="docs-description">Decode Base58 string <code>instr</code> and return sequence of bytes as result.</div>
       </div></section><section id="kind-const"><h2>Constants <small>3</small></h2>
       <div class="docs-entry" id="s-395da051d043">
-        <div><a href="#s-395da051d043">BTCAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L50">Source ↗</a></div>
+        <div><a href="#s-395da051d043">BTCAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">BTCAlphabet</span> = newAlphabet58(<span class="hljs-string">&quot;123456789ABCDEFGHJKLMNPQRSTUV&quot;</span> &amp;</code></pre>
         
       </div><div class="docs-entry" id="s-83180ecc037f">
-        <div><a href="#s-83180ecc037f">XRPAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L52">Source ↗</a></div>
+        <div><a href="#s-83180ecc037f">XRPAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L52">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">XRPAlphabet</span> = newAlphabet58(<span class="hljs-string">&quot;rpshnaf39wBUDNEGHJKLM4PQRST7V&quot;</span> &amp;</code></pre>
         
       </div><div class="docs-entry" id="s-f6cf1adda9aa">
-        <div><a href="#s-f6cf1adda9aa">FlickrAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/base58.nim#L54">Source ↗</a></div>
+        <div><a href="#s-f6cf1adda9aa">FlickrAlphabet</a> <a href="https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/base58.nim#L54">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FlickrAlphabet</span> = newAlphabet58(<span class="hljs-string">&quot;123456789abcdefghijkmnopqrstu&quot;</span> &amp;</code></pre>
         
       </div></section>
@@ -192,7 +192,7 @@ number of bytes required.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-27 05:46 UTC</span>
+        <span>Index updated 2026-12-28 06:35 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

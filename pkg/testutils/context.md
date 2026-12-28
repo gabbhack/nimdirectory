@@ -2,7 +2,7 @@
 
 > A comprehensive toolkit for all your testing needs
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/testutils.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/testutils.html)
 
 [Repository](https://github.com/status-im/nim-testutils) · [Manifest](https://github.com/status-im/nim-testutils/blob/HEAD/testutils.nimble)
 
@@ -17,9 +17,9 @@ Nimble: `nimble install testutils` · Atlas: `atlas use testutils`
 - Author: Status Research & Development GmbH
 - Stable release: v0.9.0
 - Latest tag: v0.9.0
-- Development manifest: 0.9.0
+- Development manifest: 0.9.1
 - Requires Nim: >= 2.2.2
-- Last commit date: 2026-10-06
+- Last commit date: 2026-12-27
 - Stars: 17
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[testutils](https://nimble.eu.org/pkg/testutils.md) | Selected | v0.9.0 | >= 2.2.2 | Apache-2.0 | 2026-10-06 | 8
+[testutils](https://nimble.eu.org/pkg/testutils.md) | Selected | v0.9.0 | >= 2.2.2 | Apache-2.0 | 2026-12-27 | 8
 [ptest](https://nimble.eu.org/pkg/ptest.md) | #tests | v0.1.0 | >= 1.0.0 | MIT | 2021-09-30 | 0
 [drchaos](https://nimble.eu.org/pkg/drchaos.md) | #unit-testing | — | >= 1.2.0 | Apache-2.0 | 2023-05-10 | 1
 [nimfuzz](https://nimble.eu.org/pkg/nimfuzz.md) | #unit-testing | v1.3.0 | — | Apache-2.0 | 2015-07-04 | 0

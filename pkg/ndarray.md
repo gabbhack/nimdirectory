@@ -2,7 +2,7 @@
 
 > Nim bindings for ndarray-c library
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/ndarray.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/ndarray.html)
 
 [Repository](https://github.com/jailop/ndarray-c) · [Manifest](https://github.com/jailop/ndarray-c/blob/HEAD/ndarray.nimble)
 

@@ -2,7 +2,7 @@
 
 > Print-testing for nim.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/ptest.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/ptest.html)
 
 [Repository](https://github.com/treeform/ptest) · [Manifest](https://github.com/treeform/ptest/blob/HEAD/ptest.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ptest](https://nimble.eu.org/pkg/ptest.md) | Selected | v0.1.0 | >= 1.0.0 | MIT | 2021-09-30 | 0
-[testutils](https://nimble.eu.org/pkg/testutils.md) | #tests | v0.9.0 | >= 2.2.2 | Apache-2.0 | 2026-10-06 | 8
+[testutils](https://nimble.eu.org/pkg/testutils.md) | #tests | v0.9.0 | >= 2.2.2 | Apache-2.0 | 2026-12-27 | 8
 [unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
 [findtests](https://nimble.eu.org/pkg/findtests.md) | #tests | — | >= 0.18.0 | ISC | 2018-05-27 | 0
 

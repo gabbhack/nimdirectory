@@ -2,7 +2,7 @@
 
 > Bindings for CFITSIO, a library to read/write FITSIO images and tables.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimcfitsio.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimcfitsio.html)
 
 **Archived repository.**
 

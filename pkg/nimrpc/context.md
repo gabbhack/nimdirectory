@@ -2,7 +2,7 @@
 
 > RPC implementation for Nim based on msgpack4nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimrpc.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimrpc.html)
 
 [Repository](https://github.com/rogercloud/nim-rpc) · [Manifest](https://github.com/rogercloud/nim-rpc/blob/HEAD/nimrpc.nimble)
 

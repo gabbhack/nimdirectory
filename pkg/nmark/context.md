@@ -2,7 +2,7 @@
 
 > fast markdown parser
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nmark.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nmark.html)
 
 [Repository](https://github.com/kyoheiu/nmark) · [Manifest](https://github.com/kyoheiu/nmark/blob/HEAD/nmark.nimble)
 

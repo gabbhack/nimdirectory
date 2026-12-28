@@ -1,6 +1,6 @@
 # scientific packages
 
-12 packages · 1 active GitHub repositories in 90 days · 2026-12-27 UTC
+12 packages · 1 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -10,7 +10,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimna](https://nimble.eu.org/pkg/nimna.md): Nucleic acid folding and design. · Nim >= 0.17.3
 - [gsl](https://nimble.eu.org/pkg/gsl.md): gsl C Api wrapped for nim
 - [libsvm](https://nimble.eu.org/pkg/libsvm.md): libsvm wrapper for Nim
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.2.0 · Nim >= 2.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.0 · Nim >= 2.4.0
 - [libsvm\_legacy](https://nimble.eu.org/pkg/libsvm_legacy.md): Wrapper for libsvm. · Nim >= 0.17.2
 - [manu](https://nimble.eu.org/pkg/manu.md): Matrix library (archived) · Nim >= 1.5.0
 - [ArrayFireNim](https://nimble.eu.org/pkg/ArrayFireNim.md): A nim wrapper for ArrayFire (archived) · stable v0.3.2 · Nim >= 1.6.0

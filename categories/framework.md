@@ -1,6 +1,6 @@
 # framework packages
 
-44 packages · 11 active GitHub repositories in 90 days · 2026-12-27 UTC
+44 packages · 11 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -31,12 +31,12 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [rodster](https://nimble.eu.org/pkg/rodster.md): rodster · stable 1.4.0 · Nim >= 1.0.6
 - [anime](https://nimble.eu.org/pkg/anime.md): The Nim wrapper for tracemoe.
 - [zfplugs](https://nimble.eu.org/pkg/zfplugs.md): This is the plugins for the zfcore framework https&#58;//github.com/zendbit/nim\_zfcore · stable v0.5.5 · Nim >= 1.4.0
+- [nimbra](https://nimble.eu.org/pkg/nimbra.md): A CLI framework inspired by Go-Cobra · Nim >= 2.2.10
 - [nimtest](https://nimble.eu.org/pkg/nimtest.md): Simple testing framework for Nim · Nim >= 1.6.6
 - [noiseprotocol](https://nimble.eu.org/pkg/noiseprotocol.md): Noise protocol framework implementation in Nim · Nim >= 2.2.4
 - [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.21.0 · Nim >= 1.6.0
 - [denim\_ui\_canvas](https://nimble.eu.org/pkg/denim_ui_canvas.md): HTML Canvas backend for the denim ui engine · Nim >= 1.4.0
 - [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0
-- [nimbra](https://nimble.eu.org/pkg/nimbra.md): A CLI framework inspired by Go-Cobra · Nim >= 2.2.10
 - [nimino\_core](https://nimble.eu.org/pkg/nimino_core.md): Nimino application framework: app lifecycle, typed RPC, profiles, downloads, navigation and permission policy over native WebViews · stable v0.2.9 · Nim >= 2.2.0
 - [supra](https://nimble.eu.org/pkg/supra.md): CLI tool for managing Supranim projects · Nim >= 2.0.0
 - [tejina](https://nimble.eu.org/pkg/tejina.md): Minimal web framework for Nim · Nim >= 2.0.8

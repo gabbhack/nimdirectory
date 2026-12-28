@@ -2,7 +2,7 @@
 
 > Locality-aware NoSQL document/vector database built around rings and orbit-inspired retrieval.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/koutendb.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/koutendb.html)
 
 [Repository](https://github.com/puffball1567/koutendb) · [Manifest](https://github.com/puffball1567/koutendb/blob/HEAD/koutendb.nimble) · [External documentation](https://puffball1567.github.io/koutendb/)
 

@@ -2,7 +2,7 @@
 
 > Static BearSSL TLS, tiered OS/embedded CA trust store, Sans-I/O engine, HTTP fetch, C-ABI, and readable TLS errors for Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimtls.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimtls.html)
 
 [Repository](https://github.com/cryogenicdeadfrost/nimtls) · [Manifest](https://github.com/cryogenicdeadfrost/nimtls/blob/HEAD/nimtls.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimtls](https://nimble.eu.org/pkg/nimtls.md) | Selected | v0.3.1 | >= 2.0.0 | MIT | 2026-11-27 | 0
-[bearssl](https://nimble.eu.org/pkg/bearssl.md) | #tls | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 14
+[bearssl](https://nimble.eu.org/pkg/bearssl.md) | #tls | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 15
 [nimony\~aoughwl\~tls](https://nimble.eu.org/pkg/nimony~aoughwl~tls.md) | #tls | — | Nimony | MIT | 2026-11-19 | 2
 [puppy](https://nimble.eu.org/pkg/puppy.md) | #tls | 2.1.2 | >= 1.2.2 | MIT | 2026-05-25 | 10
 

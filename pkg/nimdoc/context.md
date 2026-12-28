@@ -2,7 +2,7 @@
 
 > Generate and view local documentation of installed nimble packages
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimdoc.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimdoc.html)
 
 [Repository](https://github.com/WaywardWizard/nimdoc) · [Manifest](https://github.com/WaywardWizard/nimdoc/blob/HEAD/nimdoc.nimble)
 

@@ -2,7 +2,7 @@
 
 > GeoNames API wrapper
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/geonames.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/geonames.html)
 
 [Repository](https://github.com/achesak/nim-geonames)
 

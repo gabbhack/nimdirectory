@@ -1,10 +1,10 @@
 # posix packages
 
-12 packages · 4 active GitHub repositories in 90 days · 2026-12-27 UTC
+12 packages · 4 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.19.3 · Nim >= 2.0.0
+- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.20.0 · Nim >= 2.0.0
 - [powpow](https://nimble.eu.org/pkg/powpow.md): High-performance event notification library for Nim · Nim >= 2.2.0
 - [sue](https://nimble.eu.org/pkg/sue.md): Executes a program as a user different from the user running \`sue\`. The target program is \`exec\`'ed which means, that it replaces the \`sue\` process you are using to run the target program. This simul… · Nim >= 1.2.6
 - [quickcrypt](https://nimble.eu.org/pkg/quickcrypt.md): A library for quickly and easily encrypting strings & files. User-friendly and highly compatible. · Nim >= 1.4.0

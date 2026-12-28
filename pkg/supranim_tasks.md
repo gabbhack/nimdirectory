@@ -2,7 +2,7 @@
 
 > Schedule, manage and execute background tasks
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/supranim_tasks.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/supranim_tasks.html)
 
 [Repository](https://github.com/supranim/tasks) · [Manifest](https://github.com/supranim/tasks/blob/HEAD/supranim_tasks.nimble)
 

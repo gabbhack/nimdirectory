@@ -2,7 +2,7 @@
 
 > Fast and multiplatform htop-like system-monitor with Vi-keybindings
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimtop.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimtop.html)
 
 [Repository](https://github.com/meenbeese/nimtop) · [Manifest](https://github.com/meenbeese/nimtop/blob/HEAD/nimtop.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimtop](https://nimble.eu.org/pkg/nimtop.md) | Selected | — | >= 2.2.0 | GPL-3.0 | 2026-11-22 | 0
-[procs](https://nimble.eu.org/pkg/procs.md) | #cli | 0.8.15 | >= 1.6.0 | MIT | 2026-12-08 | 0
+[procs](https://nimble.eu.org/pkg/procs.md) | #cli | 0.8.15 | >= 1.6.0 | MIT | 2026-12-27 | 0
 [tinyfetch](https://nimble.eu.org/pkg/tinyfetch.md) | #cli | 0.1.2 | >= 1.6.14 | GPL-3.0-or-later | 2026-07-28 | 0
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #cli | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 

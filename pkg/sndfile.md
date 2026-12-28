@@ -2,7 +2,7 @@
 
 > A wrapper of libsndfile
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/sndfile.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/sndfile.html)
 
 [Repository](https://github.com/SpotlightKid/nim-sndfile) · [Manifest](https://github.com/SpotlightKid/nim-sndfile/blob/HEAD/sndfile.nimble)
 

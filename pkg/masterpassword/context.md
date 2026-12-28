@@ -2,7 +2,7 @@
 
 > Master Password algorith implementation
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/masterpassword.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/masterpassword.html)
 
 [Repository](https://github.com/SolitudeSF/masterpassword) · [Manifest](https://github.com/SolitudeSF/masterpassword/blob/HEAD/masterpassword.nimble)
 

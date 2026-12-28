@@ -2,7 +2,7 @@
 
 > pure Nim CSS Grid layout engine
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/cssgrid.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/cssgrid.html)
 
 [Repository](https://github.com/elcritch/cssgrid) · [Manifest](https://github.com/elcritch/cssgrid/blob/HEAD/cssgrid.nimble)
 

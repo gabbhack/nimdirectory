@@ -2,7 +2,7 @@
 
 > Nearly zero-overhead input/output streams for Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/faststreams.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/faststreams.html)
 
 [Repository](https://github.com/status-im/nim-faststreams) · [Manifest](https://github.com/status-im/nim-faststreams/blob/HEAD/faststreams.nimble)
 
@@ -15,8 +15,8 @@ Nimble: `nimble install faststreams` · Atlas: `atlas use faststreams`
 - License: Apache-2.0
 - Owner: status-im
 - Author: Status Research & Development GmbH
-- Stable release: v0.6.0
-- Latest tag: v0.6.0
+- Stable release: v0.6.1
+- Latest tag: v0.6.1
 - Development manifest: 0.6.1
 - Requires Nim: >= 2.0.14
 - Last commit date: 2026-12-21
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[faststreams](https://nimble.eu.org/pkg/faststreams.md) | Selected | v0.6.0 | >= 2.0.14 | Apache-2.0 | 2026-12-21 | 13
+[faststreams](https://nimble.eu.org/pkg/faststreams.md) | Selected | v0.6.1 | >= 2.0.14 | Apache-2.0 | 2026-12-21 | 13
 [nio](https://nimble.eu.org/pkg/nio.md) | #memory-mapping | 0.8.0 | >= 1.6.12 | MIT | 2026-12-21 | 2
 [spills](https://nimble.eu.org/pkg/spills.md) | #memory-mapping | — | >= 0.13.0 | Apache-2.0 | 2018-11-07 | 1
 [binstreams](https://nimble.eu.org/pkg/binstreams.md) | #streams | — | >= 1.6.0 | WTFPL | 2024-03-06 | 1

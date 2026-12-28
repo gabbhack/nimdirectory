@@ -1,6 +1,6 @@
 # encryption packages
 
-16 packages · 4 active GitHub repositories in 90 days · 2026-12-27 UTC
+16 packages · 3 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,7 +15,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim\_chacha20\_poly1305](https://nimble.eu.org/pkg/nim_chacha20_poly1305.md): xchacha20\_poly1305, chacha20, poly1305 · Nim >= 1.6.0
 - [nimcypher](https://nimble.eu.org/pkg/nimcypher.md): A pure-Nim port of Monocypher 4.0.3: a small, easy to use crypto library. · Nim >= 2.2.10
 - [noiseprotocol](https://nimble.eu.org/pkg/noiseprotocol.md): Noise protocol framework implementation in Nim · Nim >= 2.2.4
-- [nimvault](https://nimble.eu.org/pkg/nimvault.md): GPG-encrypted opaque-blob vault with hidden filenames · stable v0.5.6 · Nim >= 2.0.0
+- [nimvault](https://nimble.eu.org/pkg/nimvault.md): GPG-encrypted opaque-blob vault with hidden filenames · stable v0.7.0 · Nim >= 2.0.0
 - [strenc](https://nimble.eu.org/pkg/strenc.md): A library to automatically encrypt all string constants in your programs · Nim >= 1.0.0
 - [e2ee](https://nimble.eu.org/pkg/e2ee.md): Monocypher E2EE, Hashing, Password Hashing, Sealing and Key Exchange · Nim >= 2.0.0
 - [libsaedea](https://nimble.eu.org/pkg/libsaedea.md): Library implementing a variation of the Simple And Efficient Data Encryption Algorithm (INTERNATIONAL JOURNAL OF SCIENTIFIC & TECHNOLOGY RESEARCH VOLUME 8, ISSUE 12, DECEMBER 2019 ISSN 2277-8616)

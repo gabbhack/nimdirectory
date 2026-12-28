@@ -2,7 +2,7 @@
 
 > Google Play APK Uploader
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/gplay.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/gplay.html)
 
 [Repository](https://github.com/yglukhov/gplay) · [Manifest](https://github.com/yglukhov/gplay/blob/HEAD/gplay.nimble)
 

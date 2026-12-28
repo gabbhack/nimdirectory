@@ -2,7 +2,7 @@
 
 > Bisection algorithms ported from Python
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bisect.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bisect.html)
 
 [Repository](https://github.com/berquist/bisect) · [Manifest](https://github.com/berquist/bisect/blob/HEAD/bisect.nimble)
 

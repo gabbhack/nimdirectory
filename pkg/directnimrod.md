@@ -2,7 +2,7 @@
 
 > Wrapper for microsoft's DirectX libraries
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/directnimrod.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/directnimrod.html)
 
 [Repository](https://bitbucket.org/barcharcraz/directnimrod)
 

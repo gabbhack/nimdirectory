@@ -2,7 +2,7 @@
 
 > A nimble package for Entity Component System
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/ecslib.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/ecslib.html)
 
 [Repository](https://github.com/glassesneo/ecslib) · [Manifest](https://github.com/glassesneo/ecslib/blob/HEAD/ecslib.nimble)
 

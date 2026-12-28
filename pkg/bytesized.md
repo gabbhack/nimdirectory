@@ -2,7 +2,7 @@
 
 > a library for manipulating data storage units
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bytesized.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bytesized.html)
 
 [Repository](https://gitlab.com/Maxb0tbeep/bytesized) · [Manifest](https://gitlab.com/Maxb0tbeep/bytesized/-/blob/HEAD/bytesized.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bytesized](https://nimble.eu.org/pkg/bytesized.md) | Selected | — | >= 2.0.8 | GPL-3.0-only | — | 1
-[stew](https://nimble.eu.org/pkg/stew.md) | #bytes | v0.6.5 | >= 2.0.14 | Apache-2.0 | 2026-12-26 | 54
+[stew](https://nimble.eu.org/pkg/stew.md) | #bytes | v0.7.1 | >= 2.0.14 | Apache-2.0 | 2026-12-27 | 54
 [bytes2human](https://nimble.eu.org/pkg/bytes2human.md) | #bytes | — | >= 1.0.0 | LGPLv3 | 2021-02-11 | 0
 [json2schema](https://nimble.eu.org/pkg/json2schema.md) | #converter | — | >= 1.6.0 | MIT | 2026-03-12 | 0
 

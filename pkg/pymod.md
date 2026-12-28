@@ -2,7 +2,7 @@
 
 > Auto-generate a Python module that wraps a Nim module.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/pymod.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pymod.html)
 
 [Repository](https://github.com/jboy/nim-pymod) · [Manifest](https://github.com/jboy/nim-pymod/blob/HEAD/pymod.nimble)
 
@@ -17,7 +17,7 @@ Nimble: `nimble install pymod` · Atlas: `atlas use pymod`
 - Author: SnapDisco Pty Ltd, Australia.
 - Development manifest: 0.1.0
 - Last commit date: 2016-11-01
-- Stars: 219
+- Stars: 218
 - Documentation: unavailable
 
 Tags: [wrapper](https://nimble.eu.org/categories/wrapper.md), [python](https://nimble.eu.org/categories/python.md), [module](https://nimble.eu.org/categories/module.md), [numpy](https://nimble.eu.org/categories/numpy.md), [array](https://nimble.eu.org/categories/array.md), [matrix](https://nimble.eu.org/categories/matrix.md), [ndarray](https://nimble.eu.org/categories/ndarray.md), [pyobject](https://nimble.eu.org/categories/pyobject.md), [pyarrayobject](https://nimble.eu.org/categories/pyarrayobject.md), [iterator](https://nimble.eu.org/categories/iterator.md), [iterators](https://nimble.eu.org/categories/iterators.md), [docstring](https://nimble.eu.org/categories/docstring.md)

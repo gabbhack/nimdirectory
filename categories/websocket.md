@@ -1,6 +1,6 @@
 # websocket packages
 
-15 packages · 8 active GitHub repositories in 90 days · 2026-12-27 UTC
+15 packages · 8 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -12,7 +12,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [surrealdb](https://nimble.eu.org/pkg/surrealdb.md): SurrealDB driver for Nim · Nim >= 2.0.0
 - [bamboo\_websocket](https://nimble.eu.org/pkg/bamboo_websocket.md): This is a simple implementation of a WebSocket server with 100% Nim. · Nim >= 1.4.8
 - [joubako](https://nimble.eu.org/pkg/joubako.md): Async HTTP, WebSocket, and IPC client for Nim with native await, typed errors, retries, streaming, and TLS. · stable v0.2.6 · Nim >= 2.2.0
-- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.4 · Nim >= 2.0.0
+- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
 - [vortex](https://nimble.eu.org/pkg/vortex.md): A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets · stable v0.5.0 · Nim >= 2.2.10
 - [engineio](https://nimble.eu.org/pkg/engineio.md): An Engine.IO client library for Nim · Nim >= 1.0.0
 - [navi](https://nimble.eu.org/pkg/navi.md): An HTTP client with HTTP/1.1, HTTP/2, TLS and WebSocket support · stable v0.11.0 · Nim >= 2.2.10

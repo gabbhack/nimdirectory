@@ -2,7 +2,7 @@
 
 > GUI framework
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimx2.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimx2.html)
 
 [Repository](https://github.com/777shuang/nimx2)
 

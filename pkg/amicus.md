@@ -2,7 +2,7 @@
 
 > Social networking library powering Onbox.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/amicus.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/amicus.html)
 
 [Repository](https://codeberg.org/onbox/amicus) · [Manifest](https://codeberg.org/onbox/amicus/src/branch/main/amicus.nimble)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install amicus` · Atlas: `atlas use amicus`
 - Owner: onbox
 - Author: penguinite
 - Development manifest: 0.0.2
+- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

@@ -2,7 +2,7 @@
 
 > Thesaurus CLI/Library & Analyzer in Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/thes.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/thes.html)
 
 [Repository](https://github.com/c-blake/thes) · [Manifest](https://github.com/c-blake/thes/blob/HEAD/thes.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [thes](https://nimble.eu.org/pkg/thes.md) | Selected | 0.5.8 | >= 1.2.0 | MIT/ISC | 2026-12-26 | 0
-[procs](https://nimble.eu.org/pkg/procs.md) | cli | 0.8.15 | >= 1.6.0 | MIT | 2026-12-08 | 0
+[procs](https://nimble.eu.org/pkg/procs.md) | cli | 0.8.15 | >= 1.6.0 | MIT | 2026-12-27 | 0
 [gptcli](https://nimble.eu.org/pkg/gptcli.md) | cli | 4.0.0 | ^= 2.0.0 | GPL-3.0-or-later | 2026-06-25 | 0
 [atem](https://nimble.eu.org/pkg/atem.md) | cli | — | >= 2.0.0 | MIT | 2026-04-11 | 0
 

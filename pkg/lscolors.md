@@ -2,7 +2,7 @@
 
 > A library for colorizing paths according to LS\_COLORS
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/lscolors.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/lscolors.html)
 
 [Repository](https://github.com/joachimschmidt557/nim-lscolors) · [Manifest](https://github.com/joachimschmidt557/nim-lscolors/blob/HEAD/lscolors.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lscolors](https://nimble.eu.org/pkg/lscolors.md) | Selected | — | >= 0.20.0 | MIT | 2024-07-21 | 2
-[bu](https://nimble.eu.org/pkg/bu.md) | #posix | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-26 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #posix | 0.20.0 | >= 2.0.0 | MIT/ISC | 2026-12-27 | 1
 [powpow](https://nimble.eu.org/pkg/powpow.md) | #posix | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-26 | 13
 [lc](https://nimble.eu.org/pkg/lc.md) | #unix | 0.21.5 | >= 1.6.0 | MIT | 2026-12-09 | 1
 

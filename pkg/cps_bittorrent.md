@@ -2,7 +2,7 @@
 
 > BitTorrent client with DHT, uTP, trackers and disk storage for the CPS Nim runtime
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/cps_bittorrent.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/cps_bittorrent.html)
 
 [Repository](https://github.com/gabearro/cps-bittorrent) · [Manifest](https://github.com/gabearro/cps-bittorrent/blob/HEAD/cps_bittorrent.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install cps_bittorrent` · Atlas: `atlas use cps_bittorrent`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v1.1.3
-- Latest tag: v1.1.3
-- Development manifest: 1.1.3
+- Stable release: v1.2.1
+- Latest tag: v1.2.1
+- Development manifest: 1.2.1
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-27
+- Last commit date: 2026-12-28
 - Stars: 1
 - Documentation: unavailable
 
@@ -30,9 +30,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
-- [https&#58;//github.com/gabearro/cps-runtime == 2.1.3](https://nimble.eu.org/pkg/cps_runtime.md)
-- [https&#58;//github.com/gabearro/cps-tls == 2.1.3](https://nimble.eu.org/pkg/cps_tls.md)
-- [https&#58;//github.com/gabearro/cps-http == 2.1.4](https://nimble.eu.org/pkg/cps_http.md)
+- [https&#58;//github.com/gabearro/cps-runtime == 2.1.5](https://nimble.eu.org/pkg/cps_runtime.md)
+- [https&#58;//github.com/gabearro/cps-tls == 2.1.5](https://nimble.eu.org/pkg/cps_tls.md)
+- [https&#58;//github.com/gabearro/cps-http == 2.1.6](https://nimble.eu.org/pkg/cps_http.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/cps_bittorrent/dependents.json)
 
@@ -48,8 +48,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | v1.1.3 | >= 2.0.0 | MIT | 2026-12-27 | 0
-[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.1.3 | >= 2.0.0 | MIT | 2026-12-27 | 1
+[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | v1.2.1 | >= 2.0.0 | MIT | 2026-12-28 | 0
+[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.1.5 | >= 2.0.0 | MIT | 2026-12-27 | 1
 [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md) | #networking | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [libp2pdht](https://nimble.eu.org/pkg/libp2pdht.md) | #networking | v0.6.4 | >= 2.2.4 & < 3.0.0 | Apache-2.0 | 2026-08-03 | 0
 
@@ -109,7 +109,7 @@ On macOS the linker looks in /opt/homebrew/opt/openssl@3/lib. On Linux
 install the OpenSSL development package. When embedding the engine in
 another project, use the same OpenSSL 3 defines and linker settings as
 config.nims. For a versioned dependency, use
-requires "https://github.com/gabearro/cps-bittorrent == 1.1.3".
+requires "https://github.com/gabearro/cps-bittorrent == 1.2.1".
 
 The checkout enables threads and deep copies in nim.cfg.
 For a consuming project that can form cycles, use ORC.
@@ -221,9 +221,10 @@ Scheduling | Block racing with up to three sources per block. Adaptive upload sl
 
 Verification | Optimistic verification and the disk pipeline off. Providing sharedDisk enables the pipeline.
 
-Swell supplies its own configuration. For example, a fresh app
-requests 50 peers per transfer and enables the disk pipeline and optimistic
-verification. See its bridge
+Swell supplies its own configuration. A new library requests up to 100 peers
+per transfer, admits four downloads at a time and uses 100% of any configured
+speed limits. Swell also enables the disk pipeline and optimistic verification.
+See its bridge
 for the settings applied to each client.
 
 Network routes
@@ -232,7 +233,7 @@ Set config.route to | Effect
 
 NetworkRoute() | Direct connections with the operating system's default routing
 
-NetworkRoute(bindInterface: name, bindAddress: ip) | Pin sockets and DNS to one local address on macOS or Linux. Either selec
+NetworkRoute(bindInterface: name, bindAddre
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/cps_bittorrent/context.md)

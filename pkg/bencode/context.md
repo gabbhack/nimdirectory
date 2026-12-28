@@ -2,7 +2,7 @@
 
 > Bencode serialization/deserialization library
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bencode.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bencode.html)
 
 **Archived repository.**
 

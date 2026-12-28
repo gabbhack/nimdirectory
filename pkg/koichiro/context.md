@@ -2,7 +2,7 @@
 
 > Annotation-driven static memory-safety checker for C and C++.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/koichiro.html)
 
 [Repository](https://github.com/puffball1567/koichiro)
 
@@ -14,9 +14,9 @@ Nimble: `nimble install koichiro` · Atlas: `atlas use koichiro`
 
 - License: Apache-2.0
 - Owner: puffball1567
-- Stable release: v0.6.1
-- Latest tag: v0.6.1
-- Last commit date: 2026-12-26
+- Stable release: v0.6.2
+- Latest tag: v0.6.2
+- Last commit date: 2026-12-28
 - Stars: 5
 - Documentation: unavailable
 
@@ -40,7 +40,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.6.1 | — | Apache-2.0 | 2026-12-26 | 0
+[koichiro](https://nimble.eu.org/pkg/koichiro.md) | Selected | v0.6.2 | — | Apache-2.0 | 2026-12-28 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #c | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [nimalyzer](https://nimble.eu.org/pkg/nimalyzer.md) | #cli | — | >= 1.6.10 | BSD-3-Clause | 2026-12-15 | 0
@@ -67,7 +67,7 @@ looks like, and repeats until the checks report nothing. Memory safety becomes p
 agent's write loop rather than a review after the fact, and the annotations it writes stay in
 the code as rules koichiro keeps checking.
 
-Status: v0.6.1, early development. The interfaces, the annotation vocabulary and the
+Status: v0.6.2, early development. The interfaces, the annotation vocabulary and the
 JSON output may still change.
 
 Formerly named kenbi (up to 0.3.4).
@@ -926,8 +926,10 @@ FREE_NONHEAP (a free of a pointer into stack or other non-heap storage), BORROW_
 UNCONTRACTED_MOVE (a move out of a borrow, or into a callee that declares no intake),
 REALLOC_UNVERIFIED / REALLOC_SELF_REASSIGN (a realloc whose outcome is not settled before
 use, or whose only handle is overwritten), MISSING_COPY_CONTROL / SELF_ASSIGN_UNSAFE / DELETE_NONVIRTUAL_BASE / RAII_CONSTRUCTOR_ELSEWHERE (C++),
+ASM_UNDECLARED_CLOBBER / ASM_EARLY_CLOBBER (an inline assembly statement of x86-64 that does not
+declare what it changes or reads, or writes an output too early),
 UNSUPPORTED_CONSTRUCT (an allocation or release in a construct koichiro does not model, or
-assembly, or a function or variable that an asm label makes another one than its name says; refused rather than dropped), plus UNKNOWN_RESOURCE / STALE_UNSAFE hygiene checks. Under the opt-in
+assembly that it cannot follow, as all of that for arm64, or a function or variable that an asm label makes another one than its name says; refused rather than dropped), plus UNKNOWN_RESOURCE / STALE_UNSAFE hygiene checks. Under the opt-in
 axes: UNVALIDATED_INDEX, UNVALIDATED_SIZE, INAPPROPRIATE_BOUND, INDEX_MAYBE_NEGATIVE,
 UNGUARDED_INVARIANT_WRITE, INVARIANT_NOT_MAINTAINED (@spatial), USE_OF_UNINITIALIZED
 (@initcheck), REF_INVALIDATED, REF_UNPROVEN, REF_RETURN_UNDECLARED, REF_RETURN_UNPROVEN, REF_NOT_PRESERVED (@refcheck), TYPE_CONFUSION (@typecheck), and UNGUARDED_ACCESS, GUARDED_ESCAPE,
@@ -1230,8 +1232,8 @@ line — against the //EXPECT CODE markers in each file (on the line itself, or
 //EXPECT CODE@LINE). A wrong line or a missing/extra
 diagnostic fails the suite. project_test.go checks the project-wide coverage
 result, the tests/run_tests_*.py suites check --safety end to end, and
-demo/verify_three_state.py checks the three-state corpus and the
-MCP server's material generated from it.
+demo/verify_three_state.py checks the three-state corpus, whose
+examples the MCP server shows.
 
 License
 

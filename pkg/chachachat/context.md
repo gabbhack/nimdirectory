@@ -2,7 +2,7 @@
 
 > Embeddable LLM chat with RAG capabilities
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/chachachat.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/chachachat.html)
 
 [Repository](https://github.com/openpeeps/chachachat) · [Manifest](https://github.com/openpeeps/chachachat/blob/HEAD/chachachat.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [chachachat](https://nimble.eu.org/pkg/chachachat.md) | Selected | — | >= 2.2.0 | MIT | 2026-09-12 | 2
-[praxo\_core](https://nimble.eu.org/pkg/praxo_core.md) | #llm | v0.21.0 | >= 1.6.0 | MIT | 2026-12-26 | 0
+[praxo\_core](https://nimble.eu.org/pkg/praxo_core.md) | #llm | v0.21.0 | >= 1.6.0 | MIT | 2026-12-28 | 0
 [m](https://nimble.eu.org/pkg/m.md) | #embeddable | — | >= 2.2.2 | BSD-3-Clause | 2026-04-24 | 0
 [gpt4free](https://nimble.eu.org/pkg/gpt4free.md) | #chat | v0.2.6 | >= 2.2.8 | MIT | 2026-03-11 | 0
 

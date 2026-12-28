@@ -1,6 +1,6 @@
 # server packages
 
-55 packages · 17 active GitHub repositories in 90 days · 2026-12-27 UTC
+55 packages · 16 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,7 +11,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimongo](https://nimble.eu.org/pkg/nimongo.md): MongoDB driver in pure Nim language with synchronous and asynchronous I/O support · stable v0.2.0
 - [websocket](https://nimble.eu.org/pkg/websocket.md): websockets for nim · stable v0.5.2 · Nim >= 0.13.0
 - [httpx](https://nimble.eu.org/pkg/httpx.md): A super-fast epoll-backed and parallel HTTP server. · stable v0.3.8 · Nim >= 1.6.12
-- [guildenstern](https://nimble.eu.org/pkg/guildenstern.md): Modular multithreading Linux HTTP server · stable 10.0.0 · Nim >= 2.2.0
+- [guildenstern](https://nimble.eu.org/pkg/guildenstern.md): Modular multithreading Linux HTTP server · stable 10.1.0 · Nim >= 2.2.0
 - [whip](https://nimble.eu.org/pkg/whip.md): Whip is high performance web application server based on httpbeast a nest for redix tree based routing with some extra opmtizations.
 - [presto](https://nimble.eu.org/pkg/presto.md): REST API framework for Nim language · stable v0.1.3 · Nim >= 1.6.18
 - [jazzy](https://nimble.eu.org/pkg/jazzy.md): Productive, developer-friendly web framework for Nim. Write less code, build more features. · stable v0.5.0 · Nim >= 2.2.4
@@ -34,7 +34,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [kairos](https://nimble.eu.org/pkg/kairos.md): Multi-threaded chronos HTTP server with httpx-compatible API · stable v0.1.1 · Nim >= 2.2.0
 - [NimpleHTTPServer](https://nimble.eu.org/pkg/NimpleHTTPServer.md): SimpleHTTPServer module based on net sockets · Nim >= 1.0.0
 - [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
-- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.4 · Nim >= 2.0.0
+- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
 - [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.0 · Nim >= 2.4.2
 - [rtmp](https://nimble.eu.org/pkg/rtmp.md): Real-Time Messaging Protocol for Nim · Nim >= 2.2.0

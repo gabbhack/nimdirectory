@@ -2,7 +2,7 @@
 
 > Spec-based NIF/BIF toolkit for multiple languages.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nifkit.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nifkit.html)
 
 [Repository](https://github.com/puffball1567/nifkit) · [Manifest](https://github.com/puffball1567/nifkit/blob/HEAD/nifkit.nimble)
 

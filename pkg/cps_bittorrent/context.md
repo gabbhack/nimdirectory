@@ -2,7 +2,7 @@
 
 > BitTorrent client with DHT, uTP, trackers and disk storage for the CPS Nim runtime
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/cps_bittorrent.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/cps_bittorrent.html)
 
 [Repository](https://github.com/gabearro/cps-bittorrent) · [Manifest](https://github.com/gabearro/cps-bittorrent/blob/HEAD/cps_bittorrent.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install cps_bittorrent` · Atlas: `atlas use cps_bittorrent`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v1.1.3
-- Latest tag: v1.1.3
-- Development manifest: 1.1.3
+- Stable release: v1.2.1
+- Latest tag: v1.2.1
+- Development manifest: 1.2.1
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-27
+- Last commit date: 2026-12-28
 - Stars: 1
 - Documentation: unavailable
 
@@ -30,9 +30,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
-- [https&#58;//github.com/gabearro/cps-runtime == 2.1.3](https://nimble.eu.org/pkg/cps_runtime.md)
-- [https&#58;//github.com/gabearro/cps-tls == 2.1.3](https://nimble.eu.org/pkg/cps_tls.md)
-- [https&#58;//github.com/gabearro/cps-http == 2.1.4](https://nimble.eu.org/pkg/cps_http.md)
+- [https&#58;//github.com/gabearro/cps-runtime == 2.1.5](https://nimble.eu.org/pkg/cps_runtime.md)
+- [https&#58;//github.com/gabearro/cps-tls == 2.1.5](https://nimble.eu.org/pkg/cps_tls.md)
+- [https&#58;//github.com/gabearro/cps-http == 2.1.6](https://nimble.eu.org/pkg/cps_http.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/cps_bittorrent/dependents.json)
 
@@ -48,8 +48,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | v1.1.3 | >= 2.0.0 | MIT | 2026-12-27 | 0
-[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.1.3 | >= 2.0.0 | MIT | 2026-12-27 | 1
+[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | v1.2.1 | >= 2.0.0 | MIT | 2026-12-28 | 0
+[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.1.5 | >= 2.0.0 | MIT | 2026-12-27 | 1
 [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md) | #networking | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [libp2pdht](https://nimble.eu.org/pkg/libp2pdht.md) | #networking | v0.6.4 | >= 2.2.4 & < 3.0.0 | Apache-2.0 | 2026-08-03 | 0
 
@@ -109,7 +109,7 @@ On macOS the linker looks in /opt/homebrew/opt/openssl@3/lib. On Linux
 install the OpenSSL development package. When embedding the engine in
 another project, use the same OpenSSL 3 defines and linker settings as
 config.nims. For a versioned dependency, use
-requires "https://github.com/gabearro/cps-bittorrent == 1.1.3".
+requires "https://github.com/gabearro/cps-bittorrent == 1.2.1".
 
 The checkout enables threads and deep copies in nim.cfg.
 For a consuming project that can form cycles, use ORC.
@@ -221,9 +221,10 @@ Scheduling | Block racing with up to three sources per block. Adaptive upload sl
 
 Verification | Optimistic verification and the disk pipeline off. Providing sharedDisk enables the pipeline.
 
-Swell supplies its own configuration. For example, a fresh app
-requests 50 peers per transfer and enables the disk pipeline and optimistic
-verification. See its bridge
+Swell supplies its own configuration. A new library requests up to 100 peers
+per transfer, admits four downloads at a time and uses 100% of any configured
+speed limits. Swell also enables the disk pipeline and optimistic verification.
+See its bridge
 for the settings applied to each client.
 
 Network routes
@@ -358,6 +359,15 @@ lookups. A zero responses count means there is no recent estimate.
 Fresh tracker scrapes suppress these requests, and estimates expire
 after ten minutes.
 
+- For a public torrent preview, call service.scrapeDhtSwarm(infoHash)
+on the DHT executor. Pass the second routing key as alternate for a
+verified hybrid. The lookup shares the service, combines filters across
+replies and does not announce a peer. observed counts distinct IPs in
+ordinary contact lists and can be nonzero even with no filter replies.
+Exclude private hashes before calling. For an unconfirmed tracker URL,
+scrape(url, infoHash, route, publicEndpointsOnly = true) restricts the
+connection to public destinations.
+
 - Build an item with immutableDhtItem(value) or
 signedDhtItem(value, seed, sequence, salt). A bencoded value can occupy
 at most 1,000 bytes. Mutable items use a 32-byte Ed25519 seed, an increasing
@@ -376,12 +386,18 @@ honors its refresh interval. A responding node samples at most 20 live
 hashes from its local peer store. For an opt-in index, call
 let lease = service.openDhtSampleLease(), then
 await lease.sampleInfohashBatch(limit = 8). Opening the lease starts
-ordinary DHT bootstrap. The caller schedules sampling. A batch can be
+ordinary DHT bootstrap. To start without polling, use
+await lease.waitForSampleBootstrap() and check lease.active.
+The caller schedules sampling. A batch can be
 empty during bootstrap or cooldown, or while another query is active.
-The lease returns up to 16 hashes per call. It drains unused hashes from
-one reply before requesting another. Leases share the service's socket,
-request budget and ten-second minimum between network samples. They
-vary the target, sample recent contacts outside full routing buckets
+The lease returns at most one packet's worth of hashes per call and
+drains unused hashes from one reply before requesting another.
+Leases share the service's socket and request budget. The default
+minimum between network samples is ten seconds. An index with spare
+capacity can opt into minIntervalMs = 1000. One sample may be in
+flight per service. Faster polling preserves existing deadlines and
+each node's advertised refresh interval. Leases vary the target,
+sample recent contacts outside full routing buckets
 and can use a referral on a later request. A referral
 enters the routing table only after that endpoint answers. When all
 contacts are cooling down, the next maintenance tick can look for more.
@@ -404,8 +420,12 @@ Start the client, drain events, impose a deadline and call stop()
 if necessary. On cekMetadataReady, inspect client.metainfo. This
 outbound-only probe accepts public v1 metadata or the v1 side of a
 hybrid, with a 4 MiB metadata limit. It skips trackers, DHT announcements,
-gateway mapping, peer history and payload storage. A sampled hash alone
-cannot identify or authenticate a complete v2-only torrent.
+gateway mapping, peer history and payload storage. Up to two of the
+service's four lookup rounds can serve these background probes at once.
+A probe starts with three nearby nodes and can expand the search if
+a peer fails to deliver. Once discovery and all candidate connections
+are exhausted, the probe stops early. A sampled hash alone cannot
+identify or authenticate a complete v2-only torrent.
 
 Local discovery and trackerless seeding
 
@@ -635,10 +655,38 @@ To diagnose low utilization, read client.uploadScheduling()
 under client.mtx. It reports the last decision, including peers sending
 payload, waiting for local work, holding idle grants and waiting for a turn.
 
+For current upload demand, call client.seedStats() under the same lock.
+The result includes interested, granted and waiting receivers, recent
+service, disk and writer pressure, and a contribution estimate. The score
+uses the fraction of demand served and the rarity of the last piece sent
+to each receiver in the last ten seconds. observedCopies counts distinct
+live peer IDs advertising every piece. This excludes the local client,
+partial peers and tracker estimates. Peer reports cannot establish physical
+independence. Use knownPeers to distinguish missing observations from zero
+reported copies.
+
 Share mode uses a target upload ratio of three by default. Set
 shareModeTarget to an integer of at least two. Restore prior payload
 totals through shareModeDownloaded and shareModeUploaded so restarting
 a client preserves the budget.
+
+Yield a download slot
+
+A queue manager can call client.setDownloadStandby(true) before start or
+under client.mtx. Standby keeps discovery, metadata exchange and uploads
+available while suppressing new peer and web-seed payload requests. Pass the
+latest payloadBytesReceived as expectedReceived when acting on an idle
+sample. Release the slot only after the method returns true. Check
+client.inDownloadStandby under the lock and reserve a slot before calling
+client.setDownloadStandby(false) to resume.
+
+If another download is waiting and no payload has arrived for at least
+180 seconds, compare seedStats().readyPeers with retryPeers. When all
+ready peers repeatedly time out, call client.tryYieldStalledDownload(expectedReceived)
+under the lock. A false return keeps the slot reserved. Poll again on the
+next queue tick. Outstanding requests get up to 45 seconds to drain without
+refilling. Progress, a fresh source or expiry restores ordinary scheduling.
+Call setDownloadStandby(false) if the queue no longer needs the slot.
 
 File selection and verification
 
@@ -885,6 +933,15 @@ require verification. An empty directory setting, coarse change timestamps
 or an uncertain file identity disable reuse for affected data. Check
 client.storageMgr.resumeStats() for hits, misses, bytes hashed and any
 filesystem limitation. A forced recheck bypasses the checkpoint.
+Even without a checkpoint, a scan compares payload file identities, sizes
+and timestamps before and after checking the data. A detected change
+causes one fresh scan. If the files keep changing, the check stops with a
+storage error. Filesystems with coarse timestamps can miss in-place edits.
+
+When restoring a skipped file, the client also checks for changes to
+the files and retained fragments used to verify it. If a change is
+detected, the previous selection remains active. Run a full recheck
+before retrying. Any verified data already written stays on disk.
 
 For an original you only want to share, set config.downloadDir to its
 parent and config.seedSource to sskFile or sskFolder. In file mode the
@@ -919,12 +976,12 @@ optional external-volume sizing and reopen checks in test_storage.
 
 Client identification
 
-The engine identifies itself as NimCPS/1.1.3 in the BEP 10 handshake and
+The engine identifies itself as NimCPS/1.2.1 in the BEP 10 handshake and
 the HTTP and WebSocket tracker User-Agent. An embedding application can
-set -d:cpsBtProduct=Swell -d:cpsBtVersion=1.1.3 at build time. The
+set -d:cpsBtProduct=Swell -d:cpsBtVersion=1.2.1 at build time. The
 version is three decimal components, each encoded in one base-36 digit
 in the shared NC peer ID. The last 12 bytes are random. For example,
-1.1.3 produces the prefix -NC1130-. The prefix alone cannot distinguish
+1.2.1 produces the prefix -NC1210-. The prefix alone cannot distinguish
 Swell from another application using the library.
 
 WebTorrent
@@ -1176,11 +1233,33 @@ APIs, ownership, protocol state, or execution behavior.
 After setup, run the deterministic and loopback suite with
 nimble test -y. No public swarm is required.
 
+The optional Lean contracts check observable behavior
+independently of the implementation. With Python 3 and the specified Lean
+toolchain available, nimble testContracts -y runs the offline probes
+against the engine in both replay orders.
+
 The CI workflow installs the latest stable Nim
-and logs the Nim and Nimble versions. Five Ubuntu jobs run the checks below.
-ARC also checks documentation coverage. A macOS job checks TCP shutdown,
-peer handshakes, tracker retries, cancellation and the effect of a slow
-close on transfer timers.
+and logs the Nim and Nimble versions. Each memory manager runs four
+parallel groups of offline tests. The worker suite runs in two groups.
+ARC also checks documentation coverage. Separate jobs cover WebTorrent
+on Linux and peer shutdown, handshakes, tracker retries and timer behavior
+on macOS. The Mac job uses the Homebrew bottle when it matches the stable
+channel and falls back to the standard Nim installer.
+
+CI caches the installed Nimble packages and registry index by OS,
+architecture, tool versions, manifest, lockfile and setup files. Each job
+verifies the cached files and regenerates its paths. An incomplete restore
+falls back to a clean install. Test jobs also use ccache
+for C compilation, with a 96 MB limit per job and separate caches for each
+platform, compiler and test group. Every selected test runs on a cache hit.
+The WebTorrent test reuses npm downloads for its lockfile and still runs
+npm ci. Use Run workflow in GitHub Actions to repeat all checks.
+
+Run the full suites locally with the commands below. To reproduce a single
+CI group, set CPS_TEST_SHARD to its one-based index and group count.
+For example, CPS_TEST_MM=arc CPS_TEST_SHARD=2/4 nimble testMms -y runs
+the second, sixth and subsequent tests at that interval. Group one also
+compiles the public API. Leave the selector unset to run every test.
 
 nimble checkDocs -y
 CPS_TEST_MM=arc nimble testMms -y
@@ -1254,6 +1333,7 @@ nim c -d:release -o:/tmp/cps-bitfield -r benchmarks/verified_bitfield.nim
 nim c --mm:atomicArc -d:release -o:/tmp/cps-cache -r benchmarks/cache_reuse.nim
 nim c --mm:atomicArc -d:release -o:/tmp/cps-resume -r benchmarks/fast_resume.nim
 nim c --mm:atomicArc -d:release -o:/tmp/cps-storage -r benchmarks/storage_responsiveness.nim
+nim c --mm:atomicArc -d:release -o:/tmp/cps-shared-writes -r benchmarks/shared_writes.nim
 
 The allocation benchmark compares lazy and eagerly populated block tables
 and measures retained memory across interrupted partial pieces. The
@@ -1261,9 +1341,13 @@ cache benchmark feeds synthetic reads through
 the shared upload cache. Its byte counts model storage demand without
 accessing a drive. The resume benchmark times initial, unchanged and
 modified-file scans. The storage benchmark times disk commits while
-sampling a 1 ms timer. Pass a directory as the last argument to either
-disk benchmark to test a specific volume. Each uses a fresh temporary
-directory and removes it when done.
+sampling a 1 ms timer. The shared writes benchmark
+compares one and two writers over four simultaneous transfers. It reports
+the median time for all four and for the three behind a write spanning
+128 files, with ordinary batches for comparison. Each trial checks the
+bytes read back. The resume, storage and shared writes benchmarks accept
+a directory as the last argument to test a specific volume. Each uses a
+fresh temporary directory and removes it when done.
 
 Progress under load
 

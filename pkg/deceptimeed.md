@@ -2,7 +2,7 @@
 
 > Loads IP blocklists into nftables from plain text or JSON feeds
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/deceptimeed.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/deceptimeed.html)
 
 [Repository](https://github.com/cycneuramus/deceptimeed) · [Manifest](https://github.com/cycneuramus/deceptimeed/blob/HEAD/deceptimeed.nimble)
 

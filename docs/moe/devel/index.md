@@ -2,7 +2,7 @@
 
 Reference: [moe](https://nimble.eu.org/docs/moe/devel/) · failed · 0 indexed declarations
 
-Commit: c6437de434777f2c6824778c2275b6019fe4b441 · Compiler: unknown · Coverage: unknown
+Commit: 226306d5263c4374fe7714c01c585943210c63ab · Compiler: unknown · Coverage: unknown
 
 Build diagnostic:
 
@@ -23,6 +23,7 @@ editorconfig >= 0.1.1
 regex >= 0.26.1
 jsony >= 1.1.6
 shirabe >= 0.3.0
+bearssl >= 0.2.5
 ```
 
 ## Builds

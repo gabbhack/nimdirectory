@@ -2,7 +2,7 @@
 
 Reference: [stew](https://nimble.eu.org/docs/stew/devel/) · source · 676 indexed declarations
 
-Commit: ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3 · Compiler: unknown · Coverage: 58%
+Commit: b70e9921d4eb83a9963e1cf1261bbaaf0082ce51 · Compiler: unknown · Coverage: 58%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 
@@ -76,11 +76,4 @@ unittest2 >= 0.3.0
 
 ## API diff
 
-0.7.0 → devel: 2 added, 0 removed, 1 changed. [0.7.0](https://nimble.eu.org/docs/stew/0.7.0/index.md) → [devel](https://nimble.eu.org/docs/stew/devel/index.md)
-
-```diff
-- stew/base58.nim: type Base58C = BTCBase58 | FLCBase58
-+ stew/base58.nim: type Base58C = BTCBase58 | XRPBase58 | FLCBase58
-+ stew/base58.nim: type XRPBase58 = object
-+ stew/base58.nim: const XRPAlphabet = newAlphabet58("rpshnaf39wBUDNEGHJKLM4PQRST7V" &
-```
+0.7.1 → devel: 0 added, 0 removed, 0 changed. [0.7.1](https://nimble.eu.org/docs/stew/0.7.1/index.md) → [devel](https://nimble.eu.org/docs/stew/devel/index.md)

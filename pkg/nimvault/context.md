@@ -2,7 +2,7 @@
 
 > GPG-encrypted opaque-blob vault with hidden filenames
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimvault.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimvault.html)
 
 [Repository](https://github.com/HaoZeke/nimvault) · [Manifest](https://github.com/HaoZeke/nimvault/blob/HEAD/nimvault.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install nimvault` · Atlas: `atlas use nimvault`
 - License: MIT
 - Owner: HaoZeke
 - Author: Rohit Goswami
-- Stable release: v0.5.6
-- Latest tag: v0.5.6
-- Development manifest: 0.6.0
+- Stable release: v0.7.0
+- Latest tag: v0.7.0
+- Development manifest: 0.7.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-27
+- Last commit date: 2026-12-28
 - Stars: 2
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimvault](https://nimble.eu.org/pkg/nimvault.md) | Selected | v0.5.6 | >= 2.0.0 | MIT | 2026-12-27 | 0
+[nimvault](https://nimble.eu.org/pkg/nimvault.md) | Selected | v0.7.0 | >= 2.0.0 | MIT | 2026-12-28 | 0
 [vaultclient](https://nimble.eu.org/pkg/vaultclient.md) | #vault | 0.1.1 | >= 1.2.0 | MIT | 2020-11-05 | 0
 [nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-08 | 15
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #encryption | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1

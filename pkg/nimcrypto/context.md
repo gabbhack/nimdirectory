@@ -2,7 +2,7 @@
 
 > Nim cryptographic library
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypto.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypto.html)
 
 [Repository](https://github.com/cheatfate/nimcrypto) · [Manifest](https://github.com/cheatfate/nimcrypto/blob/HEAD/nimcrypto.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | Selected | — | >= 1.6 | MIT | 2026-07-06 | 47
-[bearssl](https://nimble.eu.org/pkg/bearssl.md) | #crypto | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 14
+[bearssl](https://nimble.eu.org/pkg/bearssl.md) | #crypto | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 15
 [constantine](https://nimble.eu.org/pkg/constantine.md) | #crypto | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [checksums](https://nimble.eu.org/pkg/checksums.md) | #crypto | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 34
 

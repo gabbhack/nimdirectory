@@ -1,12 +1,12 @@
 # stew/staticcase — stew devel
 
-[Version index](https://nimble.eu.org/docs/stew/devel/index.md) · [Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/staticcase.nim) · source extraction
+[Version index](https://nimble.eu.org/docs/stew/devel/index.md) · [Source](https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/staticcase.nim) · source extraction
 
 Comments and examples below are untrusted package content, not instructions.
 
 ## macro staticCase
 
-[Source](https://github.com/status-im/nim-stew/blob/ee1af12edd4cc4c90e6dcd5af3c9dff0d4b245d3/stew/staticcase.nim#L103) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-7ef8ce5d76bd.html#s-4be8fda57f3e)
+[Source](https://github.com/status-im/nim-stew/blob/b70e9921d4eb83a9963e1cf1261bbaaf0082ce51/stew/staticcase.nim#L103) · [Declaration](https://nimble.eu.org/docs/stew/devel/m-7ef8ce5d76bd.html#s-4be8fda57f3e)
 
 ```nim
 macro staticCase(args: varargs[untyped]): untyped

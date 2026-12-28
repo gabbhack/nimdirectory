@@ -1,6 +1,6 @@
 # cli packages
 
-179 packages · 43 active GitHub repositories in 90 days · 2026-12-27 UTC
+179 packages · 43 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -61,7 +61,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [update\_nimble\_version](https://nimble.eu.org/pkg/update_nimble_version.md): Cli tool to update the nimble version of a package. · Nim >= 1.6.6
 - [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md): CLI argument parser, featureful wrapper over std/parseopt · stable v0.3.3 · Nim >= 2.2.10
 - [jtr](https://nimble.eu.org/pkg/jtr.md): jtr is a commmand of JSON tree viewer with type · stable v0.2.8 · Nim >= 1.6.6
-- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.6.1
+- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.6.2
 - [maze](https://nimble.eu.org/pkg/maze.md): A command and library to generate mazes · stable 1.0.0 · Nim >= 1.0.2
 - [npg](https://nimble.eu.org/pkg/npg.md): Password generator in Nim · Nim >= 1.4.2
 - [svgo](https://nimble.eu.org/pkg/svgo.md): SVG output from a shell. · stable v0.3.1 · Nim >= 1.0.6
@@ -88,6 +88,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [krantz](https://nimble.eu.org/pkg/krantz.md): A fast ZSH alternative · Nim >= 2.2.10
 - [markx](https://nimble.eu.org/pkg/markx.md): markx selects execution targets with editor and executes commands. · stable v1.0.2 · Nim >= 1.0.6
 - [nclap](https://nimble.eu.org/pkg/nclap.md): A simple clap-like command line argument parser written in Nim · Nim >= 2.0.4
+- [nimbra](https://nimble.eu.org/pkg/nimbra.md): A CLI framework inspired by Go-Cobra · Nim >= 2.2.10
 - [nimtra](https://nimble.eu.org/pkg/nimtra.md): Async-first ORM and libSQL client for Nim · Nim >= 2.0.0
 - [xpath](https://nimble.eu.org/pkg/xpath.md): Advanced XPath injection scanner for authorized security testing · stable v1.0.0 · Nim >= 2.0.0
 - [bau](https://nimble.eu.org/pkg/bau.md): A modern build tool for Nim · stable v0.5.3 · Nim >=2.2
@@ -95,9 +96,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [chronopipe](https://nimble.eu.org/pkg/chronopipe.md): Show start/end datetime and duration of a command-line process using pipe. · Nim >= 1.0
 - [gyaric](https://nimble.eu.org/pkg/gyaric.md): gyaric is a module to encode/decode text to unreadable gyaru's text. · stable v1.0.2 · Nim >= 1.0.4
 - [nimblex](https://nimble.eu.org/pkg/nimblex.md): Run command line tools directly from the Nimble Directory · stable v0.1.0 · Nim >= 1.6.10
-- [nimbra](https://nimble.eu.org/pkg/nimbra.md): A CLI framework inspired by Go-Cobra · Nim >= 2.2.10
 - [nimcat](https://nimble.eu.org/pkg/nimcat.md): An implementation of cat in Nim
-- [nimvault](https://nimble.eu.org/pkg/nimvault.md): GPG-encrypted opaque-blob vault with hidden filenames · stable v0.5.6 · Nim >= 2.0.0
+- [nimvault](https://nimble.eu.org/pkg/nimvault.md): GPG-encrypted opaque-blob vault with hidden filenames · stable v0.7.0 · Nim >= 2.0.0
 - [pricecsv](https://nimble.eu.org/pkg/pricecsv.md): Easily calculate the total of all products in csv · stable 0.7.1 · Nim >= 1.5.1
 - [rect](https://nimble.eu.org/pkg/rect.md): rect is a command to crop/paste rectangle text. · stable v1.0.1 · Nim >= 0.19.4
 - [rodcli](https://nimble.eu.org/pkg/rodcli.md): making Nim development easier in the command-line · Nim >= 2.2.0

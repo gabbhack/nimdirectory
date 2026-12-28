@@ -1,6 +1,6 @@
 # command-line packages
 
-41 packages · 8 active GitHub repositories in 90 days · 2026-12-27 UTC
+41 packages · 8 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -26,9 +26,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [argument\_parser](https://nimble.eu.org/pkg/argument_parser.md): Provides a complex command-line parser
 - [argumint](https://nimble.eu.org/pkg/argumint.md): A fresh command-line argument parsing library · stable 1.3.1 · Nim >= 2.2.4
 - [awesome\_rmdir](https://nimble.eu.org/pkg/awesome_rmdir.md): Command to remove acceptably empty directories.
+- [nimbra](https://nimble.eu.org/pkg/nimbra.md): A CLI framework inspired by Go-Cobra · Nim >= 2.2.10
 - [qwertycd](https://nimble.eu.org/pkg/qwertycd.md): Terminal UI based cd command · stable v0.1.3 · Nim >= 1.4.0
 - [gh\_nimrod\_doc\_pages](https://nimble.eu.org/pkg/gh_nimrod_doc_pages.md): Generates a GitHub documentation website for Nim projects.
-- [nimbra](https://nimble.eu.org/pkg/nimbra.md): A CLI framework inspired by Go-Cobra · Nim >= 2.2.10
 - [paint](https://nimble.eu.org/pkg/paint.md): Colorize strings in a simple and clean way · Nim >= 2.0.0
 - [rodcli](https://nimble.eu.org/pkg/rodcli.md): making Nim development easier in the command-line · Nim >= 2.2.0
 - [shaname](https://nimble.eu.org/pkg/shaname.md): Rename files to their sha1sums · Nim >= 0.18.0

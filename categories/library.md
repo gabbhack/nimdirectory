@@ -1,6 +1,6 @@
 # library packages
 
-660 packages · 72 active GitHub repositories in 90 days · 2026-12-27 UTC
+660 packages · 72 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -28,10 +28,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimview](https://nimble.eu.org/pkg/nimview.md): Nim / Python / C library to run webview with HTML/JS as UI · stable 0.4.2 · Nim >= 1.4.8
 - [webui](https://nimble.eu.org/pkg/webui.md): Nim wrapper for WebUI · stable 2.4.2 · Nim >= 1.2.0
 - [shell](https://nimble.eu.org/pkg/shell.md): A Nim mini DSL to execute shell commands · Nim >= 0.19.0
-- [stew](https://nimble.eu.org/pkg/stew.md): stew is collection of utilities, std library extensions and budding libraries that are frequently used at Status, but are too small to deserve their own git repository. · stable v0.6.5 · Nim >= 2.0.14
+- [stew](https://nimble.eu.org/pkg/stew.md): stew is collection of utilities, std library extensions and budding libraries that are frequently used at Status, but are too small to deserve their own git repository. · stable v0.7.1 · Nim >= 2.0.14
 - [datamancer](https://nimble.eu.org/pkg/datamancer.md): A dataframe library with a dplyr like API · Nim >= 1.2.0
 - [sdl2\_nim](https://nimble.eu.org/pkg/sdl2_nim.md): Wrapper of the SDL 2 library for the Nim language. · Nim >= 0.12.0
-- [faststreams](https://nimble.eu.org/pkg/faststreams.md): Nearly zero-overhead input/output streams for Nim · stable v0.6.0 · Nim >= 2.0.14
+- [faststreams](https://nimble.eu.org/pkg/faststreams.md): Nearly zero-overhead input/output streams for Nim · stable v0.6.1 · Nim >= 2.0.14
 - [memlib](https://nimble.eu.org/pkg/memlib.md): Load Windows DLL from memory · Nim >= 1.2.0
 - [msgpack4nim](https://nimble.eu.org/pkg/msgpack4nim.md): Another MessagePack implementation written in pure nim · stable v0.4.4 · Nim >= 1.6.0
 - [nimfp](https://nimble.eu.org/pkg/nimfp.md): Nim functional programming library · stable v0.4.0 · Nim >= 0.19.0
@@ -198,7 +198,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim\_curry](https://nimble.eu.org/pkg/nim_curry.md): Provides a macro to curry function · Nim >= 0.16.0
 - [riff](https://nimble.eu.org/pkg/riff.md): RIFF file handling for Nim · Nim >= 2.0.2
 - [sass](https://nimble.eu.org/pkg/sass.md): A wrapper for the libsass library. · Nim >= 0.18.0
-- [secp256k1](https://nimble.eu.org/pkg/secp256k1.md): A wrapper for the libsecp256k1 C library · stable v0.8.0.8.0 · Nim >= 2.2.0
+- [secp256k1](https://nimble.eu.org/pkg/secp256k1.md): A wrapper for the libsecp256k1 C library · stable v0.9.0.8.0 · Nim >= 2.2.0
 - [sqids](https://nimble.eu.org/pkg/sqids.md): Official Nim port of Sqids. Generate short YouTube-looking IDs from numbers. · stable v0.1.0 · Nim >= 1.4.0
 - [tecs](https://nimble.eu.org/pkg/tecs.md): Simple ECS implementation for Nim · Nim >= 1.0.4
 - [ttmath](https://nimble.eu.org/pkg/ttmath.md): A Nim wrapper for ttmath: big numbers with fixed size · Nim >= 1.6.12
@@ -439,7 +439,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [joyent\_http\_parser](https://nimble.eu.org/pkg/joyent_http_parser.md): Wrapper for high performance HTTP parsing library. · Nim >= 0.17.2
 - [keycard-sdk](https://nimble.eu.org/pkg/keycard-sdk.md): Nim SDK to interact with the Status Keycard · stable 0.2.0 · Nim >= 1.6.14
 - [lis3dhtr](https://nimble.eu.org/pkg/lis3dhtr.md): Ratel library for the LIS3DHTR 3-axis accelerometer · Nim >= 1.6.10
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.2.0 · Nim >= 2.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.0 · Nim >= 2.4.0
 - [nhsl](https://nimble.eu.org/pkg/nhsl.md): Nim Hessian Serialization Library encodes/decodes data into the Hessian binary protocol
 - [nshout](https://nimble.eu.org/pkg/nshout.md): Nim bindings for libshout
 - [nssh](https://nimble.eu.org/pkg/nssh.md): Pure Nim SSH client and server · Nim >= 2.2.10

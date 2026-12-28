@@ -2,7 +2,7 @@
 
 > A few CLI utilities
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bz.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bz.html)
 
 [Repository](https://github.com/pcarrier/bz) · [Manifest](https://github.com/pcarrier/bz/blob/HEAD/bz.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bz](https://nimble.eu.org/pkg/bz.md) | Selected | — | >= 2.0.0 | 0BSD | 2024-05-02 | 0
-[procs](https://nimble.eu.org/pkg/procs.md) | #unix | 0.8.15 | >= 1.6.0 | MIT | 2026-12-08 | 0
+[procs](https://nimble.eu.org/pkg/procs.md) | #unix | 0.8.15 | >= 1.6.0 | MIT | 2026-12-27 | 0
 [uctl](https://nimble.eu.org/pkg/uctl.md) | #unix | — | >= 2.0.0 | MIT | 2026-02-03 | 0
 [lc](https://nimble.eu.org/pkg/lc.md) | #unix | 0.21.5 | >= 1.6.0 | MIT | 2026-12-09 | 1
 

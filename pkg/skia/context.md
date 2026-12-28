@@ -2,7 +2,7 @@
 
 > Idiomatic Nim bindings for the Skia 2D graphics library
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/skia.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/skia.html)
 
 [Repository](https://github.com/nimbase/skia-nim) · [Manifest](https://github.com/nimbase/skia-nim/blob/HEAD/skia.nimble)
 

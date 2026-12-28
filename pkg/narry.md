@@ -2,7 +2,7 @@
 
 > An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -23,11 +23,11 @@ requires "https://github.com/pietroppeter/narry"
 - License: MIT
 - Owner: pietroppeter
 - Author: Pietro Peterlongo
-- Stable release: v0.2.0
-- Latest tag: v0.2.0
-- Development manifest: 0.2.0
+- Stable release: v0.3.0
+- Latest tag: v0.3.0
+- Development manifest: 0.3.0
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-27
+- Last commit date: 2026-12-28
 - Stars: 2
 - Documentation: unavailable
 
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[narry](https://nimble.eu.org/pkg/narry.md) | Selected | v0.2.0 | Nimony >= 2.4.0 | MIT | 2026-12-27 | 0
+[narry](https://nimble.eu.org/pkg/narry.md) | Selected | v0.3.0 | Nimony >= 2.4.0 | MIT | 2026-12-28 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #array | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [nimpy\_numpy](https://nimble.eu.org/pkg/nimpy_numpy.md) | #numpy | v0.2.0 | >= 2.0.0 | MIT | 2026-10-07 | 0
 [pymod](https://nimble.eu.org/pkg/pymod.md) | #array | — | — | MIT | 2016-11-01 | 0
@@ -77,6 +77,8 @@ on Nimony and in a web page. Names and syntax can still change (changelog).
 
 nimble install narry
 
+For Python there is a package too: pip install narry.
+
 import narry
 
 let table = asarray([[1.0, 2.0, 3.0], [4.0, 5.0, 6.0]])
@@ -99,11 +101,13 @@ https://pietroppeter.github.io/narry/
 
 - User guide: where to start, with examples that run on Nim 2, on JavaScript and on Nimony, and the reasons for the syntax.
 
+- narry in Python: the Python package (python/), pip install narry.
+
 - Roadmap: the steps, and where each stands.
 
 - Coverage map: every function of the standard, and where narry stands on it.
 
-- Side quests: playful and historical detours, and their guidelines.
+- Side quests: what was made with narry for fun, with a picture each, and how they work.
 
 - Nim 2 and Nimony: what differs between the two compilers, as we find it.
 
@@ -118,6 +122,8 @@ https://pietroppeter.github.io/narry/
 - Decisions: every choice, short and dated.
 
 - Devlog: every step, explained.
+
+- For agents using narry: the skill in skills/narry/, for a coding agent that writes a program with narry. In Claude Code: claude plugin marketplace add pietroppeter/narry, then claude plugin install narry@narry.
 
 - For agents building narry: the working rules (AGENTS.md).
 

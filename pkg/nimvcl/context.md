@@ -2,7 +2,7 @@
 
 > Delphi VCL-style UI library for Nim, drawn with SDL3
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
 
 [Repository](https://github.com/Vyrnexis/nimvcl) · [Manifest](https://github.com/Vyrnexis/nimvcl/blob/HEAD/nimvcl.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install nimvcl` · Atlas: `atlas use nimvcl`
 - License: MIT
 - Owner: Vyrnexis
 - Author: Vyrnexis
-- Latest tag: v0.11.1
-- Development manifest: 0.11.1
+- Latest tag: v0.11.4
+- Development manifest: 0.11.4
 - Requires Nim: >= 2.4.0
 - Last commit date: 2026-12-27
-- Stars: 27
+- Stars: 28
 - Documentation: unavailable
 
 Tags: [gui](https://nimble.eu.org/categories/gui.md), [ui](https://nimble.eu.org/categories/ui.md), [sdl3](https://nimble.eu.org/categories/sdl3.md), [vcl](https://nimble.eu.org/categories/vcl.md), [delphi](https://nimble.eu.org/categories/delphi.md), [widgets](https://nimble.eu.org/categories/widgets.md), [desktop](https://nimble.eu.org/categories/desktop.md)
@@ -65,7 +65,7 @@ events, actions, menus, and a form macro that works like a .dfm checked by
 the compiler. Forms can also live in text form files, in NIF (.nif),
 which is what the visual designer edits.
 
-Status: version 0.11.1. The API can still change before 1.0; see the
+Status: version 0.11.4. The API can still change before 1.0; see the
 Component Reference and
 changelog. Source: https://github.com/Vyrnexis/nimvcl.
 
@@ -180,7 +180,8 @@ ListView and TreeView with an items editor dialog.
 with editors for colours, fonts, pictures, image lists, string lists and
 collections (and hooks for a context menu and for "differs from the
 ancestor" rows), and FormDesigner for selecting, moving, resizing, creating
-and undoing on a design surface.
+and undoing on a design surface, with Lock Controls, a click-to-number tab
+order mode and stand-ins for classes only the designed program has.
 
 Example
 

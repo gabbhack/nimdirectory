@@ -2,7 +2,7 @@
 
 > A tool for people who don't like Nim's indentation-based syntax
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimdenter.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimdenter.html)
 
 [Repository](https://github.com/xigoi/nimdenter) · [Manifest](https://github.com/xigoi/nimdenter/blob/HEAD/nimdenter.nimble)
 

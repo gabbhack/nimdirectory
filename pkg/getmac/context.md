@@ -2,7 +2,7 @@
 
 > A package to get the MAC address of a local IP address
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/getmac.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/getmac.html)
 
 [Repository](https://github.com/PMunch/getmac) · [Manifest](https://github.com/PMunch/getmac/blob/HEAD/getmac.nimble)
 

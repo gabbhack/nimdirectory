@@ -2,7 +2,7 @@
 
 > Neural Networks from scratch
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/NimNN.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/NimNN.html)
 
 [Repository](https://github.com/amaank404/NimNN)
 

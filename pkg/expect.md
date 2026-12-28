@@ -2,7 +2,7 @@
 
 > Rust-style expect procedures
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/expect.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/expect.html)
 
 [Repository](https://codeberg.org/penguinite/expect) · [Manifest](https://codeberg.org/penguinite/expect/src/branch/main/expect.nimble) · [Website](https://docs.penguinite.dev/expect/)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install expect` · Atlas: `atlas use expect`
 - Owner: penguinite
 - Author: penguinite
 - Development manifest: 0.2.0
+- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 1.6.14
 - Documentation: unavailable
 

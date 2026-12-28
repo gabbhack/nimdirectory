@@ -2,7 +2,7 @@
 
 > SIMD-optimized hashing, checksums and CRCs
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/crunchy.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/crunchy.html)
 
 [Repository](https://github.com/guzba/crunchy) · [Manifest](https://github.com/guzba/crunchy/blob/HEAD/crunchy.nimble)
 

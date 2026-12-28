@@ -2,7 +2,7 @@
 
 > Flippy is a simple 2d image and drawing library.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/flippy.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/flippy.html)
 
 [Repository](https://github.com/treeform/flippy) · [Manifest](https://github.com/treeform/flippy/blob/HEAD/flippy.nimble)
 

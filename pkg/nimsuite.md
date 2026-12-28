@@ -2,7 +2,7 @@
 
 > a simple test framework for nim.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimsuite.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimsuite.html)
 
 [Repository](https://github.com/c6h4clch3/NimSuite) · [Manifest](https://github.com/c6h4clch3/NimSuite/blob/HEAD/nimsuite.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim port of Python's grp module for working with the UNIX group database file
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/grp.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/grp.html)
 
 [Repository](https://github.com/achesak/nim-grp)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [grp](https://nimble.eu.org/pkg/grp.md) | Selected | — | — | MIT | — | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #unix | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-26 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #unix | 0.20.0 | >= 2.0.0 | MIT/ISC | 2026-12-27 | 1
 [datcontext](https://nimble.eu.org/pkg/datcontext.md) | #unix | — | >= 2.2.12 | MIT | 2026-11-24 | 0
 [pwd](https://nimble.eu.org/pkg/pwd.md) | #unix | — | — | MIT | — | 0
 

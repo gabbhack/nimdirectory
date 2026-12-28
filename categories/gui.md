@@ -1,6 +1,6 @@
 # gui packages
 
-89 packages · 23 active GitHub repositories in 90 days · 2026-12-27 UTC
+89 packages · 23 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -22,9 +22,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [uirelays](https://nimble.eu.org/pkg/uirelays.md): Native Nim UI library based on "relays" (dependency injection via global callbacks). Has Windows API, X11, Cocoa and SDL 3 support. · Nim >= 2.0.0
 - [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.54.0 · Nim >= 2.2.12
 - [cssgrid](https://nimble.eu.org/pkg/cssgrid.md): pure Nim CSS Grid layout engine · Nim >= 1.2
-- [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.43.1 · Nim >= 2.2.12
+- [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.44.1 · Nim >= 2.2.12
 - [iup](https://nimble.eu.org/pkg/iup.md): Bindings for the IUP widget toolkit
-- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.0 · Nim >= 2.4.4
+- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.2 · Nim >= 2.4.4
 - [nimrad](https://nimble.eu.org/pkg/nimrad.md): A Delphi-style RAD IDE with a visual form designer for building nimvcl applications · Nim >= 2.4.0
 - [sigui](https://nimble.eu.org/pkg/sigui.md): Easy to use and flexible UI framework in pure Nim · stable 0.3.2 · Nim >= 2.2.12
 - [silky](https://nimble.eu.org/pkg/silky.md): Silky immediate mode UI graphics. · stable 0.1.0 · Nim >= 2.2.4
@@ -36,8 +36,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [gtk2](https://nimble.eu.org/pkg/gtk2.md): Wrapper for gtk2, a feature rich toolkit for creating graphical user interfaces · stable v1.3 · Nim > 0.9.2
 - [nimbox](https://nimble.eu.org/pkg/nimbox.md): A Rustbox-inspired termbox wrapper · Nim >= 0.14.3
 - [nanovg](https://nimble.eu.org/pkg/nanovg.md): Nim wrapper for the C NanoVG antialiased vector graphics rendering library for OpenGL · Nim >= 1.6.4
-- [implot](https://nimble.eu.org/pkg/implot.md): Nim binding for ImPlot (CImPlot/ImGui/CImGui) · Nim >= 2.2.10
 - [nimvcl](https://nimble.eu.org/pkg/nimvcl.md): Delphi VCL-style UI library for Nim, drawn with SDL3 · Nim >= 2.4.0
+- [implot](https://nimble.eu.org/pkg/implot.md): Nim binding for ImPlot (CImPlot/ImGui/CImGui) · Nim >= 2.2.10
 - [nsdl3](https://nimble.eu.org/pkg/nsdl3.md): High level SDL 3.0 shared library wrapper · stable 0.9.12
 - [denim\_ui](https://nimble.eu.org/pkg/denim_ui.md): The Denim UI library · Nim >= 1.4.0
 - [notifishower](https://nimble.eu.org/pkg/notifishower.md): Small program to draw notifications on the screen in a highly customisable way · Nim >= 1.2.6

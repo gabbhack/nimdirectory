@@ -2,7 +2,7 @@
 
 > Argument parser
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nap.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nap.html)
 
 [Repository](https://github.com/Merkoba/nap) · [Manifest](https://github.com/Merkoba/nap/blob/HEAD/nap.nimble) · [Website](https://github.com/madprops/nap)
 

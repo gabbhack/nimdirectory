@@ -2,7 +2,7 @@
 
 > A templating library for run-time templating with support for simple conditionals and attributes.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/temple.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/temple.html)
 
 [Repository](https://codeberg.org/onbox/temple) · [Manifest](https://codeberg.org/onbox/temple/src/branch/main/temple.nimble) · [Website](https://docs.penguinite.dev/temple/)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install temple` · Atlas: `atlas use temple`
 - Owner: onbox
 - Author: penguinite
 - Development manifest: 0.2.3
+- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 1.6.8
 - Documentation: unavailable
 

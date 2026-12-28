@@ -2,7 +2,7 @@
 
 > BPG (Better Portable Graphics) for Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bpg.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bpg.html)
 
 [Repository](https://github.com/def-/nim-bpg) · [Manifest](https://github.com/def-/nim-bpg/blob/HEAD/bpg.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bpg](https://nimble.eu.org/pkg/bpg.md) | Selected | — | > 0.10 | MIT | 2016-06-08 | 0
-[arturo](https://nimble.eu.org/pkg/arturo.md) | portable | v0.11.1 | — | MIT | 2026-12-26 | 0
+[arturo](https://nimble.eu.org/pkg/arturo.md) | portable | v0.11.1 | — | MIT | 2026-12-27 | 0
 [pixie](https://nimble.eu.org/pkg/pixie.md) | graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
 [tigr](https://nimble.eu.org/pkg/tigr.md) | #image | — | >= 1.6.6 | MIT | 2024-01-15 | 0
 

@@ -2,7 +2,7 @@
 
 > Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/praxo_core.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/praxo_core.html)
 
 [Repository](https://github.com/axisvela/praxo-core-nim) · [Manifest](https://github.com/axisvela/praxo-core-nim/blob/HEAD/praxo_core.nimble) · [Website](https://axisvela.github.io/praxo-core/)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install praxo_core` · Atlas: `atlas use praxo_core`
 - Latest tag: v0.21.0
 - Development manifest: 0.21.0
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-12-26
+- Last commit date: 2026-12-28
 - Stars: 3
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[praxo\_core](https://nimble.eu.org/pkg/praxo_core.md) | Selected | v0.21.0 | >= 1.6.0 | MIT | 2026-12-26 | 0
+[praxo\_core](https://nimble.eu.org/pkg/praxo_core.md) | Selected | v0.21.0 | >= 1.6.0 | MIT | 2026-12-28 | 0
 [threecode](https://nimble.eu.org/pkg/threecode.md) | #llm | 0.9.4 | >= 2.0.0 | MIT | 2026-12-26 | 0
 [chachachat](https://nimble.eu.org/pkg/chachachat.md) | #llm | — | >= 2.2.0 | MIT | 2026-09-12 | 2
 [jester](https://nimble.eu.org/pkg/jester.md) | #framework | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
@@ -77,8 +77,8 @@ PRAXO-CORE (also written praxocore) provides an embeddable, MIT-licensed agent f
 
 Install
 
-The split source repository is axisvela/praxo-core-nim. Registry crawler
-completion and Nimble publication are unverified. Use the source checkout at
+The split source repository is axisvela/praxo-core-nim (tag 0.21.0 pushed).
+Registry crawler completion and Nimble publication are unverified. Use the source checkout at
 language/nim and the build instructions below rather than assuming a registry
 package is available.
 
@@ -181,9 +181,7 @@ to use it through the agent.
 Set options.toolSelection = some(toolSelection(@["echo"])) (import
 std/options) to advertise only selected tools and reject calls to other
 registered tools with AGENT_TOOL_NOT_SELECTED. An empty selection denies all
-tools; leaving the option unset advertises and permits all registered tools.
-
-Set op
+tools; leaving the option unset advertises and permits all regis
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/praxo_core/context.md)

@@ -2,7 +2,7 @@
 
 > Bytes utils for Nim.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/bio.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bio.html)
 
 [Repository](https://github.com/ringabout/bio) · [Manifest](https://github.com/ringabout/bio/blob/HEAD/bio.nimble) · [Website](https://github.com/xzeshen/bio)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bio](https://nimble.eu.org/pkg/bio.md) | Selected | v0.1.0 | >= 1.2.0 | Apache-2.0 | 2020-05-16 | 0
-[faststreams](https://nimble.eu.org/pkg/faststreams.md) | #streams | v0.6.0 | >= 2.0.14 | Apache-2.0 | 2026-12-21 | 13
+[faststreams](https://nimble.eu.org/pkg/faststreams.md) | #streams | v0.6.1 | >= 2.0.14 | Apache-2.0 | 2026-12-21 | 13
 [binstreams](https://nimble.eu.org/pkg/binstreams.md) | #streams | — | >= 1.6.0 | WTFPL | 2024-03-06 | 1
 [bitstreams](https://nimble.eu.org/pkg/bitstreams.md) | #streams | — | — | MIT | 2023-08-25 | 1
 

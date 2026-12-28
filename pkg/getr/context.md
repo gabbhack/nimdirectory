@@ -2,7 +2,7 @@
 
 > Benchmarking wrapper around getrusage()
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/getr.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/getr.html)
 
 [Repository](https://github.com/jrfondren/getr-nim) · [Manifest](https://github.com/jrfondren/getr-nim/blob/HEAD/getr.nimble)
 

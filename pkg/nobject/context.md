@@ -2,7 +2,7 @@
 
 > A partially compile and runtime evaluated object, inspired from .net object
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nobject.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nobject.html)
 
 [Repository](https://github.com/carpall/nobject) · [Manifest](https://github.com/carpall/nobject/blob/HEAD/nobject.nimble) · [Website](https://github.com/Carpall/nobject)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nobject](https://nimble.eu.org/pkg/nobject.md) | Selected | — | — | GPL-3.0 | 2021-01-26 | 0
-[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #runtime | v2.1.3 | >= 2.0.0 | MIT | 2026-12-27 | 5
+[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #runtime | v2.1.5 | >= 2.0.0 | MIT | 2026-12-27 | 5
 [skinsuit](https://nimble.eu.org/pkg/skinsuit.md) | #object | v0.2.6 | >= 1.6.0 | MIT | 2026-04-10 | 0
 [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md) | #runtime | — | >= 2.2.0 | MIT | 2026-12-16 | 0
 

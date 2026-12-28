@@ -2,7 +2,7 @@
 
 > De/serialization library for Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/deser.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/deser.html)
 
 [Repository](https://github.com/gabbhack/deser) · [Manifest](https://github.com/gabbhack/deser/blob/HEAD/deser.nimble)
 

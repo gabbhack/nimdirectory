@@ -1,6 +1,6 @@
 # png packages
 
-10 packages · 2 active GitHub repositories in 90 days · 2026-12-27 UTC
+10 packages · 3 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,6 +11,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [libvips](https://nimble.eu.org/pkg/libvips.md): Libvips - image processing library with low memory needs · Nim >= 2.0.0
 - [simplepng](https://nimble.eu.org/pkg/simplepng.md): high level simple way to write PNGs · Nim >= 0.18.0
 - [png](https://nimble.eu.org/pkg/png.md): Nim wrapper for the libpng library · Nim >= 0.17.2
-- [zopflipng](https://nimble.eu.org/pkg/zopflipng.md): zopflipng-like png optimization · Nim >= 1.3.5
+- [zopflipng](https://nimble.eu.org/pkg/zopflipng.md): zopflipng-like png optimization · stable v0.1.10 · Nim >= 1.3.5
 - [immaginim](https://nimble.eu.org/pkg/immaginim.md): A dependency-free image processing library for Nim, inspired by ImageMagick · Nim >= 1.6.0
 - [inumon](https://nimble.eu.org/pkg/inumon.md): A high-level image I/O and manipulation library for Nim.

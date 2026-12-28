@@ -90,13 +90,13 @@ config.prefixUrl = "https://api.example.com"
 let api = newNavi(config)
 ```
 
-## [Example 8](https://nimble.eu.org/examples/?example=navi-1bb811cf592be2ae)
+## [Example 8](https://nimble.eu.org/examples/?example=navi-bb9bc3d7086ac231)
 
 ```nim
 let headers = initHeaders({"accept": "application/json"})
 
 discard api.get(url, headers = headers)
-discard api.post(url, body = "Hi.")                       # string -> application/text
+discard api.post(url, body = "Hi.")                       # string -> sent as is
 discard api.post(url, body = %*{"name": "navi"})          # JsonNode -> application/json
 discard api.post(url, form = @[("a", "1"), ("b", "2")])   # url-encoded
 discard api.put(url, body = payload)
@@ -271,12 +271,12 @@ api.config.timeouts.attempt = 2_000   # give up on one try after 2s and retry
 api.config.timeouts.total   = 10_000  # but never spend more than 10s overall
 ```
 
-## [Example 25](https://nimble.eu.org/examples/?example=navi-e2ea0340dbb4691f)
+## [Example 25](https://nimble.eu.org/examples/?example=navi-4b90a1019b549119)
 
 ```nim
 let api = newNavi()
 api.config.timeouts.connect = 2_000   # TCP connect + TLS handshake
-api.config.timeouts.read    = 5_000   # stall waiting for a response chunk
+api.config.timeouts.read    = 5_000   # stall waiting for a response chunk, or for the peer to take data
 api.config.timeouts.total   = 30_000  # whole request, including retries/redirects
 ```
 
@@ -355,7 +355,7 @@ proc refreshToken(ctx: NaviContext): Future[void] {.async.} =
   await ctx.next()
 ```
 
-## [Example 33](https://nimble.eu.org/examples/?example=navi-b5c9ef76a9b1a8bd)
+## [Example 33](https://nimble.eu.org/examples/?example=navi-d45ceee6208ebe7e)
 
 ```nim
 import navi
@@ -363,8 +363,8 @@ import navi/mw
 
 let api = newNavi()
 api.config.middleware = @[
-  mw.rateLimit(perSec = 10),        # token-bucket throttle
-  mw.cache()]                       # RFC 9111 response cache (in-memory)
+  mw.cache(),                       # RFC 9111 response cache (in-memory)
+  mw.rateLimit(perSec = 10)]        # token-bucket throttle
 ```
 
 ## [Example 34](https://nimble.eu.org/examples/?example=navi-847248ff143cacb4)
@@ -522,7 +522,7 @@ s.each(ev):
 s.close()
 ```
 
-## [Example 50](https://nimble.eu.org/examples/?example=navi-932641aaded973c4)
+## [Example 50](https://nimble.eu.org/examples/?example=navi-fce5642128dea59e)
 
 ```nim
 let ws = api.websocket("wss://example.com/socket")   # sync
@@ -533,7 +533,8 @@ case msg.kind
 of wmText, wmBinary: echo msg.data     # the payload
 of wmClose:          echo "closed: ", msg.closeCode
 
-ws.close()                             # sends a close frame (default code 1000)
+ws.close()                             # sends a close frame (default code 1000); waits at most
+                                       # about a second for a peer that does not take it
 ```
 
 ## [Example 51](https://nimble.eu.org/examples/?example=navi-576d05f7015c4a3b)
@@ -591,9 +592,10 @@ let api = newNavi(config)
 api.config.auth = bearerAuth("token")  # or basicAuth("user", "pass"); safe any time
 ```
 
-## [Example 57](https://nimble.eu.org/examples/?example=navi-aca1511d47240563)
+## [Example 57](https://nimble.eu.org/examples/?example=navi-6d6e950eab97b4f2)
 
 ```nim
+config.proxy = "https://user:pass@proxy.internal"    # TLS to the proxy itself
 config.proxy = "socks5://user:pass@127.0.0.1:1080"   # SOCKS5 with auth
 ```
 

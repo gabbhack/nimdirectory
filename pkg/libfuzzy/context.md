@@ -2,7 +2,7 @@
 
 > libfuzzy/ssdeep wrapper
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/libfuzzy.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/libfuzzy.html)
 
 [Repository](https://github.com/srozb/nim-libfuzzy) · [Manifest](https://github.com/srozb/nim-libfuzzy/blob/HEAD/libfuzzy.nimble)
 

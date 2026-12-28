@@ -2,7 +2,7 @@
 
 > Build Postgres extensions in Nim.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/pgxcrown.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pgxcrown.html)
 
 [Repository](https://github.com/luisacosta828/pgxcrown) · [Manifest](https://github.com/luisacosta828/pgxcrown/blob/HEAD/pgxcrown.nimble)
 
@@ -16,10 +16,10 @@ Nimble: `nimble install pgxcrown` · Atlas: `atlas use pgxcrown`
 - Owner: luisacosta828
 - Author: luisacosta828
 - Stable release: v0.34.0
-- Latest tag: v0.34.0
-- Development manifest: 0.34.0
+- Latest tag: v0.35.0
+- Development manifest: 0.35.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-27
+- Last commit date: 2026-12-28
 - Stars: 19
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[pgxcrown](https://nimble.eu.org/pkg/pgxcrown.md) | Selected | v0.34.0 | >= 2.0.0 | MIT | 2026-12-27 | 1
+[pgxcrown](https://nimble.eu.org/pkg/pgxcrown.md) | Selected | v0.34.0 | >= 2.0.0 | MIT | 2026-12-28 | 1
 [greskewel](https://nimble.eu.org/pkg/greskewel.md) | #postgres | — | >= 2.0.0 | MIT | 2026-06-26 | 0
 [gatabase](https://nimble.eu.org/pkg/gatabase.md) | #postgres | — | >= 1.2.6 | MIT | 2022-10-10 | 0
 [clue](https://nimble.eu.org/pkg/clue.md) | #extension | 0.3.14 | >= 2.2.12 | MIT | 2026-12-26 | 0
@@ -139,6 +139,10 @@ Types & Codecs | ENUM, composite object, distinct, {.pgxType.}, PgUuid, PgNumeri
 
 Streaming SRFs | Overloaded SETOF iterator SRFs with $O(1)$ streaming, LIMIT short-circuit, ARC =destroy | 06
 
+Custom Aggregates | Single-pragma {.pgxAggregate.} (distinct Scalar direct STYPE & ARC internal state), mixin hooks, auto POD serialization, PARALLEL = SAFE | 14
+
+Typed PgFunc (regprocedure) | PgFunc0..3 & PgRegClass in PgCodec, explicit .call/.callOpt, exact OID + ACL + volatility guards, subtransaction PG_TRY, table-driven pipelines | 15
+
 Binary SPI v2 | Parameterized QueryBuilder, kept prepared plans, streaming binary cursors | 08
 
 Transactions & IPC | onPreCommit/onCommit/onAbort, SAVEPOINT callbacks, {.pgxShared.}, LWLock, ShmChannel[T], BgWorker | 09 · 10 · 13
@@ -155,33 +159,19 @@ src/
     ├── lowlevel.nim        # Opt-in raw Datum / FmgrInfo / return* / legacy converters
     ├── pragmas.nim         # Documented SQL, volatility, type, and lifecycle pragmas
     ├── plugin_api.nim      # Third-party Nim plugin contract (DDL phases, init hooks)
-    ├── pgxmacros.nim       # Thin public macro facade (pgx, pgxWithSym, pgxOverloadSym)
+    ├── pgxmacros.nim       # Thin public macro facade (pgx, pgxWithSym, pgxOverloadSym, pgxBindAggregate)
     ├── datatypes/          # Encapsulated SQL types, datum/OIDs, PgCodec, centralized converters
-    ├── runtime/            # PostgreSQL backend modules (SPI, QueryBuilder, workers, shmem, GUCs, xact)
+    ├── runtime/            # PostgreSQL backend modules (SPI, QueryBuilder, aggregates, pgfunc, workers, shmem, GUCs, xact)
     ├── hooks/              # Composable PostgreSQL engine hook registry
     ├── catalog/            # Live catalog helpers and integrity verification
     ├── reports/            # Build and audit reporting
     ├── tool/               # Host CLI toolchain (pgxtool, scaffolding, templates, security, test_engine)
-    ├── c_headers/          # C ABI shims and PG_TRY guards (pgx_types.h, etc.)
+    ├── c_headers/          # C ABI shims and PG_TRY guards (pgx_types.h, pgx_agg.h, pgx_func.h, ...)
     └── private/
         ├── pg_abi.nim      # Internal PostgreSQL C-ABI bindings (PG 14–18)
-        └── macros/         # Acyclic compiler layers: cache, checks, ast, abi, returns
+        └── macros/         # Acyclic compiler layers: cache, checks, ast, abi, returns, agg_codegen
 
-Public surface contract: Standard extensions only need import pgxcrown. Raw PostgreSQL Datum helpers, return* / SRF_RETURN_* templates, and legacy implicit converters live behind an explicit import pgxcrown/lowlevel. See CHANGELOG.md for migration notes from v0.33.1.
-
-📊 Supported Type Mappings
-
-Nim Type | PostgreSQL Type | DDL | Notes
-
-PgText | TEXT / VARCHAR | Text | Zero-copy varlena view
-
-string / cstring | TEXT / CSTRING | Text / cstring | Transparent
-
-PgBytea | BYTEA | bytea | NUL-safe binary view
-
-PgUuid | UUID | uuid | Native 16-byte POD
-
-PgDate / PgTimestamp / PgTimestampTz / PgInterval | Temporal | date / timestamp / timestamptz / inte
+Public surface contract: Standard extensions only need import pgxcrown. Raw PostgreSQL Datum helpers, return* / SRF_RETURN_* templates, and legacy implicit converters live behind an explicit import pgxcrown/lowlevel. See CHANGELOG.md for
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/pgxcrown/context.md)

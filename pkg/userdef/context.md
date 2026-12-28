@@ -2,7 +2,7 @@
 
 > A more advanced adduser for your Alpine based Docker images.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/userdef.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/userdef.html)
 
 [Repository](https://github.com/theAkito/userdef) · [Manifest](https://github.com/theAkito/userdef/blob/HEAD/userdef.nimble)
 

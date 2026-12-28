@@ -2,7 +2,7 @@
 
 > JavaScript runtime on JavaScriptCore
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/carne.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/carne.html)
 
 [Repository](https://github.com/getcarne/carne) · [Manifest](https://github.com/getcarne/carne/blob/HEAD/carne.nimble) · [Website](https://github.com/openpeeps/carne)
 

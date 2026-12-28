@@ -1,13 +1,13 @@
 # nimony packages
 
-38 packages · 32 active GitHub repositories in 90 days · 2026-12-27 UTC
+38 packages · 32 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [nimony\~planetis-m\~dokime](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.md): Compile-time validated SQL for Nimony (Nimony)
 - [nimony\~planetis-m\~smartcli](https://nimble.eu.org/pkg/nimony~planetis-m~smartcli.md): smartcli turns a help text block into a small CLI parser and a typed options object. (Nimony)
 - [nimony\~planetis-m\~tsuru](https://nimble.eu.org/pkg/nimony~planetis-m~tsuru.md): WebSocket and HTTP/1.1 clients for Nimony, with passive I/O, verified TLS, deadlines and streaming responses. (Nimony)
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.2.0 · Nim >= 2.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.0 · Nim >= 2.4.0
 - [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md): A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti… (Nimony)
 - [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md): The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren… (Nimony)
 - [nimony\~aoughwl\~compress](https://nimble.eu.org/pkg/nimony~aoughwl~compress.md): One-shot gzip / brotli / zstd compression codecs for the aoughwl stack — encode/decode feeding the net and HTTP layers. (Nimony)

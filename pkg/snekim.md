@@ -2,7 +2,7 @@
 
 > A simple implementation of the classic snake game
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/snekim.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/snekim.html)
 
 [Repository](https://codeberg.org/annaaurora/snekim) · [Manifest](https://codeberg.org/annaaurora/snekim/src/branch/main/snekim.nimble)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install snekim` · Atlas: `atlas use snekim`
 - Owner: annaaurora
 - Author: Anna Aurora
 - Development manifest: 1.2.0
+- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 1.6.6
 - Documentation: unavailable
 

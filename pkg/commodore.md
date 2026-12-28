@@ -2,7 +2,7 @@
 
 > Commodore is a simple CLI parsing library.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/commodore.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/commodore.html)
 
 [Repository](https://github.com/ph4mished/commodore)
 

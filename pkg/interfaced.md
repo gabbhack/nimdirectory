@@ -2,7 +2,7 @@
 
 > Go-like interfaces
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/interfaced.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/interfaced.html)
 
 [Repository](https://github.com/andreaferretti/interfaced) · [Manifest](https://github.com/andreaferretti/interfaced/blob/HEAD/interfaced.nimble)
 

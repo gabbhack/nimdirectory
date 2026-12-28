@@ -2,7 +2,7 @@
 
 > objective-c runtime bindings
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/objc_runtime.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/objc_runtime.html)
 
 **Archived repository.**
 

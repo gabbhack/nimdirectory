@@ -2,7 +2,7 @@
 
 > Basic wrapper over std/sysrand
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/rng.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/rng.html)
 
 [Repository](https://codeberg.org/onbox/rng) · [Manifest](https://codeberg.org/onbox/rng/src/branch/main/rng.nimble) · [Website](https://docs.penguinite.dev/rng/)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install rng` · Atlas: `atlas use rng`
 - Owner: onbox
 - Author: penguinite
 - Development manifest: 0.3.0
+- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 1.6.14
 - Documentation: unavailable
 

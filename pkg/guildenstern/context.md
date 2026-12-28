@@ -2,7 +2,7 @@
 
 > Modular multithreading Linux HTTP server
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/guildenstern.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/guildenstern.html)
 
 [Repository](https://github.com/olliNiinivaara/GuildenStern) · [Manifest](https://github.com/olliNiinivaara/GuildenStern/blob/HEAD/guildenstern.nimble)
 
@@ -15,8 +15,8 @@ Nimble: `nimble install guildenstern` · Atlas: `atlas use guildenstern`
 - License: MIT
 - Owner: olliNiinivaara
 - Author: Olli
-- Stable release: 10.0.0
-- Latest tag: 10.0.0
+- Stable release: 10.1.0
+- Latest tag: 10.1.0
 - Development manifest: 10.1.0
 - Pre-release: 0.8
 - Requires Nim: >= 2.2.0
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[guildenstern](https://nimble.eu.org/pkg/guildenstern.md) | Selected | 10.0.0 | >= 2.2.0 | MIT | 2026-12-26 | 0
+[guildenstern](https://nimble.eu.org/pkg/guildenstern.md) | Selected | 10.1.0 | >= 2.2.0 | MIT | 2026-12-26 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [hyperx](https://nimble.eu.org/pkg/hyperx.md) | #http | v0.1.60 | >= 2.0.14 | MIT | 2026-10-04 | 2
 [nserve](https://nimble.eu.org/pkg/nserve.md) | #http | v1.0.4 | >= 2.0.0 | MIT | 2026-02-26 | 0

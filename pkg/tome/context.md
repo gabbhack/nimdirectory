@@ -2,7 +2,7 @@
 
 > A natural language library.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/tome.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/tome.html)
 
 [Repository](https://github.com/dizzyliam/tome)
 

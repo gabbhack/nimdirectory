@@ -2,7 +2,7 @@
 
 > Easily create data urls! CLI included
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/dataUrl.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/dataUrl.html)
 
 [Repository](https://github.com/thisago/dataUrl) · [Manifest](https://github.com/thisago/dataUrl/blob/HEAD/dataUrl.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [dataUrl](https://nimble.eu.org/pkg/dataUrl.md) | Selected | — | >= 1.0.0 | MIT | 2022-07-10 | 0
-[procs](https://nimble.eu.org/pkg/procs.md) | #cli | 0.8.15 | >= 1.6.0 | MIT | 2026-12-08 | 0
+[procs](https://nimble.eu.org/pkg/procs.md) | #cli | 0.8.15 | >= 1.6.0 | MIT | 2026-12-27 | 0
 [cliche](https://nimble.eu.org/pkg/cliche.md) | #cli | — | >= 1.6.0 | MIT | 2026-09-18 | 0
 [celina](https://nimble.eu.org/pkg/celina.md) | #cli | v0.19.0 | >= 2.0.6 | MIT | 2026-12-24 | 1
 

@@ -2,7 +2,7 @@
 
 > A simple terminal file manager for Linux and MacOS inspired by Ranger FM
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nife.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nife.html)
 
 [Repository](https://github.com/ANSI-D/NiFE) · [Manifest](https://github.com/ANSI-D/NiFE/blob/HEAD/nife.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nife](https://nimble.eu.org/pkg/nife.md) | Selected | v.0.1.2 | >= 1.6.0 | GPL-3.0-only | 2026-12-01 | 0
-[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.19.3 | >= 2.0.0 | MIT/ISC | 2026-12-26 | 1
+[bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.20.0 | >= 2.0.0 | MIT/ISC | 2026-12-27 | 1
 [lc](https://nimble.eu.org/pkg/lc.md) | #linux | 0.21.5 | >= 1.6.0 | MIT | 2026-12-09 | 1
 [nkit](https://nimble.eu.org/pkg/nkit.md) | #linux | — | >= 2.2.10 | MIT | 2026-11-26 | 0
 

@@ -2,7 +2,7 @@
 
 > PEG (Parsing Expression Grammars) string matching library for Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/npeg.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/npeg.html)
 
 [Repository](https://github.com/zevv/npeg) · [Manifest](https://github.com/zevv/npeg/blob/HEAD/npeg.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install npeg` · Atlas: `atlas use npeg`
 - Development manifest: 1.3.0
 - Requires Nim: >= 0.19.0
 - Last commit date: 2024-08-22
-- Stars: 343
+- Stars: 344
 - Documentation: full
 
 Tags: [peg](https://nimble.eu.org/categories/peg.md), [parser](https://nimble.eu.org/categories/parser.md), [parsing](https://nimble.eu.org/categories/parsing.md), [regexp](https://nimble.eu.org/categories/regexp.md), [regular](https://nimble.eu.org/categories/regular.md), [grammar](https://nimble.eu.org/categories/grammar.md), [lexer](https://nimble.eu.org/categories/lexer.md), [lexing](https://nimble.eu.org/categories/lexing.md), [pattern](https://nimble.eu.org/categories/pattern.md), [matching](https://nimble.eu.org/categories/matching.md)

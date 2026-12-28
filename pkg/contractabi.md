@@ -2,7 +2,7 @@
 
 > ABI Encoding for Ethereum contracts
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/contractabi.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/contractabi.html)
 
 [Repository](https://github.com/logos-storage/nim-contract-abi) · [Manifest](https://github.com/logos-storage/nim-contract-abi/blob/HEAD/contractabi.nimble) · [Website](https://github.com/status-im/nim-contract-abi)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [contractabi](https://nimble.eu.org/pkg/contractabi.md) | Selected | — | — | MIT | 2025-12-10 | 2
-[beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md) | #ethereum | v26.12.0 | == 2.2.14 | Apache-2.0 | 2026-12-09 | 0
+[beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md) | #ethereum | v26.12.1 | == 2.4.4 | Apache-2.0 | 2026-12-27 | 0
 [eth](https://nimble.eu.org/pkg/eth.md) | #ethereum | v0.9.5 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 5
 [web3](https://nimble.eu.org/pkg/web3.md) | #ethereum | v0.9.0 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 2
 

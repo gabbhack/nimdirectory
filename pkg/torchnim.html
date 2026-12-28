@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>torchnim · Nim Package Directory</title>
+    <meta name="description" content="PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear">
+    <link rel="canonical" href="https://nimble.eu.org/pkg/torchnim.html">
+    <link rel="describedby" href="/llms.txt"><link rel="alternate" type="text/markdown" href="/pkg/torchnim.md"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/context.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="torchnim · Nim Package Directory">
+    <meta property="og:description" content="PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear">
+    <meta property="og:url" content="https://nimble.eu.org/pkg/torchnim.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="torchnim · Nim Package Directory">
+    <meta name="twitter:description" content="PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:torchnim"
+           data-pagefind-sort="catalog:2764" data-pagefind-filter="catalogId:a4168e9f7fc280104ebe7369414548739a9cb3317705da0760c44a306d6887e8">
+    <div class="title-line">
+      <h1 itemprop="name">torchnim</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/kbelludoo/torchnim">
+      <span class="version">dev 0.7.0</span>
+      
+      
+    </div>
+    <p itemprop="description">PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear</p>
+    <div class="package-actions">
+      <button type="button" data-follow="torchnim" hidden>☆ Follow</button>
+      <button type="button" data-compare="torchnim">Compare</button>
+    </div>
+    <div class="tags">
+      
+        <a class="tag" href="/categories/deep-learning.html">deep-learning</a>
+      
+        <a class="tag" href="/categories/machine-learning.html">machine-learning</a>
+      
+        <a class="tag" href="/categories/neural-network.html">neural-network</a>
+      
+        <a class="tag" href="/categories/tensor.html">tensor</a>
+      
+        <a class="tag" href="/categories/cuda.html">cuda</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use torchnim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install torchnim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/kbelludoo/torchnim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <section class="ai-context" aria-label="Package context">
+        <button type="button" id="copy-context" hidden><svg class="icon"><use href="/img/icons.svg#copy"/></svg>Copy for AI</button>
+        <a id="view-markdown" href="/pkg/torchnim.md">View Markdown</a>
+        <a href="/pkg/torchnim/context.md" download="torchnim-context.md">Download context</a>
+        <a href="/examples/torchnim.md">Examples.md</a>
+        <small>Copy the package summary or download the available README and indexed API in one file.</small>
+        <span role="status" id="context-status"></span>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl>
+          <dt>Author</dt> <dd>kbelludoo</dd>
+          <dt>Owner</dt> <dd><a href="/author/kbelludoo.html">kbelludoo</a></dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-27</dd>
+          <dt>Stars</dt> <dd>5</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.7.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/kbelludoo/torchnim/releases/tag/v0.6.0">v0.6.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.6.0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble">torchnim.nimble</a></dd>
+          
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+      <p>Updates · <a href="/feed/pkg/torchnim.xml">RSS</a> · <a href="/feed/pkg/torchnim.atom.xml">Atom</a> · <a href="/api/v1/packages/torchnim.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/torchnim/version.svg" alt="Nim Directory · v0.6.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/torchnim/version.svg)](https://nimble.eu.org/pkg/torchnim.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/torchnim/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/torchnim/used.svg)](https://nimble.eu.org/pkg/torchnim.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/torchnim/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/torchnim/nim.svg)](https://nimble.eu.org/pkg/torchnim.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/torchnim/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/torchnim/docs.svg)](https://nimble.eu.org/pkg/torchnim.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/torchnim/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/torchnim/coverage.svg)](https://nimble.eu.org/pkg/torchnim.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/torchnim/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/torchnim/dependencies.svg)](https://nimble.eu.org/pkg/torchnim.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/torchnim/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/torchnim/builds.svg)](https://nimble.eu.org/pkg/torchnim.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=torchnim">Examples <span>1</span></a>
+        
+        <a href="#activity">Activity</a>
+        
+          <a href="#releases">Releases <span>3</span></a>
+        
+        <a href="https://github.com/kbelludoo/torchnim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/kbelludoo/torchnim/stargazers">5</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/kbelludoo/torchnim/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/kbelludoo/torchnim/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/kbelludoo/torchnim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2026-12-27. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <div class="ix"><p>Registered in Nimble on 2026-12-27.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-28 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>6</dd></div><div><dt>90d</dt><dd>6</dd></div><div><dt>365d</dt><dd>6</dd></div><div><dt>Active days</dt><dd>1</dd></div><div><dt>Contributors</dt><dd>1</dd></div><div><dt>New</dt><dd>1</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-29 to 2026-12-28"><rect x="510" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-12-27 · 6</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-12-27</td><td>6</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-28 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>0</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>0</dd></div><div><dt>Days since last</dt><dd>1</dd></div><div><dt>Commits since release</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  <p>No historical observations available yet.</p>
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="/versions/torchnim/v0.6.0.html">v0.6.0</a> <a href="https://github.com/kbelludoo/torchnim/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2026-12-27">2026-12-27</time></td>
+          <td>2026-12-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/torchnim/v0.5.0.html">v0.5.0</a> <a href="https://github.com/kbelludoo/torchnim/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2026-12-27">2026-12-27</time></td>
+          <td>2026-12-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/torchnim/v0.4.0.html">v0.4.0</a> <a href="https://github.com/kbelludoo/torchnim/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2026-12-27">2026-12-27</time></td>
+          <td>2026-12-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/kbelludoo/torchnim/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=torchnim#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to torchnim</h3><ul><li><a href="/pkg/arraymancer.html">arraymancer</a> <small>#tensor</small></li><li><a href="/pkg/torch.html">torch</a> <small>#machine-learning</small></li><li><a href="/pkg/hippo.html">hippo</a> <small>#cuda</small></li></ul><a href="/compare.html?packages=torchnim,arraymancer,torch,hippo">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/openvino.html">openvino</a> <small>#deep-learning</small></li><li><a href="/pkg/nimcuda.html">nimcuda</a> <small>#cuda</small></li><li><a href="/pkg/exprgrad.html">exprgrad</a> <small>#machine-learning</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nimmicrograd.html">nimmicrograd</a> <small>#deep-learning</small></li><li><a href="/pkg/steadytensor.html">steadytensor</a> <small>#tensor</small></li><li><a href="/pkg/neo.html">neo</a> <small>#cuda</small></li></ul></section></div></section>
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-torchnim">torchnim</h1>
+<p>Um núcleo tipo PyTorch <strong>em Nim puro</strong>: tensor + autograd + <code>nn</code>, sem Python,
+sem libtorch/ATen e sem dependência nenhuma além da stdlib do Nim.
+API familiar para quem vem do PyTorch, binário nativo único no fim.</p>
+<blockquote>
+<p>Estado: v0.6.0 (fases 0–3 + backend CUDA + BitLinear 1,58-bit + megakernel persistente configurável). Instalação:
+<code>nimble install https://github.com/kbelludoo/torchnim</code></p>
+</blockquote>
+<h2 id="readme-o-que-já-funciona-testado">O que já funciona (testado)</h2>
+<ul>
+<li><code>Tensor[T]</code> <strong>N-d</strong> genérico (<code>float32</code>/<code>float64</code>) com shape/strides/offset</li>
+<li><strong>Views que compartilham storage</strong>: <code>transpose</code>/<code>t</code>, <code>permute</code>, <code>reshape</code>
+(com <code>-1</code>), <code>squeeze</code>/<code>unsqueeze</code>, <code>slice</code> com passo, <code>select</code>, <code>expand</code>,
+<code>contiguous</code> — todas com backward</li>
+<li><strong>Broadcasting geral</strong> (regras NumPy/PyTorch) nas ops elementwise, com o
+gradiente somando de volta nas dims esticadas</li>
+<li>Elementwise: <code>+ - * /</code> (tensor e escalar), <code>relu</code>, <code>tanh</code>, <code>sigmoid</code>,
+<code>exp</code>, <code>log</code>, <code>sqrt</code>, <code>abs</code>, <code>neg</code>, <code>pow</code>, <code>clamp</code></li>
+<li>Reduções: <code>sum</code>, <code>mean</code>, <code>max</code>, <code>argmax</code> (por dim, com <code>keepdim</code>),
+<code>softmax</code> estável, <code>cat</code>, <code>stack</code></li>
+<li><code>matmul</code> 2D e <strong>em lote</strong> (<code>[...,m,k] @ [...,k,n]</code>, broadcast do lote),
+com caminho rápido para 2D contíguo</li>
+<li>Autograd reverse-mode: <code>loss.backward()</code>, gradiente acumulando até <code>zeroGrad</code></li>
+<li><code>nn</code> (módulos <code>torchnim/nn</code>, <code>torchnim/optim</code>, <code>torchnim/dataset</code>,
+<code>torchnim/serialize</code>; <code>import torchnim</code> traz tudo): <code>Linear</code>, <code>Conv2d</code>
+(stride/padding, via im2col+matmul), <code>maxPool2d</code>/<code>avgPool2d</code>, <code>flatten</code>,
+<code>Embedding</code>, <code>LayerNorm</code>, <code>Dropout</code>, <code>crossEntropyLoss</code>, <code>mseLoss</code>,
+otimizadores SGD com momentum e <strong>Adam/AdamW</strong>, <code>DataLoader</code> com shuffle
+determinístico e salvar/carregar pesos (<code>saveStateDict</code>/<code>loadStateDict</code>)</li>
+<li><strong>31 testes CPU</strong> (+ testes GPU em <code>tests/test_cuda.nim</code>, <code>tests/test_gpt_cuda.nim</code> e <code>tests/test_mega_cuda.nim</code>, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro &lt; 1e-6) de
+views/broadcast/elementwise/reduções/softmax/cat/matmul em lote, Conv2d,
+pooling, Embedding, LayerNorm, CrossEntropy e indexSelect</li>
+<li><strong>MNIST de verdade</strong> (<code>examples/mnist.nim</code>, baixa o dataset na 1ª vez):
+MLP 784→128→10 float32 + Adam, 60 mil imagens, <strong>97,41% de acurácia no
+teste em 5 epochs (~4,4 s/epoch</strong> nesta máquina), pesos salvos e
+recarregados com a mesma acurácia. CNN (<code>examples/cnn_mnist.nim</code>) em
+subconjunto de 6 mil imagens: 90,40% (teste de 2 mil) em 2 epochs —
+o im2col ainda é ingênuo (~27 s/epoch no subconjunto), performance é a
+fase 4</li>
+<li>Kernels CPU via C emitido pelo Nim (<code>__restrict__</code>): matmul 512×512
+float32 <strong>16,4 GFLOPS</strong> single-thread; na GPU (Tesla T4) matmul 1024×1024
+entre <strong>279 e 439 GFLOPS</strong> nas rodadas medidas.</li>
+<li><strong>GPT decoder-only</strong> (<code>torchnim/transformer</code>, estilo nanoGPT) treinando
+Dom Casmurro em nível de caractere (381.456 caracteres, vocabulário 95,
+821.888 parâmetros): na GPU, validação 4,50 → <strong>2,50 em 400 steps</strong>
+(batch 64, 0,43 s/step, memória plana) e → <strong>1,71 em 1500 steps</strong>
+(batch 32), gerando português reconhecível com ortografia antiga.</li>
+<li><strong>Megakernel persistente de treino</strong> (<code>torchnim/mega</code>, <code>examples/gpt_mega.nim</code>):
+o treino inteiro dentro da placa de vídeo — <strong>1 launch de CPU</strong> executa
+centenas/milhares de steps (amostragem do corpus residente na VRAM,
+forward, backward, cross-entropy e AdamW em laço device-side com
+barreiras globais, grid cooperativo). Na T4: 400 steps com validação
+<strong>2,66</strong> a <strong>0,070 s/step</strong> (2,9× o caminho com CPU no meio, paridade de
+loss) e 5000 steps em 365 s com validação 1,77. Config fixa v1
+(batch 32, contexto 128, embd 128, 4 camadas/4 heads, vocabulário ≤ 128,
+float32); erro de lançamento falha limpo sem travar a GPU.</li>
+<li><strong>Megakernel configurável + otimizado (v0.6.0)</strong>: dimensões variáveis
+(<code>--embd --layers --heads --ctx --batch</code>, limites declarados e validação
+antes de alocar), matmul 64×64 com register blocking e loads float4 —
+modelo de 4,83M parâmetros (embd 256, 6 camadas, contexto 256) treinou
+nas obras completas de Machado de Assis (11 obras, 3,68M caracteres,
+<code>--corpus machado</code>) com validação <strong>1,46 em 3000 steps a 0,203 s/step</strong>,
+1 launch; o config pequeno caiu para 0,028 s/step.</li>
+</ul>
+<pre><code><span class="hljs-keyword">let</span> loss = mseLoss(forward(x), y)
+zeroGrad(params)
+loss.backward()
+sgdStep(params, lr = <span class="hljs-number">0</span>.<span class="hljs-number">5</span>)</code></pre>
+<p>Rodar: <code>nim c -r -d:release examples/mnist.nim</code> (e <code>xor.nim</code>, <code>fase1.nim</code>,
+<code>cnn_mnist.nim</code>) · Testes: <code>nim c -r -d:release tests/test_torchnim.nim</code> e
+<code>tests/test_nn.nim</code> ·
+Bench: <code>nim c -r -d:release benchmarks/bench_matmul.nim</code></p>
+<p>Limitações conhecidas: só float32/float64 (sem int/bool ainda), sem
+ops in-place com autograd (mutar tensor já no grafo não é rastreado), grad de
+cada nó é contíguo na ordem lógica dele.</p>
+<h2 id="readme-exemplos-poe2-v070">Exemplos PoE2 (v0.7.0)</h2>
+<p>Três exemplos reais treinando a IA do <code>poe2-stockfish-ai</code> na GPU, tudo em
+Nim dentro do runtime (rodados numa Tesla T4):</p>
+<ul>
+<li><strong><code>examples/poe2_nnue_cuda.nim</code></strong> — treina as cabeças ItemScorer e
+PriceEstimator da NNUE P2NN replicando o treinador original (dataset,
+split, perdas), com <strong>QAT</strong> (fake-quant STE + clipping ótimo de escala)
+para a quantização int8 não destruir a regressão. Resultado quantizado
+no holdout: item <strong>95,52% de acurácia / MAE 2,11</strong> e preço sintético
+<strong>86,19% / MAE log 0,468</strong>, gerando o arquivo <code>.poe2nn</code> v2 de
+281.096 bytes com verificação de ida-e-volta. Ressalva honesta: o
+arquivo foi selecionado entre 6 execuções pela métrica do holdout, então
+o holdout não é prova independente dele.</li>
+<li><strong><code>examples/poe2_preco_real_cuda.nim</code></strong> — retreina a cabeça de preço
+misturando o dataset sintético com preços reais de únicos do poe.ninja
+(API pública de economia). No holdout real, o MAE log caiu de <strong>3,29
+para 1,45</strong> e a acurácia de 10% para 21–24%: melhora grande, mas longe
+do alvo, porque as features não incluem os mods dos únicos.</li>
+<li><strong><code>examples/build_eval_cuda.nim</code></strong> — rede avaliadora de builds: MLP que
+aprende a prever DPS/EHP/sobrevivência que o Path of Building calcularia,
+para filtrar combinações na GPU antes do juiz exato. Dataset inicial de
+156 builds rotuladas pelo PoB2; o gargalo é amostra, não a rede.</li>
+</ul>
+<h2 id="readme-backend-cuda--bitlinear-158-bit--gpt-na-gpu">Backend CUDA + BitLinear 1,58-bit + GPT na GPU</h2>
+<p><code>Tensor</code> ganhou device: <code>t.cuda()</code>, <code>t.cpu()</code>, <code>t.device</code> (<code>devCpu</code>/<code>devCuda</code>),
+no espírito do PyTorch. Na GPU (só <strong>float32</strong>, tensores contíguos) rodam:
+elementwise <code>+ - * /</code> (mesmo shape e bias/sufixo) e unárias
+(<code>relu</code>/<code>gelu</code>/<code>tanh</code>/<code>sigmoid</code>/<code>exp</code>/<code>log</code>/<code>sqrt</code>/<code>abs</code>/<code>neg</code>/escalar),
+<code>matmul</code> 2D (kernel com tiling em shared memory), <code>softmax</code> na última dim,
+<code>sum</code>/<code>mean</code> (última dim e total), <code>mseLoss</code> e <code>Linear</code> — tudo com backward
+na GPU; o gradiente é sincronizado para <code>t.grad</code> (seq CPU) no fim do
+<code>backward()</code>, e <code>zeroGrad</code>/<code>sgdStep</code> são cientes de CUDA. Os kernels vivem em
+<code>src/torchnim/kernels.cu</code> e o Nim carrega <code>libcudart</code> + a lib de kernels com
+dlopen preguiçoso: importar e rodar na CPU <strong>não</strong> exige GPU nem CUDA.</p>
+<pre><code>nvcc <span class="hljs-attr">-O3</span> <span class="hljs-attr">-arch</span>=sm_75 <span class="hljs-attr">-shared</span> <span class="hljs-attr">-Xcompiler</span> <span class="hljs-attr">-fPIC</span> \
+  src/torchnim/kernels.cu <span class="hljs-attr">-o</span> libtorchnim_cuda.so
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">--mm</span>:orc <span class="hljs-attr">--path</span>:src <span class="hljs-attr">-o</span>:test_cuda tests/test_cuda.nim
+LD_LIBRARY_PATH=. ./test_cuda          <span class="hljs-comment"># sem GPU: SKIP limpo, exit 0</span>
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">--mm</span>:orc <span class="hljs-attr">--path</span>:src <span class="hljs-attr">-o</span>:mlp_cuda examples/mlp_cuda.nim
+LD_LIBRARY_PATH=. ./mlp_cuda
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">--mm</span>:orc <span class="hljs-attr">--path</span>:src <span class="hljs-attr">-o</span>:test_gpt_cuda tests/test_gpt_cuda.nim
+LD_LIBRARY_PATH=.:/usr/lib64-nvidia ./test_gpt_cuda
+nim c <span class="hljs-attr">-d</span>:release <span class="hljs-attr">--mm</span>:orc <span class="hljs-attr">--path</span>:src <span class="hljs-attr">-o</span>:gpt_cuda examples/gpt_cuda.nim
+LD_LIBRARY_PATH=.:/usr/lib64-nvidia ./gpt_cuda <span class="hljs-attr">--steps</span> 400</code></pre>
+<p>Alternativa linkando direto (sem dlopen dos kernels):
+<code>nim c --passL:"-L. -ltorchnim_cuda -L/usr/local/cuda/lib64 -lcudart -lstdc++ -Wl,-rpath,." ...</code>
+— o caminho padrão continua dlopen preguiçoso para a CPU não exigir CUDA.</p>
+<p><strong>BitLinear</strong> (<code>torchnim/nn</code>): pesos ternários <code>{-1, 0, +1}</code> estilo BitNet
+b1.58 — escala por linha (média dos <code>|w|</code>), treino com STE
+(straight-through: forward ternário, gradiente direto pro peso mestre float),
+inferência empacotada em <strong>2 bits/peso</strong> (<code>packWeights</code>/<code>forwardPacked</code>;
+camada 128×128: 5.120 B vs 66.048 B float32, ~7,8%). Funciona na CPU e na
+GPU (dequant + matmul).</p>
+<p>Limitações honestas: float64, convolução, <code>cat</code>/<code>gatherFlat</code>/<code>max</code>/<code>clamp</code>,
+<code>indexSelect</code> fora da dim 0, broadcast de lote parcial no matmul e SGD com
+momentum ainda são CPU; views GPU de mais de 4 dims caem para cópia via CPU
+em <code>contiguous</code>; depois do <code>backward()</code>/<code>freeGraph</code> os dados dos
+intermediários GPU voltam ao cache e não devem mais ser lidos (o loss raiz
+sobrevive ao backward); o cache segura o pico de VRAM do treino até
+<code>devEmptyCache()</code>.</p>
+<h2 id="readme-por-que-não-é-reescrever-o-pytorch-inteiro">Por que não é "reescrever o PyTorch inteiro"</h2>
+<p>O PyTorch completo é milhões de linhas: milhares de kernels CPU/CUDA, distributed,
+compilador (TorchInductor), ecossistema inteiro. Isso é trabalho de anos de uma
+equipe grande — prometer isso seria mentira. O projeto viável e útil é o
+<strong>núcleo que 90% do uso toca</strong>, crescendo em fases testáveis:</p>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Entrega</th>
+<th>Prova de que funciona</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0 ✅</td>
+<td>Tensor 2D, autograd, Linear, SGD</td>
+<td>gradcheck + XOR</td>
+</tr>
+<tr>
+<td>1 ✅</td>
+<td>Tensor N-d shape/strides/views, broadcasting geral, float32/float64, elementwise/reduções/softmax/cat, matmul em lote</td>
+<td>15 testes com gradcheck das ops novas</td>
+</tr>
+<tr>
+<td>2 ✅</td>
+<td><code>nn</code> de verdade: Conv2d, pooling, Embedding, LayerNorm, Dropout, CrossEntropy, Adam/AdamW, DataLoader, salvar/carregar pesos</td>
+<td>MNIST: MLP 97,41% teste em 5 epochs; CNN 90,40% em subconjunto</td>
+</tr>
+<tr>
+<td>3 ✅</td>
+<td>Transformer: atenção multi-head, bloco GPT</td>
+<td>GPT minúsculo em Dom Casmurro (CPU e GPU), geração de texto</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Performance: matmul com blocking/SIMD/threads, BLAS opcional</td>
+<td>benchmark honesto vs PyTorch CPU no mesmo modelo, mesmo dataset</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Interop: importar pesos (safetensors), talvez ONNX</td>
+<td>carregar um modelo treinado fora e rodar inferência</td>
+</tr>
+<tr>
+<td>3.5 ✅</td>
+<td>Backend CUDA v1 + BitLinear 1,58-bit</td>
+<td>6 testes GPU na T4, matmul 347–439 GFLOPS, MLP GPU, ternário 7,8% da memória</td>
+</tr>
+</tbody></table>
+<h2 id="readme-como-isso-se-diferencia-do-que-já-existe-em-nim">Como isso se diferencia do que já existe em Nim</h2>
+<ul>
+<li><strong>Arraymancer</strong>: tensor/autograd nativo e maduro no ndarray, mas a API de deep
+learning é marcada como instável/experimental e pede BLAS/LAPACK do sistema.</li>
+<li><strong>flambeau / NimTorch</strong>: bindings/front-end para o libtorch/ATen — poderosos,
+mas arrastam o PyTorch junto; não é Nim puro nem binário leve.</li>
+<li><strong>torchnim</strong>: zero dependência, API espelhando o PyTorch, foco em treino
+pequeno/médio em CPU e em embutir em programa Nim (ex.: treinar a NNUE do
+<code>poe2-stockfish-ai</code> sem sair do Nim).</li>
+</ul>
+
+        
+      </article>
+    </section>
+  </div>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-28 06:35 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>

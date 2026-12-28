@@ -1,10 +1,10 @@
 # ethereum packages
 
-12 packages · 6 active GitHub repositories in 90 days · 2026-12-27 UTC
+12 packages · 6 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md): An efficient Ethereum beacon chain client · stable v26.12.0 · Nim == 2.2.14
+- [beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md): An efficient Ethereum beacon chain client · stable v26.12.1 · Nim == 2.4.4
 - [libp2p](https://nimble.eu.org/pkg/libp2p.md): libp2p implementation in Nim · stable v2.5.4 · Nim >= 2.2.14
 - [eth](https://nimble.eu.org/pkg/eth.md): A collection of Ethereum related libraries · stable v0.9.5 · Nim >= 2.2.14
 - [web3](https://nimble.eu.org/pkg/web3.md): Ethereum Web3 API · stable v0.9.0 · Nim >= 2.2.14

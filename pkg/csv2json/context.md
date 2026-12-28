@@ -2,7 +2,7 @@
 
 > Convert CSV files to JSON
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/csv2json.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/csv2json.html)
 
 [Repository](https://github.com/achesak/nim-csv2json)
 

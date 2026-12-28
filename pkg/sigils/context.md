@@ -2,7 +2,7 @@
 
 > A slot and signals implementation for the Nim programming language
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/sigils.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/sigils.html)
 
 [Repository](https://github.com/elcritch/sigils) · [Manifest](https://github.com/elcritch/sigils/blob/HEAD/sigils.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install sigils` · Atlas: `atlas use sigils`
 - License: MIT
 - Owner: elcritch
 - Author: Jaremy Creechley
-- Stable release: v0.43.1
-- Latest tag: v0.43.1
-- Development manifest: 0.43.1
+- Stable release: v0.44.1
+- Latest tag: v0.44.1
+- Development manifest: 0.44.1
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-21
+- Last commit date: 2026-12-27
 - Stars: 55
 - Documentation: unavailable
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[sigils](https://nimble.eu.org/pkg/sigils.md) | Selected | v0.43.1 | >= 2.2.12 | MIT | 2026-12-21 | 2
+[sigils](https://nimble.eu.org/pkg/sigils.md) | Selected | v0.44.1 | >= 2.2.12 | MIT | 2026-12-27 | 2
 [nimx](https://nimble.eu.org/pkg/nimx.md) | #gui | — | — | MIT | 2026-07-07 | 0
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #gui | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 [uing](https://nimble.eu.org/pkg/uing.md) | #gui | 0.8.2 | >= 1.2.0 | MIT | 2026-07-08 | 0

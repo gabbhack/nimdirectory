@@ -2,7 +2,7 @@
 
 > High Performance Stub Server
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/broly.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/broly.html)
 
 [Repository](https://github.com/solaoi/broly) · [Manifest](https://github.com/solaoi/broly/blob/HEAD/broly.nimble)
 

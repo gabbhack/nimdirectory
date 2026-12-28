@@ -1,10 +1,10 @@
 # random packages
 
-20 packages · 1 active GitHub repositories in 90 days · 2026-12-27 UTC
+20 packages · 1 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.19.3 · Nim >= 2.0.0
+- [bu](https://nimble.eu.org/pkg/bu.md): B)asic\|But-For U)tility Code/Programs (Usually Nim & With Unix/POSIX/Linux Context) · stable 0.20.0 · Nim >= 2.0.0
 - [nanoid](https://nimble.eu.org/pkg/nanoid.md): The Nim implementation of NanoID · Nim >= 0.18.0
 - [quickcrypt](https://nimble.eu.org/pkg/quickcrypt.md): A library for quickly and easily encrypting strings & files. User-friendly and highly compatible. · Nim >= 1.4.0
 - [sysrandom](https://nimble.eu.org/pkg/sysrandom.md): A simple library to generate random data, using the system's PRNG. · Nim >= 0.16.0

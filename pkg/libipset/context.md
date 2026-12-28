@@ -2,7 +2,7 @@
 
 > libipset wrapper for Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/libipset.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/libipset.html)
 
 [Repository](https://github.com/ba0f3/libipset.nim) · [Manifest](https://github.com/ba0f3/libipset.nim/blob/HEAD/libipset.nimble)
 

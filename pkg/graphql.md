@@ -2,7 +2,7 @@
 
 > GraphQL parser, server and client implementation
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/graphql.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/graphql.html)
 
 [Repository](https://github.com/status-im/nim-graphql) · [Manifest](https://github.com/status-im/nim-graphql/blob/HEAD/graphql.nimble)
 
@@ -51,7 +51,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [graphql](https://nimble.eu.org/pkg/graphql.md) | Selected | — | >= 2.0.10 | Apache-2.0 | 2026-09-04 | 0
-[beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md) | client | v26.12.0 | == 2.2.14 | Apache-2.0 | 2026-12-09 | 0
+[beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md) | client | v26.12.1 | == 2.4.4 | Apache-2.0 | 2026-12-27 | 0
 [websock](https://nimble.eu.org/pkg/websock.md) | server | v0.5.0 | >= 2.2.14 | Apache-2.0 | 2026-12-10 | 3
 [zuhyo](https://nimble.eu.org/pkg/zuhyo.md) | #graphql | — | >= 2.0.0 | LGPL-3.0-or-later | 2023-09-15 | 0
 

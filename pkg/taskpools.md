@@ -2,7 +2,7 @@
 
 > lightweight, energy-efficient, easily auditable threadpool
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/taskpools.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/taskpools.html)
 
 [Repository](https://github.com/status-im/nim-taskpools) · [Manifest](https://github.com/status-im/nim-taskpools/blob/HEAD/taskpools.nimble)
 

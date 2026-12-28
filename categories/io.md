@@ -1,12 +1,12 @@
 # io packages
 
-20 packages · 1 active GitHub repositories in 90 days · 2026-12-27 UTC
+20 packages · 1 active GitHub repositories in 90 days · 2026-12-28 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [serial](https://nimble.eu.org/pkg/serial.md): A library to operate serial ports using pure Nim. · stable v1.2.0 · Nim >= 1.0.0
 - [ioselectors](https://nimble.eu.org/pkg/ioselectors.md): Selectors extension. · stable v0.2.0 · Nim >= 1.2.6
-- [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.1.3 · Nim >= 2.0.0
+- [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.1.5 · Nim >= 2.0.0
 - [nwatchdog](https://nimble.eu.org/pkg/nwatchdog.md): Simple watchdog (watch file changes modified, deleted, created) in nim lang. · stable v0.2.15 · Nim >= 2.0.0
 - [riff](https://nimble.eu.org/pkg/riff.md): RIFF file handling for Nim · Nim >= 2.0.2
 - [soundio](https://nimble.eu.org/pkg/soundio.md): Bindings for libsoundio · Nim >= 0.18.0

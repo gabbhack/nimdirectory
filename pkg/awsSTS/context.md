@@ -2,7 +2,7 @@
 
 > AWS Security Token Service API in Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/awsSTS.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/awsSTS.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_awsSTS) · [Manifest](https://github.com/ThomasTJdev/nim_awsSTS/blob/HEAD/awsSTS.nimble)
 

@@ -2,7 +2,7 @@
 
 > Bindings for Libevent
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/libevent.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/libevent.html)
 
 [Repository](https://github.com/nimbase/libevent-nim) · [Manifest](https://github.com/nimbase/libevent-nim/blob/HEAD/libevent.nimble)
 

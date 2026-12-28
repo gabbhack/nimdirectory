@@ -2,7 +2,7 @@
 
 > Ergonomic database connectors for Nim.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/exa.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/exa.html)
 
 [Repository](https://codeberg.org/brulee/exa) · [Manifest](https://codeberg.org/brulee/exa/src/branch/main/exa.nimble) · [Website](https://docs.penguinite.dev/exa/)
 
@@ -16,6 +16,7 @@ Nimble: `nimble install exa` · Atlas: `atlas use exa`
 - Owner: brulee
 - Author: penguinite
 - Development manifest: 0.2.0
+- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

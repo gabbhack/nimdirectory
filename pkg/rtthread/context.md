@@ -2,7 +2,7 @@
 
 > Nim threads with realtime scheduling
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/rtthread.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/rtthread.html)
 
 [Repository](https://github.com/capocasa/rtthread) · [Manifest](https://github.com/capocasa/rtthread/blob/HEAD/rtthread.nimble)
 

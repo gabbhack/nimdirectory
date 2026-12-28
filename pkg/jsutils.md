@@ -2,7 +2,7 @@
 
 > Utils to work with javascript
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/jsutils.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/jsutils.html)
 
 [Repository](https://github.com/kidandcat/jsutils) · [Manifest](https://github.com/kidandcat/jsutils/blob/HEAD/jsutils.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jsutils](https://nimble.eu.org/pkg/jsutils.md) | Selected | 0.2.7 | >= 0.19.4 | MIT | 2019-11-27 | 0
-[nimaki](https://nimble.eu.org/pkg/nimaki.md) | #javascript | v0.4.0 | >= 2.2.4 | MIT | 2026-12-26 | 0
+[nimaki](https://nimble.eu.org/pkg/nimaki.md) | #javascript | v0.4.0 | >= 2.2.4 | MIT | 2026-12-28 | 0
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #javascript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [contra](https://nimble.eu.org/pkg/contra.md) | #javascript | — | >= 1.0.0 | MIT | 2022-01-26 | 1
 

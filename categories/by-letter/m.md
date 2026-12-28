@@ -5,7 +5,7 @@
 - [mac,](https://nimble.eu.org/categories/x~dacd444f2b55d51913bb.md): 1 packages
 - [machine](https://nimble.eu.org/categories/machine.md): 3 packages
 - [machine learning](https://nimble.eu.org/categories/x~dcaa8e5ecb8d70ad4ede.md): 1 packages
-- [machine-learning](https://nimble.eu.org/categories/machine-learning.md): 7 packages
+- [machine-learning](https://nimble.eu.org/categories/machine-learning.md): 8 packages
 - [macos](https://nimble.eu.org/categories/macos.md): 12 packages
 - [macosx](https://nimble.eu.org/categories/macosx.md): 4 packages
 - [macro](https://nimble.eu.org/categories/macro.md): 32 packages

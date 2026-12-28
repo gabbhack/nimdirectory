@@ -2,7 +2,7 @@
 
 > Nim's utility library
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nim_utilkit.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nim_utilkit.html)
 
 [Repository](https://github.com/zkopt-dev/nim_utilkit) · [Manifest](https://github.com/zkopt-dev/nim_utilkit/blob/HEAD/nim_utilkit.nimble)
 

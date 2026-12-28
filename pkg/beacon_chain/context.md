@@ -2,7 +2,7 @@
 
 > An efficient Ethereum beacon chain client
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/beacon_chain.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/beacon_chain.html)
 
 [Repository](https://github.com/status-im/nimbus-eth2) · [Manifest](https://github.com/status-im/nimbus-eth2/blob/HEAD/beacon_chain.nimble)
 
@@ -15,12 +15,12 @@ Nimble: `nimble install beacon_chain` · Atlas: `atlas use beacon_chain`
 - License: Apache-2.0
 - Owner: status-im
 - Author: Status Research & Development GmbH
-- Stable release: v26.12.0
+- Stable release: v26.12.1
 - Latest tag: nightly
 - Development manifest: 26.12.0
 - Pre-release: nightly
-- Requires Nim: == 2.2.14
-- Last commit date: 2026-12-09
+- Requires Nim: == 2.4.4
+- Last commit date: 2026-12-27
 - Stars: 669
 - Documentation: unavailable
 
@@ -30,7 +30,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [nim == 2.2.14](https://nimble.eu.org/pkg/nim.md)
+- [nim == 2.4.4](https://nimble.eu.org/pkg/nim.md)
 - [bearssl](https://nimble.eu.org/pkg/bearssl.md)
 - [blscurve](https://nimble.eu.org/pkg/blscurve.md)
 - [chronicles](https://nimble.eu.org/pkg/chronicles.md)
@@ -82,7 +82,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md) | Selected | v26.12.0 | == 2.2.14 | Apache-2.0 | 2026-12-09 | 0
+[beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md) | Selected | v26.12.1 | == 2.4.4 | Apache-2.0 | 2026-12-27 | 0
 [websock](https://nimble.eu.org/pkg/websock.md) | client | v0.5.0 | >= 2.2.14 | Apache-2.0 | 2026-12-10 | 3
 [graphql](https://nimble.eu.org/pkg/graphql.md) | client | — | >= 2.0.10 | Apache-2.0 | 2026-09-04 | 0
 [dnsdisc](https://nimble.eu.org/pkg/dnsdisc.md) | #ethereum | — | >= 2.0.10 | Apache-2.0 | 2026-05-06 | 1

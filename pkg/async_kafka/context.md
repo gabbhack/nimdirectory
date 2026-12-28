@@ -2,7 +2,7 @@
 
 > Async Kafka client
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/async_kafka.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/async_kafka.html)
 
 [Repository](https://github.com/fox0430/async-kafka) · [Manifest](https://github.com/fox0430/async-kafka/blob/HEAD/async_kafka.nimble)
 
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [async\_kafka](https://nimble.eu.org/pkg/async_kafka.md) | Selected | — | >= 2.2.8 | MIT | 2026-10-29 | 0
-[beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md) | client | v26.12.0 | == 2.2.14 | Apache-2.0 | 2026-12-09 | 0
+[beacon\_chain](https://nimble.eu.org/pkg/beacon_chain.md) | client | v26.12.1 | == 2.4.4 | Apache-2.0 | 2026-12-27 | 0
 [websock](https://nimble.eu.org/pkg/websock.md) | client | v0.5.0 | >= 2.2.14 | Apache-2.0 | 2026-12-10 | 3
 [moonlight](https://nimble.eu.org/pkg/moonlight.md) | #async | — | >= 2.0.0 | MIT | 2026-07-10 | 0
 

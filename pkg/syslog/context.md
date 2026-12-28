@@ -2,7 +2,7 @@
 
 > Syslog module.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/syslog.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/syslog.html)
 
 **Archived repository.**
 

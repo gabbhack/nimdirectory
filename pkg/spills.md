@@ -2,7 +2,7 @@
 
 > Disk-based sequences
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/spills.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/spills.html)
 
 [Repository](https://github.com/andreaferretti/spills) · [Manifest](https://github.com/andreaferretti/spills/blob/HEAD/spills.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [spills](https://nimble.eu.org/pkg/spills.md) | Selected | — | >= 0.13.0 | Apache-2.0 | 2018-11-07 | 1
-[faststreams](https://nimble.eu.org/pkg/faststreams.md) | #memory-mapping | v0.6.0 | >= 2.0.14 | Apache-2.0 | 2026-12-21 | 13
+[faststreams](https://nimble.eu.org/pkg/faststreams.md) | #memory-mapping | v0.6.1 | >= 2.0.14 | Apache-2.0 | 2026-12-21 | 13
 [nio](https://nimble.eu.org/pkg/nio.md) | #memory-mapping | 0.8.0 | >= 1.6.12 | MIT | 2026-12-21 | 2
 [hts](https://nimble.eu.org/pkg/hts.md) | #sequence | v0.2.8 | >= 0.19.9 | MIT | 2026-09-30 | 3
 

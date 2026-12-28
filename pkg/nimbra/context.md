@@ -2,7 +2,7 @@
 
 > A CLI framework inspired by Go-Cobra
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nimbra.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimbra.html)
 
 [Repository](https://github.com/Undeadguy0/Nimbra) · [Manifest](https://github.com/Undeadguy0/Nimbra/blob/HEAD/nimbra.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install nimbra` · Atlas: `atlas use nimbra`
 - Development manifest: 1.0.0
 - Requires Nim: >= 2.2.10
 - Last commit date: 2026-12-21
-- Stars: 2
+- Stars: 3
 - Documentation: unavailable
 
 Tags: [cli](https://nimble.eu.org/categories/cli.md), [command-line](https://nimble.eu.org/categories/command-line.md), [framework](https://nimble.eu.org/categories/framework.md), [cobra](https://nimble.eu.org/categories/cobra.md)
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimbra](https://nimble.eu.org/pkg/nimbra.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-21 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-26 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-27 | 0
 [celina](https://nimble.eu.org/pkg/celina.md) | #cli | v0.19.0 | >= 2.0.6 | MIT | 2026-12-24 | 1
 [jester](https://nimble.eu.org/pkg/jester.md) | #framework | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 

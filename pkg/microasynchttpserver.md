@@ -2,7 +2,7 @@
 
 > A thin asynchronous HTTP server library, API compatible with Nim's built-in asynchttpserver.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/microasynchttpserver.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/microasynchttpserver.html)
 
 [Repository](https://github.com/philip-wernersbach/microasynchttpserver) · [Manifest](https://github.com/philip-wernersbach/microasynchttpserver/blob/HEAD/microasynchttpserver.nimble)
 

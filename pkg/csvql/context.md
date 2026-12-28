@@ -2,7 +2,7 @@
 
 > csvql.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/csvql.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/csvql.html)
 
 [Repository](https://github.com/Bennyelg/csvql) · [Manifest](https://github.com/Bennyelg/csvql/blob/HEAD/csvql.nimble)
 

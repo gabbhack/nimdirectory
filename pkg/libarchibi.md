@@ -2,7 +2,7 @@
 
 > Libarchive at compile-time, Libarchive Chibi Edition
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/libarchibi.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/libarchibi.html)
 
 [Repository](https://github.com/juancarlospaco/libarchibi) · [Manifest](https://github.com/juancarlospaco/libarchibi/blob/HEAD/libarchibi.nimble)
 

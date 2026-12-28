@@ -2,7 +2,7 @@
 
 > Full-featured WPS PIN generator
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/wpspin.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/wpspin.html)
 
 [Repository](https://github.com/drygdryg/wpspin-nim)
 

@@ -2,7 +2,7 @@
 
 > LLVM bindings for the Nim language.
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/LLVM.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/LLVM.html)
 
 [Repository](https://github.com/FedeOmoto/llvm) · [Manifest](https://github.com/FedeOmoto/llvm/blob/HEAD/llvm.nimble)
 

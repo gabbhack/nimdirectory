@@ -2,7 +2,7 @@
 
 > NodeJS Standard Library for Nim
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/nodejs.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nodejs.html)
 
 [Repository](https://github.com/juancarlospaco/nodejs) · [Manifest](https://github.com/juancarlospaco/nodejs/blob/HEAD/nodejs.nimble) · [Website](https://github.com/juancarlospaco/nodestdlib)
 

@@ -2,7 +2,7 @@
 
 > GitIgnore Generation Interface
 
-Nim Directory · 2026-12-27 UTC · [Package page](https://nimble.eu.org/pkg/gigi.html)
+Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/gigi.html)
 
 [Repository](https://github.com/attakei/gigi) · [Manifest](https://github.com/attakei/gigi/blob/HEAD/gigi.nimble)
 
