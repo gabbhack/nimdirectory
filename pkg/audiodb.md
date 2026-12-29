@@ -2,7 +2,7 @@
 
 > TheAudioDB API client
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/audiodb.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/audiodb.html)
 
 [Repository](https://github.com/thechampagne/audiodb-nim) · [Manifest](https://github.com/thechampagne/audiodb-nim/blob/HEAD/audiodb.nimble)
 

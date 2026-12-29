@@ -2,7 +2,7 @@
 
 > Socks5 client and server library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/socks5.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/socks5.html)
 
 **Archived repository.**
 

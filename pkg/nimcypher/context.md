@@ -2,7 +2,7 @@
 
 > A pure-Nim port of Monocypher 4.0.3: a small, easy to use crypto library.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimcypher.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimcypher.html)
 
 [Repository](https://github.com/nimbase/nimcypher) · [Manifest](https://github.com/nimbase/nimcypher/blob/HEAD/nimcypher.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install nimcypher` · Atlas: `atlas use nimcypher`
 - License: MIT
 - Owner: nimbase
 - Author: George Lemon
-- Latest tag: 0.5.1
-- Development manifest: 0.5.1
+- Latest tag: 0.5.2
+- Development manifest: 0.5.2
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-08
+- Last commit date: 2026-12-28
 - Stars: 5
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-08 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-28 | 15
 [monocypher](https://nimble.eu.org/pkg/monocypher.md) | #crypto | — | — | MIT | 2026-12-20 | 3
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | #crypto | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 [pelagic](https://nimble.eu.org/pkg/pelagic.md) | #crypto | — | >= 2.0.0 | Apache-2.0 | 2026-12-05 | 0

@@ -2,7 +2,7 @@
 
 > Wrapper for librsvg, a Scalable Vector Graphics (SVG) rendering library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/rsvg.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/rsvg.html)
 
 [Repository](https://github.com/def-/nim-rsvg) · [Website](https://github.com/def-/rsvg)
 
@@ -39,7 +39,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [rsvg](https://nimble.eu.org/pkg/rsvg.md) | Selected | — | — | MIT | 2014-06-13 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [vmath](https://nimble.eu.org/pkg/vmath.md) | #graphics | 3.0.0 | >= 1.4.0 | MIT | 2026-09-21 | 20
 [boxy](https://nimble.eu.org/pkg/boxy.md) | #graphics | 0.7.0 | >= 1.2.2 | MIT | 2026-11-15 | 1
 

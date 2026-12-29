@@ -2,7 +2,7 @@
 
 > A performant and scalable HTTP server.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/httpbeast.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/httpbeast.html)
 
 [Repository](https://github.com/dom96/httpbeast) · [Manifest](https://github.com/dom96/httpbeast/blob/HEAD/httpbeast.nimble)
 

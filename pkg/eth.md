@@ -2,7 +2,7 @@
 
 > A collection of Ethereum related libraries
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/eth.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/eth.html)
 
 [Repository](https://github.com/status-im/nim-eth) · [Manifest](https://github.com/status-im/nim-eth/blob/HEAD/eth.nimble)
 
@@ -59,7 +59,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [eth](https://nimble.eu.org/pkg/eth.md) | Selected | v0.9.5 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 5
-[libp2p](https://nimble.eu.org/pkg/libp2p.md) | #ethereum | v2.5.4 | >= 2.2.14 | Apache-2.0 | 2026-12-26 | 3
+[libp2p](https://nimble.eu.org/pkg/libp2p.md) | #ethereum | v2.5.4 | >= 2.2.14 | Apache-2.0 | 2026-12-28 | 3
 [ssz\_serialization](https://nimble.eu.org/pkg/ssz_serialization.md) | #ethereum | — | >= 2.2.12 | MIT | 2026-12-23 | 1
 [bloom](https://nimble.eu.org/pkg/bloom.md) | #bloom | v0.1.0 | >= 1.0.0 | MIT | 2020-07-27 | 0
 

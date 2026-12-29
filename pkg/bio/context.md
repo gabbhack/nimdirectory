@@ -2,7 +2,7 @@
 
 > Bytes utils for Nim.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bio.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/bio.html)
 
 [Repository](https://github.com/ringabout/bio) · [Manifest](https://github.com/ringabout/bio/blob/HEAD/bio.nimble) · [Website](https://github.com/xzeshen/bio)
 

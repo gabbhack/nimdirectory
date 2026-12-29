@@ -2,7 +2,7 @@
 
 > A regular expression engine compatible with Oniguruma
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/reni.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/reni.html)
 
 [Repository](https://github.com/fox0430/reni) · [Manifest](https://github.com/fox0430/reni/blob/HEAD/reni.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install reni` · Atlas: `atlas use reni`
 - Latest tag: v0.5.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.0.2
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-28
 - Stars: 4
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[reni](https://nimble.eu.org/pkg/reni.md) | Selected | v0.5.0 | >= 2.0.2 | MIT | 2026-12-23 | 4
+[reni](https://nimble.eu.org/pkg/reni.md) | Selected | v0.5.0 | >= 2.0.2 | MIT | 2026-12-28 | 4
 [regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
 [tinyre](https://nimble.eu.org/pkg/tinyre.md) | #regex | — | >= 2.0.0 | MIT | 2026-07-31 | 3
 [nre](https://nimble.eu.org/pkg/nre.md) | #regex | — | — | MIT | 2019-03-11 | 2
@@ -318,10 +318,14 @@ whose every match begins with \G, the answer is start; with \G it holds
 for that start alone. A pattern searched by a string after an unbounded run
 (\w+nn, \w+[eE]rr) still skips, by a byte every match holds in one case,
 and answers start with no such byte ((?i)\w+error); after a bounded one
-(\w{2,3}nn) the distance scan has it. Under rfLineMode, step one byte
-where no well-formed character begins, since nextRunePos would skip the starts inside
-a malformed sequence, a line end among them; or walk the line with
-MatchScanner.
+(\w{2,3}nn) the distance scan has it. A pattern that begins with a fixed
+string, or whose alternatives share one (\bfn is\b|fn as), skips by that
+string, unless the distance scan has it, a caseless string is searched for
+with no such byte, or the search starts from a set of bytes every match holds
+((?:\bin|int)[a-z ]*[~^]): the answer is then start. Under
+rfLineMode, step one byte where no well-formed character begins, since
+nextRunePos would skip the starts inside a malformed sequence, a line end
+among them; or walk the line with MatchScanner.
 
 let ctx = newMatchContext()
 let r = re(r"foo\d")

@@ -2,7 +2,7 @@
 
 > Shopify ecommerces data in a instant
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/shopifyextractor.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/shopifyextractor.html)
 
 [Repository](https://github.com/thisago/shopifyextractor) · [Manifest](https://github.com/thisago/shopifyextractor/blob/HEAD/shopifyextractor.nimble)
 

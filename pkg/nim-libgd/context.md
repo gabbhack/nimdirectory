@@ -2,7 +2,7 @@
 
 > Nim Wrapper for LibGD 2.x
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nim-libgd.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nim-libgd.html)
 
 [Repository](https://github.com/mrhdias/nim-libgd) · [Manifest](https://github.com/mrhdias/nim-libgd/blob/HEAD/libgd.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nim-libgd](https://nimble.eu.org/pkg/nim-libgd.md) | Selected | — | >= 0.19.4 | MIT | 2021-03-18 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [flippy](https://nimble.eu.org/pkg/flippy.md) | #image | 0.4.7 | >= 1.0.0 | MIT | 2026-11-15 | 2
 [vmath](https://nimble.eu.org/pkg/vmath.md) | #graphics | 3.0.0 | >= 1.4.0 | MIT | 2026-09-21 | 20
 

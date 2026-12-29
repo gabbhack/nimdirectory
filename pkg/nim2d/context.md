@@ -2,7 +2,7 @@
 
 > 2d game engine for Nim, inspired by Love2d (SDL3 / SDL\_GPU)
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nim2d.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nim2d.html)
 
 [Repository](https://github.com/nim2d/nim2d) · [Manifest](https://github.com/nim2d/nim2d/blob/HEAD/nim2d.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install nim2d` · Atlas: `atlas use nim2d`
 - Development manifest: 0.8.0
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-07-10
-- Stars: 18
+- Stars: 19
 - Documentation: unavailable
 
 Tags: [game](https://nimble.eu.org/categories/game.md), [engine](https://nimble.eu.org/categories/engine.md), [2d](https://nimble.eu.org/categories/2d.md), [gamedev](https://nimble.eu.org/categories/gamedev.md), [sdl](https://nimble.eu.org/categories/sdl.md), [sdl3](https://nimble.eu.org/categories/sdl3.md), [graphics](https://nimble.eu.org/categories/graphics.md), [love2d](https://nimble.eu.org/categories/love2d.md)

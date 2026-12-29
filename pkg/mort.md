@@ -2,7 +2,7 @@
 
 > A dead code locator for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/mort.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/mort.html)
 
 [Repository](https://github.com/jyapayne/mort) · [Manifest](https://github.com/jyapayne/mort/blob/HEAD/mort.nimble)
 

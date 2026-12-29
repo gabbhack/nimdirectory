@@ -2,7 +2,7 @@
 
 > Low level wrapper for the fontconfig library.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/fontconfig.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/fontconfig.html)
 
 [Repository](https://github.com/Parashurama/fontconfig) · [Manifest](https://github.com/Parashurama/fontconfig/blob/HEAD/fontconfig.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [fontconfig](https://nimble.eu.org/pkg/fontconfig.md) | Selected | — | — | Fontconfig | 2017-03-27 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #font | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #font | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [typography](https://nimble.eu.org/pkg/typography.md) | #font | 0.7.14 | >= 1.4.0 | MIT | 2026-11-15 | 4
 [freetype](https://nimble.eu.org/pkg/freetype.md) | #font | — | >= 1.2.0 | MIT | 2023-08-30 | 1
 

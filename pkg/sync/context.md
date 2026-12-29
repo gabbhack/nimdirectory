@@ -2,7 +2,7 @@
 
 > Useful synchronization primitives
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/sync.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/sync.html)
 
 **Archived repository.**
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sync](https://nimble.eu.org/pkg/sync.md) | Selected | — | >= 1.0.0 | MIT | 2026-02-20 | 0
-[taskpools](https://nimble.eu.org/pkg/taskpools.md) | #multithreading | v0.2.3 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 10
+[taskpools](https://nimble.eu.org/pkg/taskpools.md) | #multithreading | v0.2.3 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 11
 [threading](https://nimble.eu.org/pkg/threading.md) | #threads | — | >= 2.2.12 | MIT | 2026-12-16 | 17
 [cozytaskpool](https://nimble.eu.org/pkg/cozytaskpool.md) | #multithreading | — | >= 1.6.8 | GPL-2.0-or-later | 2026-04-02 | 0
 

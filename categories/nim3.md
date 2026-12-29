@@ -1,9 +1,10 @@
 # nim3 packages
 
-18 packages · 18 active GitHub repositories in 90 days · 2026-12-28 UTC
+19 packages · 19 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
+- [nimony\~gabbhack\~simdfony](https://nimble.eu.org/pkg/nimony~gabbhack~simdfony.md): Portable, type-checked SIMD kernels for Nimony (Nim 3) (Nimony)
 - [nimony\~nim-nation\~aegis](https://nimble.eu.org/pkg/nimony~nim-nation~aegis.md): Principals, roles, grants and composable decisions for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~anchor](https://nimble.eu.org/pkg/nimony~nim-nation~anchor.md): Cookies, signed values and CSRF middleware for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~breeze](https://nimble.eu.org/pkg/nimony~nim-nation~breeze.md): HTTP policy and SQL glue for the Nimony web stack (Nimony) · Nim >= 0.6.5

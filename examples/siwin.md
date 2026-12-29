@@ -61,7 +61,7 @@ run newSoftwareRenderingWindow(), WindowEventsHandler(
 )
 ```
 
-## [Example 4](https://nimble.eu.org/examples/?example=siwin-ed284ce495691328)
+## [Example 4](https://nimble.eu.org/examples/?example=siwin-b6319dfa6d4c9261)
 
 ```nim
 import siwin, opengl, vmath
@@ -70,7 +70,7 @@ let siwinGlobals = newSiwinGlobals(
   preferedPlatform = (when defined(linux): x11 else: defaultPreferedPlatform)
   # note: glBegin and other non- OpenGL ES functions don't work on Wayland,
   #       so we should set preferedPlatform to x11 on linux when using regular OpenGL.
-  #       see tests/t_opengl_es.nim for more complex, wayland-compatible opengl example
+  #       see tests/v_opengl_es.nim for more complex, wayland-compatible opengl example
 )
 
 var window = siwinGlobals.newOpenglWindow(

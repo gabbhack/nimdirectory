@@ -2,7 +2,7 @@
 
 > FTP client implementation (originally in the stdlib).
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/asyncftpclient.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/asyncftpclient.html)
 
 [Repository](https://github.com/nim-lang/asyncftpclient) · [Manifest](https://github.com/nim-lang/asyncftpclient/blob/HEAD/asyncftpclient.nimble)
 

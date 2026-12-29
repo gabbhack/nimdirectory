@@ -2,7 +2,7 @@
 
 > Nim wrapper of libxgboost
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/xgboost.nim.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/xgboost.nim.html)
 
 [Repository](https://github.com/jackhftang/xgboost.nim) · [Manifest](https://github.com/jackhftang/xgboost.nim/blob/HEAD/xgboost.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [xgboost.nim](https://nimble.eu.org/pkg/xgboost.nim.md) | Selected | 0.1.3 | >= 1.4.0 | MIT | 2021-04-26 | 0
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | #machine-learning | v0.6.0 | >= 2.0.0 | MIT | 2026-12-27 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | #machine-learning | v0.6.0 | >= 2.0.0 | MIT | 2026-12-29 | 0
 [torch](https://nimble.eu.org/pkg/torch.md) | #machine-learning | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 [openvino](https://nimble.eu.org/pkg/openvino.md) | #machine-learning | v0.2.2 | >= 2.0.0 | Apache-2.0 | 2026-12-03 | 0
 

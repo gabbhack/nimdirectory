@@ -1,6 +1,6 @@
 # wrapper packages
 
-263 packages · 24 active GitHub repositories in 90 days · 2026-12-28 UTC
+263 packages · 24 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -136,6 +136,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [libgit2](https://nimble.eu.org/pkg/libgit2.md): Libgit2 low level wrapper · Nim >= 0.17.1
 - [lxc](https://nimble.eu.org/pkg/lxc.md): Nim bindings for liblxc · Nim >= 2.2.10
 - [nim-libgd](https://nimble.eu.org/pkg/nim-libgd.md): Nim Wrapper for LibGD 2.x · Nim >= 0.19.4
+- [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
 - [nimlz4](https://nimble.eu.org/pkg/nimlz4.md): Nim wrapper for the LZ4 library. There is also a high-level API for easy use
 - [nimmonocypher](https://nimble.eu.org/pkg/nimmonocypher.md): monocypher wrapper for Nim
 - [nimrtlsdr](https://nimble.eu.org/pkg/nimrtlsdr.md): A Nim wrapper for librtlsdr · stable v0.1.4
@@ -153,7 +154,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [libevent](https://nimble.eu.org/pkg/libevent.md): Bindings for Libevent · Nim >= 2.0.0
 - [libvlc](https://nimble.eu.org/pkg/libvlc.md): libvlc bindings for Nim · Nim >= 1.0.0
 - [linuxfb](https://nimble.eu.org/pkg/linuxfb.md): Wrapper around the Linux framebuffer driver ioctl API · Nim >= 0.15.3
-- [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
 - [nimfastText](https://nimble.eu.org/pkg/nimfastText.md): fastText wrapper for Nim · Nim >= 0.19.0
 - [nimphea](https://nimble.eu.org/pkg/nimphea.md): Nimphea - Elegant Nim bindings for libDaisy Hardware Abstraction Library (Daisy Audio Platform: Seed, Patch, Pod, Field, Petal, Versio) · stable v1.1.0 · Nim >= 2.0.0
 - [nsdl2](https://nimble.eu.org/pkg/nsdl2.md): High level SDL 2.0 shared library wrapper · stable 0.9.10

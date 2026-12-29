@@ -2,7 +2,7 @@
 
 > libp2p implementation in Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/libp2p.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/libp2p.html)
 
 [Repository](https://github.com/iftech/nim-libp2p) · [Manifest](https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p.nimble) · [Website](https://github.com/vacp2p/nim-libp2p)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install libp2p` · Atlas: `atlas use libp2p`
 - Latest tag: v2.5.4
 - Development manifest: 2.5.0
 - Requires Nim: >= 2.2.14
-- Last commit date: 2026-12-26
+- Last commit date: 2026-12-28
 - Stars: 330
 - Documentation: unavailable
 
@@ -41,7 +41,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [results](https://nimble.eu.org/pkg/results.md)
 - [serialization >= 0.5.0](https://nimble.eu.org/pkg/serialization.md)
 - [json\_serialization >= 0.4.4](https://nimble.eu.org/pkg/json_serialization.md)
-- [lsquic >= 0.13.0](https://nimble.eu.org/pkg/lsquic.md)
+- [lsquic >= 0.14.0](https://nimble.eu.org/pkg/lsquic.md)
 - [protobuf\_serialization >= 0.6.2](https://nimble.eu.org/pkg/protobuf_serialization.md)
 - [https&#58;//github.com/status-im/nim-websock >= 0.4.1](https://nimble.eu.org/pkg/websock.md)
 - https&#58;//github.com/logos-storage/nim-libplum >= 0.6.2
@@ -58,7 +58,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[libp2p](https://nimble.eu.org/pkg/libp2p.md) | Selected | v2.5.4 | >= 2.2.14 | Apache-2.0 | 2026-12-26 | 3
+[libp2p](https://nimble.eu.org/pkg/libp2p.md) | Selected | v2.5.4 | >= 2.2.14 | Apache-2.0 | 2026-12-28 | 3
 [eth](https://nimble.eu.org/pkg/eth.md) | #networking | v0.9.5 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 5
 [web3](https://nimble.eu.org/pkg/web3.md) | #ethereum | v0.9.0 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 2
 [dnsdisc](https://nimble.eu.org/pkg/dnsdisc.md) | #ethereum | — | >= 2.0.10 | Apache-2.0 | 2026-05-06 | 1

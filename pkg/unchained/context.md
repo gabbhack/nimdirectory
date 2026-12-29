@@ -2,7 +2,7 @@
 
 > Fully type safe, compile time only units library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/unchained.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/unchained.html)
 
 [Repository](https://github.com/SciNim/Unchained) · [Manifest](https://github.com/SciNim/Unchained/blob/HEAD/unchained.nimble) · [Website](https://github.com/SciNim/unchained)
 

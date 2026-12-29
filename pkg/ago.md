@@ -2,7 +2,7 @@
 
 > Time ago in words in Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/ago.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/ago.html)
 
 [Repository](https://github.com/daehee/ago) · [Manifest](https://github.com/daehee/ago/blob/HEAD/ago.nimble)
 

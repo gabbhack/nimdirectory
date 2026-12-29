@@ -2,7 +2,7 @@
 
 > Simple reallocating vector
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/vector.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/vector.html)
 
 [Repository](https://github.com/tontinton/vector) · [Manifest](https://github.com/tontinton/vector/blob/HEAD/vector.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [vector](https://nimble.eu.org/pkg/vector.md) | Selected | v0.1.1 | >= 1.2.6 | MIT | 2020-09-28 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #vector | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #vector | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #vector | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [glm](https://nimble.eu.org/pkg/glm.md) | #vector | v1.1.0 | >= 0.17.2 | MIT | 2026-05-18 | 4
 

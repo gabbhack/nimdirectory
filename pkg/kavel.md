@@ -2,7 +2,7 @@
 
 > Generate AI images from Nim with no API key and no account (Kavel AI client)
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/kavel.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/kavel.html)
 
 [Repository](https://github.com/hanshs474/kavel-nim) · [Website](https://www.kavel.ai/)
 

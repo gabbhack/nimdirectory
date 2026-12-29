@@ -2,7 +2,7 @@
 
 > New atomics, thread primitives, channels and atomic refcounting for --gc:arc/orc.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/threading.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/threading.html)
 
 [Repository](https://github.com/nim-lang/threading) · [Manifest](https://github.com/nim-lang/threading/blob/HEAD/threading.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [threading](https://nimble.eu.org/pkg/threading.md) | Selected | — | >= 2.2.12 | MIT | 2026-12-16 | 17
-[asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md) | #threads | — | >= 2.0.14 | MIT | 2026-12-16 | 0
+[asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md) | #threads | — | >= 2.2.14 | MIT | 2026-12-28 | 0
 [nimsync](https://nimble.eu.org/pkg/nimsync.md) | #channels | v1.1.0 | >= 2.0.0 | MIT | 2026-02-22 | 0
 [fragments](https://nimble.eu.org/pkg/fragments.md) | #threading | — | >= 0.19.2 | MIT | 2020-01-04 | 1
 

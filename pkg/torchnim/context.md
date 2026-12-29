@@ -2,7 +2,7 @@
 
 > PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
 
 [Repository](https://github.com/kbelludoo/torchnim) · [Manifest](https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble)
 
@@ -19,8 +19,8 @@ Nimble: `nimble install torchnim` · Atlas: `atlas use torchnim`
 - Latest tag: v0.6.0
 - Development manifest: 0.7.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-27
-- Stars: 5
+- Last commit date: 2026-12-29
+- Stars: 10
 - Documentation: unavailable
 
 Tags: [deep-learning](https://nimble.eu.org/categories/deep-learning.md), [machine-learning](https://nimble.eu.org/categories/machine-learning.md), [neural-network](https://nimble.eu.org/categories/neural-network.md), [tensor](https://nimble.eu.org/categories/tensor.md), [cuda](https://nimble.eu.org/categories/cuda.md)
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-27 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-29 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #tensor | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [torch](https://nimble.eu.org/pkg/torch.md) | #machine-learning | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 [hippo](https://nimble.eu.org/pkg/hippo.md) | #cuda | v0.8.0 | >= 2.1.9 | MIT | 2026-12-11 | 0
@@ -63,8 +63,15 @@ Um núcleo tipo PyTorch em Nim puro: tensor + autograd + nn, sem Python,
 sem libtorch/ATen e sem dependência nenhuma além da stdlib do Nim.
 API familiar para quem vem do PyTorch, binário nativo único no fim.
 
-Estado: v0.6.0 (fases 0–3 + backend CUDA + BitLinear 1,58-bit + megakernel persistente configurável). Instalação:
-nimble install https://github.com/kbelludoo/torchnim
+Instalação
+
+O torchnim está na lista oficial do Nimble. Instale com:
+
+nimble install torchnim
+
+Depois, no seu código: import torchnim.
+
+Estado: v0.7.0 + fases 4/5 na main (performance CPU, safetensors, Conv2d na GPU); release nova é decisão do mantenedor.
 
 O que já funciona (testado)
 
@@ -93,9 +100,11 @@ torchnim/serialize; import torchnim traz tudo): Linear, Conv2d
 (stride/padding, via im2col+matmul), maxPool2d/avgPool2d, flatten,
 Embedding, LayerNorm, Dropout, crossEntropyLoss, mseLoss,
 otimizadores SGD com momentum e Adam/AdamW, DataLoader com shuffle
-determinístico e salvar/carregar pesos (saveStateDict/loadStateDict)
+determinístico e salvar/carregar pesos (saveStateDict/loadStateDict;
+safetensors ler/escrever com saveSafetensors/loadSafetensors,
+F32/F64, metadata, erro claro em dtype errado — fase 5)
 
-- 31 testes CPU (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
+- 37 testes CPU (31 + 6 de safetensors) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
 views/broadcast/elementwise/reduções/softmax/cat/matmul em lote, Conv2d,
 pooling, Embedding, LayerNorm, CrossEntropy e indexSelect
 
@@ -104,11 +113,20 @@ MLP 784→128→10 float32 + Adam, 60 mil imagens, 97,41% de acurácia no
 teste em 5 epochs (~4,4 s/epoch nesta máquina), pesos salvos e
 recarregados com a mesma acurácia. CNN (examples/cnn_mnist.nim) em
 subconjunto de 6 mil imagens: 90,40% (teste de 2 mil) em 2 epochs —
-o im2col ainda é ingênuo (~27 s/epoch no subconjunto), performance é a
-fase 4
+o im2col da CPU ainda é ingênuo (~27 s/epoch no subconjunto); na GPU o
+Conv2d roda im2col (gatherFlat CUDA) + matmul na placa.
 
-- Kernels CPU via C emitido pelo Nim (__restrict__): matmul 512×512
-float32 16,4 GFLOPS single-thread; na GPU (Tesla T4) matmul 1024×1024
+- Kernels CPU via C emitido pelo Nim (__restrict__), fase 4: matmul com
+register blocking (4 linhas × 16/8 colunas em acumuladores),
+OpenMP por bloco de linhas e AVX2/FMA em x86_64
+(-d:torchnimNoThreads/-d:torchnimNoAvx2 desligam). Medido na mesma
+máquina compartilhada, melhor de 15/7 repetições, antes → depois:
+matmul 512×512 float32 8,6 → 16,4 GFLOPS, 1024×1024 float32
+3,0 → 6,8 GFLOPS, 1024×1024 float64 1,25 → 1,83 GFLOPS.
+Elementwise com threads foi medido e piorou (16M f32: ~35 ms
+sem threads vs ~117 ms com 4, limitado por memória), então threads
+ficam só no matmul. Sem PyTorch nesta máquina para comparar —
+baseline é o próprio torchnim anterior, declarado. Na GPU (Tesla T4) matmul 1024×1024
 entre 279 e 439 GFLOPS nas rodadas medidas.
 
 - GPT decoder-only (torchnim/transformer, estilo nanoGPT) treinando
@@ -210,7 +228,8 @@ inferência empacotada em 2 bits/peso (packWeights/forwardPacked;
 camada 128×128: 5.120 B vs 66.048 B float32, ~7,8%). Funciona na CPU e na
 GPU (dequant + matmul).
 
-Limitações honestas: float64, convolução, cat/gatherFlat/max/clamp,
+Limitações honestas: float64 (backend CUDA é só float32, erro claro ao
+tentar), cat/max/clamp, pooling,
 indexSelect fora da dim 0, broadcast de lote parcial no matmul e SGD com
 momentum ainda são CPU; views GPU de mais de 4 dims caem para cópia via CPU
 em contiguous; depois do backward()/freeGraph os dados dos
@@ -235,9 +254,9 @@ Fase | Entrega | Prova de que funciona
 
 3 ✅ | Transformer: atenção multi-head, bloco GPT | GPT minúsculo em Dom Casmurro (CPU e GPU), geração de texto
 
-4 | Performance: matmul com blocking/SIMD/threads, BLAS opcional | benchmark honesto vs PyTorch CPU no mesmo modelo, mesmo dataset
+4 ✅ | Performance: matmul register blocking + OpenMP + AVX2/FMA, elementwise medido sem threads | bench antes/depois na mesma máquina (512 f32: 8,6 → 16,4 GFLOPS); sem PyTorch na máquina, baseline declarada
 
-5 | Interop: importar pesos (safetensors), talvez ONNX | carregar um modelo treinado fora e rodar inferência
+5 ✅ | Interop: safetensors ler/escrever (F32/F64), ONNX fica para depois | 6 testes de ida-e-volta, metadata, não contíguo, dtype errado e arquivo inválido
 
 3.5 ✅ | Backend CUDA v1 + BitLinear 1,58-bit | 6 testes GPU na T4, matmul 347–439 GFLOPS, MLP GPU, ternário 7,8% da memória
 
@@ -252,4 +271,14 @@ mas arrastam o PyTorch junto; não é Nim puro nem binário leve.
 - torchnim: zero dependência, API espelhando o PyTorch, foco em treino
 pequeno/médio em CPU e em embutir em programa Nim (ex.: treinar a NNUE do
 poe2-stockfish-ai sem sair do Nim).
+
+Contribuir
+
+Contribuições são bem-vindas: correção de bug, teste novo, exemplo,
+documentação e recurso pequeno com teste. Comece pelo guia
+CONTRIBUTING.md (English:
+CONTRIBUTING.en.md) e pelas tarefas de entrada em
+docs/good-first-issues.md. Projeto pessoal,
+sem equipe de suporte e sem prazo de resposta garantido; código
+contribuído entra sob a licença MIT.
 ```

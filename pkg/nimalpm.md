@@ -2,7 +2,7 @@
 
 > A nimrod wrapper for libalpm
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimalpm.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimalpm.html)
 
 [Repository](https://github.com/barcharcraz/nimalpm) · [Website](https://www.github.com/barcharcraz/nimalpm/)
 

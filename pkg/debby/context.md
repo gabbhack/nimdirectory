@@ -2,7 +2,7 @@
 
 > Database ORM layer
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/debby.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/debby.html)
 
 [Repository](https://github.com/treeform/debby) · [Manifest](https://github.com/treeform/debby/blob/HEAD/debby.nimble)
 

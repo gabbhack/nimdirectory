@@ -2,7 +2,7 @@
 
 > Bezier curve tools
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bezier.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/bezier.html)
 
 [Repository](https://github.com/Nycto/bezier-nim) · [Manifest](https://github.com/Nycto/bezier-nim/blob/HEAD/bezier.nimble)
 

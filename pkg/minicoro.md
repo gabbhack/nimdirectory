@@ -2,7 +2,7 @@
 
 > Lua-like asymmetric coroutine. Nim wrapper of minicoro in C
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/minicoro.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/minicoro.html)
 
 [Repository](https://git.envs.net/iacore/minicoro-nim)
 

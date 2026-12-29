@@ -2,7 +2,7 @@
 
 > eastasianwidth is library for EastAsianWidth.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/eastasianwidth.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/eastasianwidth.html)
 
 [Repository](https://github.com/jiro4989/eastasianwidth) · [Manifest](https://github.com/jiro4989/eastasianwidth/blob/HEAD/eastasianwidth.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [eastasianwidth](https://nimble.eu.org/pkg/eastasianwidth.md) | Selected | 1.1.0 | >= 0.19.0 | MIT | 2019-05-30 | 4
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #text | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #text | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [typography](https://nimble.eu.org/pkg/typography.md) | #text | 0.7.14 | >= 1.4.0 | MIT | 2026-11-15 | 4
 [nimtesseract](https://nimble.eu.org/pkg/nimtesseract.md) | #text | v0.3.0 | — | Unlicense | 2026-02-02 | 0
 

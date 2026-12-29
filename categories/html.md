@@ -1,6 +1,6 @@
 # html packages
 
-63 packages · 8 active GitHub repositories in 90 days · 2026-12-28 UTC
+63 packages · 8 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -19,8 +19,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [xml](https://nimble.eu.org/pkg/xml.md): Pure Nim XML parser · stable 0.1.5 · Nim >= 1.0.4
 - [niml](https://nimble.eu.org/pkg/niml.md): html dsl · Nim >= 1.4.4
 - [html\_tools](https://nimble.eu.org/pkg/html_tools.md): HTML5 Tools for Nim, all Templates, No CSS, No Libs, No JS Framework · Nim >= 0.20.2
-- [beautifulparser](https://nimble.eu.org/pkg/beautifulparser.md): Simple parser for HTML · stable 0.1.6 · Nim >= 1.0.0
 - [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
+- [beautifulparser](https://nimble.eu.org/pkg/beautifulparser.md): Simple parser for HTML · stable 0.1.6 · Nim >= 1.0.0
 - [baker](https://nimble.eu.org/pkg/baker.md): Static website generation · Nim >= 1.0.0
 - [hunim](https://nimble.eu.org/pkg/hunim.md): Awesome static site generator for humans · stable 0.6.3 · Nim >= 2.2.0
 - [nimitheme](https://nimble.eu.org/pkg/nimitheme.md): make nimib look beautiful with nimitheme · stable 0.3.0 · Nim >= 1.4.0

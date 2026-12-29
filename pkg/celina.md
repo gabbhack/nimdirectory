@@ -2,7 +2,7 @@
 
 > A CLI library inspired by Ratatui
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/celina.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/celina.html)
 
 [Repository](https://github.com/fox0430/celina) · [Manifest](https://github.com/fox0430/celina/blob/HEAD/celina.nimble)
 

@@ -2,7 +2,7 @@
 
 > A fast documentation generator for cool kids!
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/booyaka.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/booyaka.html)
 
 [Repository](https://github.com/openpeeps/booyaka) · [Manifest](https://github.com/openpeeps/booyaka/blob/HEAD/booyaka.nimble)
 

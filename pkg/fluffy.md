@@ -2,7 +2,7 @@
 
 > A Nim profile viewer for Chrome JSON trace files.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/fluffy.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/fluffy.html)
 
 [Repository](https://github.com/treeform/fluffy) · [Manifest](https://github.com/treeform/fluffy/blob/HEAD/fluffy.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [fluffy](https://nimble.eu.org/pkg/fluffy.md) | Selected | — | >= 2.2.4 | MIT | 2026-12-12 | 1
-[gltf](https://nimble.eu.org/pkg/gltf.md) | #viewer | 0.2.0 | >= 1.6.0 | MIT | 2026-12-24 | 0
+[gltf](https://nimble.eu.org/pkg/gltf.md) | #viewer | 0.2.0 | >= 1.6.0 | MIT | 2026-12-28 | 0
 [chopchop](https://nimble.eu.org/pkg/chopchop.md) | #chrome | — | >= 2.2.0 | MIT | 2026-09-29 | 1
 [webui](https://nimble.eu.org/pkg/webui.md) | #chrome | 2.4.2 | >= 1.2.0 | MIT | 2026-12-11 | 0
 

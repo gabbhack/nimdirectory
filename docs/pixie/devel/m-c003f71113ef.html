@@ -83,23 +83,23 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-type">Types</a><small>7</small></li><li><a href="#kind-proc">Procedures</a><small>35</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 27</summary><a href="/docs/pixie/devel/">Module index</a></details>
     </aside>
-    <article><h1>pixie/fonts</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim">View source ↗</a></p>
+    <article><h1>pixie/fonts</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-f5a6b1b5d753">
-        <div><a href="#s-f5a6b1b5d753">autoLineHeight</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L6">Source ↗</a></div>
+        <div><a href="#s-f5a6b1b5d753">autoLineHeight</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L6">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> autoLineHeight: <span class="hljs-type">float32</span> = -<span class="hljs-number">1</span></code></pre>
         <div class="docs-description">Use default line height for the font size</div>
       </div></section><section id="kind-type"><h2>Types <small>7</small></h2>
       <div class="docs-entry" id="s-0a7d4bba5178">
-        <div><a href="#s-0a7d4bba5178">Typeface</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L11">Source ↗</a></div>
+        <div><a href="#s-0a7d4bba5178">Typeface</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L11">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Typeface</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   filePath*: <span class="hljs-type">string</span>
   fallbacks*: <span class="hljs-type">seq</span>[<span class="hljs-type">Typeface</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-0c2505b092dd">
-        <div><a href="#s-0c2505b092dd">Font</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L17">Source ↗</a></div>
+        <div><a href="#s-0c2505b092dd">Font</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L17">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Font</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   typeface*: <span class="hljs-type">Typeface</span>
   size*: <span class="hljs-type">float32</span>
@@ -111,13 +111,13 @@
   noKerningAdjustments*: <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-d3d6746efa74">
-        <div><a href="#s-d3d6746efa74">Span</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L27">Source ↗</a></div>
+        <div><a href="#s-d3d6746efa74">Span</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Span</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   text*: <span class="hljs-type">string</span>
   font*: <span class="hljs-type">Font</span></code></pre>
         
       </div><div class="docs-entry" id="s-049763e4edd0">
-        <div><a href="#s-049763e4edd0">Arrangement</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L31">Source ↗</a></div>
+        <div><a href="#s-049763e4edd0">Arrangement</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Arrangement</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   lines*: <span class="hljs-type">seq</span>[(<span class="hljs-type">int</span>, <span class="hljs-type">int</span>)]
   spans*: <span class="hljs-type">seq</span>[(<span class="hljs-type">int</span>, <span class="hljs-type">int</span>)]
@@ -127,156 +127,156 @@
   selectionRects*: <span class="hljs-type">seq</span>[<span class="hljs-type">Rect</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-3556f177055d">
-        <div><a href="#s-3556f177055d">HorizontalAlignment</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L39">Source ↗</a></div>
+        <div><a href="#s-3556f177055d">HorizontalAlignment</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HorizontalAlignment</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-5fecb001ea66">
-        <div><a href="#s-5fecb001ea66">VerticalAlignment</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L44">Source ↗</a></div>
+        <div><a href="#s-5fecb001ea66">VerticalAlignment</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L44">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">VerticalAlignment</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-1689e301deae">
-        <div><a href="#s-1689e301deae">TextCase</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L49">Source ↗</a></div>
+        <div><a href="#s-1689e301deae">TextCase</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L49">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TextCase</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>35</small></h2>
       <div class="docs-entry" id="s-26dfad61431d">
-        <div><a href="#s-26dfad61431d">scale</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L57">Source ↗</a></div>
+        <div><a href="#s-26dfad61431d">scale</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L57">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> scale(typeface: <span class="hljs-type">Typeface</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         <div class="docs-description">The scale factor to transform font units into pixels.</div>
       </div><div class="docs-entry" id="s-b3ac8a3a7ff4">
-        <div><a href="#s-b3ac8a3a7ff4">ascent</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L64">Source ↗</a></div>
+        <div><a href="#s-b3ac8a3a7ff4">ascent</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L64">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> ascent(typeface: <span class="hljs-type">Typeface</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">The font ascender value in font units.</div>
       </div><div class="docs-entry" id="s-1c05609e5e59">
-        <div><a href="#s-1c05609e5e59">descent</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L71">Source ↗</a></div>
+        <div><a href="#s-1c05609e5e59">descent</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L71">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> descent(typeface: <span class="hljs-type">Typeface</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">The font descender value in font units.</div>
       </div><div class="docs-entry" id="s-8156cb5f252f">
-        <div><a href="#s-8156cb5f252f">lineGap</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L78">Source ↗</a></div>
+        <div><a href="#s-8156cb5f252f">lineGap</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L78">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> lineGap(typeface: <span class="hljs-type">Typeface</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">The font line gap value in font units.</div>
       </div><div class="docs-entry" id="s-e08703932070">
-        <div><a href="#s-e08703932070">lineHeight</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L83">Source ↗</a></div>
+        <div><a href="#s-e08703932070">lineHeight</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L83">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> lineHeight(typeface: <span class="hljs-type">Typeface</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         <div class="docs-description">The default line height in font units.</div>
       </div><div class="docs-entry" id="s-c061d46bedb4">
-        <div><a href="#s-c061d46bedb4">capHeight</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L88">Source ↗</a></div>
+        <div><a href="#s-c061d46bedb4">capHeight</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L88">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> capHeight(typeface: <span class="hljs-type">Typeface</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">The font cap height value in font units.</div>
       </div><div class="docs-entry" id="s-eaf8842d9424">
-        <div><a href="#s-eaf8842d9424">hasGlyph</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L114">Source ↗</a></div>
+        <div><a href="#s-eaf8842d9424">hasGlyph</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L114">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> hasGlyph(typeface: <span class="hljs-type">Typeface</span>, rune: <span class="hljs-type">Rune</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns if there is a glyph for this rune.</div>
       </div><div class="docs-entry" id="s-ae567ff0cd04">
-        <div><a href="#s-ae567ff0cd04">fallbackTypeface</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L121">Source ↗</a></div>
+        <div><a href="#s-ae567ff0cd04">fallbackTypeface</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L121">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fallbackTypeface(typeface: <span class="hljs-type">Typeface</span>, rune: <span class="hljs-type">Rune</span>): <span class="hljs-type">Typeface</span></code></pre>
         <div class="docs-description">Looks through fallback typefaces to find one that has the glyph.</div>
       </div><div class="docs-entry" id="s-a9749e82713b">
-        <div><a href="#s-a9749e82713b">getGlyphPath</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L130">Source ↗</a></div>
+        <div><a href="#s-a9749e82713b">getGlyphPath</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L130">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getGlyphPath( typeface: <span class="hljs-type">Typeface</span>, rune: <span class="hljs-type">Rune</span></code></pre>
         
       </div><div class="docs-entry" id="s-4fda425af84c">
-        <div><a href="#s-4fda425af84c">getAdvance</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L150">Source ↗</a></div>
+        <div><a href="#s-4fda425af84c">getAdvance</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L150">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getAdvance(typeface: <span class="hljs-type">Typeface</span>, rune: <span class="hljs-type">Rune</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         <div class="docs-description">The advance for the rune in pixels.</div>
       </div><div class="docs-entry" id="s-d204ce2e1fe7">
-        <div><a href="#s-d204ce2e1fe7">getKerningAdjustment</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L165">Source ↗</a></div>
+        <div><a href="#s-d204ce2e1fe7">getKerningAdjustment</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L165">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getKerningAdjustment( typeface: <span class="hljs-type">Typeface</span>, left, right: <span class="hljs-type">Rune</span></code></pre>
         
       </div><div class="docs-entry" id="s-dad467a88829">
-        <div><a href="#s-dad467a88829">scale</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L185">Source ↗</a></div>
+        <div><a href="#s-dad467a88829">scale</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L185">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> scale(font: <span class="hljs-type">Font</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         <div class="docs-description">The scale factor to transform font units into pixels.</div>
       </div><div class="docs-entry" id="s-26853ab459af">
-        <div><a href="#s-26853ab459af">defaultLineHeight</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L189">Source ↗</a></div>
+        <div><a href="#s-26853ab459af">defaultLineHeight</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L189">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> defaultLineHeight(font: <span class="hljs-type">Font</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         <div class="docs-description">The default line height in pixels for the current font size.</div>
       </div><div class="docs-entry" id="s-2ba8e6f57b51">
-        <div><a href="#s-2ba8e6f57b51">paint</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L207">Source ↗</a></div>
+        <div><a href="#s-2ba8e6f57b51">paint</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L207">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> paint(font: <span class="hljs-type">Font</span>): <span class="hljs-type">Paint</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-0ba88f11eb3a">
-        <div><a href="#s-0ba88f11eb3a">paint=</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L210">Source ↗</a></div>
+        <div><a href="#s-0ba88f11eb3a">paint=</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L210">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `paint=`(font: <span class="hljs-type">Font</span>, paint: <span class="hljs-type">Paint</span>) <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-df6c4cf6cde6">
-        <div><a href="#s-df6c4cf6cde6">newFont</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L213">Source ↗</a></div>
+        <div><a href="#s-df6c4cf6cde6">newFont</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L213">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newFont(typeface: <span class="hljs-type">Typeface</span>): <span class="hljs-type">Font</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-8aede7e677c5">
-        <div><a href="#s-8aede7e677c5">copy</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L221">Source ↗</a></div>
+        <div><a href="#s-8aede7e677c5">copy</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L221">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> copy(font: <span class="hljs-type">Font</span>): <span class="hljs-type">Font</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-e2edb72feb3b">
-        <div><a href="#s-e2edb72feb3b">newSpan</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L232">Source ↗</a></div>
+        <div><a href="#s-e2edb72feb3b">newSpan</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L232">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newSpan(text: sink <span class="hljs-type">string</span>, font: <span class="hljs-type">Font</span>): <span class="hljs-type">Span</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Creates a span, associating a font with the text.</div>
       </div><div class="docs-entry" id="s-a83c3cb5e49b">
-        <div><a href="#s-a83c3cb5e49b">typeset</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L256">Source ↗</a></div>
+        <div><a href="#s-a83c3cb5e49b">typeset</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L256">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> typeset( spans: <span class="hljs-type">openarray</span>[<span class="hljs-type">Span</span>], bounds = vec2(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>), hAlign = <span class="hljs-type">LeftAlign</span>, vAlign = <span class="hljs-type">TopAlign</span>, wrap = <span class="hljs-literal">true</span></code></pre>
         
       </div><div class="docs-entry" id="s-568984063cd5">
-        <div><a href="#s-568984063cd5">typeset</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L468">Source ↗</a></div>
+        <div><a href="#s-568984063cd5">typeset</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L468">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> typeset( font: <span class="hljs-type">Font</span>, text: sink <span class="hljs-type">string</span>, bounds = vec2(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>), hAlign = <span class="hljs-type">LeftAlign</span>, vAlign = <span class="hljs-type">TopAlign</span>, wrap = <span class="hljs-literal">true</span></code></pre>
         
       </div><div class="docs-entry" id="s-aab55361e0f2">
-        <div><a href="#s-aab55361e0f2">layoutBounds</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L484">Source ↗</a></div>
+        <div><a href="#s-aab55361e0f2">layoutBounds</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L484">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> layoutBounds(arrangement: <span class="hljs-type">Arrangement</span>): <span class="hljs-type">Vec2</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Computes the width and height of the arrangement in pixels.</div>
       </div><div class="docs-entry" id="s-9d7e8d087fc6">
-        <div><a href="#s-9d7e8d087fc6">layoutBounds</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L498">Source ↗</a></div>
+        <div><a href="#s-9d7e8d087fc6">layoutBounds</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L498">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> layoutBounds(font: <span class="hljs-type">Font</span>, text: <span class="hljs-type">string</span>): <span class="hljs-type">Vec2</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         <div class="docs-description">Computes the width and height of the text in pixels.</div>
       </div><div class="docs-entry" id="s-f23d347264fc">
-        <div><a href="#s-f23d347264fc">layoutBounds</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L502">Source ↗</a></div>
+        <div><a href="#s-f23d347264fc">layoutBounds</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L502">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> layoutBounds(spans: <span class="hljs-type">seq</span>[<span class="hljs-type">Span</span>]): <span class="hljs-type">Vec2</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         <div class="docs-description">Computes the width and height of the spans in pixels.</div>
       </div><div class="docs-entry" id="s-f53a34e65ea4">
-        <div><a href="#s-f53a34e65ea4">parseOtf</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L506">Source ↗</a></div>
+        <div><a href="#s-f53a34e65ea4">parseOtf</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L506">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseOtf(buf: <span class="hljs-type">string</span>): <span class="hljs-type">Typeface</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-8fc936f66f59">
-        <div><a href="#s-8fc936f66f59">parseTtf</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L510">Source ↗</a></div>
+        <div><a href="#s-8fc936f66f59">parseTtf</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L510">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseTtf(buf: <span class="hljs-type">string</span>): <span class="hljs-type">Typeface</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-b75f849b1b79">
-        <div><a href="#s-b75f849b1b79">parseSvgFont</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L513">Source ↗</a></div>
+        <div><a href="#s-b75f849b1b79">parseSvgFont</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L513">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> parseSvgFont(buf: <span class="hljs-type">string</span>): <span class="hljs-type">Typeface</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-4c2ff46e687e">
-        <div><a href="#s-4c2ff46e687e">computeBounds</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L598">Source ↗</a></div>
+        <div><a href="#s-4c2ff46e687e">computeBounds</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L598">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> computeBounds( arrangement: <span class="hljs-type">Arrangement</span>, transform = mat3()</code></pre>
         
       </div><div class="docs-entry" id="s-6071bbf5f0ff">
-        <div><a href="#s-6071bbf5f0ff">fillText</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L608">Source ↗</a></div>
+        <div><a href="#s-6071bbf5f0ff">fillText</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L608">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fillText( target: <span class="hljs-type">Image</span>, arrangement: <span class="hljs-type">Arrangement</span>, transform = mat3()</code></pre>
         
       </div><div class="docs-entry" id="s-b00934ec3491">
-        <div><a href="#s-b00934ec3491">fillText</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L620">Source ↗</a></div>
+        <div><a href="#s-b00934ec3491">fillText</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L620">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fillText( target: <span class="hljs-type">Image</span>, font: <span class="hljs-type">Font</span>, text: sink <span class="hljs-type">string</span>, transform = mat3(), bounds = vec2(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>), hAlign = <span class="hljs-type">LeftAlign</span>, vAlign = <span class="hljs-type">TopAlign</span></code></pre>
         
       </div><div class="docs-entry" id="s-b6c4653cf647">
-        <div><a href="#s-b6c4653cf647">strokeText</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L636">Source ↗</a></div>
+        <div><a href="#s-b6c4653cf647">strokeText</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L636">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> strokeText( target: <span class="hljs-type">Image</span>, arrangement: <span class="hljs-type">Arrangement</span>, transform = mat3(), strokeWidth: <span class="hljs-type">float32</span> = <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, lineCap = <span class="hljs-type">ButtCap</span>, lineJoin = <span class="hljs-type">MiterJoin</span>, miterLimit = defaultMiterLimit, dashes: <span class="hljs-type">seq</span>[<span class="hljs-type">float32</span>] = @[]</code></pre>
         
       </div><div class="docs-entry" id="s-c618d893aaf9">
-        <div><a href="#s-c618d893aaf9">strokeText</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L659">Source ↗</a></div>
+        <div><a href="#s-c618d893aaf9">strokeText</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L659">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> strokeText( target: <span class="hljs-type">Image</span>, font: <span class="hljs-type">Font</span>, text: sink <span class="hljs-type">string</span>, transform = mat3(), strokeWidth: <span class="hljs-type">float32</span> = <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, bounds = vec2(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>), hAlign = <span class="hljs-type">LeftAlign</span>, vAlign = <span class="hljs-type">TopAlign</span>, lineCap = <span class="hljs-type">ButtCap</span>, lineJoin = <span class="hljs-type">MiterJoin</span>, miterLimit = defaultMiterLimit, dashes: <span class="hljs-type">seq</span>[<span class="hljs-type">float32</span>] = @[]</code></pre>
         
       </div><div class="docs-entry" id="s-060da8ba52ca">
-        <div><a href="#s-060da8ba52ca">readTypeface</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L691">Source ↗</a></div>
+        <div><a href="#s-060da8ba52ca">readTypeface</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L691">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readTypeface(filePath: <span class="hljs-type">string</span>): <span class="hljs-type">Typeface</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Loads a typeface from a file.</div>
       </div><div class="docs-entry" id="s-77d10f06a8ce">
-        <div><a href="#s-77d10f06a8ce">readTypefaces</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L709">Source ↗</a></div>
+        <div><a href="#s-77d10f06a8ce">readTypefaces</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L709">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readTypefaces(filePath: <span class="hljs-type">string</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">Typeface</span>] <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Loads a OpenType Collection (.ttc).</div>
       </div><div class="docs-entry" id="s-12d6e6d465ee">
-        <div><a href="#s-12d6e6d465ee">name</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L719">Source ↗</a></div>
+        <div><a href="#s-12d6e6d465ee">name</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L719">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> name(typeface: <span class="hljs-type">Typeface</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Returns the name of the font.</div>
       </div><div class="docs-entry" id="s-0de112e85800">
-        <div><a href="#s-0de112e85800">readFont</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fonts.nim#L724">Source ↗</a></div>
+        <div><a href="#s-0de112e85800">readFont</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fonts.nim#L724">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readFont(filePath: <span class="hljs-type">string</span>): <span class="hljs-type">Font</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Loads a font from a file.</div>
       </div></section>
@@ -284,7 +284,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-28 06:35 UTC</span>
+        <span>Index updated 2026-12-29 07:08 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

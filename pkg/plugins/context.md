@@ -2,7 +2,7 @@
 
 > Plugin system for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/plugins.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/plugins.html)
 
 [Repository](https://github.com/genotrance/plugins) · [Manifest](https://github.com/genotrance/plugins/blob/HEAD/plugins.nimble)
 

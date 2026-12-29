@@ -2,7 +2,7 @@
 
 > 3DES native library for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/des.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/des.html)
 
 [Repository](https://github.com/LucaWolf/des.nim) · [Manifest](https://github.com/LucaWolf/des.nim/blob/HEAD/des.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [des](https://nimble.eu.org/pkg/des.md) | Selected | — | >= 1.0.0 | MIT | 2019-09-24 | 0
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-08 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-28 | 15
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #encryption | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | #encryption | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 

@@ -2,7 +2,7 @@
 
 > wrapper for FreeType2 library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/freetype.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/freetype.html)
 
 [Repository](https://github.com/jangko/freetype) · [Manifest](https://github.com/jangko/freetype/blob/HEAD/freetype.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [freetype](https://nimble.eu.org/pkg/freetype.md) | Selected | — | >= 1.2.0 | MIT | 2023-08-30 | 1
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #font | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #font | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [typography](https://nimble.eu.org/pkg/typography.md) | #font | 0.7.14 | >= 1.4.0 | MIT | 2026-11-15 | 4
 [fontconfig](https://nimble.eu.org/pkg/fontconfig.md) | #font | — | — | Fontconfig | 2017-03-27 | 0
 

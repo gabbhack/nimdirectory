@@ -2,7 +2,7 @@
 
 > preprod
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/preprod.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/preprod.html)
 
 [Repository](https://github.com/j-a-s-d/preprod) · [Manifest](https://github.com/j-a-s-d/preprod/blob/HEAD/preprod.nimble)
 

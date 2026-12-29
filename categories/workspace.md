@@ -1,7 +1,7 @@
 # workspace packages
 
-1 packages · 1 active GitHub repositories in 90 days · 2026-12-28 UTC
+1 packages · 1 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [atlas](https://nimble.eu.org/pkg/atlas.md): The Atlas Package cloner. It manages an isolated workspace that contains projects and dependencies. · stable 0.17.4 · Nim >= 2.0.0
+- [atlas](https://nimble.eu.org/pkg/atlas.md): The Atlas Package cloner. It manages an isolated workspace that contains projects and dependencies. · stable 0.17.5 · Nim >= 2.0.0

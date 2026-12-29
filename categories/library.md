@@ -1,6 +1,6 @@
 # library packages
 
-660 packages · 72 active GitHub repositories in 90 days · 2026-12-28 UTC
+660 packages · 72 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -98,10 +98,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [ndb](https://nimble.eu.org/pkg/ndb.md): A db\_sqlite fork with a proper typing · Nim >= 0.19.0
 - [nerve](https://nimble.eu.org/pkg/nerve.md): A RPC framework for building web APIs · stable 0.3.0 · Nim >= 0.19.6
 - [nimgo](https://nimble.eu.org/pkg/nimgo.md): Asynchronous Library Inspired by Go's goroutines, for Nim · stable v0.0.8 · Nim >= 2.0.2
+- [nimpb](https://nimble.eu.org/pkg/nimpb.md): A Protocol Buffers library for Nim · Nim >= 0.19.0
 - [nio](https://nimble.eu.org/pkg/nio.md): Low Overhead Numerical/Native IO library & tools · stable 0.8.0 · Nim >= 1.6.12
 - [lazy](https://nimble.eu.org/pkg/lazy.md): Iterator library for Nim
 - [maybe](https://nimble.eu.org/pkg/maybe.md): basic monadic maybe type for Nim · stable 2.2 · Nim >= 0.9.6
-- [nimpb](https://nimble.eu.org/pkg/nimpb.md): A Protocol Buffers library for Nim · Nim >= 0.19.0
 - [optionsutils](https://nimble.eu.org/pkg/optionsutils.md): Utility macros for easier handling of options in Nim · Nim >= 0.20.0
 - [uuids](https://nimble.eu.org/pkg/uuids.md): UUID library for Nim
 - [xmltools](https://nimble.eu.org/pkg/xmltools.md): High level xml library for Nim · stable v0.1.3 · Nim >= 0.19.0
@@ -149,7 +149,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [iterutils](https://nimble.eu.org/pkg/iterutils.md): Functional operations for iterators and slices, similar to sequtils · Nim >= 0.13.0
 - [nanomsg](https://nimble.eu.org/pkg/nanomsg.md): Wrapper for the nanomsg socket library that provides several common communication patterns · Nim >= 0.10.0
 - [wave](https://nimble.eu.org/pkg/wave.md): wave is a tiny WAV sound module · stable v1.0.0 · Nim >= 1.0.4
-- [deser](https://nimble.eu.org/pkg/deser.md): De/serialization library for Nim · stable v0.3.2 · Nim >= 1.6.0
 - [logit](https://nimble.eu.org/pkg/logit.md): Dependency-free, cross-platform and small logging library for Nim, with a simple and comfortable API · Nim >= 1.6.14
 - [nimkalc](https://nimble.eu.org/pkg/nimkalc.md): An advanced parsing library for mathematical expressions and equations · Nim >= 1.2.0
 - [norx](https://nimble.eu.org/pkg/norx.md): A wrapper of the ORX 2.5D game engine · stable 0.8.1 · Nim >= 2.2.4
@@ -316,6 +315,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [linenoise](https://nimble.eu.org/pkg/linenoise.md): Wrapper for linenoise, a free, self-contained alternative to GNU readline.
 - [mentat](https://nimble.eu.org/pkg/mentat.md): A Nim library for data science and machine learning · Nim >= 0.19.4
 - [ncurses](https://nimble.eu.org/pkg/ncurses.md): A wrapper for NCurses · Nim >= 0.19.0
+- [nimaki](https://nimble.eu.org/pkg/nimaki.md): Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte · stable v0.4.0 · Nim >= 2.2.4
 - [nimarrow\_glib](https://nimble.eu.org/pkg/nimarrow_glib.md): apache arrow and parquet c api bindings · Nim >= 1.0.0
 - [nimip](https://nimble.eu.org/pkg/nimip.md): Asynchronously lookup IP addresses with this tiny, hybrid Nim application. · stable 1.3 · Nim >= 2.0.0
 - [pnm](https://nimble.eu.org/pkg/pnm.md): pnm is library for PNM (Portable AnyMap). · stable v2.1.1 · Nim >= 0.19.4
@@ -331,7 +331,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [libgcrypt](https://nimble.eu.org/pkg/libgcrypt.md): libgcrypt wrapper · Nim >= 0.19.6
 - [maze](https://nimble.eu.org/pkg/maze.md): A command and library to generate mazes · stable 1.0.0 · Nim >= 1.0.2
 - [nim\_midi](https://nimble.eu.org/pkg/nim_midi.md): Read and write midi files · Nim >= 1.2.0
-- [nimaki](https://nimble.eu.org/pkg/nimaki.md): Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte · stable v0.4.0 · Nim >= 2.2.4
+- [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
 - [nordaudio](https://nimble.eu.org/pkg/nordaudio.md): A small wrapper around PortAudio for cross-platform audio IO. · Nim >= 1.0.0
 - [oldgtk3](https://nimble.eu.org/pkg/oldgtk3.md): Low level bindings for GTK3 related libraries · Nim >= 0.17.0
 - [package\_visible\_types](https://nimble.eu.org/pkg/package_visible_types.md): A hacky helper lib for authoring Nim packages with package-level visiblity · Nim >= 0.18.0
@@ -363,7 +363,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [mcsrvstat.nim](https://nimble.eu.org/pkg/mcsrvstat.nim.md): A hybrid and asynchronous Nim wrapper for the Minecraft Server Status API. · stable 1.5 · Nim >= 2.0.0
 - [mort](https://nimble.eu.org/pkg/mort.md): A dead code locator for Nim · Nim >= 1.0.0
 - [nap](https://nimble.eu.org/pkg/nap.md): Argument parser · stable v5.2.0 · Nim >= 2.0.0
-- [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
 - [nimagehide](https://nimble.eu.org/pkg/nimagehide.md): A library to hide data in images. Usable as library or cli tool. · Nim >= 1.0.0
 - [nimish](https://nimble.eu.org/pkg/nimish.md): C macro for Nim. · stable v0.1.0 · Nim >= 1.2.0
 - [nimnoise](https://nimble.eu.org/pkg/nimnoise.md): A port of libnoise into pure nim, heavily inspired by Libnoise.Unity, but true to the original Libnoise · Nim >= 1.0.0
@@ -636,6 +635,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [socks5](https://nimble.eu.org/pkg/socks5.md): Socks5 client and server library (archived) · Nim >= 0.16.0
 - [tor](https://nimble.eu.org/pkg/tor.md): Tor helper library (archived) · Nim >= 1.0.0
 - [db\_wrapper](https://nimble.eu.org/pkg/db_wrapper.md): this libraly able to use database/sql of Go (archived) · Nim >= 1.0.0
+- [deser](https://nimble.eu.org/pkg/deser.md): De/serialization library for Nim (archived) · stable v0.3.2 · Nim >= 1.6.0
 - [nimrod-glfw](https://nimble.eu.org/pkg/nimrod-glfw.md): Nim bindings for GLFW library. (archived)
 - [syslog](https://nimble.eu.org/pkg/syslog.md): Syslog module. (archived) · Nim >= 0.10.2
 - [bard](https://nimble.eu.org/pkg/bard.md): Nim interface of Google Bard free API (archived) · Nim >= 1.6.0

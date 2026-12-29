@@ -2,7 +2,7 @@
 
 > Modular multithreading Linux HTTP server
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/guildenstern.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/guildenstern.html)
 
 [Repository](https://github.com/olliNiinivaara/GuildenStern) · [Manifest](https://github.com/olliNiinivaara/GuildenStern/blob/HEAD/guildenstern.nimble)
 
@@ -21,7 +21,7 @@ Nimble: `nimble install guildenstern` · Atlas: `atlas use guildenstern`
 - Pre-release: 0.8
 - Requires Nim: >= 2.2.0
 - Last commit date: 2026-12-26
-- Stars: 98
+- Stars: 99
 - Documentation: unavailable
 
 Tags: [http](https://nimble.eu.org/categories/http.md), [server](https://nimble.eu.org/categories/server.md)

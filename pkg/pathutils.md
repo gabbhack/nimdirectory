@@ -2,7 +2,7 @@
 
 > Utilities for handling paths
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pathutils.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/pathutils.html)
 
 [Repository](https://github.com/hmbemba/pathutils)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pathutils](https://nimble.eu.org/pkg/pathutils.md) | Selected | — | — | MIT | — | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #paths | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #paths | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [jdec](https://nimble.eu.org/pkg/jdec.md) | #utils | — | >= 0.18.0 | MIT | 2018-06-27 | 0
 [layonara\_nwn](https://nimble.eu.org/pkg/layonara_nwn.md) | #helper | v0.2.1 | >= 2.0.0 | MIT | 2026-11-13 | 0
 

@@ -2,7 +2,7 @@
 
 > Client for the free CareJobs.Now healthcare jobs API: search US healthcare jobs, posted pay, employers and states
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/carejobs.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/carejobs.html)
 
 [Repository](https://github.com/founden-bot/carejobs-nim) · [Manifest](https://github.com/founden-bot/carejobs-nim/blob/HEAD/carejobs.nimble)
 

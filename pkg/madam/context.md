@@ -2,7 +2,7 @@
 
 > Local webserver for Design Prototyping and Front-end Development
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/madam.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/madam.html)
 
 [Repository](https://github.com/openpeeps/madam) · [Manifest](https://github.com/openpeeps/madam/blob/HEAD/madam.nimble)
 

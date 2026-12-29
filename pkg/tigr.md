@@ -2,7 +2,7 @@
 
 > TIGR is a tiny cross-platform graphics library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/tigr.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/tigr.html)
 
 [Repository](https://github.com/Angluca/tigr-nim) · [Manifest](https://github.com/Angluca/tigr-nim/blob/HEAD/tigr.nimble) · [Website](https://github.com/angluca/tigr-nim)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tigr](https://nimble.eu.org/pkg/tigr.md) | Selected | — | >= 1.6.6 | MIT | 2024-01-15 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #2d | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #2d | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [sokol](https://nimble.eu.org/pkg/sokol.md) | #opengl | — | >= 1.4.4 | MIT | 2026-12-23 | 1
 [vmath](https://nimble.eu.org/pkg/vmath.md) | #2d | 3.0.0 | >= 1.4.0 | MIT | 2026-09-21 | 20
 

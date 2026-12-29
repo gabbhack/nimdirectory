@@ -2,7 +2,7 @@
 
 > Embeddable LLM chat with RAG capabilities
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/chachachat.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/chachachat.html)
 
 [Repository](https://github.com/openpeeps/chachachat) · [Manifest](https://github.com/openpeeps/chachachat/blob/HEAD/chachachat.nimble)
 

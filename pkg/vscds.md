@@ -2,7 +2,7 @@
 
 > &lt;VS Code Data Swapper> Easily swap between multiple data folders.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/vscds.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/vscds.html)
 
 [Repository](https://github.com/doongjohn/vscds) · [Manifest](https://github.com/doongjohn/vscds/blob/HEAD/vscds.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [vscds](https://nimble.eu.org/pkg/vscds.md) | Selected | — | >= 1.2.0 | MIT | 2020-08-28 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | between | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | between | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0
 [nph](https://nimble.eu.org/pkg/nph.md) | #vscode | v0.7.0 | >= 2.2.0 & < 2.3 | MIT | 2026-12-05 | 0
 [neverwinter](https://nimble.eu.org/pkg/neverwinter.md) | data | 2.4.2 | >= 2.0.0 | MIT | 2026-12-07 | 4
 

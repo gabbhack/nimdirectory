@@ -2,7 +2,7 @@
 
 > Bible tools!
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bibleTools.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/bibleTools.html)
 
 [Repository](https://github.com/thisago/bibleTools) · [Manifest](https://github.com/thisago/bibleTools/blob/HEAD/bibleTools.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bibleTools](https://nimble.eu.org/pkg/bibleTools.md) | Selected | — | >= 1.6.4 | MIT | 2023-08-05 | 1
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #text | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #text | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [stones](https://nimble.eu.org/pkg/stones.md) | #tools | — | >= 1.0.0 | MIT | 2025-04-03 | 1
 [fblib](https://nimble.eu.org/pkg/fblib.md) | #tools | — | > 1.6.10 | MIT | 2023-01-24 | 0
 

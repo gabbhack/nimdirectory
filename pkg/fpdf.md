@@ -2,7 +2,7 @@
 
 > Pure Nim PDF generation library — create PDF documents with text, fonts, graphics, and images. Inspired by the PHP FPDF API.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/fpdf.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/fpdf.html)
 
 [Repository](https://github.com/akvilary/fpdf) · [Manifest](https://github.com/akvilary/fpdf/blob/HEAD/fpdf.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [fpdf](https://nimble.eu.org/pkg/fpdf.md) | Selected | — | >= 2.0.0 | MIT | 2026-03-24 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #text | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #text | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [opendocs](https://nimble.eu.org/pkg/opendocs.md) | #pdf | — | >= 2.0.0 | MIT | 2026-12-22 | 0
 [nimPDF](https://nimble.eu.org/pkg/nimPDF.md) | #pdf | — | — | MIT | 2025-11-26 | 0
 

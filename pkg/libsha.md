@@ -2,7 +2,7 @@
 
 > Sha1 and Sha2 implementations
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/libsha.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/libsha.html)
 
 [Repository](https://github.com/forlan-ua/nim-libsha) · [Manifest](https://github.com/forlan-ua/nim-libsha/blob/HEAD/libsha.nimble)
 

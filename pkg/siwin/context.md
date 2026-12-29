@@ -2,7 +2,7 @@
 
 > Simple window maker.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/siwin.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/siwin.html)
 
 [Repository](https://github.com/levovix0/siwin) · [Manifest](https://github.com/levovix0/siwin/blob/HEAD/siwin.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install siwin` · Atlas: `atlas use siwin`
 - Latest tag: 1.1.3
 - Development manifest: 1.1.4
 - Requires Nim: >= 2.0
-- Last commit date: 2026-12-14
+- Last commit date: 2026-12-28
 - Stars: 34
 - Documentation: unavailable
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[siwin](https://nimble.eu.org/pkg/siwin.md) | Selected | 1.1.3 | >= 2.0 | MIT | 2026-12-14 | 1
+[siwin](https://nimble.eu.org/pkg/siwin.md) | Selected | 1.1.3 | >= 2.0 | MIT | 2026-12-28 | 1
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-24 | 0
 [uing](https://nimble.eu.org/pkg/uing.md) | #windows | 0.8.2 | >= 1.2.0 | MIT | 2026-07-08 | 0
 [fidget2](https://nimble.eu.org/pkg/fidget2.md) | #windows | 0.1.2 | >= 2.2.4 | MIT | 2026-11-15 | 0
@@ -147,7 +147,7 @@ let siwinGlobals = newSiwinGlobals(
   preferedPlatform = (when defined(linux): x11 else: defaultPreferedPlatform)
   # note: glBegin and other non- OpenGL ES functions don't work on Wayland,
   #       so we should set preferedPlatform to x11 on linux when using regular OpenGL.
-  #       see tests/t_opengl_es.nim for more complex, wayland-compatible opengl example
+  #       see tests/v_opengl_es.nim for more complex, wayland-compatible opengl example
 )
 
 var window = siwinGlobals.newOpenglWindow(

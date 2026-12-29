@@ -2,7 +2,7 @@
 
 > High-level and low-level interfaces to python and lua
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/NimBorg.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/NimBorg.html)
 
 [Repository](https://github.com/micklat/NimBorg)
 

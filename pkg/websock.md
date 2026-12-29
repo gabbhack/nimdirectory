@@ -2,7 +2,7 @@
 
 > Websocket server and client implementation
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/websock.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/websock.html)
 
 [Repository](https://github.com/status-im/nim-websock) · [Manifest](https://github.com/status-im/nim-websock/blob/HEAD/websock.nimble)
 

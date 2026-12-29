@@ -2,7 +2,7 @@
 
 > A wechat payment sdk for nim.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/wxpay.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/wxpay.html)
 
 [Repository](https://github.com/lihf8515/wxpay) · [Manifest](https://github.com/lihf8515/wxpay/blob/HEAD/wxpay.nimble)
 

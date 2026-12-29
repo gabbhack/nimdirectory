@@ -2,7 +2,7 @@
 
 > 7z extraction for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nim7z.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nim7z.html)
 
 [Repository](https://github.com/genotrance/nim7z) · [Manifest](https://github.com/genotrance/nim7z/blob/HEAD/nim7z.nimble)
 

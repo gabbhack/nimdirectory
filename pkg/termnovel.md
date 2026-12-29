@@ -2,7 +2,7 @@
 
 > A command that to read novel on terminal
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/termnovel.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/termnovel.html)
 
 [Repository](https://github.com/jiro4989/termnovel) · [Manifest](https://github.com/jiro4989/termnovel/blob/HEAD/termnovel.nimble)
 

@@ -2,7 +2,7 @@
 
 > An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -116,6 +116,8 @@ https://pietroppeter.github.io/narry/
 - llms.txt: a map of the site for coding agents, which leads to the Reference in Markdown and JSON.
 
 - Upstream debt: what we carry here and another project could have.
+
+- The look: the colours, the typefaces and every piece the pages are made of.
 
 - Switches: the compile switches, and what is tested.
 

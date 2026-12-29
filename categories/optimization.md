@@ -1,6 +1,6 @@
 # optimization packages
 
-12 packages · 1 active GitHub repositories in 90 days · 2026-12-28 UTC
+12 packages · 1 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -14,5 +14,5 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimcmaes](https://nimble.eu.org/pkg/nimcmaes.md): Nim CMAES library · Nim >= 1.0.0
 - [vqsort](https://nimble.eu.org/pkg/vqsort.md): A vectorized Quicksort (AVX2-only) · Nim >= 2.0.2
 - [stackclosures](https://nimble.eu.org/pkg/stackclosures.md): Allocate closures on stack · Nim >= 2.0.0
-- [zopflipng](https://nimble.eu.org/pkg/zopflipng.md): zopflipng-like png optimization · stable v0.1.10 · Nim >= 1.3.5
+- [zopflipng](https://nimble.eu.org/pkg/zopflipng.md): zopflipng-like png optimization · stable v0.1.11 · Nim >= 1.6.0
 - [syphus](https://nimble.eu.org/pkg/syphus.md): An implementation of the tabu search heuristic in Nim. · stable 0.4 · Nim >= 0.16.1

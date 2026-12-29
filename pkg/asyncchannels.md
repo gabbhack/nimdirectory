@@ -2,7 +2,7 @@
 
 > Thread-safe channels for chronos
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/asyncchannels.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/asyncchannels.html)
 
 [Repository](https://github.com/status-im/nim-async-channels) · [Manifest](https://github.com/status-im/nim-async-channels/blob/HEAD/asyncchannels.nimble)
 
@@ -16,8 +16,8 @@ Nimble: `nimble install asyncchannels` · Atlas: `atlas use asyncchannels`
 - Owner: status-im
 - Author: Jacek Sieka
 - Development manifest: 0.1.0
-- Requires Nim: >= 2.0.14
-- Last commit date: 2026-12-16
+- Requires Nim: >= 2.2.14
+- Last commit date: 2026-12-28
 - Stars: 6
 - Documentation: unavailable
 
@@ -27,8 +27,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [nim >= 2.0.14](https://nimble.eu.org/pkg/nim.md)
-- [chronos#b71392a13df707c0f02162b07caaddac2dd0103c](https://nimble.eu.org/pkg/chronos.md)
+- [nim >= 2.2.14](https://nimble.eu.org/pkg/nim.md)
+- [chronos >= 4.6.0](https://nimble.eu.org/pkg/chronos.md)
 - [results >= 0.5.1](https://nimble.eu.org/pkg/results.md)
 - [nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md) | Selected | — | >= 2.0.14 | MIT | 2026-12-16 | 0
+[asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md) | Selected | — | >= 2.2.14 | MIT | 2026-12-28 | 0
 [threading](https://nimble.eu.org/pkg/threading.md) | #threads | — | >= 2.2.12 | MIT | 2026-12-16 | 17
 [moonlight](https://nimble.eu.org/pkg/moonlight.md) | #chronos | — | >= 2.0.0 | MIT | 2026-07-10 | 0
 [kairos](https://nimble.eu.org/pkg/kairos.md) | #chronos | v0.1.1 | >= 2.2.0 | MIT | 2026-05-13 | 0

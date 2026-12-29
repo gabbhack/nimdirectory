@@ -2,7 +2,7 @@
 
 > SQL builder library with fluent syntax
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/viper.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/viper.html)
 
 [Repository](https://gitlab.com/navid-m/viper) · [Manifest](https://gitlab.com/navid-m/viper/-/blob/HEAD/viper.nimble)
 

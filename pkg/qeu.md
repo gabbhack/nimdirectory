@@ -2,7 +2,7 @@
 
 > Functionality for compare two values
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/qeu.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/qeu.html)
 
 [Repository](https://github.com/hyu1996/qeu)
 

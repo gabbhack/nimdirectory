@@ -2,7 +2,7 @@
 
 > a nim library for drawing 2d shapes, text, and images to 32bit software pixel buffers
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/suffer.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/suffer.html)
 
 **Archived repository.**
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [suffer](https://nimble.eu.org/pkg/suffer.md) | Selected | — | >= 1.2.2 | MIT | 2020-06-26 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [flippy](https://nimble.eu.org/pkg/flippy.md) | #graphics | 0.4.7 | >= 1.0.0 | MIT | 2026-11-15 | 2
 [fpdf](https://nimble.eu.org/pkg/fpdf.md) | #graphics | — | >= 2.0.0 | MIT | 2026-03-24 | 0
 

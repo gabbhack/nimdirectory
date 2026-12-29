@@ -2,7 +2,7 @@
 
 > Another CsvTable API. Goals are efficient, simple and flexible
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/csvdict.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/csvdict.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > The Blackvas CLI
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/blackvas_cli.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/blackvas_cli.html)
 
 [Repository](https://github.com/momeemt/BlackvasCli)
 

@@ -1,6 +1,6 @@
 # gui packages
 
-89 packages · 23 active GitHub repositories in 90 days · 2026-12-28 UTC
+89 packages · 23 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -20,11 +20,11 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [webview](https://nimble.eu.org/pkg/webview.md): Nim bindings for https&#58;//github.com/zserge/webview, a cross platform single header webview library · Nim >= 0.17.2
 - [imguin](https://nimble.eu.org/pkg/imguin.md): Nim binding for Dear ImGui / CImGui · stable v1.89.4 · Nim >= 2.0.16
 - [uirelays](https://nimble.eu.org/pkg/uirelays.md): Native Nim UI library based on "relays" (dependency injection via global callbacks). Has Windows API, X11, Cocoa and SDL 3 support. · Nim >= 2.0.0
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.54.0 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.55.1 · Nim >= 2.2.12
 - [cssgrid](https://nimble.eu.org/pkg/cssgrid.md): pure Nim CSS Grid layout engine · Nim >= 1.2
-- [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.44.1 · Nim >= 2.2.12
+- [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.45.0 · Nim >= 2.2.12
 - [iup](https://nimble.eu.org/pkg/iup.md): Bindings for the IUP widget toolkit
-- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.2 · Nim >= 2.4.4
+- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.5 · Nim >= 2.4.4
 - [nimrad](https://nimble.eu.org/pkg/nimrad.md): A Delphi-style RAD IDE with a visual form designer for building nimvcl applications · Nim >= 2.4.0
 - [sigui](https://nimble.eu.org/pkg/sigui.md): Easy to use and flexible UI framework in pure Nim · stable 0.3.2 · Nim >= 2.2.12
 - [silky](https://nimble.eu.org/pkg/silky.md): Silky immediate mode UI graphics. · stable 0.1.0 · Nim >= 2.2.4

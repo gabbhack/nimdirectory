@@ -2,7 +2,7 @@
 
 > Asynchronous file I/O for chronos
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/chronos_file.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/chronos_file.html)
 
 [Repository](https://github.com/fox0430/chronos-file) · [Manifest](https://github.com/fox0430/chronos-file/blob/HEAD/chronos_file.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [chronos\_file](https://nimble.eu.org/pkg/chronos_file.md) | Selected | v0.3.0 | >= 2.0.16 | MIT | 2026-08-14 | 0
-[asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md) | #async | — | >= 2.0.14 | MIT | 2026-12-16 | 0
+[asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md) | #async | — | >= 2.2.14 | MIT | 2026-12-28 | 0
 [kairos](https://nimble.eu.org/pkg/kairos.md) | #async | v0.1.1 | >= 2.2.0 | MIT | 2026-05-13 | 0
 [moonlight](https://nimble.eu.org/pkg/moonlight.md) | #async | — | >= 2.0.0 | MIT | 2026-07-10 | 0
 

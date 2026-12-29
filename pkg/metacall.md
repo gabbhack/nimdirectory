@@ -2,7 +2,7 @@
 
 > A library for interoperability between Nim and multiple programming languages
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/metacall.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/metacall.html)
 
 [Repository](https://github.com/metacall/core) · [Manifest](https://github.com/metacall/core/blob/HEAD/source/ports/nim_port/metacall.nimble) · [Website](https://metacall.io/) · [External documentation](https://github.com/metacall/core/blob/develop/source/ports/nim_port/README.md)
 
@@ -19,8 +19,8 @@ Nimble: `nimble install metacall` · Atlas: `atlas use metacall`
 - Latest tag: v0.9.24
 - Development manifest: 0.1.0
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-12-24
-- Stars: 1844
+- Last commit date: 2026-12-28
+- Stars: 1845
 - Documentation: external
 
 Tags: [ffi](https://nimble.eu.org/categories/ffi.md), [interop](https://nimble.eu.org/categories/interop.md), [interoperability](https://nimble.eu.org/categories/interoperability.md), [bindings](https://nimble.eu.org/categories/bindings.md), [wrapper](https://nimble.eu.org/categories/wrapper.md), [python](https://nimble.eu.org/categories/python.md), [nodejs](https://nimble.eu.org/categories/nodejs.md), [ruby](https://nimble.eu.org/categories/ruby.md), [csharp](https://nimble.eu.org/categories/csharp.md), [rust](https://nimble.eu.org/categories/rust.md), [c](https://nimble.eu.org/categories/c.md), [java](https://nimble.eu.org/categories/java.md), [javascript](https://nimble.eu.org/categories/javascript.md), [typescript](https://nimble.eu.org/categories/typescript.md), [cobol](https://nimble.eu.org/categories/cobol.md), [rpc](https://nimble.eu.org/categories/rpc.md), [wasm](https://nimble.eu.org/categories/wasm.md), [meta-object-protocol](https://nimble.eu.org/categories/meta-object-protocol.md)
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[metacall](https://nimble.eu.org/pkg/metacall.md) | Selected | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | Selected | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #ffi | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [genny](https://nimble.eu.org/pkg/genny.md) | #python | 0.1.1 | >= 1.4.8 | MIT | 2026-11-15 | 0
 [arturo](https://nimble.eu.org/pkg/arturo.md) | #ruby | v0.11.1 | — | MIT | 2026-12-27 | 0

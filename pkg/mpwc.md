@@ -2,7 +2,7 @@
 
 > Master Password command line utility
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/mpwc.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/mpwc.html)
 
 [Repository](https://github.com/SolitudeSF/mpwc) · [Manifest](https://github.com/SolitudeSF/mpwc/blob/HEAD/mpwc.nimble)
 

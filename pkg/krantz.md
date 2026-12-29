@@ -2,7 +2,7 @@
 
 > A fast ZSH alternative
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/krantz.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/krantz.html)
 
 [Repository](https://github.com/openpeeps/krantz) · [Manifest](https://github.com/openpeeps/krantz/blob/HEAD/krantz.nimble) · [Website](https://github.com/georgelemon/krantz)
 

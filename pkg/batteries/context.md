@@ -2,7 +2,7 @@
 
 > Module that imports common nim standard library modules for your convenience
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/batteries.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/batteries.html)
 
 [Repository](https://github.com/AngelEzquerra/nim-batteries) · [Manifest](https://github.com/AngelEzquerra/nim-batteries/blob/HEAD/batteries.nimble)
 

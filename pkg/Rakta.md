@@ -2,7 +2,7 @@
 
 > Powerfull, Fast, and Minimalist web Framework for Nim. Focus on your Backend.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/Rakta.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/Rakta.html)
 
 [Repository](https://github.com/DitzDev/Rakta) · [Manifest](https://github.com/DitzDev/Rakta/blob/HEAD/Rakta.nimble)
 

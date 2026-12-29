@@ -2,7 +2,7 @@
 
 > Another nanoID implementation for nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/anano.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/anano.html)
 
 [Repository](https://github.com/ire4ever1190/anano) · [Manifest](https://github.com/ire4ever1190/anano/blob/HEAD/anano.nimble) · [External documentation](https://tempdocs.netlify.app/anano/stable)
 

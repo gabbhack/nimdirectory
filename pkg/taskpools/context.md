@@ -2,7 +2,7 @@
 
 > lightweight, energy-efficient, easily auditable threadpool
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/taskpools.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/taskpools.html)
 
 [Repository](https://github.com/status-im/nim-taskpools) · [Manifest](https://github.com/status-im/nim-taskpools/blob/HEAD/taskpools.nimble)
 
@@ -32,7 +32,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim >= 2.2.14](https://nimble.eu.org/pkg/nim.md)
 - [unittest2 >= 0.3.0](https://nimble.eu.org/pkg/unittest2.md)
 
-[Direct dependents: 10](https://nimble.eu.org/api/v1/packages/taskpools/dependents.json)
+[Direct dependents: 11](https://nimble.eu.org/api/v1/packages/taskpools/dependents.json)
 
 ## API and examples
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[taskpools](https://nimble.eu.org/pkg/taskpools.md) | Selected | v0.2.3 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 10
+[taskpools](https://nimble.eu.org/pkg/taskpools.md) | Selected | v0.2.3 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 11
 [weave](https://nimble.eu.org/pkg/weave.md) | #multithreading | v0.4.10 | >= 1.2.0 | MIT or Apache License 2.0 | 2023-12-09 | 4
 [cozytaskpool](https://nimble.eu.org/pkg/cozytaskpool.md) | #multithreading | — | >= 1.6.8 | GPL-2.0-or-later | 2026-04-02 | 0
 [asyncthreadpool](https://nimble.eu.org/pkg/asyncthreadpool.md) | #multithreading | — | >= 1.4.2 | MIT | 2025-05-16 | 1

@@ -2,7 +2,7 @@
 
 Reference: [pixie](https://nimble.eu.org/docs/pixie/devel/) · source · 449 indexed declarations
 
-Commit: 335ef4dc62ec6610c9d4de2384a20864c86b427c · Compiler: unknown · Coverage: 39%
+Commit: b03461bc3f61d472619cb5989088f94b2b3c6779 · Compiler: unknown · Coverage: 39%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 

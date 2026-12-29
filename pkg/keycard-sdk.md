@@ -2,7 +2,7 @@
 
 > Nim SDK to interact with the Status Keycard
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/keycard-sdk.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/keycard-sdk.html)
 
 [Repository](https://github.com/mmlado/keycard-nim) · [Manifest](https://github.com/mmlado/keycard-nim/blob/HEAD/keycard.nimble)
 

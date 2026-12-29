@@ -2,7 +2,7 @@
 
 > Wrapper for cairo, a vector graphics library with display and print output
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/cairo.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/cairo.html)
 
 [Repository](https://github.com/nim-lang/cairo) · [Manifest](https://github.com/nim-lang/cairo/blob/HEAD/cairo.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cairo](https://nimble.eu.org/pkg/cairo.md) | Selected | — | >= 1.0.0 | MIT | 2026-06-30 | 4
-[pixie](https://nimble.eu.org/pkg/pixie.md) | graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [impeller](https://nimble.eu.org/pkg/impeller.md) | vector | — | >= 2.0.0 | MIT | 2026-09-18 | 0
 [fpdf](https://nimble.eu.org/pkg/fpdf.md) | graphics | — | >= 2.0.0 | MIT | 2026-03-24 | 0
 

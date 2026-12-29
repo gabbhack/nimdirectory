@@ -83,21 +83,21 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>7</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 27</summary><a href="/docs/pixie/devel/">Module index</a></details>
     </aside>
-    <article><h1>pixie/fileformats/qoi</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim">View source ↗</a></p>
+    <article><h1>pixie/fileformats/qoi</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-9746831d4ffc">
-        <div><a href="#s-9746831d4ffc">qoiSignature</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L6">Source ↗</a></div>
+        <div><a href="#s-9746831d4ffc">qoiSignature</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L6">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> qoiSignature = <span class="hljs-string">&quot;qoif&quot;</span></code></pre>
         
       </div></section><section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-5805f5f64cdb">
-        <div><a href="#s-5805f5f64cdb">Colorspace</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L17">Source ↗</a></div>
+        <div><a href="#s-5805f5f64cdb">Colorspace</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L17">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Colorspace</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-2b9392058d6b">
-        <div><a href="#s-2b9392058d6b">Qoi</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L21">Source ↗</a></div>
+        <div><a href="#s-2b9392058d6b">Qoi</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L21">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Qoi</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   width*, height*, channels*: <span class="hljs-type">int</span>
   colorspace*: <span class="hljs-type">Colorspace</span>
@@ -105,32 +105,32 @@
         <div class="docs-description">Raw QOI image data.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>7</small></h2>
       <div class="docs-entry" id="s-2c5be6ae0a58">
-        <div><a href="#s-2c5be6ae0a58">newImage</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L60">Source ↗</a></div>
+        <div><a href="#s-2c5be6ae0a58">newImage</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L60">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newImage(qoi: <span class="hljs-type">Qoi</span>): <span class="hljs-type">Image</span></code></pre>
         <div class="docs-description">Creates a new Image from the QOI.</div>
       </div><div class="docs-entry" id="s-f22e677b9cd4">
-        <div><a href="#s-f22e677b9cd4">convertToImage</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L68">Source ↗</a></div>
+        <div><a href="#s-f22e677b9cd4">convertToImage</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L68">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> convertToImage(qoi: <span class="hljs-type">Qoi</span>): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Converts a QOI into an Image by moving the data. This is faster but can
 only be done once.</div>
       </div><div class="docs-entry" id="s-3af17eb46981">
-        <div><a href="#s-3af17eb46981">decodeQoi</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L84">Source ↗</a></div>
+        <div><a href="#s-3af17eb46981">decodeQoi</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L84">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodeQoi(data: <span class="hljs-type">string</span>): <span class="hljs-type">Qoi</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Decompress QOI file format data.</div>
       </div><div class="docs-entry" id="s-49144eb914d6">
-        <div><a href="#s-49144eb914d6">decodeQoiDimensions</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L170">Source ↗</a></div>
+        <div><a href="#s-49144eb914d6">decodeQoiDimensions</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L170">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodeQoiDimensions( data: <span class="hljs-type">pointer</span>, len: <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-95a331e21dc5">
-        <div><a href="#s-95a331e21dc5">decodeQoiDimensions</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L182">Source ↗</a></div>
+        <div><a href="#s-95a331e21dc5">decodeQoiDimensions</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L182">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodeQoiDimensions( data: <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-c6e852b51d4d">
-        <div><a href="#s-c6e852b51d4d">encodeQoi</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L188">Source ↗</a></div>
+        <div><a href="#s-c6e852b51d4d">encodeQoi</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L188">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodeQoi(qoi: <span class="hljs-type">Qoi</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Encodes raw QOI pixels to the QOI file format.</div>
       </div><div class="docs-entry" id="s-466b44079f35">
-        <div><a href="#s-466b44079f35">encodeQoi</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/qoi.nim#L261">Source ↗</a></div>
+        <div><a href="#s-466b44079f35">encodeQoi</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/qoi.nim#L261">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodeQoi(image: <span class="hljs-type">Image</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Encodes an image to the QOI file format.</div>
       </div></section>
@@ -138,7 +138,7 @@ only be done once.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-28 06:35 UTC</span>
+        <span>Index updated 2026-12-29 07:08 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

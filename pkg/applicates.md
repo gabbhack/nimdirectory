@@ -2,7 +2,7 @@
 
 > "pointers" to cached AST that instantiate routines when called
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/applicates.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/applicates.html)
 
 [Repository](https://github.com/metagn/applicates) · [Manifest](https://github.com/metagn/applicates/blob/HEAD/applicates.nimble) · [Website](https://metagn.github.io/applicates/applicates.html)
 

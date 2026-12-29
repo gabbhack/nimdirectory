@@ -2,7 +2,7 @@
 
 > NiGui is a cross-platform, desktop GUI toolkit using native widgets.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nigui.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nigui.html)
 
 [Repository](https://github.com/simonkrauter/NiGui) · [Manifest](https://github.com/simonkrauter/NiGui/blob/HEAD/nigui.nimble) · [Website](https://github.com/trustable-code/NiGui)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install nigui` · Atlas: `atlas use nigui`
 - Development manifest: 0.2.8
 - Requires Nim: >= 1.0.0
 - Last commit date: 2026-12-04
-- Stars: 791
+- Stars: 792
 - Documentation: full
 
 Tags: [gui](https://nimble.eu.org/categories/gui.md), [windows](https://nimble.eu.org/categories/windows.md), [gtk](https://nimble.eu.org/categories/gtk.md)

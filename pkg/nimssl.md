@@ -2,7 +2,7 @@
 
 > OpenSSL wrapper for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimssl.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimssl.html)
 
 [Repository](https://github.com/genotrance/nimssl) · [Manifest](https://github.com/genotrance/nimssl/blob/HEAD/nimssl.nimble)
 

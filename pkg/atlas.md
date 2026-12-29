@@ -2,7 +2,7 @@
 
 > The Atlas Package cloner. It manages an isolated workspace that contains projects and dependencies.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/atlas.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/atlas.html)
 
 [Repository](https://github.com/nim-lang/atlas) · [Manifest](https://github.com/nim-lang/atlas/blob/HEAD/atlas.nimble)
 
@@ -15,10 +15,9 @@ Nimble: `nimble install atlas` · Atlas: `atlas use atlas`
 - License: MIT
 - Owner: nim-lang
 - Author: Araq
-- Stable release: 0.17.4
+- Stable release: 0.17.5
 - Latest tag: 0.17.5
 - Development manifest: 0.17.5
-- Pre-release: 0.17.5
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-12-27
 - Stars: 156
@@ -45,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[atlas](https://nimble.eu.org/pkg/atlas.md) | Selected | 0.17.4 | >= 2.0.0 | MIT | 2026-12-27 | 0
+[atlas](https://nimble.eu.org/pkg/atlas.md) | Selected | 0.17.5 | >= 2.0.0 | MIT | 2026-12-27 | 0
 [boxy](https://nimble.eu.org/pkg/boxy.md) | atlas | 0.7.0 | >= 1.2.2 | MIT | 2026-11-15 | 1
 [nasher](https://nimble.eu.org/pkg/nasher.md) | projects | 1.2.3 | >= 2.0.14 | MIT | 2026-12-09 | 0
 [avrman](https://nimble.eu.org/pkg/avrman.md) | projects | v0.4.0 | >= 2.0.0 | BSD-3-Clause | 2026-12-05 | 0

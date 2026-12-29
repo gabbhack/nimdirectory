@@ -2,7 +2,7 @@
 
 > rz: small Result/Rz type + safe helpers (native + JS), ergonomic combinators and utilities.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/rz.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/rz.html)
 
 [Repository](https://github.com/hmbemba/rz) · [Manifest](https://github.com/hmbemba/rz/blob/HEAD/rz.nimble)
 

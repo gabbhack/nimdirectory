@@ -2,7 +2,7 @@
 
 > A tiny utility package to extract Nimble information from any project
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pkginfo.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/pkginfo.html)
 
 [Repository](https://github.com/openpeeps/pkginfo) · [Manifest](https://github.com/openpeeps/pkginfo/blob/HEAD/pkginfo.nimble)
 

@@ -2,7 +2,7 @@
 
 > Retrieve info about a location from an IP address
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/freegeoip.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/freegeoip.html)
 
 [Repository](https://github.com/achesak/nim-freegeoip)
 

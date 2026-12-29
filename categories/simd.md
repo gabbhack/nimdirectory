@@ -1,6 +1,6 @@
 # simd packages
 
-21 packages · 7 active GitHub repositories in 90 days · 2026-12-28 UTC
+21 packages · 7 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -9,9 +9,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimsimd](https://nimble.eu.org/pkg/nimsimd.md): Pleasant Nim bindings for SIMD instruction sets · stable 1.3.2 · Nim >= 1.0.0
 - [cpuwhat](https://nimble.eu.org/pkg/cpuwhat.md): Nim utilities for advanced CPU operations: CPU identification, bindings to assorted intrinsics · Nim >= 1.0.0
 - [gemmaJSON](https://nimble.eu.org/pkg/gemmaJSON.md): json parsing library based on bindings of simdjson · Nim >= 2.0.0
+- [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
 - [overdrive](https://nimble.eu.org/pkg/overdrive.md): A CPU-agnostic, high-performance SIMD abstraction library in pure Nim. · stable 0.2.0 · Nim >= 2.2.0
 - [sdfy](https://nimble.eu.org/pkg/sdfy.md): A package implementing signed distance functions
-- [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
 - [floof](https://nimble.eu.org/pkg/floof.md): SIMD-accelerated multithreaded fuzzy search thats fast as f\*ck · Nim >= 2.0.0
 - [image](https://nimble.eu.org/pkg/image.md): Pure-Nim image encoders/decoders supporting PNG, JPEG, TIFF, WebP, GIF, OpenEXR, BMP, HEIF/HEIC and RAW formats · Nim >= 2.4.0
 - [url](https://nimble.eu.org/pkg/url.md): A high-performance, SIMD-accelerated URL parser based on the WHATWG standard. · stable 0.1.9 · Nim >= 2.2.0

@@ -2,7 +2,7 @@
 
 > Library for reading GEMF map tile stores
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/gemf.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/gemf.html)
 
 [Repository](https://bitbucket.org/abudden/gemf.nim) · [Website](https://www.cgtk.co.uk/gemf)
 

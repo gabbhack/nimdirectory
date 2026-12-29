@@ -2,7 +2,7 @@
 
 > User Agent parser for nim.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/useragents.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/useragents.html)
 
 [Repository](https://github.com/treeform/useragents) · [Manifest](https://github.com/treeform/useragents/blob/HEAD/useragents.nimble)
 

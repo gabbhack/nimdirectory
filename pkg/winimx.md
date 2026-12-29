@@ -2,7 +2,7 @@
 
 > Winim minified code generator
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/winimx.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/winimx.html)
 
 [Repository](https://github.com/khchen/winimx) · [Manifest](https://github.com/khchen/winimx/blob/HEAD/winimx.nimble)
 

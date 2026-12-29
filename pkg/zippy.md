@@ -2,7 +2,7 @@
 
 > Pure Nim implementation of deflate, zlib, gzip and zip.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/zippy.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/zippy.html)
 
 [Repository](https://github.com/guzba/zippy) · [Manifest](https://github.com/guzba/zippy/blob/HEAD/zippy.nimble)
 

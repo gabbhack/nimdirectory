@@ -2,7 +2,7 @@
 
 > An efficient library for asynchronous programming
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/chronos.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/chronos.html)
 
 [Repository](https://github.com/status-im/nim-chronos) · [Manifest](https://github.com/status-im/nim-chronos/blob/HEAD/chronos.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install chronos` · Atlas: `atlas use chronos`
 - Development manifest: 4.6.0
 - Requires Nim: >= 1.6.16
 - Last commit date: 2026-12-08
-- Stars: 418
+- Stars: 419
 - Documentation: source
 
 Tags: [library](https://nimble.eu.org/categories/library.md), [networking](https://nimble.eu.org/categories/networking.md), [async](https://nimble.eu.org/categories/async.md), [asynchronous](https://nimble.eu.org/categories/asynchronous.md), [eventloop](https://nimble.eu.org/categories/eventloop.md), [timers](https://nimble.eu.org/categories/timers.md), [sendfile](https://nimble.eu.org/categories/sendfile.md), [tcp](https://nimble.eu.org/categories/tcp.md), [udp](https://nimble.eu.org/categories/udp.md)
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [chronos](https://nimble.eu.org/pkg/chronos.md) | Selected | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
-[powpow](https://nimble.eu.org/pkg/powpow.md) | #tcp | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-26 | 13
+[powpow](https://nimble.eu.org/pkg/powpow.md) | #tcp | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-28 | 13
 [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md) | #networking | — | Nimony | MIT | 2026-11-19 | 3
 [asyncpg](https://nimble.eu.org/pkg/asyncpg.md) | #async | — | >= 0.16.0 | MIT | 2020-08-11 | 0
 

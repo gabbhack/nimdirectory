@@ -2,7 +2,7 @@
 
 > Community-maintained Nim bindings for the OpenVINO Runtime C API. Not an official Intel or OpenVINO project.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/openvino.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/openvino.html)
 
 [Repository](https://github.com/AbyssGG/OpenVINO-Nim-API) · [Manifest](https://github.com/AbyssGG/OpenVINO-Nim-API/blob/HEAD/openvino.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [openvino](https://nimble.eu.org/pkg/openvino.md) | Selected | v0.2.2 | >= 2.0.0 | Apache-2.0 | 2026-12-03 | 0
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | #machine-learning | v0.6.0 | >= 2.0.0 | MIT | 2026-12-27 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | #machine-learning | v0.6.0 | >= 2.0.0 | MIT | 2026-12-29 | 0
 [steady](https://nimble.eu.org/pkg/steady.md) | #ai | — | >= 2.2.0 | MIT | 2026-10-17 | 0
 [llvnim](https://nimble.eu.org/pkg/llvnim.md) | #bindings | — | >= 2.2.10 | MIT | 2026-11-14 | 0
 

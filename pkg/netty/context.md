@@ -2,7 +2,7 @@
 
 > Netty is a reliable UDP connection for games.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/netty.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/netty.html)
 
 [Repository](https://github.com/treeform/netty) · [Manifest](https://github.com/treeform/netty/blob/HEAD/netty.nimble)
 

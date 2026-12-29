@@ -83,48 +83,48 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-template">Templates</a><small>3</small></li><li><a href="#kind-proc">Procedures</a><small>6</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 27</summary><a href="/docs/pixie/devel/">Module index</a></details>
     </aside>
-    <article><h1>pixie/internal</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim">View source ↗</a></p>
+    <article><h1>pixie/internal</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim">View source ↗</a></p>
     
     
     <section id="kind-template"><h2>Templates <small>3</small></h2>
       <div class="docs-entry" id="s-8962f53fa5f1">
-        <div><a href="#s-8962f53fa5f1">currentExceptionAsPixieError</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L3">Source ↗</a></div>
+        <div><a href="#s-8962f53fa5f1">currentExceptionAsPixieError</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L3">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> currentExceptionAsPixieError(): untyped</code></pre>
         <div class="docs-description">Gets the current exception and returns it as a PixieError with stack trace.</div>
       </div><div class="docs-entry" id="s-a15c5d75c5e5">
-        <div><a href="#s-a15c5d75c5e5">failUnsupportedBlendMode</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L8">Source ↗</a></div>
+        <div><a href="#s-a15c5d75c5e5">failUnsupportedBlendMode</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L8">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> failUnsupportedBlendMode(blendMode: <span class="hljs-type">BlendMode</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-abd7d9d3a3c8">
-        <div><a href="#s-abd7d9d3a3c8">getUncheckedArray</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L50">Source ↗</a></div>
+        <div><a href="#s-abd7d9d3a3c8">getUncheckedArray</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> getUncheckedArray( image: <span class="hljs-type">Image</span>, x, y: <span class="hljs-type">int</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>6</small></h2>
       <div class="docs-entry" id="s-623437b7b99f">
-        <div><a href="#s-623437b7b99f">gaussianKernel</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L17">Source ↗</a></div>
+        <div><a href="#s-623437b7b99f">gaussianKernel</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L17">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> gaussianKernel(radius: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">uint16</span>] <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Compute lookup table for 1d Gaussian kernel.
 Values are [0, 255] * 256.</div>
       </div><div class="docs-entry" id="s-df3d5267ddab">
-        <div><a href="#s-df3d5267ddab">intersectsInside</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L36">Source ↗</a></div>
+        <div><a href="#s-df3d5267ddab">intersectsInside</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L36">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> intersectsInside(a, b: <span class="hljs-type">Segment</span>, at: <span class="hljs-keyword">var</span> <span class="hljs-type">Vec2</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Checks if the a segment intersects b segment (excluding endpoints).
 If it returns true, at will have point of intersection</div>
       </div><div class="docs-entry" id="s-cd08c4f608a2">
-        <div><a href="#s-cd08c4f608a2">fillUnsafe</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L55">Source ↗</a></div>
+        <div><a href="#s-cd08c4f608a2">fillUnsafe</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L55">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fillUnsafe( data: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">ColorRGBX</span>], color: <span class="hljs-type">SomeColor</span>, start, len: <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-56a1b7d96efa">
-        <div><a href="#s-56a1b7d96efa">toStraightAlpha</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L76">Source ↗</a></div>
+        <div><a href="#s-56a1b7d96efa">toStraightAlpha</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L76">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toStraightAlpha(data: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">ColorRGBA</span> | <span class="hljs-type">ColorRGBX</span>]) <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Converts an image from premultiplied alpha to straight alpha.
 This is expensive for large images.</div>
       </div><div class="docs-entry" id="s-8483d2157d69">
-        <div><a href="#s-8483d2157d69">toPremultipliedAlpha</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L86">Source ↗</a></div>
+        <div><a href="#s-8483d2157d69">toPremultipliedAlpha</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L86">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> toPremultipliedAlpha( data: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">ColorRGBA</span> | <span class="hljs-type">ColorRGBX</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-27f7a85b317d">
-        <div><a href="#s-27f7a85b317d">isOpaque</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L98">Source ↗</a></div>
+        <div><a href="#s-27f7a85b317d">isOpaque</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L98">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isOpaque(data: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[<span class="hljs-type">ColorRGBX</span>], start, len: <span class="hljs-type">int</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.hasSimd.}</span></code></pre>
         
       </div></section>
@@ -132,7 +132,7 @@ This is expensive for large images.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-28 06:35 UTC</span>
+        <span>Index updated 2026-12-29 07:08 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

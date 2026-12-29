@@ -2,7 +2,7 @@
 
 > Official Nim SDK for Veida AI (veida.ai), unlimited free AI image generator.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/veida.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/veida.html)
 
 [Repository](https://github.com/hanshs474/veida-nim) · [Website](https://veida.ai/)
 

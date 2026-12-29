@@ -2,7 +2,7 @@
 
 > A Nim wrapper for the Spotify Web API
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/spotify.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/spotify.html)
 
 [Repository](https://github.com/CORDEA/spotify) · [Manifest](https://github.com/CORDEA/spotify/blob/HEAD/spotify.nimble)
 

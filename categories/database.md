@@ -1,6 +1,6 @@
 # database packages
 
-66 packages · 15 active GitHub repositories in 90 days · 2026-12-28 UTC
+66 packages · 16 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,7 +11,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimongo](https://nimble.eu.org/pkg/nimongo.md): MongoDB driver in pure Nim language with synchronous and asynchronous I/O support · stable v0.2.0
 - [tiny\_sqlite](https://nimble.eu.org/pkg/tiny_sqlite.md): A thin SQLite wrapper with proper type safety · Nim >= 1.4.8
 - [asyncpg](https://nimble.eu.org/pkg/asyncpg.md): Asynchronous PostgreSQL driver for Nim Language. · Nim >= 0.16.0
-- [sqliteral](https://nimble.eu.org/pkg/sqliteral.md): A high level SQLite API for Nim · stable 6.0.0 · Nim >= 2.0
+- [sqliteral](https://nimble.eu.org/pkg/sqliteral.md): A high level SQLite API for Nim · stable 7.0.0 · Nim >= 2.2
 - [flatdb](https://nimble.eu.org/pkg/flatdb.md): small/tiny, flatfile, jsonl based, inprogress database for nim · Nim >= 0.17.0
 - [LimDB](https://nimble.eu.org/pkg/LimDB.md): A wrapper for LMDB the Lightning Memory-Mapped Database · Nim >= 0.20.0
 - [rocksdb](https://nimble.eu.org/pkg/rocksdb.md): A wrapper for Facebook's RocksDB, an embeddable, persistent key-value store for fast storage · Nim >= 2.0
@@ -47,11 +47,11 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [zfdbms](https://nimble.eu.org/pkg/zfdbms.md): Simple database generator, connector and query tools. · stable v0.2.3 · Nim >= 2.0.0
 - [couchdb](https://nimble.eu.org/pkg/couchdb.md): A library for managing your CouchDB. Easy & comfortably to use. · Nim >= 1.4.0
 - [duckdb](https://nimble.eu.org/pkg/duckdb.md): Bindings for DuckDB analytical database · Nim >= 2.2.0
+- [libsql](https://nimble.eu.org/pkg/libsql.md): Nim binding for libSQL - an open source, open contribution fork of SQLite · Nim >= 2.0.0
+- [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
 - [ozark](https://nimble.eu.org/pkg/ozark.md): A magical ORM for Nim · Nim >= 2.0.0
 - [calibre](https://nimble.eu.org/pkg/calibre.md): Calibre Database Lib for Nim · Nim >= 0.20.0
 - [ladybug](https://nimble.eu.org/pkg/ladybug.md): A wrapper for LadybugDB: an embedded graph database built for query speed and scalability. · Nim >= 2.2.10
-- [libsql](https://nimble.eu.org/pkg/libsql.md): Nim binding for libSQL - an open source, open contribution fork of SQLite · Nim >= 2.0.0
-- [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md): A thin, type-safe SQLite wrapper for Nim · stable v0.5.1 · Nim >= 2.2.10
 - [tlv](https://nimble.eu.org/pkg/tlv.md): Simplified TLV parsing for nim. · Nim >= 1.6.6
 - [couchdbapi](https://nimble.eu.org/pkg/couchdbapi.md): Apache CouchDb driver (REST API) for nim lang. · stable v0.3.1 · Nim >= 2.0.0
 - [ndbex](https://nimble.eu.org/pkg/ndbex.md): extension modules for Nim's 'db\_\*' modules

@@ -2,7 +2,7 @@
 
 > PUGL plugin graphics bindings
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pugl.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/pugl.html)
 
 [Repository](https://github.com/NimAudio/nim-pugl) · [Manifest](https://github.com/NimAudio/nim-pugl/blob/HEAD/pugl.nimble)
 

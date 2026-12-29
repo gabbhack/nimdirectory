@@ -2,7 +2,7 @@
 
 > Design by Contract (DbC) library with minimal runtime.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/contracts.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/contracts.html)
 
 [Repository](https://github.com/Udiknedormin/NimContracts) · [Manifest](https://github.com/Udiknedormin/NimContracts/blob/HEAD/contracts.nimble)
 

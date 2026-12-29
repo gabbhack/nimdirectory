@@ -2,7 +2,7 @@
 
 > Simple wrapper of the Imlib2 library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/imlib2.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/imlib2.html)
 
 [Repository](https://github.com/PMunch/Imlib2) · [Manifest](https://github.com/PMunch/Imlib2/blob/HEAD/imlib2.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [imlib2](https://nimble.eu.org/pkg/imlib2.md) | Selected | v0.2.0 | >= 1.2.6 | MIT | 2026-08-24 | 1
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [vmath](https://nimble.eu.org/pkg/vmath.md) | #graphics | 3.0.0 | >= 1.4.0 | MIT | 2026-09-21 | 20
 [windy](https://nimble.eu.org/pkg/windy.md) | #graphics | 0.5.0 | >= 1.4.8 | MIT | 2026-12-22 | 6
 

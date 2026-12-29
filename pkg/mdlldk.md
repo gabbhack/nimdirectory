@@ -2,7 +2,7 @@
 
 > Dynamic-link libraries (DLLs) Development Kit for mIRC.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/mdlldk.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/mdlldk.html)
 
 [Repository](https://github.com/rockcavera/nim-mdlldk) · [Manifest](https://github.com/rockcavera/nim-mdlldk/blob/HEAD/mdlldk.nimble)
 

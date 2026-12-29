@@ -1,6 +1,6 @@
 # graphics packages
 
-78 packages · 18 active GitHub repositories in 90 days · 2026-12-28 UTC
+78 packages · 18 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,7 +15,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [sokol](https://nimble.eu.org/pkg/sokol.md): sokol is a minimal cross-platform standalone graphics library · Nim >= 1.4.4
 - [nimPNG](https://nimble.eu.org/pkg/nimPNG.md): PNG(Portable Network Graphics) encoder and decoder · stable v0.3.7 · Nim >= 1.6.0
 - [kirpi](https://nimble.eu.org/pkg/kirpi.md): A lightweight 2D game framework for Nim · stable 1.0.6 · Nim >= 2.2.4
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.54.0 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.55.1 · Nim >= 2.2.12
 - [flippy](https://nimble.eu.org/pkg/flippy.md): Flippy is a simple 2d image and drawing library. · stable 0.4.7 · Nim >= 1.0.0
 - [imageman](https://nimble.eu.org/pkg/imageman.md): Image manipulation library · Nim >= 1.2.0
 - [bgfx](https://nimble.eu.org/pkg/bgfx.md): BGFX wrapper for the nim programming language. · Nim >= 0.16.1

@@ -1,6 +1,6 @@
 # parser packages
 
-115 packages · 22 active GitHub repositories in 90 days · 2026-12-28 UTC
+115 packages · 21 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -41,8 +41,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [clapfn](https://nimble.eu.org/pkg/clapfn.md): A fast and simple command line argument parser inspired by Python's argparse. · Nim >= 1.2.0
 - [combparser](https://nimble.eu.org/pkg/combparser.md): A parser combinator library for easy generation of complex parsers · Nim >= 0.19.0
 - [gemmaJSON](https://nimble.eu.org/pkg/gemmaJSON.md): json parsing library based on bindings of simdjson · Nim >= 2.0.0
-- [beautifulparser](https://nimble.eu.org/pkg/beautifulparser.md): Simple parser for HTML · stable 0.1.6 · Nim >= 1.0.0
 - [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
+- [beautifulparser](https://nimble.eu.org/pkg/beautifulparser.md): Simple parser for HTML · stable 0.1.6 · Nim >= 1.0.0
 - [readfq](https://nimble.eu.org/pkg/readfq.md): Wrapper for Heng Li's kseq · Nim >= 0.19
 - [glossolalia](https://nimble.eu.org/pkg/glossolalia.md): A DSL for quickly writing parsers
 - [htsparse](https://nimble.eu.org/pkg/htsparse.md): Nim wrappers for tree-sitter parser grammars · Nim >= 1.6.0
@@ -68,6 +68,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md): CLI argument parser, featureful wrapper over std/parseopt · stable v0.3.3 · Nim >= 2.2.10
 - [geecode](https://nimble.eu.org/pkg/geecode.md): G-Code parser · Nim >= 1.6.0
 - [xmldomparser](https://nimble.eu.org/pkg/xmldomparser.md): Parses an XML Document into a XML DOM Document representation. · Nim >= 0.19.0
+- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.1 · Nim >= 1.6.0
 - [antlr4nim](https://nimble.eu.org/pkg/antlr4nim.md): Nim interface to ANTLR4 listener/visitor via jsffi · stable v0.1.0 · Nim >= 1.4.2
 - [etf](https://nimble.eu.org/pkg/etf.md): ETF (Erlang Term Format) library for nim · Nim >= 1.0.0
 - [fastpnm](https://nimble.eu.org/pkg/fastpnm.md): fast PNM (.pbm .pgm .ppm) parser · stable 0.4.0 · Nim >= 1.6.14
@@ -79,7 +80,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [parselicense](https://nimble.eu.org/pkg/parselicense.md): Parse Standard SPDX Licenses from string to Enum · Nim >= 1.2.0
 - [rconv](https://nimble.eu.org/pkg/rconv.md): Universal Rhythm-Game File parser and converter · stable v0.1.0 · Nim >= 1.6.0
 - [urlon](https://nimble.eu.org/pkg/urlon.md): URL Object Notation implemented in Nim · stable v0.1 · Nim >= 1.6.6
-- [yammy](https://nimble.eu.org/pkg/yammy.md): sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style) · stable v0.1.1 · Nim >= 1.6.0
 - [abif](https://nimble.eu.org/pkg/abif.md): Parser for ABIF traces (output of capillary DNA sequencing machines) · stable 0.3.0 · Nim >= 2.2.0
 - [emailparser](https://nimble.eu.org/pkg/emailparser.md): Email parser to JsonNode based on Cyrus JMAP parser · Nim >= 1.9.3
 - [getopty](https://nimble.eu.org/pkg/getopty.md): POSIX compliant command line parser · stable v1.0.0

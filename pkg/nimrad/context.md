@@ -2,7 +2,7 @@
 
 > A Delphi-style RAD IDE with a visual form designer for building nimvcl applications
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
 
 [Repository](https://github.com/Vyrnexis/NimRAD) · [Manifest](https://github.com/Vyrnexis/NimRAD/blob/HEAD/nimrad.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install nimrad` · Atlas: `atlas use nimrad`
 - Development manifest: 0.14.1
 - Requires Nim: >= 2.4.0
 - Last commit date: 2026-12-28
-- Stars: 45
+- Stars: 46
 - Documentation: unavailable
 
 Tags: [ide](https://nimble.eu.org/categories/ide.md), [rad](https://nimble.eu.org/categories/rad.md), [gui](https://nimble.eu.org/categories/gui.md), [delphi](https://nimble.eu.org/categories/delphi.md), [nimvcl](https://nimble.eu.org/categories/nimvcl.md), [sdl3](https://nimble.eu.org/categories/sdl3.md), [designer](https://nimble.eu.org/categories/designer.md)

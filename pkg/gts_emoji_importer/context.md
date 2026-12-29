@@ -2,7 +2,7 @@
 
 > A tool for admins to import custom emojis into GoToSocial
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/gts_emoji_importer.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/gts_emoji_importer.html)
 
 [Repository](https://codeberg.org/pswilde/gts_emoji_importer) · [Manifest](https://codeberg.org/pswilde/gts_emoji_importer/src/branch/main/gts_emoji_importer.nimble)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install gts_emoji_importer` · Atlas: `atlas use gts_emoji_impor
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.1.3
-- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

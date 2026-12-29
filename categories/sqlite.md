@@ -1,6 +1,6 @@
 # sqlite packages
 
-26 packages · 4 active GitHub repositories in 90 days · 2026-12-28 UTC
+26 packages · 5 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -8,7 +8,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [debby](https://nimble.eu.org/pkg/debby.md): Database ORM layer · stable 0.6.2 · Nim >= 1.6.0
 - [tiny\_sqlite](https://nimble.eu.org/pkg/tiny_sqlite.md): A thin SQLite wrapper with proper type safety · Nim >= 1.4.8
 - [jazzy](https://nimble.eu.org/pkg/jazzy.md): Productive, developer-friendly web framework for Nim. Write less code, build more features. · stable v0.5.0 · Nim >= 2.2.4
-- [sqliteral](https://nimble.eu.org/pkg/sqliteral.md): A high level SQLite API for Nim · stable 6.0.0 · Nim >= 2.0
+- [sqliteral](https://nimble.eu.org/pkg/sqliteral.md): A high level SQLite API for Nim · stable 7.0.0 · Nim >= 2.2
 - [ndb](https://nimble.eu.org/pkg/ndb.md): A db\_sqlite fork with a proper typing · Nim >= 0.19.0
 - [norman](https://nimble.eu.org/pkg/norman.md): Migration manager for Norm. · Nim >= 1.4.0
 - [sqlite3\_abi](https://nimble.eu.org/pkg/sqlite3_abi.md): A wrapper for SQLite · Nim >= 0.18.1

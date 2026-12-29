@@ -2,7 +2,7 @@
 
 > A port of HSLuv, a human friendly alternative to HSL.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/hsluv.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/hsluv.html)
 
 [Repository](https://github.com/isthisnagee/hsluv-nim) · [Manifest](https://github.com/isthisnagee/hsluv-nim/blob/HEAD/hsluv.nimble)
 

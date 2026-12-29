@@ -2,7 +2,7 @@
 
 > Nim wrapper for miniz
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nim_miniz.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nim_miniz.html)
 
 [Repository](https://git.sr.ht/~h3rald/nim-miniz) · [Manifest](https://git.sr.ht/~h3rald/nim-miniz/tree/HEAD/item/nim_miniz.nimble)
 

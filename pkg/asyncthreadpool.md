@@ -2,7 +2,7 @@
 
 > Awaitable threadpool
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/asyncthreadpool.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/asyncthreadpool.html)
 
 [Repository](https://github.com/yglukhov/asyncthreadpool) · [Manifest](https://github.com/yglukhov/asyncthreadpool/blob/HEAD/asyncthreadpool.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [asyncthreadpool](https://nimble.eu.org/pkg/asyncthreadpool.md) | Selected | — | >= 1.4.2 | MIT | 2025-05-16 | 1
-[taskpools](https://nimble.eu.org/pkg/taskpools.md) | #threadpool | v0.2.3 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 10
+[taskpools](https://nimble.eu.org/pkg/taskpools.md) | #threadpool | v0.2.3 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 11
 [cozytaskpool](https://nimble.eu.org/pkg/cozytaskpool.md) | #threadpool | — | >= 1.6.8 | GPL-2.0-or-later | 2026-04-02 | 0
 [weave](https://nimble.eu.org/pkg/weave.md) | #threadpool | v0.4.10 | >= 1.2.0 | MIT or Apache License 2.0 | 2023-12-09 | 4
 

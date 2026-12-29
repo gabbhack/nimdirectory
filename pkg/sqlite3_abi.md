@@ -2,7 +2,7 @@
 
 > A wrapper for SQLite
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/sqlite3_abi.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/sqlite3_abi.html)
 
 [Repository](https://github.com/arnetheduck/nim-sqlite3-abi) · [Manifest](https://github.com/arnetheduck/nim-sqlite3-abi/blob/HEAD/sqlite3_abi.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install sqlite3_abi` · Atlas: `atlas use sqlite3_abi`
 - Development manifest: 3.55.0.0
 - Requires Nim: >= 0.18.1
 - Last commit date: 2026-12-07
-- Stars: 22
+- Stars: 23
 - Documentation: unavailable
 
 Tags: [sqlite](https://nimble.eu.org/categories/sqlite.md), [sqlite3](https://nimble.eu.org/categories/sqlite3.md), [database](https://nimble.eu.org/categories/database.md)
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sqlite3\_abi](https://nimble.eu.org/pkg/sqlite3_abi.md) | Selected | — | >= 0.18.1 | Apache License 2.0 or MIT | 2026-12-07 | 4
-[sqliteral](https://nimble.eu.org/pkg/sqliteral.md) | #sqlite | 6.0.0 | >= 2.0 | MIT | 2026-07-31 | 0
+[sqliteral](https://nimble.eu.org/pkg/sqliteral.md) | #sqlite | 7.0.0 | >= 2.2 | MIT | 2026-12-28 | 0
 [easy\_sqlite3](https://nimble.eu.org/pkg/easy_sqlite3.md) | #sqlite | v0.1.11 | >= 1.4.2 | MIT | 2023-09-21 | 0
 [libsql](https://nimble.eu.org/pkg/libsql.md) | #sqlite | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 

@@ -1,6 +1,6 @@
 # api packages
 
-85 packages · 5 active GitHub repositories in 90 days · 2026-12-28 UTC
+85 packages · 5 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -9,7 +9,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [telebot](https://nimble.eu.org/pkg/telebot.md): Async Telegram Bot API Client · stable 2025.02.22 · Nim >= 1.6.2
 - [openapi](https://nimble.eu.org/pkg/openapi.md): OpenAPI Code Generator · stable 5.0.0 · Nim >= 2.0.0
 - [jazzy](https://nimble.eu.org/pkg/jazzy.md): Productive, developer-friendly web framework for Nim. Write less code, build more features. · stable v0.5.0 · Nim >= 2.2.4
-- [sqliteral](https://nimble.eu.org/pkg/sqliteral.md): A high level SQLite API for Nim · stable 6.0.0 · Nim >= 2.0
+- [sqliteral](https://nimble.eu.org/pkg/sqliteral.md): A high level SQLite API for Nim · stable 7.0.0 · Nim >= 2.2
 - [atoz](https://nimble.eu.org/pkg/atoz.md): Amazon Web Services (AWS) APIs · stable 2.803.0
 - [nerve](https://nimble.eu.org/pkg/nerve.md): A RPC framework for building web APIs · stable 0.3.0 · Nim >= 0.19.6
 - [newt](https://nimble.eu.org/pkg/newt.md): Youtube downloader library and CLI. · stable v1.0.4 · Nim >= 2.0.8

@@ -2,7 +2,7 @@
 
 > Wrapper around PEG library, enhancing PEG reusability.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/grammarian.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/grammarian.html)
 
 [Repository](https://github.com/olmeca/grammarian) · [Manifest](https://github.com/olmeca/grammarian/blob/HEAD/grammarian.nimble)
 

@@ -2,7 +2,7 @@
 
 > Raw low-level bindings and idiomatic high-level bindings for Mesa's GBM API
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/gbm.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/gbm.html)
 
 [Repository](https://github.com/xTrayambak/gbm-nim) · [Manifest](https://github.com/xTrayambak/gbm-nim/blob/HEAD/gbm.nimble)
 

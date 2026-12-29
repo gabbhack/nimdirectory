@@ -2,7 +2,7 @@
 
 > Downloads the kiwify videos from course JSON
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/kiwifyDownload.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/kiwifyDownload.html)
 
 [Repository](https://github.com/thisago/kiwifyDownload) · [Manifest](https://github.com/thisago/kiwifyDownload/blob/HEAD/kiwifyDownload.nimble)
 

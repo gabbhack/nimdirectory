@@ -2,7 +2,7 @@
 
 > A simple i18n library for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/oris.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/oris.html)
 
 [Repository](https://github.com/openpeeps/oris) · [Manifest](https://github.com/openpeeps/oris/blob/HEAD/oris.nimble)
 

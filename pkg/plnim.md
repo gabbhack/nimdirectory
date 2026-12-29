@@ -2,7 +2,7 @@
 
 > Language Handler for executing Nim inside postgres as a procedural language
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/plnim.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/plnim.html)
 
 [Repository](https://github.com/luisacosta828/plnim) · [Manifest](https://github.com/luisacosta828/plnim/blob/HEAD/plnim.nimble)
 

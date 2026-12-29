@@ -1,6 +1,6 @@
 # image packages
 
-37 packages · 5 active GitHub repositories in 90 days · 2026-12-28 UTC
+37 packages · 5 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -28,7 +28,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [dhash](https://nimble.eu.org/pkg/dhash.md): Nim implementation of dHash algorithm · Nim >= 1.6.0
 - [dhbp](https://nimble.eu.org/pkg/dhbp.md): App to build Nim Docker images and push them to Docker Hub. · Nim >= 2.2.2
 - [netpbm](https://nimble.eu.org/pkg/netpbm.md): Wrapper for libnetpbm · Nim >= 0.17.2
-- [zopflipng](https://nimble.eu.org/pkg/zopflipng.md): zopflipng-like png optimization · stable v0.1.10 · Nim >= 1.3.5
+- [zopflipng](https://nimble.eu.org/pkg/zopflipng.md): zopflipng-like png optimization · stable v0.1.11 · Nim >= 1.6.0
 - [DevIL](https://nimble.eu.org/pkg/DevIL.md): Wrapper for the DevIL image library
 - [ogimage](https://nimble.eu.org/pkg/ogimage.md): Pure-Nim OpenGraph image generator on top of nvg · Nim >= 2.2.0
 - [PPM](https://nimble.eu.org/pkg/PPM.md): lib for ppm image

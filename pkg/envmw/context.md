@@ -2,7 +2,7 @@
 
 > InMemory Key-Value-Store
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/envmw.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/envmw.html)
 
 [Repository](https://pf4sh.eu/git/pulux/envmw)
 
@@ -36,7 +36,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [envmw](https://nimble.eu.org/pkg/envmw.md) | Selected | — | — | MIT | — | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #console | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-27 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #console | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
 [cligen](https://nimble.eu.org/pkg/cligen.md) | #command-line | 1.13.2 | >= 1.4.0 | MIT | 2026-12-26 | 114
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #command-line | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 

@@ -2,7 +2,7 @@
 
 > Top-level orchestration and reporting layer for FlowBrigade Toolkit flows.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/flowcaptain.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/flowcaptain.html)
 
 [Repository](https://github.com/puffball1567/flowcaptain) · [Manifest](https://github.com/puffball1567/flowcaptain/blob/HEAD/flowcaptain.nimble)
 

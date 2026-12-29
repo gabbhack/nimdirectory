@@ -2,7 +2,7 @@
 
 > Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/openparser.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/openparser.html)
 
 [Repository](https://github.com/openpeeps/openparser) · [Manifest](https://github.com/openpeeps/openparser/blob/HEAD/openparser.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install openparser` · Atlas: `atlas use openparser`
 - Development manifest: 0.4.12
 - Requires Nim: >= 2.2.10
 - Last commit date: 2026-12-26
-- Stars: 16
+- Stars: 17
 - Documentation: source
 
 Tags: [json](https://nimble.eu.org/categories/json.md), [parser](https://nimble.eu.org/categories/parser.md), [feed](https://nimble.eu.org/categories/feed.md), [rss](https://nimble.eu.org/categories/rss.md), [xml](https://nimble.eu.org/categories/xml.md), [csv](https://nimble.eu.org/categories/csv.md), [memfiles](https://nimble.eu.org/categories/memfiles.md), [yaml](https://nimble.eu.org/categories/yaml.md), [toml](https://nimble.eu.org/categories/toml.md), [bson](https://nimble.eu.org/categories/bson.md), [html](https://nimble.eu.org/categories/html.md), [fbe](https://nimble.eu.org/categories/fbe.md), [gettext](https://nimble.eu.org/categories/gettext.md), [po](https://nimble.eu.org/categories/po.md), [i18n](https://nimble.eu.org/categories/i18n.md), [ical](https://nimble.eu.org/categories/ical.md), [dotenv](https://nimble.eu.org/categories/dotenv.md), [nif](https://nimble.eu.org/categories/nif.md), [sql](https://nimble.eu.org/categories/sql.md), [qr](https://nimble.eu.org/categories/qr.md), [svg](https://nimble.eu.org/categories/svg.md), [colors](https://nimble.eu.org/categories/colors.md), [plist](https://nimble.eu.org/categories/plist.md), [fuzzy](https://nimble.eu.org/categories/fuzzy.md), [regex](https://nimble.eu.org/categories/regex.md), [simd](https://nimble.eu.org/categories/simd.md)

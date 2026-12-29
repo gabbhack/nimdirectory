@@ -2,7 +2,7 @@
 
 > Pure Nim PE parsing library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pape.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/pape.html)
 
 [Repository](https://github.com/hdbg/pape) · [Manifest](https://github.com/hdbg/pape/blob/HEAD/pape.nimble)
 

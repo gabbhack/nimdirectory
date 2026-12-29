@@ -2,7 +2,7 @@
 
 > A blog post generator for people with priorities.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/jeknil.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/jeknil.html)
 
 **Archived repository.**
 

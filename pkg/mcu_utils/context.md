@@ -2,7 +2,7 @@
 
 > Utilities and simple helpers for programming with Nim on embedded MCU devices
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/mcu_utils.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/mcu_utils.html)
 
 [Repository](https://github.com/EmbeddedNim/mcu_utils) · [Manifest](https://github.com/EmbeddedNim/mcu_utils/blob/HEAD/mcu_utils.nimble)
 

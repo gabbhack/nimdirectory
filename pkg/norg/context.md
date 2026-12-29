@@ -2,7 +2,7 @@
 
 > A portable wrapper for borg backup and restic inspired by borgmatic.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/norg.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/norg.html)
 
 [Repository](https://codeberg.org/pswilde/norgbackup) · [Manifest](https://codeberg.org/pswilde/norgbackup/src/branch/main/norg.nimble) · [Website](https://norgbackup.net/) · [External documentation](https://norgbackup.net/usage/)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install norg` · Atlas: `atlas use norg`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.2.3
-- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 2.0.0
 - Documentation: external
 
@@ -43,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [norg](https://nimble.eu.org/pkg/norg.md) | Selected | — | >= 2.0.0 | AGPL-3.0-or-later | — | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | inspired | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-27 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | inspired | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
 [allographer](https://nimble.eu.org/pkg/allographer.md) | inspired | v0.32.1 | >= 2.0.0 | MIT | 2026-04-04 | 0
 [nimja](https://nimble.eu.org/pkg/nimja.md) | inspired | — | >= 1.4.8 | MIT | 2026-11-04 | 6
 

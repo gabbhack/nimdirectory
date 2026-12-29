@@ -2,7 +2,7 @@
 
 > A wrapper for the libsecp256k1 C library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/secp256k1.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/secp256k1.html)
 
 [Repository](https://github.com/status-im/nim-secp256k1) · [Manifest](https://github.com/status-im/nim-secp256k1/blob/HEAD/secp256k1.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [secp256k1](https://nimble.eu.org/pkg/secp256k1.md) | Selected | v0.9.0.8.0 | >= 2.2.0 | Apache-2.0 | 2026-12-27 | 9
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #cryptography | — | >= 2.2.10 | MIT | 2026-12-08 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #cryptography | — | >= 2.2.10 | MIT | 2026-12-28 | 15
 [blscurve](https://nimble.eu.org/pkg/blscurve.md) | #cryptography | — | >= 2.0.14 | Apache-2.0 | 2026-12-14 | 2
 [constantine](https://nimble.eu.org/pkg/constantine.md) | #cryptography | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 

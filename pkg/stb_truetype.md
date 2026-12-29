@@ -2,7 +2,7 @@
 
 > Nim bindings for stb\_truetype.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/stb_truetype.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/stb_truetype.html)
 
 **Archived repository.**
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [stb\_truetype](https://nimble.eu.org/pkg/stb_truetype.md) | Selected | 0.0.1 | >= 1.2.2 | MIT | 2024-11-04 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #font | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #font | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [harfbuzz](https://nimble.eu.org/pkg/harfbuzz.md) | #opentype | — | >= 2.2.10 | MIT | 2026-10-26 | 1
 [typography](https://nimble.eu.org/pkg/typography.md) | #font | 0.7.14 | >= 1.4.0 | MIT | 2026-11-15 | 4
 

@@ -1,6 +1,6 @@
 # json packages
 
-59 packages · 8 active GitHub repositories in 90 days · 2026-12-28 UTC
+59 packages · 8 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -17,9 +17,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [samson](https://nimble.eu.org/pkg/samson.md): Implementation of JSON5. · Nim >= 0.20.0
 - [sunny](https://nimble.eu.org/pkg/sunny.md): JSON in Nim with Go-like field tags · stable 0.1.10 · Nim >= 2.0.0
 - [gemmaJSON](https://nimble.eu.org/pkg/gemmaJSON.md): json parsing library based on bindings of simdjson · Nim >= 2.0.0
+- [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
 - [sam](https://nimble.eu.org/pkg/sam.md): Fast and just works JSON-Binding for Nim · stable 0.1.17 · Nim >= 0.20
 - [serde](https://nimble.eu.org/pkg/serde.md): Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json. · stable v1.2.3
-- [openparser](https://nimble.eu.org/pkg/openparser.md): Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more · stable 0.4.0 · Nim >= 2.2.10
 - [simpledb](https://nimble.eu.org/pkg/simpledb.md): A simple NoSQL JSON document database · stable v0.1.2 · Nim >= 2.0.0
 - [bson](https://nimble.eu.org/pkg/bson.md): BSON Binary JSON Serialization · stable v1.1.2 · Nim >= 1.0.0
 - [jq](https://nimble.eu.org/pkg/jq.md): Fast JSON parser · Nim >= 1.6.6

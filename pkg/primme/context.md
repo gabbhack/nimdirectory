@@ -2,7 +2,7 @@
 
 > Nim interface for PRIMME: PReconditioned Iterative MultiMethod Eigensolver
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/primme.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/primme.html)
 
 [Repository](https://github.com/jxy/primme) · [Manifest](https://github.com/jxy/primme/blob/HEAD/primme.nimble)
 

@@ -2,7 +2,7 @@
 
 > A collection of numerical methods written in Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/numericalnim.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/numericalnim.html)
 
 [Repository](https://github.com/SciNim/numericalnim) · [Manifest](https://github.com/SciNim/numericalnim/blob/HEAD/numericalnim.nimble)
 

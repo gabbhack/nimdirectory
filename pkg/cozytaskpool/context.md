@@ -2,7 +2,7 @@
 
 > Cozy Task Pool for threaded concurrency based on tasks and channels.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/cozytaskpool.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/cozytaskpool.html)
 
 [Repository](https://github.com/indiscipline/cozytaskpool) · [Manifest](https://github.com/indiscipline/cozytaskpool/blob/HEAD/cozytaskpool.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cozytaskpool](https://nimble.eu.org/pkg/cozytaskpool.md) | Selected | — | >= 1.6.8 | GPL-2.0-or-later | 2026-04-02 | 0
-[taskpools](https://nimble.eu.org/pkg/taskpools.md) | #multithreading | v0.2.3 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 10
+[taskpools](https://nimble.eu.org/pkg/taskpools.md) | #multithreading | v0.2.3 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 11
 [malebolgia](https://nimble.eu.org/pkg/malebolgia.md) | #parallelism | 1.3.2 | >= 1.9.3 | MIT | 2026-10-28 | 10
 [weave](https://nimble.eu.org/pkg/weave.md) | #multithreading | v0.4.10 | >= 1.2.0 | MIT or Apache License 2.0 | 2023-12-09 | 4
 

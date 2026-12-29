@@ -2,7 +2,7 @@
 
 > Idiomatic Nim bindings for the Skia 2D graphics library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/skia.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/skia.html)
 
 [Repository](https://github.com/nimbase/skia-nim) · [Manifest](https://github.com/nimbase/skia-nim/blob/HEAD/skia.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [skia](https://nimble.eu.org/pkg/skia.md) | Selected | — | >= 2.2.10 | MIT | 2026-10-07 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #2d | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #2d | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [vmath](https://nimble.eu.org/pkg/vmath.md) | #2d | 3.0.0 | >= 1.4.0 | MIT | 2026-09-21 | 20
 [impeller](https://nimble.eu.org/pkg/impeller.md) | #2d | — | >= 2.0.0 | MIT | 2026-09-18 | 0
 

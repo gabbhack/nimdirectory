@@ -2,7 +2,7 @@
 
 > Nim to GPU shader language compiler and supporting utilities.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/shady.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/shady.html)
 
 [Repository](https://github.com/treeform/shady) · [Manifest](https://github.com/treeform/shady/blob/HEAD/shady.nimble)
 

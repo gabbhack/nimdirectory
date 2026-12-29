@@ -2,7 +2,7 @@
 
 > A simple daemon to notify you about changed to your battery's status.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/batmon.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/batmon.html)
 
 [Repository](https://codeberg.org/pswilde/batmon) · [Manifest](https://codeberg.org/pswilde/batmon/src/branch/main/batmon.nimble)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install batmon` · Atlas: `atlas use batmon`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.2.4
-- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

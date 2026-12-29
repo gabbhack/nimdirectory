@@ -2,7 +2,7 @@
 
 > A simple pastebin, inspired by w4/bin
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/note.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/note.html)
 
 [Repository](https://codeberg.org/pswilde/note) · [Manifest](https://codeberg.org/pswilde/note/src/branch/main/note.nimble)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install note` · Atlas: `atlas use note`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 1.0.1
-- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

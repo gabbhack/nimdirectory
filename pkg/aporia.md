@@ -2,7 +2,7 @@
 
 > A Nim IDE.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/aporia.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/aporia.html)
 
 [Repository](https://github.com/dom96/Aporia) · [Manifest](https://github.com/dom96/Aporia/blob/HEAD/aporia.nimble) · [Website](https://github.com/nim-lang/Aporia)
 

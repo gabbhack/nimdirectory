@@ -2,7 +2,7 @@
 
 > Collection of hash algorithms ported to Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/skyhash.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/skyhash.html)
 
 [Repository](https://github.com/Skrylar/skyhash)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [skyhash](https://nimble.eu.org/pkg/skyhash.md) | Selected | — | — | CC0 | — | 0
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #blake2b | — | >= 2.2.10 | MIT | 2026-12-08 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #blake2b | — | >= 2.2.10 | MIT | 2026-12-28 | 15
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | #blake2b | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 [gentabs](https://nimble.eu.org/pkg/gentabs.md) | #deleted | — | — | MIT | — | 0
 

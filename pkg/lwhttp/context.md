@@ -2,7 +2,7 @@
 
 > Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/lwhttp.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/lwhttp.html)
 
 [Repository](https://github.com/capocasa/lwhttp) · [Manifest](https://github.com/capocasa/lwhttp/blob/HEAD/lwhttp.nimble)
 

@@ -2,7 +2,7 @@
 
 > libsvm wrapper for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/libsvm.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/libsvm.html)
 
 [Repository](https://github.com/genotrance/libsvm) · [Manifest](https://github.com/genotrance/libsvm/blob/HEAD/libsvm.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [libsvm](https://nimble.eu.org/pkg/libsvm.md) | Selected | — | — | MIT | 2019-07-17 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #vector | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #vector | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #vector | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [nimjl](https://nimble.eu.org/pkg/nimjl.md) | #scientific | v0.9.0 | >= 1.4.0 | MIT | 2026-01-20 | 0
 

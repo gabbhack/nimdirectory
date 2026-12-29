@@ -2,7 +2,7 @@
 
 > High Performance Stub Server
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/broly.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/broly.html)
 
 [Repository](https://github.com/solaoi/broly) · [Manifest](https://github.com/solaoi/broly/blob/HEAD/broly.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [broly](https://nimble.eu.org/pkg/broly.md) | Selected | v1.0.0 | >= 1.6.10 | MIT | 2023-07-17 | 0
-[powpow](https://nimble.eu.org/pkg/powpow.md) | #server | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-26 | 13
+[powpow](https://nimble.eu.org/pkg/powpow.md) | #server | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-28 | 13
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #server | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [whip](https://nimble.eu.org/pkg/whip.md) | #server | — | — | MIT | 2020-06-11 | 0
 

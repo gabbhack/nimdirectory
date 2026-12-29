@@ -2,7 +2,7 @@
 
 > A suite of WAL-based data stores
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/boogie.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/boogie.html)
 
 [Repository](https://github.com/openpeeps/boogie) · [Manifest](https://github.com/openpeeps/boogie/blob/HEAD/boogie.nimble)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [boogie](https://nimble.eu.org/pkg/boogie.md) | Selected | — | >= 2.0.0 | LGPL-3.0-or-later | 2026-11-09 | 6
-[sqliteral](https://nimble.eu.org/pkg/sqliteral.md) | #wal | 6.0.0 | >= 2.0 | MIT | 2026-07-31 | 0
+[sqliteral](https://nimble.eu.org/pkg/sqliteral.md) | #wal | 7.0.0 | >= 2.2 | MIT | 2026-12-28 | 0
 [ormin](https://nimble.eu.org/pkg/ormin.md) | #db | — | >= 2.0.0 | MIT | 2026-10-22 | 1
 [norm](https://nimble.eu.org/pkg/norm.md) | #db | — | >= 1.4.0 | MIT | 2026-08-05 | 3
 

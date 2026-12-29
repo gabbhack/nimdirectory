@@ -2,7 +2,7 @@
 
 > Low-level packet crafting and raw socket networking library for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimpacket.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimpacket.html)
 
 [Repository](https://github.com/0x57Origin/NimPacket) · [Website](https://nim-packet-website.vercel.app/)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimpacket](https://nimble.eu.org/pkg/nimpacket.md) | Selected | — | — | MIT | — | 0
-[waku](https://nimble.eu.org/pkg/waku.md) | #networking | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2026-12-23 | 0
+[waku](https://nimble.eu.org/pkg/waku.md) | #networking | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2026-12-28 | 0
 [nimony\~aoughwl\~net](https://nimble.eu.org/pkg/nimony~aoughwl~net.md) | #networking | — | Nimony | MIT | 2026-11-19 | 3
 [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md) | #networking | — | Nimony | MIT | 2026-11-19 | 3
 

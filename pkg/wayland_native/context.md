@@ -2,7 +2,7 @@
 
 > Native Wayland client library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/wayland_native.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/wayland_native.html)
 
 [Repository](https://git.sr.ht/~ehmry/wayland-nim)
 

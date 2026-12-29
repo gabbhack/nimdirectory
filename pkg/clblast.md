@@ -2,7 +2,7 @@
 
 > Wrapper for CLBlast, an OpenCL BLAS library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/clblast.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/clblast.html)
 
 [Repository](https://github.com/mratsim/nim-clblast) · [Manifest](https://github.com/mratsim/nim-clblast/blob/HEAD/clblast.nimble) · [Website](https://github.com/numforge/nim-clblast)
 

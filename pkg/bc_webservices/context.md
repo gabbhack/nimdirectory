@@ -2,7 +2,7 @@
 
 > Library to authenticate and make requests to Microsoft Dynamics 365 Business Central web services
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bc_webservices.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/bc_webservices.html)
 
 [Repository](https://codeberg.org/pswilde/bc_webservices) · [Manifest](https://codeberg.org/pswilde/bc_webservices/src/branch/main/bc_webservices.nimble)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install bc_webservices` · Atlas: `atlas use bc_webservices`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.1.12
-- Cached manifest: 2026-12-27T05:46:57Z
 - Requires Nim: >= 1.6.0
 - Documentation: unavailable
 

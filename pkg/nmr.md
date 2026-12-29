@@ -2,7 +2,7 @@
 
 > A super-fast Nim package manager with automatic dependency graph and parallel installation.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nmr.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nmr.html)
 
 [Repository](https://github.com/HapticX/nmr) · [Manifest](https://github.com/HapticX/nmr/blob/HEAD/nmr.nimble)
 

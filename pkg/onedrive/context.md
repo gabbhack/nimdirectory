@@ -2,7 +2,7 @@
 
 > Get information on files and folders in OneDrive
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/onedrive.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/onedrive.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_onedrive) · [Manifest](https://github.com/ThomasTJdev/nim_onedrive/blob/HEAD/onedrive.nimble)
 

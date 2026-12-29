@@ -2,7 +2,7 @@
 
 > Build Postgres extensions in Nim.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pgxcrown.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/pgxcrown.html)
 
 [Repository](https://github.com/luisacosta828/pgxcrown) · [Manifest](https://github.com/luisacosta828/pgxcrown/blob/HEAD/pgxcrown.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install pgxcrown` · Atlas: `atlas use pgxcrown`
 - Latest tag: v0.35.0
 - Development manifest: 0.35.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-29
 - Stars: 19
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[pgxcrown](https://nimble.eu.org/pkg/pgxcrown.md) | Selected | v0.34.0 | >= 2.0.0 | MIT | 2026-12-28 | 1
+[pgxcrown](https://nimble.eu.org/pkg/pgxcrown.md) | Selected | v0.34.0 | >= 2.0.0 | MIT | 2026-12-29 | 1
 [greskewel](https://nimble.eu.org/pkg/greskewel.md) | #postgres | — | >= 2.0.0 | MIT | 2026-06-26 | 0
 [gatabase](https://nimble.eu.org/pkg/gatabase.md) | #postgres | — | >= 1.2.6 | MIT | 2022-10-10 | 0
 [clue](https://nimble.eu.org/pkg/clue.md) | #extension | 0.3.14 | >= 2.2.12 | MIT | 2026-12-26 | 0

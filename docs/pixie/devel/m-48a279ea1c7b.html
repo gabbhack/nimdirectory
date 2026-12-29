@@ -83,21 +83,21 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>5</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 27</summary><a href="/docs/pixie/devel/">Module index</a></details>
     </aside>
-    <article><h1>pixie/fileformats/tiff</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim">View source ↗</a></p>
+    <article><h1>pixie/fileformats/tiff</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-c275225a7993">
-        <div><a href="#s-c275225a7993">tiffSignatures</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim#L5">Source ↗</a></div>
+        <div><a href="#s-c275225a7993">tiffSignatures</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim#L5">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> tiffSignatures = [</code></pre>
         
       </div></section><section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-ab28dd4500ee">
-        <div><a href="#s-ab28dd4500ee">TiffDataFormat</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim#L45">Source ↗</a></div>
+        <div><a href="#s-ab28dd4500ee">TiffDataFormat</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim#L45">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TiffDataFormat</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-f906950f43df">
-        <div><a href="#s-f906950f43df">Tiff</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim#L51">Source ↗</a></div>
+        <div><a href="#s-f906950f43df">Tiff</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim#L51">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Tiff</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   width*, height*: <span class="hljs-type">int</span>
   dataFormat*: <span class="hljs-type">TiffDataFormat</span>
@@ -108,24 +108,24 @@
         
       </div></section><section id="kind-proc"><h2>Procedures <small>5</small></h2>
       <div class="docs-entry" id="s-d809a2eb2c10">
-        <div><a href="#s-d809a2eb2c10">decodeTiffDimensions</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim#L67">Source ↗</a></div>
+        <div><a href="#s-d809a2eb2c10">decodeTiffDimensions</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim#L67">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodeTiffDimensions(data: <span class="hljs-type">string</span>): <span class="hljs-type">ImageDimensions</span></code></pre>
         <div class="docs-description">Decodes a TIFF&#39;s dimensions from memory without decoding the image data.</div>
       </div><div class="docs-entry" id="s-e32d101563a4">
-        <div><a href="#s-e32d101563a4">readTiffDimensions</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim#L160">Source ↗</a></div>
+        <div><a href="#s-e32d101563a4">readTiffDimensions</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim#L160">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readTiffDimensions(filePath: <span class="hljs-type">string</span>): <span class="hljs-type">ImageDimensions</span></code></pre>
         <div class="docs-description">Decodes a TIFF&#39;s dimensions from a file without decoding the image data.</div>
       </div><div class="docs-entry" id="s-861fd3173197">
-        <div><a href="#s-861fd3173197">decodeTiff</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim#L167">Source ↗</a></div>
+        <div><a href="#s-861fd3173197">decodeTiff</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim#L167">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodeTiff(data: <span class="hljs-type">string</span>): <span class="hljs-type">Tiff</span></code></pre>
         
       </div><div class="docs-entry" id="s-a6ee73524bf7">
-        <div><a href="#s-a6ee73524bf7">convertToImage</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim#L702">Source ↗</a></div>
+        <div><a href="#s-a6ee73524bf7">convertToImage</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim#L702">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> convertToImage(tiff: <span class="hljs-type">Tiff</span>, min = <span class="hljs-number">0</span>.<span class="hljs-number">0</span>f, max = <span class="hljs-number">1</span>.<span class="hljs-number">0</span>f): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Converts a TIFF into an Image by moving the data. This is faster but can
 only be done once.</div>
       </div><div class="docs-entry" id="s-79116285996d">
-        <div><a href="#s-79116285996d">newImage</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/tiff.nim#L741">Source ↗</a></div>
+        <div><a href="#s-79116285996d">newImage</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/tiff.nim#L741">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newImage(tiff: <span class="hljs-type">Tiff</span>): <span class="hljs-type">Image</span></code></pre>
         
       </div></section>
@@ -133,7 +133,7 @@ only be done once.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-28 06:35 UTC</span>
+        <span>Index updated 2026-12-29 07:08 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

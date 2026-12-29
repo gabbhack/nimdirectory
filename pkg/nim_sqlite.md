@@ -2,7 +2,7 @@
 
 > A thin, type-safe SQLite wrapper for Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nim_sqlite.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nim_sqlite.html)
 
 [Repository](https://github.com/titanomachy/nim-sqlite) · [Manifest](https://github.com/titanomachy/nim-sqlite/blob/HEAD/nim_sqlite.nimble) · [External documentation](https://titanomachy.github.io/nim-sqlite/)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install nim_sqlite` · Atlas: `atlas use nim_sqlite`
 - Development manifest: 0.5.1
 - Requires Nim: >= 2.2.10
 - Last commit date: 2026-11-29
-- Stars: 4
+- Stars: 5
 - Documentation: external
 
 Tags: [database](https://nimble.eu.org/categories/database.md), [sqlite](https://nimble.eu.org/categories/sqlite.md), [sql](https://nimble.eu.org/categories/sql.md), [library](https://nimble.eu.org/categories/library.md), [wrapper](https://nimble.eu.org/categories/wrapper.md), [type-safe](https://nimble.eu.org/categories/type-safe.md)
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md) | Selected | v0.5.1 | >= 2.2.10 | MIT | 2026-11-29 | 1
-[sqliteral](https://nimble.eu.org/pkg/sqliteral.md) | #database | 6.0.0 | >= 2.0 | MIT | 2026-07-31 | 0
+[sqliteral](https://nimble.eu.org/pkg/sqliteral.md) | #database | 7.0.0 | >= 2.2 | MIT | 2026-12-28 | 0
 [libsql](https://nimble.eu.org/pkg/libsql.md) | #database | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [tiny\_sqlite](https://nimble.eu.org/pkg/tiny_sqlite.md) | #database | — | >= 1.4.8 | MIT | 2022-12-06 | 5
 

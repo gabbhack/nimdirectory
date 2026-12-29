@@ -2,7 +2,7 @@
 
 > BMP encoder and decoder
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nimBMP.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimBMP.html)
 
 [Repository](https://github.com/jangko/nimBMP) · [Manifest](https://github.com/jangko/nimBMP/blob/HEAD/nimBMP.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimBMP](https://nimble.eu.org/pkg/nimBMP.md) | Selected | v0.1.8 | — | MIT | 2021-01-23 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [image](https://nimble.eu.org/pkg/image.md) | #bmp | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
 [nimPNG](https://nimble.eu.org/pkg/nimPNG.md) | #graphics | v0.3.7 | >= 1.6.0 | MIT | 2025-04-17 | 13
 

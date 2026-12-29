@@ -1,11 +1,11 @@
 # chronos packages
 
-8 packages · 4 active GitHub repositories in 90 days · 2026-12-28 UTC
+8 packages · 4 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [news](https://nimble.eu.org/pkg/news.md): Easy websocket with chronos support · stable 0.3 · Nim >= 0.19.0
-- [asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md): Thread-safe channels for chronos · Nim >= 2.0.14
+- [asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md): Thread-safe channels for chronos · Nim >= 2.2.14
 - [kairos](https://nimble.eu.org/pkg/kairos.md): Multi-threaded chronos HTTP server with httpx-compatible API · stable v0.1.1 · Nim >= 2.2.0
 - [chronos\_file](https://nimble.eu.org/pkg/chronos_file.md): Asynchronous file I/O for chronos · stable v0.3.0 · Nim >= 2.0.16
 - [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0

@@ -2,7 +2,7 @@
 
 > Super Fast Nim Macros For Internationalization and Localization
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/ni18n.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/ni18n.html)
 
 [Repository](https://github.com/heinthanth/ni18n) · [Manifest](https://github.com/heinthanth/ni18n/blob/HEAD/ni18n.nimble)
 

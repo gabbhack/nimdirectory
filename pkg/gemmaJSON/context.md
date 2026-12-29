@@ -2,7 +2,7 @@
 
 > json parsing library based on bindings of simdjson
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/gemmaJSON.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/gemmaJSON.html)
 
 [Repository](https://github.com/sainttttt/gemmaJSON) · [Manifest](https://github.com/sainttttt/gemmaJSON/blob/HEAD/gemmaJSON.nimble)
 

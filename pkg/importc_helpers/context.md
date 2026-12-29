@@ -2,7 +2,7 @@
 
 > Helpers for supporting and simplifying import of symbols from C into Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/importc_helpers.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/importc_helpers.html)
 
 [Repository](https://github.com/fredrikhr/nim-importc-helpers) · [Manifest](https://github.com/fredrikhr/nim-importc-helpers/blob/HEAD/importc_helpers.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [importc\_helpers](https://nimble.eu.org/pkg/importc_helpers.md) | Selected | — | >= 1.0 | MIT | 2019-12-22 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0
 [futhark](https://nimble.eu.org/pkg/futhark.md) | #c | v0.16.0 | >= 1.4.8 | MIT | 2026-10-29 | 3
 [c2nim](https://nimble.eu.org/pkg/c2nim.md) | #c | 0.9.19 | >= 1.2.0 | MIT | 2026-05-15 | 4
 

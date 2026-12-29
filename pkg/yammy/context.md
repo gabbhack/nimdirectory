@@ -2,7 +2,7 @@
 
 > sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style)
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/yammy.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/yammy.html)
 
 [Repository](https://github.com/pietroppeter/yammy) · [Manifest](https://github.com/pietroppeter/yammy/blob/HEAD/yammy.nimble) · [Website](https://pietroppeter.github.io/yammy/)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install yammy` · Atlas: `atlas use yammy`
 - Development manifest: 0.1.1
 - Requires Nim: >= 1.6.0
 - Last commit date: 2026-12-25
-- Stars: 4
+- Stars: 5
 - Documentation: unavailable
 
 Tags: [yaml](https://nimble.eu.org/categories/yaml.md), [parser](https://nimble.eu.org/categories/parser.md), [serialization](https://nimble.eu.org/categories/serialization.md), [jsony](https://nimble.eu.org/categories/jsony.md), [front-matter](https://nimble.eu.org/categories/front-matter.md), [config](https://nimble.eu.org/categories/config.md)

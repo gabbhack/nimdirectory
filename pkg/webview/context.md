@@ -2,7 +2,7 @@
 
 > Nim bindings for https&#58;//github.com/zserge/webview, a cross platform single header webview library
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/webview.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/webview.html)
 
 [Repository](https://github.com/oskca/webview) · [Manifest](https://github.com/oskca/webview/blob/HEAD/webview.nimble)
 

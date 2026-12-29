@@ -2,7 +2,7 @@
 
 > A vim-based editor
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pvim.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/pvim.html)
 
 [Repository](https://github.com/paranim/pvim) · [Manifest](https://github.com/paranim/pvim/blob/HEAD/pvim.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pvim](https://nimble.eu.org/pkg/pvim.md) | Selected | — | >= 1.2.6 | Public Domain | 2023-08-31 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-27 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
 [nimlangserver](https://nimble.eu.org/pkg/nimlangserver.md) | #editor | v1.18.0 | >= 2.4.4 | MIT | 2026-12-24 | 0
 [ned](https://nimble.eu.org/pkg/ned.md) | #editor | v6.60.1 | >= 2.2.0 | MIT | 2026-12-25 | 0
 

@@ -2,7 +2,7 @@
 
 > Library to pack dependencies in the compiled binary. Supports .dll files
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/packy.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/packy.html)
 
 [Repository](https://github.com/xrfez/packy) · [Manifest](https://github.com/xrfez/packy/blob/HEAD/packy.nimble)
 

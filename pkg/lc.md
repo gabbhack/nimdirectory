@@ -2,7 +2,7 @@
 
 > A post-modern, "multi-dimensional" configurable ls/file lister
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/lc.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/lc.html)
 
 [Repository](https://github.com/c-blake/lc) · [Manifest](https://github.com/c-blake/lc/blob/HEAD/lc.nimble)
 

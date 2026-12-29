@@ -2,7 +2,7 @@
 
 > A bytecode language generator and runtime
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/mirage.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/mirage.html)
 
 **Archived repository.**
 

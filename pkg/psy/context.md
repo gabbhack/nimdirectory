@@ -2,7 +2,7 @@
 
 > A fast, multi-threading and disk space efficient package manager for PHP development and production environments
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/psy.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/psy.html)
 
 [Repository](https://github.com/psypac/psypac)
 

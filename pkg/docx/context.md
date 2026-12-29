@@ -2,7 +2,7 @@
 
 > A simple docx reader.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/docx.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/docx.html)
 
 [Repository](https://github.com/ringabout/docx) · [Manifest](https://github.com/ringabout/docx/blob/HEAD/docx.nimble)
 

@@ -2,7 +2,7 @@
 
 > xchacha20\_poly1305, chacha20, poly1305
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nim_chacha20_poly1305.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nim_chacha20_poly1305.html)
 
 [Repository](https://github.com/lantos1618/nim_chacha20_poly1305) · [Manifest](https://github.com/lantos1618/nim_chacha20_poly1305/blob/HEAD/nim_chacha20_poly1305.nimble) · [Website](https://github.com/lantos-lgtm/nim_chacha20_poly1305)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nim\_chacha20\_poly1305](https://nimble.eu.org/pkg/nim_chacha20_poly1305.md) | Selected | — | >= 1.6.0 | MIT | 2026-01-03 | 0
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-08 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-28 | 15
 [pelagic](https://nimble.eu.org/pkg/pelagic.md) | #chacha20 | — | >= 2.0.0 | Apache-2.0 | 2026-12-05 | 0
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #encryption | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1
 

@@ -83,16 +83,16 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>4</small></li><li><a href="#kind-converter">Converters</a><small>1</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 27</summary><a href="/docs/pixie/devel/">Module index</a></details>
     </aside>
-    <article><h1>pixie/paints</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim">View source ↗</a></p>
+    <article><h1>pixie/paints</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>4</small></h2>
       <div class="docs-entry" id="s-00ff084635d0">
-        <div><a href="#s-00ff084635d0">PaintKind</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L4">Source ↗</a></div>
+        <div><a href="#s-00ff084635d0">PaintKind</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L4">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PaintKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-61aa7b842282">
-        <div><a href="#s-61aa7b842282">Paint</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L12">Source ↗</a></div>
+        <div><a href="#s-61aa7b842282">Paint</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L12">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Paint</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   kind*: <span class="hljs-type">PaintKind</span>
   blendMode*: <span class="hljs-type">BlendMode</span>
@@ -104,35 +104,35 @@
   gradientStops*: <span class="hljs-type">seq</span>[<span class="hljs-type">ColorStop</span>]</code></pre>
         <div class="docs-description">Paint used to fill paths.</div>
       </div><div class="docs-entry" id="s-17e9c6b96386">
-        <div><a href="#s-17e9c6b96386">ColorStop</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L26">Source ↗</a></div>
+        <div><a href="#s-17e9c6b96386">ColorStop</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ColorStop</span> = <span class="hljs-keyword">object</span>
   color*: <span class="hljs-type">Color</span>
   position*: <span class="hljs-type">float32</span></code></pre>
         <div class="docs-description">Color stop on a gradient curve.</div>
       </div><div class="docs-entry" id="s-60e5f2aa688a">
-        <div><a href="#s-60e5f2aa688a">SomePaint</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L31">Source ↗</a></div>
+        <div><a href="#s-60e5f2aa688a">SomePaint</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SomePaint</span> = <span class="hljs-type">string</span> | <span class="hljs-type">Paint</span> | <span class="hljs-type">SomeColor</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>4</small></h2>
       <div class="docs-entry" id="s-df55a9e6cbe9">
-        <div><a href="#s-df55a9e6cbe9">newPaint</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L33">Source ↗</a></div>
+        <div><a href="#s-df55a9e6cbe9">newPaint</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L33">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newPaint(kind: <span class="hljs-type">PaintKind</span>): <span class="hljs-type">Paint</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Create a new Paint.</div>
       </div><div class="docs-entry" id="s-326548c111f2">
-        <div><a href="#s-326548c111f2">copy</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L37">Source ↗</a></div>
+        <div><a href="#s-326548c111f2">copy</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L37">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> copy(paint: <span class="hljs-type">Paint</span>): <span class="hljs-type">Paint</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Create a new Paint with the same properties.</div>
       </div><div class="docs-entry" id="s-56c9585bf2fd">
-        <div><a href="#s-56c9585bf2fd">colorStop</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L65">Source ↗</a></div>
+        <div><a href="#s-56c9585bf2fd">colorStop</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L65">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> colorStop(color: <span class="hljs-type">Color</span>, position: <span class="hljs-type">float32</span>): <span class="hljs-type">ColorStop</span></code></pre>
         
       </div><div class="docs-entry" id="s-b0c350db461c">
-        <div><a href="#s-b0c350db461c">fillGradient</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L238">Source ↗</a></div>
+        <div><a href="#s-b0c350db461c">fillGradient</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L238">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fillGradient(image: <span class="hljs-type">Image</span>, paint: <span class="hljs-type">Paint</span>) <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Fills with the Paint gradient.</div>
       </div></section><section id="kind-converter"><h2>Converters <small>1</small></h2>
       <div class="docs-entry" id="s-746af3604a12">
-        <div><a href="#s-746af3604a12">parseSomePaint</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/paints.nim#L48">Source ↗</a></div>
+        <div><a href="#s-746af3604a12">parseSomePaint</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/paints.nim#L48">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">converter</span> parseSomePaint(paint: <span class="hljs-type">SomePaint</span>): <span class="hljs-type">Paint</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Given SomePaint, parse it in different ways.</div>
       </div></section>
@@ -140,7 +140,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-28 06:35 UTC</span>
+        <span>Index updated 2026-12-29 07:08 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

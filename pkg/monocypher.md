@@ -2,7 +2,7 @@
 
 > Monocypher
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/monocypher.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/monocypher.html)
 
 [Repository](https://github.com/markspanbroek/monocypher.nim) · [Manifest](https://github.com/markspanbroek/monocypher.nim/blob/HEAD/monocypher.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [monocypher](https://nimble.eu.org/pkg/monocypher.md) | Selected | — | — | MIT | 2026-12-20 | 3
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #monocypher | — | >= 2.2.10 | MIT | 2026-12-08 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #monocypher | — | >= 2.2.10 | MIT | 2026-12-28 | 15
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | #monocypher | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 [nimmonocypher](https://nimble.eu.org/pkg/nimmonocypher.md) | #monocypher | — | — | MIT | 2019-12-28 | 0
 

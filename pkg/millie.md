@@ -2,7 +2,7 @@
 
 > Convert big numbers to what's pleasant to see (an adorable, little girl, perhaps?) ... in Nim!
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/millie.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/millie.html)
 
 [Repository](https://github.com/bichanna/millie.nim) · [Manifest](https://github.com/bichanna/millie.nim/blob/HEAD/millie.nimble)
 

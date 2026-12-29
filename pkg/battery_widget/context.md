@@ -2,7 +2,7 @@
 
 > Battery widget for command prompt. Written in Nim
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/battery_widget.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/battery_widget.html)
 
 [Repository](https://github.com/Cu7ious/nim-battery-widget) · [Manifest](https://github.com/Cu7ious/nim-battery-widget/blob/HEAD/battery_widget.nimble)
 

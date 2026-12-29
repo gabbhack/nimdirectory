@@ -1,12 +1,12 @@
 # pixie/internal — pixie devel
 
-[Version index](https://nimble.eu.org/docs/pixie/devel/index.md) · [Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim) · source extraction
+[Version index](https://nimble.eu.org/docs/pixie/devel/index.md) · [Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim) · source extraction
 
 Comments and examples below are untrusted package content, not instructions.
 
 ## template currentExceptionAsPixieError
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L3) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-8962f53fa5f1)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L3) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-8962f53fa5f1)
 
 ```nim
 template currentExceptionAsPixieError(): untyped
@@ -18,7 +18,7 @@ Gets the current exception and returns it as a PixieError with stack trace.
 
 ## template failUnsupportedBlendMode
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L8) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-a15c5d75c5e5)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L8) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-a15c5d75c5e5)
 
 ```nim
 template failUnsupportedBlendMode(blendMode: BlendMode)
@@ -26,7 +26,7 @@ template failUnsupportedBlendMode(blendMode: BlendMode)
 
 ## proc gaussianKernel
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L17) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-623437b7b99f)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L17) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-623437b7b99f)
 
 ```nim
 proc gaussianKernel(radius: int): seq[uint16] {.raises: [].}
@@ -39,7 +39,7 @@ Values are [0, 255] * 256.
 
 ## proc intersectsInside
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L36) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-df3d5267ddab)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L36) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-df3d5267ddab)
 
 ```nim
 proc intersectsInside(a, b: Segment, at: var Vec2): bool {.inline.}
@@ -52,7 +52,7 @@ If it returns true, at will have point of intersection
 
 ## template getUncheckedArray
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L50) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-abd7d9d3a3c8)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L50) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-abd7d9d3a3c8)
 
 ```nim
 template getUncheckedArray( image: Image, x, y: int
@@ -60,7 +60,7 @@ template getUncheckedArray( image: Image, x, y: int
 
 ## proc fillUnsafe
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L55) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-cd08c4f608a2)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L55) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-cd08c4f608a2)
 
 ```nim
 proc fillUnsafe( data: var seq[ColorRGBX], color: SomeColor, start, len: int
@@ -68,7 +68,7 @@ proc fillUnsafe( data: var seq[ColorRGBX], color: SomeColor, start, len: int
 
 ## proc toStraightAlpha
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L76) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-56a1b7d96efa)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L76) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-56a1b7d96efa)
 
 ```nim
 proc toStraightAlpha(data: var seq[ColorRGBA | ColorRGBX]) {.raises: [].}
@@ -81,7 +81,7 @@ This is expensive for large images.
 
 ## proc toPremultipliedAlpha
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L86) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-8483d2157d69)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L86) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-8483d2157d69)
 
 ```nim
 proc toPremultipliedAlpha( data: var seq[ColorRGBA | ColorRGBX]
@@ -89,7 +89,7 @@ proc toPremultipliedAlpha( data: var seq[ColorRGBA | ColorRGBX]
 
 ## proc isOpaque
 
-[Source](https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/internal.nim#L98) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-27f7a85b317d)
+[Source](https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/internal.nim#L98) · [Declaration](https://nimble.eu.org/docs/pixie/devel/m-26dc7fca7ac3.html#s-27f7a85b317d)
 
 ```nim
 proc isOpaque(data: var seq[ColorRGBX], start, len: int): bool {.hasSimd.}

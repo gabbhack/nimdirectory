@@ -2,7 +2,7 @@
 
 > load .env variables
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/loadenv.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/loadenv.html)
 
 [Repository](https://github.com/xmonader/nim-loadenv) · [Manifest](https://github.com/xmonader/nim-loadenv/blob/HEAD/loadenv.nimble)
 

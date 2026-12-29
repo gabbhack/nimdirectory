@@ -2,7 +2,7 @@
 
 > PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
 
 [Repository](https://github.com/kbelludoo/torchnim) · [Manifest](https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble)
 
@@ -19,8 +19,8 @@ Nimble: `nimble install torchnim` · Atlas: `atlas use torchnim`
 - Latest tag: v0.6.0
 - Development manifest: 0.7.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-27
-- Stars: 5
+- Last commit date: 2026-12-29
+- Stars: 10
 - Documentation: unavailable
 
 Tags: [deep-learning](https://nimble.eu.org/categories/deep-learning.md), [machine-learning](https://nimble.eu.org/categories/machine-learning.md), [neural-network](https://nimble.eu.org/categories/neural-network.md), [tensor](https://nimble.eu.org/categories/tensor.md), [cuda](https://nimble.eu.org/categories/cuda.md)
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-27 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-29 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #tensor | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [torch](https://nimble.eu.org/pkg/torch.md) | #machine-learning | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 [hippo](https://nimble.eu.org/pkg/hippo.md) | #cuda | v0.8.0 | >= 2.1.9 | MIT | 2026-12-11 | 0
@@ -63,8 +63,15 @@ Um núcleo tipo PyTorch em Nim puro: tensor + autograd + nn, sem Python,
 sem libtorch/ATen e sem dependência nenhuma além da stdlib do Nim.
 API familiar para quem vem do PyTorch, binário nativo único no fim.
 
-Estado: v0.6.0 (fases 0–3 + backend CUDA + BitLinear 1,58-bit + megakernel persistente configurável). Instalação:
-nimble install https://github.com/kbelludoo/torchnim
+Instalação
+
+O torchnim está na lista oficial do Nimble. Instale com:
+
+nimble install torchnim
+
+Depois, no seu código: import torchnim.
+
+Estado: v0.7.0 + fases 4/5 na main (performance CPU, safetensors, Conv2d na GPU); release nova é decisão do mantenedor.
 
 O que já funciona (testado)
 
@@ -93,9 +100,11 @@ torchnim/serialize; import torchnim traz tudo): Linear, Conv2d
 (stride/padding, via im2col+matmul), maxPool2d/avgPool2d, flatten,
 Embedding, LayerNorm, Dropout, crossEntropyLoss, mseLoss,
 otimizadores SGD com momentum e Adam/AdamW, DataLoader com shuffle
-determinístico e salvar/carregar pesos (saveStateDict/loadStateDict)
+determinístico e salvar/carregar pesos (saveStateDict/loadStateDict;
+safetensors ler/escrever com saveSafetensors/loadSafetensors,
+F32/F64, metadata, erro claro em dtype errado — fase 5)
 
-- 31 testes CPU (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
+- 37 testes CPU (31 + 6 de safetensors) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
 views/broadcast/elementwise/reduções/softmax/cat/matmul em lote, Conv2d,
 pooling, Embedding, LayerNorm, CrossEntropy e indexSelect
 
@@ -104,11 +113,20 @@ MLP 784→128→10 float32 + Adam, 60 mil imagens, 97,41% de acurácia no
 teste em 5 epochs (~4,4 s/epoch nesta máquina), pesos salvos e
 recarregados com a mesma acurácia. CNN (examples/cnn_mnist.nim) em
 subconjunto de 6 mil imagens: 90,40% (teste de 2 mil) em 2 epochs —
-o im2col ainda é ingênuo (~27 s/epoch no subconjunto), performance é a
-fase 4
+o im2col da CPU ainda é ingênuo (~27 s/epoch no subconjunto); na GPU o
+Conv2d roda im2col (gatherFlat CUDA) + matmul na placa.
 
-- Kernels CPU via C emitido pelo Nim (__restrict__): matmul 512×512
-float32 16,4 GFLOPS single-thread; na GPU (Tesla T4) matmul 1024×1024
+- Kernels CPU via C emitido pelo Nim (__restrict__), fase 4: matmul com
+register blocking (4 linhas × 16/8 colunas em acumuladores),
+OpenMP por bloco de linhas e AVX2/FMA em x86_64
+(-d:torchnimNoThreads/-d:torchnimNoAvx2 desligam). Medido na mesma
+máquina compartilhada, melhor de 15/7 repetições, antes → depois:
+matmul 512×512 float32 8,6 → 16,4 GFLOPS, 1024×1024 float32
+3,0 → 6,8 GFLOPS, 1024×1024 float64 1,25 → 1,83 GFLOPS.
+Elementwise com threads foi medido e piorou (16M f32: ~35 ms
+sem threads vs ~117 ms com 4, limitado por memória), então threads
+ficam só no matmul. Sem PyTorch nesta máquina para comparar —
+baseline é o próprio torchnim anterior, declarado. Na GPU (Tesla T4) matmul 1024×1024
 entre 279 e 439 GFLOPS nas rodadas medidas.
 
 - GPT decoder-only (torchnim/transformer, estilo nanoGPT) treinando
@@ -165,23 +183,7 @@ arquivo foi selecionado entre 6 execuções pela métrica do holdout, então
 o holdout não é prova independente dele.
 
 - examples/poe2_preco_real_cuda.nim — retreina a cabeça de preço
-misturando o dataset sintético com preços reais de únicos do poe.ninja
-(API pública de economia). No holdout real, o MAE log caiu de 3,29
-para 1,45 e a acurácia de 10% para 21–24%: melhora grande, mas longe
-do alvo, porque as features não incluem os mods dos únicos.
-
-- examples/build_eval_cuda.nim — rede avaliadora de builds: MLP que
-aprende a prever DPS/EHP/sobrevivência que o Path of Building calcularia,
-para filtrar combinações na GPU antes do juiz exato. Dataset inicial de
-156 builds rotuladas pelo PoB2; o gargalo é amostra, não a rede.
-
-Backend CUDA + BitLinear 1,58-bit + GPT na GPU
-
-Tensor ganhou device: t.cuda(), t.cpu(), t.device (devCpu/devCuda),
-no espírito do PyTorch. Na GPU (só float32, tensores contíguos) rodam:
-elementwise + - * / (mesmo shape e bias/sufixo) e unárias
-(relu/gelu/tanh/sigmoid/exp/log/sqrt/abs/neg/escalar),
-matmul 2D (kernel com tilin
+misturando o dataset sintét
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/torchnim/context.md)

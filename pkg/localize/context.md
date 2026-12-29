@@ -2,7 +2,7 @@
 
 > Compile time localization for applications
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/localize.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/localize.html)
 
 [Repository](https://github.com/levovix0/localize) · [Manifest](https://github.com/levovix0/localize/blob/HEAD/localize.nimble)
 

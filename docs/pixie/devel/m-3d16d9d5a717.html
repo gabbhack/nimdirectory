@@ -83,67 +83,67 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-let">Bindings</a><small>1</small></li><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>10</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 27</summary><a href="/docs/pixie/devel/">Module index</a></details>
     </aside>
-    <article><h1>pixie/fileformats/png</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim">View source ↗</a></p>
+    <article><h1>pixie/fileformats/png</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim">View source ↗</a></p>
     
     
     <section id="kind-let"><h2>Bindings <small>1</small></h2>
       <div class="docs-entry" id="s-471dd1ca98bd">
-        <div><a href="#s-471dd1ca98bd">pngSignature</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L7">Source ↗</a></div>
+        <div><a href="#s-471dd1ca98bd">pngSignature</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L7">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">let</span> pngSignature = [<span class="hljs-number">137</span>.<span class="hljs-type">uint8</span>, <span class="hljs-number">80</span>, <span class="hljs-number">78</span>, <span class="hljs-number">71</span>, <span class="hljs-number">13</span>, <span class="hljs-number">10</span>, <span class="hljs-number">26</span>, <span class="hljs-number">10</span>]</code></pre>
         
       </div></section><section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-46cdcd065a63">
-        <div><a href="#s-46cdcd065a63">ColorRGBA16</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L17">Source ↗</a></div>
+        <div><a href="#s-46cdcd065a63">ColorRGBA16</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L17">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ColorRGBA16</span> = <span class="hljs-keyword">object</span>
   r*, g*, b*, a*: <span class="hljs-type">uint16</span></code></pre>
         
       </div><div class="docs-entry" id="s-38b9d90dde59">
-        <div><a href="#s-38b9d90dde59">Png</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L20">Source ↗</a></div>
+        <div><a href="#s-38b9d90dde59">Png</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L20">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Png</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   width*, height*, channels*, bitDepth*: <span class="hljs-type">int</span>
   data*: <span class="hljs-type">seq</span>[<span class="hljs-type">ColorRGBA</span>]
   data16*: <span class="hljs-type">seq</span>[<span class="hljs-type">ColorRGBA16</span>]</code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>10</small></h2>
-      <div class="docs-entry" id="s-7708a62b512c">
-        <div><a href="#s-7708a62b512c">rgba16</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L248">Source ↗</a></div>
+      <div class="docs-entry" id="s-180f8bbf6796">
+        <div><a href="#s-180f8bbf6796">rgba16</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L288">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> rgba16(r, g, b, a: <span class="hljs-type">uint16</span>): <span class="hljs-type">ColorRGBA16</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
-      </div><div class="docs-entry" id="s-5dfb18591b9b">
-        <div><a href="#s-5dfb18591b9b">newImage</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L640">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-34fe30a5e559">
+        <div><a href="#s-34fe30a5e559">newImage</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L687">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newImage(png: <span class="hljs-type">Png</span>): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Creates a new Image from the PNG.</div>
-      </div><div class="docs-entry" id="s-47ece2ee8b05">
-        <div><a href="#s-47ece2ee8b05">convertToImage</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L650">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-0cdb9010ac7e">
+        <div><a href="#s-0cdb9010ac7e">convertToImage</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L697">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> convertToImage(png: <span class="hljs-type">Png</span>): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Converts a PNG into an Image by moving the data. This is faster but can
 only be done once.</div>
-      </div><div class="docs-entry" id="s-33a0dc5f8121">
-        <div><a href="#s-33a0dc5f8121">decodePngDimensions</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L669">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-a70598b91d16">
+        <div><a href="#s-a70598b91d16">decodePngDimensions</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L716">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodePngDimensions( data: <span class="hljs-type">pointer</span>, len: <span class="hljs-type">int</span></code></pre>
         
-      </div><div class="docs-entry" id="s-b3f08ce89d91">
-        <div><a href="#s-b3f08ce89d91">decodePngDimensions</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L691">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-24766571ffb1">
+        <div><a href="#s-24766571ffb1">decodePngDimensions</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L738">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodePngDimensions( data: <span class="hljs-type">string</span></code></pre>
         
-      </div><div class="docs-entry" id="s-d2f0673e1832">
-        <div><a href="#s-d2f0673e1832">decodePng</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L697">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-d2c28c07ed45">
+        <div><a href="#s-d2c28c07ed45">decodePng</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L744">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodePng(data: <span class="hljs-type">pointer</span>, len: <span class="hljs-type">int</span>): <span class="hljs-type">Png</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Decodes the PNG data.</div>
-      </div><div class="docs-entry" id="s-58d37f4b533d">
-        <div><a href="#s-58d37f4b533d">decodePng</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L813">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-9c0bfccc29da">
+        <div><a href="#s-9c0bfccc29da">decodePng</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L860">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> decodePng(data: <span class="hljs-type">string</span>): <span class="hljs-type">Png</span> <span class="hljs-meta">{.inline, raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Decodes the PNG data.</div>
-      </div><div class="docs-entry" id="s-154a257efb9c">
-        <div><a href="#s-154a257efb9c">encodePng</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L817">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-1c5bdb064d8e">
+        <div><a href="#s-1c5bdb064d8e">encodePng</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L864">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodePng( width, height, channels: <span class="hljs-type">int</span>, data: <span class="hljs-type">pointer</span>, len: <span class="hljs-type">int</span></code></pre>
         
-      </div><div class="docs-entry" id="s-8bd0249ce914">
-        <div><a href="#s-8bd0249ce914">encodePng</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L933">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-0df85eaf4e32">
+        <div><a href="#s-0df85eaf4e32">encodePng</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L980">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodePng(png: <span class="hljs-type">Png</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         
-      </div><div class="docs-entry" id="s-efd0fbc3bbb3">
-        <div><a href="#s-efd0fbc3bbb3">encodePng</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/fileformats/png.nim#L944">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-0077c390ca8f">
+        <div><a href="#s-0077c390ca8f">encodePng</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/fileformats/png.nim#L991">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> encodePng(image: <span class="hljs-type">Image</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Encodes the image data into the PNG file format.</div>
       </div></section>
@@ -151,7 +151,7 @@ only be done once.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-28 06:35 UTC</span>
+        <span>Index updated 2026-12-29 07:08 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

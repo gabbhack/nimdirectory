@@ -83,57 +83,57 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>6</small></li><li><a href="#kind-template">Templates</a><small>1</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 27</summary><a href="/docs/pixie/devel/">Module index</a></details>
     </aside>
-    <article><h1>pixie/common</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim">View source ↗</a></p>
+    <article><h1>pixie/common</h1><p>Source index · <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>4</small></h2>
       <div class="docs-entry" id="s-eb81a3617c24">
-        <div><a href="#s-eb81a3617c24">PixieError</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L4">Source ↗</a></div>
+        <div><a href="#s-eb81a3617c24">PixieError</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L4">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PixieError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
         <div class="docs-description">Raised if an operation fails.</div>
       </div><div class="docs-entry" id="s-efd7dd159034">
-        <div><a href="#s-efd7dd159034">BlendMode</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L6">Source ↗</a></div>
+        <div><a href="#s-efd7dd159034">BlendMode</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L6">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BlendMode</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-740a8329b0d4">
-        <div><a href="#s-740a8329b0d4">ImageDimensions</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L31">Source ↗</a></div>
+        <div><a href="#s-740a8329b0d4">ImageDimensions</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ImageDimensions</span> = <span class="hljs-keyword">object</span>
   width*, height*: <span class="hljs-type">int</span></code></pre>
         
       </div><div class="docs-entry" id="s-d234b24badd0">
-        <div><a href="#s-d234b24badd0">Image</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L34">Source ↗</a></div>
+        <div><a href="#s-d234b24badd0">Image</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L34">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Image</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   width*, height*: <span class="hljs-type">int</span>
   data*: <span class="hljs-type">seq</span>[<span class="hljs-type">ColorRGBX</span>]</code></pre>
         <div class="docs-description">Image object that holds bitmap data in premultiplied alpha RGBA format.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>6</small></h2>
       <div class="docs-entry" id="s-5918151add9f">
-        <div><a href="#s-5918151add9f">newImage</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L39">Source ↗</a></div>
+        <div><a href="#s-5918151add9f">newImage</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newImage(width, height: <span class="hljs-type">int</span>): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [PixieError].}</span></code></pre>
         <div class="docs-description">Creates a new image with the parameter dimensions.</div>
       </div><div class="docs-entry" id="s-d065bc194c38">
-        <div><a href="#s-d065bc194c38">copy</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L49">Source ↗</a></div>
+        <div><a href="#s-d065bc194c38">copy</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L49">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> copy(image: <span class="hljs-type">Image</span>): <span class="hljs-type">Image</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         <div class="docs-description">Copies the image data into a new image.</div>
       </div><div class="docs-entry" id="s-ba6aecd43f26">
-        <div><a href="#s-ba6aecd43f26">mix</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L59">Source ↗</a></div>
+        <div><a href="#s-ba6aecd43f26">mix</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L59">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> mix(a, b: <span class="hljs-type">ColorRGBX</span>, t: <span class="hljs-type">float32</span>): <span class="hljs-type">ColorRGBX</span> <span class="hljs-meta">{.inline, raises: [].}</span></code></pre>
         <div class="docs-description">Linearly interpolate between a and b using t.</div>
       </div><div class="docs-entry" id="s-dc10214c4ad5">
-        <div><a href="#s-dc10214c4ad5">*</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L67">Source ↗</a></div>
+        <div><a href="#s-dc10214c4ad5">*</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L67">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `*`(color: <span class="hljs-type">ColorRGBX</span>, opacity: <span class="hljs-type">float32</span>): <span class="hljs-type">ColorRGBX</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-0d60536e4091">
-        <div><a href="#s-0d60536e4091">*</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L79">Source ↗</a></div>
+        <div><a href="#s-0d60536e4091">*</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L79">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> `*`(rgbx: <span class="hljs-type">ColorRGBX</span>, opacity: <span class="hljs-type">uint8</span>): <span class="hljs-type">ColorRGBX</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-f3f982467c28">
-        <div><a href="#s-f3f982467c28">snapToPixels</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L92">Source ↗</a></div>
+        <div><a href="#s-f3f982467c28">snapToPixels</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L92">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> snapToPixels(rect: <span class="hljs-type">Rect</span>): <span class="hljs-type">Rect</span> <span class="hljs-meta">{.raises: [].}</span></code></pre>
         
       </div></section><section id="kind-template"><h2>Templates <small>1</small></h2>
       <div class="docs-entry" id="s-2c587ed1fca4">
-        <div><a href="#s-2c587ed1fca4">dataIndex</a> <a href="https://github.com/treeform/pixie/blob/335ef4dc62ec6610c9d4de2384a20864c86b427c/src/pixie/common.nim#L56">Source ↗</a></div>
+        <div><a href="#s-2c587ed1fca4">dataIndex</a> <a href="https://github.com/treeform/pixie/blob/b03461bc3f61d472619cb5989088f94b2b3c6779/src/pixie/common.nim#L56">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> dataIndex(image: <span class="hljs-type">Image</span>, x, y: <span class="hljs-type">int</span>): <span class="hljs-type">int</span></code></pre>
         
       </div></section>
@@ -141,7 +141,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-28 06:35 UTC</span>
+        <span>Index updated 2026-12-29 07:08 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

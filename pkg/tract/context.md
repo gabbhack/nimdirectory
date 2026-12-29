@@ -2,7 +2,7 @@
 
 > Nim port of tract: a tiny, no-nonsense, self-contained neural network inference engine (ONNX)
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/tract.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/tract.html)
 
 [Repository](https://github.com/bung87/tract) · [Manifest](https://github.com/bung87/tract/blob/HEAD/tract.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install tract` · Atlas: `atlas use tract`
 - Development manifest: 0.8.0
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-12-28
-- Stars: 4
+- Stars: 5
 - Documentation: unavailable
 
 Tags: [deep-learning](https://nimble.eu.org/categories/deep-learning.md), [inference-engine](https://nimble.eu.org/categories/inference-engine.md), [onnx](https://nimble.eu.org/categories/onnx.md), [runtime](https://nimble.eu.org/categories/runtime.md)

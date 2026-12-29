@@ -1,12 +1,12 @@
 # multithreading packages
 
-12 packages · 4 active GitHub repositories in 90 days · 2026-12-28 UTC
+12 packages · 4 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [weave](https://nimble.eu.org/pkg/weave.md): a state-of-the-art multithreading runtime · stable v0.4.10 · Nim >= 1.2.0
 - [taskpools](https://nimble.eu.org/pkg/taskpools.md): lightweight, energy-efficient, easily auditable threadpool · stable v0.2.3 · Nim >= 2.2.14
-- [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.44.1 · Nim >= 2.2.12
+- [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.45.0 · Nim >= 2.2.12
 - [asyncthreadpool](https://nimble.eu.org/pkg/asyncthreadpool.md): Awaitable threadpool · Nim >= 1.4.2
 - [mimalloc](https://nimble.eu.org/pkg/mimalloc.md): A drop-in solution to use mimalloc in Nim with ARC/ORC · Nim >= 2.0.0
 - [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.1.5 · Nim >= 2.0.0

@@ -1,6 +1,6 @@
 # async packages
 
-86 packages · 18 active GitHub repositories in 90 days · 2026-12-28 UTC
+86 packages · 18 active GitHub repositories in 90 days · 2026-12-29 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -40,7 +40,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [node](https://nimble.eu.org/pkg/node.md): Library for async programming and communication. This Library uses a future/promise, non-blocking I/O model based on libuv. · Nim >= 0.17.1
 - [async\_postgres](https://nimble.eu.org/pkg/async_postgres.md): Async PostgreSQL client · stable v0.6.1 · Nim >= 2.2.4
 - [joubako](https://nimble.eu.org/pkg/joubako.md): Async HTTP, WebSocket, and IPC client for Nim with native await, typed errors, retries, streaming, and TLS. · stable v0.2.6 · Nim >= 2.2.0
-- [asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md): Thread-safe channels for chronos · Nim >= 2.0.14
+- [asyncchannels](https://nimble.eu.org/pkg/asyncchannels.md): Thread-safe channels for chronos · Nim >= 2.2.14
 - [kairos](https://nimble.eu.org/pkg/kairos.md): Multi-threaded chronos HTTP server with httpx-compatible API · stable v0.1.1 · Nim >= 2.2.0
 - [steam](https://nimble.eu.org/pkg/steam.md): Steam API Client for Nim · Nim >= 0.20.0
 - [gemini](https://nimble.eu.org/pkg/gemini.md): Building blocks for making async Gemini servers · Nim >= 1.4.2

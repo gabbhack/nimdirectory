@@ -2,7 +2,7 @@
 
 > Read and write midi files
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/nim_midi.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nim_midi.html)
 
 [Repository](https://github.com/jerous86/nim_midi) · [Manifest](https://github.com/jerous86/nim_midi/blob/HEAD/nim_midi.nimble)
 

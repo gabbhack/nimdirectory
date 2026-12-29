@@ -2,7 +2,7 @@
 
 > Text template processor, basic capabilities
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/tmplpro.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/tmplpro.html)
 
 [Repository](https://github.com/mjfh/nim-tmplpro) · [Manifest](https://github.com/mjfh/nim-tmplpro/blob/HEAD/tmplpro.nimble) · [Website](https://mjfh.github.io/nim-tmplpro/)
 

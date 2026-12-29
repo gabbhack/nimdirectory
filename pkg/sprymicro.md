@@ -2,7 +2,7 @@
 
 > Small demo Spry interpreters
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/sprymicro.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/sprymicro.html)
 
 [Repository](https://github.com/gokr/sprymicro) · [Manifest](https://github.com/gokr/sprymicro/blob/HEAD/sprymicro.nimble)
 

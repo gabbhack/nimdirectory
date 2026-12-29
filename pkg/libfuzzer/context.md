@@ -2,7 +2,7 @@
 
 > Thin interface for libFuzzer, an in-process, coverage-guided, evolutionary fuzzing engine.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/libfuzzer.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/libfuzzer.html)
 
 **Archived repository.**
 

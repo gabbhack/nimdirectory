@@ -2,7 +2,7 @@
 
 > Microsoft Azure Cloud Computing Platform and Services (MAC) APIs
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/bluu.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/bluu.html)
 
 [Repository](https://github.com/disruptek/bluu) · [Manifest](https://github.com/disruptek/bluu/blob/HEAD/bluu.nimble)
 

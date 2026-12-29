@@ -2,7 +2,7 @@
 
 > Toy support library for primitive graphics programming.
 
-Nim Directory · 2026-12-28 UTC · [Package page](https://nimble.eu.org/pkg/pixels.html)
+Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/pixels.html)
 
 [Repository](https://github.com/Araq/pixels) · [Manifest](https://github.com/Araq/pixels/blob/HEAD/pixels.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pixels](https://nimble.eu.org/pkg/pixels.md) | Selected | — | >= 1.6.0 | MIT | 2022-07-17 | 0
-[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-03 | 20
+[pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [vmath](https://nimble.eu.org/pkg/vmath.md) | #graphics | 3.0.0 | >= 1.4.0 | MIT | 2026-09-21 | 20
 [sokol](https://nimble.eu.org/pkg/sokol.md) | #graphics | — | >= 1.4.4 | MIT | 2026-12-23 | 1
 
