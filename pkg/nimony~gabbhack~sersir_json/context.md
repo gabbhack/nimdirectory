@@ -24,7 +24,7 @@ requires "https://github.com/gabbhack/sersir_json"
 - Owner: gabbhack
 - Author: gabbhack
 - Development manifest: 1.0.0-rc.1
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-30
 - Stars: 0
 - Documentation: unavailable
 
@@ -34,7 +34,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [https&#58;//github.com/gabbhack/sersir#165ce2269faf6ff64f638c883286b3c438e4df56](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.md)
+- [https&#58;//github.com/gabbhack/sersir#64c126ab8d16b4ae1adf5ace8e842cd4d8725036](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/nimony~gabbhack~sersir_json/dependents.json)
 
@@ -50,8 +50,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimony\~gabbhack\~sersir\_json](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_json.md) | Selected | — | Nimony | MIT | 2026-12-28 | 0
-[nimony\~gabbhack\~sersir\_msgpack](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.md) | codecs | — | Nimony | MIT | 2026-12-28 | 0
+[nimony\~gabbhack\~sersir\_json](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_json.md) | Selected | — | Nimony | MIT | 2026-12-30 | 0
+[nimony\~gabbhack\~sersir\_msgpack](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.md) | codecs | — | Nimony | MIT | 2026-12-30 | 0
 [nimony\~nim-nation\~jot](https://nimble.eu.org/pkg/nimony~nim-nation~jot.md) | json | — | Nimony >= 0.6.5 | MIT | 2026-12-10 | 6
 [njsdb](https://nimble.eu.org/pkg/njsdb.md) | json | — | >= 2.0.0 | MIT | 2026-05-03 | 0
 
@@ -110,6 +110,8 @@ Go further
 - Read nested records · Read dynamic keys · Choose a string lifetime
 
 - Process a stream · Set decode limits · Reuse output buffers
+
+- Read and write long strings with Simdfony (optional, amd64 C)
 
 - Write a codec · Contributing
 

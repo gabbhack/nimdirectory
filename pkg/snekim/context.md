@@ -16,6 +16,7 @@ Nimble: `nimble install snekim` · Atlas: `atlas use snekim`
 - Owner: annaaurora
 - Author: Anna Aurora
 - Development manifest: 1.2.0
+- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 1.6.6
 - Documentation: unavailable
 

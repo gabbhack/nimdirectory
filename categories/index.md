@@ -22,7 +22,7 @@ Nim Directory · 2026-12-30 UTC. Counts include Nimony projects.
 - [math](https://nimble.eu.org/categories/math.md): 64 packages
 - [html](https://nimble.eu.org/categories/html.md): 62 packages
 - [bindings](https://nimble.eu.org/categories/bindings.md): 60 packages
-- [crypto](https://nimble.eu.org/categories/crypto.md): 59 packages
+- [crypto](https://nimble.eu.org/categories/crypto.md): 60 packages
 - [json](https://nimble.eu.org/categories/json.md): 59 packages
 - [server](https://nimble.eu.org/categories/server.md): 55 packages
 - [linux](https://nimble.eu.org/categories/linux.md): 54 packages
@@ -40,7 +40,7 @@ Nim Directory · 2026-12-30 UTC. Counts include Nimony projects.
 - [Digits and other characters](https://nimble.eu.org/categories/by-letter/other.md): 20 categories
 - [A](https://nimble.eu.org/categories/by-letter/a.md): 207 categories
 - [B](https://nimble.eu.org/categories/by-letter/b.md): 190 categories
-- [C](https://nimble.eu.org/categories/by-letter/c.md): 370 categories
+- [C](https://nimble.eu.org/categories/by-letter/c.md): 371 categories
 - [D](https://nimble.eu.org/categories/by-letter/d.md): 271 categories
 - [E](https://nimble.eu.org/categories/by-letter/e.md): 155 categories
 - [F](https://nimble.eu.org/categories/by-letter/f.md): 178 categories

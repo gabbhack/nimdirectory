@@ -149,7 +149,7 @@ em matmul grande e alinhado; tnCudaMatmul não muda de precisão),
 medido na T4 (examples/wmma_cache_bench.cu, erro máx vs float32
 ≤ 2,3e-4): 1024×1024 WMMA ~7.500 GFLOPS, com cache de pesos
 ~8.300 GFLOPS; 2048×2048 com cache ~10.700 GFLOPS (float32
-comum: ~450–490). Uso no megakernel é a próxima fatia GPU.
+comum: ~450–490). WMMA também dentro do megakernel (abaixo).
 
 - GPT decoder-only (torchnim/transformer, estilo nanoGPT) treinando
 Dom Casmurro em nível de caractere (381.456 caracteres, vocabulário 95,
@@ -172,7 +172,7 @@ float32); erro de lançamento falha limpo sem travar a GPU.
 antes de alocar), matmul 64×64 com register blocking e loads float4 —
 modelo de 4,83M parâmetros (embd 256, 6 camadas, contexto 256) treinou
 nas obras completas de Machado de Assis (11 obras, 3,68M caracteres,
---corpus machado) com va
+--corpus machado) com 
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/torchnim/context.md)

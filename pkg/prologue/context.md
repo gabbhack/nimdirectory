@@ -21,7 +21,7 @@ Nimble: `nimble install prologue` · Atlas: `atlas use prologue`
 - Pre-release: v0.3.4
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-09-07
-- Stars: 1358
+- Stars: 1357
 - Documentation: source
 
 Tags: [web](https://nimble.eu.org/categories/web.md), [prologue](https://nimble.eu.org/categories/prologue.md), [starlight](https://nimble.eu.org/categories/starlight.md), [jester](https://nimble.eu.org/categories/jester.md)

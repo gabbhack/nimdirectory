@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [parseFixed](https://nimble.eu.org/pkg/parseFixed.md) | Selected | 0.1.2 | — | MIT | 2019-08-24 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-30 | 0
 [harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #text | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 2
 [harfnim](https://nimble.eu.org/pkg/harfnim.md) | #text | v0.4.0 | >= 2.2.12 | MIT | 2026-12-18 | 2
 

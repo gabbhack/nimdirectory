@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cliSeqSelector](https://nimble.eu.org/pkg/cliSeqSelector.md) | Selected | — | >= 1.6.0 | MIT | 2023-02-01 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-30 | 0
 [q](https://nimble.eu.org/pkg/q.md) | #selector | 0.0.8 | — | MIT | 2022-01-14 | 2
 [illwill](https://nimble.eu.org/pkg/illwill.md) | #console | — | >= 1.6.10 | WTFPL | 2026-05-15 | 15
 

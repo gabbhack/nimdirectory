@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [markx](https://nimble.eu.org/pkg/markx.md) | Selected | v1.0.2 | >= 1.0.6 | MIT | 2022-03-17 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-30 | 0
 [eachdo](https://nimble.eu.org/pkg/eachdo.md) | #exec | v0.1.1 | >= 1.4.0 | MIT | 2020-10-26 | 0
 [nimjson](https://nimble.eu.org/pkg/nimjson.md) | #command | v3.3.0 | >= 1.4.0 | MIT | 2026-04-19 | 0
 

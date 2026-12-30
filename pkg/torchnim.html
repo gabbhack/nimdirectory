@@ -80,7 +80,7 @@
       
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:torchnim"
-           data-pagefind-sort="catalog:2718" data-pagefind-filter="catalogId:165a4794c370f15178764fd66ba148f7766b7b2c5f77af0fe893cc8a89ac84a7">
+           data-pagefind-sort="catalog:2718" data-pagefind-filter="catalogId:d3104547545093087f90b21c60b2ed0239872694b77a20152ce2d2b7be58fe01">
     <div class="title-line">
       <h1 itemprop="name">torchnim</h1>
       <meta itemprop="programmingLanguage" content="Nim">
@@ -389,7 +389,7 @@ em matmul grande e alinhado; <code>tnCudaMatmul</code> não muda de precisão),
 medido na T4 (<code>examples/wmma_cache_bench.cu</code>, erro máx vs float32
 ≤ 2,3e-4): 1024×1024 WMMA <strong>~7.500 GFLOPS</strong>, com cache de pesos
 <strong>~8.300 GFLOPS</strong>; 2048×2048 com cache <strong>~10.700 GFLOPS</strong> (float32
-comum: ~450–490). Uso no megakernel é a próxima fatia GPU.</li>
+comum: ~450–490). WMMA também dentro do megakernel (abaixo).</li>
 <li><strong>GPT decoder-only</strong> (<code>torchnim/transformer</code>, estilo nanoGPT) treinando
 Dom Casmurro em nível de caractere (381.456 caracteres, vocabulário 95,
 821.888 parâmetros): na GPU, validação 4,50 → <strong>2,50 em 400 steps</strong>
@@ -485,7 +485,19 @@ protobuf escrito à mão em Nim puro, 11 testes de ida-e-volta com erro
 <strong>Megakernel flash</strong>: atenção com softmax online e recompute no
 backward, sem materializar probs <code>[B,H,T,T]</code> — guarda só (max, soma)
 por linha; no config maior (B32/H8/T256) isso corta 64 MiB/camada de
-ativações para 0,5 MiB. Matmul do megakernel em FP16 (tiles half, FMA half2, acumulador f32): loss step50 1,1435 vs 1,1361 f32 (0,65%), 0,054 s/step na T4 — sem ganho de velocidade medido, ganho é memória de tile. WMMA tensor-core fica para depois.
+ativações para 0,5 MiB. <strong>WMMA no megakernel</strong>: matmul das fases em
+tensor cores FP16 (staging f32→half em shared, acumulador f32; tile
+128×128 com tiles bastantes, 64×128 + split-K atômico nos dW, variante
+ragged p/ vocab não alinhado, fallback half2 fora do dispatch), medido
+isolado nos shapes reais (<code>examples/mega_wmma_bench.cu</code>, T4, grid
+residente): matmul/step 20,8 → 4,5 ms (config v1) e 91,1 → 26,2 ms
+(config maior), erro RMS relativo vs f32 ~2,8e-4 (half2: ~3,5e-4).
+Integrado e validado na mesma sessão T4: <code>test_mega_cuda</code> verde nas
+duas configs, loss step50 1,1435 → <strong>1,1360</strong> (f32: 1,1361),
+0,051 → <strong>0,041 s/step</strong> (grid cooperativo 80 mantido com
+<code>launch_bounds(256,2)</code>); <code>gpt_mega</code> 200 steps: validação 3,088 →
+2,758. Ressalva: split-K usa <code>atomicAdd</code> no gradiente, ordem de soma
+não determinística entre execuções.
 <strong>BitLinear no transformer</strong>: <code>initGPT(..., bitLinear = true)</code> roda os
 Linears dos blocos ternários 1,58-bit com STE; no teste de padrão,
 loss 0,0050 vs 0,0031 do float (150 steps).
@@ -577,7 +589,7 @@ contribuído entra sob a licença MIT.</p>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 06:28 UTC</span>
+        <span>Index updated 2026-12-30 10:35 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

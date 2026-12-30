@@ -16,6 +16,7 @@ Nimble: `nimble install norg` · Atlas: `atlas use norg`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.2.3
+- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 2.0.0
 - Documentation: external
 
@@ -42,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [norg](https://nimble.eu.org/pkg/norg.md) | Selected | — | >= 2.0.0 | AGPL-3.0-or-later | — | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | inspired | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | inspired | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-30 | 0
 [allographer](https://nimble.eu.org/pkg/allographer.md) | inspired | v0.32.1 | >= 2.0.0 | MIT | 2026-04-04 | 0
 [nimja](https://nimble.eu.org/pkg/nimja.md) | inspired | — | >= 1.4.8 | MIT | 2026-11-04 | 6
 

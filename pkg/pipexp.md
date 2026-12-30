@@ -16,6 +16,7 @@ Nimble: `nimble install pipexp` · Atlas: `atlas use pipexp`
 - Owner: emanresu3
 - Author: emanresu3
 - Development manifest: 0.4.0
+- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 1.6.6
 - Documentation: unavailable
 

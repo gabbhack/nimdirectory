@@ -24,7 +24,7 @@ requires "https://github.com/gabbhack/sersir_msgpack"
 - Owner: gabbhack
 - Author: gabbhack
 - Development manifest: 1.0.0-rc.1
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-30
 - Stars: 0
 - Documentation: unavailable
 
@@ -34,7 +34,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [https&#58;//github.com/gabbhack/sersir#165ce2269faf6ff64f638c883286b3c438e4df56](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.md)
+- [https&#58;//github.com/gabbhack/sersir#64c126ab8d16b4ae1adf5ace8e842cd4d8725036](https://nimble.eu.org/pkg/nimony~gabbhack~sersir.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/nimony~gabbhack~sersir_msgpack/dependents.json)
 
@@ -50,8 +50,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimony\~gabbhack\~sersir\_msgpack](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.md) | Selected | — | Nimony | MIT | 2026-12-28 | 0
-[nimony\~gabbhack\~sersir\_json](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_json.md) | sersir | — | Nimony | MIT | 2026-12-28 | 0
+[nimony\~gabbhack\~sersir\_msgpack](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.md) | Selected | — | Nimony | MIT | 2026-12-30 | 0
+[nimony\~gabbhack\~sersir\_json](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_json.md) | sersir | — | Nimony | MIT | 2026-12-30 | 0
 [joubako](https://nimble.eu.org/pkg/joubako.md) | typed | v0.2.6 | >= 2.2.0 | Apache-2.0 | 2026-10-22 | 0
 [pmtiles](https://nimble.eu.org/pkg/pmtiles.md) | bytes | v0.2.0 | >= 2.2.12 | MIT OR Apache-2.0 | 2026-10-07 | 0
 

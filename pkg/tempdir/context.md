@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tempdir](https://nimble.eu.org/pkg/tempdir.md) | Selected | — | >= 1.2.0 | BSD-3-Clause | 2021-03-25 | 1
-[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #io | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 5
+[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #io | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 5
 [serial](https://nimble.eu.org/pkg/serial.md) | #io | v1.2.0 | >= 1.0.0 | BSD-3-Clause | 2024-01-24 | 1
 [ioselectors](https://nimble.eu.org/pkg/ioselectors.md) | #io | v0.2.0 | >= 1.2.6 | Apache-2.0 | 2024-11-26 | 1
 

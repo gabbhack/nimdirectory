@@ -25,8 +25,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [vecio](https://nimble.eu.org/pkg/vecio.md): vectored io for nim · Nim >= 0.18.0
 - [cidr](https://nimble.eu.org/pkg/cidr.md): IPv4/IPv6 CIDR notation parsing and operations for Nim. Zero dependencies, built on std/net. · Nim >= 1.6.0
 - [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md): IRC client, protocol, SASL, DCC and XDCC support for the CPS Nim runtime · Nim >= 2.0.0
-- [cps\_quic](https://nimble.eu.org/pkg/cps_quic.md): QUIC transport implementation for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
-- [cps\_tls](https://nimble.eu.org/pkg/cps_tls.md): Async TLS client and server streams for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
+- [cps\_quic](https://nimble.eu.org/pkg/cps_quic.md): QUIC transport implementation for the CPS Nim runtime · stable v2.1.7 · Nim >= 2.0.0
+- [cps\_tls](https://nimble.eu.org/pkg/cps_tls.md): Async TLS client and server streams for the CPS Nim runtime · stable v2.1.7 · Nim >= 2.0.0
 - [lutra\_espat](https://nimble.eu.org/pkg/lutra_espat.md): Wi-Fi through an ESP32 running Espressif's AT firmware, for Lutra · Nim >= 2.2.6
 - [nimony\~aoughwl\~http](https://nimble.eu.org/pkg/nimony~aoughwl~http.md): Transport-free HTTP helpers for nimony: headers, URL/query/form codecs, request parsing, typed methods and status codes, response building, chunked-transfer codec. No socket loop — backs any transpor… (Nimony)
 - [nimony\~aoughwl\~net](https://nimble.eu.org/pkg/nimony~aoughwl~net.md): A stdlib-style network API for nimony built on tcp — the middle of the tcp to net to serve stack. Wraps raw handles in a Socket with an Ipv4Address/Endpoint model, a buffered line reader, and connect… (Nimony)

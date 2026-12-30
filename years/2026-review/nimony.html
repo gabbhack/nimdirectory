@@ -112,85 +112,85 @@
       <span>From the READMEs</span>
     </nav>
     <div class="rv-examples"><section class="rv-example" id="example-breeze">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~breeze.md">breeze</a></h3><p>A route reads an integer from the query string, looks up the user and returns JSON.</p></div><pre><code><span class="hljs-keyword">proc</span> getUser(x: <span class="hljs-type">Exchange</span>) <span class="hljs-meta">{.passive.}</span> =
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~breeze.md">breeze</a></h3><p>A route reads an integer from the query string, looks up the user and returns JSON.</p></div><pre><code><span class="hljs-keyword">proc</span> getUser(x: <span class="hljs-type">Exchange</span>) <span class="hljs-meta">{.passive.}</span> =
   <span class="hljs-keyword">let</span> id = <span class="hljs-type">Query</span>[<span class="hljs-type">int</span>](name: <span class="hljs-string">&quot;id&quot;</span>).get(x)
   <span class="hljs-keyword">let</span> db = x.resolve(kDb)
   <span class="hljs-keyword">let</span> u = db.query(users).where(users.id == id).findOne(<span class="hljs-type">User</span>, db)
   x.<mark>respondJson</mark>(u)</code></pre></section><section class="rv-example" id="example-http">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~http.md">http</a></h3><p>The HTTP helpers in aoughwl/std can parse a request without opening a socket.</p></div><blockquote>“parseRequest is a pure string→Request parse. Consolidates what Nim 2 splits across std/httpcore and std/uri.”</blockquote></section><section class="rv-example" id="example-net">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~net.md">net</a></h3><p>The socket library in aoughwl/std has separate calls for reading a line, a fixed number of bytes or the whole stream.</p></div><pre><code><mark>recv(sock, maxBytes)</mark>
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~http.md">http</a></h3><p>The HTTP helpers in aoughwl/std can parse a request without opening a socket.</p></div><blockquote>“parseRequest is a pure string→Request parse. Consolidates what Nim 2 splits across std/httpcore and std/uri.”</blockquote></section><section class="rv-example" id="example-net">
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~net.md">net</a></h3><p>The socket library in aoughwl/std has separate calls for reading a line, a fixed number of bytes or the whole stream.</p></div><pre><code><mark>recv(sock, maxBytes)</mark>
 readAll
 <span class="hljs-type">BufferedSocket</span>
 recvLine</code></pre></section><section class="rv-example" id="example-pulse">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~pulse.md">pulse</a></h3><p>When the room goes quiet, <code>recv</code> can suspend the chat handler. Other tasks keep running while it waits for a message.</p></div><pre><code><span class="hljs-keyword">proc</span> onChat(s: <span class="hljs-type">Session</span>) <mark>{.passive.}</mark> =
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~pulse.md">pulse</a></h3><p>When the room goes quiet, <code>recv</code> can suspend the chat handler. Other tasks keep running while it waits for a message.</p></div><pre><code><span class="hljs-keyword">proc</span> onChat(s: <span class="hljs-type">Session</span>) <mark>{.passive.}</mark> =
   <span class="hljs-keyword">discard</span> s.join(<span class="hljs-string">&quot;lobby&quot;</span>)
   <span class="hljs-keyword">var</span> msg = <span class="hljs-string">&quot;&quot;</span>
   <span class="hljs-keyword">while</span> <span class="hljs-literal">true</span>:
     <span class="hljs-keyword">let</span> k = s.recv(msg)
     <span class="hljs-keyword">if</span> k == kClose: <span class="hljs-keyword">break</span>
     <span class="hljs-keyword">discard</span> s.publish(<span class="hljs-string">&quot;lobby&quot;</span>, k, msg)</code></pre></section><section class="rv-example" id="example-serve">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~serve.md">serve</a></h3><p>The HTTP server in aoughwl/std calls a handler for each request. This one always replies with the same greeting.</p></div><pre><code><span class="hljs-keyword">import</span> serve
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~serve.md">serve</a></h3><p>The HTTP server in aoughwl/std calls a handler for each request. This one always replies with the same greeting.</p></div><pre><code><span class="hljs-keyword">import</span> serve
 
 serve(<span class="hljs-number">8080</span>, <span class="hljs-keyword">proc</span>(req: <span class="hljs-type">Request</span>): <span class="hljs-type">Response</span> <span class="hljs-meta">{.closure.}</span> =
   <mark>ok</mark>(<span class="hljs-string">&quot;hello&quot;</span>))</code></pre></section><section class="rv-example" id="example-stratus">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~stratus.md">stratus</a></h3><p>The health check is a passive procedure. Its response is just two letters.</p></div><pre><code><span class="hljs-keyword">import</span> stratus
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~stratus.md">stratus</a></h3><p>The health check is a passive procedure. Its response is just two letters.</p></div><pre><code><span class="hljs-keyword">import</span> stratus
 
 <span class="hljs-keyword">proc</span> health(x: <span class="hljs-type">Exchange</span>) <mark>{.passive.}</mark> =
   x.respond(text(<span class="hljs-string">&quot;ok&quot;</span>))</code></pre></section><section class="rv-example" id="example-tcp">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~tcp.md">tcp</a></h3><p>This module in aoughwl/std exposes operating system sockets directly. The caller supplies the buffers.</p></div><blockquote>“Binds directly to the platform socket API (POSIX / Winsock), hands you raw TcpHandles and caller-owned buffers, and reports failures as status codes, not exceptions.”</blockquote></section><section class="rv-example" id="example-tls">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~tls.md">tls</a></h3><p>One call resolves the host, connects to it and completes the TLS handshake. Now part of aoughwl/std.</p></div><pre><code><span class="hljs-keyword">import</span> net, tls
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~tcp.md">tcp</a></h3><p>This module in aoughwl/std exposes operating system sockets directly. The caller supplies the buffers.</p></div><blockquote>“Binds directly to the platform socket API (POSIX / Winsock), hands you raw TcpHandles and caller-owned buffers, and reports failures as status codes, not exceptions.”</blockquote></section><section class="rv-example" id="example-tls">
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~tls.md">tls</a></h3><p>One call resolves the host, connects to it and completes the TLS handshake. Now part of aoughwl/std.</p></div><pre><code><span class="hljs-keyword">import</span> net, tls
 
 <span class="hljs-keyword">var</span> ctx = newTlsClientContext(verify = <span class="hljs-literal">true</span>)
 <span class="hljs-keyword">var</span> c = <mark>connectTls</mark>(ctx, <span class="hljs-string">&quot;example.com&quot;</span>, <span class="hljs-number">443</span>)</code></pre></section><section class="rv-example" id="example-tsuru">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~planetis-m~tsuru.md">tsuru</a></h3><p>The WebSocket client calls <code>recv</code> in sequence. A timeout returns <code>None</code> and leaves the connection open.</p></div><pre><code><span class="hljs-keyword">case</span> <mark>ws.recv()</mark>
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~planetis-m~tsuru.md">tsuru</a></h3><p>The WebSocket client calls <code>recv</code> in sequence. A timeout returns <code>None</code> and leaves the connection open.</p></div><pre><code><span class="hljs-keyword">case</span> <mark>ws.recv()</mark>
 <span class="hljs-keyword">of</span> <span class="hljs-type">Some</span>(message): echo message.data
 <span class="hljs-keyword">of</span> <span class="hljs-type">None</span>(): echo <span class="hljs-string">&quot;Receive deadline expired&quot;</span></code></pre></section><section class="rv-example" id="example-ws">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~ws.md">ws</a></h3><p>The server upgrades a connected socket to WebSocket and echoes each message back. Now part of aoughwl/std.</p></div><pre><code><span class="hljs-keyword">var</span> conn = <mark>acceptWebSocket</mark>(sock)
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~ws.md">ws</a></h3><p>The server upgrades a connected socket to WebSocket and echoes each message back. Now part of aoughwl/std.</p></div><pre><code><span class="hljs-keyword">var</span> conn = <mark>acceptWebSocket</mark>(sock)
 <span class="hljs-keyword">var</span> msg: <span class="hljs-type">WsMessage</span>
 <span class="hljs-keyword">while</span> conn.receive(msg):
   <span class="hljs-keyword">if</span> msg.opcode == opClose: <span class="hljs-keyword">break</span>
   <span class="hljs-keyword">discard</span> conn.sendText(<span class="hljs-string">&quot;echo: &quot;</span> &amp; msg.data)</code></pre></section><section class="rv-example" id="example-compress">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~compress.md">compress</a></h3><p>The same string interface supports gzip, Brotli and Zstandard. Now part of aoughwl/std.</p></div><pre><code><span class="hljs-keyword">import</span> compress
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~compress.md">compress</a></h3><p>The same string interface supports gzip, Brotli and Zstandard. Now part of aoughwl/std.</p></div><pre><code><span class="hljs-keyword">import</span> compress
 
 <span class="hljs-keyword">let</span> gz = gzipCompress(<span class="hljs-string">&quot;...&quot;</span>)
 <span class="hljs-keyword">let</span> back = <mark>gzipDecompress</mark>(gz)
 <span class="hljs-keyword">let</span> br = brotliCompress(<span class="hljs-string">&quot;...&quot;</span>)
 <span class="hljs-keyword">let</span> zs = zstdCompress(<span class="hljs-string">&quot;...&quot;</span>)</code></pre></section><section class="rv-example" id="example-jot">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~jot.md">jot</a></h3><p>This JSON constructor builds a nested value on top of the standard library’s NIF buffer.</p></div><pre><code><span class="hljs-keyword">let</span> doc = <mark>%*</mark>{
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~jot.md">jot</a></h3><p>This JSON constructor builds a nested value on top of the standard library’s NIF buffer.</p></div><pre><code><span class="hljs-keyword">let</span> doc = <mark>%*</mark>{
   <span class="hljs-string">&quot;service&quot;</span>: <span class="hljs-string">&quot;billing&quot;</span>,
   <span class="hljs-string">&quot;retries&quot;</span>: <span class="hljs-number">3</span>,
   <span class="hljs-string">&quot;endpoints&quot;</span>: [<span class="hljs-string">&quot;/invoices&quot;</span>, <span class="hljs-string">&quot;/payments&quot;</span>],
 }
 echo $doc</code></pre></section><section class="rv-example" id="example-lattice">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~lattice.md">lattice</a></h3><p>JSON, TOML, YAML and TOON share one NIF token buffer. For compatible data, <code>asJson</code> reads the same bytes without making a copy.</p></div><pre><code><span class="hljs-keyword">import</span> lattice/json
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~lattice.md">lattice</a></h3><p>JSON, TOML, YAML and TOON share one NIF token buffer. For compatible data, <code>asJson</code> reads the same bytes without making a copy.</p></div><pre><code><span class="hljs-keyword">import</span> lattice/json
 
 <span class="hljs-keyword">let</span> j = <mark>asJson(root)</mark>
 echo j{<span class="hljs-string">&quot;server&quot;</span>}{<span class="hljs-string">&quot;port&quot;</span>}.getInt</code></pre></section><section class="rv-example" id="example-sersir">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~gabbhack~sersir.md">sersir</a></h3><p>An alias lets a model accept <code>name</code> as input for <code>firstName</code>. The model also supplies a default for missing visits.</p></div><pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">User</span> <mark>{.serde.}</mark> = <span class="hljs-keyword">object</span>
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~gabbhack~sersir.md">sersir</a></h3><p>An alias lets a model accept <code>name</code> as input for <code>firstName</code>. The model also supplies a default for missing visits.</p></div><pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">User</span> <mark>{.serde.}</mark> = <span class="hljs-keyword">object</span>
   firstName <span class="hljs-meta">{.aliases(&quot;name&quot;).}</span>: <span class="hljs-type">string</span>
   visits <span class="hljs-meta">{.defaultValue: 0.}</span>: <span class="hljs-type">int</span></code></pre></section><section class="rv-example" id="example-sersir_json">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~gabbhack~sersir_json.md">sersir_json</a></h3><p>A borrowed string is a range in the JSON document. The document resolves that range when the program reads the name.</p></div><pre><code><span class="hljs-keyword">let</span> doc = <mark>fromJsonBorrowed</mark>(input, <span class="hljs-type">User</span>[<span class="hljs-type">TextSpan</span>])
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~gabbhack~sersir_json.md">sersir_json</a></h3><p>A borrowed string is a range in the JSON document. The document resolves that range when the program reads the name.</p></div><pre><code><span class="hljs-keyword">let</span> doc = <mark>fromJsonBorrowed</mark>(input, <span class="hljs-type">User</span>[<span class="hljs-type">TextSpan</span>])
 assert doc[doc.value.firstName] == <span class="hljs-string">&quot;Ada&quot;</span></code></pre></section><section class="rv-example" id="example-sersir_msgpack">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~gabbhack~sersir_msgpack.md">sersir_msgpack</a></h3><p>A packet carries a name and a byte sequence. The round trip checks that both survive the conversion.</p></div><pre><code><span class="hljs-keyword">let</span> bytes = toMsgPack(packet)
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~gabbhack~sersir_msgpack.md">sersir_msgpack</a></h3><p>A packet carries a name and a byte sequence. The round trip checks that both survive the conversion.</p></div><pre><code><span class="hljs-keyword">let</span> bytes = toMsgPack(packet)
 <span class="hljs-keyword">let</span> row = <mark>fromMsgPack</mark>(bytes, <span class="hljs-type">Packet</span>[<span class="hljs-type">string</span>, <span class="hljs-type">seq</span>[byte]])
 assert row.name == <span class="hljs-string">&quot;Ada&quot;</span> <span class="hljs-keyword">and</span> row.raw == packet.raw</code></pre></section><section class="rv-example" id="example-tome">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~tome.md">tome</a></h3><p>A NIF plugin checks the TOML literal during compilation. The server starts with the values already parsed.</p></div><pre><code><span class="hljs-keyword">let</span> defaults = <mark>toml</mark><span class="hljs-string">&quot;&quot;&quot;
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~tome.md">tome</a></h3><p>A NIF plugin checks the TOML literal during compilation. The server starts with the values already parsed.</p></div><pre><code><span class="hljs-keyword">let</span> defaults = <mark>toml</mark><span class="hljs-string">&quot;&quot;&quot;
 [server]
 host = &quot;0.0.0.0&quot;
 port = 9000
 &quot;&quot;&quot;</span></code></pre></section><section class="rv-example" id="example-yurt">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~yurt.md">yurt</a></h3><p>A YAML literal sets the server defaults. The parser accepts a subset of YAML 1.2 intended for configuration files.</p></div><pre><code><span class="hljs-keyword">let</span> defaults = <mark>yaml</mark><span class="hljs-string">&quot;&quot;&quot;
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~yurt.md">yurt</a></h3><p>A YAML literal sets the server defaults. The parser accepts a subset of YAML 1.2 intended for configuration files.</p></div><pre><code><span class="hljs-keyword">let</span> defaults = <mark>yaml</mark><span class="hljs-string">&quot;&quot;&quot;
 server:
   host: 0.0.0.0
   port: 9000
 &quot;&quot;&quot;</span></code></pre></section><section class="rv-example" id="example-aowlui">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~aowlui.md">aowlui</a></h3><p>The port kept all 1,739 CSS declarations. Comparing selectors caught a missing space that changed which elements a rule matched.</p></div><pre><code>.owner .part     /* descendant */
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~aowlui.md">aowlui</a></h3><p>The port kept all 1,739 CSS declarations. Comparing selectors caught a missing space that changed which elements a rule matched.</p></div><pre><code>.owner .part     /* descendant */
 <mark>.owner.part</mark>      /* both classes on one element */</code></pre></section><section class="rv-example" id="example-css">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~css.md">css</a></h3><p>The CSS validator catches the missing third argument to <code>clamp</code> before the stylesheet reaches a browser.</p></div><pre><code><span class="hljs-keyword">import</span> css
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~css.md">css</a></h3><p>The CSS validator catches the missing third argument to <code>clamp</code> before the stylesheet reaches a browser.</p></div><pre><code><span class="hljs-keyword">import</span> css
 
 <mark>validateValue</mark>(<span class="hljs-string">&quot;width&quot;</span>, <span class="hljs-string">&quot;clamp(1rem, 2vw)&quot;</span>).error
 <span class="hljs-comment"># &quot;clamp() expects 3 arguments, got 2&quot;</span></code></pre></section><section class="rv-example" id="example-docs">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~docs.md">docs</a></h3><p>Each page in this documentation site is a module. Its exported procedure returns a tree of HTML elements.</p></div><pre><code>nav.aowl
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~docs.md">docs</a></h3><p>Each page in this documentation site is a module. Its exported procedure returns a tree of HTML elements.</p></div><pre><code>nav.aowl
 layout.aowl
 main.aowl
 <mark>pages/</mark>
@@ -198,67 +198,67 @@ main.aowl
   nimony/…
   backends/…
   stdlib/…</code></pre></section><section class="rv-example" id="example-folio">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~folio.md">folio</a></h3><p>One site definition can supply a live router or generate static HTML. A compile flag selects the static build.</p></div><pre><code><span class="hljs-keyword">when</span> <mark>defined(folioStatic)</mark>:
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~folio.md">folio</a></h3><p>One site definition can supply a live router or generate static HTML. A compile flag selects the static build.</p></div><pre><code><span class="hljs-keyword">when</span> <mark>defined(folioStatic)</mark>:
   <span class="hljs-keyword">import</span> folio/build
   <span class="hljs-keyword">let</span> report = writeSite(site())</code></pre></section><section class="rv-example" id="example-html">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~html.md">html</a></h3><p>The HTML registry knows that <code>href</code> belongs on a link. The same attribute on a <code>div</code> fails the check.</p></div><pre><code><span class="hljs-keyword">import</span> html
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~html.md">html</a></h3><p>The HTML registry knows that <code>href</code> belongs on a link. The same attribute on a <code>div</code> fails the check.</p></div><pre><code><span class="hljs-keyword">import</span> html
 
 <mark>isAttribute</mark>(<span class="hljs-string">&quot;a&quot;</span>, <span class="hljs-string">&quot;href&quot;</span>)   <span class="hljs-comment"># true</span>
 isAttribute(<span class="hljs-string">&quot;div&quot;</span>, <span class="hljs-string">&quot;href&quot;</span>) <span class="hljs-comment"># false</span></code></pre></section><section class="rv-example" id="example-web">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~web.md">web</a></h3><p>A style block lives beside its HTML. The renderer gives the block its own CSS class.</p></div><pre><code><span class="hljs-keyword">let</span> page = web:
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~web.md">web</a></h3><p>A style block lives beside its HTML. The renderer gives the block its own CSS class.</p></div><pre><code><span class="hljs-keyword">let</span> page = web:
   box:
     <mark>style:</mark>
       color: red
       padding: <span class="hljs-number">10</span>.px <span class="hljs-number">20</span>.px
     h1 <span class="hljs-string">&quot;Hello, nimony&quot;</span></code></pre></section><section class="rv-example" id="example-glyph">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~glyph.md">glyph</a></h3><p>The generator keeps its state between calls so version 7 UUIDs can sort in time order.</p></div><pre><code><span class="hljs-keyword">var</span> gen = initV7Generator()
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~glyph.md">glyph</a></h3><p>The generator keeps its state between calls so version 7 UUIDs can sort in time order.</p></div><pre><code><span class="hljs-keyword">var</span> gen = initV7Generator()
 <span class="hljs-keyword">case</span> <mark>newV7(gen)</mark>
 <span class="hljs-keyword">of</span> <span class="hljs-type">Ok</span>(id):
   echo $id
   echo version(id)    <span class="hljs-comment"># uv7</span>
 <span class="hljs-keyword">of</span> <span class="hljs-type">Err</span>(e):
   echo e.message</code></pre></section><section class="rv-example" id="example-loam">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~loam.md">loam</a></h3><p>A schema assigns types and defaults to environment variables before the application reads them.</p></div><pre><code><span class="hljs-keyword">import</span> loam/schema
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~loam.md">loam</a></h3><p>A schema assigns types and defaults to environment variables before the application reads them.</p></div><pre><code><span class="hljs-keyword">import</span> loam/schema
 
 <span class="hljs-keyword">var</span> builder = newSchema()
 <span class="hljs-keyword">let</span> portKey = <mark>builder.port</mark>(<span class="hljs-string">&quot;PORT&quot;</span>, default = <span class="hljs-number">8080&#x27;u16</span>)
 <span class="hljs-keyword">let</span> debugKey = builder.boolean(<span class="hljs-string">&quot;DEBUG&quot;</span>, default = <span class="hljs-literal">false</span>)</code></pre></section><section class="rv-example" id="example-obfuscate">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~aoughwl~obfuscate.md">obfuscate</a></h3><p>The author uses compiler data to test how much a program analysis tool depends on names.</p></div><blockquote>“It works entirely on the compiler&#39;s own IR — parsed or typed NIF/AIF — and never on source text.”</blockquote></section><section class="rv-example" id="example-smartcli">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~planetis-m~smartcli.md">smartcli</a></h3><p>A command’s help text defines its argument parser. The result exposes the selected command, options and arguments as fields.</p></div><pre><code>echo options.input
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~aoughwl~obfuscate.md">obfuscate</a></h3><p>The author uses compiler data to test how much a program analysis tool depends on names.</p></div><blockquote>“It works entirely on the compiler&#39;s own IR — parsed or typed NIF/AIF — and never on source text.”</blockquote></section><section class="rv-example" id="example-smartcli">
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~planetis-m~smartcli.md">smartcli</a></h3><p>A command’s help text defines its argument parser. The result exposes the selected command, options and arguments as fields.</p></div><pre><code>echo options.input
 echo options.output
 echo options.verbose
 echo <mark>options.command</mark>
 echo options.mode</code></pre></section><section class="rv-example" id="example-tide">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~tide.md">tide</a></h3><p>The first operation doubles a successful result. The second replaces a failed result with a fallback value.</p></div><pre><code><span class="hljs-keyword">let</span> doubled = ok[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>](<span class="hljs-number">21</span>).map(<span class="hljs-keyword">proc</span> (v: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> = v * <span class="hljs-number">2</span>)
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~tide.md">tide</a></h3><p>The first operation doubles a successful result. The second replaces a failed result with a fallback value.</p></div><pre><code><span class="hljs-keyword">let</span> doubled = ok[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>](<span class="hljs-number">21</span>).map(<span class="hljs-keyword">proc</span> (v: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> = v * <span class="hljs-number">2</span>)
 <span class="hljs-keyword">let</span> fallback = err[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>](<span class="hljs-string">&quot;nope&quot;</span>).<mark>orElse</mark>(ok[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>](<span class="hljs-number">7</span>))</code></pre></section><section class="rv-example" id="example-vessel">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~vessel.md">vessel</a></h3><p>Each request gets its own child resolver. The application can check its service graph before serving requests.</p></div><pre><code><span class="hljs-keyword">let</span> r = resolver(g).child()
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~vessel.md">vessel</a></h3><p>Each request gets its own child resolver. The application can check its service graph before serving requests.</p></div><pre><code><span class="hljs-keyword">let</span> r = resolver(g).child()
 <span class="hljs-keyword">let</span> users = r.need(kUsers)
 <span class="hljs-keyword">discard</span> <mark>seal(g)</mark></code></pre></section><section class="rv-example" id="example-aegis">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~aegis.md">aegis</a></h3><p>A role can grant permission to read and update posts while leaving deletion off limits.</p></div><pre><code>assert acl.can(p, <span class="hljs-string">&quot;posts.update&quot;</span>)
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~aegis.md">aegis</a></h3><p>A role can grant permission to read and update posts while leaving deletion off limits.</p></div><pre><code>assert acl.can(p, <span class="hljs-string">&quot;posts.update&quot;</span>)
 assert acl.can(p, <span class="hljs-string">&quot;posts.read&quot;</span>)
 assert <span class="hljs-keyword">not</span> acl.can(p, <mark>&quot;posts.delete&quot;</mark>)</code></pre></section><section class="rv-example" id="example-anchor">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~anchor.md">anchor</a></h3><p>This request handler reads a visitor’s theme preference from a cookie.</p></div><pre><code><span class="hljs-keyword">proc</span> remember(x: <span class="hljs-type">Exchange</span>) <span class="hljs-meta">{.passive.}</span> =
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~anchor.md">anchor</a></h3><p>This request handler reads a visitor’s theme preference from a cookie.</p></div><pre><code><span class="hljs-keyword">proc</span> remember(x: <span class="hljs-type">Exchange</span>) <span class="hljs-meta">{.passive.}</span> =
   <span class="hljs-keyword">let</span> jar = <mark>cookies(x)</mark>
   <span class="hljs-keyword">let</span> theme = jar.get(<span class="hljs-string">&quot;theme&quot;</span>)</code></pre></section><section class="rv-example" id="example-helm">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~helm.md">helm</a></h3><p>A server-side session remembers how many times a visitor has called a route.</p></div><pre><code><span class="hljs-keyword">proc</span> counter(x: <span class="hljs-type">Exchange</span>) <span class="hljs-meta">{.passive.}</span> =
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~helm.md">helm</a></h3><p>A server-side session remembers how many times a visitor has called a route.</p></div><pre><code><span class="hljs-keyword">proc</span> counter(x: <span class="hljs-type">Exchange</span>) <span class="hljs-meta">{.passive.}</span> =
   <span class="hljs-keyword">let</span> s = <mark>sessionOf(x)</mark>
   <span class="hljs-keyword">let</span> n = s.getInt(<span class="hljs-string">&quot;n&quot;</span>, <span class="hljs-number">0</span>) + <span class="hljs-number">1</span>
   s.putInt(<span class="hljs-string">&quot;n&quot;</span>, n)
   x.respond(text($n))</code></pre></section><section class="rv-example" id="example-oath">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~oath.md">oath</a></h3><p>An access check returns a principal on success or an error. The caller handles both outcomes explicitly.</p></div><pre><code><span class="hljs-keyword">case</span> <mark>verifyAccess</mark>(token.token, key, cfg, now)
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~oath.md">oath</a></h3><p>An access check returns a principal on success or an error. The caller handles both outcomes explicitly.</p></div><pre><code><span class="hljs-keyword">case</span> <mark>verifyAccess</mark>(token.token, key, cfg, now)
 <span class="hljs-keyword">of</span> <span class="hljs-type">Ok</span>(p): <span class="hljs-keyword">discard</span>
 <span class="hljs-keyword">of</span> <span class="hljs-type">Err</span>(e): <span class="hljs-keyword">discard</span></code></pre></section><section class="rv-example" id="example-sigil">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~sigil.md">sigil</a></h3><p>The example builds a set of token claims that identifies the issuer, subject, audience and expiry time.</p></div><pre><code><span class="hljs-keyword">let</span> claims = %*{
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~sigil.md">sigil</a></h3><p>The example builds a set of token claims that identifies the issuer, subject, audience and expiry time.</p></div><pre><code><span class="hljs-keyword">let</span> claims = %*{
   <span class="hljs-string">&quot;iss&quot;</span>: <span class="hljs-string">&quot;example-api&quot;</span>,
   <span class="hljs-string">&quot;sub&quot;</span>: <span class="hljs-string">&quot;user-1&quot;</span>,
   <span class="hljs-string">&quot;aud&quot;</span>: <span class="hljs-string">&quot;example-web&quot;</span>,
   <mark>&quot;exp&quot;</mark>: <span class="hljs-type">int</span>(now + <span class="hljs-number">900</span>)
 }</code></pre></section><section class="rv-example" id="example-dokime">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~planetis-m~dokime.md">dokime</a></h3><p>The compiler checks a query against SQLite. The selected columns become named fields, with types taken from the database.</p></div><pre><code><span class="hljs-keyword">let</span> db = connect(<span class="hljs-string">&quot;myapp.db&quot;</span>)
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~planetis-m~dokime.md">dokime</a></h3><p>The compiler checks a query against SQLite. The selected columns become named fields, with types taken from the database.</p></div><pre><code><span class="hljs-keyword">let</span> db = connect(<span class="hljs-string">&quot;myapp.db&quot;</span>)
 <span class="hljs-keyword">let</span> row = query(db, <span class="hljs-string">&quot;SELECT id, name FROM users WHERE id = ?&quot;</span>, <span class="hljs-number">42&#x27;i64</span>)
 echo row.id    <span class="hljs-comment"># int64</span>
 echo <mark>row.name</mark>  <span class="hljs-comment"># string</span></code></pre></section><section class="rv-example" id="example-siphon">
-    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/53eeb4cea7ae9344294865518d17b0467e82fd8c/pkg/nimony~nim-nation~siphon.md">siphon</a></h3><p>One schema defines the user model and the database columns. It records which fields must be unique and which can be null.</p></div><pre><code><mark>schema</mark> users:
+    <div><h3><a href="https://github.com/gabbhack/nimdirectory/blob/6d43e8ac288866c68f464b6c002d2adbdcc36f9b/pkg/nimony~nim-nation~siphon.md">siphon</a></h3><p>One schema defines the user model and the database columns. It records which fields must be unique and which can be null.</p></div><pre><code><mark>schema</mark> users:
   model <span class="hljs-type">User</span>
   id         increments
   email      text unique
@@ -269,12 +269,12 @@ echo <mark>row.name</mark>  <span class="hljs-comment"># string</span></code></p
     <div class="rv-note">Projects grouped by their main use. <a href="/nimony/">Browse projects →</a></div>
   </section>
       <div class="rv-links"><details><summary>Data sources and methodology</summary><p>Calendar totals use UTC dates and compare the same span of each year. GitHub releases count once per repository and tag, including prereleases. History can be incomplete. 326 repositories published releases in this period.</p>
-    <p>These <a href="/review-2026.json">figures</a> are fixed at the <a href="https://github.com/gabbhack/nimdirectory/tree/53eeb4cea7ae9344294865518d17b0467e82fd8c">Dec 25, 2026 publication at 06:47 UTC</a>. The full report updates separately. Registration dates come from the <a href="https://github.com/nim-lang/packages">Nimble registry</a>. Declared requirements alone cannot establish build compatibility.</p></details>
+    <p>These <a href="/review-2026.json">figures</a> are fixed at the <a href="https://github.com/gabbhack/nimdirectory/tree/6d43e8ac288866c68f464b6c002d2adbdcc36f9b">Dec 25, 2026 publication at 06:47 UTC</a>. The full report updates separately. Registration dates come from the <a href="https://github.com/nim-lang/packages">Nimble registry</a>. Declared requirements alone cannot establish build compatibility.</p></details>
       <div>Download <a href="/years/2026-review.pdf">PDF</a> · <a href="/years/2026-review.csv" download>CSV</a></div></div></article>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 06:28 UTC</span>
+        <span>Index updated 2026-12-30 10:35 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

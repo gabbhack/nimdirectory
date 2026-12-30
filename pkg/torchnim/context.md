@@ -149,7 +149,7 @@ em matmul grande e alinhado; tnCudaMatmul não muda de precisão),
 medido na T4 (examples/wmma_cache_bench.cu, erro máx vs float32
 ≤ 2,3e-4): 1024×1024 WMMA ~7.500 GFLOPS, com cache de pesos
 ~8.300 GFLOPS; 2048×2048 com cache ~10.700 GFLOPS (float32
-comum: ~450–490). Uso no megakernel é a próxima fatia GPU.
+comum: ~450–490). WMMA também dentro do megakernel (abaixo).
 
 - GPT decoder-only (torchnim/transformer, estilo nanoGPT) treinando
 Dom Casmurro em nível de caractere (381.456 caracteres, vocabulário 95,
@@ -259,7 +259,19 @@ protobuf escrito à mão em Nim puro, 11 testes de ida-e-volta com erro
 Megakernel flash: atenção com softmax online e recompute no
 backward, sem materializar probs [B,H,T,T] — guarda só (max, soma)
 por linha; no config maior (B32/H8/T256) isso corta 64 MiB/camada de
-ativações para 0,5 MiB. Matmul do megakernel em FP16 (tiles half, FMA half2, acumulador f32): loss step50 1,1435 vs 1,1361 f32 (0,65%), 0,054 s/step na T4 — sem ganho de velocidade medido, ganho é memória de tile. WMMA tensor-core fica para depois.
+ativações para 0,5 MiB. WMMA no megakernel: matmul das fases em
+tensor cores FP16 (staging f32→half em shared, acumulador f32; tile
+128×128 com tiles bastantes, 64×128 + split-K atômico nos dW, variante
+ragged p/ vocab não alinhado, fallback half2 fora do dispatch), medido
+isolado nos shapes reais (examples/mega_wmma_bench.cu, T4, grid
+residente): matmul/step 20,8 → 4,5 ms (config v1) e 91,1 → 26,2 ms
+(config maior), erro RMS relativo vs f32 ~2,8e-4 (half2: ~3,5e-4).
+Integrado e validado na mesma sessão T4: test_mega_cuda verde nas
+duas configs, loss step50 1,1435 → 1,1360 (f32: 1,1361),
+0,051 → 0,041 s/step (grid cooperativo 80 mantido com
+launch_bounds(256,2)); gpt_mega 200 steps: validação 3,088 →
+2,758. Ressalva: split-K usa atomicAdd no gradiente, ordem de soma
+não determinística entre execuções.
 BitLinear no transformer: initGPT(..., bitLinear = true) roda os
 Linears dos blocos ternários 1,58-bit com STE; no teste de padrão,
 loss 0,0050 vs 0,0031 do float (150 steps).

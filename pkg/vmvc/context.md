@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [vmvc](https://nimble.eu.org/pkg/vmvc.md) | Selected | — | >= 0.18.1 | MIT | 2020-09-09 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | command | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | command | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-30 | 0
 [docopt](https://nimble.eu.org/pkg/docopt.md) | command | v0.6.7 | >= 0.20.0 | MIT | 2023-09-18 | 28
 [clay\_board\_style\_system](https://nimble.eu.org/pkg/clay_board_style_system.md) | gui | v0.10.0 | >= 2.2.0 | Apache-2.0 | 2026-12-21 | 0
 

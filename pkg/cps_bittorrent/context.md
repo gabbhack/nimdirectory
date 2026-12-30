@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | v1.2.3 | >= 2.0.0 | MIT | 2026-12-29 | 0
-[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 1
+[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 1
 [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md) | #networking | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [libp2pdht](https://nimble.eu.org/pkg/libp2pdht.md) | #networking | v0.6.4 | >= 2.2.4 & < 3.0.0 | Apache-2.0 | 2026-08-03 | 0
 

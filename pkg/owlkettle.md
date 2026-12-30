@@ -20,7 +20,7 @@ Nimble: `nimble install owlkettle` · Atlas: `atlas use owlkettle`
 - Development manifest: 3.1.0
 - Requires Nim: >= 1.6.0
 - Last commit date: 2026-09-14
-- Stars: 464
+- Stars: 465
 - Documentation: unavailable
 
 Tags: [framework](https://nimble.eu.org/categories/framework.md), [dsl](https://nimble.eu.org/categories/dsl.md), [gui](https://nimble.eu.org/categories/gui.md), [ui](https://nimble.eu.org/categories/ui.md), [gtk](https://nimble.eu.org/categories/gtk.md)

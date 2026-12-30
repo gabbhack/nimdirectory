@@ -4,4 +4,4 @@
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.1.6 · Nim >= 2.0.0
+- [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.1.7 · Nim >= 2.0.0

@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [vier](https://nimble.eu.org/pkg/vier.md) | Selected | — | >= 2.0.0 | GPL-3.0-or-later | — | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #editor | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-30 | 0
 [ned](https://nimble.eu.org/pkg/ned.md) | #editor | v6.60.1 | >= 2.2.0 | MIT | 2026-12-25 | 0
 [nimo](https://nimble.eu.org/pkg/nimo.md) | #editor | v0.2.0 | >= 2.0.0 | MIT | 2026-09-25 | 0
 

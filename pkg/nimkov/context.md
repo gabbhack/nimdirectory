@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimkov](https://nimble.eu.org/pkg/nimkov.md) | Selected | 1.2.3 | >= 0.20.0 | MIT | 2024-06-12 | 0
-[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-30 | 0
 [fpdf](https://nimble.eu.org/pkg/fpdf.md) | #generator | — | >= 2.0.0 | MIT | 2026-03-24 | 0
 [booyaka](https://nimble.eu.org/pkg/booyaka.md) | #generator | — | >= 2.0.0 | AGPL-3.0-or-later | 2026-11-21 | 0
 

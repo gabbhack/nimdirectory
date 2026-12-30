@@ -15,9 +15,9 @@ Nimble: `nimble install cps_http` · Atlas: `atlas use cps_http`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v2.1.7
-- Latest tag: v2.1.7
-- Development manifest: 2.1.7
+- Stable release: v2.1.8
+- Latest tag: v2.1.8
+- Development manifest: 2.1.8
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-12-30
 - Stars: 3
@@ -30,9 +30,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
-- [https&#58;//github.com/gabearro/cps-runtime == 2.1.6](https://nimble.eu.org/pkg/cps_runtime.md)
-- [https&#58;//github.com/gabearro/cps-tls == 2.1.6](https://nimble.eu.org/pkg/cps_tls.md)
-- [https&#58;//github.com/gabearro/cps-quic == 2.1.6](https://nimble.eu.org/pkg/cps_quic.md)
+- [https&#58;//github.com/gabearro/cps-runtime == 2.1.7](https://nimble.eu.org/pkg/cps_runtime.md)
+- [https&#58;//github.com/gabearro/cps-tls == 2.1.7](https://nimble.eu.org/pkg/cps_tls.md)
+- [https&#58;//github.com/gabearro/cps-quic == 2.1.7](https://nimble.eu.org/pkg/cps_quic.md)
 - [checksums >= 0.2.2](https://nimble.eu.org/pkg/checksums.md)
 - [zippy >= 0.10.0](https://nimble.eu.org/pkg/zippy.md)
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_http](https://nimble.eu.org/pkg/cps_http.md) | Selected | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 1
+[cps\_http](https://nimble.eu.org/pkg/cps_http.md) | Selected | v2.1.8 | >= 2.0.0 | MIT | 2026-12-30 | 1
 [vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-29 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-30 | 0
@@ -91,6 +91,12 @@ separate CPUs in the same Linux VM on Apple Silicon. This adapter sent
 See the test setup, two-host results and per-run data
 for network latency, CPU cost and the slowest requests.
 
+With CPS HTTP 2.1.8 on two Linux VMs
+and 512 connections, the current adapter served 75,217 GETs/s
+and 69,451 POSTs/s. The corresponding p99 latencies were
+38.30 ms and 38.62 ms. These medians cover 12 runs and include network
+transit and a current Date header in each 75-byte response.
+
 Features
 
 Client
@@ -112,6 +118,8 @@ Client
 Server
 
 - HTTP/1.1 and HTTP/2, plus HTTP/3 foundations
+
+- Optional idle connection handoff for stateless plain HTTP/1 workers
 
 - Sinatra-style routing DSL
 
@@ -137,7 +145,7 @@ Requirements
 
 Install
 
-nimble install https://github.com/gabearro/cps-http@2.1.7
+nimble install https://github.com/gabearro/cps-http@2.1.8
 
 HTTPS client
 

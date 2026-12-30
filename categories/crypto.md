@@ -1,6 +1,6 @@
 # crypto packages
 
-59 packages · 15 active GitHub repositories in 90 days · 2026-12-30 UTC
+60 packages · 16 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -53,6 +53,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim\_cryptkit](https://nimble.eu.org/pkg/nim_cryptkit.md): Nim's General Cryptography Library · Nim >= 2.2.12
 - [sha3](https://nimble.eu.org/pkg/sha3.md): sha3 - cryptographic hash function
 - [urand](https://nimble.eu.org/pkg/urand.md): Simple method of obtaining secure random numbers from the OS · Nim >= 0.18.0
+- [webpki\_roots](https://nimble.eu.org/pkg/webpki_roots.md): Mozilla's root certificates as PEM · Nim >= 2.0.8
 - [NimBTC](https://nimble.eu.org/pkg/NimBTC.md): A BTC RPC Wrapper for Nim
 - [aptos](https://nimble.eu.org/pkg/aptos.md): aptos library for nim lang
 - [chacha20](https://nimble.eu.org/pkg/chacha20.md): ChaCha20 stream cipher · Nim >= 1.4.0

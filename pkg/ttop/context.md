@@ -20,7 +20,7 @@ Nimble: `nimble install ttop` · Atlas: `atlas use ttop`
 - Development manifest: 1.8.1
 - Requires Nim: >= 2.4.4
 - Last commit date: 2026-12-15
-- Stars: 402
+- Stars: 403
 - Documentation: unavailable
 
 Tags: [top](https://nimble.eu.org/categories/top.md), [monitoring](https://nimble.eu.org/categories/monitoring.md), [cli](https://nimble.eu.org/categories/cli.md), [tui](https://nimble.eu.org/categories/tui.md)

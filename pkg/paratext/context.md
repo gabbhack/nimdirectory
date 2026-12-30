@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [paratext](https://nimble.eu.org/pkg/paratext.md) | Selected | — | >= 1.2.6 | Public Domain | 2022-05-03 | 1
-[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-29 | 0
+[moe](https://nimble.eu.org/pkg/moe.md) | #text | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-30 | 0
 [boxy](https://nimble.eu.org/pkg/boxy.md) | #opengl | 0.7.0 | >= 1.2.2 | MIT | 2026-11-15 | 1
 [harfbuzzy](https://nimble.eu.org/pkg/harfbuzzy.md) | #text | v0.8.5 | >= 2.2.10 | MIT | 2026-12-15 | 2
 

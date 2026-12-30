@@ -55,7 +55,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [quic](https://nimble.eu.org/pkg/quic.md) | Selected | v0.5.2 | >= 2.0.0 | MIT | 2025-11-05 | 0
-[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #quic | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 1
+[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #quic | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 1
 [lsquic](https://nimble.eu.org/pkg/lsquic.md) | #quic | v0.14.0 | >= 2.2.6 | MIT | 2026-12-22 | 1
 [waku](https://nimble.eu.org/pkg/waku.md) | protocol | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2026-12-30 | 0
 

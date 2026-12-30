@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nobject](https://nimble.eu.org/pkg/nobject.md) | Selected | — | — | GPL-3.0 | 2021-01-26 | 0
-[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #runtime | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 5
+[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #runtime | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 5
 [skinsuit](https://nimble.eu.org/pkg/skinsuit.md) | #object | v0.2.6 | >= 1.6.0 | MIT | 2026-04-10 | 0
 [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md) | #runtime | — | >= 2.2.0 | MIT | 2026-12-16 | 0
 

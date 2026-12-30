@@ -16,6 +16,7 @@ Nimble: `nimble install rssatom` · Atlas: `atlas use rssatom`
 - Owner: samsamros
 - Author: Samuel Rosado
 - Development manifest: 2.7
+- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 1.6.10
 - Documentation: unavailable
 

@@ -16,6 +16,7 @@ Nimble: `nimble install well_parser` · Atlas: `atlas use well_parser`
 - Owner: samsamros
 - Author: Empower, LLC
 - Development manifest: 0.2.1
+- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 2.0
 - Documentation: unavailable
 

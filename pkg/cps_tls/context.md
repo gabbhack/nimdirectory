@@ -15,9 +15,9 @@ Nimble: `nimble install cps_tls` · Atlas: `atlas use cps_tls`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v2.1.6
-- Latest tag: v2.1.6
-- Development manifest: 2.1.6
+- Stable release: v2.1.7
+- Latest tag: v2.1.7
+- Development manifest: 2.1.7
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-12-30
 - Stars: 0
@@ -30,7 +30,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
-- [https&#58;//github.com/gabearro/cps-runtime == 2.1.6](https://nimble.eu.org/pkg/cps_runtime.md)
+- [https&#58;//github.com/gabearro/cps-runtime == 2.1.7](https://nimble.eu.org/pkg/cps_runtime.md)
 
 [Direct dependents: 4](https://nimble.eu.org/api/v1/packages/cps_tls/dependents.json)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_tls](https://nimble.eu.org/pkg/cps_tls.md) | Selected | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 4
+[cps\_tls](https://nimble.eu.org/pkg/cps_tls.md) | Selected | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 4
 [nimony\~aoughwl\~tls](https://nimble.eu.org/pkg/nimony~aoughwl~tls.md) | #networking | — | Nimony | MIT | 2026-11-19 | 2
 [caprese](https://nimble.eu.org/pkg/caprese.md) | #ssl | — | >= 1.6.4 | MIT | 2026-12-23 | 0
 [nimtls](https://nimble.eu.org/pkg/nimtls.md) | #networking | v0.3.1 | >= 2.0.0 | MIT | 2026-11-27 | 0
@@ -94,7 +94,7 @@ Requirements
 
 Install
 
-nimble install https://github.com/gabearro/cps-tls@2.1.6
+nimble install https://github.com/gabearro/cps-tls@2.1.7
 
 TLS client
 

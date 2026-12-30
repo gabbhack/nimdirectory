@@ -16,6 +16,7 @@ Nimble: `nimble install exa` · Atlas: `atlas use exa`
 - Owner: brulee
 - Author: penguinite
 - Development manifest: 0.2.0
+- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

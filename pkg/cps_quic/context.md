@@ -15,9 +15,9 @@ Nimble: `nimble install cps_quic` · Atlas: `atlas use cps_quic`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v2.1.6
-- Latest tag: v2.1.6
-- Development manifest: 2.1.6
+- Stable release: v2.1.7
+- Latest tag: v2.1.7
+- Development manifest: 2.1.7
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-12-30
 - Stars: 0
@@ -30,8 +30,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
-- [https&#58;//github.com/gabearro/cps-runtime == 2.1.6](https://nimble.eu.org/pkg/cps_runtime.md)
-- [https&#58;//github.com/gabearro/cps-tls == 2.1.6](https://nimble.eu.org/pkg/cps_tls.md)
+- [https&#58;//github.com/gabearro/cps-runtime == 2.1.7](https://nimble.eu.org/pkg/cps_runtime.md)
+- [https&#58;//github.com/gabearro/cps-tls == 2.1.7](https://nimble.eu.org/pkg/cps_tls.md)
 
 [Direct dependents: 1](https://nimble.eu.org/api/v1/packages/cps_quic/dependents.json)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | Selected | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 1
+[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | Selected | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 1
 [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md) | #async | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | #networking | v1.2.3 | >= 2.0.0 | MIT | 2026-12-29 | 0
 [chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
@@ -105,7 +105,7 @@ Requirements
 
 Install
 
-nimble install https://github.com/gabearro/cps-quic@2.1.6
+nimble install https://github.com/gabearro/cps-quic@2.1.7
 
 Protocol primitives
 

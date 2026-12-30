@@ -1,6 +1,6 @@
 # ssl packages
 
-9 packages · 7 active GitHub repositories in 90 days · 2026-12-30 UTC
+10 packages · 8 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,5 +11,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimtls](https://nimble.eu.org/pkg/nimtls.md): Static BearSSL TLS, tiered OS/embedded CA trust store, Sans-I/O engine, HTTP fetch, C-ABI, and readable TLS errors for Nim · stable v0.3.1 · Nim >= 2.0.0
 - [boringssl](https://nimble.eu.org/pkg/boringssl.md): Nim ffi bindings for boringssl · stable v0.0.18 · Nim >= 2.0.0
 - [bearssl\_tls](https://nimble.eu.org/pkg/bearssl_tls.md): I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork) · stable v0.3.19 · Nim >= 2.2.12
-- [cps\_tls](https://nimble.eu.org/pkg/cps_tls.md): Async TLS client and server streams for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
+- [cps\_tls](https://nimble.eu.org/pkg/cps_tls.md): Async TLS client and server streams for the CPS Nim runtime · stable v2.1.7 · Nim >= 2.0.0
 - [nimony\~aoughwl\~tls](https://nimble.eu.org/pkg/nimony~aoughwl~tls.md): TLS/SSL for the aoughwl net stack, over OpenSSL 3 — client and server, HTTPS-ready. (Nimony)
+- [webpki\_roots](https://nimble.eu.org/pkg/webpki_roots.md): Mozilla's root certificates as PEM · Nim >= 2.0.8

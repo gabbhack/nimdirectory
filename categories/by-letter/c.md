@@ -55,6 +55,7 @@
 - [cef](https://nimble.eu.org/categories/cef.md): 1 packages
 - [censorship-resistant social media](https://nimble.eu.org/categories/x~87372bfcc03c7256c9f9.md): 1 packages
 - [cert](https://nimble.eu.org/categories/cert.md): 2 packages
+- [certificates](https://nimble.eu.org/categories/certificates.md): 1 packages
 - [cexc](https://nimble.eu.org/categories/cexc.md): 1 packages
 - [cfcore](https://nimble.eu.org/categories/cfcore.md): 1 packages
 - [cfg](https://nimble.eu.org/categories/cfg.md): 1 packages
@@ -336,7 +337,7 @@
 - [crud](https://nimble.eu.org/categories/crud.md): 1 packages
 - [crypt](https://nimble.eu.org/categories/crypt.md): 4 packages
 - [crypt\_blowfish](https://nimble.eu.org/categories/crypt_blowfish.md): 1 packages
-- [crypto](https://nimble.eu.org/categories/crypto.md): 59 packages
+- [crypto](https://nimble.eu.org/categories/crypto.md): 60 packages
 - [cryptocurrency](https://nimble.eu.org/categories/cryptocurrency.md): 3 packages
 - [cryptographic](https://nimble.eu.org/categories/cryptographic.md): 1 packages
 - [cryptography](https://nimble.eu.org/categories/cryptography.md): 28 packages
