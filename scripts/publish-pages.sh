@@ -26,7 +26,8 @@ if pages_git diff --quiet --cached; then
   exit 0
 fi
 pages_git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-  commit -q -m "deploy: $GITHUB_SHA" -m "Catalogue: $INPUT_KEY $GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT $INPUT_SHA"
+  commit -q --author='gabbhack <43146729+gabbhack@users.noreply.github.com>' \
+  -m "deploy: $GITHUB_SHA" -m "Catalogue: $INPUT_KEY $GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT $INPUT_SHA"
 
 test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/master" --jq .object.sha)" = "$GITHUB_SHA"
 test "$(bash scripts/restore-snapshots.sh --revision-only)" = "$PREVIOUS"

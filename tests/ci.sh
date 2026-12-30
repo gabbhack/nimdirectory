@@ -58,6 +58,10 @@ touch dist/old.html
 bash "$root/scripts/publish-pages.sh"
 mv dist first
 PREVIOUS=$(git --git-dir="$pages" rev-parse gh-pages)
+test "$(git --git-dir="$pages" show -s --format='%an <%ae>' "$PREVIOUS")" = \
+  'gabbhack <43146729+gabbhack@users.noreply.github.com>'
+test "$(git --git-dir="$pages" show -s --format='%cn <%ce>' "$PREVIOUS")" = \
+  'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>'
 echo 'body {}' > static/css/style.css
 mkdir tests
 touch tests/browser.ts scripts/review-charts.ts ANALYTICS.md
