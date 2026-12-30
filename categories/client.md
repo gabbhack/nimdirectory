@@ -1,6 +1,6 @@
 # client packages
 
-68 packages · 12 active GitHub repositories in 90 days · 2026-12-29 UTC
+66 packages · 12 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -65,8 +65,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [tpdne](https://nimble.eu.org/pkg/tpdne.md): Fetch and optionally save AI-generated faces from thispersondoesnotexist.com · Nim >= 1.6
 - [vikunja](https://nimble.eu.org/pkg/vikunja.md): Nim REST client to Vikunja · Nim >= 1.6.10
 - [waservix](https://nimble.eu.org/pkg/waservix.md): Client for the WAservix WhatsApp API Gateway: send WhatsApp messages from your own number · stable v1.0.0 · Nim >= 1.6.0
-- [aigifmaker](https://nimble.eu.org/pkg/aigifmaker.md): Nim SDK for AI GIF Maker (aigifmaker.ai) — native AI GIF generation from text without video conversion.
-- [emaki](https://nimble.eu.org/pkg/emaki.md): Nim SDK for Emaki (emaki.ai) — Japanese-language Seedance 2.5 & 2.0 AI video generator.
 - [turso-nim](https://nimble.eu.org/pkg/turso-nim.md): A new awesome nimble client for libsql and turso
 - [wayland\_native](https://nimble.eu.org/pkg/wayland_native.md): Native Wayland client library
 - [circleci\_client](https://nimble.eu.org/pkg/circleci_client.md): CircleCI API client (archived) · Nim >= 0.14.2

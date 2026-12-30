@@ -2,9 +2,9 @@
 
 > Implementation of the Waku protocol
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/waku.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/waku.html)
 
-[Repository](https://github.com/logos-messaging/logos-delivery) · [Manifest](https://github.com/logos-messaging/logos-delivery/blob/HEAD/logos_delivery.nimble) · [Website](https://github.com/waku-org/nwaku)
+[Repository](https://github.com/logos-messaging/logos-delivery) · [Manifest](https://github.com/logos-messaging/logos-delivery/blob/HEAD/logos_delivery.nimble)
 
 ## Installation
 
@@ -20,7 +20,7 @@ Nimble: `nimble install waku` · Atlas: `atlas use waku`
 - Development manifest: 0.42.0
 - Pre-release: nightly
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-30
 - Stars: 249
 - Documentation: unavailable
 
@@ -82,7 +82,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[waku](https://nimble.eu.org/pkg/waku.md) | Selected | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2026-12-28 | 0
+[waku](https://nimble.eu.org/pkg/waku.md) | Selected | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2026-12-30 | 0
 [libp2pdht](https://nimble.eu.org/pkg/libp2pdht.md) | #networking | v0.6.4 | >= 2.2.4 & < 3.0.0 | Apache-2.0 | 2026-08-03 | 0
 [blscurve](https://nimble.eu.org/pkg/blscurve.md) | #cryptography | — | >= 2.0.14 | Apache-2.0 | 2026-12-14 | 2
 [joubako](https://nimble.eu.org/pkg/joubako.md) | #networking | v0.2.6 | >= 2.2.0 | Apache-2.0 | 2026-10-22 | 0

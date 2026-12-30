@@ -2,7 +2,7 @@
 
 > An HTTP client with HTTP/1.1, HTTP/2, TLS and WebSocket support
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/navi.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/navi.html)
 
 [Repository](https://github.com/cryo2010/nim-navi) · [Manifest](https://github.com/cryo2010/nim-navi/blob/HEAD/navi.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install navi` · Atlas: `atlas use navi`
 - Latest tag: v0.11.0
 - Development manifest: 0.11.0
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-30
 - Stars: 1
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[navi](https://nimble.eu.org/pkg/navi.md) | Selected | v0.11.0 | >= 2.2.10 | MIT | 2026-12-28 | 0
+[navi](https://nimble.eu.org/pkg/navi.md) | Selected | v0.11.0 | >= 2.2.10 | MIT | 2026-12-30 | 0
 [websock](https://nimble.eu.org/pkg/websock.md) | #websocket | v0.5.0 | >= 2.2.14 | Apache-2.0 | 2026-12-10 | 3
 [vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-29 | 0
 [puppy](https://nimble.eu.org/pkg/puppy.md) | #http | 2.1.2 | >= 1.2.2 | MIT | 2026-05-25 | 10
@@ -177,7 +177,7 @@ Features
 
 - Retries with capped exponential backoff, honoring Retry-After
 
-- Redirects with method rewrites and cross-origin Authorization / Proxy-Authorization stripping
+- Redirects with method rewrites and cross-origin Authorization / Proxy-Authorization / Host stripping
 
 - Throw-on-non-2xx by default, opt-out available
 
@@ -242,7 +242,7 @@ is OpenSSL 4; libssl3 on Alpine). Nim's std/openssl does not load OpenSSL 4
 (libssl.so.4), and without a 3.x runtime a program exits at start with
 could not load: libcrypto.so(...) (or libssl.so). HTTP/3 needs OpenSSL >= 3.5, which Debian 13,
 Ubuntu 25.10, Fedora 43 and Alpine 3.22 ship; on older releases build OpenSSL,
-ngtcp2 and nght
+ngtcp2 a
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/navi/context.md)

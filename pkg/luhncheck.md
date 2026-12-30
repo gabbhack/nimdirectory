@@ -2,9 +2,9 @@
 
 > Implementation of Luhn algorithm in nim.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/luhncheck.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/luhncheck.html)
 
-[Repository](https://github.com/bird/luhncheck) · [Manifest](https://github.com/bird/luhncheck/blob/HEAD/luhncheck.nimble) · [Website](https://github.com/sillibird/luhncheck)
+[Repository](https://github.com/bird/luhncheck) · [Manifest](https://github.com/bird/luhncheck/blob/HEAD/luhncheck.nimble)
 
 ## Installation
 

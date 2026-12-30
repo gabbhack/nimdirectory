@@ -1,10 +1,13 @@
 # nim3 packages
 
-19 packages · 19 active GitHub repositories in 90 days · 2026-12-29 UTC
+19 packages · 19 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [nimony\~gabbhack\~simdfony](https://nimble.eu.org/pkg/nimony~gabbhack~simdfony.md): Portable, type-checked SIMD kernels for Nimony (Nim 3) (Nimony)
+- [nimony\~nim-nation\~siphon](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.md): Typed SQL, schema, migrations and seeders for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~stratus](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.md): Nimony backend framework (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~vessel](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.md): Typed dependency injection for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~aegis](https://nimble.eu.org/pkg/nimony~nim-nation~aegis.md): Principals, roles, grants and composable decisions for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~anchor](https://nimble.eu.org/pkg/nimony~nim-nation~anchor.md): Cookies, signed values and CSRF middleware for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~breeze](https://nimble.eu.org/pkg/nimony~nim-nation~breeze.md): HTTP policy and SQL glue for the Nimony web stack (Nimony) · Nim >= 0.6.5
@@ -17,9 +20,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimony\~nim-nation\~oath](https://nimble.eu.org/pkg/nimony~nim-nation~oath.md): Password authentication, opaque refresh rotation and access tokens for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~pulse](https://nimble.eu.org/pkg/nimony~nim-nation~pulse.md): WebSocket runtime for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~sigil](https://nimble.eu.org/pkg/nimony~nim-nation~sigil.md): JWT/JWS compact tokens for Nimony (Nimony) · Nim >= 0.6.5
-- [nimony\~nim-nation\~siphon](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.md): Typed SQL, schema, migrations and seeders for Nimony (Nimony) · Nim >= 0.6.5
-- [nimony\~nim-nation\~stratus](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.md): Nimony backend framework (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~tide](https://nimble.eu.org/pkg/nimony~nim-nation~tide.md): Result composition helpers for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~tome](https://nimble.eu.org/pkg/nimony~nim-nation~tome.md): TOML 1.0 parser, writer and typed codec for Nimony (Nimony) · Nim >= 0.6.5
-- [nimony\~nim-nation\~vessel](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.md): Typed dependency injection for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~yurt](https://nimble.eu.org/pkg/nimony~nim-nation~yurt.md): YAML 1.2 subset parser, writer and typed codec for Nimony (Nimony) · Nim >= 0.6.5

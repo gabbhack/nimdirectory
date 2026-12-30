@@ -2,7 +2,7 @@
 
 > KDL document language Nim implementation
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/kdl.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/kdl.html)
 
 [Repository](https://github.com/Patitotective/kdl-nim) · [Manifest](https://github.com/Patitotective/kdl-nim/blob/HEAD/kdl.nimble)
 
@@ -31,7 +31,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 1.6.0](https://nimble.eu.org/pkg/nim.md)
 
-[Direct dependents: 3](https://nimble.eu.org/api/v1/packages/kdl/dependents.json)
+[Direct dependents: 2](https://nimble.eu.org/api/v1/packages/kdl/dependents.json)
 
 ## API and examples
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[kdl](https://nimble.eu.org/pkg/kdl.md) | Selected | 2.0.3 | >= 1.6.0 | MIT | 2024-11-19 | 3
+[kdl](https://nimble.eu.org/pkg/kdl.md) | Selected | 2.0.3 | >= 1.6.0 | MIT | 2024-11-19 | 2
 [nimkdl](https://nimble.eu.org/pkg/nimkdl.md) | #kdl | v2.2.0 | >= 2.0.0 | MIT | 2026-12-12 | 0
 [serialization](https://nimble.eu.org/pkg/serialization.md) | #serialization | v0.5.5 | >= 2.0.16 | Apache-2.0 | 2026-10-18 | 14
 [yammy](https://nimble.eu.org/pkg/yammy.md) | #parser | v0.1.1 | >= 1.6.0 | MIT | 2026-12-25 | 0

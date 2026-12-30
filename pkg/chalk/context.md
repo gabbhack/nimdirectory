@@ -2,7 +2,7 @@
 
 > Software artifact metadata to make it easy to tie deployments to source code and collect metadata.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/chalk.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/chalk.html)
 
 [Repository](https://github.com/crashappsec/chalk) · [Manifest](https://github.com/crashappsec/chalk/blob/HEAD/chalk.nimble)
 

@@ -1,6 +1,6 @@
 # windows packages
 
-50 packages · 8 active GitHub repositories in 90 days · 2026-12-29 UTC
+50 packages · 8 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -14,7 +14,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [wAuto](https://nimble.eu.org/pkg/wAuto.md): Windows automation module · Nim >= 1.0.0
 - [minhook](https://nimble.eu.org/pkg/minhook.md): MinHook wrapper for Nim · Nim >= 1.0.0
 - [fidget2](https://nimble.eu.org/pkg/fidget2.md): Cross platform UI, with Figma API and OpenGL backend. · stable 0.1.2 · Nim >= 2.2.4
-- [siwin](https://nimble.eu.org/pkg/siwin.md): Simple window maker. · stable 1.1.3 · Nim >= 2.0
+- [siwin](https://nimble.eu.org/pkg/siwin.md): Simple window maker. · stable 1.2.0 · Nim >= 2.0
 - [winregistry](https://nimble.eu.org/pkg/winregistry.md): Deal with Windows Registry from Nim. · stable v2.1.0 · Nim >= 1.6.0
 - [wepoll](https://nimble.eu.org/pkg/wepoll.md): Windows epoll wrapper. · stable v0.1.2 · Nim >= 1.2.0
 - [subhook](https://nimble.eu.org/pkg/subhook.md): subhook wrapper · stable 0.5.6 · Nim >= 0.19.4

@@ -2,7 +2,7 @@
 
 > Native gui client for OpenAI chatgpt
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/chatgptclient.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/chatgptclient.html)
 
 [Repository](https://github.com/jaredmontoya/chatgptclient) · [Manifest](https://github.com/jaredmontoya/chatgptclient/blob/HEAD/chatgptclient.nimble)
 

@@ -2,7 +2,7 @@
 
 > NWSync Repository Management utilities
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nwsync.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nwsync.html)
 
 **Archived repository.**
 

@@ -2,11 +2,11 @@
 
 > quickly generate cryptographically secure passwords and phrases
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimpass.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimpass.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/vercingetorx/NimPass) · [Manifest](https://github.com/vercingetorx/NimPass/blob/HEAD/nimpass.nimble) · [Website](https://github.com/xioren/NimPass)
+[Repository](https://github.com/vercingetorx/NimPass) · [Manifest](https://github.com/vercingetorx/NimPass/blob/HEAD/nimpass.nimble)
 
 ## Installation
 

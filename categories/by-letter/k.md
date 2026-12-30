@@ -21,7 +21,6 @@
 - [keepass](https://nimble.eu.org/categories/keepass.md): 1 packages
 - [kerberos](https://nimble.eu.org/categories/kerberos.md): 4 packages
 - [kernel](https://nimble.eu.org/categories/kernel.md): 2 packages
-- [key](https://nimble.eu.org/categories/key.md): 1 packages
 - [key-value](https://nimble.eu.org/categories/key-value.md): 4 packages
 - [key-value store](https://nimble.eu.org/categories/x~f37f34a42793834b5c60.md): 1 packages
 - [keyboard](https://nimble.eu.org/categories/keyboard.md): 4 packages

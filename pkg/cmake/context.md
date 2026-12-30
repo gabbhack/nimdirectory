@@ -2,7 +2,7 @@
 
 > CMake for Nimble
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/cmake.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/cmake.html)
 
 [Repository](https://github.com/genotrance/cmake) · [Manifest](https://github.com/genotrance/cmake/blob/HEAD/cmake.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cmake](https://nimble.eu.org/pkg/cmake.md) | Selected | — | >= 0.19.2 | MIT | 2020-06-21 | 0
-[avrman](https://nimble.eu.org/pkg/avrman.md) | #cmake | v0.4.0 | >= 2.0.0 | BSD-3-Clause | 2026-12-05 | 0
+[avrman](https://nimble.eu.org/pkg/avrman.md) | #cmake | v0.4.0 | >= 2.0.0 | BSD-3-Clause | 2026-12-29 | 0
 [nasher](https://nimble.eu.org/pkg/nasher.md) | #build | 1.2.3 | >= 2.0.14 | MIT | 2026-12-09 | 0
 [booyaka](https://nimble.eu.org/pkg/booyaka.md) | #build | — | >= 2.0.0 | AGPL-3.0-or-later | 2026-11-21 | 0
 

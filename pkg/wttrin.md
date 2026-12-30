@@ -2,9 +2,9 @@
 
 > A library with functions to fetch weather data from wttr.in
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/wttrin.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/wttrin.html)
 
-[Repository](https://github.com/sharflare/wttrin) · [Manifest](https://github.com/sharflare/wttrin/blob/HEAD/wttrin.nimble) · [Website](https://github.com/Infinitybeond1/wttrin)
+[Repository](https://github.com/sharflare/wttrin) · [Manifest](https://github.com/sharflare/wttrin/blob/HEAD/wttrin.nimble)
 
 ## Installation
 

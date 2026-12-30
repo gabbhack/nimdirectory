@@ -2,7 +2,7 @@
 
 > libgcrypt wrapper
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/libgcrypt.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/libgcrypt.html)
 
 [Repository](https://github.com/FedericoCeratto/nim-libgcrypt) · [Manifest](https://github.com/FedericoCeratto/nim-libgcrypt/blob/HEAD/libgcrypt.nimble)
 

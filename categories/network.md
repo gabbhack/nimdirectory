@@ -1,6 +1,6 @@
 # network packages
 
-21 packages · 3 active GitHub repositories in 90 days · 2026-12-29 UTC
+20 packages · 3 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -20,7 +20,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [netTest](https://nimble.eu.org/pkg/netTest.md): Connection Test for Nim Web Applications · Nim >= 1.2.6
 - [winrm](https://nimble.eu.org/pkg/winrm.md): Native WinRM client library for Nim with NTLM, Kerberos, PSRP, and WinRS support · Nim >= 1.6.0
 - [bearssl\_tls](https://nimble.eu.org/pkg/bearssl_tls.md): I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork) · stable v0.3.19 · Nim >= 2.2.12
-- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.
 - [getdns](https://nimble.eu.org/pkg/getdns.md): Wrapper over the getdns API
 - [wpspin](https://nimble.eu.org/pkg/wpspin.md): Full-featured WPS PIN generator
 - [cassette](https://nimble.eu.org/pkg/cassette.md): Record and replay your HTTP sessions! (archived) · Nim >= 0.19.2

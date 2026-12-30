@@ -2,9 +2,9 @@
 
 > Generate random prime numbers, and do prime number tests. Note: don't support prime numbers larger than approximately 3037000499 (sqrt(int.high)).
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/getprime.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/getprime.html)
 
-[Repository](https://github.com/therebe4/getprime) · [Manifest](https://github.com/therebe4/getprime/blob/HEAD/getprime.nimble) · [Website](https://github.com/xjzh123/getprime)
+[Repository](https://github.com/therebe4/getprime) · [Manifest](https://github.com/therebe4/getprime/blob/HEAD/getprime.nimble)
 
 ## Installation
 

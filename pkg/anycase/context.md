@@ -2,9 +2,9 @@
 
 > Convert strings to any case
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/anycase.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/anycase.html)
 
-[Repository](https://github.com/epszaw/anycase) · [Manifest](https://github.com/epszaw/anycase/blob/HEAD/anycase.nimble) · [Website](https://github.com/lamartire/anycase)
+[Repository](https://github.com/epszaw/anycase) · [Manifest](https://github.com/epszaw/anycase/blob/HEAD/anycase.nimble)
 
 ## Installation
 

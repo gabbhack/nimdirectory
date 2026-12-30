@@ -2,7 +2,7 @@
 
 > A parser for EditorConfig
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/editorconfig.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/editorconfig.html)
 
 [Repository](https://github.com/fox0430/editorconfig-nim) · [Manifest](https://github.com/fox0430/editorconfig-nim/blob/HEAD/editorconfig.nimble)
 

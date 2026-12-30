@@ -2,7 +2,7 @@
 
 > Library to more easily create X11 event loops
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/xevloop.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/xevloop.html)
 
 [Repository](https://github.com/PMunch/xevloop) · [Manifest](https://github.com/PMunch/xevloop/blob/HEAD/xevloop.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [xevloop](https://nimble.eu.org/pkg/xevloop.md) | Selected | — | >= 0.20.0 | MIT | 2020-05-10 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #x11 | — | >= 2.0.0 | MIT | 2026-12-24 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #x11 | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 [emitter](https://nimble.eu.org/pkg/emitter.md) | #events | — | >= 2.2.10 | MIT | 2026-09-13 | 2
 [windy](https://nimble.eu.org/pkg/windy.md) | #x11 | 0.5.0 | >= 1.4.8 | MIT | 2026-12-22 | 6
 

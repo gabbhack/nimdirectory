@@ -1,6 +1,6 @@
 # functional packages
 
-23 packages · 3 active GitHub repositories in 90 days · 2026-12-29 UTC
+22 packages · 3 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -24,6 +24,5 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [basedOn](https://nimble.eu.org/pkg/basedOn.md): A library for cleanly creating an object or tuple based on another object or tuple · Nim >= 0.20.2
 - [dirtydeeds](https://nimble.eu.org/pkg/dirtydeeds.md): macro for partially applied calls · Nim >= 1.0.0
 - [narser](https://nimble.eu.org/pkg/narser.md): A small lightweight combinational parsing library in nim · Nim >= 2.2.10
-- [mangle](https://nimble.eu.org/pkg/mangle.md): Yet another iterator library
 - [nim-compose](https://nimble.eu.org/pkg/nim-compose.md): Composition operators for Nim.
 - [pipexp](https://nimble.eu.org/pkg/pipexp.md): Expression-based pipe operators with placeholder argument · Nim >= 1.6.6

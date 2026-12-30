@@ -2,7 +2,7 @@
 
 > Easily create data urls! CLI included
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/dataUrl.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/dataUrl.html)
 
 [Repository](https://github.com/thisago/dataUrl) · [Manifest](https://github.com/thisago/dataUrl/blob/HEAD/dataUrl.nimble)
 

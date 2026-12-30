@@ -2,7 +2,7 @@
 
 > Cross-platform GUI framework
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimx.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimx.html)
 
 [Repository](https://github.com/yglukhov/nimx) · [Manifest](https://github.com/yglukhov/nimx/blob/HEAD/nimx.nimble)
 

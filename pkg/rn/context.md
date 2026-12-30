@@ -2,11 +2,11 @@
 
 > minimal, performant mass file renamer
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/rn.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/rn.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/vercingetorx/rn) · [Manifest](https://github.com/vercingetorx/rn/blob/HEAD/rn.nimble) · [Website](https://github.com/xioren/rn)
+[Repository](https://github.com/vercingetorx/rn) · [Manifest](https://github.com/vercingetorx/rn/blob/HEAD/rn.nimble)
 
 ## Installation
 

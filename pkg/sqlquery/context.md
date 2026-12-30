@@ -2,7 +2,7 @@
 
 > An opinionated SQL query builder for Nim with compile-time schema validation
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/sqlquery.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/sqlquery.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_sqlquery)
 

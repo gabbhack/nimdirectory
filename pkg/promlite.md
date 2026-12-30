@@ -2,7 +2,7 @@
 
 > Snapshot-oriented library for small long-running Prometheus exporters
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/promlite.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/promlite.html)
 
 [Repository](https://github.com/zystem/nim-promlite) · [Manifest](https://github.com/zystem/nim-promlite/blob/HEAD/promlite.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install promlite` · Atlas: `atlas use promlite`
 - License: MIT
 - Owner: zystem
 - Author: Andrii Zahriadskyi
-- Stable release: v0.3.1
-- Latest tag: v0.3.3
-- Development manifest: 0.3.3
+- Stable release: v0.3.4
+- Latest tag: v0.3.4
+- Development manifest: 0.3.4
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-29
 - Stars: 0
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[promlite](https://nimble.eu.org/pkg/promlite.md) | Selected | v0.3.1 | >= 2.2.12 | MIT | 2026-12-28 | 0
+[promlite](https://nimble.eu.org/pkg/promlite.md) | Selected | v0.3.4 | >= 2.2.12 | MIT | 2026-12-29 | 0
 [metrics](https://nimble.eu.org/pkg/metrics.md) | #metrics | v0.2.3 | >= 2.0.6 | Apache-2.0 | 2026-12-23 | 7
 [prometheus](https://nimble.eu.org/pkg/prometheus.md) | #metrics | — | >= 0.19.4 | MIT | 2020-07-23 | 0
 [promexplorer](https://nimble.eu.org/pkg/promexplorer.md) | #prometheus | v0.0.5 | >= 1.6.6 | MIT | 2026-10-25 | 0
@@ -120,7 +120,7 @@ it; -d:promliteNoTls only leaves it out of the compiled program.
 
 It is not published to the Nimble directory. From a release tag, in your .nimble:
 
-requires "https://github.com/zystem/nim-promlite#v0.3.3"
+requires "https://github.com/zystem/nim-promlite#v0.3.4"
 
 From a local checkout:
 

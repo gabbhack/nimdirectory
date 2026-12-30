@@ -2,7 +2,7 @@
 
 > Library for Nostr: a simple, open protocol enabling censorship-resistant social media.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nmostr.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nmostr.html)
 
 [Repository](https://github.com/Gruruya/nmostr) · [Manifest](https://github.com/Gruruya/nmostr/blob/HEAD/nmostr.nimble) · [External documentation](https://gruruya.github.io/nmostr)
 
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nmostr](https://nimble.eu.org/pkg/nmostr.md) | Selected | 0.1.1 | >= 2.0.0 | AGPL-3.0-only | 2023-12-06 | 0
-[waku](https://nimble.eu.org/pkg/waku.md) | protocol | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2026-12-28 | 0
+[waku](https://nimble.eu.org/pkg/waku.md) | protocol | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2026-12-30 | 0
 [shio](https://nimble.eu.org/pkg/shio.md) | media | — | >= 1.4.8 | GPL-3.0-only | 2023-06-01 | 0
 [dnsprotocol](https://nimble.eu.org/pkg/dnsprotocol.md) | protocol | v0.2.2 | >= 1.6.0 | MIT | 2025-02-06 | 4
 

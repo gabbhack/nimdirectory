@@ -1,6 +1,6 @@
 # music packages
 
-15 packages · 0 active GitHub repositories in 90 days · 2026-12-29 UTC
+14 packages · 0 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -17,5 +17,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [coverartarchive](https://nimble.eu.org/pkg/coverartarchive.md): Cover Art Archive API wrapper
 - [freemusicvideo](https://nimble.eu.org/pkg/freemusicvideo.md): Free music video maker for your own songs: upload your track and lyrics, watch every word sync on beat, and post it to YouTube, Shorts or TikTok tonight. Local LRC validator, Suno metatag cleaner & 1… · Nim >= 1.6.0
 - [lastfm](https://nimble.eu.org/pkg/lastfm.md): Last.FM API bindings
-- [musicSort](https://nimble.eu.org/pkg/musicSort.md): A tool to sort your mp3 music files based on id3 metadata
 - [personalized\_song\_gift](https://nimble.eu.org/pkg/personalized_song_gift.md): A personalized song gift with their name in the chorus, written from your story. Brief validator and create URL builder for personalized-song-gift.com. · Nim >= 1.6.0

@@ -2,9 +2,9 @@
 
 > A fast and simple command line argument parser inspired by Python's argparse.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/clapfn.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/clapfn.html)
 
-[Repository](https://github.com/oliverdelancey/clapfn) · [Manifest](https://github.com/oliverdelancey/clapfn/blob/HEAD/clapfn.nimble) · [Website](https://github.com/oliversandli/clapfn)
+[Repository](https://github.com/oliverdelancey/clapfn) · [Manifest](https://github.com/oliverdelancey/clapfn/blob/HEAD/clapfn.nimble)
 
 ## Installation
 

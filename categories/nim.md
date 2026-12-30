@@ -1,6 +1,6 @@
 # nim packages
 
-87 packages · 32 active GitHub repositories in 90 days · 2026-12-29 UTC
+86 packages · 32 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -46,6 +46,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md): A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti… (Nimony)
 - [nimatch](https://nimble.eu.org/pkg/nimatch.md): Rust-like match syntax macros for Nim · Nim >= 1.0.0
 - [nimchromepath](https://nimble.eu.org/pkg/nimchromepath.md): Thin lib to find if chrome exists on Windows, Mac, or Linux. · Nim >= 1.2.6
+- [nimony\~nim-nation\~siphon](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.md): Typed SQL, schema, migrations and seeders for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~stratus](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.md): Nimony backend framework (Nimony) · Nim >= 0.6.5
+- [nimony\~nim-nation\~vessel](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.md): Typed dependency injection for Nimony (Nimony) · Nim >= 0.6.5
 - [psutilim](https://nimble.eu.org/pkg/psutilim.md): Updated psutil module from https&#58;//github.com/johnscillieri/psutil-nim · Nim >= 1.2.6
 - [ukpolice](https://nimble.eu.org/pkg/ukpolice.md): Nim wrapper for the UK Police Data API · Nim >= 1.6
 - [agify](https://nimble.eu.org/pkg/agify.md): Nim wrapper for the Agify.io API · Nim >= 1.6
@@ -79,15 +82,11 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimony\~nim-nation\~oath](https://nimble.eu.org/pkg/nimony~nim-nation~oath.md): Password authentication, opaque refresh rotation and access tokens for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~pulse](https://nimble.eu.org/pkg/nimony~nim-nation~pulse.md): WebSocket runtime for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~sigil](https://nimble.eu.org/pkg/nimony~nim-nation~sigil.md): JWT/JWS compact tokens for Nimony (Nimony) · Nim >= 0.6.5
-- [nimony\~nim-nation\~siphon](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.md): Typed SQL, schema, migrations and seeders for Nimony (Nimony) · Nim >= 0.6.5
-- [nimony\~nim-nation\~stratus](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.md): Nimony backend framework (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~tide](https://nimble.eu.org/pkg/nimony~nim-nation~tide.md): Result composition helpers for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~tome](https://nimble.eu.org/pkg/nimony~nim-nation~tome.md): TOML 1.0 parser, writer and typed codec for Nimony (Nimony) · Nim >= 0.6.5
-- [nimony\~nim-nation\~vessel](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.md): Typed dependency injection for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~yurt](https://nimble.eu.org/pkg/nimony~nim-nation~yurt.md): YAML 1.2 subset parser, writer and typed codec for Nimony (Nimony) · Nim >= 0.6.5
 - [nimtop](https://nimble.eu.org/pkg/nimtop.md): Fast and multiplatform htop-like system-monitor with Vi-keybindings · Nim >= 2.2.0
 - [tpdne](https://nimble.eu.org/pkg/tpdne.md): Fetch and optionally save AI-generated faces from thispersondoesnotexist.com · Nim >= 1.6
 - [wrenim](https://nimble.eu.org/pkg/wrenim.md): High-level Nim wrapper for Wren VM · Nim >= 2.0.0
-- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.
 - [ffmpeg\_cli](https://nimble.eu.org/pkg/ffmpeg_cli.md): Nim library for interfacing with the FFmpeg CLI to start, observe and terminate encode jobs with an intuitive API
 - [nimtools](https://nimble.eu.org/pkg/nimtools.md): Lightweight, zero-dependency Nim library with expressive helper APIs for numbers, strings, and collections

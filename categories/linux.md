@@ -1,6 +1,6 @@
 # linux packages
 
-54 packages · 13 active GitHub repositories in 90 days · 2026-12-29 UTC
+54 packages · 13 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -10,7 +10,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [lc](https://nimble.eu.org/pkg/lc.md): A post-modern, "multi-dimensional" configurable ls/file lister · stable 0.21.5 · Nim >= 1.6.0
 - [fidget2](https://nimble.eu.org/pkg/fidget2.md): Cross platform UI, with Figma API and OpenGL backend. · stable 0.1.2 · Nim >= 2.2.4
 - [xdo](https://nimble.eu.org/pkg/xdo.md): Nim GUI Automation Linux, simulate user interaction, mouse and keyboard. · Nim >= 1.6.0
-- [siwin](https://nimble.eu.org/pkg/siwin.md): Simple window maker. · stable 1.1.3 · Nim >= 2.0
+- [siwin](https://nimble.eu.org/pkg/siwin.md): Simple window maker. · stable 1.2.0 · Nim >= 2.0
 - [qwatcher](https://nimble.eu.org/pkg/qwatcher.md): Monitor TCP connections and diagnose buffer and connectivity issues on Linux machines related to input and output queues · stable v0.7.0 · Nim >= 2.0.0
 - [firejail](https://nimble.eu.org/pkg/firejail.md): Firejail wrapper for Nim, Isolate your Production App before its too late! · Nim > 1.0.0
 - [procs](https://nimble.eu.org/pkg/procs.md): Unix process&system query&formatting library&multi-command CLI in Nim · stable 0.8.15 · Nim >= 1.6.0
@@ -27,7 +27,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [quickcrypt](https://nimble.eu.org/pkg/quickcrypt.md): A library for quickly and easily encrypting strings & files. User-friendly and highly compatible. · Nim >= 1.4.0
 - [tinyfiledialogs](https://nimble.eu.org/pkg/tinyfiledialogs.md): TinyFileDialogs for Nim. · Nim >= 1.6.0
 - [userdef](https://nimble.eu.org/pkg/userdef.md): A more advanced adduser for your Alpine based Docker images. · stable 0.3.0 · Nim >= 1.6.4
-- [nife](https://nimble.eu.org/pkg/nife.md): A simple terminal file manager for Linux and MacOS inspired by Ranger FM · stable v.0.1.2 · Nim >= 1.6.0
+- [nife](https://nimble.eu.org/pkg/nife.md): A simple terminal file manager for Linux and MacOS inspired by Ranger FM · stable v0.2.0 · Nim >= 1.6.0
 - [sensors](https://nimble.eu.org/pkg/sensors.md): libsensors wrapper · Nim >= 1.6.8
 - [ybus](https://nimble.eu.org/pkg/ybus.md): A pure-Nim implementation of the D-Bus protocol with a high-level and simple client. · stable 0.1.1 · Nim >= 2.2.0
 - [luigi](https://nimble.eu.org/pkg/luigi.md): Nim bindings for the barebones single-header GUI library for Win32, X11, and Essence: Luigi. · Nim >= 1.2.0

@@ -1,6 +1,6 @@
 # png packages
 
-10 packages · 3 active GitHub repositories in 90 days · 2026-12-29 UTC
+9 packages · 3 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -13,4 +13,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [png](https://nimble.eu.org/pkg/png.md): Nim wrapper for the libpng library · Nim >= 0.17.2
 - [zopflipng](https://nimble.eu.org/pkg/zopflipng.md): zopflipng-like png optimization · stable v0.1.11 · Nim >= 1.6.0
 - [immaginim](https://nimble.eu.org/pkg/immaginim.md): A dependency-free image processing library for Nim, inspired by ImageMagick · Nim >= 1.6.0
-- [inumon](https://nimble.eu.org/pkg/inumon.md): A high-level image I/O and manipulation library for Nim.

@@ -2,7 +2,7 @@
 
 > Minimal Nim library that provides simple access to Windows Volume Shadow Copy Service (VSS)
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimvss.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimvss.html)
 
 [Repository](https://github.com/srozb/nimvss) · [Manifest](https://github.com/srozb/nimvss/blob/HEAD/nimvss.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimvss](https://nimble.eu.org/pkg/nimvss.md) | Selected | — | >= 2.0.0 | MIT | 2025-09-16 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-24 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 [wNim](https://nimble.eu.org/pkg/wNim.md) | #windows | — | >= 1.4.0 | MIT | 2024-07-19 | 1
 [dx12](https://nimble.eu.org/pkg/dx12.md) | #windows | 0.1.0 | >= 2.2.4 | MIT | 2026-08-23 | 1
 

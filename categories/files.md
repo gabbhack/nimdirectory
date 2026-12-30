@@ -1,6 +1,6 @@
 # files packages
 
-14 packages · 4 active GitHub repositories in 90 days · 2026-12-29 UTC
+14 packages · 4 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -9,7 +9,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nwatchdog](https://nimble.eu.org/pkg/nwatchdog.md): Simple watchdog (watch file changes modified, deleted, created) in nim lang. · stable v0.2.15 · Nim >= 2.0.0
 - [dmon](https://nimble.eu.org/pkg/dmon.md): Library to monitor file changes in a folder. A port of Dmon. · Nim >= 2.0
 - [pythonfile](https://nimble.eu.org/pkg/pythonfile.md): Wrapper of the file procedures to provide an interface as similar as possible to that of Python
-- [nife](https://nimble.eu.org/pkg/nife.md): A simple terminal file manager for Linux and MacOS inspired by Ranger FM · stable v.0.1.2 · Nim >= 1.6.0
+- [nife](https://nimble.eu.org/pkg/nife.md): A simple terminal file manager for Linux and MacOS inspired by Ranger FM · stable v0.2.0 · Nim >= 1.6.0
 - [flysystem](https://nimble.eu.org/pkg/flysystem.md): Multi-driver Filesystem. Atomic Writes, Policy Rules, Locks, Multi-disks and more · Nim >= 2.0.0
 - [find](https://nimble.eu.org/pkg/find.md): Finds files and directories based on different criteria via an intuitive fluent interface · Nim >= 2.0.0
 - [imghdr](https://nimble.eu.org/pkg/imghdr.md): Library for detecting the format of an image

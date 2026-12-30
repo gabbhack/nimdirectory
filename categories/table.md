@@ -1,6 +1,6 @@
 # table packages
 
-8 packages · 0 active GitHub repositories in 90 days · 2026-12-29 UTC
+7 packages · 0 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,4 +11,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [stones](https://nimble.eu.org/pkg/stones.md): A library of useful functions and tools for nim. · Nim >= 1.0.0
 - [tableview](https://nimble.eu.org/pkg/tableview.md): Interactive table viewer for the terminal · stable v0.6.0 · Nim >= 2.0.0
 - [nimprompt](https://nimble.eu.org/pkg/nimprompt.md): Terminal UI utilities: pretty tables, progress bars, spinners and user prompts · Nim >= 2.0.0
-- [gentabs](https://nimble.eu.org/pkg/gentabs.md): Efficient hash table that is a key-value mapping (removed from stdlib)

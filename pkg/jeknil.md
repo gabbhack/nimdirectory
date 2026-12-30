@@ -2,11 +2,11 @@
 
 > A blog post generator for people with priorities.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/jeknil.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/jeknil.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/possdog/jeknil) · [Manifest](https://github.com/possdog/jeknil/blob/HEAD/jeknil.nimble) · [Website](https://github.com/tonogram/jeknil)
+[Repository](https://github.com/possdog/jeknil) · [Manifest](https://github.com/possdog/jeknil/blob/HEAD/jeknil.nimble)
 
 ## Installation
 

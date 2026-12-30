@@ -1,6 +1,6 @@
 # gzip packages
 
-7 packages · 6 active GitHub repositories in 90 days · 2026-12-29 UTC
+7 packages · 6 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -10,4 +10,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [gzfast](https://nimble.eu.org/pkg/gzfast.md): Fast, verified, multithreaded gzip decompression with a bundled zlib (no system libraries required) · stable v0.4.0 · Nim >= 2.2.0
 - [libdeflate\_gzip](https://nimble.eu.org/pkg/libdeflate_gzip.md): A wrapper for libdeflate · Nim >= 2.0.0
 - [nimony\~aoughwl\~compress](https://nimble.eu.org/pkg/nimony~aoughwl~compress.md): One-shot gzip / brotli / zstd compression codecs for the aoughwl stack — encode/decode feeding the net and HTTP layers. (Nimony)
-- [qippy](https://nimble.eu.org/pkg/qippy.md): Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy · stable 0.2.5 · Nim >= 2.2.6
+- [qippy](https://nimble.eu.org/pkg/qippy.md): Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy · stable 0.2.6 · Nim >= 2.2.6

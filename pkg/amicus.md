@@ -2,7 +2,7 @@
 
 > Social networking library powering Onbox.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/amicus.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/amicus.html)
 
 [Repository](https://codeberg.org/onbox/amicus) · [Manifest](https://codeberg.org/onbox/amicus/src/branch/main/amicus.nimble)
 

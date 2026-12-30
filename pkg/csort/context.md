@@ -2,7 +2,7 @@
 
 > A fast, branchless, sorting algorithm
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/csort.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/csort.html)
 
 [Repository](https://github.com/WyattBlue/csort) · [Manifest](https://github.com/WyattBlue/csort/blob/HEAD/csort.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install csort` · Atlas: `atlas use csort`
 - Latest tag: 1.1.0
 - Development manifest: 1.1.0
 - Requires Nim: >= 2.2.4
-- Last commit date: 2026-10-31
+- Last commit date: 2026-12-29
 - Stars: 5
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[csort](https://nimble.eu.org/pkg/csort.md) | Selected | 1.1.0 | >= 2.2.4 | Unlicense | 2026-10-31 | 0
+[csort](https://nimble.eu.org/pkg/csort.md) | Selected | 1.1.0 | >= 2.2.4 | Unlicense | 2026-12-29 | 0
 [natsort](https://nimble.eu.org/pkg/natsort.md) | #sorting | — | >= 1.6 | MIT | 2026-11-08 | 0
 [nimsimd](https://nimble.eu.org/pkg/nimsimd.md) | #simd | 1.3.2 | >= 1.0.0 | MIT | 2026-09-24 | 23
 [constantine](https://nimble.eu.org/pkg/constantine.md) | #simd | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0

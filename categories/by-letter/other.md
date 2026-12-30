@@ -14,7 +14,6 @@
 - [2d-graphics](https://nimble.eu.org/categories/2d-graphics.md): 1 packages
 - [2fa](https://nimble.eu.org/categories/2fa.md): 1 packages
 - [2factor](https://nimble.eu.org/categories/2factor.md): 1 packages
-- [3-way comparison](https://nimble.eu.org/categories/x~56c32449efb27a678407.md): 1 packages
 - [3d](https://nimble.eu.org/categories/3d.md): 16 packages
 - [3dconnexion](https://nimble.eu.org/categories/3dconnexion.md): 2 packages
 - [3ds](https://nimble.eu.org/categories/3ds.md): 1 packages

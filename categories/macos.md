@@ -1,6 +1,6 @@
 # macos packages
 
-12 packages · 7 active GitHub repositories in 90 days · 2026-12-29 UTC
+11 packages · 7 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,4 +15,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [iconbundler](https://nimble.eu.org/pkg/iconbundler.md): One PNG in, every icon artifact a desktop application ships out: \_NET\_WM\_ICON, .ico/.rc/.res, hicolor sizes, .desktop entry, .icns and a macOS .app bundle. · Nim >= 2.0.0
 - [macosutils](https://nimble.eu.org/pkg/macosutils.md): MacOS/OSX system util wrappers for CFCore and the like · Nim >= 2.0
 - [nimlm](https://nimble.eu.org/pkg/nimlm.md): Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library. · Nim >= 2.0.0
-- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.

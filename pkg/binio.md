@@ -2,9 +2,9 @@
 
 > Package for packing and unpacking byte data
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/binio.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/binio.html)
 
-[Repository](https://github.com/gabearro/binio) · [Manifest](https://github.com/gabearro/binio/blob/HEAD/binio.nimble) · [Website](https://github.com/Riderfighter/binio)
+[Repository](https://github.com/gabearro/binio) · [Manifest](https://github.com/gabearro/binio/blob/HEAD/binio.nimble)
 
 ## Installation
 

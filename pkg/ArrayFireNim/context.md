@@ -2,11 +2,11 @@
 
 > A nim wrapper for ArrayFire
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/ArrayFireNim.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ArrayFireNim.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/bitstormFA/ArrayFire-Nim) · [Manifest](https://github.com/bitstormFA/ArrayFire-Nim/blob/HEAD/ArrayFireNim.nimble) · [Website](https://github.com/bitstormGER/ArrayFire-Nim)
+[Repository](https://github.com/bitstormFA/ArrayFire-Nim) · [Manifest](https://github.com/bitstormFA/ArrayFire-Nim/blob/HEAD/ArrayFireNim.nimble)
 
 ## Installation
 

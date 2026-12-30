@@ -248,12 +248,12 @@ api.config.retry.statuses = @[429, 503]           # response statuses that trigg
 api.config.retry.maxDelay = 30_000                # cap the wait between attempts (ms)
 ```
 
-## [Example 22](https://nimble.eu.org/examples/?example=navi-ebca3a6772a0f093)
+## [Example 22](https://nimble.eu.org/examples/?example=navi-de12ab3575e78859)
 
 ```nim
 let api = newNavi()
-api.config.retry.limit = 0
-api.config.retry.noReplay = true   # each request is sent at most once, or raises
+api.config.retry.noReplay = true   # a request that fails without an answer raises
+api.config.retry.limit = 0         # and no status is retried either
 ```
 
 ## [Example 23](https://nimble.eu.org/examples/?example=navi-9bc3b94dc30e645f)

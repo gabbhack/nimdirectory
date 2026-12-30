@@ -2,9 +2,9 @@
 
 > Nim wrapper for the UK Police Data API
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/ukpolice.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ukpolice.html)
 
-[Repository](https://github.com/n3mu3lw/ukpolice) · [Manifest](https://github.com/n3mu3lw/ukpolice/blob/HEAD/ukpolice.nimble) · [Website](https://github.com/nemuelw/ukpolice)
+[Repository](https://github.com/n3mu3lw/ukpolice) · [Manifest](https://github.com/n3mu3lw/ukpolice/blob/HEAD/ukpolice.nimble)
 
 ## Installation
 

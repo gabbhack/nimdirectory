@@ -1,6 +1,6 @@
 # encode packages
 
-14 packages · 0 active GitHub repositories in 90 days · 2026-12-29 UTC
+13 packages · 0 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -17,4 +17,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [morsecode](https://nimble.eu.org/pkg/morsecode.md): Encode and decode text using standard international Morse code · Nim >= 1.6.12
 - [uleb128](https://nimble.eu.org/pkg/uleb128.md): uleb128 decoding/encoding for Nim. · Nim >= 1
 - [chagashi](https://nimble.eu.org/pkg/chagashi.md): Implementation of the WHATWG-specified text encoders and decoders · Nim >= 1.6.10
-- [cipherlib](https://nimble.eu.org/pkg/cipherlib.md): A collection of classical cipher and encoding algorithms including Caesar, ROT13, ROT47, Vigenere, Morse code and other implementations in one library for educational and practical use

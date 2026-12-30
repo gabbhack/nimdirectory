@@ -1,6 +1,6 @@
 # cli packages
 
-179 packages · 43 active GitHub repositories in 90 days · 2026-12-29 UTC
+174 packages · 43 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -20,7 +20,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [notcurses](https://nimble.eu.org/pkg/notcurses.md): A low-level Nim wrapper for Notcurses: blingful TUIs and character graphics · Nim >= 1.6.0
 - [loki](https://nimble.eu.org/pkg/loki.md): A small library for writing cli programs in Nim. · stable 0.4.0 · Nim >= 1.0.0
 - [monit](https://nimble.eu.org/pkg/monit.md): A simple task runner. Run tasks and watch file changes with custom paths. · stable v1.3.2 · Nim >= 1.4.0 & < 2.2.0
-- [dye](https://nimble.eu.org/pkg/dye.md): An image colorizer · stable 0.1.0 · Nim >= 2.0.0
 - [fugitive](https://nimble.eu.org/pkg/fugitive.md): Simple command line tool to make git more intuitive, along with useful GitHub addons. · Nim >= 1.0.0
 - [snip](https://nimble.eu.org/pkg/snip.md): Text editor to speed up testing code snippets · stable v0.2.2 · Nim >= 0.17.3
 - [rainbow](https://nimble.eu.org/pkg/rainbow.md): 256 colors for shell · stable v0.2.3 · Nim >= 1.0.0
@@ -106,7 +105,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [urlshortener](https://nimble.eu.org/pkg/urlshortener.md): A URL shortener cli app. using bit.ly · Nim >= 0.19.0
 - [wttrin](https://nimble.eu.org/pkg/wttrin.md): A library with functions to fetch weather data from wttr.in · Nim >= 1.4.8
 - [argsbarg](https://nimble.eu.org/pkg/argsbarg.md): argsbarg: schema based cli framework with zsh completions · stable v2.1.2 · Nim >= 2.0.0
-- [canary](https://nimble.eu.org/pkg/canary.md): A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux. · stable v0.1.5 · Nim >= 2.0.0
+- [canary](https://nimble.eu.org/pkg/canary.md): A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux. · stable v0.1.6 · Nim >= 2.0.0
 - [cligpt](https://nimble.eu.org/pkg/cligpt.md): Command line interface for ChatGPT · Nim >= 1.6.0
 - [dogapi\_cli](https://nimble.eu.org/pkg/dogapi_cli.md): Tool to download dogs images · stable v1.0.0 · Nim >= 1.6.0
 - [easyargs](https://nimble.eu.org/pkg/easyargs.md): Dead simple data-oriented argument parsing for Nim. · Nim >= 1.16.0
@@ -162,7 +161,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [ytcc](https://nimble.eu.org/pkg/ytcc.md): CLI tool to get Youtube video captions (with chapters) · Nim >= 1.6.4
 - [bestfetch](https://nimble.eu.org/pkg/bestfetch.md): a customizable, beautiful, and blazing fast system fetch · Nim >= 2.0.8
 - [blackvas\_cli](https://nimble.eu.org/pkg/blackvas_cli.md): The Blackvas CLI
-- [commodore](https://nimble.eu.org/pkg/commodore.md): Commodore is a simple CLI parsing library.
 - [envmw](https://nimble.eu.org/pkg/envmw.md): InMemory Key-Value-Store
 - [fae](https://nimble.eu.org/pkg/fae.md): Find and Edit Utility · Nim >= 1.4.0
 - [ffmpeg\_cli](https://nimble.eu.org/pkg/ffmpeg_cli.md): Nim library for interfacing with the FFmpeg CLI to start, observe and terminate encode jobs with an intuitive API
@@ -171,9 +169,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimcoon](https://nimble.eu.org/pkg/nimcoon.md): A command-line YouTube player and more
 - [nimterm](https://nimble.eu.org/pkg/nimterm.md): Terminal UI primitives for Nim applications
 - [pls](https://nimble.eu.org/pkg/pls.md): A simple but powerful task runner that lets you define your own commands by editing a YAML configuration file. · Nim >= 0.19.0
-- [psy](https://nimble.eu.org/pkg/psy.md): A fast, multi-threading and disk space efficient package manager for PHP development and production environments
-- [sparc](https://nimble.eu.org/pkg/sparc.md): Schema Parser for Arguments and Commands.
-- [spectra](https://nimble.eu.org/pkg/spectra.md): Spectra is a simple text coloring, styling and formatting library(terminal coloring).
 - [uap](https://nimble.eu.org/pkg/uap.md): Nim implementation of user-agent parser · Nim >= 1.6.2
 - [yaclap](https://nimble.eu.org/pkg/yaclap.md): Yet another command line argument parser for Nim. · Nim >= 2.0.4
 - [pkgit](https://nimble.eu.org/pkg/pkgit.md): unconventional package manager (archived) · Nim >= 2.2.4

@@ -1,6 +1,6 @@
 # async packages
 
-86 packages · 18 active GitHub repositories in 90 days · 2026-12-29 UTC
+85 packages · 18 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -26,7 +26,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [httpkit](https://nimble.eu.org/pkg/httpkit.md): An efficient HTTP tool suite written in pure nim. Help you to write HTTP services or clients via TCP, UDP, or even Unix Domain socket, etc. · Nim >= 0.17.0
 - [sunk](https://nimble.eu.org/pkg/sunk.md): Few async tools for nim (then, catch, finally, and more) · stable v0.1.2 · Nim >= 1.6.8
 - [asyncIters](https://nimble.eu.org/pkg/asyncIters.md): Async iterators. Able to both await futures and yield values · stable v1.3.0 · Nim >= 1.4.0
-- [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.1.5 · Nim >= 2.0.0
+- [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.1.6 · Nim >= 2.0.0
 - [asyncredis](https://nimble.eu.org/pkg/asyncredis.md): Pure Nim asyncronous driver for Redis DB · Nim >= 2.0
 - [asynctest](https://nimble.eu.org/pkg/asynctest.md): Test asynchronous code
 - [at](https://nimble.eu.org/pkg/at.md): A powerful, lightweight tool to execute code later
@@ -51,7 +51,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [amqpstats](https://nimble.eu.org/pkg/amqpstats.md): Pure Nim library to read AMQP stats via management plugin API · Nim >= 2.0.0
 - [asyncpythonfile](https://nimble.eu.org/pkg/asyncpythonfile.md): High level, asynchronous file API mimicking Python's file interface.
 - [brokers](https://nimble.eu.org/pkg/brokers.md): Type-safe, thread-local, decoupled messaging patterns for Nim · Nim >= 2.2.4
-- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
+- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.7 · Nim >= 2.0.0
 - [networkutils](https://nimble.eu.org/pkg/networkutils.md): Various networking utils · Nim >= 2.0
 - [nimbooru](https://nimble.eu.org/pkg/nimbooru.md): Basic wrapper for APIs of various Boorus · Nim >= 1.6.0
 - [nominatim](https://nimble.eu.org/pkg/nominatim.md): OpenStreetMap Nominatim API Lib for Nim · stable 0.1.5 · Nim >= 0.20.0
@@ -72,15 +72,14 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [telenim](https://nimble.eu.org/pkg/telenim.md): A high-level async TDLib wrapper for Nim · Nim >= 1.2.0
 - [async\_kafka](https://nimble.eu.org/pkg/async_kafka.md): Async Kafka client · Nim >= 2.2.8
 - [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md): IRC client, protocol, SASL, DCC and XDCC support for the CPS Nim runtime · Nim >= 2.0.0
-- [cps\_quic](https://nimble.eu.org/pkg/cps_quic.md): QUIC transport implementation for the CPS Nim runtime · stable v2.1.5 · Nim >= 2.0.0
-- [cps\_tls](https://nimble.eu.org/pkg/cps_tls.md): Async TLS client and server streams for the CPS Nim runtime · stable v2.1.5 · Nim >= 2.0.0
+- [cps\_quic](https://nimble.eu.org/pkg/cps_quic.md): QUIC transport implementation for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
+- [cps\_tls](https://nimble.eu.org/pkg/cps_tls.md): Async TLS client and server streams for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
 - [illview](https://nimble.eu.org/pkg/illview.md): Retained-mode, Turbo Vision-inspired TUI widget framework on chronos, with a declarative DSL and typed nim-brokers events · Nim >= 2.2.4
 - [open\_elevation](https://nimble.eu.org/pkg/open_elevation.md): OpenStreetMap Elevation API MultiSync Client for Nim · stable 0.1.5 · Nim >= 0.20.0
 - [seriesdetiempoar](https://nimble.eu.org/pkg/seriesdetiempoar.md): Series de Tiempo de Argentina Government MultiSync API Client for Nim · Nim >= 0.19.0
 - [simplestatsdclient](https://nimble.eu.org/pkg/simplestatsdclient.md): Pure nim interface library to send data to any StatsD compatible daemon · Nim >= 2.0.0
 - [Radiance](https://nimble.eu.org/pkg/Radiance.md): A fully asynchronous PostgreSQL, MySQL and MariaDB driver for Nim 2 · Nim >= 2.0.0
 - [artemis](https://nimble.eu.org/pkg/artemis.md): A simple Nim server for the Gemini protocol. Forked from geminim
-- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.
 - [prx](https://nimble.eu.org/pkg/prx.md): universal proxy client and server library for Nim · Nim >= 2.0.0
 - [tonalli](https://nimble.eu.org/pkg/tonalli.md): Asynchronous I/O framework for Nim with deterministic simulation testing
 - [yukiko](https://nimble.eu.org/pkg/yukiko.md): The Nim GUI asynchronous framework based on SDL2.

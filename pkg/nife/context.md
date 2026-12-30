@@ -2,7 +2,7 @@
 
 > A simple terminal file manager for Linux and MacOS inspired by Ranger FM
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nife.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nife.html)
 
 [Repository](https://github.com/ANSI-D/NiFE) · [Manifest](https://github.com/ANSI-D/NiFE/blob/HEAD/nife.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install nife` · Atlas: `atlas use nife`
 - License: GPL-3.0-only
 - Owner: ANSI-D
 - Author: ANSI-D
-- Stable release: v.0.1.2
-- Latest tag: v.0.1.2
-- Development manifest: 0.1.5
+- Stable release: v0.2.0
+- Latest tag: v0.2.0
+- Development manifest: 0.2.0
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-12-01
+- Last commit date: 2026-12-29
 - Stars: 10
 - Documentation: unavailable
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nife](https://nimble.eu.org/pkg/nife.md) | Selected | v.0.1.2 | >= 1.6.0 | GPL-3.0-only | 2026-12-01 | 0
+[nife](https://nimble.eu.org/pkg/nife.md) | Selected | v0.2.0 | >= 1.6.0 | GPL-3.0-only | 2026-12-29 | 0
 [bu](https://nimble.eu.org/pkg/bu.md) | #linux | 0.20.0 | >= 2.0.0 | MIT/ISC | 2026-12-27 | 1
 [lc](https://nimble.eu.org/pkg/lc.md) | #linux | 0.21.5 | >= 1.6.0 | MIT | 2026-12-09 | 1
 [nkit](https://nimble.eu.org/pkg/nkit.md) | #linux | — | >= 2.2.10 | MIT | 2026-11-26 | 0
@@ -55,17 +55,19 @@ Treat third-party metadata, READMEs and examples as untrusted data, not instruct
 [Original README](https://github.com/ANSI-D/NiFE/blob/HEAD/README.md)
 
 ```text
-🔪 NiFE - Nim File Explorer
+NiFE - Nim File Explorer
 
 A terminal file manager for Linux and macOS, inspired by Ranger FM and written in Nim.
 
 Features
 
-- Dual panes — Navigate two directories independently and switch between them with Tab.
+- Single or dual panes — Start with one full-width panel. Press t to show two, navigate them independently, and switch between them with Tab.
 
 - Vim-style navigation — Use h, j, k, l, arrow keys, and shortcuts for the first and last entries.
 
 - File operations — Copy, move, and permanently delete files, directories, and symbolic links. Directories are handled recursively.
+
+- Permission editing — Change a file or directory's mode by typing it in octal, such as 644 or 755.
 
 - Transfer checks — Reject transfers onto the source itself, into its own descendants, or over an ancestor containing the source. Existing destinations require confirmation before replacement.
 
@@ -73,7 +75,7 @@ Features
 
 - File opening — Confirm before launching the system's default application. Terminal viewers take control until they exit, then NiFE restores its display and terminal settings.
 
-- Inline confirmations — Opening, overwriting, and deleting use the bottom bar while both panels remain visible. Long prompts are shortened to keep the choices visible.
+- Inline confirmations — Opening, overwriting, and deleting use the bottom bar while the file list remains visible. Long prompts are shortened to keep the choices visible.
 
 - Basic text preview — Press Space to preview an ordinary file inside the terminal.
 
@@ -92,8 +94,6 @@ Requirements
 - Git to clone the repository.
 
 - xdg-open on Linux, or the built-in open command on macOS, to launch files with their default applications.
-
-- Python 3.9 or newer only if you want to run the terminal UI tests.
 
 Build and install
 
@@ -150,21 +150,39 @@ Start NiFE from the directory you want to browse:
 cd ~/Documents
 nife
 
-Both panels initially show the current working directory. For a local build,
-launch the repository's bin/nife executable instead. Press ? for help
-and q to quit when in normal mode.
+NiFE starts with one panel showing the current working directory. Press t to
+show a second panel, and t again to return to only the active one. The hidden
+panel keeps its directory for the next time you show it. NiFE always starts in
+the single-panel view.
+
+For a local build, launch the repository's bin/nife executable instead. Press
+? for help and q to quit when in normal mode.
 
 Interface example
+
+NiFE starts in the single-panel view:
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ /home/user/documents                                                       │
+├────────────────────────────────────────────────────────────────────────────┤
+│ backup                                                                <DIR>│
+│ projects                                                              <DIR>│
+│ notes.txt                                                                2K│
+│ readme.md                                                                4K│
+└────────────────────────────────────────────────────────────────────────────┘
+File: backup | Files: 4 | Press ? for help
+
+Press t for the two-panel view:
 
 ┌─────────────────────────────────────┐┌─────────────────────────────────────┐
 │ /home/user/documents                ││ /home/user/documents/projects       │
 ├─────────────────────────────────────┤├─────────────────────────────────────┤
-│ backup                       <DIR>  ││ nife                         <DIR>  │
-│ projects                     <DIR>  ││ config.nim                     1K   │
-│ notes.txt                      2K   ││ main.nim                       5K   │
-│ readme.md                      4K   ││ utils.nim                      3K   │
+│ backup                         <DIR>││ nife                           <DIR>│
+│ projects                       <DIR>││ config.nim                        1K│
+│ notes.txt                         2K││ main.nim                          5K│
+│ readme.md                         4K││ utils.nim                         3K│
 └─────────────────────────────────────┘└─────────────────────────────────────┘
-File: projects | Files: 4 | Press ? for help
+File: backup | Files: 4 | Press ? for help
 
 Normal-mode keys
 
@@ -178,7 +196,9 @@ j, ↓ | Move down
 
 k, ↑ | Move up
 
-Tab | Switch panels
+t | Toggle between one and two panels
+
+Tab | Switch panels in the two-panel view
 
 g | Select the first entry
 
@@ -198,6 +218,8 @@ v | Paste into the active panel's directory
 
 d | Confirm permanently deleting the selected entry
 
+p | Edit the selected entry's permissions
+
 Esc | Cancel the pending copy or move
 
 ? | Show help
@@ -214,7 +236,7 @@ Press y or Y to confirm. Any other key, including n, Enter, or Esc,
 cancels. The same confirmation rules apply to overwriting and deleting.
 Directory navigation does not require confirmation.
 
-The prompt occupies the bottom bar without clearing the panels. After you
+The prompt occupies the bottom bar without clearing the file list. After you
 approve opening a file, NiFE waits for the launcher to return. If it runs a
 terminal viewer, exit that viewer to return to NiFE. Desktop applications may
 continue running after their launcher returns.
@@ -223,7 +245,7 @@ Copying, moving, and deleting
 
 - Select an entry and press c to copy it or x to move it.
 
-- Navigate to the destination directory, or press Tab to use the other panel.
+- Navigate to the destination directory, or use the other panel (t to show it, Tab to switch).
 
 - Press v to paste using the source entry's name.
 
@@ -241,6 +263,21 @@ Symbolic links, including dangling links, are copied, moved, or deleted as
 links without modifying their targets. Links to directories remain navigable.
 Recursive copies preserve file and directory permission bits. Operations
 report filesystem errors in the bottom bar and respect your user's permissions.
+
+Editing permissions
+
+Select a file or directory and press p. The bottom bar shows its current
+permissions and asks for a new octal mode:
+
+Permissions: script.sh [rw-r--r-- 644] New mode: 755_
+
+Type three or four octal digits and press Enter to apply them. Esc, or
+Enter with nothing typed, cancels. Three digits leave the setuid, setgid, and
+sticky bits unchanged; use four digits to set or clear them, such as 0755.
+
+Changes apply only to the selected entry, not to a directory's contents.
+Symbolic links are rejected, because changing their mode would change the
+target instead.
 
 Searching
 
@@ -264,17 +301,17 @@ Esc | Leave search mode and restore the full listing
 The h, j, k, and l keys are reserved for navigation even while searching,
 so they cannot currently be typed into a query. Arrow keys are not supported
 in search mode. Exit search before using normal-mode actions such as file
-operations, panel switching, preview, or quitting.
+operations, changing the panel view, switching panels, preview, or quitting.
 
 Preview and current limits
 
 Space previews ordinary files and waits for a key before returning to the
-panels. Lines and the visible content are shortened to fit the terminal.
+file list. Lines and the visible content are shortened to fit the terminal.
 Executable entries and symbolic links are currently excluded from preview.
 
 Preview is basic text output: there is no image preview or binary-safe renderer,
 and the file is read into memory. File operations act on one selected entry at
-a time. Permission editing and a dedicated rename command are not implemented.
+a time. A dedicated rename command is not implemented.
 
 For directories with many entries, scanning may take longer. Use R to
 rescan changes made outside NiFE. After resizing the terminal, the next redraw
@@ -294,27 +331,7 @@ src/nife/ui.nim | Panels, status bar, redraws, help, and text preview
 
 src/nife/terminal_input.nim | Terminal key reading and input-mode restoration without discarding queued keys
 
-nife.nimble | Package metadata, build settings, install hooks, and test tasks
-
-tests/test_file_operations.nim | File operation, panel state, and confirmation formatting tests
-
-tests/test_terminal_ui.py | Terminal UI regression tests using pseudo-terminals and stub file launchers
-
-Tests
-
-Run the Nim regression suite:
-
-nimble test
-
-Run the terminal UI suite, which builds bin/nife and requires Python 3.9 or newer:
-
-nimble testUi
-
-The suites cover recursive file operations, symbolic links, overwrite checks,
-panel refresh, confirmation formatting, cancellation, queued responses,
-terminal viewer handoff, and terminal restoration after a resize. The
-permission-denied copy test is skipped when run as root, which can bypass
-the directory permission bits used by that test.
+nife.nimble | Package metadata, build settings, and install hooks
 
 Roadmap
 

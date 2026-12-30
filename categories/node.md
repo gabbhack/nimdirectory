@@ -1,6 +1,6 @@
 # node packages
 
-7 packages · 4 active GitHub repositories in 90 days · 2026-12-29 UTC
+6 packages · 4 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -10,4 +10,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [couchdb](https://nimble.eu.org/pkg/couchdb.md): A library for managing your CouchDB. Easy & comfortably to use. · Nim >= 1.4.0
 - [nostr](https://nimble.eu.org/pkg/nostr.md): NOSTR Protocol implementation. · Nim >= 2.0.0
 - [javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md): Nim bindings to JavaScriptCore · Nim >= 2.2.10
-- [libuv](https://nimble.eu.org/pkg/libuv.md): libuv bindings for Nim

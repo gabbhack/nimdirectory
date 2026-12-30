@@ -1,6 +1,6 @@
 # sdk packages
 
-19 packages · 3 active GitHub repositories in 90 days · 2026-12-29 UTC
+14 packages · 3 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,11 +15,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [luroa](https://nimble.eu.org/pkg/luroa.md): Dual-engine AI image and video spec helpers, flat-rate plan calculator, and FFmpeg utilities for Luroa AI · stable v0.1.0 · Nim >= 2.0.0
 - [nimgent](https://nimble.eu.org/pkg/nimgent.md): Nim SDK for LLM apps and agents: one typed API across providers · Nim >= 2.0.0
 - [stablecoin\_hot\_submit](https://nimble.eu.org/pkg/stablecoin_hot_submit.md): Submit stablecoin businesses and products to the stablecoin.hot directory using an API token. · Nim >= 1.6.0
-- [aigifmaker](https://nimble.eu.org/pkg/aigifmaker.md): Nim SDK for AI GIF Maker (aigifmaker.ai) — native AI GIF generation from text without video conversion.
 - [aptos](https://nimble.eu.org/pkg/aptos.md): aptos library for nim lang
-- [emaki](https://nimble.eu.org/pkg/emaki.md): Nim SDK for Emaki (emaki.ai) — Japanese-language Seedance 2.5 & 2.0 AI video generator.
-- [freeimagetovideo](https://nimble.eu.org/pkg/freeimagetovideo.md): Official Nim SDK for Free Image to Video (freeimagetovideo.ai), AI text-to-video and image-to-video with sound.
-- [movoa](https://nimble.eu.org/pkg/movoa.md): Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Official Nim SDK for Movoa (movoa.ai).
 - [turso-nim](https://nimble.eu.org/pkg/turso-nim.md): A new awesome nimble client for libsql and turso
-- [veida](https://nimble.eu.org/pkg/veida.md): Official Nim SDK for Veida AI (veida.ai), unlimited free AI image generator.
 - [matrixsdk](https://nimble.eu.org/pkg/matrixsdk.md): A Matrix (https&#58;//matrix.org) client and appservice API wrapper for Nim! (archived) · Nim >= 1.5.1

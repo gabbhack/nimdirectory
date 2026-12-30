@@ -2,7 +2,7 @@
 
 > An HTTP client with HTTP/1.1, HTTP/2, TLS and WebSocket support
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/navi.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/navi.html)
 
 [Repository](https://github.com/cryo2010/nim-navi) · [Manifest](https://github.com/cryo2010/nim-navi/blob/HEAD/navi.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install navi` · Atlas: `atlas use navi`
 - Latest tag: v0.11.0
 - Development manifest: 0.11.0
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-30
 - Stars: 1
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[navi](https://nimble.eu.org/pkg/navi.md) | Selected | v0.11.0 | >= 2.2.10 | MIT | 2026-12-28 | 0
+[navi](https://nimble.eu.org/pkg/navi.md) | Selected | v0.11.0 | >= 2.2.10 | MIT | 2026-12-30 | 0
 [websock](https://nimble.eu.org/pkg/websock.md) | #websocket | v0.5.0 | >= 2.2.14 | Apache-2.0 | 2026-12-10 | 3
 [vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-29 | 0
 [puppy](https://nimble.eu.org/pkg/puppy.md) | #http | 2.1.2 | >= 1.2.2 | MIT | 2026-05-25 | 10
@@ -177,7 +177,7 @@ Features
 
 - Retries with capped exponential backoff, honoring Retry-After
 
-- Redirects with method rewrites and cross-origin Authorization / Proxy-Authorization stripping
+- Redirects with method rewrites and cross-origin Authorization / Proxy-Authorization / Host stripping
 
 - Throw-on-non-2xx by default, opt-out available
 
@@ -269,7 +269,7 @@ OpenSSL in the app and sign it with your own identity.
 - --app:staticlib has no link step, so the host application must add the
 rpath (-Wl,-rpath,/opt/homebrew/opt/openssl@3/lib) itself.
 
-- For import navi/js: nothing beyond Nim. Compile with nim js and run in a browser or on Node 18+ (which provides a global fetch); no -d:ssl, since the runtime handles TLS.
+- For import navi/js: nothing beyond Nim and checksums. Compile with nim js and run in a browser or on Node 18+ (which provides a global fetch); no -d:ssl, since the runtime handles TLS.
 
 Choosing a client
 
@@ -348,16 +348,17 @@ mTLS, and session resumption. TLS therefore links OpenSSL and requires a
 is available here too, as on the other OpenSSL clients.
 
 - navi/js runs on fetch/WebSocket, so the platform owns connections,
-cookies, redirects, decompression, and TLS; navi keeps request building,
+decompression, and TLS; navi keeps request building,
 retries, throw-on-non-2xx, and middleware. Its WebSocket wraps the native one, so
 custom handshake headers are ignored and the runtime handles ping/pong. On a
 runtime with no cookie store (Node, Deno, Bun, Workers), navi keeps its own
-cookie jar automatically so cookies persist across requests; in a browser the
-store handles that. Either way it needs no configuration.
+cookie jar and follows redirects itself, as on the native clients; in a browser
+both are the platform's, and maxRedirects has no effect. Either way it needs no
+configuration.
 
 The browser client (navi/js)
 
-import navi/js compiles with nim js and runs over the runtime's fetch, so the platform handles TLS, HTTP-version negotiation, redirects, cookies, and decompression. navi keeps the request building, retries, throw-on-non-2xx, and (async) middleware. It has no connection pool, streaming uploads are unavailable, and res.httpVersion is empty because fetch does not expose it. Cookies persist automatically with no configuration: in a browser the store handles them, and on a runtime without one (Node, Deno, Bun, Workers) navi keeps its own jar. Middleware is async, as on the other async clients.
+import navi/js compiles with nim js and runs over the runtime's fetch, so the platform handles TLS, HTTP-version negotiation, and decompression. navi keeps the request building, retries, throw-on-non-2xx, and (async) middleware. It has no connection pool, streaming uploads are unavailable, a GET or HEAD cannot have a body, and res.httpVersion is empty because fetch does not expose it. Cookies persist automatically with no configuration: in a browser the store handles them, and on a runtime without one (Node, Deno, Bun, Workers) navi keeps its own jar. The same goes for redirects: a browser follows them out of sight, whatever maxRedirects says, and elsewhere navi does. Middleware is async, as on the other async clients.
 
 import navi/js
 
@@ -429,13 +430,13 @@ maxIdleConns | int | 0 | Global cap on idle pooled connections; 0 = unlimited.
 
 maxIdleConnsPerHost | int | 0 | Idle pooled connections kept per origin; 0 = default (8).
 
-maxRedirects | int | 20 | Redirects to follow; 0 disables.
+maxRedirects | int | 20 | Redirects to follow; 0 disables. No effect in a browser, which follows them itself.
 
 maxResponseBytes | int | 0 | Max response body size in bytes; 0 is unlimited.
 
 middleware | seq[NaviMiddleware] | @[] | Onion-style steps wrapping each request.
 
-prefixUrl | string | "" | Base URL that relative request targets resolve against.
+prefixUrl | string | "" | Base URL that relative request targets are appended to. A query in it goes with every request.
 
 proxy | string | "" | Proxy URL (http://, https://, or socks5:///socks5h://, with optional user:pass@); "" falls back to HTTP(S)_PROXY / ALL_PROXY / NO_PROXY. Anything else raises ValueError in newNavi, as does any value on navi/js.
 
@@ -445,7 +446,7 @@ retry.maxDelay | int | 10000 | Upper bound on the wait between attempts, in ms.
 
 retry.methods | set[HttpVerb] | {GET, HEAD, PUT, DELETE, OPTIONS} | Verbs eligible for retry.
 
-retry.noReplay | bool | false | Never re-send a request whose connection broke before an answer; the error is raised instead. See Retries.
+retry.noReplay | bool | false | Never re-send a request that failed without an answer, whatever retry.limit is; the error is raised instead. See Retries.
 
 retry.statuses | seq[int] | @[408, 413, 429, 500, 502, 503, 504] | Response statuses that trigger a retry.
 
@@ -750,12 +751,13 @@ except HttpError as e:
 let api = newNavi()
 api.config.throwHttpErrors = false
 
-A target that names a scheme navi dials (http, https, ws, wss) but carries no host
-raises ValueError when the request is built, on every backend: https:///path parses to
-an empty hostname, which is not dialable and, over TLS, would mean no SNI and no
-certificate identity to check. The same rejection applies to a redirect hop and to the
-WebSocket openers. A schemeless relative target (/path, resolved against prefixUrl) is
-unaffected.
+A URL that navi cannot send a request to raises UrlError, a ValueError, before anything
+is dialled, and is not retried. request, stream, sse and parallel take http and
+https; websocket takes ws and wss as well. The URL must name a host (https:///path
+does not), and a port must be a number from 1 to 65535. The same goes for a URL that a
+middleware sets and for a redirect: one to ftp:// is an error and is not followed. A
+target without a scheme is resolved against prefixUrl; without that, only a web page's
+own URL can complete it (navi/js).
 
 Retries
 
@@ -775,19 +777,21 @@ api.config.retry.maxDelay = 30_000                # cap the wait between attempt
 limit does not cover one case. A pooled connection that the server closed while it was idle is not used, but one may still be closed at the moment a request is sent on it, and navi then sends the request again on a fresh connection, at once and without telling the caller, if that is safe: the method is idempotent, the request carries an Idempotency-Key, or the server proved that it did not process it (an h2 or h3 stream it refused, or one that its GOAWAY leaves out), which allows it for any method and up to twice per attempt. If that does not help either, the request fails with the error of the last try, such as UnprocessedError, whose message says why. This holds for request() and stream() on every protocol. A caller that has to account for each attempt, such as a gateway or a load generator, turns it off:
 
 let api = newNavi()
-api.config.retry.limit = 0
-api.config.retry.noReplay = true   # each request is sent at most once, or raises
+api.config.retry.noReplay = true   # a request that fails without an answer raises
+api.config.retry.limit = 0         # and no status is retried either
+
+noReplay rules out every re-send after an error, those of limit and after a timeouts.attempt included, since the server may have acted on the request. A status that retry.statuses lists is an answer, and is still retried up to limit times. With both settings each request is sent at most once.
 
 Redirects and digest challenges are still answered with a new request, and a request that finds no HTTP/3 connection still goes to HTTP/2 or HTTP/1.1, since nothing has been sent then.
 
 Timeouts
 
-Set config.timeouts.total to bound the whole request, including all retries and their backoff (raising TimeoutError). The async clients (asyncdispatch/chronos/js) enforce it with an outer guard that aborts in-flight IO; the sync client enforces it cooperatively, at each connect and read boundary.
+Set config.timeouts.total to bound the whole request, including all retries and their backoff, redirects, and whatever middleware adds, as one deadline (raising TimeoutError). For parallel() it bounds the whole batch. The async clients (asyncdispatch/chronos/js) enforce it with an outer guard that aborts in-flight IO; the sync client enforces it cooperatively, at each connect and read boundary.
 
 let api = newNavi()
 api.config.timeouts.total = 5000  # 5s; 0 (default) disables. Raises TimeoutError.
 
-timeouts.attempt bounds a single attempt instead (connect plus that try's reads and redirect hops). The effective budget for a try is min(attempt, remaining total). Unlike a total expiry, which is terminal, an attempt expiry is retryable under the normal policy, so a slow attempt is abandoned and re-tried against a fresh connection while total still caps the whole request:
+timeouts.attempt bounds a single attempt instead (connect plus that try's reads, its redirect hops and the answer to a digest challenge). The effective budget for a try is min(attempt, remaining total). Unlike a total expiry, which is terminal, an attempt expiry is retryable under the normal policy, so a slow attempt is abandoned and re-tried against a fresh connection while total still caps the whole request. A stream() is a single attempt, from the connect to the end of the body, and is not retried, so the smaller of the two bounds it:
 
 let api = newNavi()
 api.config.timeouts.attempt = 2_000   # give up on one try after 2s and retry
@@ -808,7 +812,7 @@ api.config.timeouts.total   = 30_000  # whole request, including retries/redirec
 
 - read on a WebSocket ends a receive when nothing has arrived for that long, however much you send in the meantime. Nothing is lost by that, and the WebSocket stays open: the next receive goes on where this one stopped. (Over h2 the bound is the connection's, which ends.)
 
-- Every timeout is cut to about 24 days, so a very large number means "practically never".
+- Every timeout is cut to about 24 days, so a very large number means "practically never"; a negative one is 0, no limit.
 
 - read is one bound per connection on HTTP/2, taken from the config that opened it: a whole read with no inbound bytes means the peer has gone dark, so the connection is retired and its in-flight requests are replayed on a fresh one (which is also why an sse() stream, which runs with no read bound, gets its own h2 connection rather than riding your requests' -- see Server-Sent Events). A peer that answers HTTP/2 PINGs but never the request is caught by total or attempt.
 
@@ -816,7 +820,7 @@ api.config.timeouts.total   = 30_000  # whole request, including retries/redirec
 
 - total and attempt are enforced on all four clients (an attempt timeout is retryable; a total timeout is terminal).
 
-- On navi/js only total and attempt apply (via AbortSignal.timeout — fetch hides the connect/read phases).
+- On navi/js only total and attempt apply, since fetch hides the connect/read phases. total covers all of a call there too: middleware, a producer that is drained first, retries with their backoff, and the opening of a websocket().
 
 All raise TimeoutError. A timed-out phase on the async clients ends the in-flight operation: its HTTP/1.1 connection is closed, its HTTP/2 stream is reset, and nothing more of the request is sent. What the server had received by then it may still act on. A connect that several requests to one origin are waiting for goes on for the others.
 
@@ -871,7 +875,11 @@ api.jar = nil and it neither keeps nor sends any of its own; a Cookie header you
 is sent as ever. (Native clients only.)
 
 [!NOTE]
-__Host- and __Secure- name-prefixed cookies are enforced per RFC 6265bis (rejected unless Secure over https, and for __Host- also host-only with Path=/).
+__Host- and __Secure- name-prefixed cookies are enforced per RFC 6265bis (rejected unless Secure over https, and for __Host- also host-only with Path=/). Without TLS a server cannot set, replace, delete or shadow a Secure cookie.
+
+The jar holds 180 cookies per domain and 3,000 in total; when it is full, expired cookies make room first. Then the site with the most cookies gives some up: those set without TLS first, then those that have not been used for longest. A site is the last two labels of a domain; where strangers share those, as under co.uk, the last three decide next. A cookie of more than 4,096 bytes (name and value) is not stored, and the Cookie line of a request has at most 8,190 bytes, since many servers refuse a longer one.
+
+A Domain that is a top-level domain or part of an IP address is refused. There is no public suffix list, so Domain=co.uk from shop.co.uk is accepted.
 
 Middleware
 
@@ -914,7 +922,8 @@ proc refreshToken(ctx: NaviContext): Future[void] {.async.} =
 
 Middleware wraps the whole request including the built-in retries and redirects,
 so it runs once per call; to act on each retry, implement the retry loop in a
-middleware. It does not apply to websocket().
+middleware: each next() runs the whole rest of the chain again. On the async clients
+wait for one next() before you call another, since they share the ctx. It does not apply to websocket().
 
 Per-instance config is captured by a middleware factory (or kept on the
 NaviContext). Write middleware the same way on every async client
@@ -952,11 +961,22 @@ api.config.middleware = @[
 - cache(store = newCacheStore()) — serves fresh GET/HEAD responses from an
 in-memory store, revalidates stale ones with If-None-Match/If-Modified-Since
 (refreshing on 304), and stores cacheable responses. Honors Cache-Control
-(max-age, no-store, no-cache, private), Expires, and Vary. Pass a
-shared store to reuse a cache across clients.
+(max-age, no-store, no-cache, private, must-revalidate), Expires, Age and
+Vary, and Cache-Control on the request (no-store, no-cache, max-age,
+min-fresh, max-stale, and only-if-cached, which gives a 504 on a miss). A
+successful PUT, POST, PATCH or DELETE drops what is stored for its URL. Pass a
+shared store to reuse a cache across clients. newCacheStore(maxBytes = 64 MiB, maxEntries = 10_000) sets its limits: beyond them the least recently used responses are
+dropped, and one over a quarter of maxBytes is not stored.
+A response is only reused for the Authorization and Host it was fetched with, and Vary sees the
+request as it is sent, jar cookies included. What else tells users apart (a client
+certificate, or a cookie or API key header that the server does not name in Vary) is
+not known to the cache: give such clients a store each. The answer to a redirected
+request is not stored.
 
 - rateLimit(perSec, burst = 0) — token bucket; over budget, a request waits
-its turn (async: awaits; sync: blocks). burst defaults to ceil(perSec).
+its turn (async: awaits, in order of arrival; sync: blocks). The wait counts against
+timeouts.total, and a request that gives up while it waits uses up nothing of the
+budget. One whose turn would come too late raises TimeoutError without waiting for it. burst defaults to ceil(perSec).
 
 - concurrencyLimit(maxInFlight) — caps concurrent in-flight requests (native
 async clients; a no-op on the serial sync client, and omitted on navi/js
@@ -965,9 +985,11 @@ where the runtime manages fetch concurrency).
 - bearer(token), basic(user, pass) — set the Authorization header.
 
 Because middleware wraps request() only (not stream()/sse()), the cache
-serves and stores buffered responses; streamed responses are not cached. Order
+serves and stores buffered responses; streamed responses are not cached. A hit is given to
+the request's sink, if it has one, but what a sink got from the network is not stored. Order
 matters (outermost first): put cache before rateLimit so cache hits are not
-counted against the budget.
+counted against the budget, and bearer, basic or a step of your own that sets
+credentials before cache, which has to know them.
 
 Decompression
 
@@ -1117,7 +1139,8 @@ The delivery rule is that only the body of the response actually surfaced to you
 reaches the sink. A redirect hop, a digest 401 challenge, a retryable status that is
 retried, and (with throwHttpErrors on) a thrown non-2xx body never do; on a thrown
 non-2xx the HttpError.response.body still carries the buffered body, and the sink
-is not called. HEAD, 204, and 304 responses have no body, so the sink is never
+is not called. A response from middleware, such as a hit in mw.cache, is handed to it in
+one call. HEAD, 204, and 304 responses have no body, so the sink is never
 called for them. A gzip/deflate/br/zstd body is decoded before it reaches the sink.
 
 On a -d:naviHttp3 build the HTTP/3 leg buffers the final body internally and then
@@ -1214,7 +1237,7 @@ tell you that the server took the whole body.
 - An error is not an end. Once a read has raised, every later one raises that error too;
 "" only ever means that the body is complete (or that you closed the handle).
 
-- close, the CancelToken and timeouts.total stop the upload as well as the
+- close, the CancelToken, timeouts.total and timeouts.attempt stop the upload as well as the
 download, whether or not you are reading at that moment. On chronos the producer's pending chunk is cancelled; asyncdispatch cannot
 cancel, so there it is dropped when it arrives. Do close a handle you give up on: a
 producer written in the proc that holds the handle shares its environment and keeps it
@@ -1320,9 +1343,9 @@ http/1.1 connections, its shared h2 and HTTP/3 connections, its Alt-Svc cache, i
 cookie jar and its TLS session cache, and anything the stream learns (a cookie, an
 Alt-Svc advertisement) lands there too. So repeated sse() calls cost no extra
 handshake, and an origin the client already knows speaks h3 is dialled over HTTP/3
-from the stream's first request, with reconnect off as well as on. Only three
-config values are overridden, since an SSE stream is long-lived: maxResponseBytes
-and timeouts.total go to 0 on every client, and timeouts.read goes to 0 on the
+from the stream's first request, with reconnect off as well as on. A few
+config values do not apply, since an SSE stream is long-lived: maxResponseBytes,
+timeouts.total and timeouts.attempt are off on every client, and timeouts.read goes to 0 on the
 async clients (on the sync client it is instead set from idleTimeoutMs, since
 a blocking read needs a socket-level bound to come back from a wedged server).
 
@@ -1371,7 +1394,7 @@ close() on the client is what disposes the pool and the shared connections, as
 for any other request, and it is final: whatever still needs a new connection
 raises ClientClosedError, also a connect that was under way, and an event stream ends
 instead of reconnecting. On navi/js events go through fetch, so any method/headers
-work and chunks are decoded as UTF-8 text.
+work there too, and the client's close() ends its streams at once.
 
 WebSocket
 
@@ -1533,6 +1556,8 @@ config.proxy = "http://proxy:8080"     # else HTTP(S)_PROXY / ALL_PROXY / NO_PRO
 let api = newNavi(config)
 
 api.config.auth = bearerAuth("token")  # or basicAuth("user", "pass"); safe any time
+
+A redirect to another origin does not get Authorization, whether it comes from auth or from a header you set. navi cannot tell which other headers are secret, so a credential in a header of its own, such as X-Api-Key, follows a redirect to any host, as with curl. Set maxRedirects = 0 for a server you do not trust with that.
 
 The proxy URL scheme selects the kind:
 

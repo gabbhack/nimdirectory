@@ -2,7 +2,7 @@
 
 > Type-safe commandline parsing with minimal magic
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/therapist.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/therapist.html)
 
 [Repository](https://bitbucket.org/maxgrenderjones/therapist) · [Manifest](https://bitbucket.org/maxgrenderjones/therapist/src/HEAD/therapist.nimble)
 
@@ -27,7 +27,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 1.0.0](https://nimble.eu.org/pkg/nim.md)
 
-[Direct dependents: 3](https://nimble.eu.org/api/v1/packages/therapist/dependents.json)
+[Direct dependents: 2](https://nimble.eu.org/api/v1/packages/therapist/dependents.json)
 
 ## API and examples
 
@@ -39,7 +39,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[therapist](https://nimble.eu.org/pkg/therapist.md) | Selected | — | >= 1.0.0 | MIT | — | 3
+[therapist](https://nimble.eu.org/pkg/therapist.md) | Selected | — | >= 1.0.0 | MIT | — | 2
 [argparse](https://nimble.eu.org/pkg/argparse.md) | #argparse | — | >= 1.0.10 | MIT | 2024-08-16 | 22
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #argparse | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
 [simpleargs](https://nimble.eu.org/pkg/simpleargs.md) | #argparse | — | >= 1.4.8 | MIT | 2022-08-10 | 0

@@ -1,6 +1,6 @@
 # graphics packages
 
-78 packages · 18 active GitHub repositories in 90 days · 2026-12-29 UTC
+78 packages · 17 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 

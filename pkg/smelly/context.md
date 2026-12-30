@@ -2,7 +2,7 @@
 
 > Sometimes you have to parse XML
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/smelly.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/smelly.html)
 
 **Archived repository.**
 

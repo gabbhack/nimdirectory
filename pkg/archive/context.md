@@ -2,7 +2,7 @@
 
 > Unified Nim library for archives and compression: Supporting tar, zip, gz, rar, zstd, lzip zz, lz4, bz2, brotli
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/archive.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/archive.html)
 
 [Repository](https://github.com/nimbase/archive) · [Manifest](https://github.com/nimbase/archive/blob/HEAD/archive.nimble)
 
@@ -15,7 +15,7 @@ Nimble: `nimble install archive` · Atlas: `atlas use archive`
 - License: MIT
 - Owner: nimbase
 - Author: George Lemon
-- Latest tag: 0.1.0
+- Latest tag: 0.1.1
 - Development manifest: 0.1.1
 - Requires Nim: >= 2.2.10
 - Last commit date: 2026-12-23

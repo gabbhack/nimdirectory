@@ -2,7 +2,7 @@
 
 > A fast, safe code editor and Nim IDE for Termux and Linux
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/ned.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ned.html)
 
 [Repository](https://github.com/foxoman/ned) · [Manifest](https://github.com/foxoman/ned/blob/HEAD/ned.nimble)
 

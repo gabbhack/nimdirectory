@@ -2,7 +2,7 @@
 
 > make anything async \[to be honest, fake async\]
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/asyncanything.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/asyncanything.html)
 
 **Archived repository.**
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [asyncanything](https://nimble.eu.org/pkg/asyncanything.md) | Selected | — | >= 1.5.1 | MIT | 2022-02-19 | 0
-[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #async | v2.1.5 | >= 2.0.0 | MIT | 2026-12-27 | 5
+[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #async | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 5
 [telebot](https://nimble.eu.org/pkg/telebot.md) | #async | 2025.02.22 | >= 1.6.2 | MIT | 2026-08-20 | 2
 [yasync](https://nimble.eu.org/pkg/yasync.md) | #async | — | >= 2.2 | MIT | 2026-10-17 | 0
 

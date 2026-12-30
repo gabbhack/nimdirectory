@@ -1,6 +1,6 @@
 # audio packages
 
-54 packages · 4 active GitHub repositories in 90 days · 2026-12-29 UTC
+53 packages · 4 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -45,7 +45,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [opus](https://nimble.eu.org/pkg/opus.md): A nimterop wrapper for the opus audio decoder · Nim >= 1.4.2
 - [silerovad](https://nimble.eu.org/pkg/silerovad.md): Silero VAD Voice Activity Detection · stable v0.2.0 · Nim >= 2.2.0
 - [alut](https://nimble.eu.org/pkg/alut.md): OpenAL Utility Toolkit (ALUT) · Nim >= 1.0.6
-- [ao](https://nimble.eu.org/pkg/ao.md): A high-level libao wrapper
 - [dewitt](https://nimble.eu.org/pkg/dewitt.md): Discrete Wavelet Transform (DWT - here 'dewitt') for Audio Analysis · Nim >= 1.6.0
 - [alsa](https://nimble.eu.org/pkg/alsa.md): NIM bindings for ALSA-LIB c library · Nim >= 1.0.0
 - [audio2json](https://nimble.eu.org/pkg/audio2json.md): Generate sample peak data in JSON format from audio files

@@ -2,9 +2,9 @@
 
 > Hex clock made in SDL and Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/hexclock.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/hexclock.html)
 
-[Repository](https://github.com/micycle8778/hexclock) · [Manifest](https://github.com/micycle8778/hexclock/blob/HEAD/hexclock.nimble) · [Website](https://github.com/RainbowAsteroids/hexclock)
+[Repository](https://github.com/micycle8778/hexclock) · [Manifest](https://github.com/micycle8778/hexclock/blob/HEAD/hexclock.nimble)
 
 ## Installation
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hexclock](https://nimble.eu.org/pkg/hexclock.md) | Selected | — | >= 1.4.8 | GPL-3.0-only | 2022-02-15 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 [wdgui](https://nimble.eu.org/pkg/wdgui.md) | #sdl | — | >= 2.0.0 | CC BY-NC-SA 4.0 | 2026-11-14 | 0
 [nim2d](https://nimble.eu.org/pkg/nim2d.md) | #sdl | — | >= 2.0.0 | zlib | 2026-07-10 | 0
 

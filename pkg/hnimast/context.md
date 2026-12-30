@@ -2,7 +2,7 @@
 
 > User-friendly wrapper for nim ast
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/hnimast.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/hnimast.html)
 
 **Archived repository.**
 

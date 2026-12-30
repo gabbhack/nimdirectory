@@ -2,9 +2,9 @@
 
 > Temporary package to fix broken code in 0.11.2 stable.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/options.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/options.html)
 
-[Repository](https://github.com/jackvandrunen/options-nim) · [Manifest](https://github.com/jackvandrunen/options-nim/blob/HEAD/options.nimble) · [Website](https://github.com/fallingduck/options-nim)
+[Repository](https://github.com/jackvandrunen/options-nim) · [Manifest](https://github.com/jackvandrunen/options-nim/blob/HEAD/options.nimble)
 
 ## Installation
 

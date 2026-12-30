@@ -1,6 +1,6 @@
 # system packages
 
-9 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+8 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,5 +11,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [macosutils](https://nimble.eu.org/pkg/macosutils.md): MacOS/OSX system util wrappers for CFCore and the like · Nim >= 2.0
 - [memonitor](https://nimble.eu.org/pkg/memonitor.md): Cross-platform memory profiler · stable v0.1.0 · Nim >= 1.6.0
 - [tinotify](https://nimble.eu.org/pkg/tinotify.md): Cross-platform desktop notifications for Nim via native APIs (D-Bus, NSUserNotificationCenter, Shell\_NotifyIcon) · stable 0.1.3 · Nim >= 1.6.0
-- [bs](https://nimble.eu.org/pkg/bs.md): A good alternative to Makefile.
 - [genode](https://nimble.eu.org/pkg/genode.md): System libraries for the Genode Operating System Framework · Nim >= 0.19.0

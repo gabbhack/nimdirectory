@@ -1,6 +1,6 @@
 # memory packages
 
-11 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+10 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -14,4 +14,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [buffalo](https://nimble.eu.org/pkg/buffalo.md): Generic buffer reuse with zero-cost compile-time DSL · Nim >= 2.4.0
 - [finder](https://nimble.eu.org/pkg/finder.md): fs memory zip finder implement in Nim · Nim >= 1.2.0
 - [memonitor](https://nimble.eu.org/pkg/memonitor.md): Cross-platform memory profiler · stable v0.1.0 · Nim >= 1.6.0
-- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.

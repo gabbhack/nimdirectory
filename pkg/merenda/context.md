@@ -2,7 +2,7 @@
 
 > full-featured pure Nim UI toolkit based on Cocoa
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/merenda.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/merenda.html)
 
 [Repository](https://github.com/elcritch/merenda) · [Manifest](https://github.com/elcritch/merenda/blob/HEAD/merenda.nimble)
 
@@ -67,7 +67,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [merenda](https://nimble.eu.org/pkg/merenda.md) | Selected | v0.40.5 | >= 2.4.4 | BSD-3-Clause | 2026-12-28 | 0
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-24 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 [pixie](https://nimble.eu.org/pkg/pixie.md) | full | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #gui | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 

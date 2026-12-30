@@ -1,6 +1,6 @@
 # string packages
 
-27 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+26 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -25,7 +25,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [unicode\_numbers](https://nimble.eu.org/pkg/unicode_numbers.md): Converts a number into a specially formatted Unicode string · Nim >= 0.17.2
 - [ahocorasick](https://nimble.eu.org/pkg/ahocorasick.md): Aho-Corasick multi-pattern string search and replace. Zero dependencies, pure stdlib. · Nim >= 1.6
 - [gapbuffer](https://nimble.eu.org/pkg/gapbuffer.md): A simple gap buffer implementation
-- [gentabs](https://nimble.eu.org/pkg/gentabs.md): Efficient hash table that is a key-value mapping (removed from stdlib)
 - [redneck\_translator](https://nimble.eu.org/pkg/redneck_translator.md): Redneck Translator for Y'all
 - [sweetanitify](https://nimble.eu.org/pkg/sweetanitify.md): Sweet\_Anita Translator, help spread awareness about Tourettes
 - [strunicode](https://nimble.eu.org/pkg/strunicode.md): Swift-like unicode string handling (archived) · stable v0.8.0 · Nim >= 0.19.0

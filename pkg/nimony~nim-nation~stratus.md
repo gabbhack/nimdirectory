@@ -2,7 +2,7 @@
 
 > Nimony backend framework
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -27,7 +27,7 @@ requires "https://github.com/nim-nation/stratus#v0.6.1"
 - Development manifest: 0.6.1
 - Requires Nim: >= 0.6.5
 - Last commit date: 2026-12-10
-- Stars: 0
+- Stars: 1
 - Documentation: unavailable
 
 Tags: [nim](https://nimble.eu.org/categories/nim.md), [nim3](https://nimble.eu.org/categories/nim3.md), [nimony](https://nimble.eu.org/categories/nimony.md)

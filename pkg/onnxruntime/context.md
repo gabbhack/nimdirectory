@@ -2,7 +2,7 @@
 
 > onnxruntime C Api wrapped for nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/onnxruntime.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/onnxruntime.html)
 
 [Repository](https://github.com/YesDrX/onnxruntime-nim) · [Manifest](https://github.com/YesDrX/onnxruntime-nim/blob/HEAD/onnxruntime.nimble)
 

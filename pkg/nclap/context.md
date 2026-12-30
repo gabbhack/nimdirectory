@@ -2,9 +2,9 @@
 
 > A simple clap-like command line argument parser written in Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nclap.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nclap.html)
 
-[Repository](https://github.com/aintea4/nclap) · [Manifest](https://github.com/aintea4/nclap/blob/HEAD/nclap.nimble) · [Website](https://github.com/AinTEAsports/nclap)
+[Repository](https://github.com/aintea4/nclap) · [Manifest](https://github.com/aintea4/nclap/blob/HEAD/nclap.nimble)
 
 ## Installation
 

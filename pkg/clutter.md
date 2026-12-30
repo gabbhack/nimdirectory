@@ -2,7 +2,7 @@
 
 > Fast as Fuck interpolated LUT generator and applier
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/clutter.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/clutter.html)
 
 [Repository](https://github.com/arashi-software/clutter) · [Manifest](https://github.com/arashi-software/clutter/blob/HEAD/clutter.nimble)
 
@@ -15,6 +15,7 @@ Nimble: `nimble install clutter` · Atlas: `atlas use clutter`
 - License: GPL-3.0-only
 - Owner: arashi-software
 - Author: Licorice
+- Aliases: dye
 - Stable release: 0.1.0
 - Latest tag: 0.1.0
 - Development manifest: 0.1.0

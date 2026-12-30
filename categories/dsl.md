@@ -1,6 +1,6 @@
 # dsl packages
 
-31 packages · 5 active GitHub repositories in 90 days · 2026-12-29 UTC
+30 packages · 5 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -32,6 +32,5 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimony\~aoughwl\~web](https://nimble.eu.org/pkg/nimony~aoughwl~web.md): HTML + validated CSS in one nimony block: a declarative DSL that builds a typed HTML tree and inline-validates every style declaration against the MDN grammar, lowering each style block to a single s… (Nimony)
 - [wrenim](https://nimble.eu.org/pkg/wrenim.md): High-level Nim wrapper for Wren VM · Nim >= 2.0.0
 - [nimcdl](https://nimble.eu.org/pkg/nimcdl.md): Circuit Design language made in Nim
-- [run\_exe](https://nimble.eu.org/pkg/run_exe.md): A Scripting ToolBox that provides a declarative DSL for ultimate productivity!
 - [syndicate](https://nimble.eu.org/pkg/syndicate.md): Syndicated actors for conversational concurrency
 - [emerald](https://nimble.eu.org/pkg/emerald.md): macro-based HTML templating engine (archived) · stable v0.2.2 · Nim >= 0.20.0

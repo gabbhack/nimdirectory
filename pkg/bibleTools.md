@@ -2,7 +2,7 @@
 
 > Bible tools!
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/bibleTools.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/bibleTools.html)
 
 [Repository](https://github.com/thisago/bibleTools) · [Manifest](https://github.com/thisago/bibleTools/blob/HEAD/bibleTools.nimble)
 

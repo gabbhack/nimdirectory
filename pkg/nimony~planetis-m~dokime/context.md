@@ -2,7 +2,7 @@
 
 > Compile-time validated SQL for Nimony
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -25,7 +25,7 @@ requires "https://github.com/planetis-m/dokime"
 - Author: Antonis Geralis
 - Development manifest: 0.1.0
 - Last commit date: 2026-12-20
-- Stars: 9
+- Stars: 10
 - Documentation: source
 
 Tags: [nimony](https://nimble.eu.org/categories/nimony.md)

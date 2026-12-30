@@ -1,6 +1,6 @@
 # gpu packages
 
-17 packages · 8 active GitHub repositories in 90 days · 2026-12-29 UTC
+16 packages · 7 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -19,5 +19,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [dx12](https://nimble.eu.org/pkg/dx12.md): DirectX 12 wrapper for Nim on Windows. · stable 0.1.0 · Nim >= 2.2.4
 - [harfbuzz](https://nimble.eu.org/pkg/harfbuzz.md): Nim bindings to HarfBuzz text shaping engine · Nim >= 2.2.10
 - [fig](https://nimble.eu.org/pkg/fig.md): Native 2D development library for Nim with UI and GPU compute. · Nim >= 2.0.0
-- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.
 - [ferusgfx](https://nimble.eu.org/pkg/ferusgfx.md): A high-performance graphics renderer made for web engines (archived) · stable 1.0.23 · Nim >= 2.0.0

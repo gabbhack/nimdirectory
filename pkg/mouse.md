@@ -2,9 +2,9 @@
 
 > Mouse interactions in nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/mouse.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/mouse.html)
 
-[Repository](https://github.com/Lohorunk/mouse) · [Manifest](https://github.com/Lohorunk/mouse/blob/HEAD/mouse.nimble) · [Website](https://github.com/hiikion/mouse)
+[Repository](https://github.com/Lohorunk/mouse) · [Manifest](https://github.com/Lohorunk/mouse/blob/HEAD/mouse.nimble)
 
 ## Installation
 

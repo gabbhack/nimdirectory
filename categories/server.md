@@ -1,6 +1,6 @@
 # server packages
 
-55 packages · 16 active GitHub repositories in 90 days · 2026-12-29 UTC
+55 packages · 16 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -34,9 +34,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [kairos](https://nimble.eu.org/pkg/kairos.md): Multi-threaded chronos HTTP server with httpx-compatible API · stable v0.1.1 · Nim >= 2.2.0
 - [NimpleHTTPServer](https://nimble.eu.org/pkg/NimpleHTTPServer.md): SimpleHTTPServer module based on net sockets · Nim >= 1.0.0
 - [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
-- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.6 · Nim >= 2.0.0
+- [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.7 · Nim >= 2.0.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
-- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.0 · Nim >= 2.4.2
+- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.1 · Nim >= 2.4.2
 - [rtmp](https://nimble.eu.org/pkg/rtmp.md): Real-Time Messaging Protocol for Nim · Nim >= 2.2.0
 - [Kinto](https://nimble.eu.org/pkg/Kinto.md): Kinto Client for Nim · stable 0.2.2
 - [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0
@@ -49,7 +49,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [duquack](https://nimble.eu.org/pkg/duquack.md): Nim interface to DuckDB / Quack and samples, including duQuack server. · Nim >= 2.2.10
 - [ndav](https://nimble.eu.org/pkg/ndav.md): WebDAV, CalDAV/CardDAV server and client. Powered by PowPow · Nim >= 2.2.0
 - [nimony\~aoughwl\~ws](https://nimble.eu.org/pkg/nimony~aoughwl~ws.md): Pure-nimony WebSocket (RFC 6455), server and client, over net / net-tls — framing, masking, ping/pong, close handshake, ws:// and wss://. (Nimony)
-- [promlite](https://nimble.eu.org/pkg/promlite.md): Snapshot-oriented library for small long-running Prometheus exporters · stable v0.3.1 · Nim >= 2.2.12
+- [promlite](https://nimble.eu.org/pkg/promlite.md): Snapshot-oriented library for small long-running Prometheus exporters · stable v0.3.4 · Nim >= 2.2.12
 - [servclip](https://nimble.eu.org/pkg/servclip.md): Manage your clipboard remotely · stable 0.4.0 · Nim >= 1.5.1
 - [artemis](https://nimble.eu.org/pkg/artemis.md): A simple Nim server for the Gemini protocol. Forked from geminim
 - [dan\_magaji](https://nimble.eu.org/pkg/dan_magaji.md): extensible performant http and web socket proxy server

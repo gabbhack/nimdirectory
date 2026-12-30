@@ -1,6 +1,6 @@
 # db packages
 
-23 packages · 5 active GitHub repositories in 90 days · 2026-12-29 UTC
+22 packages · 5 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -22,7 +22,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [csv2dbsrc](https://nimble.eu.org/pkg/csv2dbsrc.md): create db util sources from csv · Nim >= 2.0.0
 - [greskewel](https://nimble.eu.org/pkg/greskewel.md): Embedded Postgres in a Box · Nim >= 2.0.0
 - [exa](https://nimble.eu.org/pkg/exa.md): Ergonomic database connectors for Nim. · Nim >= 2.0.0
-- [forestdb](https://nimble.eu.org/pkg/forestdb.md): ForestDB is fast key-value storage engine that is based on a Hierarchical B+-Tree based Trie, or HB+-Trie.
 - [pdba](https://nimble.eu.org/pkg/pdba.md): A postgres DB adapter for nim.
 - [tkrzw](https://nimble.eu.org/pkg/tkrzw.md): Wrappers over the Tkrzw Database Manager C++ library. · Nim >= 1.4.2
 - [turso-nim](https://nimble.eu.org/pkg/turso-nim.md): A new awesome nimble client for libsql and turso

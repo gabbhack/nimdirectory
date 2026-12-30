@@ -2,7 +2,7 @@
 
 > High-performance event notification library for Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/powpow.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/powpow.html)
 
 [Repository](https://github.com/openpeeps/powpow) · [Manifest](https://github.com/openpeeps/powpow/blob/HEAD/powpow.nimble)
 
@@ -15,7 +15,7 @@ Nimble: `nimble install powpow` · Atlas: `atlas use powpow`
 - License: LGPL-3.0-or-later
 - Owner: openpeeps
 - Author: OpenPeeps
-- Latest tag: 0.2.11
+- Latest tag: 0.3.0
 - Development manifest: 0.3.0
 - Requires Nim: >= 2.2.0
 - Last commit date: 2026-12-28

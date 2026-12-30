@@ -1,6 +1,6 @@
 # unix packages
 
-23 packages · 7 active GitHub repositories in 90 days · 2026-12-29 UTC
+23 packages · 7 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -12,7 +12,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [subhook](https://nimble.eu.org/pkg/subhook.md): subhook wrapper · stable 0.5.6 · Nim >= 0.19.4
 - [daemonize](https://nimble.eu.org/pkg/daemonize.md): This library makes your code run as a daemon process on Unix-like systems · stable 0.0.5
 - [proxyproto](https://nimble.eu.org/pkg/proxyproto.md): PROXY Protocol enabler for aged programs · stable 0.1.4 · Nim >= 1.0.2
-- [nife](https://nimble.eu.org/pkg/nife.md): A simple terminal file manager for Linux and MacOS inspired by Ranger FM · stable v.0.1.2 · Nim >= 1.6.0
+- [nife](https://nimble.eu.org/pkg/nife.md): A simple terminal file manager for Linux and MacOS inspired by Ranger FM · stable v0.2.0 · Nim >= 1.6.0
 - [daemonim](https://nimble.eu.org/pkg/daemonim.md): daemonizer for Unix, Linux and OS X · Nim >= 0.18.0
 - [sudo](https://nimble.eu.org/pkg/sudo.md): Detect if you are running as root, restart self with sudo if needed or setup uid zero when running with the SUID flag set. · stable 0.1.1 · Nim >= 1.6.12
 - [fnmatch](https://nimble.eu.org/pkg/fnmatch.md): Nim module for filename matching with UNIX shell patterns

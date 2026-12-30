@@ -1,6 +1,6 @@
 # browser packages
 
-8 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+7 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,4 +11,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [chopchop](https://nimble.eu.org/pkg/chopchop.md): High-level browser automation library around Chrome DevTools Protocol · Nim >= 2.2.0
 - [nimdoc](https://nimble.eu.org/pkg/nimdoc.md): Generate and view local documentation of installed nimble packages · Nim >= 2.2.6
 - [html5\_canvas](https://nimble.eu.org/pkg/html5_canvas.md): HTML5 Canvas and drawing for the JavaScript backend. · Nim >= 0.16.0
-- [htmlview](https://nimble.eu.org/pkg/htmlview.md): View the offline or online html page in browser

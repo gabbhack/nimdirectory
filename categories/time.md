@@ -1,6 +1,6 @@
 # time packages
 
-15 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+14 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -17,5 +17,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [metronome](https://nimble.eu.org/pkg/metronome.md): Metronome is a Nim library for time-based job scheduling supporting cron jobs, systemd-style timers, interval-based timers, and one-shot tasks. · stable v0.5.2 · Nim >= 2.2.10
 - [nim\_utilkit](https://nimble.eu.org/pkg/nim_utilkit.md): Nim's utility library · Nim >= 2.2.12
 - [timespec\_get](https://nimble.eu.org/pkg/timespec_get.md): Nanosecond-percision time using timespec\_get · Nim >= 0.18.0
-- [ms](https://nimble.eu.org/pkg/ms.md): Convert various time formats to milliseconds
 - [Runned](https://nimble.eu.org/pkg/Runned.md): Runned is a simple tool to check the execution time of terminal commands. (archived)

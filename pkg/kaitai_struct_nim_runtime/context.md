@@ -2,7 +2,7 @@
 
 > Kaitai Struct runtime library for Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/kaitai_struct_nim_runtime.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/kaitai_struct_nim_runtime.html)
 
 [Repository](https://github.com/kaitai-io/kaitai_struct_nim_runtime) · [Manifest](https://github.com/kaitai-io/kaitai_struct_nim_runtime/blob/HEAD/kaitai_struct_nim_runtime.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [kaitai\_struct\_nim\_runtime](https://nimble.eu.org/pkg/kaitai_struct_nim_runtime.md) | Selected | — | — | MIT | 2025-11-19 | 0
-[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | runtime | v2.1.5 | >= 2.0.0 | MIT | 2026-12-27 | 5
+[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | runtime | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 5
 [struct](https://nimble.eu.org/pkg/struct.md) | struct | v0.2.3 | — | MIT | 2021-10-06 | 5
 [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md) | runtime | — | >= 2.2.0 | MIT | 2026-12-16 | 0
 

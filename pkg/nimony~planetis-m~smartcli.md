@@ -2,7 +2,7 @@
 
 > smartcli turns a help text block into a small CLI parser and a typed options object.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~smartcli.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~smartcli.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -25,7 +25,7 @@ requires "https://github.com/planetis-m/smartcli"
 - Author: Antonis Geralis
 - Development manifest: 0.5.0
 - Last commit date: 2026-07-02
-- Stars: 7
+- Stars: 8
 - Documentation: source
 
 Tags: [nimony](https://nimble.eu.org/categories/nimony.md)

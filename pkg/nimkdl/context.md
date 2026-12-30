@@ -2,7 +2,7 @@
 
 > KDL 2.0 document parser with 100% spec compliance (670/670 tests)
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimkdl.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimkdl.html)
 
 [Repository](https://github.com/greenm01/nimkdl) · [Manifest](https://github.com/greenm01/nimkdl/blob/HEAD/nimkdl.nimble)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimkdl](https://nimble.eu.org/pkg/nimkdl.md) | Selected | v2.2.0 | >= 2.0.0 | MIT | 2026-12-12 | 0
-[kdl](https://nimble.eu.org/pkg/kdl.md) | #kdl | 2.0.3 | >= 1.6.0 | MIT | 2024-11-19 | 3
+[kdl](https://nimble.eu.org/pkg/kdl.md) | #kdl | 2.0.3 | >= 1.6.0 | MIT | 2024-11-19 | 2
 [serialization](https://nimble.eu.org/pkg/serialization.md) | #serialization | v0.5.5 | >= 2.0.16 | Apache-2.0 | 2026-10-18 | 14
 [config](https://nimble.eu.org/pkg/config.md) | #config | — | >= 1.6.0 | BSD-3-Clause | 2026-12-09 | 0
 

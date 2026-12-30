@@ -2,7 +2,7 @@
 
 > Yet another raylib Nim wrapper
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/naylib.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/naylib.html)
 
 **Archived repository.**
 

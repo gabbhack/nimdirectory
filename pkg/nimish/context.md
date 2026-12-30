@@ -2,7 +2,7 @@
 
 > C macro for Nim.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimish.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimish.html)
 
 [Repository](https://github.com/ringabout/nimish) · [Manifest](https://github.com/ringabout/nimish/blob/HEAD/nimish.nimble)
 

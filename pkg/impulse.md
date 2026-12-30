@@ -2,7 +2,7 @@
 
 > Signal processing primitives (FFT, ...)
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/impulse.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/impulse.html)
 
 [Repository](https://github.com/SciNim/impulse) · [Manifest](https://github.com/SciNim/impulse/blob/HEAD/impulse.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [impulse](https://nimble.eu.org/pkg/impulse.md) | Selected | — | >= 1.6.0 | MIT | 2024-12-30 | 0
-[sigils](https://nimble.eu.org/pkg/sigils.md) | #signals | v0.45.0 | >= 2.2.12 | MIT | 2026-12-28 | 2
+[sigils](https://nimble.eu.org/pkg/sigils.md) | #signals | v0.45.0 | >= 2.2.12 | MIT | 2026-12-29 | 2
 [fftr](https://nimble.eu.org/pkg/fftr.md) | #fft | — | >= 1.6.0 | MIT | 2026-10-16 | 0
 [pffft](https://nimble.eu.org/pkg/pffft.md) | #fft | — | >= 2.0.0 | BSD-3-Clause | 2025-06-23 | 0
 

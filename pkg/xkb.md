@@ -2,11 +2,11 @@
 
 > A light wrapper over xkbcommon
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/xkb.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/xkb.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/omentic/nim-xkbcommon) · [Manifest](https://github.com/omentic/nim-xkbcommon/blob/HEAD/xkb.nimble) · [Website](https://github.com/j-james/nim-xkbcommon)
+[Repository](https://github.com/omentic/nim-xkbcommon) · [Manifest](https://github.com/omentic/nim-xkbcommon/blob/HEAD/xkb.nimble)
 
 ## Installation
 

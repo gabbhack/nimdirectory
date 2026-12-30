@@ -1,6 +1,6 @@
 # dns packages
 
-17 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+17 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -12,7 +12,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [dnsprotec](https://nimble.eu.org/pkg/dnsprotec.md): DNS /etc/hosts file manager, Block 1 Million malicious domains with 1 command · stable 0.0.1 · Nim >= 1.0.2
 - [dnsdisc](https://nimble.eu.org/pkg/dnsdisc.md): Nim discovery library supporting EIP-1459 · Nim >= 2.0.10
 - [dnsstamps](https://nimble.eu.org/pkg/dnsstamps.md): An implementation of DNS server stamps in Nim · stable 0.1.0 · Nim >= 1.2.0
-- [canary](https://nimble.eu.org/pkg/canary.md): A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux. · stable v0.1.5 · Nim >= 2.0.0
+- [canary](https://nimble.eu.org/pkg/canary.md): A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux. · stable v0.1.6 · Nim >= 2.0.0
 - [chronos\_dnsc](https://nimble.eu.org/pkg/chronos_dnsc.md): DNS client implementation using chronos · stable v0.2.0 · Nim >= 1.6.16
 - [dnsstamps2](https://nimble.eu.org/pkg/dnsstamps2.md): DNS Stamps package · Nim >= 1.2.0
 - [resolv](https://nimble.eu.org/pkg/resolv.md): DNS resolution nimble making use of the native glibc resolv library · Nim >= 1.4.8

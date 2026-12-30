@@ -2,7 +2,7 @@
 
 > A tool for managing nim and c projects targetting AVR microcontrollers.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/avrman.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/avrman.html)
 
 [Repository](https://github.com/Abathargh/avrman) · [Manifest](https://github.com/Abathargh/avrman/blob/HEAD/avrman.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install avrman` · Atlas: `atlas use avrman`
 - Development manifest: 0.4.0
 - Pre-release: v0.2.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-05
+- Last commit date: 2026-12-29
 - Stars: 8
 - Documentation: unavailable
 
@@ -31,6 +31,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
+- [serial == 1.2.0](https://nimble.eu.org/pkg/serial.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/avrman/dependents.json)
 
@@ -44,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[avrman](https://nimble.eu.org/pkg/avrman.md) | Selected | v0.4.0 | >= 2.0.0 | BSD-3-Clause | 2026-12-05 | 0
+[avrman](https://nimble.eu.org/pkg/avrman.md) | Selected | v0.4.0 | >= 2.0.0 | BSD-3-Clause | 2026-12-29 | 0
 [avr\_io](https://nimble.eu.org/pkg/avr_io.md) | #avr | v0.7.0 | >= 2.0.10 | BSD-3-Clause | 2026-02-07 | 0
 [lutra](https://nimble.eu.org/pkg/lutra.md) | #microcontroller | — | >= 2.2.6 | MIT | 2026-11-07 | 3
 [steady](https://nimble.eu.org/pkg/steady.md) | #microcontroller | — | >= 2.2.0 | MIT | 2026-10-17 | 0

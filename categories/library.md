@@ -1,6 +1,6 @@
 # library packages
 
-660 packages · 72 active GitHub repositories in 90 days · 2026-12-29 UTC
+650 packages · 71 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -507,7 +507,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [vectors](https://nimble.eu.org/pkg/vectors.md): Simple multidimensional vector math
 - [NimMarc](https://nimble.eu.org/pkg/NimMarc.md): Marc21 parser for Nimlang · Nim >= 1.0.0
 - [Nim\_for\_AviUtl](https://nimble.eu.org/pkg/Nim_for_AviUtl.md): This is a tool to make AviUtl's dll script. · stable 1.1.0 · Nim >= 2.2.2
-- [ao](https://nimble.eu.org/pkg/ao.md): A high-level libao wrapper
 - [arksys](https://nimble.eu.org/pkg/arksys.md): An entity component system package · Nim >= 0.19.0
 - [authenticode](https://nimble.eu.org/pkg/authenticode.md): PE Authenticode parser based on libyara implementation · stable v0.1.1 · Nim >= 1.6.6
 - [autoconf\_sugars](https://nimble.eu.org/pkg/autoconf_sugars.md): sugars allowing to write autoconf functions in Nim; e.g. inspect if a C func exist · Nim >= 2.0.8
@@ -562,19 +561,16 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [base58](https://nimble.eu.org/pkg/base58.md): Base58 encoders and decoders for Bitcoin and CryptoNote addresses. · Nim >= 0.18
 - [bc\_webservices](https://nimble.eu.org/pkg/bc_webservices.md): Library to authenticate and make requests to Microsoft Dynamics 365 Business Central web services · Nim >= 1.6.0
 - [bcryptrocks](https://nimble.eu.org/pkg/bcryptrocks.md): bcrypt wrapper using Solar Designer's crypt\_blowfish (Windows-compatible) · Nim >= 2.0.0
-- [binance](https://nimble.eu.org/pkg/binance.md): A Nim library to access the Binance API.
 - [cbor](https://nimble.eu.org/pkg/cbor.md): Concise Binary Object Representation decoder
 - [checkpack](https://nimble.eu.org/pkg/checkpack.md): Tiny library to check if a system package is already installed. · Nim >= 1.2.0
 - [composition](https://nimble.eu.org/pkg/composition.md): Composition pattern with event handling library in Nim
 - [coverartarchive](https://nimble.eu.org/pkg/coverartarchive.md): Cover Art Archive API wrapper
 - [directnimrod](https://nimble.eu.org/pkg/directnimrod.md): Wrapper for microsoft's DirectX libraries
-- [dpdk](https://nimble.eu.org/pkg/dpdk.md): Library for fast packet processing
 - [epub](https://nimble.eu.org/pkg/epub.md): Module for working with EPUB e-book files
 - [exa](https://nimble.eu.org/pkg/exa.md): Ergonomic database connectors for Nim. · Nim >= 2.0.0
 - [extmath](https://nimble.eu.org/pkg/extmath.md): Nim math library
 - [fedi\_auth](https://nimble.eu.org/pkg/fedi_auth.md): A basic library to authenticate to fediverse instances · Nim >= 1.6.0
 - [ffbookmarks](https://nimble.eu.org/pkg/ffbookmarks.md): Nim module for working with Firefox bookmarks
-- [forestdb](https://nimble.eu.org/pkg/forestdb.md): ForestDB is fast key-value storage engine that is based on a Hierarchical B+-Tree based Trie, or HB+-Trie.
 - [freedesktop\_org](https://nimble.eu.org/pkg/freedesktop_org.md): Library implementation of some Freedesktop.org standards
 - [geonames](https://nimble.eu.org/pkg/geonames.md): GeoNames API wrapper
 - [gimei](https://nimble.eu.org/pkg/gimei.md): random Japanese name and address generator
@@ -587,9 +583,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [iniplus](https://nimble.eu.org/pkg/iniplus.md): An extended INI parser for Nim. · Nim >= 2.0.0
 - [libsaedea](https://nimble.eu.org/pkg/libsaedea.md): Library implementing a variation of the Simple And Efficient Data Encryption Algorithm (INTERNATIONAL JOURNAL OF SCIENTIFIC & TECHNOLOGY RESEARCH VOLUME 8, ISSUE 12, DECEMBER 2019 ISSN 2277-8616)
 - [linagl](https://nimble.eu.org/pkg/linagl.md): OpenGL math library
-- [mangle](https://nimble.eu.org/pkg/mangle.md): Yet another iterator library
-- [ms](https://nimble.eu.org/pkg/ms.md): Convert various time formats to milliseconds
-- [nimautogui](https://nimble.eu.org/pkg/nimautogui.md): Moving the mouse around in nim inspired by python's pyautogui. Windows Only
 - [nimcx](https://nimble.eu.org/pkg/nimcx.md): Color and utilities library for linux terminal.
 - [nimtools](https://nimble.eu.org/pkg/nimtools.md): Lightweight, zero-dependency Nim library with expressive helper APIs for numbers, strings, and collections
 - [nimtrace](https://nimble.eu.org/pkg/nimtrace.md): Zero-cost structured tracing framework for Nim, inspired by Rust's tracing crate
@@ -608,18 +601,15 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [scfg](https://nimble.eu.org/pkg/scfg.md): Simple configuration file format (scfg) parser
 - [scrypt.nim](https://nimble.eu.org/pkg/scrypt.nim.md): Binding and utilities for scrypt
 - [sndhdr](https://nimble.eu.org/pkg/sndhdr.md): Library for detecting the format of a sound file
-- [spdk](https://nimble.eu.org/pkg/spdk.md): The Storage Performance Development Kit(SPDK) provides a set of tools and libraries for writing high performance, scalable, user-mode storage applications.
 - [spwd](https://nimble.eu.org/pkg/spwd.md): Nim port of Python's spwd module for working with the UNIX shadow password file
 - [syndicate](https://nimble.eu.org/pkg/syndicate.md): Syndicated actors for conversational concurrency
 - [taps\_coap](https://nimble.eu.org/pkg/taps_coap.md): Pure Nim CoAP implementation
 - [temple](https://nimble.eu.org/pkg/temple.md): A templating library for run-time templating with support for simple conditionals and attributes. · Nim >= 1.6.8
 - [therapist](https://nimble.eu.org/pkg/therapist.md): Type-safe commandline parsing with minimal magic · Nim >= 1.0.0
-- [twim](https://nimble.eu.org/pkg/twim.md): A X(Formally known as Twitter) API wrapper library for Nim
 - [uap](https://nimble.eu.org/pkg/uap.md): Nim implementation of user-agent parser · Nim >= 1.6.2
 - [uri2](https://nimble.eu.org/pkg/uri2.md): Nim module for better URI handling
 - [vorbis](https://nimble.eu.org/pkg/vorbis.md): Binding to libvorbis
 - [wayland\_native](https://nimble.eu.org/pkg/wayland_native.md): Native Wayland client library
-- [wlroots](https://nimble.eu.org/pkg/wlroots.md): Nim bindings for wlroots
 - [yahooweather](https://nimble.eu.org/pkg/yahooweather.md): Yahoo! Weather API wrapper
 - [naylib](https://nimble.eu.org/pkg/naylib.md): Yet another raylib Nim wrapper (archived) · stable release-20260217133352 · Nim >= 2.0.0
 - [nimraylib\_now](https://nimble.eu.org/pkg/nimraylib_now.md): The Ultimate Raylib gaming library wrapper (archived) · stable v0.15.0 · Nim >= 1.4.2

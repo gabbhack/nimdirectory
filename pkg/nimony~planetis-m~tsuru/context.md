@@ -2,7 +2,7 @@
 
 > WebSocket and HTTP/1.1 clients for Nimony, with passive I/O, verified TLS, deadlines and streaming responses.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~tsuru.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~tsuru.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -25,7 +25,7 @@ requires "https://github.com/planetis-m/tsuru"
 - Author: Tsuru contributors
 - Development manifest: 0.1.0
 - Last commit date: 2026-11-05
-- Stars: 6
+- Stars: 7
 - Documentation: source
 
 Tags: [nimony](https://nimble.eu.org/categories/nimony.md)

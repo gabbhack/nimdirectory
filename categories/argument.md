@@ -1,6 +1,6 @@
 # argument packages
 
-8 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+7 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,4 +11,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [argumint](https://nimble.eu.org/pkg/argumint.md): A fresh command-line argument parsing library · stable 1.3.1 · Nim >= 2.2.4
 - [nclap](https://nimble.eu.org/pkg/nclap.md): A simple clap-like command line argument parser written in Nim · Nim >= 2.0.4
 - [easyargs](https://nimble.eu.org/pkg/easyargs.md): Dead simple data-oriented argument parsing for Nim. · Nim >= 1.16.0
-- [commodore](https://nimble.eu.org/pkg/commodore.md): Commodore is a simple CLI parsing library.

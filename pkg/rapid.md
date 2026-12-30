@@ -2,11 +2,11 @@
 
 > A game engine for rapid development and easy prototyping
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/rapid.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/rapid.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/liquidev/rapid) · [Manifest](https://github.com/liquidev/rapid/blob/HEAD/rapid.nimble) · [Website](https://github.com/liquid600pgm/rapid)
+[Repository](https://github.com/liquidev/rapid) · [Manifest](https://github.com/liquidev/rapid/blob/HEAD/rapid.nimble)
 
 ## Installation
 

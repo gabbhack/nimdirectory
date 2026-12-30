@@ -2,7 +2,7 @@
 
 > View nim packages in your browser.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimlist.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimlist.html)
 
 [Repository](https://github.com/flenniken/nimlist) · [Manifest](https://github.com/flenniken/nimlist/blob/HEAD/nimlist.nimble)
 

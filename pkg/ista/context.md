@@ -2,7 +2,7 @@
 
 > Ista - A versatile command line speed reader to enhance your reading efficiency
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/ista.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ista.html)
 
 [Repository](https://github.com/arashi-software/ista) · [Manifest](https://github.com/arashi-software/ista/blob/HEAD/ista.nimble)
 

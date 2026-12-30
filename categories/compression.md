@@ -1,6 +1,6 @@
 # compression packages
 
-27 packages · 7 active GitHub repositories in 90 days · 2026-12-29 UTC
+26 packages · 7 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -26,8 +26,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [blosc](https://nimble.eu.org/pkg/blosc.md): Bit Shuffling Block Compressor (C-Blosc) · Nim >= 1.0.0
 - [dsrclib](https://nimble.eu.org/pkg/dsrclib.md): Cross-platform memory profiler · stable v0.2.0 · Nim >= 2.0.0
 - [nimony\~aoughwl\~compress](https://nimble.eu.org/pkg/nimony~aoughwl~compress.md): One-shot gzip / brotli / zstd compression codecs for the aoughwl stack — encode/decode feeding the net and HTTP layers. (Nimony)
-- [qippy](https://nimble.eu.org/pkg/qippy.md): Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy · stable 0.2.5 · Nim >= 2.2.6
+- [qippy](https://nimble.eu.org/pkg/qippy.md): Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy · stable 0.2.6 · Nim >= 2.2.6
 - [bz2](https://nimble.eu.org/pkg/bz2.md): Nim module for the bzip2 compression format.
-- [isa](https://nimble.eu.org/pkg/isa.md): Binding for Intel Storage Acceleration library
 - [nim\_miniz](https://nimble.eu.org/pkg/nim_miniz.md): Nim wrapper for miniz
 - [remizstd](https://nimble.eu.org/pkg/remizstd.md): Nim bindings for the ZStandard compression library. Context-based and stream-based APIs available. Based on the zstd.cr Crystal bindings.

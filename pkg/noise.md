@@ -2,7 +2,7 @@
 
 > Nim implementation of linenoise command line editor
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/noise.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/noise.html)
 
 [Repository](https://github.com/jangko/nim-noise) · [Manifest](https://github.com/jangko/nim-noise/blob/HEAD/noise.nimble)
 

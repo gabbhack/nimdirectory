@@ -2,7 +2,7 @@
 
 > Dead-simple, easy-to-use HTML generation macros.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/htmly.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/htmly.html)
 
 [Repository](https://codeberg.org/brulee/htmly) · [Manifest](https://codeberg.org/brulee/htmly/src/branch/main/htmly.nimble) · [Website](https://docs.penguinite.dev/htmly/)
 

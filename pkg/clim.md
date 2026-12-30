@@ -2,9 +2,9 @@
 
 > Yet another CLI option parser generator for Nim.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/clim.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/clim.html)
 
-[Repository](https://github.com/therebe4/clim) · [Manifest](https://github.com/therebe4/clim/blob/HEAD/clim.nimble) · [Website](https://github.com/xjzh123/clim)
+[Repository](https://github.com/therebe4/clim) · [Manifest](https://github.com/therebe4/clim/blob/HEAD/clim.nimble)
 
 ## Installation
 

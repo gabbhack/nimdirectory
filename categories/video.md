@@ -1,6 +1,6 @@
 # video packages
 
-32 packages · 3 active GitHub repositories in 90 days · 2026-12-29 UTC
+29 packages · 3 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -30,9 +30,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [spotlightr](https://nimble.eu.org/pkg/spotlightr.md): Spotlightr basic extractor to get the video · Nim >= 1.6.0
 - [studiobacklottv](https://nimble.eu.org/pkg/studiobacklottv.md): Studio Backlot TV video extractor · Nim >= 1.6.4
 - [vimeo](https://nimble.eu.org/pkg/vimeo.md): Vimeo extractor · Nim >= 1.6.4
-- [emaki](https://nimble.eu.org/pkg/emaki.md): Nim SDK for Emaki (emaki.ai) — Japanese-language Seedance 2.5 & 2.0 AI video generator.
 - [ffmpeg\_cli](https://nimble.eu.org/pkg/ffmpeg_cli.md): Nim library for interfacing with the FFmpeg CLI to start, observe and terminate encode jobs with an intuitive API
-- [freeimagetovideo](https://nimble.eu.org/pkg/freeimagetovideo.md): Official Nim SDK for Free Image to Video (freeimagetovideo.ai), AI text-to-video and image-to-video with sound.
 - [freemusicvideo](https://nimble.eu.org/pkg/freemusicvideo.md): Free music video maker for your own songs: upload your track and lyrics, watch every word sync on beat, and post it to YouTube, Shorts or TikTok tonight. Local LRC validator, Suno metatag cleaner & 1… · Nim >= 1.6.0
-- [movoa](https://nimble.eu.org/pkg/movoa.md): Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Official Nim SDK for Movoa (movoa.ai).
 - [vidhdr](https://nimble.eu.org/pkg/vidhdr.md): Library for detecting the format of an video file

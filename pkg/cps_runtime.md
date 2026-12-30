@@ -2,7 +2,7 @@
 
 > Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/cps_runtime.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/cps_runtime.html)
 
 [Repository](https://github.com/gabearro/cps-runtime) · [Manifest](https://github.com/gabearro/cps-runtime/blob/HEAD/cps_runtime.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install cps_runtime` · Atlas: `atlas use cps_runtime`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v2.1.5
-- Latest tag: v2.1.5
-- Development manifest: 2.1.5
+- Stable release: v2.1.6
+- Latest tag: v2.1.6
+- Development manifest: 2.1.6
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-27
+- Last commit date: 2026-12-30
 - Stars: 15
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | Selected | v2.1.5 | >= 2.0.0 | MIT | 2026-12-27 | 5
+[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | Selected | v2.1.6 | >= 2.0.0 | MIT | 2026-12-30 | 5
 [weave](https://nimble.eu.org/pkg/weave.md) | #runtime | v0.4.10 | >= 1.2.0 | MIT or Apache License 2.0 | 2023-12-09 | 4
 [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md) | #runtime | — | >= 2.2.0 | MIT | 2026-12-16 | 0
 [cozytaskpool](https://nimble.eu.org/pkg/cozytaskpool.md) | #multithreading | — | >= 1.6.8 | GPL-2.0-or-later | 2026-04-02 | 0
@@ -93,7 +93,7 @@ Requirements
 
 Install
 
-nimble install https://github.com/gabearro/cps-runtime@2.1.5
+nimble install https://github.com/gabearro/cps-runtime@2.1.6
 
 Hello async
 

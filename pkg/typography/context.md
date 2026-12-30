@@ -2,7 +2,7 @@
 
 > Fonts, Typesetting and Rasterization.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/typography.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/typography.html)
 
 [Repository](https://github.com/treeform/typography) · [Manifest](https://github.com/treeform/typography/blob/HEAD/typography.nimble)
 

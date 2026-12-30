@@ -1,6 +1,6 @@
 # storage packages
 
-10 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+8 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -12,5 +12,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [Kinto](https://nimble.eu.org/pkg/Kinto.md): Kinto Client for Nim · stable 0.2.2
 - [libs3](https://nimble.eu.org/pkg/libs3.md): Nim bindings and synchronous client for bji/libs3 4.1 · stable v0.1.1 · Nim >= 1.6.0
 - [bytesized](https://nimble.eu.org/pkg/bytesized.md): a library for manipulating data storage units · Nim >= 2.0.8
-- [spdk](https://nimble.eu.org/pkg/spdk.md): The Storage Performance Development Kit(SPDK) provides a set of tools and libraries for writing high performance, scalable, user-mode storage applications.
-- [stor](https://nimble.eu.org/pkg/stor.md): Efficient object storage system

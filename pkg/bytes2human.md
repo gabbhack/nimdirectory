@@ -2,7 +2,7 @@
 
 > Convert bytes to kilobytes, megabytes, gigabytes, etc.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/bytes2human.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/bytes2human.html)
 
 [Repository](https://github.com/juancarlospaco/nim-bytes2human) · [Manifest](https://github.com/juancarlospaco/nim-bytes2human/blob/HEAD/bytes2human.nimble)
 

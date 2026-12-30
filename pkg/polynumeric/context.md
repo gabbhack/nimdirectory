@@ -2,7 +2,7 @@
 
 > Polynomial operations
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/polynumeric.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/polynumeric.html)
 
 [Repository](https://github.com/SciNim/polynumeric) · [Manifest](https://github.com/SciNim/polynumeric/blob/HEAD/polynumeric.nimble)
 

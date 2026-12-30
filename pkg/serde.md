@@ -2,9 +2,9 @@
 
 > Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/serde.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/serde.html)
 
-[Repository](https://github.com/logos-storage/nim-serde) · [Manifest](https://github.com/logos-storage/nim-serde/blob/HEAD/serde.nimble) · [Website](https://github.com/codex-storage/nim-json)
+[Repository](https://github.com/logos-storage/nim-serde) · [Manifest](https://github.com/logos-storage/nim-serde/blob/HEAD/serde.nimble)
 
 ## Installation
 

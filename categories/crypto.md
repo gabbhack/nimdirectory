@@ -1,6 +1,6 @@
 # crypto packages
 
-60 packages · 15 active GitHub repositories in 90 days · 2026-12-29 UTC
+59 packages · 15 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -56,7 +56,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [NimBTC](https://nimble.eu.org/pkg/NimBTC.md): A BTC RPC Wrapper for Nim
 - [aptos](https://nimble.eu.org/pkg/aptos.md): aptos library for nim lang
 - [chacha20](https://nimble.eu.org/pkg/chacha20.md): ChaCha20 stream cipher · Nim >= 1.4.0
-- [isa](https://nimble.eu.org/pkg/isa.md): Binding for Intel Storage Acceleration library
 - [libsaedea](https://nimble.eu.org/pkg/libsaedea.md): Library implementing a variation of the Simple And Efficient Data Encryption Algorithm (INTERNATIONAL JOURNAL OF SCIENTIFIC & TECHNOLOGY RESEARCH VOLUME 8, ISSUE 12, DECEMBER 2019 ISSN 2277-8616)
 - [nim\_kyber](https://nimble.eu.org/pkg/nim_kyber.md): Implementation of KYBER in NIM
 - [rng](https://nimble.eu.org/pkg/rng.md): Basic wrapper over std/sysrand · Nim >= 1.6.14

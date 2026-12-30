@@ -2,11 +2,11 @@
 
 > Godot-Nim Utility - Godot gamedev with Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/gnu.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/gnu.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/possdog/gnu) · [Manifest](https://github.com/possdog/gnu/blob/HEAD/gnu.nimble) · [Website](https://github.com/tonogram/gnu)
+[Repository](https://github.com/possdog/gnu) · [Manifest](https://github.com/possdog/gnu/blob/HEAD/gnu.nimble)
 
 ## Installation
 

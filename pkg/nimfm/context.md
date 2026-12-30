@@ -2,7 +2,7 @@
 
 > A library for factorization machines in Nim.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimfm.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimfm.html)
 
 [Repository](https://github.com/neonnnnn/nimfm) · [Manifest](https://github.com/neonnnnn/nimfm/blob/HEAD/nimfm.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimfm](https://nimble.eu.org/pkg/nimfm.md) | Selected | — | >= 1.0.6 | MIT | 2021-01-13 | 0
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | #machine-learning | v0.6.0 | >= 2.0.0 | MIT | 2026-12-29 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | #machine-learning | v0.6.0 | >= 2.0.0 | MIT | 2026-12-30 | 0
 [torch](https://nimble.eu.org/pkg/torch.md) | #machine-learning | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 [openvino](https://nimble.eu.org/pkg/openvino.md) | #machine-learning | v0.2.2 | >= 2.0.0 | Apache-2.0 | 2026-12-03 | 0
 

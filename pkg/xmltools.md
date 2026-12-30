@@ -2,7 +2,7 @@
 
 > High level xml library for Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/xmltools.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/xmltools.html)
 
 [Repository](https://github.com/vegansk/xmltools) · [Manifest](https://github.com/vegansk/xmltools/blob/HEAD/xmltools.nimble)
 

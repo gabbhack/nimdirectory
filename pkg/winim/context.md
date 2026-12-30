@@ -2,7 +2,7 @@
 
 > Nim's Windows API and COM Library
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/winim.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/winim.html)
 
 [Repository](https://github.com/khchen/winim) · [Manifest](https://github.com/khchen/winim/blob/HEAD/winim.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [winim](https://nimble.eu.org/pkg/winim.md) | Selected | — | >= 2.0.0 | MIT | 2026-08-31 | 20
-[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-24 | 0
+[uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 [fidget2](https://nimble.eu.org/pkg/fidget2.md) | #windows | 0.1.2 | >= 2.2.4 | MIT | 2026-11-15 | 0
 [telebot](https://nimble.eu.org/pkg/telebot.md) | #api | 2025.02.22 | >= 1.6.2 | MIT | 2026-08-20 | 2
 

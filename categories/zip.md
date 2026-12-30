@@ -1,6 +1,6 @@
 # zip packages
 
-15 packages · 3 active GitHub repositories in 90 days · 2026-12-29 UTC
+15 packages · 3 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -17,5 +17,5 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimzip](https://nimble.eu.org/pkg/nimzip.md): Binding for a portable, simple zip library · Nim >= 1.6.0
 - [finder](https://nimble.eu.org/pkg/finder.md): fs memory zip finder implement in Nim · Nim >= 1.2.0
 - [physfs\_static](https://nimble.eu.org/pkg/physfs_static.md): Wrapper around physfs · Nim >= 1.6.12
-- [qippy](https://nimble.eu.org/pkg/qippy.md): Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy · stable 0.2.5 · Nim >= 2.2.6
+- [qippy](https://nimble.eu.org/pkg/qippy.md): Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy · stable 0.2.6 · Nim >= 2.2.6
 - [nim\_miniz](https://nimble.eu.org/pkg/nim_miniz.md): Nim wrapper for miniz

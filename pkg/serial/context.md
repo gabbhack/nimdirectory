@@ -2,7 +2,7 @@
 
 > A library to operate serial ports using pure Nim.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/serial.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/serial.html)
 
 [Repository](https://github.com/euantorano/serial.nim) · [Manifest](https://github.com/euantorano/serial.nim/blob/HEAD/serial.nimble)
 
@@ -32,7 +32,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 1.0.0](https://nimble.eu.org/pkg/nim.md)
 
-[Direct dependents: 0](https://nimble.eu.org/api/v1/packages/serial/dependents.json)
+[Direct dependents: 1](https://nimble.eu.org/api/v1/packages/serial/dependents.json)
 
 ## API and examples
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[serial](https://nimble.eu.org/pkg/serial.md) | Selected | v1.2.0 | >= 1.0.0 | BSD-3-Clause | 2024-01-24 | 0
+[serial](https://nimble.eu.org/pkg/serial.md) | Selected | v1.2.0 | >= 1.0.0 | BSD-3-Clause | 2024-01-24 | 1
 [serialport](https://nimble.eu.org/pkg/serialport.md) | #serial | — | — | MIT | 2016-01-30 | 0
 [winserial](https://nimble.eu.org/pkg/winserial.md) | #serial | — | — | MIT | 2020-03-02 | 0
 [io-serialport](https://nimble.eu.org/pkg/io-serialport.md) | #serial | — | — | MIT | 2016-01-30 | 0

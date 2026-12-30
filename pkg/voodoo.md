@@ -2,7 +2,7 @@
 
 > Working with Nim's macros is just Voodoo
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/voodoo.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/voodoo.html)
 
 [Repository](https://github.com/openpeeps/voodoo) · [Manifest](https://github.com/openpeeps/voodoo/blob/HEAD/voodoo.nimble)
 

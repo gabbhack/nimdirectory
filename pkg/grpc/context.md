@@ -2,7 +2,7 @@
 
 > Pure Nim gRPC client and server
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/grpc.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/grpc.html)
 
 [Repository](https://github.com/nitely/nim-grpc) · [Manifest](https://github.com/nitely/nim-grpc/blob/HEAD/grpc.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [grpc](https://nimble.eu.org/pkg/grpc.md) | Selected | v0.1.22 | >= 2.0.14 | MIT | 2026-10-04 | 0
-[nimgrpc](https://nimble.eu.org/pkg/nimgrpc.md) | #rpc | v0.10.1 | >= 2.2.12 | MIT | 2026-12-28 | 0
+[nimgrpc](https://nimble.eu.org/pkg/nimgrpc.md) | #rpc | v0.10.1 | >= 2.2.12 | MIT | 2026-12-29 | 0
 [nimproto3](https://nimble.eu.org/pkg/nimproto3.md) | #grpc | 0.7.0 | >= 2.2.4 | MIT | 2026-10-17 | 0
 [joubako](https://nimble.eu.org/pkg/joubako.md) | #http | v0.2.6 | >= 2.2.0 | Apache-2.0 | 2026-10-22 | 0
 

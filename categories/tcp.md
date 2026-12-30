@@ -1,6 +1,6 @@
 # tcp packages
 
-16 packages · 7 active GitHub repositories in 90 days · 2026-12-29 UTC
+16 packages · 7 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,7 +15,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [node](https://nimble.eu.org/pkg/node.md): Library for async programming and communication. This Library uses a future/promise, non-blocking I/O model based on libuv. · Nim >= 0.17.1
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
 - [batchsend](https://nimble.eu.org/pkg/batchsend.md): Nim / Python library to feed HTTP server quickly with custom messages · Nim >= 1.2.10
-- [canary](https://nimble.eu.org/pkg/canary.md): A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux. · stable v0.1.5 · Nim >= 2.0.0
+- [canary](https://nimble.eu.org/pkg/canary.md): A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux. · stable v0.1.6 · Nim >= 2.0.0
 - [nimony\~aoughwl\~net](https://nimble.eu.org/pkg/nimony~aoughwl~net.md): A stdlib-style network API for nimony built on tcp — the middle of the tcp to net to serve stack. Wraps raw handles in a Socket with an Ipv4Address/Endpoint model, a buffered line reader, and connect… (Nimony)
 - [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md): Native, blocking TCP primitives for nimony — the bottom of the tcp to net to serve stack. Binds directly to the platform socket API (POSIX/Winsock), hands you raw TcpHandles and caller-owned buffers,… (Nimony)
 - [dan\_magaji](https://nimble.eu.org/pkg/dan_magaji.md): extensible performant http and web socket proxy server

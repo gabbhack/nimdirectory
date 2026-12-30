@@ -2,9 +2,9 @@
 
 > Ray tracing
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/trayx.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/trayx.html)
 
-[Repository](https://github.com/matteobaratto/T-RayX) · [Manifest](https://github.com/matteobaratto/T-RayX/blob/HEAD/trayx.nimble) · [Website](https://github.com/teob97/T-RayX)
+[Repository](https://github.com/matteobaratto/T-RayX) · [Manifest](https://github.com/matteobaratto/T-RayX/blob/HEAD/trayx.nimble)
 
 ## Installation
 

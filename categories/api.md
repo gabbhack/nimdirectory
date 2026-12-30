@@ -1,6 +1,6 @@
 # api packages
 
-85 packages · 5 active GitHub repositories in 90 days · 2026-12-29 UTC
+77 packages · 5 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -73,18 +73,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [realdentalcosts](https://nimble.eu.org/pkg/realdentalcosts.md): Client for the Real Dental Costs open data API: U.S. dental price bands by state and what Medicaid paid dentists per CDT code (HHS T-MSIS 2018-2024) · Nim >= 1.6.0
 - [smsgora](https://nimble.eu.org/pkg/smsgora.md): Client for the SMS Gora SMS Gateway API: send and receive SMS through your own Android phones · stable v1.0.0 · Nim >= 1.6.0
 - [vkapi](https://nimble.eu.org/pkg/vkapi.md): A wrapper for the vk.com API (russian social network) · Nim >= 0.19.0
-- [aigifmaker](https://nimble.eu.org/pkg/aigifmaker.md): Nim SDK for AI GIF Maker (aigifmaker.ai) — native AI GIF generation from text without video conversion.
-- [binance](https://nimble.eu.org/pkg/binance.md): A Nim library to access the Binance API.
-- [darwinmetrics](https://nimble.eu.org/pkg/darwinmetrics.md): System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.
-- [emaki](https://nimble.eu.org/pkg/emaki.md): Nim SDK for Emaki (emaki.ai) — Japanese-language Seedance 2.5 & 2.0 AI video generator.
-- [freeimagetovideo](https://nimble.eu.org/pkg/freeimagetovideo.md): Official Nim SDK for Free Image to Video (freeimagetovideo.ai), AI text-to-video and image-to-video with sound.
 - [lastfm](https://nimble.eu.org/pkg/lastfm.md): Last.FM API bindings
 - [listenbrainz](https://nimble.eu.org/pkg/listenbrainz.md): Low-level multisync bindings to the ListenBrainz web API. · Nim >= 1.5.0
-- [movoa](https://nimble.eu.org/pkg/movoa.md): Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Official Nim SDK for Movoa (movoa.ai).
 - [nimQBittorrent](https://nimble.eu.org/pkg/nimQBittorrent.md): a wrapper for the QBittorrent WebAPI for NIM.
-- [pigeon](https://nimble.eu.org/pkg/pigeon.md): Define procedures on the server, call them from the browser.
 - [qrcode](https://nimble.eu.org/pkg/qrcode.md): module for creating and reading QR codes using https&#58;//goqr.me/
-- [veida](https://nimble.eu.org/pkg/veida.md): Official Nim SDK for Veida AI (veida.ai), unlimited free AI image generator.
 - [nest](https://nimble.eu.org/pkg/nest.md): RESTful URI router (archived) · Nim >= 0.13.0
 - [nimbomb](https://nimble.eu.org/pkg/nimbomb.md): A GiantBomb-wiki wrapper for nim (archived) · Nim >= 0.17.1
 - [nimhq](https://nimble.eu.org/pkg/nimhq.md): HQ Trivia API wrapper for Nim (archived) · Nim >= 0.19.2

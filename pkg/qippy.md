@@ -2,7 +2,7 @@
 
 > Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/qippy.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/qippy.html)
 
 [Repository](https://github.com/qouver/qippy) · [Manifest](https://github.com/qouver/qippy/blob/HEAD/qippy.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install qippy` · Atlas: `atlas use qippy`
 - License: MIT
 - Owner: qouver
 - Author: Ryan Oldenburg, Fredianto
-- Stable release: 0.2.5
-- Latest tag: 0.2.5
-- Development manifest: 0.2.5
+- Stable release: 0.2.6
+- Latest tag: 0.2.6
+- Development manifest: 0.2.6
 - Requires Nim: >= 2.2.6
-- Last commit date: 2026-12-24
+- Last commit date: 2026-12-29
 - Stars: 0
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[qippy](https://nimble.eu.org/pkg/qippy.md) | Selected | 0.2.5 | >= 2.2.6 | MIT | 2026-12-24 | 1
+[qippy](https://nimble.eu.org/pkg/qippy.md) | Selected | 0.2.6 | >= 2.2.6 | MIT | 2026-12-29 | 1
 [zippy](https://nimble.eu.org/pkg/zippy.md) | #compression | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 50
 [zlib](https://nimble.eu.org/pkg/zlib.md) | #compression | v0.3.1 | >= 2.2.10 | Apache-2.0 | 2026-11-12 | 7
 [archive](https://nimble.eu.org/pkg/archive.md) | #deflate | — | >= 2.2.10 | MIT | 2026-12-23 | 5

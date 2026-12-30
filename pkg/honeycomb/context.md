@@ -2,11 +2,11 @@
 
 > A dead simple, no-nonsense parser combinator library written in pure Nim.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/honeycomb.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/honeycomb.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/kgscialdone/honeycomb) · [Manifest](https://github.com/kgscialdone/honeycomb/blob/HEAD/honeycomb.nimble) · [Website](https://github.com/KatrinaKitten/honeycomb)
+[Repository](https://github.com/kgscialdone/honeycomb) · [Manifest](https://github.com/kgscialdone/honeycomb/blob/HEAD/honeycomb.nimble)
 
 ## Installation
 

@@ -1,6 +1,6 @@
 # images packages
 
-13 packages · 1 active GitHub repositories in 90 days · 2026-12-29 UTC
+12 packages · 1 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -16,4 +16,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [dogapi\_cli](https://nimble.eu.org/pkg/dogapi_cli.md): Tool to download dogs images · stable v1.0.0 · Nim >= 1.6.0
 - [gimg](https://nimble.eu.org/pkg/gimg.md): Google Images scraper lib and CLI · Nim >= 1.6.4
 - [tinyvg](https://nimble.eu.org/pkg/tinyvg.md): TinyVG - A compact binary vector graphics format implementation in Nim · Nim >= 2.2.4
-- [inumon](https://nimble.eu.org/pkg/inumon.md): A high-level image I/O and manipulation library for Nim.

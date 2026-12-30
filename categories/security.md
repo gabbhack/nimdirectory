@@ -1,6 +1,6 @@
 # security packages
 
-52 packages · 12 active GitHub repositories in 90 days · 2026-12-29 UTC
+51 packages · 12 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -45,7 +45,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [bcryptrocks](https://nimble.eu.org/pkg/bcryptrocks.md): bcrypt wrapper using Solar Designer's crypt\_blowfish (Windows-compatible) · Nim >= 2.0.0
 - [libsaedea](https://nimble.eu.org/pkg/libsaedea.md): Library implementing a variation of the Simple And Efficient Data Encryption Algorithm (INTERNATIONAL JOURNAL OF SCIENTIFIC & TECHNOLOGY RESEARCH VOLUME 8, ISSUE 12, DECEMBER 2019 ISSN 2277-8616)
 - [nimPGP](https://nimble.eu.org/pkg/nimPGP.md): A high-level and easy to use PGP library. Using Rust & Sequoia-PGP on the backend! · Nim >= 2.0.6
-- [nimpacket](https://nimble.eu.org/pkg/nimpacket.md): Low-level packet crafting and raw socket networking library for Nim
 - [scrypt.nim](https://nimble.eu.org/pkg/scrypt.nim.md): Binding and utilities for scrypt
 - [wpspin](https://nimble.eu.org/pkg/wpspin.md): Full-featured WPS PIN generator
 - [httpauth](https://nimble.eu.org/pkg/httpauth.md): HTTP Authentication and Authorization (archived) · Nim >= 0.19.0

@@ -1,6 +1,6 @@
 # processing packages
 
-6 packages · 1 active GitHub repositories in 90 days · 2026-12-29 UTC
+5 packages · 1 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -9,4 +9,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [imageman](https://nimble.eu.org/pkg/imageman.md): Image manipulation library · Nim >= 1.2.0
 - [mvb](https://nimble.eu.org/pkg/mvb.md): Minimum viable bindings for OpenCV · Nim >= 1.6.12
 - [zopflipng](https://nimble.eu.org/pkg/zopflipng.md): zopflipng-like png optimization · stable v0.1.11 · Nim >= 1.6.0
-- [dpdk](https://nimble.eu.org/pkg/dpdk.md): Library for fast packet processing

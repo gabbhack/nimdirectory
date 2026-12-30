@@ -1,6 +1,6 @@
 # parser packages
 
-115 packages · 21 active GitHub repositories in 90 days · 2026-12-29 UTC
+114 packages · 21 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -114,7 +114,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [iniplus](https://nimble.eu.org/pkg/iniplus.md): An extended INI parser for Nim. · Nim >= 2.0.0
 - [nesm](https://nimble.eu.org/pkg/nesm.md): A macro for generating \[de\]serializers for given objects · Nim >= 1.4.8
 - [scfg](https://nimble.eu.org/pkg/scfg.md): Simple configuration file format (scfg) parser
-- [sparc](https://nimble.eu.org/pkg/sparc.md): Schema Parser for Arguments and Commands.
 - [honeycomb](https://nimble.eu.org/pkg/honeycomb.md): A dead simple, no-nonsense parser combinator library written in pure Nim. (archived) · stable v0.1.2 · Nim >= 1.6.0
 - [lilt](https://nimble.eu.org/pkg/lilt.md): Parsing language (archived) · Nim >= 0.17.2
 - [ada](https://nimble.eu.org/pkg/ada.md): High-level Nim wrapper over ada-url, a high-performance, spec-compliant WHATWG URL parser written in C++. (archived) · stable 1.0.0 · Nim >= 2.0.0

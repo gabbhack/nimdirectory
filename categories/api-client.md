@@ -1,6 +1,6 @@
 # api-client packages
 
-12 packages · 1 active GitHub repositories in 90 days · 2026-12-29 UTC
+11 packages · 1 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,4 +15,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [myip](https://nimble.eu.org/pkg/myip.md): Nim client for the MyIP (https&#58;//my-ip.io) API · Nim >= 1.6
 - [nationalize](https://nimble.eu.org/pkg/nationalize.md): Nim wrapper for the Nationalize.io API · Nim >= 1.6
 - [unirate\_api](https://nimble.eu.org/pkg/unirate_api.md): Official Nim client for the UniRate API — free currency exchange rates, historical data, and VAT rates. · stable v0.1.0 · Nim >= 1.6.0
-- [kavel](https://nimble.eu.org/pkg/kavel.md): Generate AI images from Nim with no API key and no account (Kavel AI client)

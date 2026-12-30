@@ -2,7 +2,7 @@
 
 > A tool to capture and replay command line terminal sessions
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/cap10.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/cap10.html)
 
 [Repository](https://github.com/crashappsec/cap10) · [Manifest](https://github.com/crashappsec/cap10/blob/HEAD/cap10.nimble)
 

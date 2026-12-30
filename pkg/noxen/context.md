@@ -2,11 +2,11 @@
 
 > highly customizable terminal boxes for nim!
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/noxen.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/noxen.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/safiworks/noxen) · [Manifest](https://github.com/safiworks/noxen/blob/HEAD/noxen.nimble) · [Website](https://github.com/ptVoid/noxen)
+[Repository](https://github.com/safiworks/noxen) · [Manifest](https://github.com/safiworks/noxen/blob/HEAD/noxen.nimble)
 
 ## Installation
 

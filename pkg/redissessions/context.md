@@ -2,9 +2,9 @@
 
 > Redis-backed sessions for jester
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/redissessions.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/redissessions.html)
 
-[Repository](https://github.com/runvnc/redissessions) · [Website](https://github.com/ithkuil/redissessions/)
+[Repository](https://github.com/runvnc/redissessions)
 
 ## Installation
 

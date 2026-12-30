@@ -1,6 +1,6 @@
 # wrapper packages
 
-263 packages · 24 active GitHub repositories in 90 days · 2026-12-29 UTC
+261 packages · 24 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -238,7 +238,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [directnimrod](https://nimble.eu.org/pkg/directnimrod.md): Wrapper for microsoft's DirectX libraries
 - [geonames](https://nimble.eu.org/pkg/geonames.md): GeoNames API wrapper
 - [gravatar](https://nimble.eu.org/pkg/gravatar.md): Gravatar API wrapper
-- [libuv](https://nimble.eu.org/pkg/libuv.md): libuv bindings for Nim
 - [minicoro](https://nimble.eu.org/pkg/minicoro.md): Lua-like asymmetric coroutine. Nim wrapper of minicoro in C
 - [monoucha](https://nimble.eu.org/pkg/monoucha.md): High-level wrapper for QuickJS · Nim >= 1.6.14
 - [nimQBittorrent](https://nimble.eu.org/pkg/nimQBittorrent.md): a wrapper for the QBittorrent WebAPI for NIM.
@@ -252,7 +251,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [toxcore](https://nimble.eu.org/pkg/toxcore.md): C Tox core wrapper · Nim >= 1.2.0
 - [vorbis](https://nimble.eu.org/pkg/vorbis.md): Binding to libvorbis
 - [webrtcvad](https://nimble.eu.org/pkg/webrtcvad.md): Nim bindings for the WEBRTC VAD(voice actitvity Detection) · Nim >= 1.0.0
-- [wlroots](https://nimble.eu.org/pkg/wlroots.md): Nim bindings for wlroots
 - [yahooweather](https://nimble.eu.org/pkg/yahooweather.md): Yahoo! Weather API wrapper
 - [naylib](https://nimble.eu.org/pkg/naylib.md): Yet another raylib Nim wrapper (archived) · stable release-20260217133352 · Nim >= 2.0.0
 - [nimraylib\_now](https://nimble.eu.org/pkg/nimraylib_now.md): The Ultimate Raylib gaming library wrapper (archived) · stable v0.15.0 · Nim >= 1.4.2

@@ -1,6 +1,6 @@
 # command-line packages
 
-41 packages · 8 active GitHub repositories in 90 days · 2026-12-29 UTC
+39 packages · 8 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -38,10 +38,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [genieos](https://nimble.eu.org/pkg/genieos.md): Too awesome procs to be included in nimrod.os module
 - [shirabe](https://nimble.eu.org/pkg/shirabe.md): Gitignore-aware recursive file listing and grep · stable v0.3.0 · Nim >= 2.0.10
 - [audio2json](https://nimble.eu.org/pkg/audio2json.md): Generate sample peak data in JSON format from audio files
-- [commodore](https://nimble.eu.org/pkg/commodore.md): Commodore is a simple CLI parsing library.
 - [envmw](https://nimble.eu.org/pkg/envmw.md): InMemory Key-Value-Store
 - [minline](https://nimble.eu.org/pkg/minline.md): A line editing library in pure Nim · Nim >= 1.0.0
-- [sparc](https://nimble.eu.org/pkg/sparc.md): Schema Parser for Arguments and Commands.
 - [yaclap](https://nimble.eu.org/pkg/yaclap.md): Yet another command line argument parser for Nim. · Nim >= 2.0.4
 - [bossy](https://nimble.eu.org/pkg/bossy.md): Makes supporting command line arguments easier (archived) · stable 0.1.0 · Nim >= 1.6.10
 - [clr](https://nimble.eu.org/pkg/clr.md): Get information about colors and convert them in the command line (archived) · stable v1.0.0 · Nim >= 0.19.2

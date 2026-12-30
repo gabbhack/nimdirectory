@@ -2,7 +2,7 @@
 
 > Linear algebra for Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/neo.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/neo.html)
 
 [Repository](https://github.com/andreaferretti/neo) · [Manifest](https://github.com/andreaferretti/neo/blob/HEAD/neo.nimble) · [Website](https://andreaferretti.github.io/neo/)
 

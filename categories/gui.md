@@ -1,6 +1,6 @@
 # gui packages
 
-89 packages · 23 active GitHub repositories in 90 days · 2026-12-29 UTC
+88 packages · 23 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -85,7 +85,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md): Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies. · stable v0.5.4 · Nim >= 2.4.2
 - [hashbrowns](https://nimble.eu.org/pkg/hashbrowns.md): Small GUI utility for hashing files or mass hashing directories · Nim >= 1.6
 - [nimx2](https://nimble.eu.org/pkg/nimx2.md): GUI framework
-- [pdcurses](https://nimble.eu.org/pkg/pdcurses.md): Nim wrapper for PDCurses
 - [powernim](https://nimble.eu.org/pkg/powernim.md): Basic power menu for Linux (with systemd)
 - [yukiko](https://nimble.eu.org/pkg/yukiko.md): The Nim GUI asynchronous framework based on SDL2.
 - [nodesnim](https://nimble.eu.org/pkg/nodesnim.md): The Nim GUI/2D framework based on OpenGL and SDL2. (archived) · stable stable-0.4.2

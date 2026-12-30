@@ -1,6 +1,6 @@
 # hash packages
 
-46 packages · 6 active GitHub repositories in 90 days · 2026-12-29 UTC
+45 packages · 6 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -45,7 +45,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [sha3](https://nimble.eu.org/pkg/sha3.md): sha3 - cryptographic hash function
 - [bcryptrocks](https://nimble.eu.org/pkg/bcryptrocks.md): bcrypt wrapper using Solar Designer's crypt\_blowfish (Windows-compatible) · Nim >= 2.0.0
 - [haraka](https://nimble.eu.org/pkg/haraka.md): Haraka v2 short-input hash function · Nim >= 0.17.3
-- [isa](https://nimble.eu.org/pkg/isa.md): Binding for Intel Storage Acceleration library
 - [scrypt.nim](https://nimble.eu.org/pkg/scrypt.nim.md): Binding and utilities for scrypt
 - [siphash](https://nimble.eu.org/pkg/siphash.md): SipHash, a pseudorandom function optimized for short messages. · Nim >= 0.19.0
 - [tiger](https://nimble.eu.org/pkg/tiger.md): Tiger hash function · Nim >= 0.19.4

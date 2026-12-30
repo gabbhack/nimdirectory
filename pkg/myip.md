@@ -2,9 +2,9 @@
 
 > Nim client for the MyIP (https&#58;//my-ip.io) API
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/myip.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/myip.html)
 
-[Repository](https://github.com/n3mu3lw/myip) · [Manifest](https://github.com/n3mu3lw/myip/blob/HEAD/myip.nimble) · [Website](https://github.com/nemuelw/myip)
+[Repository](https://github.com/n3mu3lw/myip) · [Manifest](https://github.com/n3mu3lw/myip/blob/HEAD/myip.nimble)
 
 ## Installation
 

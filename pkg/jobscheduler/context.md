@@ -2,7 +2,7 @@
 
 > A cross platform jobscheduler app made using Nim.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/jobscheduler.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/jobscheduler.html)
 
 [Repository](https://github.com/YesDrX/nim-jobscheduler) · [Manifest](https://github.com/YesDrX/nim-jobscheduler/blob/HEAD/jobscheduler.nimble)
 
@@ -15,9 +15,9 @@ Nimble: `nimble install jobscheduler` · Atlas: `atlas use jobscheduler`
 - License: MIT
 - Owner: YesDrX
 - Author: User
-- Development manifest: 1.4.0
+- Development manifest: 1.4.1
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-11-25
+- Last commit date: 2026-12-29
 - Stars: 0
 - Documentation: unavailable
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[jobscheduler](https://nimble.eu.org/pkg/jobscheduler.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-25 | 0
+[jobscheduler](https://nimble.eu.org/pkg/jobscheduler.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 [nigui](https://nimble.eu.org/pkg/nigui.md) | cross | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
 [fidget2](https://nimble.eu.org/pkg/fidget2.md) | cross | 0.1.2 | >= 2.2.4 | MIT | 2026-11-15 | 0
 [sokol](https://nimble.eu.org/pkg/sokol.md) | cross | — | >= 1.4.4 | MIT | 2026-12-23 | 1

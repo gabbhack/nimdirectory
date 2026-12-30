@@ -2,9 +2,9 @@
 
 > Basic tweening library for Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/tweens.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/tweens.html)
 
-[Repository](https://github.com/micycle8778/tweens) · [Manifest](https://github.com/micycle8778/tweens/blob/HEAD/tweens.nimble) · [Website](https://github.com/RainbowAsteroids/tweens)
+[Repository](https://github.com/micycle8778/tweens) · [Manifest](https://github.com/micycle8778/tweens/blob/HEAD/tweens.nimble)
 
 ## Installation
 

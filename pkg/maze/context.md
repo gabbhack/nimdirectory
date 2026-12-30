@@ -2,7 +2,7 @@
 
 > A command and library to generate mazes
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/maze.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/maze.html)
 
 [Repository](https://github.com/jiro4989/maze) · [Manifest](https://github.com/jiro4989/maze/blob/HEAD/maze.nimble)
 

@@ -2,7 +2,7 @@
 
 > Browser-based IDE for Nim (with first-class AI chat integration)
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimium.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimium.html)
 
 [Repository](https://github.com/Niminem/nimium) · [Manifest](https://github.com/Niminem/nimium/blob/HEAD/nimium.nimble)
 

@@ -2,7 +2,7 @@
 
 > Red/Black Trees
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/rbtree.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/rbtree.html)
 
 [Repository](https://github.com/Nycto/RBTreeNim) · [Manifest](https://github.com/Nycto/RBTreeNim/blob/HEAD/rbtree.nimble)
 

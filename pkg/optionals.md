@@ -2,7 +2,7 @@
 
 > Option types
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/optionals.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/optionals.html)
 
 **Archived repository.**
 

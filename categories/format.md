@@ -1,6 +1,6 @@
 # format packages
 
-10 packages · 0 active GitHub repositories in 90 days · 2026-12-29 UTC
+9 packages · 0 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -13,4 +13,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [unicode\_numbers](https://nimble.eu.org/pkg/unicode_numbers.md): Converts a number into a specially formatted Unicode string · Nim >= 0.17.2
 - [libplist](https://nimble.eu.org/pkg/libplist.md): wrapper around libplist https&#58;//github.com/libimobiledevice/libplist · Nim >= 0.16.0
 - [elfcore](https://nimble.eu.org/pkg/elfcore.md): An elf file library for nim
-- [ms](https://nimble.eu.org/pkg/ms.md): Convert various time formats to milliseconds

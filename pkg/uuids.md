@@ -2,7 +2,7 @@
 
 > UUID library for Nim
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/uuids.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/uuids.html)
 
 [Repository](https://github.com/pragmagic/uuids) · [Manifest](https://github.com/pragmagic/uuids/blob/HEAD/uuids.nimble)
 

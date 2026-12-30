@@ -1,6 +1,6 @@
 # console packages
 
-17 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+14 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -17,7 +17,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [cliSeqSelector](https://nimble.eu.org/pkg/cliSeqSelector.md): Seq selector in CLI · Nim >= 1.6.0
 - [bestfetch](https://nimble.eu.org/pkg/bestfetch.md): a customizable, beautiful, and blazing fast system fetch · Nim >= 2.0.8
 - [envmw](https://nimble.eu.org/pkg/envmw.md): InMemory Key-Value-Store
-- [pdcurses](https://nimble.eu.org/pkg/pdcurses.md): Nim wrapper for PDCurses
-- [sparc](https://nimble.eu.org/pkg/sparc.md): Schema Parser for Arguments and Commands.
-- [spectra](https://nimble.eu.org/pkg/spectra.md): Spectra is a simple text coloring, styling and formatting library(terminal coloring).
 - [yaclap](https://nimble.eu.org/pkg/yaclap.md): Yet another command line argument parser for Nim. · Nim >= 2.0.4

@@ -2,7 +2,7 @@
 
 > A lightweight, stateless service health and uptime monitoring CLI in Nim for Linux.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/canary.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/canary.html)
 
 [Repository](https://github.com/titanomachy/canary) · [Manifest](https://github.com/titanomachy/canary/blob/HEAD/canary.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install canary` · Atlas: `atlas use canary`
 - License: MIT
 - Owner: titanomachy
 - Author: titanomachy
-- Stable release: v0.1.5
-- Latest tag: v0.1.5
-- Development manifest: 0.1.5
+- Stable release: v0.1.6
+- Latest tag: v0.1.6
+- Development manifest: 0.1.6
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-11-10
+- Last commit date: 2026-12-29
 - Stars: 1
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[canary](https://nimble.eu.org/pkg/canary.md) | Selected | v0.1.5 | >= 2.0.0 | MIT | 2026-11-10 | 0
+[canary](https://nimble.eu.org/pkg/canary.md) | Selected | v0.1.6 | >= 2.0.0 | MIT | 2026-12-29 | 0
 [ttop](https://nimble.eu.org/pkg/ttop.md) | #monitoring | v1.8.1 | >= 2.4.4 | MIT | 2026-12-15 | 0
 [nimony\~aoughwl\~tls](https://nimble.eu.org/pkg/nimony~aoughwl~tls.md) | #tls | — | Nimony | MIT | 2026-11-19 | 2
 [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md) | #tcp | — | Nimony | MIT | 2026-11-19 | 3

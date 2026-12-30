@@ -2,9 +2,9 @@
 
 > simple terminal radio station player in nim making life easier
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/pnimrp.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/pnimrp.html)
 
-[Repository](https://github.com/antonl-dev/pnimrp) · [Manifest](https://github.com/antonl-dev/pnimrp/blob/HEAD/pnimrp.nimble) · [Website](https://github.com/bloomingchad/pnimrp)
+[Repository](https://github.com/antonl-dev/pnimrp) · [Manifest](https://github.com/antonl-dev/pnimrp/blob/HEAD/pnimrp.nimble)
 
 ## Installation
 

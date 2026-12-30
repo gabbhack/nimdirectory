@@ -2,7 +2,7 @@
 
 > A compact dictionary implementation
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/compactdict.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/compactdict.html)
 
 **Archived repository.**
 

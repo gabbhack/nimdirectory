@@ -1,6 +1,6 @@
 # image packages
 
-37 packages · 5 active GitHub repositories in 90 days · 2026-12-29 UTC
+33 packages · 5 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -10,7 +10,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [imageman](https://nimble.eu.org/pkg/imageman.md): Image manipulation library · Nim >= 1.2.0
 - [tigr](https://nimble.eu.org/pkg/tigr.md): TIGR is a tiny cross-platform graphics library · Nim >= 1.6.6
 - [trick](https://nimble.eu.org/pkg/trick.md): Game Boy Advance image conversion library and more · Nim >= 1.4.2
-- [dye](https://nimble.eu.org/pkg/dye.md): An image colorizer · stable 0.1.0 · Nim >= 2.0.0
 - [blurhash](https://nimble.eu.org/pkg/blurhash.md): Encoder/decoder for blurhash algorithm · Nim >= 1.2.0
 - [gifwriter](https://nimble.eu.org/pkg/gifwriter.md): Animated GIF writing library based on jo\_gif · stable v0.1.0 · Nim >= 0.16.0
 - [mvb](https://nimble.eu.org/pkg/mvb.md): Minimum viable bindings for OpenCV · Nim >= 1.6.12
@@ -36,8 +35,5 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [luroa](https://nimble.eu.org/pkg/luroa.md): Dual-engine AI image and video spec helpers, flat-rate plan calculator, and FFmpeg utilities for Luroa AI · stable v0.1.0 · Nim >= 2.0.0
 - [nimlm](https://nimble.eu.org/pkg/nimlm.md): Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library. · Nim >= 2.0.0
 - [immaginim](https://nimble.eu.org/pkg/immaginim.md): A dependency-free image processing library for Nim, inspired by ImageMagick · Nim >= 1.6.0
-- [inumon](https://nimble.eu.org/pkg/inumon.md): A high-level image I/O and manipulation library for Nim.
-- [kavel](https://nimble.eu.org/pkg/kavel.md): Generate AI images from Nim with no API key and no account (Kavel AI client)
 - [stb\_image](https://nimble.eu.org/pkg/stb_image.md): A wrapper for stb\_image and stb\_image\_write. · Nim >= 0.15.0
-- [veida](https://nimble.eu.org/pkg/veida.md): Official Nim SDK for Veida AI (veida.ai), unlimited free AI image generator.
 - [arraymancer\_vision](https://nimble.eu.org/pkg/arraymancer_vision.md): Image transformation and visualization utilities for arraymancer (archived) · Nim >= 0.17.2

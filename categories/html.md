@@ -1,6 +1,6 @@
 # html packages
 
-63 packages · 8 active GitHub repositories in 90 days · 2026-12-29 UTC
+62 packages · 8 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -58,7 +58,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [chame](https://nimble.eu.org/pkg/chame.md): Standards-compliant HTML5 parser in Nim · Nim >= 1.6.10
 - [hastyscribe](https://nimble.eu.org/pkg/hastyscribe.md): Self-contained markdown compiler generating self-contained HTML documents · Nim >= 2.0.0
 - [hastysite](https://nimble.eu.org/pkg/hastysite.md): A small but powerful static site generator powered by HastyScribe and min · Nim >= 2.2.0 & <= 3.0.0
-- [htmlview](https://nimble.eu.org/pkg/htmlview.md): View the offline or online html page in browser
 - [htmly](https://nimble.eu.org/pkg/htmly.md): Dead-simple, easy-to-use HTML generation macros. · Nim >= 2.0.0
 - [emerald](https://nimble.eu.org/pkg/emerald.md): macro-based HTML templating engine (archived) · stable v0.2.2 · Nim >= 0.20.0
 - [nwt](https://nimble.eu.org/pkg/nwt.md): experiment to build a jinja like template parser (archived) · Nim >= 0.17.0

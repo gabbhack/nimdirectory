@@ -1,6 +1,6 @@
 # terminal packages
 
-81 packages · 24 active GitHub repositories in 90 days · 2026-12-29 UTC
+80 packages · 24 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -79,7 +79,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [tide](https://nimble.eu.org/pkg/tide.md): Modular terminal editor framework · stable v1.0
 - [bestfetch](https://nimble.eu.org/pkg/bestfetch.md): a customizable, beautiful, and blazing fast system fetch · Nim >= 2.0.8
 - [nimterm](https://nimble.eu.org/pkg/nimterm.md): Terminal UI primitives for Nim applications
-- [spectra](https://nimble.eu.org/pkg/spectra.md): Spectra is a simple text coloring, styling and formatting library(terminal coloring).
 - [dashing](https://nimble.eu.org/pkg/dashing.md): Terminal dashboards. (archived) · Nim >= 0.17.2
 - [fab](https://nimble.eu.org/pkg/fab.md): Print fabulously in your terminal (archived) · stable v0.4.3 · Nim >= 0.19.0
 - [asciitables](https://nimble.eu.org/pkg/asciitables.md): terminal ascii tables for nim (archived) · Nim >= 0.19.0

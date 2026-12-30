@@ -1,6 +1,6 @@
 # nlp packages
 
-6 packages · 1 active GitHub repositories in 90 days · 2026-12-29 UTC
+5 packages · 1 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -9,4 +9,3 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [lda](https://nimble.eu.org/pkg/lda.md): Latent Dirichlet Allocation · Nim >= 0.18.0
 - [nlp](https://nimble.eu.org/pkg/nlp.md): Dependency-free NLP toolkit for Nim: tokenization, normalization, stemming, TF-IDF, BM25, and text analysis · Nim >= 2.0.0
 - [nimorphy](https://nimble.eu.org/pkg/nimorphy.md): High-performance Russian morphological analyzer and synthesizer for Nim (Pymorphy alternative) · stable v0.1.3 · Nim >= 2.0.0
-- [tome](https://nimble.eu.org/pkg/tome.md): A natural language library.

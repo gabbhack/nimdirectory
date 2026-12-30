@@ -2,9 +2,9 @@
 
 > Protocol Buffers compiler support package for nimpb
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimpb_protoc.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimpb_protoc.html)
 
-[Repository](https://github.com/oskaritimperi/nimpb_protoc) · [Manifest](https://github.com/oskaritimperi/nimpb_protoc/blob/HEAD/nimpb_protoc.nimble) · [Website](https://github.com/oswjk/nimpb_protoc)
+[Repository](https://github.com/oskaritimperi/nimpb_protoc) · [Manifest](https://github.com/oskaritimperi/nimpb_protoc/blob/HEAD/nimpb_protoc.nimble)
 
 ## Installation
 

@@ -2,9 +2,9 @@
 
 > Simplified TLV parsing for nim.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/tlv.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/tlv.html)
 
-[Repository](https://github.com/andreiverse/nim-tlv) · [Manifest](https://github.com/andreiverse/nim-tlv/blob/HEAD/tlv.nimble) · [Website](https://github.com/d4rckh/nim-tlv)
+[Repository](https://github.com/andreiverse/nim-tlv) · [Manifest](https://github.com/andreiverse/nim-tlv/blob/HEAD/tlv.nimble)
 
 ## Installation
 

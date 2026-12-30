@@ -2,9 +2,9 @@
 
 > A Nim implementation of the Stalin Sort algorithm.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/stalinsort.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/stalinsort.html)
 
-[Repository](https://github.com/possdog/stalinsort) · [Manifest](https://github.com/possdog/stalinsort/blob/HEAD/stalinsort.nimble) · [Website](https://github.com/tonogram/stalinsort)
+[Repository](https://github.com/possdog/stalinsort) · [Manifest](https://github.com/possdog/stalinsort/blob/HEAD/stalinsort.nimble)
 
 ## Installation
 

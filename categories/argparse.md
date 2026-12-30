@@ -1,6 +1,6 @@
 # argparse packages
 
-9 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+8 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,5 +11,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [simpleargs](https://nimble.eu.org/pkg/simpleargs.md): Simple command line arguments parsing · Nim >= 1.4.8
 - [argumint](https://nimble.eu.org/pkg/argumint.md): A fresh command-line argument parsing library · stable 1.3.1 · Nim >= 2.2.4
 - [easyargs](https://nimble.eu.org/pkg/easyargs.md): Dead simple data-oriented argument parsing for Nim. · Nim >= 1.16.0
-- [commodore](https://nimble.eu.org/pkg/commodore.md): Commodore is a simple CLI parsing library.
 - [therapist](https://nimble.eu.org/pkg/therapist.md): Type-safe commandline parsing with minimal magic · Nim >= 1.0.0

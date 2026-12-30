@@ -1,6 +1,6 @@
 # build packages
 
-9 packages · 2 active GitHub repositories in 90 days · 2026-12-29 UTC
+8 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,5 +11,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [dhbp](https://nimble.eu.org/pkg/dhbp.md): App to build Nim Docker images and push them to Docker Hub. · Nim >= 2.2.2
 - [bau](https://nimble.eu.org/pkg/bau.md): A modern build tool for Nim · stable v0.5.3 · Nim >=2.2
 - [cmake](https://nimble.eu.org/pkg/cmake.md): CMake for Nimble · Nim >= 0.19.2
-- [bs](https://nimble.eu.org/pkg/bs.md): A good alternative to Makefile.
 - [pkgit](https://nimble.eu.org/pkg/pkgit.md): unconventional package manager (archived) · Nim >= 2.2.4

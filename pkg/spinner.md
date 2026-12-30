@@ -2,11 +2,11 @@
 
 > Prebuilt components for the Fidget GUI library.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/spinner.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/spinner.html)
 
 **Archived repository.**
 
-[Repository](https://github.com/possdog/spinner) · [Manifest](https://github.com/possdog/spinner/blob/HEAD/spinner.nimble) · [Website](https://github.com/tonogram/spinner)
+[Repository](https://github.com/possdog/spinner) · [Manifest](https://github.com/possdog/spinner/blob/HEAD/spinner.nimble)
 
 ## Installation
 

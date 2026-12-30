@@ -2,7 +2,7 @@
 
 > AVR registers, interrupts, progmem and peripheral support in nim!
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/avr_io.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/avr_io.html)
 
 [Repository](https://github.com/Abathargh/avr_io) · [Manifest](https://github.com/Abathargh/avr_io/blob/HEAD/avr_io.nimble) · [Website](https://github.com/Abathargh/avr_io/wiki)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [avr\_io](https://nimble.eu.org/pkg/avr_io.md) | Selected | v0.7.0 | >= 2.0.10 | BSD-3-Clause | 2026-02-07 | 0
-[avrman](https://nimble.eu.org/pkg/avrman.md) | #avr | v0.4.0 | >= 2.0.0 | BSD-3-Clause | 2026-12-05 | 0
+[avrman](https://nimble.eu.org/pkg/avrman.md) | #avr | v0.4.0 | >= 2.0.0 | BSD-3-Clause | 2026-12-29 | 0
 [nesper](https://nimble.eu.org/pkg/nesper.md) | #microcontroller | v0.8.1 | >= 1.4.0 | Apache-2.0 | 2026-01-10 | 0
 [lutra](https://nimble.eu.org/pkg/lutra.md) | #microcontroller | — | >= 2.2.6 | MIT | 2026-11-07 | 3
 

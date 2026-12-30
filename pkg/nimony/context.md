@@ -2,7 +2,7 @@
 
 > Nimony is a new Nim implementation that is in heavy development.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/nimony.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony.html)
 
 [Repository](https://github.com/nim-lang/nimony)
 
@@ -14,9 +14,9 @@ Nimble: `nimble install nimony` · Atlas: `atlas use nimony`
 
 - License: MIT
 - Owner: nim-lang
-- Latest tag: v0.6.4
-- Last commit date: 2026-12-28
-- Stars: 512
+- Latest tag: v6.0.0
+- Last commit date: 2026-12-30
+- Stars: 513
 - Documentation: unavailable
 
 Tags: [nim compiler](https://nimble.eu.org/categories/x~23303a22cc5ec724e2e3.md)
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimony](https://nimble.eu.org/pkg/nimony.md) | Selected | — | — | MIT | 2026-12-28 | 0
+[nimony](https://nimble.eu.org/pkg/nimony.md) | Selected | — | — | MIT | 2026-12-30 | 0
 [madam](https://nimble.eu.org/pkg/madam.md) | development | — | >= 1.6.0 | MIT | 2023-06-03 | 0
 [mdlldk](https://nimble.eu.org/pkg/mdlldk.md) | development | v0.2.0 | >= 2.0.0 | MIT | 2024-03-30 | 0
 

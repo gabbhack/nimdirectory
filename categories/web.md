@@ -1,6 +1,6 @@
 # web packages
 
-135 packages · 19 active GitHub repositories in 90 days · 2026-12-29 UTC
+135 packages · 18 active GitHub repositories in 90 days · 2026-12-30 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -88,7 +88,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [flowbrigade\_prologue](https://nimble.eu.org/pkg/flowbrigade_prologue.md): Prologue middleware bridge for FlowBrigade. · stable v0.5.0 · Nim >= 2.2.0
 - [highlightjs](https://nimble.eu.org/pkg/highlightjs.md): highlight.js bindings for Nim · Nim >= 2.0.0
 - [jesterjson](https://nimble.eu.org/pkg/jesterjson.md): A Jester web plugin that embeds key information into a JSON object. · stable v1.0.1 · Nim >= 1.0.0
-- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.0 · Nim >= 2.4.2
+- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.1 · Nim >= 2.4.2
 - [squeezy](https://nimble.eu.org/pkg/squeezy.md): JS & CSS validator, bundler and minifier · Nim >= 2.0.0
 - [templater](https://nimble.eu.org/pkg/templater.md): HTML Template Engine · Nim >= 2.1.1
 - [zuhyo](https://nimble.eu.org/pkg/zuhyo.md): The easiest way to interact with a graphql api · Nim >= 2.0.0

@@ -2,7 +2,7 @@
 
 > Shiny bindings to the JACK Audio Connection Kit.
 
-Nim Directory · 2026-12-29 UTC · [Package page](https://nimble.eu.org/pkg/jack.html)
+Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/jack.html)
 
 [Repository](https://github.com/Skrylar/nim-jack) · [Manifest](https://github.com/Skrylar/nim-jack/blob/HEAD/jack.nimble)
 
