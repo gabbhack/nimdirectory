@@ -93,6 +93,39 @@ test('registry history distinguishes alias renames, retagging, owner changes, re
   assert.deepEqual(growth(indexRegistry(undefined, day), '2026-02-01', day), {});
 });
 
+test('an explicit alias takes precedence over a repository match in either registry order', () => {
+  const old = { name: 'old', url: 'https://github.com/B/old' };
+  for (const entries of [
+    [lib, old],
+    [old, lib],
+  ]) {
+    const events = registryEvents([
+      ['2026-01-01', [old]],
+      ['2026-02-01', entries],
+      [
+        '2026-02-02',
+        [
+          { name: 'old', alias: 'current' },
+          { ...lib, name: 'current' },
+        ],
+      ],
+    ]);
+    assert.equal(indexRegistry({ events }, day).names.get('current')?.date, '2026-01-01');
+    assert.equal(events.at(-1)?.removed[0].name, 'lib');
+  }
+});
+
+test('an alias to an existing package cannot transfer history to a new name reusing the URL', () => {
+  const current = { name: 'current' };
+  const events = registryEvents([
+    ['2026-01-01', [lib, current]],
+    ['2026-02-01', [current, { name: 'lib', alias: 'current' }, { ...lib, name: 'new' }]],
+  ]);
+  const registry = indexRegistry({ events }, day);
+  assert.equal(registry.names.get('current')?.date, '2026-01-01');
+  assert.equal(registry.names.get('new')?.date, '2026-02-01');
+});
+
 test('a backdated registry commit does not hide later months or reorder renames', () => {
   const renamed = { ...lib, name: 'renamed' };
   const events = registryEvents([
