@@ -1,6 +1,10 @@
 # Nim Directory
 
-Static Nim/Nimony directory on GitHub Pages. The offline generator uses TypeScript and Effect. See [MIGRATION.md](MIGRATION.md) for sequencing; check `package.json` and workflows for what actually runs. Do not assume planned tools are installed.
+Nim Directory builds a static Nim and Nimony package catalog for GitHub Pages using TypeScript and Effect.
+
+- For missing or incorrect package data, trace `scripts/build.ts` through `scripts/sources.ts` and `scripts/prepare.ts` to the validated snapshot in `scripts/snapshot.ts`.
+- For generated output, start in `scripts/render.ts`. HTML templates live in `src/templates/` and browser interactions in `src/browser/`. Use the offline fixture below to reproduce a page locally.
+- See [MIGRATION.md](MIGRATION.md) for sequencing. Check `package.json` and workflows for current commands.
 
 ## Work in small, testable changes
 
@@ -43,3 +47,9 @@ npm run test:browser  # set CHROMIUM for a local executable
 ```
 
 Run `npm run verify` only on a full build, before compressing history. Compare routes, API data, links, sizes, build time, and peak memory on identical inputs. Transfer verified results via run-specific artifacts, not caches. Deploy only the verified master artifact; never expose secrets to fork PRs.
+
+## Release
+
+1. Bump the version from the latest project `vX.Y.Z` tag. Record the new version in the release notes. Leave the private npm manifest and API schema versions unchanged.
+2. Confirm that the [Build workflow](.github/workflows/build.yml) passed for the merged `master` commit. Tag the source commit, never `gh-pages`.
+3. Create a new `v<version>` tag on the verified commit, push it and publish a GitHub Release from that tag. Pages deployment runs separately.
