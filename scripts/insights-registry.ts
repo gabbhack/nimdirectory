@@ -92,14 +92,25 @@ export function registryEvents(snapshots: Iterable<Snapshot>) {
       if (!from) added.set(name, to);
       else if (from.repo !== to.repo || from.tags.join('\0') !== to.tags.join('\0')) changed.push({ from, to });
     }
+    const unmatched = [];
     for (const [name, from] of previous) {
       if (packages.has(name)) continue;
-      // An alias or a unique repository match in the same commit is evidence of a rename.
-      const matches = [...added.values()].filter((p) => from.repo && p.repo === from.repo);
-      const to =
-        added.get(aliases.get(name) ?? '') ||
-        (matches.length === 1 && [...previous.values()].filter((p) => p.repo === from.repo).length === 1 && matches[0]);
+      // Resolve explicit aliases before a repository match can claim their targets.
+      const alias = aliases.get(name);
+      if (!alias) {
+        unmatched.push(from);
+        continue;
+      }
+      const to = added.get(alias);
       if (to) {
+        changed.push({ from, to });
+        added.delete(alias);
+      } else removed.push(from);
+    }
+    for (const from of unmatched) {
+      const matches = [...added.values()].filter((p) => from.repo && p.repo === from.repo);
+      if (matches.length === 1 && [...previous.values()].filter((p) => p.repo === from.repo).length === 1) {
+        const [to] = matches;
         changed.push({ from, to });
         added.delete(to.name);
       } else removed.push(from);
