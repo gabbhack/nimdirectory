@@ -2,7 +2,7 @@
 
 > A Nim query builder library inspired by Laravel/PHP and Orator/Python
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/allographer.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/allographer.html)
 
 [Repository](https://github.com/dumblepy/nim-allographer) · [Manifest](https://github.com/dumblepy/nim-allographer/blob/HEAD/allographer.nimble)
 

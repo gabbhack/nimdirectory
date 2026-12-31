@@ -2,7 +2,7 @@
 
 > wave is a tiny WAV sound module
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/wave.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/wave.html)
 
 [Repository](https://github.com/jiro4989/wave) · [Manifest](https://github.com/jiro4989/wave/blob/HEAD/wave.nimble)
 

@@ -2,7 +2,7 @@
 
 > Bindings for Intel's Hyperscan library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/hyperscan.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/hyperscan.html)
 
 [Repository](https://github.com/nimbase/hyperscan-nim) · [Manifest](https://github.com/nimbase/hyperscan-nim/blob/HEAD/hyperscan.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hyperscan](https://nimble.eu.org/pkg/hyperscan.md) | Selected | — | >= 2.0.0 | MIT | 2026-08-26 | 0
-[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
+[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 59
 [openparser](https://nimble.eu.org/pkg/openparser.md) | #regex | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [libevent](https://nimble.eu.org/pkg/libevent.md) | #network | — | >= 2.0.0 | MIT | 2026-08-16 | 1
 

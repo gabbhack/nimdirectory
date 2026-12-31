@@ -2,7 +2,7 @@
 
 > A wrapper for the keccak-tiny C library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/keccak_tiny.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/keccak_tiny.html)
 
 [Repository](https://github.com/status-im/nim-keccak-tiny) · [Manifest](https://github.com/status-im/nim-keccak-tiny/blob/HEAD/keccak_tiny.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [keccak\_tiny](https://nimble.eu.org/pkg/keccak_tiny.md) | Selected | — | >= 0.17.0 | Apache-2.0 | 2019-03-31 | 0
-[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #sha3 | — | >= 1.6 | MIT | 2026-07-06 | 47
+[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #sha3 | — | >= 1.6 | MIT | 2026-07-06 | 48
 [pelagic](https://nimble.eu.org/pkg/pelagic.md) | #sha3 | — | >= 2.0.0 | Apache-2.0 | 2026-12-05 | 0
 [constantine](https://nimble.eu.org/pkg/constantine.md) | #cryptography | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 

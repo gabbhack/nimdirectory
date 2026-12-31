@@ -2,7 +2,7 @@
 
 > extending of std/jsffi; import js types and ffi
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/jsbuiltins.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jsbuiltins.html)
 
 [Repository](https://github.com/nimpylib/jsbuiltins) · [Manifest](https://github.com/nimpylib/jsbuiltins/blob/HEAD/jsbuiltins.nimble) · [External documentation](https://jsbuiltins.nimpylib.org/)
 
@@ -29,7 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 2.0.8](https://nimble.eu.org/pkg/nim.md)
 
-[Direct dependents: 0](https://nimble.eu.org/api/v1/packages/jsbuiltins/dependents.json)
+[Direct dependents: 1](https://nimble.eu.org/api/v1/packages/jsbuiltins/dependents.json)
 
 ## API and examples
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[jsbuiltins](https://nimble.eu.org/pkg/jsbuiltins.md) | Selected | — | >= 2.0.8 | MIT | 2026-12-16 | 0
+[jsbuiltins](https://nimble.eu.org/pkg/jsbuiltins.md) | Selected | — | >= 2.0.8 | MIT | 2026-12-16 | 1
 [javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md) | #js | — | >= 2.2.10 | MIT | 2026-10-28 | 1
 [fidget](https://nimble.eu.org/pkg/fidget.md) | #js | 0.7.10 | >= 1.4.0 | MIT | 2026-11-15 | 2
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #javascript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0

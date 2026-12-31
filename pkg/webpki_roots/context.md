@@ -2,7 +2,7 @@
 
 > Mozilla's root certificates as PEM
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/webpki_roots.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/webpki_roots.html)
 
 [Repository](https://github.com/iftech/nim-webpki-roots) · [Manifest](https://github.com/iftech/nim-webpki-roots/blob/HEAD/webpki_roots.nimble)
 

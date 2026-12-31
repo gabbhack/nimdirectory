@@ -1,6 +1,6 @@
 # tui packages
 
-31 packages · 14 active GitHub repositories in 90 days · 2026-12-30 UTC
+32 packages · 15 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -17,6 +17,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [terminal\_table](https://nimble.eu.org/pkg/terminal_table.md): Pure-Nim terminal table construction and rendering · stable v0.1.3 · Nim >= 2.0.0
 - [termnovel](https://nimble.eu.org/pkg/termnovel.md): A command that to read novel on terminal · stable 1.0.0 · Nim >= 0.20.2
 - [codestats](https://nimble.eu.org/pkg/codestats.md): TUI code line statistics tool · Nim >= 2.0.0
+- [loadline](https://nimble.eu.org/pkg/loadline.md): Cross-platform system monitor: Nim + native web view (\~1 MB binary), with TUI and Prometheus modes · Nim >= 2.2.0
 - [tatui](https://nimble.eu.org/pkg/tatui.md): TATUÍ is a ergonomic, immediate-mode Terminal User Interface library for Nim. · stable v0.1.2 · Nim >= 2.0.0
 - [nimo](https://nimble.eu.org/pkg/nimo.md): nano-inspired terminal text editor written in pure Nim. · stable v0.2.0 · Nim >= 2.0.0
 - [prettyterm](https://nimble.eu.org/pkg/prettyterm.md): Make your terminal interfaces prettier! · Nim >= 1.6.0

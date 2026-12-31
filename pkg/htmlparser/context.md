@@ -2,7 +2,7 @@
 
 > Parse a HTML document in Nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/htmlparser.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/htmlparser.html)
 
 [Repository](https://github.com/nim-lang/htmlparser) · [Manifest](https://github.com/nim-lang/htmlparser/blob/HEAD/htmlparser.nimble)
 
@@ -31,7 +31,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 1.6.0](https://nimble.eu.org/pkg/nim.md)
 
-[Direct dependents: 4](https://nimble.eu.org/api/v1/packages/htmlparser/dependents.json)
+[Direct dependents: 5](https://nimble.eu.org/api/v1/packages/htmlparser/dependents.json)
 
 ## API and examples
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[htmlparser](https://nimble.eu.org/pkg/htmlparser.md) | Selected | v0.1.0 | >= 1.6.0 | MIT | 2026-12-24 | 4
+[htmlparser](https://nimble.eu.org/pkg/htmlparser.md) | Selected | v0.1.0 | >= 1.6.0 | MIT | 2026-12-24 | 5
 [html](https://nimble.eu.org/pkg/html.md) | #html | — | >= 1.0.0 | MIT | 2025-08-07 | 1
 [nimview](https://nimble.eu.org/pkg/nimview.md) | #html | 0.4.2 | >= 1.4.8 | MIT | 2026-11-05 | 0
 [nimony\~aoughwl\~html](https://nimble.eu.org/pkg/nimony~aoughwl~html.md) | #html | — | Nimony | MIT | 2026-07-08 | 1

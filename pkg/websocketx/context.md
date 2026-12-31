@@ -2,7 +2,7 @@
 
 > Websocket for httpx.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/websocketx.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/websocketx.html)
 
 [Repository](https://github.com/ringabout/websocketx) · [Manifest](https://github.com/ringabout/websocketx/blob/HEAD/websocketx.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [websocketx](https://nimble.eu.org/pkg/websocketx.md) | Selected | v0.1.2 | >= 1.2.6 | MIT | 2020-10-08 | 1
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #prologue | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #prologue | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [kairos](https://nimble.eu.org/pkg/kairos.md) | #prologue | v0.1.1 | >= 2.2.0 | MIT | 2026-05-13 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #web | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 

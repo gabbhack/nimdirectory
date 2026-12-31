@@ -2,7 +2,7 @@
 
 > Compile-time selectable structured logging facade for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/chroniclers.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/chroniclers.html)
 
 [Repository](https://github.com/elcritch/chroniclers) · [Manifest](https://github.com/elcritch/chroniclers/blob/HEAD/chroniclers.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [chroniclers](https://nimble.eu.org/pkg/chroniclers.md) | Selected | — | >= 2.0.0 | BSD-2-Clause | 2026-09-23 | 3
-[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.4 | >= 2.0.16 | Apache-2.0 | 2026-10-19 | 26
+[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.5 | >= 2.0.16 | Apache-2.0 | 2026-12-30 | 26
 [logfmt](https://nimble.eu.org/pkg/logfmt.md) | #logging | — | >= 1.6.0 | MIT | 2026-11-10 | 0
 [logit](https://nimble.eu.org/pkg/logit.md) | #logging | — | >= 1.6.14 | Zlib | 2026-08-11 | 0
 

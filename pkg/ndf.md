@@ -2,7 +2,7 @@
 
 > Duplicate files finder
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ndf.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ndf.html)
 
 [Repository](https://github.com/rustomax/ndf) · [Manifest](https://github.com/rustomax/ndf/blob/HEAD/ndf.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ndf](https://nimble.eu.org/pkg/ndf.md) | Selected | — | >= 1.4.2 | MIT | 2021-01-31 | 0
-[nimble](https://nimble.eu.org/pkg/nimble.md) | #app | v0.28.1 | >= 1.6.20 | BSD | 2026-12-24 | 2
+[nimble](https://nimble.eu.org/pkg/nimble.md) | #app | v0.28.1 | >= 1.6.20 | BSD | 2026-12-30 | 2
 [c2nim](https://nimble.eu.org/pkg/c2nim.md) | #app | 0.9.19 | >= 1.2.0 | MIT | 2026-05-15 | 4
 [flatty](https://nimble.eu.org/pkg/flatty.md) | #binary | 0.4.0 | >= 2.0.0 | MIT | 2026-08-13 | 12
 

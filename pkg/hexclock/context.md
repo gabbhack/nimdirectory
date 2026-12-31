@@ -2,7 +2,7 @@
 
 > Hex clock made in SDL and Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/hexclock.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/hexclock.html)
 
 [Repository](https://github.com/micycle8778/hexclock) · [Manifest](https://github.com/micycle8778/hexclock/blob/HEAD/hexclock.nimble)
 

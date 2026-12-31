@@ -2,7 +2,7 @@
 
 > Netty is a reliable UDP connection for games.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/netty.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/netty.html)
 
 [Repository](https://github.com/treeform/netty) · [Manifest](https://github.com/treeform/netty/blob/HEAD/netty.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [netty](https://nimble.eu.org/pkg/netty.md) | Selected | 0.2.1 | >= 0.19.0 | MIT | 2026-10-02 | 1
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #networking | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #networking | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [enet](https://nimble.eu.org/pkg/enet.md) | #networking | — | — | MIT | 2018-11-27 | 0
 [bitty](https://nimble.eu.org/pkg/bitty.md) | #networking | 0.1.4 | >= 1.4.0 | MIT | 2026-05-25 | 3
 

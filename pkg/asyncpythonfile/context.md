@@ -2,7 +2,7 @@
 
 > High level, asynchronous file API mimicking Python's file interface.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/asyncpythonfile.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/asyncpythonfile.html)
 
 [Repository](https://github.com/jackvandrunen/asyncpythonfile-nim) · [Manifest](https://github.com/jackvandrunen/asyncpythonfile-nim/blob/HEAD/asyncpythonfile.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [asyncpythonfile](https://nimble.eu.org/pkg/asyncpythonfile.md) | Selected | — | — | ISC | 2017-06-10 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [find](https://nimble.eu.org/pkg/find.md) | #file | — | >= 2.0.0 | MIT | 2026-08-07 | 0
 [pythonfile](https://nimble.eu.org/pkg/pythonfile.md) | #python | — | — | MIT | 2019-10-06 | 0
 

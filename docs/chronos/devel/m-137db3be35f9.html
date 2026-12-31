@@ -83,144 +83,144 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>3</small></li><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>29</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/transports/datagram</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim">View source ↗</a></p>
+    <article><h1>chronos/transports/datagram</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>3</small></h2>
       <div class="docs-entry" id="s-fdeba384dacb">
-        <div><a href="#s-fdeba384dacb">DatagramCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L32">Source ↗</a></div>
+        <div><a href="#s-fdeba384dacb">DatagramCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">DatagramCallback</span> = <span class="hljs-keyword">proc</span>(transp: <span class="hljs-type">DatagramTransport</span>, remote: <span class="hljs-type">TransportAddress</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-9e28f959b11d">
-        <div><a href="#s-9e28f959b11d">UnsafeDatagramCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L36">Source ↗</a></div>
+        <div><a href="#s-9e28f959b11d">UnsafeDatagramCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L36">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">UnsafeDatagramCallback</span> = <span class="hljs-keyword">proc</span>(transp: <span class="hljs-type">DatagramTransport</span>, remote: <span class="hljs-type">TransportAddress</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.async.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-0f4443b1e9cd">
-        <div><a href="#s-0f4443b1e9cd">DatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L39">Source ↗</a></div>
+        <div><a href="#s-0f4443b1e9cd">DatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">RootRef</span>
   fd*: <span class="hljs-type">AsyncFD</span>
   udata*: <span class="hljs-type">pointer</span></code></pre>
         
       </div></section><section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-e7cedf6fbbac">
-        <div><a href="#s-e7cedf6fbbac">DgramTransportTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L64">Source ↗</a></div>
+        <div><a href="#s-e7cedf6fbbac">DgramTransportTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L64">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">DgramTransportTrackerName</span> = <span class="hljs-string">&quot;datagram.transport&quot;</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>29</small></h2>
       <div class="docs-entry" id="s-8c2d5958ac3f">
-        <div><a href="#s-8c2d5958ac3f">remoteAddress2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L98">Source ↗</a></div>
+        <div><a href="#s-8c2d5958ac3f">remoteAddress2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L98">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> remoteAddress2( transp: <span class="hljs-type">DatagramTransport</span></code></pre>
         
       </div><div class="docs-entry" id="s-77246b2e6938">
-        <div><a href="#s-77246b2e6938">localAddress2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L112">Source ↗</a></div>
+        <div><a href="#s-77246b2e6938">localAddress2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L112">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> localAddress2( transp: <span class="hljs-type">DatagramTransport</span></code></pre>
         
       </div><div class="docs-entry" id="s-62172b230f82">
-        <div><a href="#s-62172b230f82">remoteAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L129">Source ↗</a></div>
+        <div><a href="#s-62172b230f82">remoteAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L129">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> remoteAddress(transp: <span class="hljs-type">DatagramTransport</span>): <span class="hljs-type">TransportAddress</span> <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-223ba8a59c22">
-        <div><a href="#s-223ba8a59c22">localAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L134">Source ↗</a></div>
+        <div><a href="#s-223ba8a59c22">localAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L134">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> localAddress(transp: <span class="hljs-type">DatagramTransport</span>): <span class="hljs-type">TransportAddress</span> <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-1970697a86b8">
-        <div><a href="#s-1970697a86b8">closed</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L139">Source ↗</a></div>
+        <div><a href="#s-1970697a86b8">closed</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L139">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closed(transp: <span class="hljs-type">DatagramTransport</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if transport in closed state.</div>
       </div><div class="docs-entry" id="s-306a64246fd4">
-        <div><a href="#s-306a64246fd4">close</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L676">Source ↗</a></div>
+        <div><a href="#s-306a64246fd4">close</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L676">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> close(transp: <span class="hljs-type">DatagramTransport</span>)</code></pre>
         <div class="docs-description">Closes and frees resources of transport <code>transp</code>.</div>
       </div><div class="docs-entry" id="s-564393a9eab8">
-        <div><a href="#s-564393a9eab8">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L753">Source ↗</a></div>
+        <div><a href="#s-564393a9eab8">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L753">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport(cbproc: <span class="hljs-type">DatagramCallback</span>, remote: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress</span>, local: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress</span>, sock: <span class="hljs-type">AsyncFD</span> = asyncInvalidSocket, flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-3c3e7f6608c6">
-        <div><a href="#s-3c3e7f6608c6">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L788">Source ↗</a></div>
+        <div><a href="#s-3c3e7f6608c6">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L788">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport[T](cbproc: <span class="hljs-type">DatagramCallback</span>, udata: <span class="hljs-keyword">ref</span> T, remote: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress</span>, local: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress</span>, sock: <span class="hljs-type">AsyncFD</span> = asyncInvalidSocket, flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-ba2daf4b87a7">
-        <div><a href="#s-ba2daf4b87a7">newDatagramTransport6</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L805">Source ↗</a></div>
+        <div><a href="#s-ba2daf4b87a7">newDatagramTransport6</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L805">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport6(cbproc: <span class="hljs-type">DatagramCallback</span>, remote: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress6</span>, local: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress6</span>, sock: <span class="hljs-type">AsyncFD</span> = asyncInvalidSocket, flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-0f32c7b5d225">
-        <div><a href="#s-0f32c7b5d225">newDatagramTransport6</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L832">Source ↗</a></div>
+        <div><a href="#s-0f32c7b5d225">newDatagramTransport6</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L832">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport6[T](cbproc: <span class="hljs-type">DatagramCallback</span>, udata: <span class="hljs-keyword">ref</span> T, remote: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress6</span>, local: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress6</span>, sock: <span class="hljs-type">AsyncFD</span> = asyncInvalidSocket, flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-72e31620d7a2">
-        <div><a href="#s-72e31620d7a2">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L849">Source ↗</a></div>
+        <div><a href="#s-72e31620d7a2">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L849">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport(cbproc: <span class="hljs-type">UnsafeDatagramCallback</span>, remote: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress</span>, local: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress</span>, sock: <span class="hljs-type">AsyncFD</span> = asyncInvalidSocket, flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-8741a565ae33">
-        <div><a href="#s-8741a565ae33">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L877">Source ↗</a></div>
+        <div><a href="#s-8741a565ae33">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L877">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport[T](cbproc: <span class="hljs-type">UnsafeDatagramCallback</span>, udata: <span class="hljs-keyword">ref</span> T, remote: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress</span>, local: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress</span>, sock: <span class="hljs-type">AsyncFD</span> = asyncInvalidSocket, flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-79a648d9ee73">
-        <div><a href="#s-79a648d9ee73">newDatagramTransport6</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L895">Source ↗</a></div>
+        <div><a href="#s-79a648d9ee73">newDatagramTransport6</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L895">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport6(cbproc: <span class="hljs-type">UnsafeDatagramCallback</span>, remote: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress6</span>, local: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress6</span>, sock: <span class="hljs-type">AsyncFD</span> = asyncInvalidSocket, flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-14eb98181e17">
-        <div><a href="#s-14eb98181e17">newDatagramTransport6</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L923">Source ↗</a></div>
+        <div><a href="#s-14eb98181e17">newDatagramTransport6</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L923">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport6[T](cbproc: <span class="hljs-type">UnsafeDatagramCallback</span>, udata: <span class="hljs-keyword">ref</span> T, remote: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress6</span>, local: <span class="hljs-type">TransportAddress</span> = <span class="hljs-type">AnyAddress6</span>, sock: <span class="hljs-type">AsyncFD</span> = asyncInvalidSocket, flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-566f346a861e">
-        <div><a href="#s-566f346a861e">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L941">Source ↗</a></div>
+        <div><a href="#s-566f346a861e">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L941">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport(cbproc: <span class="hljs-type">DatagramCallback</span>, localPort: <span class="hljs-type">Port</span>, remotePort: <span class="hljs-type">Port</span>, local: <span class="hljs-type">Opt</span>[<span class="hljs-type">IpAddress</span>] = <span class="hljs-type">Opt</span>.none(<span class="hljs-type">IpAddress</span>), remote: <span class="hljs-type">Opt</span>[<span class="hljs-type">IpAddress</span>] = <span class="hljs-type">Opt</span>.none(<span class="hljs-type">IpAddress</span>), flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-25b0a67db06e">
-        <div><a href="#s-25b0a67db06e">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L977">Source ↗</a></div>
+        <div><a href="#s-25b0a67db06e">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L977">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport(cbproc: <span class="hljs-type">DatagramCallback</span>, localPort: <span class="hljs-type">Port</span>, local: <span class="hljs-type">Opt</span>[<span class="hljs-type">IpAddress</span>] = <span class="hljs-type">Opt</span>.none(<span class="hljs-type">IpAddress</span>), flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-63447c186b27">
-        <div><a href="#s-63447c186b27">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L991">Source ↗</a></div>
+        <div><a href="#s-63447c186b27">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L991">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport[T](cbproc: <span class="hljs-type">DatagramCallback</span>, localPort: <span class="hljs-type">Port</span>, remotePort: <span class="hljs-type">Port</span>, local: <span class="hljs-type">Opt</span>[<span class="hljs-type">IpAddress</span>] = <span class="hljs-type">Opt</span>.none(<span class="hljs-type">IpAddress</span>), remote: <span class="hljs-type">Opt</span>[<span class="hljs-type">IpAddress</span>] = <span class="hljs-type">Opt</span>.none(<span class="hljs-type">IpAddress</span>), flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, udata: <span class="hljs-keyword">ref</span> T, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-a601c21754e7">
-        <div><a href="#s-a601c21754e7">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1012">Source ↗</a></div>
+        <div><a href="#s-a601c21754e7">newDatagramTransport</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1012">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newDatagramTransport[T](cbproc: <span class="hljs-type">DatagramCallback</span>, localPort: <span class="hljs-type">Port</span>, local: <span class="hljs-type">Opt</span>[<span class="hljs-type">IpAddress</span>] = <span class="hljs-type">Opt</span>.none(<span class="hljs-type">IpAddress</span>), flags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {}, udata: <span class="hljs-keyword">ref</span> T, child: <span class="hljs-type">DatagramTransport</span> = <span class="hljs-keyword">nil</span>, bufSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultDatagramBufferSize</span>, ttl: <span class="hljs-type">int</span> = <span class="hljs-number">0</span>, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-83f56b8ce2d7">
-        <div><a href="#s-83f56b8ce2d7">join</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1026">Source ↗</a></div>
+        <div><a href="#s-83f56b8ce2d7">join</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1026">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> join(transp: <span class="hljs-type">DatagramTransport</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-5613bf82e333">
-        <div><a href="#s-5613bf82e333">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1031">Source ↗</a></div>
+        <div><a href="#s-5613bf82e333">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1031">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closeWait(transp: <span class="hljs-type">DatagramTransport</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-b89b3395211f">
-        <div><a href="#s-b89b3395211f">send</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1065">Source ↗</a></div>
+        <div><a href="#s-b89b3395211f">send</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1065">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> send(transp: <span class="hljs-type">DatagramTransport</span>, pbytes: <span class="hljs-type">pointer</span>, nbytes: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-96d78fc7e3a3">
-        <div><a href="#s-96d78fc7e3a3">send</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1084">Source ↗</a></div>
+        <div><a href="#s-96d78fc7e3a3">send</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1084">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> send(transp: <span class="hljs-type">DatagramTransport</span>, msg: <span class="hljs-type">string</span>, msglen = -<span class="hljs-number">1</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-844b622e0c08">
-        <div><a href="#s-844b622e0c08">send</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1107">Source ↗</a></div>
+        <div><a href="#s-844b622e0c08">send</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1107">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> send[T](transp: <span class="hljs-type">DatagramTransport</span>, msg: <span class="hljs-type">seq</span>[T], msglen = -<span class="hljs-number">1</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-25d316d81947">
-        <div><a href="#s-25d316d81947">sendTo</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1129">Source ↗</a></div>
+        <div><a href="#s-25d316d81947">sendTo</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1129">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> sendTo(transp: <span class="hljs-type">DatagramTransport</span>, remote: <span class="hljs-type">TransportAddress</span>, pbytes: <span class="hljs-type">pointer</span>, nbytes: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-c23c87fbfa13">
-        <div><a href="#s-c23c87fbfa13">sendTo</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1145">Source ↗</a></div>
+        <div><a href="#s-c23c87fbfa13">sendTo</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1145">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> sendTo(transp: <span class="hljs-type">DatagramTransport</span>, remote: <span class="hljs-type">TransportAddress</span>, msg: <span class="hljs-type">string</span>, msglen = -<span class="hljs-number">1</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-f815fd185f6d">
-        <div><a href="#s-f815fd185f6d">sendTo</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1168">Source ↗</a></div>
+        <div><a href="#s-f815fd185f6d">sendTo</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1168">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> sendTo[T](transp: <span class="hljs-type">DatagramTransport</span>, remote: <span class="hljs-type">TransportAddress</span>, msg: <span class="hljs-type">seq</span>[T], msglen = -<span class="hljs-number">1</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-4eac4a1aec19">
-        <div><a href="#s-4eac4a1aec19">peekMessage</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1190">Source ↗</a></div>
+        <div><a href="#s-4eac4a1aec19">peekMessage</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1190">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> peekMessage(transp: <span class="hljs-type">DatagramTransport</span>, msg: <span class="hljs-keyword">var</span> <span class="hljs-type">seq</span>[byte], msglen: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>) <span class="hljs-meta">{.raises: [TransportError].}</span></code></pre>
         <div class="docs-description">Get access to internal message buffer and length of incoming datagram.</div>
       </div><div class="docs-entry" id="s-2d8f1da58534">
-        <div><a href="#s-2d8f1da58534">getMessage</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1202">Source ↗</a></div>
+        <div><a href="#s-2d8f1da58534">getMessage</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1202">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getMessage(transp: <span class="hljs-type">DatagramTransport</span>): <span class="hljs-type">seq</span>[byte] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-28b0f56859f5">
-        <div><a href="#s-28b0f56859f5">getUserData</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/transports/datagram.nim#L1215">Source ↗</a></div>
+        <div><a href="#s-28b0f56859f5">getUserData</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/transports/datagram.nim#L1215">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getUserData[T](transp: <span class="hljs-type">DatagramTransport</span>): T <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Obtain user data stored in <code>transp</code> object.</div>
       </div></section>
@@ -228,7 +228,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

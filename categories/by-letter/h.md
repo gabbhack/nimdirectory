@@ -88,7 +88,7 @@
 - [hsl](https://nimble.eu.org/categories/hsl.md): 4 packages
 - [hsluv](https://nimble.eu.org/categories/hsluv.md): 1 packages
 - [hsv](https://nimble.eu.org/categories/hsv.md): 4 packages
-- [html](https://nimble.eu.org/categories/html.md): 62 packages
+- [html](https://nimble.eu.org/categories/html.md): 61 packages
 - [html-parser](https://nimble.eu.org/categories/html-parser.md): 1 packages
 - [html5](https://nimble.eu.org/categories/html5.md): 5 packages
 - [html5 file](https://nimble.eu.org/categories/x~cd676aaa314678952ef2.md): 1 packages
@@ -100,7 +100,7 @@
 - [htmltovdom](https://nimble.eu.org/categories/htmltovdom.md): 1 packages
 - [htmx](https://nimble.eu.org/categories/htmx.md): 2 packages
 - [htop](https://nimble.eu.org/categories/htop.md): 1 packages
-- [http](https://nimble.eu.org/categories/http.md): 75 packages
+- [http](https://nimble.eu.org/categories/http.md): 76 packages
 - [http-client](https://nimble.eu.org/categories/http-client.md): 1 packages
 - [http-headers](https://nimble.eu.org/categories/http-headers.md): 1 packages
 - [http-server](https://nimble.eu.org/categories/http-server.md): 2 packages

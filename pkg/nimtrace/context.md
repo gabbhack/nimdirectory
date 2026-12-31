@@ -2,7 +2,7 @@
 
 > Zero-cost structured tracing framework for Nim, inspired by Rust's tracing crate
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimtrace.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimtrace.html)
 
 [Repository](https://github.com/copyleftdev/nimtrace)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimtrace](https://nimble.eu.org/pkg/nimtrace.md) | Selected | — | — | MIT | — | 0
-[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.4 | >= 2.0.16 | Apache-2.0 | 2026-10-19 | 26
+[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.5 | >= 2.0.16 | Apache-2.0 | 2026-12-30 | 26
 [chroniclers](https://nimble.eu.org/pkg/chroniclers.md) | #logging | — | >= 2.0.0 | BSD-2-Clause | 2026-09-23 | 3
 [logfmt](https://nimble.eu.org/pkg/logfmt.md) | #logging | — | >= 1.6.0 | MIT | 2026-11-10 | 0
 

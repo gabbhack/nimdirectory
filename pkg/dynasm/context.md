@@ -2,7 +2,7 @@
 
 > A dynamic assembler written in Nim for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/dynasm.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/dynasm.html)
 
 [Repository](https://github.com/nimbase/dynasm-nim) · [Manifest](https://github.com/nimbase/dynasm-nim/blob/HEAD/dynasm.nimble)
 
@@ -29,7 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 2.2.0](https://nimble.eu.org/pkg/nim.md)
 
-[Direct dependents: 4](https://nimble.eu.org/api/v1/packages/dynasm/dependents.json)
+[Direct dependents: 5](https://nimble.eu.org/api/v1/packages/dynasm/dependents.json)
 
 ## API and examples
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[dynasm](https://nimble.eu.org/pkg/dynasm.md) | Selected | — | >= 2.2.0 | MIT | 2026-12-22 | 4
+[dynasm](https://nimble.eu.org/pkg/dynasm.md) | Selected | — | >= 2.2.0 | MIT | 2026-12-22 | 5
 [keystone](https://nimble.eu.org/pkg/keystone.md) | #asm | — | >= 1.2.8 | MIT | 2020-11-23 | 0
 [bali](https://nimble.eu.org/pkg/bali.md) | #jit | 0.8.3 | >= 2.2.0 | LGPL-3.0 | 2026-03-05 | 0
 [catnip](https://nimble.eu.org/pkg/catnip.md) | #jit | 0.3.0 | >= 1.4.6 | MIT | 2022-10-17 | 0

@@ -2,7 +2,7 @@
 
 > proc to join (and leave) a multicast group
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/multicast.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/multicast.html)
 
 [Repository](https://github.com/enthus1ast/nimMulticast) · [Manifest](https://github.com/enthus1ast/nimMulticast/blob/HEAD/multicast.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [multicast](https://nimble.eu.org/pkg/multicast.md) | Selected | — | >= 1.0.10 | MIT | 2024-05-20 | 2
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #udp | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #udp | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [node](https://nimble.eu.org/pkg/node.md) | #socket | — | >= 0.17.1 | MIT | 2017-09-26 | 0
 [powpow](https://nimble.eu.org/pkg/powpow.md) | #udp | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-28 | 13
 

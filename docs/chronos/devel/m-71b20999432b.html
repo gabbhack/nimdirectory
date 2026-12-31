@@ -83,12 +83,12 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>16</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/config</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim">View source ↗</a></p>
+    <article><h1>chronos/config</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>16</small></h2>
       <div class="docs-entry" id="s-37243435bfd2">
-        <div><a href="#s-37243435bfd2">chronosHandleException</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L23">Source ↗</a></div>
+        <div><a href="#s-37243435bfd2">chronosHandleException</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosHandleException <span class="hljs-meta">{.booldefine.}</span>: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span></code></pre>
         <div class="docs-description">Remap <code><span class="hljs-type">Exception</span></code> to <code><span class="hljs-type">AsyncExceptionError</span></code> for all <code>async</code> functions.
 
@@ -103,61 +103,61 @@ The setting provides the default for the per-function-based
 
 <code><span class="hljs-type">Exception</span></code> handling may be removed in future chronos versions.</div>
       </div><div class="docs-entry" id="s-0be34c15582a">
-        <div><a href="#s-0be34c15582a">chronosStrictFutureAccess</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L37">Source ↗</a></div>
+        <div><a href="#s-0be34c15582a">chronosStrictFutureAccess</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L37">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosStrictFutureAccess <span class="hljs-meta">{.booldefine.}</span>: <span class="hljs-type">bool</span> = defined(chronosPreviewV5)</code></pre>
         
       </div><div class="docs-entry" id="s-5add7964fd32">
-        <div><a href="#s-5add7964fd32">chronosStackTrace</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L39">Source ↗</a></div>
+        <div><a href="#s-5add7964fd32">chronosStackTrace</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosStackTrace <span class="hljs-meta">{.booldefine.}</span>: <span class="hljs-type">bool</span> = defined(chronosDebug)</code></pre>
         <div class="docs-description">Include stack traces in futures for creation and completion points</div>
       </div><div class="docs-entry" id="s-7879819c3040">
-        <div><a href="#s-7879819c3040">chronosFutureId</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L42">Source ↗</a></div>
+        <div><a href="#s-7879819c3040">chronosFutureId</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L42">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosFutureId <span class="hljs-meta">{.booldefine.}</span>: <span class="hljs-type">bool</span> = defined(chronosDebug)</code></pre>
         <div class="docs-description">Generate a unique <code>id</code> for every future - when disabled, the address of
 the future will be used instead</div>
       </div><div class="docs-entry" id="s-fdbe603dfbd8">
-        <div><a href="#s-fdbe603dfbd8">chronosFutureTracking</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L46">Source ↗</a></div>
+        <div><a href="#s-fdbe603dfbd8">chronosFutureTracking</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L46">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosFutureTracking <span class="hljs-meta">{.booldefine.}</span>: <span class="hljs-type">bool</span> = defined(chronosDebug)</code></pre>
         <div class="docs-description">Keep track of all pending futures and allow iterating over them -
 useful for detecting hung tasks</div>
       </div><div class="docs-entry" id="s-d61792c687c6">
-        <div><a href="#s-d61792c687c6">chronosDumpAsync</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L50">Source ↗</a></div>
+        <div><a href="#s-d61792c687c6">chronosDumpAsync</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosDumpAsync <span class="hljs-meta">{.booldefine.}</span>: <span class="hljs-type">bool</span> = defined(nimDumpAsync)</code></pre>
         <div class="docs-description">Print code generated by {.async.} transformation</div>
       </div><div class="docs-entry" id="s-8b9a698b1592">
-        <div><a href="#s-8b9a698b1592">chronosProcShell</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L53">Source ↗</a></div>
+        <div><a href="#s-8b9a698b1592">chronosProcShell</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosProcShell <span class="hljs-meta">{.strdefine.}</span>: <span class="hljs-type">string</span> =</code></pre>
         
       </div><div class="docs-entry" id="s-acba0830cbce">
-        <div><a href="#s-acba0830cbce">chronosEventsCount</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L67">Source ↗</a></div>
+        <div><a href="#s-acba0830cbce">chronosEventsCount</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L67">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosEventsCount <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">64</span></code></pre>
         <div class="docs-description">Number of OS poll events retrieved by syscall (epoll, kqueue, poll).</div>
       </div><div class="docs-entry" id="s-e97bf8f71225">
-        <div><a href="#s-e97bf8f71225">chronosInitialSize</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L70">Source ↗</a></div>
+        <div><a href="#s-e97bf8f71225">chronosInitialSize</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L70">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosInitialSize <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">32</span></code></pre>
         <div class="docs-description">Initial size of Selector[T]&#39;s array of file descriptors.</div>
       </div><div class="docs-entry" id="s-de646839ce2a">
-        <div><a href="#s-de646839ce2a">chronosEventEngine</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L73">Source ↗</a></div>
+        <div><a href="#s-de646839ce2a">chronosEventEngine</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L73">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosEventEngine <span class="hljs-meta">{.strdefine.}</span>: <span class="hljs-type">string</span> =</code></pre>
         
       </div><div class="docs-entry" id="s-5cf78827cbbf">
-        <div><a href="#s-5cf78827cbbf">chronosHasRaises</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L92">Source ↗</a></div>
+        <div><a href="#s-5cf78827cbbf">chronosHasRaises</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L92">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosHasRaises = <span class="hljs-number">0</span></code></pre>
         <div class="docs-description">raises effect support via <code>async: (raises: [])</code></div>
       </div><div class="docs-entry" id="s-47f62b65f049">
-        <div><a href="#s-47f62b65f049">chronosTransportDefaultBufferSize</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L95">Source ↗</a></div>
+        <div><a href="#s-47f62b65f049">chronosTransportDefaultBufferSize</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L95">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosTransportDefaultBufferSize <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">4096</span></code></pre>
         <div class="docs-description">Default size of chronos transport internal buffer.</div>
       </div><div class="docs-entry" id="s-3fb4a08026d5">
-        <div><a href="#s-3fb4a08026d5">chronosStreamDefaultBufferSize</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L98">Source ↗</a></div>
+        <div><a href="#s-3fb4a08026d5">chronosStreamDefaultBufferSize</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L98">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosStreamDefaultBufferSize <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">16384</span></code></pre>
         <div class="docs-description">Default size of chronos async stream internal buffer.</div>
       </div><div class="docs-entry" id="s-806ddb87870b">
-        <div><a href="#s-806ddb87870b">chronosTLSSessionCacheBufferSize</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L101">Source ↗</a></div>
+        <div><a href="#s-806ddb87870b">chronosTLSSessionCacheBufferSize</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L101">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosTLSSessionCacheBufferSize <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">4096</span></code></pre>
         <div class="docs-description">Default size of chronos TLS Session cache&#39;s internal buffer.</div>
       </div><div class="docs-entry" id="s-44790ab9bc47">
-        <div><a href="#s-44790ab9bc47">chronosUseSink</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L104">Source ↗</a></div>
+        <div><a href="#s-44790ab9bc47">chronosUseSink</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L104">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosUseSink <span class="hljs-meta">{.booldefine.}</span> = (<span class="hljs-type">NimMajor</span>, <span class="hljs-type">NimMinor</span>, <span class="hljs-type">NimPatch</span>) &gt;= (<span class="hljs-number">2</span>, <span class="hljs-number">0</span>, <span class="hljs-number">6</span>)</code></pre>
         <div class="docs-description">Whether or not to use <code>sink</code> - using a recent Nim version helps:
 * https://github.com/nim-lang/Nim/issues/23354
@@ -167,7 +167,7 @@ https://github.com/nim-lang/Nim/issues/12340 is a particularily serious
 bug but it does not affect chronos&#39; usage as long as values are not
 moved out of Future (at the time of writing we only move values)</div>
       </div><div class="docs-entry" id="s-4558d230d9d4">
-        <div><a href="#s-4558d230d9d4">chronosStrictReentrancy</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/config.nim#L113">Source ↗</a></div>
+        <div><a href="#s-4558d230d9d4">chronosStrictReentrancy</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/config.nim#L113">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> chronosStrictReentrancy <span class="hljs-meta">{.booldefine.}</span> = defined(chronosPreviewV5)</code></pre>
         <div class="docs-description">Raise an assert if <code>poll</code> is re-entered by calling it from an <code><span class="hljs-meta">{.async.}</span></code>
 function or <code>callSoon</code> callback.
@@ -180,7 +180,7 @@ will become the default in future chronos versions.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

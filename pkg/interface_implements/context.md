@@ -2,7 +2,7 @@
 
 > implements macro creates toInterface proc.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/interface_implements.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/interface_implements.html)
 
 [Repository](https://github.com/dumblepy/nim-interface-implements) · [Manifest](https://github.com/dumblepy/nim-interface-implements/blob/HEAD/interface_implements.nimble)
 

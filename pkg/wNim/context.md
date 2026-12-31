@@ -2,7 +2,7 @@
 
 > Nim's Windows GUI Framework.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/wNim.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/wNim.html)
 
 [Repository](https://github.com/khchen/wNim) · [Manifest](https://github.com/khchen/wNim/blob/HEAD/wnim.nimble) · [External documentation](https://khchen.github.io/wNim/wNim.html)
 

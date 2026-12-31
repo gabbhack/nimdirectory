@@ -1,6 +1,6 @@
 # timer packages
 
-10 packages · 1 active GitHub repositories in 90 days · 2026-12-30 UTC
+11 packages · 2 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -12,5 +12,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [metronome](https://nimble.eu.org/pkg/metronome.md): Metronome is a Nim library for time-based job scheduling supporting cron jobs, systemd-style timers, interval-based timers, and one-shot tasks. · stable v0.5.2 · Nim >= 2.2.10
 - [pomTimer](https://nimble.eu.org/pkg/pomTimer.md): A simple pomodoro timer for the comandline with cli-output and notifications. · Nim >= 1.0.6
 - [rin](https://nimble.eu.org/pkg/rin.md): Tiny CLI timer with desktop notification and alarm sound · Nim >= 2.0.0
+- [metronome\_web](https://nimble.eu.org/pkg/metronome_web.md): Linux web dashboard for scheduling shell commands, building workflows, and monitoring job runs with Metronome. · stable v0.1.0 · Nim >= 2.2.10
 - [nimstopwatch](https://nimble.eu.org/pkg/nimstopwatch.md): A Nim-based, non-graphical application designed to measure the amount of time elapsed from its activation to deactivation, includes total elapsed time, lap, and split times.
 - [stopwatch](https://nimble.eu.org/pkg/stopwatch.md): A simple timing library for benchmarking code and other things. · Nim >= 0.19.0

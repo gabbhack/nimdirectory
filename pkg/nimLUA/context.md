@@ -2,7 +2,7 @@
 
 > glue code generator to bind Nim and Lua together using Nim's powerful macro
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimLUA.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimLUA.html)
 
 [Repository](https://github.com/jangko/nimLUA) · [Manifest](https://github.com/jangko/nimLUA/blob/HEAD/nimLUA.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimLUA](https://nimble.eu.org/pkg/nimLUA.md) | Selected | v0.3.8 | — | MIT | 2020-12-16 | 0
-[dynasm](https://nimble.eu.org/pkg/dynasm.md) | #lua | — | >= 2.2.0 | MIT | 2026-12-22 | 4
+[dynasm](https://nimble.eu.org/pkg/dynasm.md) | #lua | — | >= 2.2.0 | MIT | 2026-12-22 | 5
 [luna](https://nimble.eu.org/pkg/luna.md) | #lua | — | — | MIT | — | 0
 [pylib](https://nimble.eu.org/pkg/pylib.md) | #macros | v0.9.16 | > 2.0.4 | MIT | 2026-12-07 | 2
 

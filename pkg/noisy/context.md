@@ -2,7 +2,7 @@
 
 > SIMD-accelerated noise generation (Simplex, Perlin).
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/noisy.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/noisy.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > For karax html preview.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/kview.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/kview.html)
 
 [Repository](https://github.com/planety/kview) · [Manifest](https://github.com/planety/kview/blob/HEAD/kview.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [kview](https://nimble.eu.org/pkg/kview.md) | Selected | v0.1.2 | >= 1.0.0 | BSD-3-Clause | 2020-02-22 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #prologue | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #prologue | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [karkas](https://nimble.eu.org/pkg/karkas.md) | #karax | — | >= 2.0.0 | MIT | 2026-01-09 | 0
 [html2karax](https://nimble.eu.org/pkg/html2karax.md) | #karax | — | >= 1.6.4 | MIT | 2022-03-05 | 0
 

@@ -2,7 +2,7 @@
 
 > Nim binding for Dear ImGui / CImGui
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/imguin.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/imguin.html)
 
 [Repository](https://github.com/dinau/imguin) · [Manifest](https://github.com/dinau/imguin/blob/HEAD/imguin.nimble)
 

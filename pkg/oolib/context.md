@@ -2,7 +2,7 @@
 
 > A nimble package which provides user-defined types, procedures, etc...
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/oolib.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/oolib.html)
 
 [Repository](https://github.com/glassesneo/OOlib) · [Manifest](https://github.com/glassesneo/OOlib/blob/HEAD/oolib.nimble)
 

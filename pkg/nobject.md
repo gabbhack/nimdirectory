@@ -2,7 +2,7 @@
 
 > A partially compile and runtime evaluated object, inspired from .net object
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nobject.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nobject.html)
 
 [Repository](https://github.com/carpall/nobject) · [Manifest](https://github.com/carpall/nobject/blob/HEAD/nobject.nimble) · [Website](https://github.com/Carpall/nobject)
 

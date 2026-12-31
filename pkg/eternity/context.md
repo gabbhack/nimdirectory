@@ -2,7 +2,7 @@
 
 > Humanize elapsed time
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/eternity.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/eternity.html)
 
 [Repository](https://github.com/hiteshjasani/nim-eternity) · [Manifest](https://github.com/hiteshjasani/nim-eternity/blob/HEAD/eternity.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [eternity](https://nimble.eu.org/pkg/eternity.md) | Selected | v0.3.0 | >= 1.2.0 | MIT | 2020-04-23 | 0
-[metronome](https://nimble.eu.org/pkg/metronome.md) | #time | v0.5.2 | >= 2.2.10 | MIT | 2026-10-26 | 0
+[metronome](https://nimble.eu.org/pkg/metronome.md) | #time | v0.5.2 | >= 2.2.10 | MIT | 2026-12-30 | 1
 [otp](https://nimble.eu.org/pkg/otp.md) | #time | 0.3.3 | — | MIT | 2023-10-07 | 0
 [timestamp](https://nimble.eu.org/pkg/timestamp.md) | #time | 0.4.2 | >= 1.0.0 | MIT | 2021-04-01 | 3
 

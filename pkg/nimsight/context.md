@@ -2,7 +2,7 @@
 
 > LSP implementation for Nim based on \`nim check\`
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimsight.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimsight.html)
 
 [Repository](https://github.com/ire4ever1190/nimsight) · [Manifest](https://github.com/ire4ever1190/nimsight/blob/HEAD/nimsight.nimble)
 

@@ -1,6 +1,6 @@
 # embedded packages
 
-27 packages · 7 active GitHub repositories in 90 days · 2026-12-30 UTC
+27 packages · 8 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -10,7 +10,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [euwren](https://nimble.eu.org/pkg/euwren.md): High-level Wren wrapper · stable 0.13.3 · Nim >= 1.0.0
 - [nephyr](https://nimble.eu.org/pkg/nephyr.md): Nim wrapper for Zephyr RTOS · Nim >= 1.6.5
 - [avr\_io](https://nimble.eu.org/pkg/avr_io.md): AVR registers, interrupts, progmem and peripheral support in nim! · stable v0.7.0 · Nim >= 2.0.10
-- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Nim wrapper for the Chromium Embedded Framework
 - [arduino](https://nimble.eu.org/pkg/arduino.md): Arduino bindings for Nim · Nim >= 1.4.2 & < 2.0.0
 - [cborious](https://nimble.eu.org/pkg/cborious.md): A new awesome nimble package · Nim >= 2.0.14
 - [steady](https://nimble.eu.org/pkg/steady.md): An ahead-of-time TinyML inference compiler and runtime in pure Nim, for microcontrollers. · Nim >= 2.2.0
@@ -29,5 +28,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [lutra\_espat](https://nimble.eu.org/pkg/lutra_espat.md): Wi-Fi through an ESP32 running Espressif's AT firmware, for Lutra · Nim >= 2.2.6
 - [lutra\_lis3mdl](https://nimble.eu.org/pkg/lutra_lis3mdl.md): The LIS3MDL magnetometer, for Lutra · Nim >= 2.2.6
 - [lutra\_lsm6ds33](https://nimble.eu.org/pkg/lutra_lsm6ds33.md): The LSM6DS33 accelerometer and gyroscope, for Lutra · Nim >= 2.2.6
+- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nimin](https://nimble.eu.org/pkg/nimin.md): The symmetrical, zero-baggage dialect of Nim for tiny binaries and constrained runtimes.
 - [steadytensor](https://nimble.eu.org/pkg/steadytensor.md): An ultra-light, ultra-flexible tensor library written in pure Nim. Intended for microcontrollers. · Nim >= 2.2.0

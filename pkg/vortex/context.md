@@ -2,7 +2,7 @@
 
 > A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/vortex.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/vortex.html)
 
 [Repository](https://github.com/cryo2010/nim-vortex) · [Manifest](https://github.com/cryo2010/nim-vortex/blob/HEAD/vortex.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install vortex` · Atlas: `atlas use vortex`
 - Latest tag: v0.5.0
 - Development manifest: 0.5.0
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-29
+- Last commit date: 2026-12-31
 - Stars: 2
 - Documentation: unavailable
 
@@ -36,7 +36,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## API and examples
 
-[README examples (66)](https://nimble.eu.org/examples/vortex.md)
+[README examples (69)](https://nimble.eu.org/examples/vortex.md)
 
 [Metadata and builds](https://nimble.eu.org/api/v1/packages/vortex.json) · [versions](https://nimble.eu.org/api/v1/packages/vortex/versions.json) · [symbols](https://nimble.eu.org/api/v1/packages/vortex/symbols.json) · [examples](https://nimble.eu.org/api/v1/packages/vortex/examples.json) · [dependencies](https://nimble.eu.org/api/v1/packages/vortex/dependencies.json) · [statistics](https://nimble.eu.org/api/v1/packages/vortex/statistics.json)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[vortex](https://nimble.eu.org/pkg/vortex.md) | Selected | v0.5.0 | >= 2.2.10 | MIT | 2026-12-29 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | Selected | v0.5.0 | >= 2.2.10 | MIT | 2026-12-31 | 0
 [navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-30 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [cps\_http](https://nimble.eu.org/pkg/cps_http.md) | #http | v2.1.8 | >= 2.0.0 | MIT | 2026-12-30 | 1
@@ -276,6 +276,9 @@ Release builds use:
 
 nim c --mm:orc --threads:on -d:danger --passC:-flto app.nim
 
+--mm:atomicArc works too. --mm:refc is refused: its collector frees what the event
+loops still use.
+
 Flag | Default | Effect
 
 -d:plainHttp | Off | Zero-dependency cleartext build (h1 + h2c); removes OpenSSL and TLS/h2-over-TLS/h3
@@ -284,7 +287,9 @@ Flag | Default | Effect
 
 -d:httpGzip / -d:httpBrotli / -d:httpZstd | Off | Response + request compression codecs (see Compression for link flags)
 
-They are all off by default, so the standard build pulls in no extra compression libraries.
+--mm:orc -d:gcAtomicArc, in this order | Off | Atomic reference counts for the plain refs that handlers capture and copy (see What handlers share)
+
+The codecs are all off by default, so the standard build pulls in no extra compression libraries.
 
 Choose an implementation
 
@@ -381,7 +386,10 @@ initVortexConfig(proxyProtocol = ProxyProtocol.Require,   # or ProxyProtocol.Opt
 
 ProxyProtocol.Require drops a connection without a valid header from a trusted peer;
 ProxyProtocol.Optional uses the header when present and otherwise treats the peer as a
-direct client. A header from an untrusted peer is never believed. Behind an L7
+direct client. A header from an untrusted peer is never believed. The setting is for the TCP listener:
+HTTP/3 has no such header, is served without one under Require too, and req.remoteAddress is the
+sender of the QUIC packets there. If every request has to come through the balancer, do not let the UDP
+port be reached, or turn HTTP/3 off with http3 = false. Behind an L7
 proxy that sets X-Forwarded-For, recover the origin client from
 req.forwardedFor under a trust policy you control (see Requests).
 
@@ -391,10 +399,17 @@ Vortex supports gzip, brotli and zstd compression for requests and responses whe
 
 An eligible response is compressed with the best encoding Accept-Encoding offers, 
 adding Content-Encoding + Vary: Accept-Encoding. Negotiation honors q-values (gzip;q=0 opts out);
-on a tie the server prefers br, then zstd, then gzip. A blocking: body negotiates from its own request, but a kept Response answered from a worker or a thread your application owns has no request to read Accept-Encoding from, so it negotiates nothing and goes out as identity.
+on a tie the server prefers br, then zstd, then gzip. A range (206) is never compressed. A blocking: body negotiates from its own request, but a kept Response answered from a worker or a thread your application owns has no request to read Accept-Encoding from, so it negotiates nothing and goes out as identity.
+
+A compressed response has other bytes than the ones its ETag was made for, so a strong tag becomes a weak one
+("v1" is sent as W/"v1"), and Accept-Ranges is left out. If-None-Match still gets its 304 from
+res.sendFile, staticHandler and req.serveContent; if you compare tags yourself, ignore the W/.
 
 The inbound direction is opt-in with config.decompressRequest: a request
-whose Content-Encoding is gzip, br, or zstd is transparently decoded into req.body.
+whose Content-Encoding is gzip, br, or zstd is transparently decoded into req.body,
+a gzip body of several members and a zstd one of several frames included. A body that does not
+decode, or has anything after its end, is answered 400; one larger than maxBodySize decoded, 413.
+It may have 1000 members or frames, and one more for every 16 KiB of maxBodySize (1512 by default), or it is answered 400.
 Streaming routes (streaming = true) are not decoded: req.onBody, req.stream and
 req.read give the encoded bytes, with Content-Encoding still in the request headers,
 so the handler decodes them and bounds the decoded size itself.
@@ -429,7 +444,8 @@ Transport Layer Security (TLS)
 Providing a certificate turns on TLS, which enables HTTP/2 (via ALPN) and
 HTTP/3 (over QUIC). The TLS listener offers h2 and http/1.1; a client that
 offers no ALPN gets HTTP/1.1, and one whose offer overlaps neither is refused
-with the fatal no_application_protocol alert RFC 7301 requires:
+with the fatal no_application_protocol alert RFC 7301 requires. Over QUIC a client
+has to offer h3 (RFC 9001 8.1):
 
 app.serve(8443, config = initVortexConfig(
   certFile = "cert.pem", keyFile = "key.pem"))
@@ -583,7 +599,7 @@ rejection when exceeded, and the handler never runs for a rejected request:
 
 Field | Default | Enforcement
 
-maxHeaderSize | 16 KiB | request line + headers combined. HTTP/1.1 answers 431, or 414 when the request line alone is too long; HTTP/2 and HTTP/3 reject the request at the protocol level, without a status
+maxHeaderSize | 16 KiB | request line + headers combined. HTTP/1.1 answers 431, or 414 when the request line alone is too long; HTTP/2 and HTTP/3 reset the request at once, without a status, and keep the connection (HTTP/2 closes it over headers several times the limit). It bounds a trailer section there too
 
 maxHeaderCount | 100 | number of header fields; 431 when exceeded (HTTP/1; HTTP/2 and HTTP/3 bound the decoded header list by size)
 
@@ -597,9 +613,9 @@ maxWsReceiveQueue | 1 MiB | bytes of messages ws.messages holds for a slow handl
 
 initialBufferSize | 8 KiB | per-connection read/write buffer starting size (grows as needed)
 
-maxConcurrentStreams | 256 | open HTTP/2 or HTTP/3 streams per connection
+maxConcurrentStreams | 256 | open HTTP/2 or HTTP/3 streams per connection, and async handlers it may have running (HTTP/1.1 too); past that its next request waits for one to end
 
-maxResetStreams | 512 | resets of open streams an HTTP/2 or HTTP/3 peer may send over a connection's life before it is closed (rapid-reset defense)
+maxResetStreams | 512 | requests an HTTP/2 or HTTP/3 peer may end early over a connection's life before it is closed (rapid-reset defense): by a reset, or by an error or an upload over its limit once the handler has started. Over HTTP/3 a malformed request always counts
 
 maxControlFrames | 1000 | HTTP/2 PING/SETTINGS/etc. between stream progress (flood defense)
 
@@ -687,6 +703,7 @@ endpoint cannot back up the whole server. Keep blocking: bodies bounded and
 give them their own timeouts: Nim cannot cancel a running thread, so a body
 that never returns holds its worker until shutdown, where shutdownHardTimeout
 (default shutdownGrace + 5 seconds) detaches it rather than hanging close.
+responseTimeout does not run while a body of the request is queued or running.
 The pool keeps taking work while the server drains, so a request in flight at a
 stop request can finish, blocking calls included, within shutdownGrace.
 
@@ -755,8 +772,9 @@ seconds per loop thread), because work you meant to do was dropped. Do worker
 work before answering, or run it on a thread of your own.
 
 A response that is still open (sendHead, then req.blocking, then write)
-may use it freely. Do not retry on RequestGoneError: a request that is over
-stays over, so every further call raises it again.
+may use it freely. An awaited res.write or res.drained() raises RequestGoneError
+as well, only when the client left. Do not retry on it: a request that is over stays
+over, so every further call raises it again.
 
 proc upload(req: Request, res: Response) {.async.} =
   let tmp = openTemp()
@@ -826,7 +844,7 @@ req.cookies[name] | string | one request cookie, first match; "" if absent. for 
 
 req.body | string | request body (decompressed if decompressRequest)
 
-req.json | JsonNode | body parsed as JSON, cached per request; empty body is {}; raises JsonParsingError on malformed input
+req.json | JsonNode | body parsed as JSON, cached per request; empty body is {}; raises JsonParsingError on malformed input, and on an object whose keys were picked to collide in a hash table
 
 req.form | FormFields | form fields from an application/x-www-form-urlencoded body or the text parts of multipart/form-data (decoded, + is a space); indexed like req.headers — [] is the first value ("" if absent), in tests presence, iterate for all (first wins on a repeat). Empty for other content types; uploaded files are on req.files
 
@@ -939,7 +957,7 @@ through a dead connection is a safe no-op.
 
 Member | Type | Description
 
-res.send(code, body = "", headers = []) | void | queue a buffered response (compressed when eligible). Content-Type defaults to text/plain unless present in headers (which wins). headers may be a JSON object (%*{...}); also res.send(code) and int-code overloads
+res.send(code, body = "", headers = []) | void | queue a buffered response (compressed when eligible). While a streamed response is open (sendHead without finish) that one is cut instead, and onError told. Content-Type defaults to text/plain unless present in headers (which wins). headers may be a JSON object (%*{...}); also res.send(code) and int-code overloads
 
 res.send(code, json: JsonNode, headers = []) | void | send json stringified; Content-Type defaults to application/json
 
@@ -949,7 +967,7 @@ res.headers | var ResponseHeaders | response headers to send with the eventual s
 
 res.redirect(location, permanent = false, preserveMethod = false, extraHeaders = []) | void | 302 (default) / 301 (permanent), or 307 / 308 (preserveMethod, keeping the method + body — use for a redirected POST/PUT/PATCH)
 
-res.informational(code, headers = []) | void | send a 1xx response ahead of the final one (repeatable; loop-thread only). h1 + h2; a no-op over h3
+res.informational(code, headers = []) | void | send a 1xx response ahead of the final one (repeatable; loop-thread only). HTTP/1.1 + h2; a no-op over h3 and for an HTTP/1.0 client
 
 res.earlyHints(links, headers = []) | void | 103 Early Hints with Link headers (RFC 8297) so the client can preload/preconnect while the handler works
 
@@ -959,7 +977,7 @@ res.sendHead(code, contentType = "", headers = [], contentLength = -1) | void | 
 
 res.write(data) | bool | append a streamed chunk (sync); false signals backpressure, a dead connection, or an (unsupported) call from off the loop thread
 
-await res.write(chunk) | Future[void] | append a chunk and await the drain (async adapter)
+await res.write(chunk) | Future[void] | append a chunk and await the drain (async adapter); fails with RequestGoneError once the client has left
 
 res.finish() | void | end a streamed response cleanly (emits res.trailers, if any)
 
@@ -973,7 +991,7 @@ res.onDrain(cb) | void | fire cb once (one-shot) when the streamed-response writ
 
 res.bufferedAmount | int | bytes queued but not yet written to the socket; loop-thread only (0 from another thread)
 
-res.drained() | Future[void] | awaitable drain (async adapter); safe after any write, not only one that returned false. Completes at once when nothing is queued; on HTTP/2 it can complete with bufferedAmount > 0 (under the mark)
+res.drained() | Future[void] | awaitable drain (async adapter); safe after any write, not only one that returned false. Completes at once when nothing is queued, or on the next loop pass if the response has had its share of this one; on HTTP/2 it can complete with bufferedAmount > 0 (under the mark)
 
 res.setPriority(urgency, incremental = false) | void | RFC 9218 scheduling override for this response over HTTP/2: lower urgency (0..7, default 3) is served first; incremental = true interleaves with same-urgency streams, false delivers it sequentially. Beats the client's Priority header / PRIORITY_UPDATE. No-op over h1 and h3; loop-thread only
 
@@ -1029,6 +1047,11 @@ res.send(Http200, body,
            setCookie("sid", sid, maxAge = 3600),
            setCookie("theme", "dark", httpOnly = false, maxAge = 31536000)])
 
+setCookie and setSignedCookie raise ValueError for a ; or a control character in the name, the value,
+path, domain or sameSite, and for a name that is empty or has a = or whitespace: a client that chooses the
+value could otherwise add attributes of its own, such as Domain. Encode a value that may have them (encodeUrl
+from std/uri) and decode it when you read it back.
+
 Reading cookies from the request uses req.cookies.
 
 let sid = req.cookies["sid"]        # "" when absent
@@ -1068,6 +1091,76 @@ cookies). The HMAC runs through OpenSSL (hardware SHA where available) in the
 default build and falls back to nimcrypto
 (pure Nim) under -d:plainHttp; both produce identical tags.
 
+What handlers share
+
+Every event loop calls the same handlers, middleware and hooks, many at a time. What
+such a closure captures, they share:
+
+proc greet(name: string): RequestHandler =       # one `name` for all loops
+  result = proc (req: Request, res: Response) =
+    req.onDisconnect(proc (req: Request) = echo name, " was not greeted")
+    res.send(Http200, "Hello, " & name)
+
+- Reading a captured value is safe, and so are closures that a handler makes over
+it, as above.
+
+- Changing one is not, unless it is an Atomic or a lock guards it.
+
+- Reading through a captured ref is safe. Copying it (let s = store, or
+passing it to an {.async.} proc, which keeps its arguments) changes its reference
+count, which Nim does not do atomically. vortex takes care of the refs that Nim's
+cycle collector can find: closures, and inheritable types, which a type of your
+own becomes with ref object of RootObj. It finds those wherever they are, in
+tables and in other objects too.
+
+- Any other ref that handlers copy needs --mm:atomicArc, which makes every count
+atomic: a plain ref object, a JsonNode, a node of a tree or a linked list. (vortex
+does find a type that refers to itself when a closure captures it directly, but not
+in a Table or behind a plain ref object.) If you need the cycle collector,
+-d:gcAtomicArc with --mm:orc makes the counts atomic of types that cannot be part
+of a cycle, a JsonNode or an object of strings, say, but not those of a type that
+refers to itself, nor of an inheritable one marked {.acyclic.}: leave the mark out.
+The define must come after --mm:orc on the command line. Nim 2.4 silently drops
+one that comes before, or that is in a .nims file while --mm:orc is on the command
+line.
+
+- A global is not captured, so vortex does not see it. To share a ref, hand it to
+a proc that makes the handler, as above.
+
+- vortex can only take care of what is there when the first server that uses it
+starts. A closure or ref that is put into shared state later (a list of
+subscribers, a cache of objects) has an ordinary count. Two loops that copy it can
+crash the program, with a lock around each copy too, since the copies are dropped
+outside of it. Plain values, strings included, are fine under a lock.
+
+For such state there are two ways:
+
+- 
+Give each loop its own, in a {.threadvar.}, and reach the others with
+loop.post (see "Work on an event loop" below), which takes a value to each of them:
+
+var subscribers {.threadvar.}: Table[int, proc (s: string) {.gcsafe.}]
+
+proc deliver(news: string) {.gcsafe.} =          # runs on each loop
+  for tell in subscribers.values: tell(news)
+
+for loop in server.loops: loop.post("news", deliver)
+
+- 
+Build with --mm:atomicArc, where every count is atomic. It has no cycle collector,
+so a cycle that your code makes and does not break is never freed.
+
+What handlers, middleware and hooks capture stays for the life of the process, since
+a reference to it may have gone anywhere. A destructor does not close a captured
+file or database: close it yourself after close. (With Nim 2.2, also drop what
+handlers gave to a thread of your own before close, or build with -d:useMalloc:
+its allocator can crash when it frees what a thread that has ended made.) To start
+the same application again costs nothing; a program that builds a new one for each
+start keeps the closures of all. Two servers may share an application. What they do
+not share is best made in a proc for each: the closures in one proc have all its
+captured variables in common, and those that are set after the first of the servers
+started are "later" as above.
+
 Middleware
 
 router.use(mw) wraps every route (and the 404/405 responses) with a
@@ -1103,6 +1196,15 @@ is a plain proc, you can wrap one directly without a router:
 newVortex(logging(requireAuth(handler))).serve(8080). An {.async.}
 handler needs wrapping first: logging(requireAuth(toHandler(handler))).
 
+The request stays readable for as long as its handler runs, also after the response
+was sent, in an {.async.} handler as in middleware behind next. Only req.body
+reads empty after an await during which the client left before the response was
+complete. After an await a request that is over can also read as empty altogether, if
+the event loop keeps a lot for such handlers already (16 MiB, or 4 MiB for clients that
+left): copy first what you cannot do without.
+Around an async handler, next returns at its first await that has to wait: to log
+what became of a request use onComplete.
+
 To contribute a header to whatever response the handler eventually sends, set
 res.headers before calling next (a Response is otherwise write-once via
 send's headers argument):
@@ -1127,6 +1229,15 @@ and only a build with assertions off (-d:danger or --assertions:off) drops
 the write silently. Under --panics:on (with assertions on) that assertion
 aborts the process instead of answering 500, the same as the SSE stream's
 loop-thread check.
+
+Header fields can be built from user input or relayed from an upstream: wherever
+you pass one (send, sendHead, res.headers, trailers, early hints, a
+content type), it cannot end its line or stand for another, on any protocol. A
+control character in a value, line breaks included, becomes a space, and spaces at
+the ends are dropped. A field is left out if its name is not a valid one (empty, or
+with a space, a colon or a control character) or belongs to the server:
+Content-Length (pass contentLength to sendHead), Transfer-Encoding,
+Connection, Keep-Alive, Proxy-Connection, Upgrade and TE.
 
 CORS
 
@@ -1242,7 +1353,7 @@ applies the same rules.)
 
 - Byte ranges: Range yields 206 Partial Content with Content-Range
 (single range; If-Range honored), 416 when unsatisfiable, and
-Accept-Ranges: bytes is always advertised. (Multiple ranges on a streamed
+Accept-Ranges: bytes is advertised, except on a compressed copy. (Multiple ranges on a streamed
 file serve the full 200; req.serveContent emits multipart/byteranges.)
 
 - Traversal safety: the request path is percent-decoded and normalized, any
@@ -1283,10 +1394,11 @@ app.get("/blobs/:digest", proc(req: Request, res: Response) =
   req.blocking(digest):
     res.sendFile(db.blobPath(digest), staticOptions(entityTag = digest)))
 
-Large GET responses, whole files and ranges over 512 KiB alike, are
+Large GET responses, whole files and ranges over 512 KiB alike (128 KiB over
+HTTP/2 and HTTP/3), are
 streamed from the worker pool in bounded chunks (memory stays flat no matter how big the file is) with Content-Length
 preserved (length-delimited, keep-alive intact). Smaller ones
-are read in one shot, and HEAD never reads the file. sendfile(2) is intentionally not used: it composes with
+are read in one shot. HEAD gets the headers of the GET, and does not read a large file for them. sendfile(2) is intentionally not used: it composes with
 neither TLS nor the readiness event loop.
 
 Each response reads one open file, so a file replaced by renaming a new one over it
@@ -1435,33 +1547,53 @@ proc download(req: Request, res: Response) {.async.} =
   res.stream(Http200, "text/csv"):
     for chunk in source: await res.write(chunk)   # backpressure handled per chunk
 
+Once the client has left, or vortex has ended the response over the handler's head (a
+timeout, a shutdown), await res.write and await res.drained() fail with
+RequestGoneError. Leave it alone: it unwinds the producer, so each finally runs and
+nothing goes on reading the source for nobody, and vortex takes it for the ordinary event
+it is. Nothing is answered or logged, onError does not hear of it,
+and onComplete reports that the client left. So
+
+- in a try around the writes, let it through or stop on it (except RequestGoneError: raise, before except CatchableError), and do not blame the source for it;
+
+- in a producer that you start with chronos's asyncSpawn, catch it if you build with
+--panics:on, which makes any error that escapes such a task end the process.
+
+The synchronous res.write and s.send of an event stream raise nothing: they return
+false, so ask req.isAlive or s.alive, or await s.drained() after a false. A
+response that you ended yourself (res.finish, res.abort) is no error either: a later
+write does nothing, and res.ended is true.
+
 The same block works synchronously (discard res.write(...) inside it).
 res.stream also takes lighter forms: res.stream(contentType): ... and
 res.stream(): ..., which defaults to application/octet-stream (pass a
 text/* type to keep compression on).
 
 Backpressure. res.write returns false once the unsent backlog reaches
-respHighWater (64 KiB). await res.write awaits the drain for you; a sync
+respHighWater (64 KiB), or once the response has kept the event loop busy for its
+share of the time, about 2 ms: a client that reads fast never lets a backlog build up,
+and other connections of the thread have to get their turn. await res.write awaits the drain for you; a sync
 producer that outruns a slow client should instead pause and resume from
 res.onDrain (res.bufferedAmount reports the current backlog).
 
 A single chunk larger than the high-water mark is accepted whole: write never
 takes part of a chunk and never refuses one, so the backlog can overshoot the
-mark by up to one chunk. The verdict is then taken on what is left when the
-call returns, not on what the chunk added: write returns false only if the
-stream's backlog or the connection's write buffer is still at or above the
-mark at that point. A fast peer can absorb a whole 1 MiB chunk inside the call
+mark by up to one chunk. The backlog is then judged by what is left when the
+call returns, not by what the chunk added: by whether the stream's backlog or the
+connection's write buffer is still at or above the mark at that point. A fast peer can absorb a whole 1 MiB chunk inside the call
 and get true back, which is the common case on HTTP/2 with a wide peer
 window. When it does return false, onDrain fires once both the stream
-backlog and the connection write buffer are under the mark again. A drain wait
+backlog and the connection write buffer are under the mark again, which may be on
+the next pass of the loop. A drain wait
 registered without a preceding false -- await res.drained() after every
 write, or a res.onDrain from a timer -- is fine too. On HTTP/2 it fires when
 a socket drain or WINDOW_UPDATE leaves both caps under the mark, as after a
-false, or on the next loop pass if nothing is queued at all; on HTTP/1.1 once
-the write buffer is empty, and on HTTP/3 once the stream's unsent backlog is
-empty. drained() completes at once when nothing is queued. So a
+false, or on the next loop pass if nothing is queued at all; on HTTP/3 the same
+for the stream's unsent backlog, as the client acknowledges data; on HTTP/1.1 once
+the write buffer is empty. drained() completes at once when nothing is queued, except that after such a
+share of the loop's time it completes on the next pass. So a
 flush-before-finish loop (while res.bufferedAmount > 0: await res.drained())
-can take several turns on HTTP/2, one per drain event, and simply parks while
+can take several turns on HTTP/2 and HTTP/3, one per drain event, and simply parks while
 the peer reads nothing. Chunk size is
 purely a memory / callback trade-off -- a 1 MiB chunk retains more per stream
 and earns fewer drain callbacks than a 64 KiB one -- and no chunk size can
@@ -1625,6 +1757,9 @@ browser ends the connection with 1007 on text that is not, and gets the same mes
 again if it reconnects and resumes. JSON does not help, as std/json passes invalid
 bytes on. Check data from elsewhere where it comes in, or send it as WsKind.Binary.
 
+Read JSON that a client sent with parseClientJson(msg). It is parseJson, but refuses an
+object whose keys were picked to collide in a hash table, which take seconds to read.
+
 For blocking work in response to a message (a sync DB query, file IO), use
 ws.blocking: to run it on the same worker pool that backs the HTTP blocking:.
 The message is passed in as msg (the body cannot capture locals); reply with
@@ -1705,18 +1840,39 @@ Any thread may read ws.bufferedAmount, and it counts what other threads have
 sent from the moment ws.send returns, so a publisher on its own thread can skip
 or disconnect the slow ones itself.
 
+proc pump(ws: WebSocket) {.gcsafe.} =
+  while ws.isAlive and hasMore():
+    ws.send(next())
+    if ws.bufferedAmount > 1024 * 1024:   # behind: go on once it is sent
+      ws.onDrain = pump
+      return
+  ws.onDrain = nil
+
+This also lets the other connections of the event loop have their turn when the client
+reads so fast that nothing is ever left to send. A WebSocket that has kept the loop
+busy for its share of the time, about 2 ms, sees ws.bufferedAmount count what it
+sends from then on, and ws.onDrain fires on the next pass. The messages go out all
+the same, and they do not count towards maxWsSendBacklog. The turn lasts until the
+mark is reached, so choose a low one if each message takes long to make. ws.onDrain
+is never called inside a ws.send, but by the loop afterwards. An application that
+drops slow clients should measure them once per pass of the loop, say in a timer, and
+not in the middle of a long burst to one of them.
+
 A client that falls more than maxWsSendBacklog bytes behind (64 MiB by default,
 0 for no limit) is dropped: onClose gets code 1006 with a reason that names the
 setting, and what was queued is freed. There is no close frame, as it would have to
 wait behind bytes the client does not take; on HTTP/2 and HTTP/3 only that stream
 is reset. Set the limit to what one slow client may cost you, but above the largest
-message or burst you send at once.
+message or burst you send at once. On HTTP/3 it also bounds what the client has not
+acknowledged, which has to be kept: at twice the setting, or 16 MiB over it if that is
+more, the client is dropped too. The pings of a client that is behind get one
+answer, to the latest of them.
 
 ws.close waits for the client to read what is queued, however slowly it does. To end
 a WebSocket without waiting, call ws.abort(), on its own or some time after
 ws.close: the rest is dropped, and onClose gets code 1006. Any thread may. If the
 client's close frame came first, onClose has run with the client's code and does
-not run again. An onDrain that raises ends its WebSocket the same way.
+not run again.
 
 In the other direction, ws.messages and ws.receive hold at most
 maxWsReceiveQueue bytes of messages (1 MiB, 0 for no limit) for a handler that is
@@ -1734,8 +1890,9 @@ not leave a WebSocket paused for good.
 Works over ws:// and, with a cert, wss://. Fragmented messages are
 reassembled (bounded by maxWsMessageSize), ping/pong and the close handshake
 are handled for you, and received text is validated as UTF-8. After wsPingInterval
-seconds without a frame the server pings, and closes the connection if no reply
-arrives within wsPongTimeout (set wsPingInterval = 0 to disable). Over
+seconds without a byte from the client the server pings, and closes the connection if no reply
+arrives within wsPongTimeout (set wsPingInterval = 0 to disable). A client that
+is slow to read what was sent before the ping has that time from when it got there. Over
 HTTP/2 and HTTP/3 a close frame the peer will not take is also given up on after
 wsPongTimeout, and onClose reports 1006. A large response on the same
 connection does not hold up a WebSocket of the same urgency. No other idle
@@ -1743,7 +1900,9 @@ timeout applies to an accepted WebSocket, on any protocol. A graceful
 shutdown closes every WebSocket with 1001 (going away), after a running
 ws.blocking: body has replied (messages buffered behind it are not started);
 like any close the server starts, it does not
-wait for the peer's close frame, so onClose reports 1006. A close without a
+wait for the peer's close frame, so onClose reports 1006. When a client ends its
+side, what it sent before is handled first, behind a running ws.blocking: body
+too, and answered. A close without a
 code is reported as 1005, and ws.close(1005) sends one. Building
 with -d:wsDeflate (links zlib) adds permessage-deflate (RFC 7692) message
 compression, negotiated automatically.
@@ -1826,7 +1985,8 @@ Exceptions: onError
 
 Every exception application code lets escape is written to stderr as one line,
 and the client gets a plain 500 Internal Server Error (or a cut response, if
-one had begun) that says nothing of the cause:
+one had begun) that says nothing of the cause. That holds for a Defect too (with
+the default --panics:off), and other requests of the connection go on:
 
 vortex: GET /users/42 failed: ValueError: no such user
 
@@ -1847,6 +2007,8 @@ peer address and headers. Most of it is empty for a WebSocket callback, and
 for a request that was already over. The status, duration and outcome are for
 onComplete to tell.
 
+- A WebSocket whose onMessage or onDrain raises is closed with code 1011.
+
 - The hook runs where the exception was caught: on a loop thread, or on a worker
 thread for a blocking: body. Guard what the threads share, and do not block a
 loop thread.
@@ -1859,8 +2021,10 @@ thread.
 - An error the application catches itself is not reported, and neither is a
 RequestGoneError because the client left.
 
-- chronos never hands a Defect raised after an await to the future that awaits
-it. That one is only logged, without its request.
+- With chronos, a Defect raised after an await arrives as an AsyncBodyDefect whose
+parent is the Defect. One in a detached task, or behind a combinator such as
+allFutures, is only logged, without its request, whose client gets an answer only
+if responseTimeout is set.
 
 Server lifecycle
 
@@ -1885,6 +2049,12 @@ app.serve(8080, config = initVortexConfig(
 req.isDraining and isDraining on the object start returns may be asked from
 any thread at any time. They turn true with the stop request and stay true after
 the server has closed. drainDelay also comes on top of shutdownHardTimeout.
+
+A second server on an address and port that this process already serves is refused
+at start, until the first one has been asked to stop. Another process may share
+them, so a new release can start before the old one stops. Different addresses may
+have the same port, also when one of them is the wildcard: a server on 127.0.0.1
+then gets every connection to that address, and one on all interfaces the others.
 
 Worker threads. onWorkerStart and onWorkerStop run once on each
 worker thread, before its first blocking: body and after its last, to open and

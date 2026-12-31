@@ -2,7 +2,7 @@
 
 > Wrapper for the DevIL image library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/DevIL.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/DevIL.html)
 
 [Repository](https://github.com/Varriount/DevIL)
 

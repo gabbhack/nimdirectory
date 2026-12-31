@@ -2,7 +2,7 @@
 
 > An experimental deep learning framework
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/exprgrad.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/exprgrad.html)
 
 [Repository](https://github.com/can-lehmann/exprgrad) · [Manifest](https://github.com/can-lehmann/exprgrad/blob/HEAD/exprgrad.nimble)
 
@@ -21,7 +21,7 @@ Nimble: `nimble install exprgrad` · Atlas: `atlas use exprgrad`
 - Pre-release: v0.0.1
 - Requires Nim: >= 1.6.0
 - Last commit date: 2022-12-30
-- Stars: 122
+- Stars: 121
 - Documentation: unavailable
 
 Tags: [machine-learning](https://nimble.eu.org/categories/machine-learning.md), [nn](https://nimble.eu.org/categories/nn.md), [neural](https://nimble.eu.org/categories/neural.md), [tensor](https://nimble.eu.org/categories/tensor.md), [array](https://nimble.eu.org/categories/array.md), [matrix](https://nimble.eu.org/categories/matrix.md), [ndarray](https://nimble.eu.org/categories/ndarray.md), [dsl](https://nimble.eu.org/categories/dsl.md), [automatic-differentiation](https://nimble.eu.org/categories/automatic-differentiation.md)

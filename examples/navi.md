@@ -106,7 +106,7 @@ discard api.head(url)
 discard api.options(url)
 ```
 
-## [Example 9](https://nimble.eu.org/examples/?example=navi-c42d69e7265c0ed2)
+## [Example 9](https://nimble.eu.org/examples/?example=navi-f797cee04903e8f4)
 
 ```nim
 let res = api.get("https://example.com")
@@ -114,7 +114,8 @@ res.status            # int, e.g. 200
 res.ok                # true for 2xx statuses
 res.headers           # the response headers
 res.body              # body as a string; view bytes using res.body.toOpenArrayByte(...)
-res.text              # body decoded to UTF-8 from its Content-Type charset (or BOM)
+res.text              # body decoded to UTF-8 from its Content-Type charset (or BOM);
+                      # U+FFFD stands for what cannot be decoded
 res.data              # body parsed as JsonNode
 res.trailers          # trailing header fields (if any)
 ```
@@ -271,11 +272,11 @@ api.config.timeouts.attempt = 2_000   # give up on one try after 2s and retry
 api.config.timeouts.total   = 10_000  # but never spend more than 10s overall
 ```
 
-## [Example 25](https://nimble.eu.org/examples/?example=navi-4b90a1019b549119)
+## [Example 25](https://nimble.eu.org/examples/?example=navi-5d3daffd71cf2e68)
 
 ```nim
 let api = newNavi()
-api.config.timeouts.connect = 2_000   # TCP connect + TLS handshake
+api.config.timeouts.connect = 2_000   # name lookup + TCP connect + TLS handshake
 api.config.timeouts.read    = 5_000   # stall waiting for a response chunk, or for the peer to take data
 api.config.timeouts.total   = 30_000  # whole request, including retries/redirects
 ```

@@ -2,7 +2,7 @@
 
 > A pattern matching library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/gara.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/gara.html)
 
 [Repository](https://github.com/alehander92/gara) · [Manifest](https://github.com/alehander92/gara/blob/HEAD/gara.nimble)
 

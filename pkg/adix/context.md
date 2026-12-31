@@ -2,7 +2,7 @@
 
 > An Adaptive Index Library For Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/adix.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/adix.html)
 
 [Repository](https://github.com/c-blake/adix) · [Manifest](https://github.com/c-blake/adix/blob/HEAD/adix.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [adix](https://nimble.eu.org/pkg/adix.md) | Selected | 0.7.9 | >= 2.0.0 | MIT | 2026-12-03 | 2
-[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #hashes | — | >= 1.6 | MIT | 2026-07-06 | 47
+[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #hashes | — | >= 1.6 | MIT | 2026-07-06 | 48
 [bearssl](https://nimble.eu.org/pkg/bearssl.md) | #hashes | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 15
 [isaac](https://nimble.eu.org/pkg/isaac.md) | #algorithms | — | — | MIT | 2026-07-15 | 0
 

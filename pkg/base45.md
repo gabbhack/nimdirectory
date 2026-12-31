@@ -2,7 +2,7 @@
 
 > Base45 encoder and decoder
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/base45.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/base45.html)
 
 [Repository](https://git.sr.ht/~ehmry/base45) · [Manifest](https://git.sr.ht/~ehmry/base45/tree/HEAD/item/base45.nimble)
 

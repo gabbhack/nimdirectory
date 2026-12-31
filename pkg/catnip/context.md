@@ -2,7 +2,7 @@
 
 > Assembler for runtime code generation
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/catnip.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/catnip.html)
 
 [Repository](https://github.com/RSDuck/catnip) · [Manifest](https://github.com/RSDuck/catnip/blob/HEAD/catnip.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [catnip](https://nimble.eu.org/pkg/catnip.md) | Selected | 0.3.0 | >= 1.4.6 | MIT | 2022-10-17 | 0
-[dynasm](https://nimble.eu.org/pkg/dynasm.md) | #jit | — | >= 2.2.0 | MIT | 2026-12-22 | 4
+[dynasm](https://nimble.eu.org/pkg/dynasm.md) | #jit | — | >= 2.2.0 | MIT | 2026-12-22 | 5
 [dali](https://nimble.eu.org/pkg/dali.md) | #assembler | v0.2.0 | >= 1.0.0 | AGPL-3.0 | 2019-10-23 | 0
 [cps\_wasm](https://nimble.eu.org/pkg/cps_wasm.md) | #jit | — | >= 2.0.0 | MIT | 2026-09-09 | 0
 

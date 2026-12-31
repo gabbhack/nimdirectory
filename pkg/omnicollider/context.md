@@ -2,7 +2,7 @@
 
 > SuperCollider wrapper for omni.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/omnicollider.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/omnicollider.html)
 
 [Repository](https://github.com/vitreo12/omnicollider) · [Manifest](https://github.com/vitreo12/omnicollider/blob/HEAD/omnicollider.nimble)
 

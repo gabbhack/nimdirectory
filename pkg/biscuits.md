@@ -2,7 +2,7 @@
 
 > better cookie handling
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/biscuits.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/biscuits.html)
 
 [Repository](https://github.com/achesak/nim-biscuits) · [Manifest](https://github.com/achesak/nim-biscuits/blob/HEAD/biscuits.nimble)
 

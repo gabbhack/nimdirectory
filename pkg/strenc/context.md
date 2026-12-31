@@ -2,7 +2,7 @@
 
 > A library to automatically encrypt all string constants in your programs
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/strenc.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/strenc.html)
 
 [Repository](https://github.com/nim-meta/strenc) · [Manifest](https://github.com/nim-meta/strenc/blob/HEAD/strenc.nimble)
 

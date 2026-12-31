@@ -2,7 +2,7 @@
 
 > Tiny Regex Engine for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/tinyre.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tinyre.html)
 
 [Repository](https://github.com/khchen/tinyre) · [Manifest](https://github.com/khchen/tinyre/blob/HEAD/tinyre.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tinyre](https://nimble.eu.org/pkg/tinyre.md) | Selected | — | >= 2.0.0 | MIT | 2026-07-31 | 3
-[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
+[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 59
 [openparser](https://nimble.eu.org/pkg/openparser.md) | #regex | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [reni](https://nimble.eu.org/pkg/reni.md) | #regex | v0.5.0 | >= 2.0.2 | MIT | 2026-12-28 | 4
 

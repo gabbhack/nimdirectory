@@ -2,7 +2,7 @@
 
 > Prebuilt components for the Fidget GUI library.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/spinner.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/spinner.html)
 
 **Archived repository.**
 

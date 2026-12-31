@@ -2,7 +2,7 @@
 
 > Simple window maker.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/siwin.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/siwin.html)
 
 [Repository](https://github.com/levovix0/siwin) · [Manifest](https://github.com/levovix0/siwin/blob/HEAD/siwin.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install siwin` · Atlas: `atlas use siwin`
 - Latest tag: 1.2.0
 - Development manifest: 1.2.0
 - Requires Nim: >= 2.0
-- Last commit date: 2026-12-29
+- Last commit date: 2026-12-30
 - Stars: 34
 - Documentation: unavailable
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[siwin](https://nimble.eu.org/pkg/siwin.md) | Selected | 1.2.0 | >= 2.0 | MIT | 2026-12-29 | 1
+[siwin](https://nimble.eu.org/pkg/siwin.md) | Selected | 1.2.0 | >= 2.0 | MIT | 2026-12-30 | 1
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 [uing](https://nimble.eu.org/pkg/uing.md) | #windows | 0.8.2 | >= 1.2.0 | MIT | 2026-07-08 | 0
 [fidget2](https://nimble.eu.org/pkg/fidget2.md) | #windows | 0.1.2 | >= 2.2.4 | MIT | 2026-11-15 | 0

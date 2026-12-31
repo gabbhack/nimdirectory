@@ -2,7 +2,7 @@
 
 > An asynchronous donwload system.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/downit.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/downit.html)
 
 [Repository](https://github.com/Patitotective/downit) · [Manifest](https://github.com/Patitotective/downit/blob/HEAD/downit.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [downit](https://nimble.eu.org/pkg/downit.md) | Selected | 0.3.3 | >= 1.6.4 | MIT | 2024-01-12 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [chronos\_file](https://nimble.eu.org/pkg/chronos_file.md) | #async | v0.3.0 | >= 2.0.16 | MIT | 2026-08-14 | 0
 [asynctools](https://nimble.eu.org/pkg/asynctools.md) | #async | — | >= 0.19.4 | MIT | 2023-06-05 | 4
 

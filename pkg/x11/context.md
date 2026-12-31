@@ -2,7 +2,7 @@
 
 > Wrapper for X11
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/x11.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/x11.html)
 
 [Repository](https://github.com/nim-lang/x11) · [Manifest](https://github.com/nim-lang/x11/blob/HEAD/x11.nimble)
 

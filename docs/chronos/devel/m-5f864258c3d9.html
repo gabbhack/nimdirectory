@@ -83,311 +83,311 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>11</small></li><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-func">Functions</a><small>53</small></li><li><a href="#kind-template">Templates</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/timer</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim">View source ↗</a></p>
+    <article><h1>chronos/timer</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>11</small></h2>
       <div class="docs-entry" id="s-b6694a217893">
-        <div><a href="#s-b6694a217893">asyncTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L30">Source ↗</a></div>
+        <div><a href="#s-b6694a217893">asyncTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L30">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> asyncTimer <span class="hljs-meta">{.strdefine.}</span> = <span class="hljs-string">&quot;mono&quot;</span></code></pre>
         
       </div><div class="docs-entry" id="s-b616dc33d697">
-        <div><a href="#s-b616dc33d697">Nanosecond</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L211">Source ↗</a></div>
+        <div><a href="#s-b616dc33d697">Nanosecond</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L211">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Nanosecond</span> = <span class="hljs-type">Duration</span>(value: <span class="hljs-number">1&#x27;i64</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-ccbfbf13b04e">
-        <div><a href="#s-ccbfbf13b04e">Microsecond</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L212">Source ↗</a></div>
+        <div><a href="#s-ccbfbf13b04e">Microsecond</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L212">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Microsecond</span> = <span class="hljs-type">Nanosecond</span> * <span class="hljs-number">1_000&#x27;i64</span></code></pre>
         
       </div><div class="docs-entry" id="s-5706180d3dfa">
-        <div><a href="#s-5706180d3dfa">Millisecond</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L213">Source ↗</a></div>
+        <div><a href="#s-5706180d3dfa">Millisecond</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L213">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Millisecond</span> = <span class="hljs-type">Microsecond</span> * <span class="hljs-number">1_000&#x27;i64</span></code></pre>
         
       </div><div class="docs-entry" id="s-3b1602ce1af4">
-        <div><a href="#s-3b1602ce1af4">Second</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L214">Source ↗</a></div>
+        <div><a href="#s-3b1602ce1af4">Second</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L214">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Second</span> = <span class="hljs-type">Millisecond</span> * <span class="hljs-number">1_000&#x27;i64</span></code></pre>
         
       </div><div class="docs-entry" id="s-95c40d3bc17d">
-        <div><a href="#s-95c40d3bc17d">Minute</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L215">Source ↗</a></div>
+        <div><a href="#s-95c40d3bc17d">Minute</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L215">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Minute</span> = <span class="hljs-type">Second</span> * <span class="hljs-number">60&#x27;i64</span></code></pre>
         
       </div><div class="docs-entry" id="s-5069e3b4ce89">
-        <div><a href="#s-5069e3b4ce89">Hour</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L216">Source ↗</a></div>
+        <div><a href="#s-5069e3b4ce89">Hour</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L216">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Hour</span> = <span class="hljs-type">Minute</span> * <span class="hljs-number">60&#x27;i64</span></code></pre>
         
       </div><div class="docs-entry" id="s-29f662efc8a6">
-        <div><a href="#s-29f662efc8a6">Day</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L217">Source ↗</a></div>
+        <div><a href="#s-29f662efc8a6">Day</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L217">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Day</span> = <span class="hljs-type">Hour</span> * <span class="hljs-number">24&#x27;i64</span></code></pre>
         
       </div><div class="docs-entry" id="s-7f25117e8495">
-        <div><a href="#s-7f25117e8495">Week</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L218">Source ↗</a></div>
+        <div><a href="#s-7f25117e8495">Week</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L218">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Week</span> = <span class="hljs-type">Day</span> * <span class="hljs-number">7&#x27;i64</span></code></pre>
         
       </div><div class="docs-entry" id="s-7784be067656">
-        <div><a href="#s-7784be067656">ZeroDuration</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L220">Source ↗</a></div>
+        <div><a href="#s-7784be067656">ZeroDuration</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L220">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ZeroDuration</span> = <span class="hljs-type">Duration</span>(value: <span class="hljs-number">0&#x27;i64</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-d278a43f64df">
-        <div><a href="#s-d278a43f64df">InfiniteDuration</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L221">Source ↗</a></div>
+        <div><a href="#s-d278a43f64df">InfiniteDuration</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L221">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">InfiniteDuration</span> = <span class="hljs-type">Duration</span>(value: high(<span class="hljs-type">int64</span>))</code></pre>
         
       </div></section><section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-78fbaddc3cd3">
-        <div><a href="#s-78fbaddc3cd3">Moment</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L113">Source ↗</a></div>
+        <div><a href="#s-78fbaddc3cd3">Moment</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L113">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Moment</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">A Moment in time. Its value has no direct meaning, but can be compared
 with other Moments. Moments are captured using a monotonically
 non-decreasing clock (by default).</div>
       </div><div class="docs-entry" id="s-dfd1182275ff">
-        <div><a href="#s-dfd1182275ff">Duration</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L119">Source ↗</a></div>
+        <div><a href="#s-dfd1182275ff">Duration</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L119">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Duration</span> = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">A Duration is the interval between to points in time.</div>
       </div></section><section id="kind-func"><h2>Functions <small>53</small></h2>
       <div class="docs-entry" id="s-9787276094ee">
-        <div><a href="#s-9787276094ee">+</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L128">Source ↗</a></div>
+        <div><a href="#s-9787276094ee">+</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L128">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `+`(a: <span class="hljs-type">Duration</span>, b: <span class="hljs-type">Duration</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Duration + Duration = Duration</div>
       </div><div class="docs-entry" id="s-45b3bf99227b">
-        <div><a href="#s-45b3bf99227b">+</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L132">Source ↗</a></div>
+        <div><a href="#s-45b3bf99227b">+</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L132">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `+`(a: <span class="hljs-type">Duration</span>, b: <span class="hljs-type">Moment</span>): <span class="hljs-type">Moment</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Duration + Moment = Moment</div>
       </div><div class="docs-entry" id="s-b328bca67958">
-        <div><a href="#s-b328bca67958">+</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L136">Source ↗</a></div>
+        <div><a href="#s-b328bca67958">+</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L136">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `+`(a: <span class="hljs-type">Moment</span>, b: <span class="hljs-type">Duration</span>): <span class="hljs-type">Moment</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Moment + Duration = Moment</div>
       </div><div class="docs-entry" id="s-5368423671f4">
-        <div><a href="#s-5368423671f4">+=</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L140">Source ↗</a></div>
+        <div><a href="#s-5368423671f4">+=</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L140">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `+=`(a: <span class="hljs-keyword">var</span> <span class="hljs-type">Moment</span>, b: <span class="hljs-type">Duration</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Moment += Duration</div>
       </div><div class="docs-entry" id="s-0c718dea1cbc">
-        <div><a href="#s-0c718dea1cbc">+=</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L144">Source ↗</a></div>
+        <div><a href="#s-0c718dea1cbc">+=</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L144">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `+=`(a: <span class="hljs-keyword">var</span> <span class="hljs-type">Duration</span>, b: <span class="hljs-type">Duration</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Duration += Duration</div>
       </div><div class="docs-entry" id="s-3e0aaa9bab09">
-        <div><a href="#s-3e0aaa9bab09">-</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L148">Source ↗</a></div>
+        <div><a href="#s-3e0aaa9bab09">-</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L148">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `-`(a, b: <span class="hljs-type">Moment</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Moment - Moment = Duration
 
 Note: Duration can&#39;t be negative.</div>
       </div><div class="docs-entry" id="s-320654736356">
-        <div><a href="#s-320654736356">-</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L154">Source ↗</a></div>
+        <div><a href="#s-320654736356">-</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L154">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `-`(a: <span class="hljs-type">Moment</span>, b: <span class="hljs-type">Duration</span>): <span class="hljs-type">Moment</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Moment - Duration = Moment
 
 Note: Moment can be negative</div>
       </div><div class="docs-entry" id="s-53e66aff0542">
-        <div><a href="#s-53e66aff0542">-</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L160">Source ↗</a></div>
+        <div><a href="#s-53e66aff0542">-</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L160">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `-`(a: <span class="hljs-type">Duration</span>, b: <span class="hljs-type">Duration</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Duration - Duration = Duration
 
 Note: Duration can&#39;t be negative.</div>
       </div><div class="docs-entry" id="s-16214cbaf74c">
-        <div><a href="#s-16214cbaf74c">-=</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L166">Source ↗</a></div>
+        <div><a href="#s-16214cbaf74c">-=</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L166">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `-=`(a: <span class="hljs-keyword">var</span> <span class="hljs-type">Duration</span>, b: <span class="hljs-type">Duration</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Duration -= Duration</div>
       </div><div class="docs-entry" id="s-3a03987d1ac6">
-        <div><a href="#s-3a03987d1ac6">-=</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L170">Source ↗</a></div>
+        <div><a href="#s-3a03987d1ac6">-=</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L170">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `-=`(a: <span class="hljs-keyword">var</span> <span class="hljs-type">Moment</span>, b: <span class="hljs-type">Duration</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Moment -= Duration</div>
       </div><div class="docs-entry" id="s-49903af9771d">
-        <div><a href="#s-49903af9771d">==</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L174">Source ↗</a></div>
+        <div><a href="#s-49903af9771d">==</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L174">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `==`(a, b: <span class="hljs-type">Duration</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if <code>a</code> equal to <code>b</code>.</div>
       </div><div class="docs-entry" id="s-d73a9c55bea3">
-        <div><a href="#s-d73a9c55bea3">==</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L178">Source ↗</a></div>
+        <div><a href="#s-d73a9c55bea3">==</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L178">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `==`(a, b: <span class="hljs-type">Moment</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if <code>a</code> equal to <code>b</code>.</div>
       </div><div class="docs-entry" id="s-3d37d07c27e5">
-        <div><a href="#s-3d37d07c27e5">&lt;</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L182">Source ↗</a></div>
+        <div><a href="#s-3d37d07c27e5">&lt;</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L182">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `&lt;`(a, b: <span class="hljs-type">Duration</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if <code>a</code> less then <code>b</code>.</div>
       </div><div class="docs-entry" id="s-5afe5548088c">
-        <div><a href="#s-5afe5548088c">&lt;</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L186">Source ↗</a></div>
+        <div><a href="#s-5afe5548088c">&lt;</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L186">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `&lt;`(a, b: <span class="hljs-type">Moment</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if <code>a</code> less then <code>b</code>.</div>
       </div><div class="docs-entry" id="s-96558003f49f">
-        <div><a href="#s-96558003f49f">&lt;=</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L190">Source ↗</a></div>
+        <div><a href="#s-96558003f49f">&lt;=</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L190">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `&lt;=`(a, b: <span class="hljs-type">Duration</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if <code>a</code> less or equal <code>b</code>.</div>
       </div><div class="docs-entry" id="s-fd65e22e202d">
-        <div><a href="#s-fd65e22e202d">&lt;=</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L194">Source ↗</a></div>
+        <div><a href="#s-fd65e22e202d">&lt;=</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L194">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `&lt;=`(a, b: <span class="hljs-type">Moment</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if <code>a</code> less or equal <code>b</code>.</div>
       </div><div class="docs-entry" id="s-487a977f6f51">
-        <div><a href="#s-487a977f6f51">*</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L198">Source ↗</a></div>
+        <div><a href="#s-487a977f6f51">*</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L198">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `*`(a: <span class="hljs-type">Duration</span>, b: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns Duration multiplied by scalar integer.</div>
       </div><div class="docs-entry" id="s-081b16bd11ee">
-        <div><a href="#s-081b16bd11ee">*</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L202">Source ↗</a></div>
+        <div><a href="#s-081b16bd11ee">*</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L202">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `*`(a: <span class="hljs-type">SomeIntegerI64</span>, b: <span class="hljs-type">Duration</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns Duration multiplied by scalar integer.</div>
       </div><div class="docs-entry" id="s-b573212b7868">
-        <div><a href="#s-b573212b7868">div</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L206">Source ↗</a></div>
+        <div><a href="#s-b573212b7868">div</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L206">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `<span class="hljs-keyword">div</span>`(a: <span class="hljs-type">Duration</span>, b: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns Duration which is result of dividing a Duration by scalar integer.</div>
       </div><div class="docs-entry" id="s-8b8636044f3d">
-        <div><a href="#s-8b8636044f3d">nanoseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L235">Source ↗</a></div>
+        <div><a href="#s-8b8636044f3d">nanoseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L235">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> nanoseconds(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with nanoseconds value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-d2d5f475c5e8">
-        <div><a href="#s-d2d5f475c5e8">microseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L239">Source ↗</a></div>
+        <div><a href="#s-d2d5f475c5e8">microseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L239">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> microseconds(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with microseconds value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-87bfb850a46d">
-        <div><a href="#s-87bfb850a46d">milliseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L243">Source ↗</a></div>
+        <div><a href="#s-87bfb850a46d">milliseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L243">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> milliseconds(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with milliseconds value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-0854778ae068">
-        <div><a href="#s-0854778ae068">seconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L247">Source ↗</a></div>
+        <div><a href="#s-0854778ae068">seconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L247">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> seconds(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with seconds value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-028050d900ec">
-        <div><a href="#s-028050d900ec">fseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L251">Source ↗</a></div>
+        <div><a href="#s-028050d900ec">fseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L251">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> fseconds(v: <span class="hljs-type">float</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with seconds value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-ab051dbf2f7d">
-        <div><a href="#s-ab051dbf2f7d">minutes</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L255">Source ↗</a></div>
+        <div><a href="#s-ab051dbf2f7d">minutes</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L255">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> minutes(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with minutes value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-5fe2249d66c2">
-        <div><a href="#s-5fe2249d66c2">hours</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L259">Source ↗</a></div>
+        <div><a href="#s-5fe2249d66c2">hours</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L259">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> hours(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with hours value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-e3e8f742e38f">
-        <div><a href="#s-e3e8f742e38f">days</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L263">Source ↗</a></div>
+        <div><a href="#s-e3e8f742e38f">days</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L263">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> days(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with days value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-dbe793f25a0d">
-        <div><a href="#s-dbe793f25a0d">weeks</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L267">Source ↗</a></div>
+        <div><a href="#s-dbe793f25a0d">weeks</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L267">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> weeks(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Initialize Duration with weeks value <code>v</code>.</div>
       </div><div class="docs-entry" id="s-4eaac07e3cb9">
-        <div><a href="#s-4eaac07e3cb9">nanoseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L271">Source ↗</a></div>
+        <div><a href="#s-4eaac07e3cb9">nanoseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L271">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> nanoseconds(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Round Duration <code>v</code> to nanoseconds.</div>
       </div><div class="docs-entry" id="s-bd5edcd792cb">
-        <div><a href="#s-bd5edcd792cb">microseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L275">Source ↗</a></div>
+        <div><a href="#s-bd5edcd792cb">microseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L275">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> microseconds(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Round Duration <code>v</code> to microseconds.</div>
       </div><div class="docs-entry" id="s-fbe21dbbd575">
-        <div><a href="#s-fbe21dbbd575">milliseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L279">Source ↗</a></div>
+        <div><a href="#s-fbe21dbbd575">milliseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L279">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> milliseconds(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Round Duration <code>v</code> to milliseconds.</div>
       </div><div class="docs-entry" id="s-1e3f072f7de5">
-        <div><a href="#s-1e3f072f7de5">seconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L283">Source ↗</a></div>
+        <div><a href="#s-1e3f072f7de5">seconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L283">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> seconds(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Round Duration <code>v</code> to seconds.</div>
       </div><div class="docs-entry" id="s-40cc9fc7358d">
-        <div><a href="#s-40cc9fc7358d">fseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L287">Source ↗</a></div>
+        <div><a href="#s-40cc9fc7358d">fseconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L287">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> fseconds(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">float</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Return the nearest floating point seconds value for Duration <code>v</code>.</div>
       </div><div class="docs-entry" id="s-86f1f458e545">
-        <div><a href="#s-86f1f458e545">minutes</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L291">Source ↗</a></div>
+        <div><a href="#s-86f1f458e545">minutes</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L291">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> minutes(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Round Duration <code>v</code> to minutes.</div>
       </div><div class="docs-entry" id="s-6bede2c000ef">
-        <div><a href="#s-6bede2c000ef">hours</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L295">Source ↗</a></div>
+        <div><a href="#s-6bede2c000ef">hours</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L295">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> hours(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Round Duration <code>v</code> to hours.</div>
       </div><div class="docs-entry" id="s-e49ea3ef45f0">
-        <div><a href="#s-e49ea3ef45f0">days</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L299">Source ↗</a></div>
+        <div><a href="#s-e49ea3ef45f0">days</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L299">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> days(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Round Duration <code>v</code> to days.</div>
       </div><div class="docs-entry" id="s-b32b0269e474">
-        <div><a href="#s-b32b0269e474">weeks</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L303">Source ↗</a></div>
+        <div><a href="#s-b32b0269e474">weeks</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L303">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> weeks(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Round Duration <code>v</code> to weeks.</div>
       </div><div class="docs-entry" id="s-22b94b2dd13d">
-        <div><a href="#s-22b94b2dd13d">nanos</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L307">Source ↗</a></div>
+        <div><a href="#s-22b94b2dd13d">nanos</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L307">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> nanos(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-5c2edb2e8515">
-        <div><a href="#s-5c2edb2e8515">micros</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L310">Source ↗</a></div>
+        <div><a href="#s-5c2edb2e8515">micros</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L310">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> micros(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-8fb7db77257c">
-        <div><a href="#s-8fb7db77257c">millis</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L313">Source ↗</a></div>
+        <div><a href="#s-8fb7db77257c">millis</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L313">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> millis(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-e30ced82d6bb">
-        <div><a href="#s-e30ced82d6bb">secs</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L316">Source ↗</a></div>
+        <div><a href="#s-e30ced82d6bb">secs</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L316">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> secs(v: <span class="hljs-type">SomeIntegerI64</span>): <span class="hljs-type">Duration</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-3c8839ab4cd2">
-        <div><a href="#s-3c8839ab4cd2">nanos</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L319">Source ↗</a></div>
+        <div><a href="#s-3c8839ab4cd2">nanos</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L319">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> nanos(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-69c78a3c9a46">
-        <div><a href="#s-69c78a3c9a46">micros</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L322">Source ↗</a></div>
+        <div><a href="#s-69c78a3c9a46">micros</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L322">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> micros(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-a5085485f57a">
-        <div><a href="#s-a5085485f57a">millis</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L325">Source ↗</a></div>
+        <div><a href="#s-a5085485f57a">millis</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L325">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> millis(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-85d9fce53daf">
-        <div><a href="#s-85d9fce53daf">secs</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L328">Source ↗</a></div>
+        <div><a href="#s-85d9fce53daf">secs</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L328">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> secs(v: <span class="hljs-type">Duration</span>): <span class="hljs-type">int64</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-72ca3dd5f907">
-        <div><a href="#s-72ca3dd5f907">toString</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L335">Source ↗</a></div>
+        <div><a href="#s-72ca3dd5f907">toString</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L335">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> toString(a: timer.<span class="hljs-type">Duration</span>, parts = <span class="hljs-type">int</span>.high): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Returns a pretty string representation of Duration <code>a</code> - the
 number of parts returned can be limited thus truncating the output to
 an approximation that grows more precise as the duration becomes smaller</div>
       </div><div class="docs-entry" id="s-6e30f55307ee">
-        <div><a href="#s-6e30f55307ee">$</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L367">Source ↗</a></div>
+        <div><a href="#s-6e30f55307ee">$</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L367">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `$`(a: <span class="hljs-type">Duration</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns string representation of Duration <code>a</code>.</div>
       </div><div class="docs-entry" id="s-0a4bd34eff11">
-        <div><a href="#s-0a4bd34eff11">$</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L371">Source ↗</a></div>
+        <div><a href="#s-0a4bd34eff11">$</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L371">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `$`(a: <span class="hljs-type">Moment</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns string representation of Moment <code>a</code> as nanoseconds value.</div>
       </div><div class="docs-entry" id="s-3a63812ac4b5">
-        <div><a href="#s-3a63812ac4b5">isZero</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L379">Source ↗</a></div>
+        <div><a href="#s-3a63812ac4b5">isZero</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L379">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> isZero(a: <span class="hljs-type">Duration</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if Duration <code>a</code> is <code><span class="hljs-number">0</span></code>.</div>
       </div><div class="docs-entry" id="s-f2e97222db6e">
-        <div><a href="#s-f2e97222db6e">isInfinite</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L383">Source ↗</a></div>
+        <div><a href="#s-f2e97222db6e">isInfinite</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L383">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> isInfinite(a: <span class="hljs-type">Duration</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if Duration <code>a</code> is infinite.</div>
       </div><div class="docs-entry" id="s-601865dcbdb6">
-        <div><a href="#s-601865dcbdb6">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L391">Source ↗</a></div>
+        <div><a href="#s-601865dcbdb6">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L391">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> init(t: typedesc[<span class="hljs-type">Moment</span>], value: <span class="hljs-type">int64</span>, precision: <span class="hljs-type">Duration</span>): <span class="hljs-type">Moment</span></code></pre>
         <div class="docs-description">Initialize Moment with absolute time value <code>value</code> with precision
 <code>precision</code>.</div>
       </div><div class="docs-entry" id="s-e56843d7565f">
-        <div><a href="#s-e56843d7565f">epochSeconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L396">Source ↗</a></div>
+        <div><a href="#s-e56843d7565f">epochSeconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L396">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> epochSeconds(moment: <span class="hljs-type">Moment</span>): <span class="hljs-type">int64</span></code></pre>
         
       </div><div class="docs-entry" id="s-ebc942254eee">
-        <div><a href="#s-ebc942254eee">epochNanoSeconds</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L399">Source ↗</a></div>
+        <div><a href="#s-ebc942254eee">epochNanoSeconds</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L399">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> epochNanoSeconds(moment: <span class="hljs-type">Moment</span>): <span class="hljs-type">int64</span></code></pre>
         
       </div></section><section id="kind-template"><h2>Templates <small>4</small></h2>
       <div class="docs-entry" id="s-5530cb8412b2">
-        <div><a href="#s-5530cb8412b2">high</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L223">Source ↗</a></div>
+        <div><a href="#s-5530cb8412b2">high</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L223">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> high(T: typedesc[<span class="hljs-type">Moment</span>]): <span class="hljs-type">Moment</span></code></pre>
         
       </div><div class="docs-entry" id="s-d61462fff862">
-        <div><a href="#s-d61462fff862">low</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L226">Source ↗</a></div>
+        <div><a href="#s-d61462fff862">low</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L226">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> low(T: typedesc[<span class="hljs-type">Moment</span>]): <span class="hljs-type">Moment</span></code></pre>
         
       </div><div class="docs-entry" id="s-78b4dba60a58">
-        <div><a href="#s-78b4dba60a58">high</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L229">Source ↗</a></div>
+        <div><a href="#s-78b4dba60a58">high</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L229">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> high(T: typedesc[<span class="hljs-type">Duration</span>]): <span class="hljs-type">Duration</span></code></pre>
         
       </div><div class="docs-entry" id="s-82e54df4addb">
-        <div><a href="#s-82e54df4addb">low</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L232">Source ↗</a></div>
+        <div><a href="#s-82e54df4addb">low</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L232">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> low(T: typedesc[<span class="hljs-type">Duration</span>]): <span class="hljs-type">Duration</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>2</small></h2>
       <div class="docs-entry" id="s-fdbdcf970e3b">
-        <div><a href="#s-fdbdcf970e3b">now</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L387">Source ↗</a></div>
+        <div><a href="#s-fdbdcf970e3b">now</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L387">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> now(t: typedesc[<span class="hljs-type">Moment</span>]): <span class="hljs-type">Moment</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns current moment in time as Moment.</div>
       </div><div class="docs-entry" id="s-849a7f1daab0">
-        <div><a href="#s-849a7f1daab0">fromNow</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/timer.nim#L402">Source ↗</a></div>
+        <div><a href="#s-849a7f1daab0">fromNow</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/timer.nim#L402">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fromNow(t: typedesc[<span class="hljs-type">Moment</span>], a: <span class="hljs-type">Duration</span>): <span class="hljs-type">Moment</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Returns moment in time which is equal to current moment + Duration.</div>
       </div></section>
@@ -395,7 +395,7 @@ an approximation that grows more precise as the duration becomes smaller</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

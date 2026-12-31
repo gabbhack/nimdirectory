@@ -1,6 +1,6 @@
 # pure packages
 
-22 packages · 4 active GitHub repositories in 90 days · 2026-12-30 UTC
+23 packages · 5 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -21,6 +21,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nssh](https://nimble.eu.org/pkg/nssh.md): Pure Nim SSH client and server · Nim >= 2.2.10
 - [bped](https://nimble.eu.org/pkg/bped.md): Nim implementation of the Bittorrent ascii serialization protocol
 - [handy\_sugars](https://nimble.eu.org/pkg/handy_sugars.md): handy syntax sugars like \`impExp\` · Nim >= 2.0.8
+- [intflags](https://nimble.eu.org/pkg/intflags.md): sugar to generate intflag enum as well as operations · Nim > 2.0.8
 - [quicksort](https://nimble.eu.org/pkg/quicksort.md): Pure nim quicksort implementation · Nim >= 2.0.0
 - [nesm](https://nimble.eu.org/pkg/nesm.md): A macro for generating \[de\]serializers for given objects · Nim >= 1.4.8
 - [dashing](https://nimble.eu.org/pkg/dashing.md): Terminal dashboards. (archived) · Nim >= 0.17.2

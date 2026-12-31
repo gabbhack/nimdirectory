@@ -2,7 +2,7 @@
 
 > AST for various languages
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/hasts.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/hasts.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Async files and streams tools
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/asyncio.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/asyncio.html)
 
 **Archived repository.**
 

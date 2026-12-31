@@ -2,7 +2,7 @@
 
 > Provides a macro to curry function
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nim_curry.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nim_curry.html)
 
 [Repository](https://github.com/zer0-star/nim-curry) · [Manifest](https://github.com/zer0-star/nim-curry/blob/HEAD/nim_curry.nimble)
 

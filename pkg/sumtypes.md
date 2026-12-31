@@ -2,7 +2,7 @@
 
 > Simple variant generator empowering easy heterogeneous type operations
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/sumtypes.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sumtypes.html)
 
 **Archived repository.**
 

@@ -1,6 +1,6 @@
 # text packages
 
-37 packages · 9 active GitHub repositories in 90 days · 2026-12-30 UTC
+39 packages · 10 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -38,6 +38,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [paratext](https://nimble.eu.org/pkg/paratext.md): A library for rendering text with paranim · Nim >= 1.2.6
 - [parseFixed](https://nimble.eu.org/pkg/parseFixed.md): Parse fixed-width fields within lines of text (complementary to parsecsv) · stable 0.1.2
 - [textboundary](https://nimble.eu.org/pkg/textboundary.md): Incremental UTF-8 diagnostics with byte offsets, bounded error samples and line-ending statistics · stable v1.0.0 · Nim >= 2.0.0
+- [unicode\_case](https://nimble.eu.org/pkg/unicode_case.md): routines of unicode case like casefold · Nim >= 2.0.8
+- [unicode\_space\_decimal](https://nimble.eu.org/pkg/unicode_space_decimal.md): part of unicodedata, for spaces and decimals · Nim >= 2.0.8
 - [hottext](https://nimble.eu.org/pkg/hottext.md): Rapid serial text presenter
 - [fab](https://nimble.eu.org/pkg/fab.md): Print fabulously in your terminal (archived) · stable v0.4.3 · Nim >= 0.19.0
 - [htmlunescape](https://nimble.eu.org/pkg/htmlunescape.md): Port of Python's html.escape and html.unescape to Nim (archived) · stable v0.2 · Nim >= 1.0.0

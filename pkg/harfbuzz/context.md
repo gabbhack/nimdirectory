@@ -2,7 +2,7 @@
 
 > Nim bindings to HarfBuzz text shaping engine
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/harfbuzz.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/harfbuzz.html)
 
 [Repository](https://github.com/nimbase/harfbuzz-nim) · [Manifest](https://github.com/nimbase/harfbuzz-nim/blob/HEAD/harfbuzz.nimble)
 

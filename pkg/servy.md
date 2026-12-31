@@ -2,7 +2,7 @@
 
 > a down to earth webframework in nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/servy.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/servy.html)
 
 [Repository](https://github.com/xmonader/nim-servy) · [Manifest](https://github.com/xmonader/nim-servy/blob/HEAD/servy.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [servy](https://nimble.eu.org/pkg/servy.md) | Selected | — | >= 1.0.0 | MIT | 2026-07-03 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [websocket](https://nimble.eu.org/pkg/websocket.md) | #async | v0.5.2 | >= 0.13.0 | MIT | 2022-12-04 | 4
 [supra](https://nimble.eu.org/pkg/supra.md) | #webframework | — | >= 2.0.0 | MIT | 2026-10-19 | 1
 

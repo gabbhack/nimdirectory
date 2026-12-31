@@ -2,7 +2,7 @@
 
 > Asynchronous docker client written by Nim-lang
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/asyncdocker.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/asyncdocker.html)
 
 [Repository](https://github.com/tulayang/asyncdocker) · [Manifest](https://github.com/tulayang/asyncdocker/blob/HEAD/asyncdocker.nimble) · [Website](https://tulayang.github.io/asyncdocker.html)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [asyncdocker](https://nimble.eu.org/pkg/asyncdocker.md) | Selected | — | — | MIT | 2016-06-24 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [dhbp](https://nimble.eu.org/pkg/dhbp.md) | #docker | — | >= 2.2.2 | MIT | 2026-01-31 | 0
 [chalk](https://nimble.eu.org/pkg/chalk.md) | #docker | v1.2.0 | >= 2.0.8 | GPLv3 | 2026-12-08 | 0
 

@@ -2,7 +2,7 @@
 
 > A TextMate grammar parser
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/textmate.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/textmate.html)
 
 [Repository](https://github.com/fox0430/nim-textmate) · [Manifest](https://github.com/fox0430/nim-textmate/blob/HEAD/textmate.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [textmate](https://nimble.eu.org/pkg/textmate.md) | Selected | — | >= 2.0.0 | MIT | 2026-05-03 | 0
-[matter](https://nimble.eu.org/pkg/matter.md) | #textmate | v0.6.3 | >= 2.0.0 | MIT | 2026-12-04 | 1
+[matter](https://nimble.eu.org/pkg/matter.md) | #textmate | v0.7.0 | >= 2.0.0 | MIT | 2026-12-31 | 1
 [binarylang](https://nimble.eu.org/pkg/binarylang.md) | #parse | — | >= 1.6.10 | MIT | 2023-06-18 | 0
 [parlexgen](https://nimble.eu.org/pkg/parlexgen.md) | #parse | — | >= 1.6.6 | MIT | 2024-08-29 | 0
 

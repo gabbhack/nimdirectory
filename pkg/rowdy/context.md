@@ -2,7 +2,7 @@
 
 > Automatically bind procs to the mummy web server
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/rowdy.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/rowdy.html)
 
 [Repository](https://github.com/ajusa/rowdy) · [Manifest](https://github.com/ajusa/rowdy/blob/HEAD/rowdy.nimble)
 

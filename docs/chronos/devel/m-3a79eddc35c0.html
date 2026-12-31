@@ -83,85 +83,85 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>9</small></li><li><a href="#kind-type">Types</a><small>21</small></li><li><a href="#kind-proc">Procedures</a><small>38</small></li><li><a href="#kind-template">Templates</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/apps/http/httpclient</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim">View source ↗</a></p>
+    <article><h1>chronos/apps/http/httpclient</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>9</small></h2>
       <div class="docs-entry" id="s-3edf599c45a5">
-        <div><a href="#s-3edf599c45a5">HttpMaxHeadersSize</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L23">Source ↗</a></div>
+        <div><a href="#s-3edf599c45a5">HttpMaxHeadersSize</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpMaxHeadersSize</span> = <span class="hljs-number">8192</span></code></pre>
         <div class="docs-description">Maximum size of HTTP headers in octets</div>
       </div><div class="docs-entry" id="s-fb6aa3fa1a29">
-        <div><a href="#s-fb6aa3fa1a29">HttpConnectTimeout</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L25">Source ↗</a></div>
+        <div><a href="#s-fb6aa3fa1a29">HttpConnectTimeout</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L25">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpConnectTimeout</span> = <span class="hljs-number">12</span>.seconds</code></pre>
         <div class="docs-description">Timeout for connecting to host (12 sec)</div>
       </div><div class="docs-entry" id="s-d6fde6258e86">
-        <div><a href="#s-d6fde6258e86">HttpHeadersTimeout</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L27">Source ↗</a></div>
+        <div><a href="#s-d6fde6258e86">HttpHeadersTimeout</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpHeadersTimeout</span> = <span class="hljs-number">120</span>.seconds</code></pre>
         <div class="docs-description">Timeout for receiving response headers (120 sec)</div>
       </div><div class="docs-entry" id="s-1580b168c27b">
-        <div><a href="#s-1580b168c27b">HttpConnectionIdleTimeout</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L29">Source ↗</a></div>
+        <div><a href="#s-1580b168c27b">HttpConnectionIdleTimeout</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L29">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpConnectionIdleTimeout</span> = <span class="hljs-number">60</span>.seconds</code></pre>
         <div class="docs-description">Time after which idle connections are removed from the HttpSession&#39;s
 connections pool (60 sec)
 TODO Persistent connections currently must be explicitly enabled due to
      the lack of idle connection monitoring (via MSG_PEEK, to discover EOF)</div>
       </div><div class="docs-entry" id="s-9d732f01436d">
-        <div><a href="#s-9d732f01436d">HttpConnectionCheckPeriod</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L34">Source ↗</a></div>
+        <div><a href="#s-9d732f01436d">HttpConnectionCheckPeriod</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L34">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpConnectionCheckPeriod</span> = <span class="hljs-number">10</span>.seconds</code></pre>
         <div class="docs-description">Period of time between idle connections checks in HttpSession&#39;s
 connection pool (10 sec)</div>
       </div><div class="docs-entry" id="s-9d50c5ad4ab7">
-        <div><a href="#s-9d50c5ad4ab7">HttpMaxRedirections</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L37">Source ↗</a></div>
+        <div><a href="#s-9d50c5ad4ab7">HttpMaxRedirections</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L37">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpMaxRedirections</span> = <span class="hljs-number">10</span></code></pre>
         <div class="docs-description">Maximum number of Location redirections.</div>
       </div><div class="docs-entry" id="s-7fd51f87e40f">
-        <div><a href="#s-7fd51f87e40f">HttpClientConnectionTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L39">Source ↗</a></div>
+        <div><a href="#s-7fd51f87e40f">HttpClientConnectionTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpClientConnectionTrackerName</span> = <span class="hljs-string">&quot;httpclient.connection&quot;</span></code></pre>
         <div class="docs-description">HttpClient connection leaks tracker name</div>
       </div><div class="docs-entry" id="s-2ff09fedc92c">
-        <div><a href="#s-2ff09fedc92c">HttpClientRequestTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L41">Source ↗</a></div>
+        <div><a href="#s-2ff09fedc92c">HttpClientRequestTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L41">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpClientRequestTrackerName</span> = <span class="hljs-string">&quot;httpclient.request&quot;</span></code></pre>
         <div class="docs-description">HttpClient request leaks tracker name</div>
       </div><div class="docs-entry" id="s-45b59012329a">
-        <div><a href="#s-45b59012329a">HttpClientResponseTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L43">Source ↗</a></div>
+        <div><a href="#s-45b59012329a">HttpClientResponseTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L43">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpClientResponseTrackerName</span> = <span class="hljs-string">&quot;httpclient.response&quot;</span></code></pre>
         <div class="docs-description">HttpClient response leaks tracker name</div>
       </div></section><section id="kind-type"><h2>Types <small>21</small></h2>
       <div class="docs-entry" id="s-5a534d486bb9">
-        <div><a href="#s-5a534d486bb9">HttpClientConnectionState</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L47">Source ↗</a></div>
+        <div><a href="#s-5a534d486bb9">HttpClientConnectionState</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L47">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientConnectionState</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-81371445042a">
-        <div><a href="#s-81371445042a">HttpClientScheme</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L63">Source ↗</a></div>
+        <div><a href="#s-81371445042a">HttpClientScheme</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L63">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientScheme</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-38847574650b">
-        <div><a href="#s-38847574650b">HttpReqRespState</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L67">Source ↗</a></div>
+        <div><a href="#s-38847574650b">HttpReqRespState</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L67">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpReqRespState</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-40a02e06b586">
-        <div><a href="#s-40a02e06b586">HttpClientBodyFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L75">Source ↗</a></div>
+        <div><a href="#s-40a02e06b586">HttpClientBodyFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L75">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientBodyFlag</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-f08fa82ff0d4">
-        <div><a href="#s-f08fa82ff0d4">HttpClientRequestFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L82">Source ↗</a></div>
+        <div><a href="#s-f08fa82ff0d4">HttpClientRequestFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L82">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientRequestFlag</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-e791f5b9c967">
-        <div><a href="#s-e791f5b9c967">HttpClientConnectionFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L86">Source ↗</a></div>
+        <div><a href="#s-e791f5b9c967">HttpClientConnectionFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L86">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientConnectionFlag</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-3d11d75904fd">
-        <div><a href="#s-3d11d75904fd">HttpHeaderTuple</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L92">Source ↗</a></div>
+        <div><a href="#s-3d11d75904fd">HttpHeaderTuple</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L92">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpHeaderTuple</span> = <span class="hljs-keyword">tuple</span></code></pre>
         
       </div><div class="docs-entry" id="s-b1112a116740">
-        <div><a href="#s-b1112a116740">HttpResponseTuple</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L96">Source ↗</a></div>
+        <div><a href="#s-b1112a116740">HttpResponseTuple</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L96">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpResponseTuple</span> = <span class="hljs-keyword">tuple</span></code></pre>
         
       </div><div class="docs-entry" id="s-df254b2a91ec">
-        <div><a href="#s-df254b2a91ec">HttpClientConnection</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L100">Source ↗</a></div>
+        <div><a href="#s-df254b2a91ec">HttpClientConnection</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L100">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientConnection</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">RootObj</span>
   id*: <span class="hljs-type">uint64</span>
   kind*: <span class="hljs-type">HttpClientScheme</span>
@@ -179,15 +179,15 @@ connection pool (10 sec)</div>
   duration*: <span class="hljs-type">Duration</span></code></pre>
         
       </div><div class="docs-entry" id="s-9831dd9bf676">
-        <div><a href="#s-9831dd9bf676">HttpClientConnectionRef</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L119">Source ↗</a></div>
+        <div><a href="#s-9831dd9bf676">HttpClientConnectionRef</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L119">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientConnectionRef</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">HttpClientConnection</span></code></pre>
         
       </div><div class="docs-entry" id="s-4ed1920b560d">
-        <div><a href="#s-4ed1920b560d">HttpConnectionProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L121">Source ↗</a></div>
+        <div><a href="#s-4ed1920b560d">HttpConnectionProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L121">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpConnectionProvider</span> = <span class="hljs-keyword">proc</span>( request: <span class="hljs-type">HttpClientRequestRef</span></code></pre>
         
       </div><div class="docs-entry" id="s-78e6c0d6d9a4">
-        <div><a href="#s-78e6c0d6d9a4">HttpSessionRef</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L127">Source ↗</a></div>
+        <div><a href="#s-78e6c0d6d9a4">HttpSessionRef</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L127">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpSessionRef</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   connections*: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">seq</span>[<span class="hljs-type">HttpClientConnectionRef</span>]]
   counter*: <span class="hljs-type">uint64</span>
@@ -202,7 +202,7 @@ connection pool (10 sec)</div>
   dualstack*: <span class="hljs-type">DualStackType</span></code></pre>
         
       </div><div class="docs-entry" id="s-7304605c490a">
-        <div><a href="#s-7304605c490a">HttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L144">Source ↗</a></div>
+        <div><a href="#s-7304605c490a">HttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L144">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpAddress</span> = <span class="hljs-keyword">object</span>
   id*: <span class="hljs-type">string</span>
   scheme*: <span class="hljs-type">HttpClientScheme</span>
@@ -216,7 +216,7 @@ connection pool (10 sec)</div>
   addresses*: <span class="hljs-type">seq</span>[<span class="hljs-type">TransportAddress</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-340509c1a815">
-        <div><a href="#s-340509c1a815">HttpClientRequest</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L158">Source ↗</a></div>
+        <div><a href="#s-340509c1a815">HttpClientRequest</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L158">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientRequest</span> = <span class="hljs-keyword">object</span>
   meth*: <span class="hljs-type">HttpMethod</span>
   address*: <span class="hljs-type">HttpAddress</span>
@@ -231,11 +231,11 @@ connection pool (10 sec)</div>
   duration*: <span class="hljs-type">Duration</span></code></pre>
         
       </div><div class="docs-entry" id="s-32bb275a55a8">
-        <div><a href="#s-32bb275a55a8">HttpClientRequestRef</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L176">Source ↗</a></div>
+        <div><a href="#s-32bb275a55a8">HttpClientRequestRef</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L176">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientRequestRef</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">HttpClientRequest</span></code></pre>
         
       </div><div class="docs-entry" id="s-c8affb23764b">
-        <div><a href="#s-c8affb23764b">HttpClientResponse</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L178">Source ↗</a></div>
+        <div><a href="#s-c8affb23764b">HttpClientResponse</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L178">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientResponse</span> = <span class="hljs-keyword">object</span>
   requestMethod*: <span class="hljs-type">HttpMethod</span>
   address*: <span class="hljs-type">HttpAddress</span>
@@ -256,34 +256,34 @@ connection pool (10 sec)</div>
   duration*: <span class="hljs-type">Duration</span></code></pre>
         
       </div><div class="docs-entry" id="s-363e455aea4f">
-        <div><a href="#s-363e455aea4f">HttpClientResponseRef</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L200">Source ↗</a></div>
+        <div><a href="#s-363e455aea4f">HttpClientResponseRef</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L200">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientResponseRef</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">HttpClientResponse</span></code></pre>
         
       </div><div class="docs-entry" id="s-a00ffca63541">
-        <div><a href="#s-a00ffca63541">HttpClientFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L202">Source ↗</a></div>
+        <div><a href="#s-a00ffca63541">HttpClientFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L202">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientFlag</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-ca397831b21d">
-        <div><a href="#s-ca397831b21d">HttpClientFlags</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L211">Source ↗</a></div>
+        <div><a href="#s-ca397831b21d">HttpClientFlags</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L211">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientFlags</span> = <span class="hljs-type">set</span>[<span class="hljs-type">HttpClientFlag</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-485a46cd5c6e">
-        <div><a href="#s-485a46cd5c6e">ServerSentEvent</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L213">Source ↗</a></div>
+        <div><a href="#s-485a46cd5c6e">ServerSentEvent</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L213">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ServerSentEvent</span> = <span class="hljs-keyword">object</span>
   name*: <span class="hljs-type">string</span>
   data*: <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-60b6c252fe46">
-        <div><a href="#s-60b6c252fe46">HttpAddressResult</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L217">Source ↗</a></div>
+        <div><a href="#s-60b6c252fe46">HttpAddressResult</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L217">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpAddressResult</span> = <span class="hljs-type">Result</span>[<span class="hljs-type">HttpAddress</span>, <span class="hljs-type">HttpAddressErrorType</span>]</code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>38</small></h2>
       <div class="docs-entry" id="s-10a51ad0e6b9">
-        <div><a href="#s-10a51ad0e6b9">directProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L272">Source ↗</a></div>
+        <div><a href="#s-10a51ad0e6b9">directProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L272">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> directProvider(): <span class="hljs-type">HttpConnectionProvider</span></code></pre>
         
       </div><div class="docs-entry" id="s-a494efd9e208">
-        <div><a href="#s-a494efd9e208">new</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L274">Source ↗</a></div>
+        <div><a href="#s-a494efd9e208">new</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L274">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> new(t: typedesc[<span class="hljs-type">HttpSessionRef</span>], flags: <span class="hljs-type">HttpClientFlags</span> = {}, maxRedirections = <span class="hljs-type">HttpMaxRedirections</span>, connectTimeout = <span class="hljs-type">HttpConnectTimeout</span>, headersTimeout = <span class="hljs-type">HttpHeadersTimeout</span>, connectionBufferSize = <span class="hljs-type">DefaultStreamBufferSize</span>, maxConnections = -<span class="hljs-number">1</span>, idleTimeout = <span class="hljs-type">HttpConnectionIdleTimeout</span>, idlePeriod = <span class="hljs-type">HttpConnectionCheckPeriod</span>, socketFlags: <span class="hljs-type">set</span>[<span class="hljs-type">SocketFlags</span>] = {}, dualstack = <span class="hljs-type">DualStackType</span>.<span class="hljs-type">Auto</span>, provider: <span class="hljs-type">HttpConnectionProvider</span> = <span class="hljs-keyword">nil</span>,): <span class="hljs-type">HttpSessionRef</span></code></pre>
         <div class="docs-description">Create new HTTP session object.
 
@@ -293,123 +293,123 @@ connection pool (10 sec)</div>
 <code>idleTimeout</code> - timeout to consider HTTP connection as idle
 <code>idlePeriod</code> - period of time to check HTTP connections for inactivity</div>
       </div><div class="docs-entry" id="s-97940cdc5961">
-        <div><a href="#s-97940cdc5961">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L352">Source ↗</a></div>
+        <div><a href="#s-97940cdc5961">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L352">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getHttpAddress( url: <span class="hljs-type">Uri</span>, ): <span class="hljs-type">HttpAddressResult</span></code></pre>
         
       </div><div class="docs-entry" id="s-31ff594ff452">
-        <div><a href="#s-31ff594ff452">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L389">Source ↗</a></div>
+        <div><a href="#s-31ff594ff452">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L389">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getHttpAddress( uri: <span class="hljs-type">Uri</span>, flags: <span class="hljs-type">HttpClientFlags</span></code></pre>
         
       </div><div class="docs-entry" id="s-1d79118ffaff">
-        <div><a href="#s-1d79118ffaff">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L396">Source ↗</a></div>
+        <div><a href="#s-1d79118ffaff">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L396">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getHttpAddress( url: <span class="hljs-type">string</span>, ): <span class="hljs-type">HttpAddressResult</span></code></pre>
         
       </div><div class="docs-entry" id="s-a18e76e987a6">
-        <div><a href="#s-a18e76e987a6">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L402">Source ↗</a></div>
+        <div><a href="#s-a18e76e987a6">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L402">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getHttpAddress( url: <span class="hljs-type">string</span>, flags: <span class="hljs-type">HttpClientFlags</span></code></pre>
         
       </div><div class="docs-entry" id="s-ed9dfc925396">
-        <div><a href="#s-ed9dfc925396">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L408">Source ↗</a></div>
+        <div><a href="#s-ed9dfc925396">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L408">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getHttpAddress( session: <span class="hljs-type">HttpSessionRef</span>, url: <span class="hljs-type">Uri</span></code></pre>
         
       </div><div class="docs-entry" id="s-0a29d1532bcc">
-        <div><a href="#s-0a29d1532bcc">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L414">Source ↗</a></div>
+        <div><a href="#s-0a29d1532bcc">getHttpAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L414">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getHttpAddress( session: <span class="hljs-type">HttpSessionRef</span>, url: <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-00310cf6af76">
-        <div><a href="#s-00310cf6af76">getAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L423">Source ↗</a></div>
+        <div><a href="#s-00310cf6af76">getAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L423">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getAddress(session: <span class="hljs-type">HttpSessionRef</span>, url: <span class="hljs-type">Uri</span>): <span class="hljs-type">HttpResult</span>[<span class="hljs-type">HttpAddress</span>] <span class="hljs-meta">{.deprecated: &quot;use getHttpAddress&quot;.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-aaa6a36fe6e7">
-        <div><a href="#s-aaa6a36fe6e7">getAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L428">Source ↗</a></div>
+        <div><a href="#s-aaa6a36fe6e7">getAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L428">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getAddress(session: <span class="hljs-type">HttpSessionRef</span>, url: <span class="hljs-type">string</span>): <span class="hljs-type">HttpResult</span>[<span class="hljs-type">HttpAddress</span>] <span class="hljs-meta">{.deprecated: &quot;use getHttpAddress&quot;.}</span></code></pre>
         <div class="docs-description">Create new HTTP address using URL string <code>url</code> and .</div>
       </div><div class="docs-entry" id="s-c531235889e8">
-        <div><a href="#s-c531235889e8">getAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L435">Source ↗</a></div>
+        <div><a href="#s-c531235889e8">getAddress</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L435">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getAddress(address: <span class="hljs-type">TransportAddress</span>, ctype: <span class="hljs-type">HttpClientScheme</span> = <span class="hljs-type">HttpClientScheme</span>.<span class="hljs-type">NonSecure</span>, queryString: <span class="hljs-type">string</span> = <span class="hljs-string">&quot;/&quot;</span>): <span class="hljs-type">HttpAddress</span></code></pre>
         <div class="docs-description">Create new HTTP address using Transport address <code>address</code>, connection
 type <code>ctype</code> and query string <code>queryString</code>.</div>
       </div><div class="docs-entry" id="s-182cdf19abb7">
-        <div><a href="#s-182cdf19abb7">getUri</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L446">Source ↗</a></div>
+        <div><a href="#s-182cdf19abb7">getUri</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L446">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getUri(address: <span class="hljs-type">HttpAddress</span>): <span class="hljs-type">Uri</span></code></pre>
         <div class="docs-description">Retrieve URI from <code>address</code>.</div>
       </div><div class="docs-entry" id="s-d114dcd0d38c">
-        <div><a href="#s-d114dcd0d38c">redirect</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L461">Source ↗</a></div>
+        <div><a href="#s-d114dcd0d38c">redirect</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L461">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> redirect(srcuri, dsturi: <span class="hljs-type">Uri</span>): <span class="hljs-type">Uri</span></code></pre>
         <div class="docs-description">Transform original&#39;s URL <code>srcuri</code> to <code>dsturi</code>.</div>
       </div><div class="docs-entry" id="s-d00c7e96180c">
-        <div><a href="#s-d00c7e96180c">redirect</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L473">Source ↗</a></div>
+        <div><a href="#s-d00c7e96180c">redirect</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L473">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> redirect(session: <span class="hljs-type">HttpSessionRef</span>, srcaddr: <span class="hljs-type">HttpAddress</span>, uri: <span class="hljs-type">Uri</span>): <span class="hljs-type">HttpResult</span>[<span class="hljs-type">HttpAddress</span>]</code></pre>
         <div class="docs-description">Transform original address <code>srcaddr</code> using redirected url <code>uri</code> and
 session <code>session</code> parameters.</div>
       </div><div class="docs-entry" id="s-a83ba89f2b5d">
-        <div><a href="#s-a83ba89f2b5d">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L828">Source ↗</a></div>
+        <div><a href="#s-a83ba89f2b5d">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L828">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closeWait(session: <span class="hljs-type">HttpSessionRef</span>) <span class="hljs-meta">{.async: (raises: []).}</span></code></pre>
         <div class="docs-description">Closes HTTP session object.
 
 This closes all the connections opened to remote servers.</div>
       </div><div class="docs-entry" id="s-74fcd3f8145a">
-        <div><a href="#s-74fcd3f8145a">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L884">Source ↗</a></div>
+        <div><a href="#s-74fcd3f8145a">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L884">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closeWait(request: <span class="hljs-type">HttpClientRequestRef</span>) <span class="hljs-meta">{.async: (raises: []).}</span></code></pre>
         
       </div><div class="docs-entry" id="s-90d591865fd6">
-        <div><a href="#s-90d591865fd6">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L900">Source ↗</a></div>
+        <div><a href="#s-90d591865fd6">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L900">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closeWait(response: <span class="hljs-type">HttpClientResponseRef</span>) <span class="hljs-meta">{.async: (raises: []).}</span></code></pre>
         
       </div><div class="docs-entry" id="s-a9f6070666e6">
-        <div><a href="#s-a9f6070666e6">new</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1064">Source ↗</a></div>
+        <div><a href="#s-a9f6070666e6">new</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1064">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> new(t: typedesc[<span class="hljs-type">HttpClientRequestRef</span>], session: <span class="hljs-type">HttpSessionRef</span>, ha: <span class="hljs-type">HttpAddress</span>, meth: <span class="hljs-type">HttpMethod</span> = <span class="hljs-type">MethodGet</span>, version: <span class="hljs-type">HttpVersion</span> = <span class="hljs-type">HttpVersion11</span>, flags: <span class="hljs-type">set</span>[<span class="hljs-type">HttpClientRequestFlag</span>] = {}, maxResponseHeadersSize: <span class="hljs-type">int</span> = <span class="hljs-type">HttpMaxHeadersSize</span>, headers: openArray[<span class="hljs-type">HttpHeaderTuple</span>] = [], body: openArray[byte] = []): <span class="hljs-type">HttpClientRequestRef</span></code></pre>
         
       </div><div class="docs-entry" id="s-9f6dcc657278">
-        <div><a href="#s-9f6dcc657278">new</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1085">Source ↗</a></div>
+        <div><a href="#s-9f6dcc657278">new</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1085">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> new(t: typedesc[<span class="hljs-type">HttpClientRequestRef</span>], session: <span class="hljs-type">HttpSessionRef</span>, url: <span class="hljs-type">string</span>, meth: <span class="hljs-type">HttpMethod</span> = <span class="hljs-type">MethodGet</span>, version: <span class="hljs-type">HttpVersion</span> = <span class="hljs-type">HttpVersion11</span>, flags: <span class="hljs-type">set</span>[<span class="hljs-type">HttpClientRequestFlag</span>] = {}, maxResponseHeadersSize: <span class="hljs-type">int</span> = <span class="hljs-type">HttpMaxHeadersSize</span>, headers: openArray[<span class="hljs-type">HttpHeaderTuple</span>] = [], body: openArray[byte] = []): <span class="hljs-type">HttpResult</span>[<span class="hljs-type">HttpClientRequestRef</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-79fd383d6dc3">
-        <div><a href="#s-79fd383d6dc3">post</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1153">Source ↗</a></div>
+        <div><a href="#s-79fd383d6dc3">post</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1153">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> post(t: typedesc[<span class="hljs-type">HttpClientRequestRef</span>], session: <span class="hljs-type">HttpSessionRef</span>, address: <span class="hljs-type">HttpAddress</span> | <span class="hljs-type">string</span>, version: <span class="hljs-type">HttpVersion</span> = <span class="hljs-type">HttpVersion11</span>, flags: <span class="hljs-type">set</span>[<span class="hljs-type">HttpClientRequestFlag</span>] = {}, maxResponseHeadersSize: <span class="hljs-type">int</span> = <span class="hljs-type">HttpMaxHeadersSize</span>, headers: openArray[<span class="hljs-type">HttpHeaderTuple</span>] = [], body: openArray[<span class="hljs-type">char</span>] = []): <span class="hljs-type">auto</span></code></pre>
         
       </div><div class="docs-entry" id="s-a88b5ad6f3ff">
-        <div><a href="#s-a88b5ad6f3ff">open</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1295">Source ↗</a></div>
+        <div><a href="#s-a88b5ad6f3ff">open</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1295">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> open(request: <span class="hljs-type">HttpClientRequestRef</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">HttpBodyWriter</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-9c92f10f3727">
-        <div><a href="#s-9c92f10f3727">finish</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1334">Source ↗</a></div>
+        <div><a href="#s-9c92f10f3727">finish</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1334">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> finish(request: <span class="hljs-type">HttpClientRequestRef</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">HttpClientResponseRef</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-bed816612b7e">
-        <div><a href="#s-bed816612b7e">send</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1353">Source ↗</a></div>
+        <div><a href="#s-bed816612b7e">send</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1353">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> send(request: <span class="hljs-type">HttpClientRequestRef</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">HttpClientResponseRef</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-94bad5986b56">
-        <div><a href="#s-94bad5986b56">getNewLocation</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1375">Source ↗</a></div>
+        <div><a href="#s-94bad5986b56">getNewLocation</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1375">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getNewLocation(resp: <span class="hljs-type">HttpClientResponseRef</span>): <span class="hljs-type">HttpResult</span>[<span class="hljs-type">HttpAddress</span>]</code></pre>
         <div class="docs-description">Returns new address according to response&#39;s <code><span class="hljs-type">Location</span></code> header value.</div>
       </div><div class="docs-entry" id="s-86a020971e63">
-        <div><a href="#s-86a020971e63">getBodyReader</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1386">Source ↗</a></div>
+        <div><a href="#s-86a020971e63">getBodyReader</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1386">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getBodyReader(response: <span class="hljs-type">HttpClientResponseRef</span>): <span class="hljs-type">HttpBodyReader</span> <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-7d2903789554">
-        <div><a href="#s-7d2903789554">finish</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1426">Source ↗</a></div>
+        <div><a href="#s-7d2903789554">finish</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1426">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> finish(response: <span class="hljs-type">HttpClientResponseRef</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-f32aae241c8f">
-        <div><a href="#s-f32aae241c8f">getBodyBytes</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1445">Source ↗</a></div>
+        <div><a href="#s-f32aae241c8f">getBodyBytes</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1445">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getBodyBytes(response: <span class="hljs-type">HttpClientResponseRef</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[byte]] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-ffa872ba9a6f">
-        <div><a href="#s-ffa872ba9a6f">getBodyBytes</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1469">Source ↗</a></div>
+        <div><a href="#s-ffa872ba9a6f">getBodyBytes</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1469">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getBodyBytes(response: <span class="hljs-type">HttpClientResponseRef</span>, nbytes: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[byte]] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-a13df900c195">
-        <div><a href="#s-a13df900c195">consumeBody</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1495">Source ↗</a></div>
+        <div><a href="#s-a13df900c195">consumeBody</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1495">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> consumeBody(response: <span class="hljs-type">HttpClientResponseRef</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-d4d2c8084b11">
-        <div><a href="#s-d4d2c8084b11">tunnel</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1520">Source ↗</a></div>
+        <div><a href="#s-d4d2c8084b11">tunnel</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1520">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> tunnel(response: <span class="hljs-type">HttpClientResponseRef</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">AsyncStream</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-e05896b75232">
-        <div><a href="#s-e05896b75232">redirect</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1607">Source ↗</a></div>
+        <div><a href="#s-e05896b75232">redirect</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1607">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> redirect(request: <span class="hljs-type">HttpClientRequestRef</span>, ha: <span class="hljs-type">HttpAddress</span>): <span class="hljs-type">HttpResult</span>[<span class="hljs-type">HttpClientRequestRef</span>]</code></pre>
         <div class="docs-description">Create new request object using original request object <code>request</code> and
 new redirected address <code>ha</code>.
@@ -417,7 +417,7 @@ new redirected address <code>ha</code>.
 This procedure could return an error if number of redirects exceeded
 maximum allowed number of redirects in request&#39;s session.</div>
       </div><div class="docs-entry" id="s-394d0e3874f1">
-        <div><a href="#s-394d0e3874f1">redirect</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1630">Source ↗</a></div>
+        <div><a href="#s-394d0e3874f1">redirect</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1630">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> redirect(request: <span class="hljs-type">HttpClientRequestRef</span>, uri: <span class="hljs-type">Uri</span>): <span class="hljs-type">HttpResult</span>[<span class="hljs-type">HttpClientRequestRef</span>]</code></pre>
         <div class="docs-description">Create new request object using original request object <code>request</code> and
 redirected URL <code>uri</code>.
@@ -426,24 +426,24 @@ This procedure could return an error if number of redirects exceeded
 maximum allowed number of redirects in request&#39;s session or <code>uri</code> is
 incorrect or not supported.</div>
       </div><div class="docs-entry" id="s-e2d436910e04">
-        <div><a href="#s-e2d436910e04">fetch</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1657">Source ↗</a></div>
+        <div><a href="#s-e2d436910e04">fetch</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1657">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fetch(request: <span class="hljs-type">HttpClientRequestRef</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">HttpResponseTuple</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-c27ec66b6490">
-        <div><a href="#s-c27ec66b6490">fetch</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1676">Source ↗</a></div>
+        <div><a href="#s-c27ec66b6490">fetch</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1676">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> fetch(session: <span class="hljs-type">HttpSessionRef</span>, url: <span class="hljs-type">Uri</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">HttpResponseTuple</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-26d305438dd6">
-        <div><a href="#s-26d305438dd6">getServerSentEvents</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1740">Source ↗</a></div>
+        <div><a href="#s-26d305438dd6">getServerSentEvents</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1740">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getServerSentEvents( response: <span class="hljs-type">HttpClientResponseRef</span>, maxEventSize: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span></code></pre>
         
       </div><div class="docs-entry" id="s-d8bc1b7bd186">
-        <div><a href="#s-d8bc1b7bd186">directProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1842">Source ↗</a></div>
+        <div><a href="#s-d8bc1b7bd186">directProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1842">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> directProvider(): <span class="hljs-type">HttpConnectionProvider</span></code></pre>
         <div class="docs-description">Return a connection provider that supplies connections directly to the
 requested address.</div>
       </div><div class="docs-entry" id="s-bd3e7487b421">
-        <div><a href="#s-bd3e7487b421">httpProxyProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1852">Source ↗</a></div>
+        <div><a href="#s-bd3e7487b421">httpProxyProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1852">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> httpProxyProvider(proxy: <span class="hljs-type">HttpAddress</span>): <span class="hljs-type">HttpConnectionProvider</span></code></pre>
         <div class="docs-description">Return a connection provider that supplies connections via a forwarding
 HTTP proxy.
@@ -451,17 +451,17 @@ HTTP proxy.
 The connection to the proxy can be established via TLS enabling the use
 of secure proxies.</div>
       </div><div class="docs-entry" id="s-4cf66939fe17">
-        <div><a href="#s-4cf66939fe17">httpConnectProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1876">Source ↗</a></div>
+        <div><a href="#s-4cf66939fe17">httpConnectProvider</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1876">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> httpConnectProvider(proxy: <span class="hljs-type">HttpAddress</span>): <span class="hljs-type">HttpConnectionProvider</span></code></pre>
         <div class="docs-description">Return a provider that establishes HTTP CONNECT tunnel connections through
 the given proxy</div>
       </div></section><section id="kind-template"><h2>Templates <small>2</small></h2>
       <div class="docs-entry" id="s-980ff28b4f08">
-        <div><a href="#s-980ff28b4f08">get</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1134">Source ↗</a></div>
+        <div><a href="#s-980ff28b4f08">get</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1134">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> get(t: typedesc[<span class="hljs-type">HttpClientRequestRef</span>], session: <span class="hljs-type">HttpSessionRef</span>, address: <span class="hljs-type">HttpAddress</span> | <span class="hljs-type">string</span>, version: <span class="hljs-type">HttpVersion</span> = <span class="hljs-type">HttpVersion11</span>, flags: <span class="hljs-type">set</span>[<span class="hljs-type">HttpClientRequestFlag</span>] = {}, maxResponseHeadersSize: <span class="hljs-type">int</span> = <span class="hljs-type">HttpMaxHeadersSize</span>, headers: openArray[<span class="hljs-type">HttpHeaderTuple</span>] = []</code></pre>
         
       </div><div class="docs-entry" id="s-60f95f88b279">
-        <div><a href="#s-60f95f88b279">post</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpclient.nim#L1145">Source ↗</a></div>
+        <div><a href="#s-60f95f88b279">post</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpclient.nim#L1145">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> post(t: typedesc[<span class="hljs-type">HttpClientRequestRef</span>], session: <span class="hljs-type">HttpSessionRef</span>, address: <span class="hljs-type">HttpAddress</span> | <span class="hljs-type">string</span>, version: <span class="hljs-type">HttpVersion</span> = <span class="hljs-type">HttpVersion11</span>, flags: <span class="hljs-type">set</span>[<span class="hljs-type">HttpClientRequestFlag</span>] = {}, maxResponseHeadersSize: <span class="hljs-type">int</span> = <span class="hljs-type">HttpMaxHeadersSize</span>, headers: openArray[<span class="hljs-type">HttpHeaderTuple</span>] = [], body: openArray[byte] | <span class="hljs-type">seq</span>[byte]): <span class="hljs-type">auto</span></code></pre>
         
       </div></section>
@@ -469,7 +469,7 @@ the given proxy</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

@@ -2,7 +2,7 @@
 
 > A fast Hyper Server & Web Framework
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/supranim.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/supranim.html)
 
 [Repository](https://github.com/supranim/supranim) · [Manifest](https://github.com/supranim/supranim/blob/HEAD/supranim.nimble)
 

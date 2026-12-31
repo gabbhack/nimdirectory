@@ -1,10 +1,10 @@
 # logging packages
 
-17 packages · 4 active GitHub repositories in 90 days · 2026-12-30 UTC
+17 packages · 4 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [chronicles](https://nimble.eu.org/pkg/chronicles.md): A crafty implementation of structured logging for Nim · stable v0.12.4 · Nim >= 2.0.16
+- [chronicles](https://nimble.eu.org/pkg/chronicles.md): A crafty implementation of structured logging for Nim · stable v0.12.5 · Nim >= 2.0.16
 - [prometheus](https://nimble.eu.org/pkg/prometheus.md): Library for exposing metrics to Prometheus · Nim >= 0.19.4
 - [logit](https://nimble.eu.org/pkg/logit.md): Dependency-free, cross-platform and small logging library for Nim, with a simple and comfortable API · Nim >= 1.6.14
 - [kslog](https://nimble.eu.org/pkg/kslog.md): Minimalistic Kernel-Syslogd For Linux in Nim · stable 0.7.9 · Nim >= 0.20

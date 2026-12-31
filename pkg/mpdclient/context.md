@@ -2,7 +2,7 @@
 
 > MPD client library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/mpdclient.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/mpdclient.html)
 
 [Repository](https://github.com/SolitudeSF/mpdclient) · [Manifest](https://github.com/SolitudeSF/mpdclient/blob/HEAD/mpdclient.nimble)
 

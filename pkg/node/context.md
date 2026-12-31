@@ -2,7 +2,7 @@
 
 > Library for async programming and communication. This Library uses a future/promise, non-blocking I/O model based on libuv.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/node.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/node.html)
 
 [Repository](https://github.com/tulayang/nimnode) · [Manifest](https://github.com/tulayang/nimnode/blob/HEAD/node.nimble) · [Website](https://tulayang.github.io/node/)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [node](https://nimble.eu.org/pkg/node.md) | Selected | — | >= 0.17.1 | MIT | 2017-09-26 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [nimony\~aoughwl\~net](https://nimble.eu.org/pkg/nimony~aoughwl~net.md) | #tcp | — | Nimony | MIT | 2026-11-19 | 3
 [datcontext](https://nimble.eu.org/pkg/datcontext.md) | #socket | — | >= 2.2.12 | MIT | 2026-11-24 | 0
 

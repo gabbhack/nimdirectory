@@ -2,7 +2,7 @@
 
 > A Jester web plugin that allows easy message passing between pages using a browser cookie.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/jestercookiemsgs.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jestercookiemsgs.html)
 
 [Repository](https://github.com/JohnAD/jestercookiemsgs) · [Manifest](https://github.com/JohnAD/jestercookiemsgs/blob/HEAD/jestercookiemsgs.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jestercookiemsgs](https://nimble.eu.org/pkg/jestercookiemsgs.md) | Selected | v1.0.1 | >= 1.2.0 | MIT | 2020-06-13 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [jester](https://nimble.eu.org/pkg/jester.md) | #web | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 [jestermongopool](https://nimble.eu.org/pkg/jestermongopool.md) | #web | v1.0.1 | >= 1.2.0 | MIT | 2020-06-14 | 0
 

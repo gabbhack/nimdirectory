@@ -2,7 +2,7 @@
 
 > Really lightweight template engine
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/tim.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tim.html)
 
 [Repository](https://github.com/tim-engine/tim) · [Manifest](https://github.com/tim-engine/tim/blob/HEAD/tim.nimble) · [Website](https://github.com/openpeeps/tim)
 
@@ -17,9 +17,9 @@ Nimble: `nimble install tim` · Atlas: `atlas use tim`
 - Author: OpenPeeps
 - Stable release: 0.2.11
 - Latest tag: 0.2.11
-- Development manifest: 0.2.12
+- Development manifest: 0.3.0
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-17
+- Last commit date: 2026-12-30
 - Stars: 69
 - Documentation: unavailable
 
@@ -31,9 +31,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 2.2.10](https://nimble.eu.org/pkg/nim.md)
 - [datpkgr >= 0.1.12](https://nimble.eu.org/pkg/datpkgr.md)
-- [vancode >= 0.3.2](https://nimble.eu.org/pkg/vancode.md)
+- [vancode >= 0.5.5](https://nimble.eu.org/pkg/vancode.md)
+- [dynasm >= 0.1.0](https://nimble.eu.org/pkg/dynasm.md)
 - [checksums >= 0.2.2](https://nimble.eu.org/pkg/checksums.md)
-- [voodoo >= 0.2.1](https://nimble.eu.org/pkg/voodoo.md)
+- [voodoo >= 0.2.3](https://nimble.eu.org/pkg/voodoo.md)
 - [watchout >= 0.3.2](https://nimble.eu.org/pkg/watchout.md)
 - [openparser >= 0.4.2](https://nimble.eu.org/pkg/openparser.md)
 - [semver >= 1.2.3](https://nimble.eu.org/pkg/semver.md)
@@ -51,7 +52,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[tim](https://nimble.eu.org/pkg/tim.md) | Selected | 0.2.11 | >= 2.2.10 | MIT | 2026-12-17 | 2
+[tim](https://nimble.eu.org/pkg/tim.md) | Selected | 0.2.11 | >= 2.2.10 | MIT | 2026-12-30 | 2
 [nimja](https://nimble.eu.org/pkg/nimja.md) | #template | — | >= 1.4.8 | MIT | 2026-11-04 | 6
 [alasgar](https://nimble.eu.org/pkg/alasgar.md) | #engine | — | >= 2.2.0 | MIT | 2026-11-03 | 0
 [nim2d](https://nimble.eu.org/pkg/nim2d.md) | #engine | — | >= 2.0.0 | zlib | 2026-07-10 | 0

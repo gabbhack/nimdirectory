@@ -1,6 +1,6 @@
 # stdlib packages
 
-18 packages · 6 active GitHub repositories in 90 days · 2026-12-30 UTC
+19 packages · 6 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -22,3 +22,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md): Native, blocking TCP primitives for nimony — the bottom of the tcp to net to serve stack. Binds directly to the platform socket API (POSIX/Winsock), hands you raw TcpHandles and caller-owned buffers,… (Nimony)
 - [nimony\~aoughwl\~web](https://nimble.eu.org/pkg/nimony~aoughwl~web.md): HTML + validated CSS in one nimony block: a declarative DSL that builds a typed HTML tree and inline-validates every style declaration against the MDN grammar, lowering each style block to a single s… (Nimony)
 - [nimony\~aoughwl\~ws](https://nimble.eu.org/pkg/nimony~aoughwl~ws.md): Pure-nimony WebSocket (RFC 6455), server and client, over net / net-tls — framing, masking, ping/pong, close handshake, ws:// and wss://. (Nimony)
+- [pysimperr](https://nimble.eu.org/pkg/pysimperr.md): Simple error(exception) types like Python's in pure Nim · Nim > 2.0.8

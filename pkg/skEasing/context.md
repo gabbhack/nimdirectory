@@ -2,7 +2,7 @@
 
 > A collection of easing curves for animation purposes.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/skEasing.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/skEasing.html)
 
 [Repository](https://github.com/Skrylar/skEasing) · [Manifest](https://github.com/Skrylar/skEasing/blob/HEAD/skEasing.nimble)
 

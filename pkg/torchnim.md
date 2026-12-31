@@ -2,7 +2,7 @@
 
 > PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
 
 [Repository](https://github.com/kbelludoo/torchnim) · [Manifest](https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble)
 
@@ -19,8 +19,8 @@ Nimble: `nimble install torchnim` · Atlas: `atlas use torchnim`
 - Latest tag: v0.6.0
 - Development manifest: 0.7.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-30
-- Stars: 11
+- Last commit date: 2026-12-31
+- Stars: 12
 - Documentation: unavailable
 
 Tags: [deep-learning](https://nimble.eu.org/categories/deep-learning.md), [machine-learning](https://nimble.eu.org/categories/machine-learning.md), [neural-network](https://nimble.eu.org/categories/neural-network.md), [tensor](https://nimble.eu.org/categories/tensor.md), [cuda](https://nimble.eu.org/categories/cuda.md)
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-30 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-31 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #tensor | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [torch](https://nimble.eu.org/pkg/torch.md) | #machine-learning | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 [hippo](https://nimble.eu.org/pkg/hippo.md) | #cuda | v0.8.0 | >= 2.1.9 | MIT | 2026-12-11 | 0
@@ -62,6 +62,23 @@ torchnim
 Um núcleo tipo PyTorch em Nim puro: tensor + autograd + nn, sem Python,
 sem libtorch/ATen e sem dependência nenhuma além da stdlib do Nim.
 API familiar para quem vem do PyTorch, binário nativo único no fim.
+
+Foco: especialista em treinar redes ternárias
+
+O centro do torchnim é treinar redes ternárias — pesos já em
+-1/0/+1 durante o treino (estilo BitNet b1.58, com escala por
+camada e STE), não quantizar depois de treinar em float. Em volta
+disso: julgar rápido na CPU (kernel direto do pacote de
+2 bits/peso, sem materializar o peso float) e especialista por
+programa (a mini IA de cada programa ajusta só o próprio
+programa, com log do que aprendeu).
+
+Número medido que sustenta o foco: no comparativo, a rede ternária
+(variante C) ficou com erro DPS de 8,1% ocupando ~3 MB contra
+47 MB do professor float. É esse o terreno onde o torchnim quer
+ser o melhor. Nas operações gerais (matmul, elementwise), o
+PyTorch segue como régua de comparação onde couber — sem promessa
+de empate geral: o centro declarado é ternário.
 
 Instalação
 
@@ -98,13 +115,14 @@ com caminho rápido para 2D contíguo
 - nn (módulos torchnim/nn, torchnim/optim, torchnim/dataset,
 torchnim/serialize; import torchnim traz tudo): Linear, Conv2d
 (stride/padding, via im2col+matmul), maxPool2d/avgPool2d, flatten,
-Embedding, LayerNorm, Dropout, crossEntropyLoss, mseLoss,
+Embedding, LayerNorm, Dropout, crossEntropyLoss,
+linearCrossEntropyLoss (cabeça+CE fundidos), mseLoss,
 otimizadores SGD com momentum e Adam/AdamW, DataLoader com shuffle
 determinístico e salvar/carregar pesos (saveStateDict/loadStateDict;
 safetensors ler/escrever com saveSafetensors/loadSafetensors,
 F32/F64, metadata, erro claro em dtype errado — fase 5)
 
-- 50 testes CPU (16 tensor + 11 nn + 6 transformer + 6 safetensors + 11 ONNX) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
+- 74 testes CPU (17 tensor + 13 nn + 6 transformer + 6 safetensors + 11 ONNX + 12 elementwise/redução + 3 GEMM + 6 mini IA) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
 views/broadcast/elementwise/reduções/softmax/cat/matmul em lote, Conv2d,
 pooling, Embedding, LayerNorm, CrossEntropy e indexSelect
 
@@ -118,9 +136,19 @@ Conv2d roda im2col (gatherFlat CUDA) + matmul na placa.
 
 - Kernels CPU via C emitido pelo Nim, fase 4: GEMM estilo GotoBLAS com
 packing de A/B em painéis, microkernel 6×16 (f32) / 6×8 (f64)
-com acumuladores em registrador via intrinsics AVX2/FMA,
-OpenMP por bloco de colunas (-d:torchnimNoThreads/
+com acumuladores em registrador via intrinsics AVX2/FMA e variante
+AVX-512 6×32/6×16 escolhida por sonda de throughput no
+primeiro GEMM grande (CPU com 1 unidade FMA de 512 bits + downclock
+pode perder pro AVX2 — nesta máquina o teto FMA puro em cpu-time foi
+~38–41 GFLOPS AVX-512 contra ~53 AVX2; TORCHNIM_GEMM=avx2|avx512
+força, TORCHNIM_GEMM_DEBUG=1 mostra a sonda). Threads: no Linux um
+pool próprio de pthreads com espera passiva (o spin do
+OpenMP/libgomp queimava cpu-time e roubava núcleo em máquina
+disputada; fora do Linux segue OpenMP), número via
+OMP_NUM_THREADS ou núcleos online (-d:torchnimNoThreads/
 -d:torchnimNoAvx2 desligam; sem AVX2 o mesmo desenho roda escalar).
+Bench reproduzível em cpu-time + wall:
+benchmarks/bench_gemm_cpu.nim (intercalar binários A/B por forma).
 Um kernel só pros três sentidos: forward, dA=G@Bᵀ e dB=Aᵀ@G são o
 mesmo GEMM com transposição no packing. Medido na mesma máquina
 compartilhada (4 núcleos), melhor de 15/7 repetições, antes → depois:
@@ -129,50 +157,25 @@ matmul 512×512 float32 24,9 → ~45–59 GFLOPS, 1024×1024 float32
 forward+backward 512 f32 115,9 → ~23 ms, 1024 f32 892 → ~196 ms
 (checksum idêntico). Com AVX-512 nesta máquina: 512 f32 até
 149,7 GFLOPS, 1024 f32 até 141,0, 1024 f64 até 127,7,
-fwd+bwd 1024 f32 ~85 ms. Ainda atrás do BLAS do PyTorch
+fwd+bwd 1024 f32 ~85 ms (máquina livre, wall). Depois, com o
+host bem disputado (steal + treino em paralelo; wall não comparável,
+régua em cpu-time, A/B intercalado forma a forma, mediana de 2):
+pool passivo + sonda AVX2/AVX-512 cortaram o cpu_ms por GEMM com
+4 threads em 65% (512 f32: 28,8 → 10,1 ms), 36% (1024 f32:
+105 → 67), 82–90% nos retangulares 64×1024×1024 e
+1024×1024×64 e 97% no 128×512×128 (25,2 → 0,68; era quase tudo
+spin do OpenMP); com 1 thread, a sonda escolhendo AVX2 cortou
+23% no 512 f32 (10,6 → 8,2 ms) e 6–15% nas demais formas f32
+(f64 ~empate). Ainda atrás do BLAS do PyTorch
 (253,6 GFLOPS no 512, medido no Kaggle), mas o buraco caiu de
 ~13× para ~2–5× conforme o caminho.
 Elementwise com threads foi medido e piorou (16M f32: ~35 ms
 sem threads vs ~117 ms com 4, limitado por memória), então threads
-ficam só no matmul. Sem PyTorch nesta máquina para comparar —
-baseline é o próprio torchnim anterior, declarado. Na GPU (Tesla T4) matmul 1024×1024
-entre 279 e 439 GFLOPS nas rodadas medidas; protótipo WMMA
-(tensor cores FP16, examples/wmma_bench.cu) mediu 4.276,9 GFLOPS
-no matmul 1024×1024 na mesma T4; integrado ao backend como
-tnCudaMatmulWmma (binding Nim cuda.tnCudaMatmulWmma, fallback
-float32 fora do alinhamento). Com scratch de conversão reusado
-(sem cudaMalloc/cudaFree por chamada — era isso que segurava a
-medição anterior em 2.066,2 GFLOPS), cache explícito de pesos half
-(tnCudaHalfCacheCreate/Update/Free + tnCudaMatmulWmmaCachedB) e
-dispatch automático opt-in (tnCudaMatmulAuto, FP16 declarado só
-em matmul grande e alinhado; tnCudaMatmul não muda de precisão),
-medido na T4 (examples/wmma_cache_bench.cu, erro máx vs float32
-≤ 2,3e-4): 1024×1024 WMMA ~7.500 GFLOPS, com cache de pesos
-~8.300 GFLOPS; 2048×2048 com cache ~10.700 GFLOPS (float32
-comum: ~450–490). WMMA também dentro do megakernel (abaixo).
-
-- GPT decoder-only (torchnim/transformer, estilo nanoGPT) treinando
-Dom Casmurro em nível de caractere (381.456 caracteres, vocabulário 95,
-821.888 parâmetros): na GPU, validação 4,50 → 2,50 em 400 steps
-(batch 64, 0,43 s/step, memória plana) e → 1,71 em 1500 steps
-(batch 32), gerando português reconhecível com ortografia antiga.
-
-- Megakernel persistente de treino (torchnim/mega, examples/gpt_mega.nim):
-o treino inteiro dentro da placa de vídeo — 1 launch de CPU executa
-centenas/milhares de steps (amostragem do corpus residente na VRAM,
-forward, backward, cross-entropy e AdamW em laço device-side com
-barreiras globais, grid cooperativo). Na T4: 400 steps com validação
-2,66 a 0,070 s/step (2,9× o caminho com CPU no meio, paridade de
-loss) e 5000 steps em 365 s com validação 1,77. Config fixa v1
-(batch 32, contexto 128, embd 128, 4 camadas/4 heads, vocabulário ≤ 128,
-float32); erro de lançamento falha limpo sem travar a GPU.
-
-- Megakernel configurável + otimizado (v0.6.0): dimensões variáveis
-(--embd --layers --heads --ctx --batch, limites declarados e validação
-antes de alocar), matmul 64×64 com register blocking e loads float4 —
-modelo de 4,83M parâmetros (embd 256, 6 camadas, contexto 256) treinou
-nas obras completas de Machado de Assis (11 obras, 3,68M caracteres,
---corpus machado) com 
+ficam só no matmul (reconfirmado com pool passivo em protótipo:
+cpu +10–30% por wall −10–15% em host disputado).
+Elementwise/redução CPU (2026-12-30): o gargalo não era o
+kernel — era o grafo. Toda op montava parents+closure e alocava
+data+grad zerados mesmo sem gradi
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/torchnim/context.md)

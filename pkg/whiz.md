@@ -2,7 +2,7 @@
 
 > A message queue library implementing ZMTP 3.0 in Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/whiz.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/whiz.html)
 
 [Repository](https://github.com/openpeeps/whiz) · [Manifest](https://github.com/openpeeps/whiz/blob/HEAD/whiz.nimble)
 

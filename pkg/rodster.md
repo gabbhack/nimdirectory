@@ -2,7 +2,7 @@
 
 > rodster
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/rodster.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/rodster.html)
 
 [Repository](https://github.com/j-a-s-d/rodster) · [Manifest](https://github.com/j-a-s-d/rodster/blob/HEAD/rodster.nimble)
 

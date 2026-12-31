@@ -2,7 +2,7 @@
 
 > Nim cryptographic library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypto.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypto.html)
 
 [Repository](https://github.com/cheatfate/nimcrypto) · [Manifest](https://github.com/cheatfate/nimcrypto/blob/HEAD/nimcrypto.nimble)
 
@@ -30,7 +30,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 1.6](https://nimble.eu.org/pkg/nim.md)
 
-[Direct dependents: 47](https://nimble.eu.org/api/v1/packages/nimcrypto/dependents.json)
+[Direct dependents: 48](https://nimble.eu.org/api/v1/packages/nimcrypto/dependents.json)
 
 ## API and examples
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | Selected | — | >= 1.6 | MIT | 2026-07-06 | 47
+[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | Selected | — | >= 1.6 | MIT | 2026-07-06 | 48
 [bearssl](https://nimble.eu.org/pkg/bearssl.md) | #crypto | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 15
 [constantine](https://nimble.eu.org/pkg/constantine.md) | #crypto | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 [checksums](https://nimble.eu.org/pkg/checksums.md) | #crypto | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 34

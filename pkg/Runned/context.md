@@ -2,7 +2,7 @@
 
 > Runned is a simple tool to check the execution time of terminal commands.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/Runned.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/Runned.html)
 
 **Archived repository.**
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [Runned](https://nimble.eu.org/pkg/Runned.md) | Selected | — | — | MIT | 2025-01-24 | 0
-[metronome](https://nimble.eu.org/pkg/metronome.md) | #time | v0.5.2 | >= 2.2.10 | MIT | 2026-10-26 | 0
+[metronome](https://nimble.eu.org/pkg/metronome.md) | #time | v0.5.2 | >= 2.2.10 | MIT | 2026-12-30 | 1
 [otp](https://nimble.eu.org/pkg/otp.md) | #time | 0.3.3 | — | MIT | 2023-10-07 | 0
 [timestamp](https://nimble.eu.org/pkg/timestamp.md) | #time | 0.4.2 | >= 1.0.0 | MIT | 2021-04-01 | 3
 

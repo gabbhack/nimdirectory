@@ -1,6 +1,6 @@
 # metaprogramming packages
 
-13 packages · 1 active GitHub repositories in 90 days · 2026-12-30 UTC
+14 packages · 2 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,5 +15,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [typelists](https://nimble.eu.org/pkg/typelists.md): Typelists in Nim · Nim >= 0.20
 - [metatools](https://nimble.eu.org/pkg/metatools.md): Metaprogramming tools for Nim · Nim >= 0.19.9
 - [seiryu](https://nimble.eu.org/pkg/seiryu.md): A nimble package for improving your Nim code · Nim >= 2.0.4
+- [intflags](https://nimble.eu.org/pkg/intflags.md): sugar to generate intflag enum as well as operations · Nim > 2.0.8
 - [nesm](https://nimble.eu.org/pkg/nesm.md): A macro for generating \[de\]serializers for given objects · Nim >= 1.4.8
 - [tuples](https://nimble.eu.org/pkg/tuples.md): Tuple manipulation utilities (archived)

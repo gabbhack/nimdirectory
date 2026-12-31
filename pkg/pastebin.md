@@ -2,7 +2,7 @@
 
 > Pastebin API wrapper
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/pastebin.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/pastebin.html)
 
 [Repository](https://github.com/achesak/nim-pastebin) · [Manifest](https://github.com/achesak/nim-pastebin/blob/HEAD/pastebin.nimble)
 

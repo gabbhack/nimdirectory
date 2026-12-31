@@ -2,7 +2,7 @@
 
 > A simple 2D game engine for Nim language.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimgame2.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimgame2.html)
 
 [Repository](https://github.com/Vladar4/nimgame2) · [Manifest](https://github.com/Vladar4/nimgame2/blob/HEAD/nimgame2.nimble)
 

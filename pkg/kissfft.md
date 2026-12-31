@@ -2,7 +2,7 @@
 
 > Nim binding for KissFFT Fast Fourier Transform library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/kissfft.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/kissfft.html)
 
 [Repository](https://github.com/m13253/nim-kissfft) · [Manifest](https://github.com/m13253/nim-kissfft/blob/HEAD/kissfft.nimble)
 

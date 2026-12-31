@@ -2,7 +2,7 @@
 
 > The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren…
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -56,7 +56,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md) | Selected | — | Nimony | MIT | 2026-08-07 | 0
-[karax](https://nimble.eu.org/pkg/karax.md) | #ui | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 14
+[karax](https://nimble.eu.org/pkg/karax.md) | #ui | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 15
 [nimx](https://nimble.eu.org/pkg/nimx.md) | #ui | — | — | MIT | 2026-07-07 | 0
 [fidget](https://nimble.eu.org/pkg/fidget.md) | #ui | 0.7.10 | >= 1.4.0 | MIT | 2026-11-15 | 2
 

@@ -2,7 +2,7 @@
 
 > A library to provide abstract access to various archives.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/physfs.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/physfs.html)
 
 [Repository](https://github.com/fowlmouth/physfs)
 

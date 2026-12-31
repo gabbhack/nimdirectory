@@ -2,7 +2,7 @@
 
 > most quick REPL of nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/replim.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/replim.html)
 
 [Repository](https://github.com/mtshiba/replim) · [Manifest](https://github.com/mtshiba/replim/blob/HEAD/replim.nimble)
 

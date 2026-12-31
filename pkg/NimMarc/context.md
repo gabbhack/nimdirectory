@@ -2,7 +2,7 @@
 
 > Marc21 parser for Nimlang
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/NimMarc.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/NimMarc.html)
 
 [Repository](https://github.com/rsirres/NimMarc) · [Manifest](https://github.com/rsirres/NimMarc/blob/HEAD/NimMarc.nimble)
 

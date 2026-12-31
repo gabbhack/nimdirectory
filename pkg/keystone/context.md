@@ -2,7 +2,7 @@
 
 > Bindings to the Keystone Assembler.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/keystone.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/keystone.html)
 
 [Repository](https://github.com/71/Keystone.nim) · [Manifest](https://github.com/71/Keystone.nim/blob/HEAD/keystone.nimble) · [Website](https://github.com/6A/Keystone.nim)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [keystone](https://nimble.eu.org/pkg/keystone.md) | Selected | — | >= 1.2.8 | MIT | 2020-11-23 | 0
-[dynasm](https://nimble.eu.org/pkg/dynasm.md) | #asm | — | >= 2.2.0 | MIT | 2026-12-22 | 4
+[dynasm](https://nimble.eu.org/pkg/dynasm.md) | #asm | — | >= 2.2.0 | MIT | 2026-12-22 | 5
 [cpuwhat](https://nimble.eu.org/pkg/cpuwhat.md) | #x86 | — | >= 1.0.0 | ISC | 2021-01-01 | 1
 [dali](https://nimble.eu.org/pkg/dali.md) | #assembler | v0.2.0 | >= 1.0.0 | AGPL-3.0 | 2019-10-23 | 0
 

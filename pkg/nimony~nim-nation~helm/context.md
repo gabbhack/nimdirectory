@@ -2,7 +2,7 @@
 
 > Server-side sessions for Nimony
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~helm.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~helm.html)
 
 Declared Nimony (Nim 3) support.
 

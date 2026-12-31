@@ -83,35 +83,35 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/apps/http/shttpserver</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/shttpserver.nim">View source ↗</a></p>
+    <article><h1>chronos/apps/http/shttpserver</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/shttpserver.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>4</small></h2>
       <div class="docs-entry" id="s-d20d234a8d86">
-        <div><a href="#s-d20d234a8d86">SecureHttpServer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/shttpserver.nim#L18">Source ↗</a></div>
+        <div><a href="#s-d20d234a8d86">SecureHttpServer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/shttpserver.nim#L18">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SecureHttpServer</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">HttpServer</span>
   secureFlags*: <span class="hljs-type">set</span>[<span class="hljs-type">TLSFlags</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-a8012b26e4d7">
-        <div><a href="#s-a8012b26e4d7">SecureHttpServerRef</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/shttpserver.nim#L23">Source ↗</a></div>
+        <div><a href="#s-a8012b26e4d7">SecureHttpServerRef</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/shttpserver.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SecureHttpServerRef</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">SecureHttpServer</span></code></pre>
         
       </div><div class="docs-entry" id="s-9e66fdcaa6cb">
-        <div><a href="#s-9e66fdcaa6cb">SecureHttpConnection</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/shttpserver.nim#L25">Source ↗</a></div>
+        <div><a href="#s-9e66fdcaa6cb">SecureHttpConnection</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/shttpserver.nim#L25">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SecureHttpConnection</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">HttpConnection</span>
   tlsStream*: <span class="hljs-type">TLSAsyncStream</span></code></pre>
         
       </div><div class="docs-entry" id="s-cb58974adb1b">
-        <div><a href="#s-cb58974adb1b">SecureHttpConnectionRef</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/shttpserver.nim#L28">Source ↗</a></div>
+        <div><a href="#s-cb58974adb1b">SecureHttpConnectionRef</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/shttpserver.nim#L28">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SecureHttpConnectionRef</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">SecureHttpConnection</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>2</small></h2>
       <div class="docs-entry" id="s-99a55ba3419e">
-        <div><a href="#s-99a55ba3419e">new</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/shttpserver.nim#L83">Source ↗</a></div>
+        <div><a href="#s-99a55ba3419e">new</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/shttpserver.nim#L83">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> new(htype: typedesc[<span class="hljs-type">SecureHttpServerRef</span>], address: <span class="hljs-type">TransportAddress</span>, processCallback: <span class="hljs-type">HttpProcessCallback2</span>, tlsPrivateKey: <span class="hljs-type">TLSPrivateKey</span>, tlsCertificate: <span class="hljs-type">TLSCertificate</span>, serverFlags: <span class="hljs-type">set</span>[<span class="hljs-type">HttpServerFlags</span>] = {}, socketFlags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {<span class="hljs-type">ReuseAddr</span>}, serverUri = <span class="hljs-type">Uri</span>(), serverIdent = <span class="hljs-string">&quot;&quot;</span>, secureFlags: <span class="hljs-type">set</span>[<span class="hljs-type">TLSFlags</span>] = {}, maxConnections: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>, bufferSize: <span class="hljs-type">int</span> = chronosTransportDefaultBufferSize, backlogSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultBacklogSize</span>,</code></pre>
         
       </div><div class="docs-entry" id="s-59c968b62633">
-        <div><a href="#s-59c968b62633">new</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/shttpserver.nim#L144">Source ↗</a></div>
+        <div><a href="#s-59c968b62633">new</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/shttpserver.nim#L144">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> new(htype: typedesc[<span class="hljs-type">SecureHttpServerRef</span>], address: <span class="hljs-type">TransportAddress</span>, processCallback: <span class="hljs-type">HttpProcessCallback</span>, tlsPrivateKey: <span class="hljs-type">TLSPrivateKey</span>, tlsCertificate: <span class="hljs-type">TLSCertificate</span>, serverFlags: <span class="hljs-type">set</span>[<span class="hljs-type">HttpServerFlags</span>] = {}, socketFlags: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>] = {<span class="hljs-type">ReuseAddr</span>}, serverUri = <span class="hljs-type">Uri</span>(), serverIdent = <span class="hljs-string">&quot;&quot;</span>, secureFlags: <span class="hljs-type">set</span>[<span class="hljs-type">TLSFlags</span>] = {}, maxConnections: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>, bufferSize: <span class="hljs-type">int</span> = chronosTransportDefaultBufferSize, backlogSize: <span class="hljs-type">int</span> = <span class="hljs-type">DefaultBacklogSize</span>,</code></pre>
         
       </div></section>
@@ -119,7 +119,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

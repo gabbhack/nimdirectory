@@ -2,7 +2,7 @@
 
 > TIC-80 bindings
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/tic80.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tic80.html)
 
 [Repository](https://github.com/thisago/tic80) · [Manifest](https://github.com/thisago/tic80/blob/HEAD/tic80.nimble)
 

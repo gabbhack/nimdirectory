@@ -2,7 +2,7 @@
 
 > Generate and view local documentation of installed nimble packages
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimdoc.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimdoc.html)
 
 [Repository](https://github.com/WaywardWizard/nimdoc) · [Manifest](https://github.com/WaywardWizard/nimdoc/blob/HEAD/nimdoc.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimdoc](https://nimble.eu.org/pkg/nimdoc.md) | Selected | — | >= 2.2.6 | MIT | 2026-03-23 | 0
-[karax](https://nimble.eu.org/pkg/karax.md) | #browser | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 14
+[karax](https://nimble.eu.org/pkg/karax.md) | #browser | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 15
 [markdown](https://nimble.eu.org/pkg/markdown.md) | #docs | — | >= 0.19.0 | MIT | 2026-09-03 | 9
 [booyaka](https://nimble.eu.org/pkg/booyaka.md) | #docs | — | >= 2.0.0 | AGPL-3.0-or-later | 2026-11-21 | 0
 

@@ -2,7 +2,7 @@
 
 > Flow control utilities for Nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/flowbrigade.html)
 
 [Repository](https://github.com/puffball1567/flowbrigade) · [Manifest](https://github.com/puffball1567/flowbrigade/blob/HEAD/flowbrigade.nimble)
 

@@ -83,12 +83,12 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-template">Templates</a><small>3</small></li><li><a href="#kind-macro">Macros</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/internal/asyncmacro</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncmacro.nim">View source ↗</a></p>
+    <article><h1>chronos/internal/asyncmacro</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncmacro.nim">View source ↗</a></p>
     
     
     <section id="kind-template"><h2>Templates <small>3</small></h2>
       <div class="docs-entry" id="s-00663be9bf94">
-        <div><a href="#s-00663be9bf94">await</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncmacro.nim#L571">Source ↗</a></div>
+        <div><a href="#s-00663be9bf94">await</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncmacro.nim#L571">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> await[T](f: <span class="hljs-type">Future</span>[T]): T</code></pre>
         <div class="docs-description">Ensure that the given <code><span class="hljs-type">Future</span></code> is finished, then return its value.
 
@@ -98,7 +98,7 @@ be raised instead.
 If the <code><span class="hljs-type">Future</span></code> is pending, execution of the current <code>async</code> procedure
 will be suspended until the <code><span class="hljs-type">Future</span></code> is finished.</div>
       </div><div class="docs-entry" id="s-576668d843ad">
-        <div><a href="#s-576668d843ad">await</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncmacro.nim#L593">Source ↗</a></div>
+        <div><a href="#s-576668d843ad">await</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncmacro.nim#L593">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> await[T, E](fut: <span class="hljs-type">InternalRaisesFuture</span>[T, E]): T</code></pre>
         <div class="docs-description">Ensure that the given <code><span class="hljs-type">Future</span></code> is finished, then return its value.
 
@@ -108,17 +108,17 @@ be raised instead.
 If the <code><span class="hljs-type">Future</span></code> is pending, execution of the current <code>async</code> procedure
 will be suspended until the <code><span class="hljs-type">Future</span></code> is finished.</div>
       </div><div class="docs-entry" id="s-f697b81d0add">
-        <div><a href="#s-f697b81d0add">awaitne</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncmacro.nim#L616">Source ↗</a></div>
+        <div><a href="#s-f697b81d0add">awaitne</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncmacro.nim#L616">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> awaitne[T](f: <span class="hljs-type">Future</span>[T]): <span class="hljs-type">Future</span>[T]</code></pre>
         
       </div></section><section id="kind-macro"><h2>Macros <small>2</small></h2>
       <div class="docs-entry" id="s-2a8bfbb5601c">
-        <div><a href="#s-2a8bfbb5601c">async</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncmacro.nim#L624">Source ↗</a></div>
+        <div><a href="#s-2a8bfbb5601c">async</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncmacro.nim#L624">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">macro</span> async(params, prc: untyped): untyped</code></pre>
         <div class="docs-description">Macro which processes async procedures into the appropriate
 iterators and yield statements.</div>
       </div><div class="docs-entry" id="s-e4e0b57e27d1">
-        <div><a href="#s-e4e0b57e27d1">async</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncmacro.nim#L634">Source ↗</a></div>
+        <div><a href="#s-e4e0b57e27d1">async</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncmacro.nim#L634">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">macro</span> async(prc: untyped): untyped</code></pre>
         <div class="docs-description">Macro which processes async procedures into the appropriate
 iterators and yield statements.</div>
@@ -127,7 +127,7 @@ iterators and yield statements.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

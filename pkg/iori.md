@@ -2,7 +2,7 @@
 
 > Async file I/O through io\_uring
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/iori.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/iori.html)
 
 [Repository](https://github.com/fox0430/iori) · [Manifest](https://github.com/fox0430/iori/blob/HEAD/iori.nimble)
 

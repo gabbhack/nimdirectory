@@ -2,7 +2,7 @@
 
 > Common utilities for implementing HTTP servers
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/httputils.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/httputils.html)
 
 [Repository](https://github.com/status-im/nim-http-utils) · [Manifest](https://github.com/status-im/nim-http-utils/blob/HEAD/httputils.nimble)
 

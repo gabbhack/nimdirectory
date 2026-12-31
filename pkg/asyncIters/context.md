@@ -2,7 +2,7 @@
 
 > Async iterators. Able to both await futures and yield values
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/asyncIters.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/asyncIters.html)
 
 [Repository](https://github.com/SirNickolas/asyncIters-Nim) · [Manifest](https://github.com/SirNickolas/asyncIters-Nim/blob/HEAD/asyncIters.nimble) · [External documentation](https://sirnickolas.github.io/asyncIters-Nim/asyncIters)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [asyncIters](https://nimble.eu.org/pkg/asyncIters.md) | Selected | v1.3.0 | >= 1.4.0 | MIT | 2025-07-27 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [yasync](https://nimble.eu.org/pkg/yasync.md) | #async | — | >= 2.2 | MIT | 2026-10-17 | 0
 [joubako](https://nimble.eu.org/pkg/joubako.md) | #async | v0.2.6 | >= 2.2.0 | Apache-2.0 | 2026-10-22 | 0
 

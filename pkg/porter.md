@@ -2,7 +2,7 @@
 
 > Simple extensible implementation of Porter stemmer algorithm
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/porter.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/porter.html)
 
 [Repository](https://github.com/iourinski/porter) · [Manifest](https://github.com/iourinski/porter/blob/HEAD/porter.nimble)
 

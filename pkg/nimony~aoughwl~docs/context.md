@@ -2,7 +2,7 @@
 
 > The aoughwl documentation site, authored entirely in .aowl — pure UI, no Markdown, no Jekyll: every page is a nimony module returning an HTML fragment from the aoughwl/ui pack, framed by a shared she…
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~docs.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony~aoughwl~docs.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -54,7 +54,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimony\~aoughwl\~docs](https://nimble.eu.org/pkg/nimony~aoughwl~docs.md) | Selected | — | Nimony | MIT | 2026-07-08 | 0
-[karax](https://nimble.eu.org/pkg/karax.md) | #ui | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 14
+[karax](https://nimble.eu.org/pkg/karax.md) | #ui | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 15
 [fidget](https://nimble.eu.org/pkg/fidget.md) | #ui | 0.7.10 | >= 1.4.0 | MIT | 2026-11-15 | 2
 [wNim](https://nimble.eu.org/pkg/wNim.md) | #ui | — | >= 1.4.0 | MIT | 2024-07-19 | 1
 

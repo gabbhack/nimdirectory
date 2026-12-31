@@ -1,6 +1,6 @@
 # app packages
 
-18 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
+19 packages · 3 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -13,6 +13,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [ndf](https://nimble.eu.org/pkg/ndf.md): Duplicate files finder · Nim >= 1.4.2
 - [nimp](https://nimble.eu.org/pkg/nimp.md): A package manager that delegates to package authors · stable 0.3.3 · Nim >= 1.4.0
 - [pas2nim](https://nimble.eu.org/pkg/pas2nim.md): pas2nim is a tool to translate Pascal code to Nim.
+- [loadline](https://nimble.eu.org/pkg/loadline.md): Cross-platform system monitor: Nim + native web view (\~1 MB binary), with TUI and Prometheus modes · Nim >= 2.2.0
 - [brainimfuck](https://nimble.eu.org/pkg/brainimfuck.md): Brainfuck interpreter with some advanced features, such as syntax checking and highlighting errors. · stable 1.0.0 · Nim >= 1.6.0
 - [nkit](https://nimble.eu.org/pkg/nkit.md): Unified APIs for Android, iOS, Linux, macOS and Windows · Nim >= 2.2.10
 - [cligpt](https://nimble.eu.org/pkg/cligpt.md): Command line interface for ChatGPT · Nim >= 1.6.0

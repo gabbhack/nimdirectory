@@ -2,7 +2,7 @@
 
 > Asynchronous PostgreSQL driver for Nim Language.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/asyncpg.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/asyncpg.html)
 
 [Repository](https://github.com/cheatfate/asyncpg) · [Manifest](https://github.com/cheatfate/asyncpg/blob/HEAD/asyncpg.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [asyncpg](https://nimble.eu.org/pkg/asyncpg.md) | Selected | — | >= 0.16.0 | MIT | 2020-08-11 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [async\_postgres](https://nimble.eu.org/pkg/async_postgres.md) | #async | v0.6.1 | >= 2.2.4 | MIT | 2026-12-23 | 1
 [asyncredis](https://nimble.eu.org/pkg/asyncredis.md) | #async | — | >= 2.0 | MIT | 2026-11-14 | 0
 

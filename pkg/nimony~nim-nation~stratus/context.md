@@ -2,7 +2,7 @@
 
 > Nimony backend framework
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.html)
 
 Declared Nimony (Nim 3) support.
 

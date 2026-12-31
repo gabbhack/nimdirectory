@@ -2,7 +2,7 @@
 
 > Libstrophe wrapper
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/strophe.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/strophe.html)
 
 [Repository](https://github.com/SillaIndustries/nim-strophe) · [Manifest](https://github.com/SillaIndustries/nim-strophe/blob/HEAD/strophe.nimble)
 

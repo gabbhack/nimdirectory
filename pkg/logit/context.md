@@ -2,7 +2,7 @@
 
 > Dependency-free, cross-platform and small logging library for Nim, with a simple and comfortable API
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/logit.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/logit.html)
 
 [Repository](https://github.com/Miqueas/Logit) · [Manifest](https://github.com/Miqueas/Logit/blob/HEAD/logit.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [logit](https://nimble.eu.org/pkg/logit.md) | Selected | — | >= 1.6.14 | Zlib | 2026-08-11 | 0
-[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.4 | >= 2.0.16 | Apache-2.0 | 2026-10-19 | 26
+[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.5 | >= 2.0.16 | Apache-2.0 | 2026-12-30 | 26
 [cozylogwriter](https://nimble.eu.org/pkg/cozylogwriter.md) | #log | — | >= 2.0.0 | GPL-2.0-or-later | 2026-11-08 | 0
 [omnilog](https://nimble.eu.org/pkg/omnilog.md) | #logs | — | — | LGPLv3 | 2015-12-01 | 0
 

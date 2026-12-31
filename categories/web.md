@@ -1,6 +1,6 @@
 # web packages
 
-135 packages · 18 active GitHub repositories in 90 days · 2026-12-30 UTC
+136 packages · 20 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -120,6 +120,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [jsFetchMock](https://nimble.eu.org/pkg/jsFetchMock.md): A simple lib to intercept Javascript fetch to capture or edit the data · Nim >= 1.6.4
 - [mccache](https://nimble.eu.org/pkg/mccache.md): mccache package: in-memory caching · Nim >= 1.6.4
 - [mcresponse](https://nimble.eu.org/pkg/mcresponse.md): mConnect Standardised Response Package · Nim >= 1.6.4
+- [metronome\_web](https://nimble.eu.org/pkg/metronome_web.md): Linux web dashboard for scheduling shell commands, building workflows, and monitoring job runs with Metronome. · stable v0.1.0 · Nim >= 2.2.10
 - [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md): The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren… (Nimony)
 - [nimony\~aoughwl\~web](https://nimble.eu.org/pkg/nimony~aoughwl~web.md): HTML + validated CSS in one nimony block: a declarative DSL that builds a typed HTML tree and inline-validates every style declaration against the MDN grammar, lowering each style block to a single s… (Nimony)
 - [scraper](https://nimble.eu.org/pkg/scraper.md): Scraping tools · Nim >= 1.0.0

@@ -2,7 +2,7 @@
 
 > A crafty implementation of structured logging for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/chronicles.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/chronicles.html)
 
 [Repository](https://github.com/status-im/nim-chronicles) · [Manifest](https://github.com/status-im/nim-chronicles/blob/HEAD/chronicles.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install chronicles` · Atlas: `atlas use chronicles`
 - License: Apache-2.0
 - Owner: status-im
 - Author: Status Research & Development GmbH
-- Stable release: v0.12.4
-- Latest tag: v0.12.4
-- Development manifest: 0.12.4
+- Stable release: v0.12.5
+- Latest tag: v0.12.5
+- Development manifest: 0.12.5
 - Requires Nim: >= 2.0.16
-- Last commit date: 2026-10-19
+- Last commit date: 2026-12-30
 - Stars: 179
 - Documentation: source
 
@@ -40,7 +40,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## API and examples
 
-Hosted API: [Latest indexed](https://nimble.eu.org/docs/chronicles/latest/index.md) · [devel](https://nimble.eu.org/docs/chronicles/devel/index.md) (source) · [0.12.4](https://nimble.eu.org/docs/chronicles/0.12.4/index.md) (source) · [0.12.3](https://nimble.eu.org/docs/chronicles/0.12.3/index.md) (source)
+Hosted API: [Latest indexed](https://nimble.eu.org/docs/chronicles/latest/index.md) · [devel](https://nimble.eu.org/docs/chronicles/devel/index.md) (source) · [0.12.5](https://nimble.eu.org/docs/chronicles/0.12.5/index.md) (source) · [0.12.4](https://nimble.eu.org/docs/chronicles/0.12.4/index.md) (source) · [0.12.3](https://nimble.eu.org/docs/chronicles/0.12.3/index.md) (source)
 
 [README examples (22)](https://nimble.eu.org/examples/chronicles.md)
 
@@ -52,7 +52,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[chronicles](https://nimble.eu.org/pkg/chronicles.md) | Selected | v0.12.4 | >= 2.0.16 | Apache-2.0 | 2026-10-19 | 26
+[chronicles](https://nimble.eu.org/pkg/chronicles.md) | Selected | v0.12.5 | >= 2.0.16 | Apache-2.0 | 2026-12-30 | 26
 [chroniclers](https://nimble.eu.org/pkg/chroniclers.md) | #logging | — | >= 2.0.0 | BSD-2-Clause | 2026-09-23 | 3
 [logit](https://nimble.eu.org/pkg/logit.md) | #logging | — | >= 1.6.14 | Zlib | 2026-08-11 | 0
 [openparser](https://nimble.eu.org/pkg/openparser.md) | #json | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42

@@ -2,7 +2,7 @@
 
 > Compile-time validated SQL for Nimony
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimony\~planetis-m\~dokime](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.md) | Selected | — | Nimony | MIT | 2026-12-20 | 0
-[regex](https://nimble.eu.org/pkg/regex.md) | time | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
+[regex](https://nimble.eu.org/pkg/regex.md) | time | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 59
 [ormin](https://nimble.eu.org/pkg/ormin.md) | sql | — | >= 2.0.0 | MIT | 2026-10-22 | 1
 [localize](https://nimble.eu.org/pkg/localize.md) | compile | 0.3.5 | >= 1.6.12 | MIT | 2026-11-27 | 0
 

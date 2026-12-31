@@ -2,7 +2,7 @@
 
 > Asynchronous Library Inspired by Go's goroutines, for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimgo.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimgo.html)
 
 [Repository](https://github.com/Alogani/NimGo) · [Manifest](https://github.com/Alogani/NimGo/blob/HEAD/nimgo.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimgo](https://nimble.eu.org/pkg/nimgo.md) | Selected | v0.0.8 | >= 2.0.2 | MIT | 2025-09-14 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [chronos\_file](https://nimble.eu.org/pkg/chronos_file.md) | #async | v0.3.0 | >= 2.0.16 | MIT | 2026-08-14 | 0
 [asynctools](https://nimble.eu.org/pkg/asynctools.md) | #async | — | >= 0.19.4 | MIT | 2023-06-05 | 4
 

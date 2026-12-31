@@ -2,7 +2,7 @@
 
 > A wrapper for LMDB the Lightning Memory-Mapped Database
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/LimDB.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/LimDB.html)
 
 [Repository](https://github.com/capocasa/limdb) · [Manifest](https://github.com/capocasa/limdb/blob/HEAD/limdb.nimble) · [External documentation](https://capocasa.github.io/limdb/limdb.html)
 

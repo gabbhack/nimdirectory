@@ -2,7 +2,7 @@
 
 > A library for computing and comparing perceptual hashes in Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/perceptual.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/perceptual.html)
 
 [Repository](https://github.com/denull/perceptual) · [Manifest](https://github.com/denull/perceptual/blob/HEAD/perceptual.nimble) · [Website](https://github.com/deNULL/perceptual)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [perceptual](https://nimble.eu.org/pkg/perceptual.md) | Selected | — | >= 1.6.12 | MIT | 2023-05-22 | 0
-[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #hashes | — | >= 1.6 | MIT | 2026-07-06 | 47
+[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #hashes | — | >= 1.6 | MIT | 2026-07-06 | 48
 [bearssl](https://nimble.eu.org/pkg/bearssl.md) | #hashes | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 15
 [adix](https://nimble.eu.org/pkg/adix.md) | #hashes | 0.7.9 | >= 2.0.0 | MIT | 2026-12-03 | 2
 

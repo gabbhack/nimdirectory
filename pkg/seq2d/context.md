@@ -2,7 +2,7 @@
 
 > A 2D Sequence Implementation
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/seq2d.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/seq2d.html)
 
 [Repository](https://github.com/avahe-kellenberger/seq2d) · [Manifest](https://github.com/avahe-kellenberger/seq2d/blob/HEAD/seq2d.nimble)
 

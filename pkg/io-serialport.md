@@ -2,7 +2,7 @@
 
 > Obsolete - please use serialport instead!
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/io-serialport.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/io-serialport.html)
 
 [Repository](https://github.com/nimious/serialport) · [Manifest](https://github.com/nimious/serialport/blob/HEAD/serialport.nimble) · [Website](https://github.com/nimious/io-serialport)
 

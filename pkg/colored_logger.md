@@ -2,7 +2,7 @@
 
 > A simple colored logger from std/logging
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/colored_logger.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/colored_logger.html)
 
 [Repository](https://github.com/4zv4l/colored_logger) · [Manifest](https://github.com/4zv4l/colored_logger/blob/HEAD/colored_logger.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [colored\_logger](https://nimble.eu.org/pkg/colored_logger.md) | Selected | — | >= 1.0.0 | MIT | 2023-08-03 | 2
-[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.4 | >= 2.0.16 | Apache-2.0 | 2026-10-19 | 26
+[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.5 | >= 2.0.16 | Apache-2.0 | 2026-12-30 | 26
 [cozylogwriter](https://nimble.eu.org/pkg/cozylogwriter.md) | #logging | — | >= 2.0.0 | GPL-2.0-or-later | 2026-11-08 | 0
 [logit](https://nimble.eu.org/pkg/logit.md) | #logging | — | >= 1.6.14 | Zlib | 2026-08-11 | 0
 

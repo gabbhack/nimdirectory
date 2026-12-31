@@ -83,61 +83,61 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-type">Types</a><small>5</small></li><li><a href="#kind-proc">Procedures</a><small>27</small></li><li><a href="#kind-func">Functions</a><small>1</small></li><li><a href="#kind-iterator">Iterators</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/internal/asyncengine</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim">View source ↗</a></p>
+    <article><h1>chronos/internal/asyncengine</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-af9d1ae53a1b">
-        <div><a href="#s-af9d1ae53a1b">MaxEventsCount</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L31">Source ↗</a></div>
+        <div><a href="#s-af9d1ae53a1b">MaxEventsCount</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">MaxEventsCount</span> = <span class="hljs-number">64</span></code></pre>
         
       </div></section><section id="kind-type"><h2>Types <small>5</small></h2>
       <div class="docs-entry" id="s-23b81b1d06af">
-        <div><a href="#s-23b81b1d06af">AsyncCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L62">Source ↗</a></div>
+        <div><a href="#s-23b81b1d06af">AsyncCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L62">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncCallback</span> = <span class="hljs-type">InternalAsyncCallback</span></code></pre>
         
       </div><div class="docs-entry" id="s-f254c0c56d05">
-        <div><a href="#s-f254c0c56d05">TimerCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L64">Source ↗</a></div>
+        <div><a href="#s-f254c0c56d05">TimerCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L64">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TimerCallback</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
   finishAt*: <span class="hljs-type">Moment</span>
   function*: <span class="hljs-type">AsyncCallback</span></code></pre>
         
       </div><div class="docs-entry" id="s-119b76ccfa84">
-        <div><a href="#s-119b76ccfa84">TrackerBase</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L70">Source ↗</a></div>
+        <div><a href="#s-119b76ccfa84">TrackerBase</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L70">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TrackerBase</span> <span class="hljs-meta">{.deprecated: &quot;Use `TracerCounter` instead&quot;.}</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">RootRef</span>
   id*: <span class="hljs-type">string</span>
   dump*: <span class="hljs-keyword">proc</span>(): <span class="hljs-type">string</span> <span class="hljs-meta">{.gcsafe, raises: [].}</span>
   isLeaked*: <span class="hljs-keyword">proc</span>(): <span class="hljs-type">bool</span> <span class="hljs-meta">{.gcsafe, raises: [].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-c26f82cb2433">
-        <div><a href="#s-c26f82cb2433">TrackerCounter</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L75">Source ↗</a></div>
+        <div><a href="#s-c26f82cb2433">TrackerCounter</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L75">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TrackerCounter</span> = <span class="hljs-keyword">object</span>
   opened*: <span class="hljs-type">uint64</span>
   closed*: <span class="hljs-type">uint64</span></code></pre>
         
       </div><div class="docs-entry" id="s-b2c42753a1c7">
-        <div><a href="#s-b2c42753a1c7">TrackerCounters</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L79">Source ↗</a></div>
+        <div><a href="#s-b2c42753a1c7">TrackerCounters</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L79">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TrackerCounters</span> = <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">TrackerCounter</span>]</code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>27</small></h2>
       <div class="docs-entry" id="s-66eb2453ccc5">
-        <div><a href="#s-66eb2453ccc5">raiseAsDefect</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L236">Source ↗</a></div>
+        <div><a href="#s-66eb2453ccc5">raiseAsDefect</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L236">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> raiseAsDefect(exc: <span class="hljs-keyword">ref</span> <span class="hljs-type">Exception</span>, msg: <span class="hljs-type">string</span>) <span class="hljs-meta">{.noreturn, noinline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-403b65b2171a">
-        <div><a href="#s-403b65b2171a">raiseOsDefect</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L243">Source ↗</a></div>
+        <div><a href="#s-403b65b2171a">raiseOsDefect</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L243">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> raiseOsDefect(error: <span class="hljs-type">OSErrorCode</span>, msg = <span class="hljs-string">&quot;&quot;</span>) <span class="hljs-meta">{.noreturn, noinline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-6278543c8c7a">
-        <div><a href="#s-6278543c8c7a">setThreadDispatcher</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1393">Source ↗</a></div>
+        <div><a href="#s-6278543c8c7a">setThreadDispatcher</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1393">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> setThreadDispatcher(disp: <span class="hljs-type">PDispatcher</span>)</code></pre>
         <div class="docs-description">Set current thread&#39;s dispatcher instance to <code>disp</code>.</div>
       </div><div class="docs-entry" id="s-86ed27448df1">
-        <div><a href="#s-86ed27448df1">getThreadDispatcher</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1399">Source ↗</a></div>
+        <div><a href="#s-86ed27448df1">getThreadDispatcher</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1399">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getThreadDispatcher(): <span class="hljs-type">PDispatcher</span></code></pre>
         <div class="docs-description">Returns current thread&#39;s dispatcher instance.</div>
       </div><div class="docs-entry" id="s-6f568e2df22e">
-        <div><a href="#s-6f568e2df22e">closeThreadDispatcher</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1405">Source ↗</a></div>
+        <div><a href="#s-6f568e2df22e">closeThreadDispatcher</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1405">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closeThreadDispatcher(): <span class="hljs-type">Opt</span>[<span class="hljs-type">string</span>]</code></pre>
         <div class="docs-description">Close the current thread&#39;s dispatcher, releasing its resources and leaving
 the thread without one - a new dispatcher is created on next use. Closing
@@ -150,51 +150,51 @@ Closing while futures are pending or handles are open is undefined
 behaviour - a <code><span class="hljs-type">Defect</span></code> is raised for the work the dispatcher knows about,
 but operations the OS queue has not reported yet go undetected.</div>
       </div><div class="docs-entry" id="s-3e280686fc6c">
-        <div><a href="#s-3e280686fc6c">setTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1424">Source ↗</a></div>
+        <div><a href="#s-3e280686fc6c">setTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1424">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> setTimer(at: <span class="hljs-type">Moment</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">TimerCallback</span></code></pre>
         <div class="docs-description">Arrange for the callback <code>cb</code> to be called at the given absolute
 timestamp <code>at</code>. You can also pass <code>udata</code> to callback.</div>
       </div><div class="docs-entry" id="s-e5bc0b646bf8">
-        <div><a href="#s-e5bc0b646bf8">clearTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1433">Source ↗</a></div>
+        <div><a href="#s-e5bc0b646bf8">clearTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1433">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> clearTimer(timer: <span class="hljs-type">TimerCallback</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-ad289470fb6e">
-        <div><a href="#s-ad289470fb6e">addTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1436">Source ↗</a></div>
+        <div><a href="#s-ad289470fb6e">addTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1436">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addTimer(at: <span class="hljs-type">Moment</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-dbb4cdb4e062">
-        <div><a href="#s-dbb4cdb4e062">addTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1442">Source ↗</a></div>
+        <div><a href="#s-dbb4cdb4e062">addTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1442">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addTimer(at: <span class="hljs-type">int64</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-6b497bcb24c5">
-        <div><a href="#s-6b497bcb24c5">addTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1446">Source ↗</a></div>
+        <div><a href="#s-6b497bcb24c5">addTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1446">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addTimer(at: <span class="hljs-type">uint64</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-0347551588e5">
-        <div><a href="#s-0347551588e5">removeTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1450">Source ↗</a></div>
+        <div><a href="#s-0347551588e5">removeTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1450">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> removeTimer(at: <span class="hljs-type">Moment</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>)</code></pre>
         <div class="docs-description">Remove timer callback <code>cb</code> with absolute timestamp <code>at</code> from waiting
 queue.</div>
       </div><div class="docs-entry" id="s-077e0220a9ac">
-        <div><a href="#s-077e0220a9ac">removeTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1468">Source ↗</a></div>
+        <div><a href="#s-077e0220a9ac">removeTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1468">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> removeTimer(at: <span class="hljs-type">int64</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-562f4b9cbafe">
-        <div><a href="#s-562f4b9cbafe">removeTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1472">Source ↗</a></div>
+        <div><a href="#s-562f4b9cbafe">removeTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1472">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> removeTimer(at: <span class="hljs-type">uint64</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-0c8f886a65c9">
-        <div><a href="#s-0c8f886a65c9">callSoon</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1476">Source ↗</a></div>
+        <div><a href="#s-0c8f886a65c9">callSoon</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1476">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> callSoon(acb: <span class="hljs-type">AsyncCallback</span>)</code></pre>
         <div class="docs-description">Schedule <code>cbproc</code> to be called as soon as possible.
 The callback is called when control returns to the event loop.</div>
       </div><div class="docs-entry" id="s-640907d4a33b">
-        <div><a href="#s-640907d4a33b">callSoon</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1481">Source ↗</a></div>
+        <div><a href="#s-640907d4a33b">callSoon</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1481">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> callSoon(cbproc: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span> = <span class="hljs-keyword">nil</span>)</code></pre>
         <div class="docs-description">Schedule <code>cbproc</code> to be called as soon as possible.
 The callback is called when control returns to the event loop.</div>
       </div><div class="docs-entry" id="s-304751fcbb20">
-        <div><a href="#s-304751fcbb20">callIdle</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1556">Source ↗</a></div>
+        <div><a href="#s-304751fcbb20">callIdle</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1556">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> callIdle(acb: <span class="hljs-type">AsyncCallback</span>)</code></pre>
         <div class="docs-description">Schedule <code>cbproc</code> to be called when there no pending network events
 available.
@@ -203,7 +203,7 @@ available.
 iteration if there no network events available, not when the loop is
 actually &quot;idle&quot;.</div>
       </div><div class="docs-entry" id="s-629fb124c29f">
-        <div><a href="#s-629fb124c29f">callIdle</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1565">Source ↗</a></div>
+        <div><a href="#s-629fb124c29f">callIdle</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1565">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> callIdle(cbproc: <span class="hljs-type">CallbackFunc</span>, data: <span class="hljs-type">pointer</span>)</code></pre>
         <div class="docs-description">Schedule <code>cbproc</code> to be called when there no pending network events
 available.
@@ -212,62 +212,62 @@ available.
 iteration if there no network events available, not when the loop is
 actually &quot;idle&quot;.</div>
       </div><div class="docs-entry" id="s-b94612bc5bda">
-        <div><a href="#s-b94612bc5bda">callIdle</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1575">Source ↗</a></div>
+        <div><a href="#s-b94612bc5bda">callIdle</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1575">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> callIdle(cbproc: <span class="hljs-type">CallbackFunc</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-eab3e9ae09a5">
-        <div><a href="#s-eab3e9ae09a5">internalCallTick</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1578">Source ↗</a></div>
+        <div><a href="#s-eab3e9ae09a5">internalCallTick</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1578">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> internalCallTick(acb: <span class="hljs-type">AsyncCallback</span>)</code></pre>
         <div class="docs-description">Schedule <code>cbproc</code> to be called after all scheduled callbacks, but only
 when OS system queue finished processing events.</div>
       </div><div class="docs-entry" id="s-3effbed0c1f7">
-        <div><a href="#s-3effbed0c1f7">internalCallTick</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1583">Source ↗</a></div>
+        <div><a href="#s-3effbed0c1f7">internalCallTick</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1583">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> internalCallTick(cbproc: <span class="hljs-type">CallbackFunc</span>, data: <span class="hljs-type">pointer</span>)</code></pre>
         <div class="docs-description">Schedule <code>cbproc</code> to be called after all scheduled callbacks when
 OS system queue processing is done.</div>
       </div><div class="docs-entry" id="s-43779f2b4e1a">
-        <div><a href="#s-43779f2b4e1a">internalCallTick</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1589">Source ↗</a></div>
+        <div><a href="#s-43779f2b4e1a">internalCallTick</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1589">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> internalCallTick(cbproc: <span class="hljs-type">CallbackFunc</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-2d01fa8297d6">
-        <div><a href="#s-2d01fa8297d6">runForever</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1592">Source ↗</a></div>
+        <div><a href="#s-2d01fa8297d6">runForever</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1592">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> runForever()</code></pre>
         <div class="docs-description">Begins a never ending global dispatcher poll loop.
 Raises different exceptions depending on the platform.</div>
       </div><div class="docs-entry" id="s-6b42497e0689">
-        <div><a href="#s-6b42497e0689">trackCounter</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1598">Source ↗</a></div>
+        <div><a href="#s-6b42497e0689">trackCounter</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1598">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> trackCounter(name: <span class="hljs-type">string</span>)</code></pre>
         <div class="docs-description">Increase tracker counter with name <code>name</code> by 1.</div>
       </div><div class="docs-entry" id="s-80ad0c5cb237">
-        <div><a href="#s-80ad0c5cb237">untrackCounter</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1603">Source ↗</a></div>
+        <div><a href="#s-80ad0c5cb237">untrackCounter</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1603">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> untrackCounter(name: <span class="hljs-type">string</span>)</code></pre>
         <div class="docs-description">Decrease tracker counter with name <code>name</code> by 1.</div>
       </div><div class="docs-entry" id="s-6c3aa6b2d92b">
-        <div><a href="#s-6c3aa6b2d92b">getTrackerCounter</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1608">Source ↗</a></div>
+        <div><a href="#s-6c3aa6b2d92b">getTrackerCounter</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1608">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getTrackerCounter(name: <span class="hljs-type">string</span>): <span class="hljs-type">TrackerCounter</span></code></pre>
         <div class="docs-description">Return value of counter with name <code>name</code>.</div>
       </div><div class="docs-entry" id="s-ec595cbbad80">
-        <div><a href="#s-ec595cbbad80">getTrackerCounters</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1616">Source ↗</a></div>
+        <div><a href="#s-ec595cbbad80">getTrackerCounters</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1616">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getTrackerCounters(): <span class="hljs-type">TrackerCounters</span></code></pre>
         <div class="docs-description">Take a snapshot of the current tracker counter state, so it can be compared
 with a later state.</div>
       </div><div class="docs-entry" id="s-455e7b058a16">
-        <div><a href="#s-455e7b058a16">isCounterLeaked</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1624">Source ↗</a></div>
+        <div><a href="#s-455e7b058a16">isCounterLeaked</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1624">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isCounterLeaked(name: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if leak is detected, number of <code>opened</code> not equal to
 number of <code>closed</code> requests.</div>
       </div></section><section id="kind-func"><h2>Functions <small>1</small></h2>
       <div class="docs-entry" id="s-ae600fdf11c5">
-        <div><a href="#s-ae600fdf11c5">toException</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L250">Source ↗</a></div>
+        <div><a href="#s-ae600fdf11c5">toException</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L250">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> toException(v: <span class="hljs-type">OSErrorCode</span>): <span class="hljs-keyword">ref</span> <span class="hljs-type">OSError</span></code></pre>
         
       </div></section><section id="kind-iterator"><h2>Iterators <small>2</small></h2>
       <div class="docs-entry" id="s-4d64e0c1aafc">
-        <div><a href="#s-4d64e0c1aafc">trackerCounters</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1631">Source ↗</a></div>
+        <div><a href="#s-4d64e0c1aafc">trackerCounters</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1631">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> trackerCounters( loop: <span class="hljs-type">PDispatcher</span></code></pre>
         
       </div><div class="docs-entry" id="s-44b51070467b">
-        <div><a href="#s-44b51070467b">trackerCounterKeys</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/asyncengine.nim#L1640">Source ↗</a></div>
+        <div><a href="#s-44b51070467b">trackerCounterKeys</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/asyncengine.nim#L1640">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> trackerCounterKeys(loop: <span class="hljs-type">PDispatcher</span>): <span class="hljs-type">string</span></code></pre>
         
       </div></section>
@@ -275,7 +275,7 @@ number of <code>closed</code> requests.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

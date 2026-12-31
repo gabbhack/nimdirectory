@@ -2,7 +2,7 @@
 
 > Tiger hash function
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/tiger.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tiger.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_tiger) · [Manifest](https://git.sr.ht/~ehmry/nim_tiger/tree/HEAD/item/tiger.nimble)
 

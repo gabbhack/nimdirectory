@@ -1,6 +1,6 @@
 # cli packages
 
-174 packages · 43 active GitHub repositories in 90 days · 2026-12-30 UTC
+173 packages · 42 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -60,7 +60,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [update\_nimble\_version](https://nimble.eu.org/pkg/update_nimble_version.md): Cli tool to update the nimble version of a package. · Nim >= 1.6.6
 - [cozycliparser](https://nimble.eu.org/pkg/cozycliparser.md): CLI argument parser, featureful wrapper over std/parseopt · stable v0.3.3 · Nim >= 2.2.10
 - [jtr](https://nimble.eu.org/pkg/jtr.md): jtr is a commmand of JSON tree viewer with type · stable v0.2.8 · Nim >= 1.6.6
-- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.6.5
 - [maze](https://nimble.eu.org/pkg/maze.md): A command and library to generate mazes · stable 1.0.0 · Nim >= 1.0.2
 - [npg](https://nimble.eu.org/pkg/npg.md): Password generator in Nim · Nim >= 1.4.2
 - [svgo](https://nimble.eu.org/pkg/svgo.md): SVG output from a shell. · stable v0.3.1 · Nim >= 1.0.6

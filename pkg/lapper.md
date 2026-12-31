@@ -2,7 +2,7 @@
 
 > fast interval overlaps
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/lapper.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/lapper.html)
 
 [Repository](https://github.com/brentp/nim-lapper) · [Manifest](https://github.com/brentp/nim-lapper/blob/HEAD/lapper.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lapper](https://nimble.eu.org/pkg/lapper.md) | Selected | — | >= 0.19.2 | MIT | 2025-06-20 | 1
-[metronome](https://nimble.eu.org/pkg/metronome.md) | #interval | v0.5.2 | >= 2.2.10 | MIT | 2026-10-26 | 0
+[metronome](https://nimble.eu.org/pkg/metronome.md) | #interval | v0.5.2 | >= 2.2.10 | MIT | 2026-12-30 | 1
 [schedules](https://nimble.eu.org/pkg/schedules.md) | #interval | v0.2.0 | >= 1.0.0 | MIT | 2021-07-23 | 1
 [intervalsets](https://nimble.eu.org/pkg/intervalsets.md) | #interval | — | >= 1.4.2 | MIT | 2021-03-10 | 0
 

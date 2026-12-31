@@ -2,7 +2,7 @@
 
 > octolog is a logging library built on top of std/logging for multi-threaded logging.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/octolog.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/octolog.html)
 
 [Repository](https://github.com/jaar23/octolog) · [Manifest](https://github.com/jaar23/octolog/blob/HEAD/octolog.nimble) · [External documentation](https://jaar23.github.io/octolog)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [octolog](https://nimble.eu.org/pkg/octolog.md) | Selected | — | >= 2.0.0 | GPL3 | 2024-04-06 | 0
-[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.4 | >= 2.0.16 | Apache-2.0 | 2026-10-19 | 26
+[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.5 | >= 2.0.16 | Apache-2.0 | 2026-12-30 | 26
 [logit](https://nimble.eu.org/pkg/logit.md) | #logging | — | >= 1.6.14 | Zlib | 2026-08-11 | 0
 [chroniclers](https://nimble.eu.org/pkg/chroniclers.md) | #logging | — | >= 2.0.0 | BSD-2-Clause | 2026-09-23 | 3
 

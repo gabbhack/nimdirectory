@@ -2,7 +2,7 @@
 
 > Linear time regex matching
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/regex.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/regex.html)
 
 [Repository](https://github.com/nitely/nim-regex) · [Manifest](https://github.com/nitely/nim-regex/blob/HEAD/regex.nimble)
 
@@ -32,7 +32,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim >= 1.6.0](https://nimble.eu.org/pkg/nim.md)
 - [unicodedb >= 0.13.2](https://nimble.eu.org/pkg/unicodedb.md)
 
-[Direct dependents: 60](https://nimble.eu.org/api/v1/packages/regex/dependents.json)
+[Direct dependents: 59](https://nimble.eu.org/api/v1/packages/regex/dependents.json)
 
 ## API and examples
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[regex](https://nimble.eu.org/pkg/regex.md) | Selected | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
+[regex](https://nimble.eu.org/pkg/regex.md) | Selected | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 59
 [openparser](https://nimble.eu.org/pkg/openparser.md) | #regex | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [tinyre](https://nimble.eu.org/pkg/tinyre.md) | #regex | — | >= 2.0.0 | MIT | 2026-07-31 | 3
 [goldie](https://nimble.eu.org/pkg/goldie.md) | #regex | 0.8.0 | >= 2.0.0 | GPL-3.0-only | 2026-12-07 | 0

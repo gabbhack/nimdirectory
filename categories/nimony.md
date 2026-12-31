@@ -1,18 +1,19 @@
 # nimony packages
 
-39 packages · 33 active GitHub repositories in 90 days · 2026-12-30 UTC
+40 packages · 34 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [nimony\~planetis-m\~dokime](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.md): Compile-time validated SQL for Nimony (Nimony)
 - [nimony\~planetis-m\~smartcli](https://nimble.eu.org/pkg/nimony~planetis-m~smartcli.md): smartcli turns a help text block into a small CLI parser and a typed options object. (Nimony)
 - [nimony\~planetis-m\~tsuru](https://nimble.eu.org/pkg/nimony~planetis-m~tsuru.md): WebSocket and HTTP/1.1 clients for Nimony, with passive I/O, verified TLS, deadlines and streaming responses. (Nimony)
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.0 · Nim >= 2.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.1 · Nim >= 2.4.0
 - [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md): A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti… (Nimony)
 - [nimony\~gabbhack\~simdfony](https://nimble.eu.org/pkg/nimony~gabbhack~simdfony.md): Portable, type-checked SIMD kernels for Nimony (Nim 3) (Nimony)
 - [nimony\~nim-nation\~siphon](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.md): Typed SQL, schema, migrations and seeders for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~stratus](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.md): Nimony backend framework (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~vessel](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.md): Typed dependency injection for Nimony (Nimony) · Nim >= 0.6.5
+- [wisp](https://nimble.eu.org/pkg/wisp.md): Native compiled GUI library for Nimony (Nim 3) 6.0.0+: declarative widgets, constraint layout, UTF-8 text, OpenGL/Vulkan/CPU 2D/3D rendering over Wayland, X11, Win32 and Cocoa. Zero SDL2. (Nimony) · stable v0.1.0
 - [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md): The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren… (Nimony)
 - [nimony\~aoughwl\~compress](https://nimble.eu.org/pkg/nimony~aoughwl~compress.md): One-shot gzip / brotli / zstd compression codecs for the aoughwl stack — encode/decode feeding the net and HTTP layers. (Nimony)
 - [nimony\~aoughwl\~docs](https://nimble.eu.org/pkg/nimony~aoughwl~docs.md): The aoughwl documentation site, authored entirely in .aowl — pure UI, no Markdown, no Jekyll: every page is a nimony module returning an HTML fragment from the aoughwl/ui pack, framed by a shared she… (Nimony)

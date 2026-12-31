@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>loadline · Nim Package Directory</title>
+    <meta name="description" content="Cross-platform system monitor: Nim + native web view (~1 MB binary), with TUI and Prometheus modes">
+    <link rel="canonical" href="https://nimble.eu.org/pkg/loadline.html">
+    <link rel="describedby" href="/llms.txt"><link rel="alternate" type="text/markdown" href="/pkg/loadline.md"><link rel="stylesheet" href="/css/insights.css"><script type="module" src="/js/context.js"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nim Directory">
+    <meta property="og:title" content="loadline · Nim Package Directory">
+    <meta property="og:description" content="Cross-platform system monitor: Nim + native web view (~1 MB binary), with TUI and Prometheus modes">
+    <meta property="og:url" content="https://nimble.eu.org/pkg/loadline.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="loadline · Nim Package Directory">
+    <meta name="twitter:description" content="Cross-platform system monitor: Nim + native web view (~1 MB binary), with TUI and Prometheus modes">
+    <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js"></script>
+    <script type="module" src="/js/compare.js"></script>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link rel="stylesheet" href="/css/follow.css">
+    <script type="module" src="/js/follow.js"></script>
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+    <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="/">
+          <img alt="" src="/img/crown.svg" width="30" height="30">
+          Nim Directory
+        </a>
+        <nav aria-label="Main" id="nav">
+          <a href="/">Packages</a>
+          <a href="/docs/">Docs</a>
+          <a href="/examples/">Examples</a>
+          <a href="/compare.html" id="compare-link">
+            Compare
+          </a>
+          <a href="/analytics.html" id="analytics-link">
+            Ecosystem
+          </a>
+          <a href="/nimony/" id="nimony-link">
+            Nimony
+          </a>
+          <a href="/following/" id="following-link">
+            ☆ Following
+          </a>
+        </nav>
+        <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+          <svg class="icon moon">
+            <use href="/img/icons.svg#moon"></use>
+          </svg>
+          <svg class="icon sun">
+            <use href="/img/icons.svg#sun"></use>
+          </svg>
+        </button>
+        <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon">
+            <use href="/img/icons.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <noscript>
+        <p>
+          <a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · 
+          <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a>
+        </p>
+      </noscript>
+      
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:loadline"
+           data-pagefind-sort="catalog:1251" data-pagefind-filter="catalogId:6cd4e79e70e6b0d54ffcc816600b57eae2b2e63126a788b48fbde539d7305fde">
+    <div class="title-line">
+      <h1 itemprop="name">loadline</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/mrichman/loadline">
+      <span class="version">dev 1.0.0</span>
+      
+      
+    </div>
+    <p itemprop="description">Cross-platform system monitor: Nim + native web view (~1 MB binary), with TUI and Prometheus modes</p>
+    <div class="package-actions">
+      <button type="button" data-follow="loadline" hidden>☆ Follow</button>
+      <button type="button" data-compare="loadline">Compare</button>
+    </div>
+    <div class="tags">
+      
+        <a class="tag" href="/categories/app.html">app</a>
+      
+        <a class="tag" href="/categories/desktop.html">desktop</a>
+      
+        <a class="tag" href="/categories/system-monitor.html">system-monitor</a>
+      
+        <a class="tag" href="/categories/webview.html">webview</a>
+      
+        <a class="tag" href="/categories/tui.html">tui</a>
+      
+        <a class="tag" href="/categories/prometheus.html">prometheus</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use loadline">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install loadline">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/mrichman/loadline">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <section class="ai-context" aria-label="Package context">
+        <button type="button" id="copy-context" hidden><svg class="icon"><use href="/img/icons.svg#copy"/></svg>Copy for AI</button>
+        <a id="view-markdown" href="/pkg/loadline.md">View Markdown</a>
+        <a href="/pkg/loadline/context.md" download="loadline-context.md">Download context</a>
+        <a href="/examples/loadline.md">Examples.md</a>
+        <small>Copy the package summary or download the available README and indexed API in one file.</small>
+        <span role="status" id="context-status"></span>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl>
+          <dt>Author</dt> <dd>Mark Richman</dd>
+          <dt>Owner</dt> <dd><a href="/author/mrichman.html">mrichman</a></dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-27</dd>
+          <dt>Stars</dt> <dd>6</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.0</dd>
+          <dt>Development</dt> <dd>1.0.0</dd>
+          
+          
+          
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/mrichman/loadline/blob/HEAD/loadline.nimble">loadline.nimble</a></dd>
+          
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/merenda.html">merenda</a></li></ul>
+        </details>
+      
+      <p>Updates · <a href="/feed/pkg/loadline.xml">RSS</a> · <a href="/feed/pkg/loadline.atom.xml">Atom</a> · <a href="/api/v1/packages/loadline.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/loadline/version.svg" alt="Nim Directory · dev 1.0.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/loadline/version.svg)](https://nimble.eu.org/pkg/loadline.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loadline/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/loadline/used.svg)](https://nimble.eu.org/pkg/loadline.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loadline/nim.svg" alt="Nim · &gt;= 2.2.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/loadline/nim.svg)](https://nimble.eu.org/pkg/loadline.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loadline/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/loadline/docs.svg)](https://nimble.eu.org/pkg/loadline.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loadline/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/loadline/coverage.svg)](https://nimble.eu.org/pkg/loadline.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loadline/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/loadline/dependencies.svg)](https://nimble.eu.org/pkg/loadline.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loadline/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/loadline/builds.svg)](https://nimble.eu.org/pkg/loadline.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=loadline">Examples <span>1</span></a>
+        
+        <a href="#activity">Activity</a>
+        
+          
+        
+        <a href="https://github.com/mrichman/loadline/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/mrichman/loadline/stargazers">6</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/mrichman/loadline/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/mrichman/loadline/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/mrichman/loadline/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2026-12-18. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <div class="ix"><p>Registered in Nimble on 2026-12-30.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-31 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>21</dd></div><div><dt>90d</dt><dd>21</dd></div><div><dt>365d</dt><dd>21</dd></div><div><dt>Active days</dt><dd>3</dd></div><div><dt>Contributors</dt><dd>1</dd></div><div><dt>New</dt><dd>1</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2026-01-01 to 2026-12-31"><rect x="500" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-12-18 · 6</title></rect><rect x="500" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-12-20 · 1</title></rect><rect x="510" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-12-27 · 14</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-12-18</td><td>6</td></tr><tr><td>2026-12-20</td><td>1</td></tr><tr><td>2026-12-27</td><td>14</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-31 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>0</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>1</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl><details><summary>Changes in direct consumers</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Observed, Change, Consumer">
+    <table><thead><tr><th scope="col">Observed</th><th scope="col">Change</th><th scope="col">Consumer</th></tr></thead>
+    <tbody><tr><td>2026-12-31</td><td>Added</td><td><a href="/pkg/merenda.html">merenda</a></td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
+  <p>No historical observations available yet.</p>
+</section>
+
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=loadline#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to loadline</h3><ul><li><a href="/pkg/jazzy_desktop.html">jazzy_desktop</a> <small>#desktop</small></li><li><a href="/pkg/promexplorer.html">promexplorer</a> <small>#tui</small></li><li><a href="/pkg/nimino_core.html">nimino_core</a> <small>#desktop</small></li></ul><a href="/compare.html?packages=loadline,jazzy_desktop,promexplorer,nimino_core">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/chronicles.html">chronicles</a> <small>1 shared consumer</small></li><li><a href="/pkg/libbacktrace.html">libbacktrace</a> <small>1 shared consumer</small></li><li><a href="/pkg/msgpack4nim.html">msgpack4nim</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nimino_native.html">nimino_native</a> <small>#desktop</small></li><li><a href="/pkg/webgui.html">webgui</a> <small>#webview</small></li><li><a href="/pkg/tinotify.html">tinotify</a> <small>#desktop</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/webview.html">webview</a> <small>#webview</small></li><li><a href="/pkg/metrics.html">metrics</a> <small>#prometheus</small></li><li><a href="/pkg/nimtop.html">nimtop</a> <small>#system-monitor</small></li></ul></section></div></section>
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          
+  
+  <img alt="Loadline" src="https://raw.githubusercontent.com/mrichman/loadline/HEAD/assets/lockup.svg" loading="lazy" />
+<p><a href="https://github.com/mrichman/loadline/actions/workflows/build.yml"><img src="https://github.com/mrichman/loadline/actions/workflows/build.yml/badge.svg?branch=main" alt="build" loading="lazy" /></a>
+<a href="https://nim-lang.org/"><img src="https://img.shields.io/badge/Nim-%E2%89%A5%202.2-FFE953?logo=nim&amp;logoColor=black" alt="Nim ≥ 2.2" loading="lazy" /></a>
+<a href="#readme-building"><img src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-informational" alt="Platforms: macOS, Windows, Linux" loading="lazy" /></a>
+<a href="https://github.com/mrichman/loadline/blob/HEAD/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT" loading="lazy" /></a></p>
+<p>A cross-platform desktop system monitor written in <a href="https://nim-lang.org/">Nim</a>.
+It shows live CPU (total, per core and per core type), GPU, memory, network,
+storage and process data in a modern dashboard with light and dark themes and
+native menus.</p>
+<p><img src="https://raw.githubusercontent.com/mrichman/loadline/HEAD/docs/demo.webp" alt="Loadline on an Apple M4 Pro under load: the CPU chart and core bars climb to
+about 80%, the GPU chart swings between 50% and 95%, and load generators lead
+the process list" loading="lazy" /></p>
+<p><em>Real readings from an Apple M4 Pro MacBook Pro while synthetic CPU, GPU,
+memory and disk load ran, played back at 10× speed. The process list shows
+only macOS's own processes and the load generators.</em></p>
+<p>The app is a single native executable of about 1 MB. Nim reads the system
+statistics through each OS's own APIs. The UI is HTML/CSS/JS rendered by the
+web view that ships with the OS, so there's no bundled browser engine, no
+local web server and no Node.js.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Web view</th>
+<th>System stats from</th>
+<th>GPU stats from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>macOS</strong> 11+</td>
+<td>WKWebView (WebKit)</td>
+<td>Mach host statistics, <code>sysctl</code>, <code>getmntinfo</code>, libproc</td>
+<td>IOKit <code>IOAccelerator</code></td>
+</tr>
+<tr>
+<td><strong>Windows</strong> 10/11</td>
+<td>Edge WebView2</td>
+<td><code>GetSystemTimes</code>, <code>NtQuerySystemInformation</code>, Toolhelp, PSAPI, IP Helper</td>
+<td>DXGI + the "GPU Engine" performance counters</td>
+</tr>
+<tr>
+<td><strong>Linux</strong></td>
+<td>WebKitGTK</td>
+<td><code>/proc</code>, <code>statvfs</code></td>
+<td>DRM sysfs (AMD), NVML (NVIDIA)</td>
+</tr>
+</tbody></table>
+<h2 id="readme-features">Features</h2>
+<ul>
+<li>CPU: user / system / idle split, a stacked user + system history chart with a
+time axis, and a bar for every logical core. Hybrid CPUs (Apple Silicon,
+Intel 12th gen and later, ARM big.LITTLE) get their efficiency and
+performance cores grouped and coloured separately, each group with its
+average load and clock speed, e.g. "Apple M4 Pro · 4 efficiency · 10 performance".</li>
+<li>CPU temperature (click the tile to switch °C / °F), current clock speed and
+1 / 5 / 15-minute load averages, where the OS reports them (see
+<a href="#readme-cpu-details">CPU details</a>)</li>
+<li>GPU card, shown only when a GPU is found: utilization history kept separate
+from the CPU's, plus GPU memory (VRAM, or unified memory on Apple Silicon)
+and temperature where the driver reports them. Machines with several GPUs
+(e.g. integrated + discrete) get one row and one chart line per GPU.</li>
+<li>Memory gauge (same "Memory Used" definition as Activity Monitor on macOS) and swap</li>
+<li>Download and upload rates over physical interfaces (VPN tunnels and bridges are not counted twice)</li>
+<li>Storage volumes with usage bars that turn amber at 75% and red at 90%. On macOS, free
+space includes what the system can purge on demand, as in Finder.</li>
+<li>Process table you can filter (<code>⌘F</code> / <code>Ctrl F</code>) and sort, with per-process CPU % (100% = one core),
+memory and disk I/O, as a list or a parent/child tree. The button beside its title makes it
+fill the window; <code>Esc</code> restores it. <em>Command line</em> adds each process's full command and <em>Ports</em>
+the TCP and UDP ports it has open. The filter then searches those too, so <code>8080</code> finds what is
+using that port.</li>
+<li>Quit, Force Quit and Show in Finder / Explorer for the selected process, from the
+toolbar, a right-click menu or the keyboard (see <a href="#readme-process-actions">Process actions</a>)</li>
+<li>Details of a process beside the list (double-click it, or <code>Enter</code>): CPU and memory history, user,
+start time, parent, threads, program, folder, command line, open ports, connections and open files</li>
+<li><em>Show all…</em> relaunches Loadline as administrator, to see and quit every user's processes
+(see <a href="#readme-administrator-rights">Administrator rights</a>)</li>
+<li>Light, dark or system theme. The native title bar matches the chosen theme on all three OSes
+(light theme below).</li>
+<li>Refresh interval of 0.5 s, 1 s, 2 s or 5 s; pause with <code>Space</code></li>
+<li>Native menu bar on each OS (see <a href="#readme-menus">Menus</a>) and a Settings sheet (<code>⌘,</code> / <code>Ctrl+,</code>)</li>
+<li>Optional menu bar / tray icon with CPU, RAM, SSD and network readings (choose which
+in Settings) and a one-glance summary; with it
+on, closing the window keeps Loadline running (see <a href="#readme-menu-bar-and-tray">Menu bar and tray</a>)</li>
+<li>Two windowless modes from the same binary: a terminal dashboard (<code>--tui</code>) and
+Prometheus metrics over HTTP (<code>--serve</code>); see <a href="#readme-terminal-and-server-modes">Terminal and server modes</a></li>
+<li>Settings saved to <code>~/Library/Application Support/Loadline</code> on macOS, <code>%APPDATA%\Loadline</code> on Windows, <code>~/.config/Loadline</code> on Linux</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/mrichman/loadline/HEAD/docs/screenshot-light.png" alt="Loadline in the light theme at peak load: CPU 80%, GPU 82%, three cpu-burn
+processes at the top of the process list" loading="lazy" /></p>
+<h2 id="readme-building">Building</h2>
+<p>You need Nim 2.2 or later. This repo pins 2.4.4 in <code>mise.toml</code>, so with
+<a href="https://mise.jdx.dev/">mise</a> you can run <code>mise install</code>. You also need a C/C++
+compiler and the platform's web view SDK:</p>
+<table>
+<thead>
+<tr>
+<th>OS</th>
+<th>Prerequisites</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>macOS</td>
+<td>Xcode Command Line Tools (<code>xcode-select --install</code>)</td>
+</tr>
+<tr>
+<td>Linux (Debian/Ubuntu)</td>
+<td><code>sudo apt install build-essential pkg-config libgtk-3-dev libwebkit2gtk-4.1-dev</code></td>
+</tr>
+<tr>
+<td>Linux (Fedora)</td>
+<td><code>sudo dnf install gcc-c++ pkgconf gtk3-devel webkit2gtk4.1-devel</code></td>
+</tr>
+<tr>
+<td>Windows</td>
+<td>MinGW-w64 GCC on <code>PATH</code>, then <code>nimble webview2</code> once to download Microsoft's <code>WebView2.h</code></td>
+</tr>
+</tbody></table>
+<p>The build picks WebKitGTK 4.1, 4.0 or 6.0 (GTK 4), whichever <code>pkg-config</code> finds.
+Windows 10 and 11 already include the WebView2 runtime.</p>
+<pre><code>nimble dev       <span class="hljs-comment"># debug build with the web inspector enabled, then run it</span>
+nimble release   <span class="hljs-comment"># optimized binary in build/</span>
+nimble <span class="hljs-built_in">test</span>      <span class="hljs-comment"># unit tests for the system-stats backend (no window needed)</span>
+nimble dump      <span class="hljs-comment"># print one JSON snapshot of the stats and exit</span>
+nimble bundle    <span class="hljs-comment"># macOS: universal (arm64 + x86_64) "Loadline.app" in dist/</span></code></pre>
+<p>The binary also accepts <code>--admin</code>, <code>--tui</code>, <code>--serve</code>, <code>--interval</code>, <code>--debug</code>, <code>--dump</code>,
+<code>--api-types</code>, <code>--version</code> and <code>--help</code>. On Windows the release build makes two
+exes from the same code: <code>loadline.exe</code> (the window) and <code>loadline-cli.exe</code>
+(console program, for <code>--tui</code>, <code>--serve</code> and <code>--dump</code>).</p>
+<p>If you have <a href="https://just.systems/">just</a>, the <code>justfile</code> wraps these tasks and
+adds a few helpers. Run <code>just</code> to list them all:</p>
+<pre><code>just check       <span class="hljs-comment"># type-check the stats backend for macOS, Linux and Windows</span>
+just safety      <span class="hljs-comment"># unit tests with AddressSanitizer and UBSan (macOS and Linux)</span>
+just test-intel  <span class="hljs-comment"># macOS: unit tests as an Intel program</span>
+just ci          <span class="hljs-comment"># check + test + release build + api.d.ts check + headless smoke test</span>
+just api-types   <span class="hljs-comment"># regenerate src/ui/api.d.ts after changing an {.api.} proc</span>
+just tui         <span class="hljs-comment"># terminal dashboard</span>
+just serve       <span class="hljs-comment"># Prometheus metrics at http://127.0.0.1:9100/metrics</span>
+just open        <span class="hljs-comment"># macOS: build the .app and open it</span>
+just preview     <span class="hljs-comment"># serve src/ui with mock data at http://127.0.0.1:8000</span>
+just icon        <span class="hljs-comment"># regenerate the app icons</span>
+just clean</code></pre>
+<h3 id="readme-macos-app-bundle">macOS app bundle</h3>
+<p><code>nimble bundle</code> builds the app for both architectures, joins them with <code>lipo</code>,
+adds the icon and <code>Info.plist</code>, and signs the bundle ad hoc so it launches on
+Apple Silicon. It is not notarized. If you download it from somewhere else,
+right-click it and choose <strong>Open</strong> the first time, or sign it with a Developer
+ID before you distribute it.</p>
+<h2 id="readme-project-layout">Project layout</h2>
+<pre><code>src/
+  loadline.nim              entry point: window, page API ({.api.} procs), settings, CLI flags
+  loadline/
+    appinfo.nim             name, version, author: one place for About boxes and resources
+    bridge.nim              {.api.} / {.jsEvent.} macros, JSON conversion, TypeScript output
+    sampling.nim            sampler thread that pushes snapshots to the UI thread
+    webview.nim             binding for the vendored webview C library
+    sysinfo.nim             typed snapshots: turns raw counters into rates and percentages
+    types.nim               platform-independent readings
+    nativetheme.nim         matches the native title bar to the app theme
+    menu.nim                native menu bar (About, Settings, Quit, View options)
+    tray.nim  traytext.nim  menu bar / tray icon and its text
+    netinfo.nim             latency, addresses and per-process traffic for the network panel
+    panel.nim               contents of the panels in the macOS menu bar
+    tui.nim  tuiview.nim    terminal dashboard: terminal I/O, and the frames it draws
+    serve.nim  metrics.nim  HTTP server, and the Prometheus text format
+    procactions.nim         Quit, Force Quit and Reveal, with their safety checks
+    procdetails.nim         user, start time, open files and so on of one process
+    elevate.nim             relaunching as administrator
+    ports.nim               open ports and connections of processes
+    cmdline.nim             command lines of processes, for the process list
+    procname.nim            full process names, which macOS and Linux cut short
+    winres.nim              Windows: icon, manifest and version info compiled into the .exe
+    native/
+      menu_macos.nim  menu_windows.nim  menu_gtk.nim   the menu bar on each OS
+      tray_macos.nim  tray_windows.nim  tray_gtk.nim   the tray / menu bar icon
+      panel_macos.nim       the panels that open from the macOS menu bar
+      win32.nim  gtk.nim  cocoa.nim   the parts of each system's API they use
+      commands.nim          menu commands, shared by all of them
+    platform/
+      macos.nim  linux.nim  windows.nim          CPU, memory, disks, network, processes
+      macos_cpu.nim  linux_cpu.nim  windows_cpu.nim   core types, clock speed, temperature
+      macos_gpu.nim  linux_gpu.nim  windows_gpu.nim   GPUs
+      macos_disk.nim        startup drive activity, temperature and wear
+      macos_net.nim         interface, latency and public address for netinfo.nim
+      corefoundation.nim  iokit.nim   macOS objects with Nim destructors
+      objc.nim              calls Objective-C, and defines Objective-C classes in Nim
+      pdh.nim               Windows performance counters
+  ui/
+    index.html  styles.css  charts.js  app.js
+    api.d.ts                generated TypeScript types of the Nim ⇄ page API (do not edit)
+tests/tsysinfo.nim          backend sanity tests (run in CI on all three OSes)
+tests/tsensors.nim          decoding of sensor data, with made-up input
+tests/tnative.nim           the native menus and tray icon, on a hidden window
+tests/ttraytext.nim         tray text formatting
+tests/tpanel.nim            contents of the menu bar panels
+tests/tmetrics.nim          Prometheus output: names, units, escaping, well-formedness
+tests/ttuiview.nim          terminal frames fit every terminal size
+tests/tprocactions.nim      quit / force quit / reveal against child processes the test starts
+tests/tprocdetails.nim      process details, and relaunching as administrator without the password part
+tests/tports.nim            open ports and connections, with sockets the test opens
+tests/tfuzz.nim             random and damaged data for every parser
+vendor/webview/             webview/webview 0.12.0 (MIT), compiled into the binary
+assets/                     icon (svg/png/ico/icns), logo lockup (lockup.svg, lockup-dark.svg),
+                            Info.plist template, Windows manifest
+docs/                       README images: animated demo (WebP) and light-theme screenshot
+BACKLOG.md                  what's next, with stable item numbers
+tools/                      plain Nim, no packages needed:
+  make_icon.nim             regenerates the icons (`just icon`)
+  make_lockup.nim           regenerates the lockups from the icon and Inter SemiBold (`just lockup`)
+  logo.nim                  the logo's geometry, colors and SVG, shared by both
+  png.nim                   PNG encoder with its own DEFLATE, and image scaling
+  opentype.nim              glyph outlines and kerning from an .otf font
+  preview.nim               serves src/ui with mock data for a browser (`just preview`)</code></pre>
+<h3 id="readme-how-nim-and-the-ui-talk">How Nim and the UI talk</h3>
+<p>Calls from the page to Nim are ordinary Nim procs marked <code>{.api.}</code>:</p>
+<pre><code><span class="hljs-keyword">proc</span> saveSettings(settings: <span class="hljs-type">Settings</span>) <span class="hljs-meta">{.api.}</span> =
+  writeFile(settingsPath(), settings.toJs.pretty)</code></pre>
+<p>The <code>bindApi</code> macro registers each one as <code>window.__ll_saveSettings(...)</code>,
+which returns a promise. Arguments and results are converted to and from JSON
+based on their Nim types (enums as strings, <code>Option</code> as <code>null</code>). Calls the
+other way are body-less procs marked <code>{.jsEvent.}</code>; calling
+<code>llOnSample(snapshot)</code> in Nim calls <code>window.llOnSample(snapshot)</code> in the page.</p>
+<p>From the same procs the compiler also writes TypeScript declarations:
+<code>loadline --api-types</code> prints them, <code>src/ui/api.d.ts</code> holds them for <code>app.js</code>
+(through JSDoc), and CI fails if that file falls behind the Nim code.</p>
+<p>Samples come from a worker thread (<code>sampling.nim</code>), which reads the OS
+counters on the chosen interval and hands each <code>Snapshot</code> to the UI thread
+with <code>webview_dispatch</code>. The snapshot is moved, not copied, through a
+shared-heap box. The page never polls; pause and interval changes reach the
+thread through <code>setUiState</code>.</p>
+<p>At compile time the HTML, CSS and JS are inlined into one document with
+<code>staticRead</code>, so the executable has no runtime file dependencies.
+<code>src/ui/index.html</code> still links its files normally, so you can work on the UI
+in an ordinary browser:</p>
+<pre><code>just preview     <span class="hljs-comment"># http://127.0.0.1:8000, or `just preview 9000` for another port</span></code></pre>
+<p>In a browser, <code>app.js</code> uses a mock backend with generated data; the status pill
+reads <strong>Preview data</strong>.</p>
+<h3 id="readme-platform-notes">Platform notes</h3>
+<ul>
+<li><strong>macOS:</strong> without root, the process list only covers processes you can read,
+as with <code>top</code> run without <code>sudo</code>. The table footnote shows how many were left
+out.</li>
+<li><strong>Windows:</strong> the swap figure is the page-file share of the commit charge.
+Windows has no load average, so that tile is hidden.</li>
+<li><strong>Linux:</strong> in containers there are no physical NICs, so traffic on every
+non-loopback interface is counted.</li>
+</ul>
+<h3 id="readme-cpu-details">CPU details</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Core types</th>
+<th>Clock speed</th>
+<th>Temperature</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>macOS, Apple Silicon</td>
+<td><code>IODeviceTree</code> cluster type</td>
+<td>IOReport core performance states × the DVFS frequency tables</td>
+<td>CPU die sensors (<code>PMU tdie*</code>) via IOHID</td>
+</tr>
+<tr>
+<td>macOS, Intel</td>
+<td>n/a</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><code>GetLogicalProcessorInformationEx</code> efficiency class</td>
+<td>base clock × "% Processor Performance" (as Task Manager does)</td>
+<td>no (needs admin/WMI)</td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>/sys/devices/cpu_core</code> + <code>cpu_atom</code> (Intel), <code>cpu_capacity</code> (ARM)</td>
+<td>cpufreq <code>scaling_cur_freq</code></td>
+<td>hwmon <code>coretemp</code> / <code>k10temp</code>, or a CPU thermal zone</td>
+</tr>
+</tbody></table>
+<p>Clock speed is the average over cores that were running during the last
+interval; cores that slept the whole time are left out, so an idle cluster
+shows no speed rather than its lowest one. The Apple Silicon readings use
+IOReport and IOHID, private but long-stable frameworks that need no root.
+<code>index.html?hybrid=0</code> previews the UI for a CPU without core types.</p>
+<h3 id="readme-menus">Menus</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Menus</th>
+<th>About</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>macOS</td>
+<td><em>Loadline</em> (About, Settings… <code>⌘,</code>, Services, Hide, Quit <code>⌘Q</code>), Edit, View, Window</td>
+<td>standard About panel</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td>File (Settings…, Exit), View, Help</td>
+<td>message box</td>
+</tr>
+<tr>
+<td>Linux (GTK 3)</td>
+<td>File (Preferences… <code>Ctrl+,</code>, Quit <code>Ctrl+Q</code>), View, Help</td>
+<td><code>GtkAboutDialog</code></td>
+</tr>
+</tbody></table>
+<p>View has Pause Updates, Appearance (System / Light / Dark) and Refresh Every,
+with check marks kept in step with the in-window controls. The macOS Edit menu
+is what makes copy, paste and select-all work in the process filter. The
+native code is in <code>src/loadline/native/</code>. With GTK 4 the window has no menu
+bar.</p>
+<h3 id="readme-administrator-rights">Administrator rights</h3>
+<p>Without them, macOS hides other users' processes completely, and Linux and
+Windows hide some of their details. To get them, click <em>Show all…</em> above the
+process list, use <em>Relaunch as Administrator…</em> in the menu or Settings, or
+start Loadline with <code>loadline --admin</code>.</p>
+<ul>
+<li>The system asks for the password in its own dialog (Authorization Services on
+macOS, UAC on Windows, polkit's <code>pkexec</code> on Linux); Loadline never sees it.</li>
+<li>Loadline then restarts, and shows <em>Administrator</em> at the top. Quit and reopen
+it to go back. On macOS, opening it again without quitting first fails with
+error -600, as the system can't switch to a copy that runs as root.</li>
+<li>On macOS and Linux it runs as root, but uses your settings, and reads and
+writes that file with your rights. The web view keeps its data in root's home
+folder, so nothing of root's ends up in yours.</li>
+<li><code>sudo loadline --tui</code> and <code>sudo loadline --serve</code> work as well.</li>
+</ul>
+<h3 id="readme-process-actions">Process actions</h3>
+<p>Select a process (click it, or use <code>↑</code> / <code>↓</code>). Then use the toolbar buttons,
+right-click it, or use the keyboard:</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Keys</th>
+<th>macOS</th>
+<th>Windows</th>
+<th>Linux</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Quit</td>
+<td><code>Delete</code>, <code>⌘⌫</code> / <code>Ctrl+Backspace</code></td>
+<td>apps: AppKit terminate (they may ask to save, or refuse); others: <code>SIGTERM</code></td>
+<td><code>WM_CLOSE</code> to its windows; a windowless program is told to use Force Quit</td>
+<td><code>SIGTERM</code></td>
+</tr>
+<tr>
+<td>Force Quit</td>
+<td>add <code>⌥</code> or <code>Shift</code></td>
+<td><code>SIGKILL</code></td>
+<td><code>TerminateProcess</code></td>
+<td><code>SIGKILL</code></td>
+</tr>
+<tr>
+<td>Reveal</td>
+<td></td>
+<td>Finder, selecting the <code>.app</code> bundle for apps</td>
+<td>Explorer, with the <code>.exe</code> selected</td>
+<td>the file manager via <code>org.freedesktop.FileManager1</code>, or the folder</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Confirmation:</strong> Quit and Force Quit always ask first, with Cancel as the
+default.</li>
+<li><strong>Refused:</strong><ul>
+<li>PID 0 and 1, and the Windows System process (PID 4);</li>
+<li>Loadline itself (use its Quit menu item);</li>
+<li>a PID that now belongs to a different program than the row showed, which
+happens when a process exits and its PID is reused.</li>
+</ul>
+</li>
+<li><strong>Permissions:</strong> processes owned by other users or by the system need
+<a href="#readme-administrator-rights">administrator rights</a>, and Loadline says so instead
+of failing silently.</li>
+<li><strong>Tree view:</strong> List / Tree shows parents and children. Click ▶ to collapse
+or expand a branch. Filtering keeps the matching processes' parents, so you
+can see where they sit in the tree.</li>
+<li><strong>Disk column:</strong><ul>
+<li>It shows bytes read plus written per second; hover for the split.</li>
+<li>macOS uses <code>proc_pid_rusage</code>.</li>
+<li>Linux reads <code>/proc/&lt;pid&gt;/io</code>, which covers only your own processes unless
+you run as root. The others show "—".</li>
+<li>Windows uses <code>GetProcessIoCounters</code>, which also counts network and device
+I/O.</li>
+</ul>
+</li>
+<li><strong>No network column:</strong> per-process network traffic needs root or private
+APIs on every OS (see BACKLOG item 18). The macOS network panel gets around this by
+running Apple's <code>nettop</code> while it is open.</li>
+</ul>
+<h3 id="readme-terminal-and-server-modes">Terminal and server modes</h3>
+<p>The sampler doesn't depend on the window, so the same binary has two more
+front ends. Neither needs a display, so both work over SSH and on servers.</p>
+<p><code>loadline --tui</code> is a terminal dashboard:</p>
+<pre><code>Loadline 1.0.0 · studio.local · macOS 15.7 · up 3d 4h 12m                      ● Live 1s
+
+CPU   13% ███▎░░░░░░░░░░░░░░░░░░░░░  user 8.9%  system 3.8%
+          2.09 GHz · 39 °C · load 2.46 3.16 3.73
+          E ▄▃▃▂ 35% 2.14 GHz   P ▁▁▁▁▁▁▁▁▁▁ 4% 2.06 GHz
+          ▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁  history
+MEM   71% █████████████████▊░░░░░░░  34.2 GB of 48.0 GB · swap 1.6 GB of 3.0 GB
+GPU   21% █████▎░░░░░░░░░░░░░░░░░░░  Apple M4 Pro GPU · 1.3 GB
+NET  ↓ 22.5 KB/s   ↑ 3.0 KB/s
+          ▂▁▁▁▁▁▃▄▅▆▇  ▅▅▅▅▄▄▃▃▂▂▁  history
+DISK  50% ████████████▋░░░░░░░░░░░░  / · 935 GB of 1.8 TB
+
+    PID  NAME                                                          CPU %     MEMORY
+    100  WindowServer                                                    9.8     339 MB
+    831  kernel_task                                                     6.1     2.0 GB</code></pre>
+<ul>
+<li><strong>Keys:</strong> <code>q</code> quits, <code>Space</code> pauses, <code>+</code> / <code>-</code> change the interval, <code>s</code>
+sorts processes by CPU or memory, and <code>t</code> switches °C / °F.</li>
+<li><strong>Layout:</strong> it fills the terminal and follows resizes. On a short terminal it
+drops the history lines first.</li>
+<li><strong>Settings:</strong> it uses the window's saved interval and temperature unit.
+<code>NO_COLOR</code> turns colors off.</li>
+<li><strong>No dependencies:</strong> it's plain ANSI escape codes, so no curses library is needed.</li>
+</ul>
+<p><code>loadline --serve</code> serves metrics for Prometheus:</p>
+<pre><code>loadline <span class="hljs-attr">--serve</span>                 <span class="hljs-comment"># http://127.0.0.1:9100/metrics</span>
+loadline <span class="hljs-attr">--serve</span>:0.0.0.0:9100    <span class="hljs-comment"># reachable from other machines</span>
+loadline <span class="hljs-attr">--serve</span>:9200 <span class="hljs-attr">--interval</span>:15000</code></pre>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Returns</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/metrics</code></td>
+<td>Prometheus text format</td>
+</tr>
+<tr>
+<td><code>/api/snapshot</code></td>
+<td>the latest sample as JSON, the same as <code>--dump</code></td>
+</tr>
+<tr>
+<td><code>/</code></td>
+<td>a short index</td>
+</tr>
+</tbody></table>
+<p>It listens on loopback unless you give it an address. It samples on a timer
+(every 5 s by default), not once per request, so the rates cover a fixed
+interval and several scrapers don't skew each other.</p>
+<p>Metric names follow Prometheus conventions:</p>
+<ul>
+<li>base units: <code>loadline_cpu_frequency_hertz</code>, <code>loadline_cpu_temperature_celsius</code>,
+<code>loadline_memory_used_bytes</code>;</li>
+<li>shares as 0–1 ratios: <code>loadline_cpu_usage_ratio{mode}</code>,
+<code>loadline_cpu_core_usage_ratio{cpu,kind}</code>, <code>loadline_gpu_usage_ratio</code>;</li>
+<li><code>_total</code> counters for network bytes, so <code>rate()</code> works on them.</li>
+</ul>
+<p>Readings the OS doesn't provide are left out rather than reported as 0.
+<code>loadline_sample_duration_seconds</code> reports Loadline's own cost per sample.
+CI checks the output with Prometheus's <code>promtool check metrics</code>. A scrape
+config:</p>
+<pre><code><span class="hljs-attr">scrape_configs:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">job_name:</span> <span class="hljs-string">loadline</span>
+    <span class="hljs-attr">static_configs:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-attr">targets:</span> [<span class="hljs-string">"127.0.0.1:9100"</span>]</code></pre>
+<h3 id="readme-menu-bar-and-tray">Menu bar and tray</h3>
+<p>Settings → <strong>Show in menu bar</strong> (macOS) / <strong>system tray</strong> (Windows) / <strong>panel</strong>
+(Linux) adds an icon with CPU %, RAM %, SSD % (space used on the system volume)
+and download / upload in KB/s. <strong>Menu bar items</strong>, just below it in Settings,
+turns each reading on or off. On macOS the readings take the icon's place, with
+upload (red dot) above download (blue dot), and a left click on a reading
+opens a panel with its details: load history, per-core load, clock
+speeds and load averages for CPU; app, wired and compressed memory, memory
+pressure and swap for RAM; read and write rates, totals since boot, temperature
+and wear of the startup drive for SSD; connectivity, latency, interface and
+addresses for the network; and the top processes for each. A right click opens the menu, which shows CPU (load,
+clock, temperature), memory, GPU, network and load average, plus Show, Pause
+and Quit. While it is on, closing the window only hides it.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>How</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>macOS</td>
+<td><code>NSStatusItem</code> drawing two-line readings</td>
+<td>The app leaves the Dock while its window is closed, like other menu bar monitors</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><code>Shell_NotifyIconW</code></td>
+<td>Readings in the tooltip; click to show the window</td>
+</tr>
+<tr>
+<td>Linux</td>
+<td>AppIndicator, loaded at run time</td>
+<td>Needs <code>libayatana-appindicator3-1</code> (the setting is hidden without it); GNOME needs the AppIndicator extension</td>
+</tr>
+</tbody></table>
+<p>The network panel is the only part of Loadline that contacts the internet, and
+only while <strong>Network</strong> is on under <strong>Menu bar items</strong>: every 5 seconds it opens and
+closes a connection to Cloudflare's <code>1.1.1.1</code> to measure latency, and while the panel
+is open it asks <code>https://1.1.1.1/cdn-cgi/trace</code> (and its IPv6 twin) for your public
+address and country, at most every 5 minutes unless the network changes.</p>
+<h3 id="readme-windows-resources">Windows resources</h3>
+<p><code>winres.nim</code> generates a resource script at compile time and runs <code>windres</code>
+(from MinGW) on it, so every Windows build, native or cross-compiled, gets the
+app icon (also used for the window and taskbar), version information and a
+manifest (per-monitor DPI awareness v2, Common Controls 6, UTF-8 code page).</p>
+<h3 id="readme-gpu-support">GPU support</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Load</th>
+<th>Memory</th>
+<th>Temperature</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Apple Silicon</td>
+<td>yes</td>
+<td>unified memory in use</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Intel Mac with AMD/Intel GPU</td>
+<td>yes</td>
+<td>VRAM in use / total</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Windows, any vendor</td>
+<td>yes (busiest engine, like Task Manager)</td>
+<td>dedicated (or shared for integrated GPUs)</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Linux, AMD (amdgpu)</td>
+<td>yes</td>
+<td>VRAM in use / total</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Linux, NVIDIA (proprietary driver)</td>
+<td>yes, via NVML</td>
+<td>VRAM in use / total</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Linux, Intel (i915/xe)</td>
+<td>no, shown as "n/a"</td>
+<td>no</td>
+<td>if hwmon has it</td>
+</tr>
+</tbody></table>
+<p>On Linux, GPU names come from the <code>pci.ids</code> database (package <code>hwdata</code> or
+<code>pciutils</code>), and NVML (<code>libnvidia-ml.so.1</code>, installed with the NVIDIA driver)
+is loaded at runtime, so the binary doesn't depend on it. Virtual display
+adapters (virtio, QXL) and Microsoft's software renderer are not listed.
+<code>index.html?gpus=0</code> (or <code>1</code>, <code>2</code>, <code>3</code>) sets how many mock GPUs the browser
+preview shows.</p>
+<h2 id="readme-ci">CI</h2>
+<p><code>.github/workflows/build.yml</code> runs on Linux, macOS and Windows. Each job
+installs Nim through mise, runs the unit tests, builds the release binary (a
+universal <code>.app</code> on macOS), runs a headless smoke test, and uploads the
+packaged build as an artifact. On Linux the job also opens the window under
+Xvfb to check that the web view starts.</p>
+<h2 id="readme-colophon">Colophon</h2>
+<p>Loadline is written in Nim because Nim fits this project's three needs: calling
+each OS's low-level APIs, building a desktop UI from one codebase, and staying
+small.</p>
+<h3 id="readme-why-nim">Why Nim</h3>
+<ul>
+<li><strong>The OS APIs are close at hand.</strong> Nim compiles to C, so Mach, IOKit,
+IOReport, PDH, DXGI and sysfs are a <code>{.importc.}</code> away, with no binding
+generator or build script. The Objective-C and Win32 code for menus and the
+tray sits in the source tree and is built with a <code>{.compile.}</code> pragma.</li>
+<li><strong>Compile-time code removes boilerplate.</strong> Ordinary Nim code that runs
+during compilation does work that other stacks hand to extra tools:<ul>
+<li>generating the page ⇄ Nim bridge and its TypeScript declarations from the
+procs' types (<code>bridge.nim</code>);</li>
+<li>inlining the UI into the binary;</li>
+<li>writing and compiling the Windows resource script (<code>winres.nim</code>).</li>
+</ul>
+</li>
+<li><strong>Small and self-contained.</strong> The release binary is about 500 KB per
+architecture, with no runtime to install. Memory is managed by ORC
+(deterministic reference counting), and moving a snapshot between threads
+doesn't copy it.</li>
+<li><strong>Cross-compiling is routine.</strong> The Windows build is cross-compiled from
+Linux with MinGW, and <code>nim check --os:windows</code> type-checks Windows code from
+a Mac.</li>
+</ul>
+<h3 id="readme-alternatives-considered">Alternatives considered</h3>
+<ul>
+<li><strong>Rust + Tauri</strong> is the obvious choice, and the right one for many
+products. Tauri uses the same system web views (through wry) and already
+includes menus, a tray, an updater, a bundler and code signing, much of
+which Loadline builds by hand. The trade-offs are longer compile times, a
+dependency tree of hundreds of crates, and binaries of several megabytes. For
+a commercial app that needs auto-update and installers, Tauri would be the
+pragmatic pick. Loadline is also meant to show what Nim can do, and doing
+the native work by hand is part of that.</li>
+<li><strong>Go</strong> (with Wails) gets simple concurrency and a large standard library, and
+<code>gopsutil</code> covers much of the stats work. But IOKit, IOReport and the
+Objective-C menu code all need cgo, which takes away Go's easy
+cross-compiling. The garbage-collected runtime also makes binaries
+noticeably larger.</li>
+<li><strong>Swift</strong> would give the best macOS app: SwiftUI, with no web view needed.
+But Swift has no mature cross-platform GUI story, so Windows and Linux would
+need separate front ends or none at all.</li>
+</ul>
+<h3 id="readme-what-nim-costs">What Nim costs</h3>
+<ul>
+<li><strong>Smaller ecosystem.</strong> There's no Tauri equivalent, so the menus, the tray
+icon, the macOS menu bar panels and the sensors are written against each
+system's own API. All of that is Nim too: the only C++ is the vendored
+webview library.</li>
+<li><strong>Weaker tooling.</strong> Editor support (nimsuggest) is less polished than
+rust-analyzer or gopls.</li>
+<li><strong>Fewer people know it.</strong> That matters for contributions and hiring.</li>
+</ul>
+<p>For a compact, native-feeling utility with direct access to the OS, those
+costs were worth paying.</p>
+<h2 id="readme-license">License</h2>
+<p><a href="https://github.com/mrichman/loadline/blob/HEAD/LICENSE">MIT</a> © 2026 Mark Richman</p>
+<h2 id="readme-credits">Credits</h2>
+<ul>
+<li><a href="https://github.com/webview/webview">webview/webview</a>, MIT, vendored in <code>vendor/webview/</code></li>
+<li>WebView2 SDK header from Microsoft's
+<a href="https://www.nuget.org/packages/Microsoft.Web.WebView2"><code>Microsoft.Web.WebView2</code></a> NuGet package (downloaded at build time, not committed)</li>
+</ul>
+
+        
+      </article>
+    </section>
+  </div>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Index updated 2026-12-31 06:23 UTC</span>
+        <a href="/packages/">All packages</a>
+        <a href="/categories/">Categories</a>
+        <a href="/author/">Owners</a>
+        <a href="/weekly/">Nim Weekly</a>
+        <a href="/years/">State of Nim</a>
+        <a href="/imports/">Find by import</a>
+        <a href="/developers/">API &amp; feeds</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+        <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+        <a href="https://github.com/nim-lang/nimble">Nimble</a>
+        <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>

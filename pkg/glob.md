@@ -2,7 +2,7 @@
 
 > Pure library for matching file paths against Unix style glob patterns.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/glob.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/glob.html)
 
 [Repository](https://github.com/haltcase/glob) · [Manifest](https://github.com/haltcase/glob/blob/HEAD/glob.nimble)
 

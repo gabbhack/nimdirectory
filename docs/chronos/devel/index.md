@@ -1,8 +1,8 @@
 # chronos devel API
 
-Reference: [chronos](https://nimble.eu.org/docs/chronos/devel/) · source · 1297 indexed declarations
+Reference: [chronos](https://nimble.eu.org/docs/chronos/devel/) · source · 1299 indexed declarations
 
-Commit: 4df99a511ad12ee90fe758004c22d9e6fac83e60 · Compiler: unknown · Coverage: 36%
+Commit: 931be224d3904f44b7e2d762040831b8cccb8bfd · Compiler: unknown · Coverage: 36%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 
@@ -35,10 +35,10 @@ Isolated builds without dependencies. Not run means unknown.
 - [chronos/apps/http/httpagent](https://nimble.eu.org/docs/chronos/devel/m-02251cea10fe.md): 6 declarations
 - [chronos/apps/http/httpbodyrw](https://nimble.eu.org/docs/chronos/devel/m-ebcf812d27b1.md): 10 declarations
 - [chronos/apps/http/httpclient](https://nimble.eu.org/docs/chronos/devel/m-3a79eddc35c0.md): 70 declarations
-- [chronos/apps/http/httpcommon](https://nimble.eu.org/docs/chronos/devel/m-d7aeed48a178.md): 92 declarations
+- [chronos/apps/http/httpcommon](https://nimble.eu.org/docs/chronos/devel/m-d7aeed48a178.md): 93 declarations
 - [chronos/apps/http/httpdebug](https://nimble.eu.org/docs/chronos/devel/m-16dd5a9ce265.md): 10 declarations
 - [chronos/apps/http/httpserver](https://nimble.eu.org/docs/chronos/devel/m-4f68acf5c84f.md): 106 declarations
-- [chronos/apps/http/httptable](https://nimble.eu.org/docs/chronos/devel/m-5075e15513f4.md): 25 declarations
+- [chronos/apps/http/httptable](https://nimble.eu.org/docs/chronos/devel/m-5075e15513f4.md): 26 declarations
 - [chronos/apps/http/multipart](https://nimble.eu.org/docs/chronos/devel/m-fe4ec816fb8f.md): 41 declarations
 - [chronos/apps/http/shttpserver](https://nimble.eu.org/docs/chronos/devel/m-63ba9fe05860.md): 6 declarations
 - [chronos/asyncproc](https://nimble.eu.org/docs/chronos/devel/m-847fbf696c95.md): 38 declarations
@@ -78,4 +78,11 @@ Isolated builds without dependencies. Not run means unknown.
 
 ## API diff
 
-4.6.0 → devel: 0 added, 0 removed, 0 changed. [4.6.0](https://nimble.eu.org/docs/chronos/4.6.0/index.md) → [devel](https://nimble.eu.org/docs/chronos/devel/index.md)
+4.6.0 → devel: 2 added, 0 removed, 1 changed. [4.6.0](https://nimble.eu.org/docs/chronos/4.6.0/index.md) → [devel](https://nimble.eu.org/docs/chronos/devel/index.md)
+
+```diff
+- chronos/apps/http/httpcommon.nim: iterator queryParams(query: string, flags: set[QueryParamsFlag] = {}): KeyValueTuple
++ chronos/apps/http/httpcommon.nim: iterator queryParams( query: string, flags: set[QueryParamsFlag] = {}
++ chronos/apps/http/httpcommon.nim: iterator queryParamLists( query: string, flags: set[QueryParamsFlag] = {}
++ chronos/apps/http/httptable.nim: proc add(ht: var HttpTables, key: string, values: chronosSink seq[string])
+```

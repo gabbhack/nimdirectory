@@ -2,7 +2,7 @@
 
 > Nim implementation of the Ethereum SSZ serialization format
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ssz_serialization.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ssz_serialization.html)
 
 [Repository](https://github.com/status-im/nim-ssz-serialization) · [Manifest](https://github.com/status-im/nim-ssz-serialization/blob/HEAD/ssz_serialization.nimble)
 
@@ -17,7 +17,7 @@ Nimble: `nimble install ssz_serialization` · Atlas: `atlas use ssz_serializatio
 - Author: Status Research & Development GmbH
 - Development manifest: 0.1.1
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-30
 - Stars: 11
 - Documentation: unavailable
 
@@ -52,7 +52,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[ssz\_serialization](https://nimble.eu.org/pkg/ssz_serialization.md) | Selected | — | >= 2.2.12 | MIT | 2026-12-23 | 1
+[ssz\_serialization](https://nimble.eu.org/pkg/ssz_serialization.md) | Selected | — | >= 2.2.12 | MIT | 2026-12-30 | 1
 [eth](https://nimble.eu.org/pkg/eth.md) | #ethereum | v0.9.5 | >= 2.2.14 | Apache-2.0 | 2026-12-29 | 5
 [web3](https://nimble.eu.org/pkg/web3.md) | #ethereum | v0.9.0 | >= 2.2.14 | Apache-2.0 | 2026-12-22 | 2
 [protobuf\_serialization](https://nimble.eu.org/pkg/protobuf_serialization.md) | #serialization | v0.6.2 | >= 2.2.6 | Apache-2.0 | 2026-10-18 | 6

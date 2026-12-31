@@ -2,7 +2,7 @@
 
 > A better regular expression library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nre.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nre.html)
 
 [Repository](https://github.com/flaviut/nre) · [Manifest](https://github.com/flaviut/nre/blob/HEAD/nre.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nre](https://nimble.eu.org/pkg/nre.md) | Selected | — | — | MIT | 2019-03-11 | 2
-[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
+[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 59
 [reni](https://nimble.eu.org/pkg/reni.md) | #regex | v0.5.0 | >= 2.0.2 | MIT | 2026-12-28 | 4
 [openparser](https://nimble.eu.org/pkg/openparser.md) | #regex | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 

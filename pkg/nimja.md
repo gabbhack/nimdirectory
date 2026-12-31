@@ -2,7 +2,7 @@
 
 > typed and compiled template engine inspired by jinja2, twig and onionhammer/nim-templates for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimja.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimja.html)
 
 [Repository](https://github.com/enthus1ast/nimja) · [Manifest](https://github.com/enthus1ast/nimja/blob/HEAD/nimja.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimja](https://nimble.eu.org/pkg/nimja.md) | Selected | — | >= 1.4.8 | MIT | 2026-11-04 | 6
-[tim](https://nimble.eu.org/pkg/tim.md) | #template | 0.2.11 | >= 2.2.10 | MIT | 2026-12-17 | 2
+[tim](https://nimble.eu.org/pkg/tim.md) | #template | 0.2.11 | >= 2.2.10 | MIT | 2026-12-30 | 2
 [tencil](https://nimble.eu.org/pkg/tencil.md) | #template | — | >= 1.4.1 | MIT | 2021-01-12 | 0
 [jade-nim](https://nimble.eu.org/pkg/jade-nim.md) | #template | — | — | MIT | 2014-05-20 | 0
 

@@ -2,7 +2,7 @@
 
 > Nim bindings for GLFW library.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimrod-glfw.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimrod-glfw.html)
 
 **Archived repository.**
 

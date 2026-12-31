@@ -2,7 +2,7 @@
 
 > The Hypixel API, in Nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/hypixel.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/hypixel.html)
 
 [Repository](https://github.com/possdog/hypixel-nim) · [Manifest](https://github.com/possdog/hypixel-nim/blob/HEAD/hypixel.nimble)
 

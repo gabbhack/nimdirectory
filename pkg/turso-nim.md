@@ -2,7 +2,7 @@
 
 > A new awesome nimble client for libsql and turso
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/turso-nim.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/turso-nim.html)
 
 [Repository](https://codeberg.org/13thab/turso-nim)
 

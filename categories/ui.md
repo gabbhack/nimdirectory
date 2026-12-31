@@ -1,6 +1,6 @@
 # ui packages
 
-53 packages · 17 active GitHub repositories in 90 days · 2026-12-30 UTC
+53 packages · 17 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -18,18 +18,18 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [react](https://nimble.eu.org/pkg/react.md): React.js bindings for Nim · Nim >= 0.18.0
 - [uirelays](https://nimble.eu.org/pkg/uirelays.md): Native Nim UI library based on "relays" (dependency injection via global callbacks). Has Windows API, X11, Cocoa and SDL 3 support. · Nim >= 2.0.0
 - [fidgetty](https://nimble.eu.org/pkg/fidgetty.md): Widget library built on Fidget written in pure Nim and OpenGL rendered · Nim >= 1.6.5
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.55.1 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.55.3 · Nim >= 2.2.12
 - [cssgrid](https://nimble.eu.org/pkg/cssgrid.md): pure Nim CSS Grid layout engine · Nim >= 1.2
 - [progress](https://nimble.eu.org/pkg/progress.md): A simple progress bar for Nim. · stable v1.1.1 · Nim >= 0.13.0
 - [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.45.0 · Nim >= 2.2.12
-- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.5 · Nim >= 2.4.4
+- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.9 · Nim >= 2.4.4
 - [mui](https://nimble.eu.org/pkg/mui.md): A tiny immediate-mode UI library · Nim >= 1.6.6
 - [sigui](https://nimble.eu.org/pkg/sigui.md): Easy to use and flexible UI framework in pure Nim · stable 0.3.2 · Nim >= 2.2.12
 - [silky](https://nimble.eu.org/pkg/silky.md): Silky immediate mode UI graphics. · stable 0.1.0 · Nim >= 2.2.4
 - [textalot](https://nimble.eu.org/pkg/textalot.md): A High-Performance Terminal I/O & TUI Engine written in Nim
 - [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.19.0 · Nim >= 2.0.6
 - [fidget2](https://nimble.eu.org/pkg/fidget2.md): Cross platform UI, with Figma API and OpenGL backend. · stable 0.1.2 · Nim >= 2.2.4
-- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.58 · Nim >= 2.4.4
+- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.59 · Nim >= 2.4.4
 - [tigr](https://nimble.eu.org/pkg/tigr.md): TIGR is a tiny cross-platform graphics library · Nim >= 1.6.6
 - [termui](https://nimble.eu.org/pkg/termui.md): Simple UI components for the terminal. · stable v0.1.11 · Nim >= 1.4.4
 - [nimbox](https://nimble.eu.org/pkg/nimbox.md): A Rustbox-inspired termbox wrapper · Nim >= 0.14.3
@@ -47,7 +47,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [impeller](https://nimble.eu.org/pkg/impeller.md): Bindings to Flutter's 2D vector graphics renderer · Nim >= 2.0.0
 - [tiara](https://nimble.eu.org/pkg/tiara.md): Pure Nim UI component library for SSR-first applications · Nim >= 2.2.0
 - [wZeeGrid](https://nimble.eu.org/pkg/wZeeGrid.md): Grid plugin for wNim.
-- [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md): Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies. · stable v0.5.4 · Nim >= 2.4.2
+- [wisp](https://nimble.eu.org/pkg/wisp.md): Native compiled GUI library for Nimony (Nim 3) 6.0.0+: declarative widgets, constraint layout, UTF-8 text, OpenGL/Vulkan/CPU 2D/3D rendering over Wayland, X11, Win32 and Cocoa. Zero SDL2. (Nimony) · stable v0.1.0
 - [illview](https://nimble.eu.org/pkg/illview.md): Retained-mode, Turbo Vision-inspired TUI widget framework on chronos, with a declarative DSL and typed nim-brokers events · Nim >= 2.2.4
 - [nim\_opentui](https://nimble.eu.org/pkg/nim_opentui.md): Nim bindings for OpenTUI native Zig core · Nim >= 2.0.0
 - [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md): The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren… (Nimony)

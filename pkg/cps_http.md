@@ -2,7 +2,7 @@
 
 > HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/cps_http.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cps_http.html)
 
 [Repository](https://github.com/gabearro/cps-http) · [Manifest](https://github.com/gabearro/cps-http/blob/HEAD/cps_http.nimble)
 
@@ -51,7 +51,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cps\_http](https://nimble.eu.org/pkg/cps_http.md) | Selected | v2.1.8 | >= 2.0.0 | MIT | 2026-12-30 | 1
-[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-29 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-31 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [navi](https://nimble.eu.org/pkg/navi.md) | #http | v0.11.0 | >= 2.2.10 | MIT | 2026-12-30 | 0
 

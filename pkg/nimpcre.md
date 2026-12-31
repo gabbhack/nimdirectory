@@ -2,7 +2,7 @@
 
 > PCRE wrapper for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimpcre.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimpcre.html)
 
 [Repository](https://github.com/genotrance/nimpcre) · [Manifest](https://github.com/genotrance/nimpcre/blob/HEAD/nimpcre.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimpcre](https://nimble.eu.org/pkg/nimpcre.md) | Selected | — | — | MIT | 2020-05-20 | 0
-[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
+[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 59
 [openparser](https://nimble.eu.org/pkg/openparser.md) | #regex | 0.4.0 | >= 2.2.10 | MIT | 2026-12-26 | 42
 [nre](https://nimble.eu.org/pkg/nre.md) | #pcre | — | — | MIT | 2019-03-11 | 2
 

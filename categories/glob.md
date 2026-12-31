@@ -1,6 +1,6 @@
 # glob packages
 
-5 packages · 2 active GitHub repositories in 90 days · 2026-12-30 UTC
+5 packages · 2 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -8,4 +8,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [globby](https://nimble.eu.org/pkg/globby.md): Glob pattern matching for Nim. · stable 0.1.0 · Nim >= 1.4.6
 - [nfind](https://nimble.eu.org/pkg/nfind.md): glob library and find tool · Nim >= 2.0.0
 - [nimignore](https://nimble.eu.org/pkg/nimignore.md): gitignore-respecting directory walker (ripgrep-style semantics, Nim-ish API) · Nim >= 2.0.0
-- [posixglob](https://nimble.eu.org/pkg/posixglob.md): Small POSIX glob pattern matcher for Nim, backed by libc fnmatch(). · stable v0.1.7 · Nim >= 1.6.0
+- [posixglob](https://nimble.eu.org/pkg/posixglob.md): Small POSIX glob pattern matcher for Nim, backed by libc fnmatch(). · stable v0.1.9 · Nim >= 1.6.0

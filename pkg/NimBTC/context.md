@@ -2,7 +2,7 @@
 
 > A BTC RPC Wrapper for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/NimBTC.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/NimBTC.html)
 
 [Repository](https://git.dog/Caroline/NimBTC)
 
@@ -36,7 +36,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [NimBTC](https://nimble.eu.org/pkg/NimBTC.md) | Selected | — | — | MIT | — | 0
-[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 47
+[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 48
 [coinbase\_pro](https://nimble.eu.org/pkg/coinbase_pro.md) | #crypto | — | >= 1.4.2 | MIT | 2021-01-07 | 0
 [bearssl](https://nimble.eu.org/pkg/bearssl.md) | #crypto | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 15
 

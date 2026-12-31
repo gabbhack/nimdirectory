@@ -2,7 +2,7 @@
 
 > RIFF file handling for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/riff.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/riff.html)
 
 [Repository](https://github.com/johnnovak/nim-riff) · [Manifest](https://github.com/johnnovak/nim-riff/blob/HEAD/riff.nimble)
 

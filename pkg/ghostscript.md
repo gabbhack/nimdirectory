@@ -2,7 +2,7 @@
 
 > Nim bindings for Ghostscript
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ghostscript.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ghostscript.html)
 
 [Repository](https://github.com/fox0430/nim-ghostscript) · [Manifest](https://github.com/fox0430/nim-ghostscript/blob/HEAD/ghostscript.nimble)
 

@@ -83,19 +83,19 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>3</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/internal/mpsc</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/mpsc.nim">View source ↗</a></p>
+    <article><h1>chronos/internal/mpsc</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/mpsc.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-d285cdf498b5">
-        <div><a href="#s-d285cdf498b5">MpscNode</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/mpsc.nim#L21">Source ↗</a></div>
+        <div><a href="#s-d285cdf498b5">MpscNode</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/mpsc.nim#L21">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MpscNode</span> <span class="hljs-meta">{.inheritable, pure.}</span> = <span class="hljs-keyword">object</span>
   next*: <span class="hljs-type">Atomic</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">MpscNode</span>]</code></pre>
         <div class="docs-description">Base node type. All node types used with <code><span class="hljs-type">MpscQueue</span></code> should embed
 or inherit from this, or at minimum have an <code><span class="hljs-type">Atomic</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">MpscNode</span>]</code>
 field named <code>next</code>.</div>
       </div><div class="docs-entry" id="s-2580b9738940">
-        <div><a href="#s-2580b9738940">MpscQueue</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/mpsc.nim#L27">Source ↗</a></div>
+        <div><a href="#s-2580b9738940">MpscQueue</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/mpsc.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MpscQueue</span>[T] = <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">Lock-free Michael &amp; Scott MPSC queue parameterized by node type <code>T</code>.
 
@@ -104,16 +104,16 @@ is naturally the case if <code>T</code> embeds <code><span class="hljs-type">Mps
 own <code>next</code> field of the right type).</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>3</small></h2>
       <div class="docs-entry" id="s-544074333ae4">
-        <div><a href="#s-544074333ae4">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/mpsc.nim#L42">Source ↗</a></div>
+        <div><a href="#s-544074333ae4">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/mpsc.nim#L42">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init[T](q: <span class="hljs-keyword">var</span> <span class="hljs-type">MpscQueue</span>[T])</code></pre>
         <div class="docs-description">Initialize the queue - must be called before any other ops</div>
       </div><div class="docs-entry" id="s-acc1ca9aa938">
-        <div><a href="#s-acc1ca9aa938">push</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/mpsc.nim#L49">Source ↗</a></div>
+        <div><a href="#s-acc1ca9aa938">push</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/mpsc.nim#L49">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> push[T](q: <span class="hljs-keyword">var</span> <span class="hljs-type">MpscQueue</span>[T], node: <span class="hljs-keyword">ptr</span> T)</code></pre>
         <div class="docs-description">Push a node into the queue - may be called concurrently by multiple
 producers.</div>
       </div><div class="docs-entry" id="s-e7ceb9d86828">
-        <div><a href="#s-e7ceb9d86828">pop</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/internal/mpsc.nim#L57">Source ↗</a></div>
+        <div><a href="#s-e7ceb9d86828">pop</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/internal/mpsc.nim#L57">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> pop[T](q: <span class="hljs-keyword">var</span> <span class="hljs-type">MpscQueue</span>[T]): <span class="hljs-keyword">ptr</span> T</code></pre>
         <div class="docs-description">Try to pop the next node. Returns <code><span class="hljs-literal">true</span></code> if an item was popped,
 and <code><span class="hljs-keyword">nil</span></code> otherwise.
@@ -124,7 +124,7 @@ Only a single consumer may call this function concurrently.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

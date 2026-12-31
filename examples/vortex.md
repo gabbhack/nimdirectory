@@ -343,7 +343,27 @@ let sid = req.cookies.signed("sid", secret)   # Option[string]
 if sid.isSome: use(sid.get)
 ```
 
-## [Example 34](https://nimble.eu.org/examples/?example=vortex-5aaaba089bd08184)
+## [Example 34](https://nimble.eu.org/examples/?example=vortex-ce792ea145b7c036)
+
+```nim
+proc greet(name: string): RequestHandler =       # one `name` for all loops
+  result = proc (req: Request, res: Response) =
+    req.onDisconnect(proc (req: Request) = echo name, " was not greeted")
+    res.send(Http200, "Hello, " & name)
+```
+
+## [Example 35](https://nimble.eu.org/examples/?example=vortex-fb08637d74a2b578)
+
+```nim
+var subscribers {.threadvar.}: Table[int, proc (s: string) {.gcsafe.}]
+
+proc deliver(news: string) {.gcsafe.} =          # runs on each loop
+  for tell in subscribers.values: tell(news)
+
+for loop in server.loops: loop.post("news", deliver)
+```
+
+## [Example 36](https://nimble.eu.org/examples/?example=vortex-5aaaba089bd08184)
 
 ```nim
 import std/[monotimes, times]
@@ -370,7 +390,7 @@ app.get("/users/:id", getUser)
 app.serve(8080)
 ```
 
-## [Example 35](https://nimble.eu.org/examples/?example=vortex-466333da7b4ff83b)
+## [Example 37](https://nimble.eu.org/examples/?example=vortex-466333da7b4ff83b)
 
 ```nim
 proc requestId(next: RequestHandler): RequestHandler =
@@ -380,7 +400,7 @@ proc requestId(next: RequestHandler): RequestHandler =
     inner(req, res)
 ```
 
-## [Example 36](https://nimble.eu.org/examples/?example=vortex-0bb636e90891aafa)
+## [Example 38](https://nimble.eu.org/examples/?example=vortex-0bb636e90891aafa)
 
 ```nim
 app.use(cors(initCorsOptions(
@@ -389,7 +409,7 @@ app.use(cors(initCorsOptions(
   maxAge = 600)))                       # preflight cache seconds
 ```
 
-## [Example 37](https://nimble.eu.org/examples/?example=vortex-e6687c68baf98121)
+## [Example 39](https://nimble.eu.org/examples/?example=vortex-e6687c68baf98121)
 
 ```nim
 proc getUser(req: Request, res: Response) =
@@ -401,14 +421,14 @@ app.get("/static/*", staticHandler("public"))
 app.serve(8080)
 ```
 
-## [Example 38](https://nimble.eu.org/examples/?example=vortex-c106f229c9509689)
+## [Example 40](https://nimble.eu.org/examples/?example=vortex-c106f229c9509689)
 
 ```nim
 app.get("/v2/*name/blobs/:digest", getBlob)   # /v2/team/app/blobs/sha256:ab
 app.get("/v2/*name/tags/list", listTags)      #   name = "team/app"
 ```
 
-## [Example 39](https://nimble.eu.org/examples/?example=vortex-c9a0030ba8e4d08b)
+## [Example 41](https://nimble.eu.org/examples/?example=vortex-c9a0030ba8e4d08b)
 
 ```nim
 var users = newRouter()                # a child router, mounted below
@@ -422,7 +442,7 @@ app.use("/users", users)               # /users -> listUsers, /users/:id -> getU
 app.serve(8080)
 ```
 
-## [Example 40](https://nimble.eu.org/examples/?example=vortex-3cc6fcc80510116b)
+## [Example 42](https://nimble.eu.org/examples/?example=vortex-3cc6fcc80510116b)
 
 ```nim
 var app = newVortex()
@@ -431,7 +451,7 @@ app.get("/assets", assets)     # /assets and /assets/ -> public/index.html
 app.get("/assets/*", assets)   # /assets/<path> -> public/<path>
 ```
 
-## [Example 41](https://nimble.eu.org/examples/?example=vortex-a92d147137d2cff5)
+## [Example 43](https://nimble.eu.org/examples/?example=vortex-a92d147137d2cff5)
 
 ```nim
 let assets = staticHandler("public",
@@ -440,20 +460,20 @@ let assets = staticHandler("public",
 app.get("/assets/*", assets)
 ```
 
-## [Example 42](https://nimble.eu.org/examples/?example=vortex-2cbd77bd7be849fc)
+## [Example 44](https://nimble.eu.org/examples/?example=vortex-2cbd77bd7be849fc)
 
 ```nim
 app.get("/favicon.ico", proc(req: Request, res: Response) =
   res.sendFile("public/favicon.ico"))
 ```
 
-## [Example 43](https://nimble.eu.org/examples/?example=vortex-76494c7561897260)
+## [Example 45](https://nimble.eu.org/examples/?example=vortex-76494c7561897260)
 
 ```nim
 res.sendFile(blobPath, staticOptions(entityTag = "sha256:" & digest))
 ```
 
-## [Example 44](https://nimble.eu.org/examples/?example=vortex-24b009614cff48c3)
+## [Example 46](https://nimble.eu.org/examples/?example=vortex-24b009614cff48c3)
 
 ```nim
 app.get("/blobs/:digest", proc(req: Request, res: Response) =
@@ -462,7 +482,7 @@ app.get("/blobs/:digest", proc(req: Request, res: Response) =
     res.sendFile(db.blobPath(digest), staticOptions(entityTag = digest)))
 ```
 
-## [Example 45](https://nimble.eu.org/examples/?example=vortex-5f925dbec10ecbad)
+## [Example 47](https://nimble.eu.org/examples/?example=vortex-5f925dbec10ecbad)
 
 ```nim
 proc upload(req: Request, res: Response) =
@@ -479,7 +499,7 @@ app.post("/upload", upload, streaming = true)
 app.serve(8080)                     # serve wires the streaming predicate for you
 ```
 
-## [Example 46](https://nimble.eu.org/examples/?example=vortex-242f588d6e9f3484)
+## [Example 48](https://nimble.eu.org/examples/?example=vortex-242f588d6e9f3484)
 
 ```nim
 req.stream(chunk, last):        # sync: `last` marks the final chunk
@@ -489,7 +509,7 @@ req.stream(chunk, last):        # sync: `last` marks the final chunk
     else: discardPartial()
 ```
 
-## [Example 47](https://nimble.eu.org/examples/?example=vortex-5055b93996901d48)
+## [Example 49](https://nimble.eu.org/examples/?example=vortex-5055b93996901d48)
 
 ```nim
 proc upload(req: Request, res: Response) {.async.} =
@@ -501,7 +521,7 @@ proc upload(req: Request, res: Response) {.async.} =
 app.post("/upload", upload, streaming = true)
 ```
 
-## [Example 48](https://nimble.eu.org/examples/?example=vortex-b7c7412fb5e78e8e)
+## [Example 50](https://nimble.eu.org/examples/?example=vortex-b7c7412fb5e78e8e)
 
 ```nim
 proc download(req: Request, res: Response) {.async.} =
@@ -509,7 +529,7 @@ proc download(req: Request, res: Response) {.async.} =
     for chunk in source: await res.write(chunk)   # backpressure handled per chunk
 ```
 
-## [Example 49](https://nimble.eu.org/examples/?example=vortex-944c3e78cf1786ad)
+## [Example 51](https://nimble.eu.org/examples/?example=vortex-944c3e78cf1786ad)
 
 ```nim
 proc handler(req: Request, res: Response) =
@@ -519,7 +539,7 @@ proc handler(req: Request, res: Response) =
   res.finish()                          # terminate the body
 ```
 
-## [Example 50](https://nimble.eu.org/examples/?example=vortex-5f2e7174fdfbca05)
+## [Example 52](https://nimble.eu.org/examples/?example=vortex-5f2e7174fdfbca05)
 
 ```nim
 proc events(req: Request, res: Response) =
@@ -529,7 +549,7 @@ proc events(req: Request, res: Response) =
   s.close()
 ```
 
-## [Example 51](https://nimble.eu.org/examples/?example=vortex-1b350c603b829f5c)
+## [Example 53](https://nimble.eu.org/examples/?example=vortex-1b350c603b829f5c)
 
 ```nim
 let s = res.sse()
@@ -539,21 +559,21 @@ s.onDisconnect(proc (s: SseStream) {.gcsafe.} =
   s.close())
 ```
 
-## [Example 52](https://nimble.eu.org/examples/?example=vortex-64ff91b813215da0)
+## [Example 54](https://nimble.eu.org/examples/?example=vortex-64ff91b813215da0)
 
 ```nim
 res.withSse(s):
   for row in report: discard s.send(row.toJson, event = "row", id = $row.id)
 ```
 
-## [Example 53](https://nimble.eu.org/examples/?example=vortex-165a66c9dd424528)
+## [Example 55](https://nimble.eu.org/examples/?example=vortex-165a66c9dd424528)
 
 ```nim
 res.withSse(s, headers = [("X-Stream", "report")], retry = 3000):
   for row in report: discard s.send(row.toJson, event = "row", id = $row.id)
 ```
 
-## [Example 54](https://nimble.eu.org/examples/?example=vortex-16a11ed9054cb3ea)
+## [Example 56](https://nimble.eu.org/examples/?example=vortex-16a11ed9054cb3ea)
 
 ```nim
 proc handler(req: Request, res: Response) =
@@ -571,7 +591,7 @@ app.get("/", handler)
 app.serve(8080)
 ```
 
-## [Example 55](https://nimble.eu.org/examples/?example=vortex-ae077d3cc9375d8f)
+## [Example 57](https://nimble.eu.org/examples/?example=vortex-ae077d3cc9375d8f)
 
 ```nim
 ws.onMessage = proc(ws: WebSocket, data: string, kind: WsKind) =
@@ -580,7 +600,7 @@ ws.onMessage = proc(ws: WebSocket, data: string, kind: WsKind) =
     ws.send($rows)
 ```
 
-## [Example 56](https://nimble.eu.org/examples/?example=vortex-02b6a3ddd0482fb5)
+## [Example 58](https://nimble.eu.org/examples/?example=vortex-02b6a3ddd0482fb5)
 
 ```nim
 import vortex/asyncdispatch   # (or vortex/chronos)
@@ -591,7 +611,7 @@ ws.onMessage = proc(ws: WebSocket, data: string, kind: WsKind) =
     ws.send(user.toJson)
 ```
 
-## [Example 57](https://nimble.eu.org/examples/?example=vortex-e73931a856c96c2f)
+## [Example 59](https://nimble.eu.org/examples/?example=vortex-e73931a856c96c2f)
 
 ```nim
 import vortex/asyncdispatch   # (or vortex/chronos)
@@ -605,7 +625,7 @@ proc chat(req: Request, res: Response) {.async.} =
 router.ws("/chat", chat)
 ```
 
-## [Example 58](https://nimble.eu.org/examples/?example=vortex-ce359e4127082591)
+## [Example 60](https://nimble.eu.org/examples/?example=vortex-ce359e4127082591)
 
 ```nim
 proc chatLeg(req: Request, res: Response) {.async.} =
@@ -621,7 +641,19 @@ proc chatLeg(req: Request, res: Response) {.async.} =
 router.addRoute(HttpConnect, "/chat", wsToHandler(chatLeg))
 ```
 
-## [Example 59](https://nimble.eu.org/examples/?example=vortex-5c31badb017e334f)
+## [Example 61](https://nimble.eu.org/examples/?example=vortex-175c84de913b12e8)
+
+```nim
+proc pump(ws: WebSocket) {.gcsafe.} =
+  while ws.isAlive and hasMore():
+    ws.send(next())
+    if ws.bufferedAmount > 1024 * 1024:   # behind: go on once it is sent
+      ws.onDrain = pump
+      return
+  ws.onDrain = nil
+```
+
+## [Example 62](https://nimble.eu.org/examples/?example=vortex-5c31badb017e334f)
 
 ```nim
 let config = initVortexConfig(
@@ -633,7 +665,7 @@ let config = initVortexConfig(
 )
 ```
 
-## [Example 60](https://nimble.eu.org/examples/?example=vortex-9c0fe54f7967045a)
+## [Example 63](https://nimble.eu.org/examples/?example=vortex-9c0fe54f7967045a)
 
 ```nim
 let config = initVortexConfig(
@@ -643,7 +675,7 @@ let config = initVortexConfig(
 )
 ```
 
-## [Example 61](https://nimble.eu.org/examples/?example=vortex-cc7be8b17a8564a0)
+## [Example 64](https://nimble.eu.org/examples/?example=vortex-cc7be8b17a8564a0)
 
 ```nim
 app.get("/readyz", proc (req: Request, res: Response) =
@@ -655,7 +687,7 @@ app.serve(8080, config = initVortexConfig(
   shutdownGrace = 20))    # starts once the delay is over
 ```
 
-## [Example 62](https://nimble.eu.org/examples/?example=vortex-5734002574e3e3bb)
+## [Example 65](https://nimble.eu.org/examples/?example=vortex-5734002574e3e3bb)
 
 ```nim
 var db {.threadvar.}: DbConn        # one per worker
@@ -667,7 +699,7 @@ app.serve(8080, config = initVortexConfig(
   onWorkerStart = openDb, onWorkerStop = closeDb))
 ```
 
-## [Example 63](https://nimble.eu.org/examples/?example=vortex-669b33432655472d)
+## [Example 66](https://nimble.eu.org/examples/?example=vortex-669b33432655472d)
 
 ```nim
 var streams {.threadvar.}: seq[SseStream]       # one list per loop
@@ -687,7 +719,7 @@ proc deliver(event: string) {.gcsafe.} =        # runs on the loop
 for loop in server.loops: loop.post(event, deliver)
 ```
 
-## [Example 64](https://nimble.eu.org/examples/?example=vortex-dd3aca8e9fa1d59f)
+## [Example 67](https://nimble.eu.org/examples/?example=vortex-dd3aca8e9fa1d59f)
 
 ```nim
 proc started(loop: LoopHandle) = echo "loop ", loop.id, " is up"
@@ -695,7 +727,7 @@ proc started(loop: LoopHandle) = echo "loop ", loop.id, " is up"
 app.serve(8080, config = initVortexConfig(onLoopStart = started))
 ```
 
-## [Example 65](https://nimble.eu.org/examples/?example=vortex-cdd7a4f6528a80fa)
+## [Example 68](https://nimble.eu.org/examples/?example=vortex-cdd7a4f6528a80fa)
 
 ```nim
 proc endStreams(loop: LoopHandle) =
@@ -707,7 +739,7 @@ proc endStreams(loop: LoopHandle) =
 app.serve(8080, config = initVortexConfig(onLoopDrain = endStreams))
 ```
 
-## [Example 66](https://nimble.eu.org/examples/?example=vortex-e0f0435cb4dbbab2)
+## [Example 69](https://nimble.eu.org/examples/?example=vortex-e0f0435cb4dbbab2)
 
 ```nim
 proc handler(req: Request, res: Response) =

@@ -1,6 +1,6 @@
 # posix packages
 
-12 packages · 4 active GitHub repositories in 90 days · 2026-12-30 UTC
+12 packages · 4 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,4 +15,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [useradd](https://nimble.eu.org/pkg/useradd.md): Linux adduser/useradd library with all batteries included. · Nim >= 1.6.4
 - [hostname](https://nimble.eu.org/pkg/hostname.md): Nim library to get/set a hostname · Nim >= 1.4.2
 - [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md): Native, blocking TCP primitives for nimony — the bottom of the tcp to net to serve stack. Binds directly to the platform socket API (POSIX/Winsock), hands you raw TcpHandles and caller-owned buffers,… (Nimony)
-- [posixglob](https://nimble.eu.org/pkg/posixglob.md): Small POSIX glob pattern matcher for Nim, backed by libc fnmatch(). · stable v0.1.7 · Nim >= 1.6.0
+- [posixglob](https://nimble.eu.org/pkg/posixglob.md): Small POSIX glob pattern matcher for Nim, backed by libc fnmatch(). · stable v0.1.9 · Nim >= 1.6.0

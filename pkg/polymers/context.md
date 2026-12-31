@@ -2,7 +2,7 @@
 
 > A library of components and systems for use with the Polymorph ECS
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/polymers.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/polymers.html)
 
 [Repository](https://github.com/rlipsc/polymers) · [Manifest](https://github.com/rlipsc/polymers/blob/HEAD/polymers.nimble)
 

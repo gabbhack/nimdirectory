@@ -2,7 +2,7 @@
 
 > A nim wrapper for ArrayFire
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ArrayFireNim.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ArrayFireNim.html)
 
 **Archived repository.**
 

@@ -83,21 +83,21 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>7</small></li><li><a href="#kind-func">Functions</a><small>2</small></li><li><a href="#kind-iterator">Iterators</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/bipbuffer</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim">View source ↗</a></p>
+    <article><h1>chronos/bipbuffer</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>1</small></h2>
       <div class="docs-entry" id="s-3d8ee21cbbe9">
-        <div><a href="#s-3d8ee21cbbe9">BipBuffer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L35">Source ↗</a></div>
+        <div><a href="#s-3d8ee21cbbe9">BipBuffer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L35">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BipBuffer</span> = <span class="hljs-keyword">object</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>7</small></h2>
       <div class="docs-entry" id="s-0ae1a1fefa96">
-        <div><a href="#s-0ae1a1fefa96">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L39">Source ↗</a></div>
+        <div><a href="#s-0ae1a1fefa96">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">BipBuffer</span>], size: <span class="hljs-type">int</span>): <span class="hljs-type">BipBuffer</span></code></pre>
         <div class="docs-description">Creates new Bip Buffer with size <code>size</code>.</div>
       </div><div class="docs-entry" id="s-8816747d0ad0">
-        <div><a href="#s-8816747d0ad0">reserve</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L71">Source ↗</a></div>
+        <div><a href="#s-8816747d0ad0">reserve</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L71">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> reserve(bp: <span class="hljs-keyword">var</span> <span class="hljs-type">BipBuffer</span>, size: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>): <span class="hljs-keyword">tuple</span>[data: <span class="hljs-keyword">ptr</span> byte, size: <span class="hljs-type">Natural</span>]</code></pre>
         <div class="docs-description">Reserve <code>size</code> bytes in buffer.
 
@@ -109,43 +109,43 @@ returned.
 Returns current reserved range as pointer of type <code>pt</code> and size of
 type <code>st</code>.</div>
       </div><div class="docs-entry" id="s-994f4c50fc95">
-        <div><a href="#s-994f4c50fc95">commit</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L97">Source ↗</a></div>
+        <div><a href="#s-994f4c50fc95">commit</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L97">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> commit(bp: <span class="hljs-keyword">var</span> <span class="hljs-type">BipBuffer</span>, size: <span class="hljs-type">Natural</span>)</code></pre>
         <div class="docs-description">Updates structure&#39;s pointers when new data inserted into buffer.</div>
       </div><div class="docs-entry" id="s-f58871d57681">
-        <div><a href="#s-f58871d57681">consume</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L115">Source ↗</a></div>
+        <div><a href="#s-f58871d57681">consume</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L115">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> consume(bp: <span class="hljs-keyword">var</span> <span class="hljs-type">BipBuffer</span>, size: <span class="hljs-type">Natural</span>)</code></pre>
         <div class="docs-description">The procedure removes/frees <code>size</code> bytes from the buffer <code>bp</code>.</div>
       </div><div class="docs-entry" id="s-1835c1be8bdc">
-        <div><a href="#s-1835c1be8bdc">copyInto</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L144">Source ↗</a></div>
+        <div><a href="#s-1835c1be8bdc">copyInto</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L144">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> copyInto(bp: <span class="hljs-keyword">var</span> <span class="hljs-type">BipBuffer</span>, tgt: <span class="hljs-keyword">var</span> openArray[byte]): <span class="hljs-type">Natural</span></code></pre>
         <div class="docs-description">Copy <code>min(tgt.len, bp.len)</code> bytes into <code>tgt</code>, consuming them in the process
 
 Returns the number of copied bytes</div>
       </div><div class="docs-entry" id="s-3ef5073b3fd6">
-        <div><a href="#s-3ef5073b3fd6">copyUntil</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L153">Source ↗</a></div>
+        <div><a href="#s-3ef5073b3fd6">copyUntil</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L153">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> copyUntil[T: byte|<span class="hljs-type">char</span>]( bp: <span class="hljs-type">BipBuffer</span>, tgt: <span class="hljs-keyword">var</span> openArray[T], state: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>, sep: openArray[T]</code></pre>
         
       </div><div class="docs-entry" id="s-a91b2ec55560">
-        <div><a href="#s-a91b2ec55560">addLineInto</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L183">Source ↗</a></div>
+        <div><a href="#s-a91b2ec55560">addLineInto</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L183">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> addLineInto( bp: <span class="hljs-type">BipBuffer</span>, tgt: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, state: <span class="hljs-keyword">var</span> <span class="hljs-type">int</span>, limit: <span class="hljs-type">int</span>, sep: openArray[<span class="hljs-type">char</span>]</code></pre>
         
       </div></section><section id="kind-func"><h2>Functions <small>2</small></h2>
       <div class="docs-entry" id="s-e9d2d5738e9e">
-        <div><a href="#s-e9d2d5738e9e">availSpace</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L62">Source ↗</a></div>
+        <div><a href="#s-e9d2d5738e9e">availSpace</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L62">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> availSpace(bp: <span class="hljs-type">BipBuffer</span>): <span class="hljs-type">Natural</span></code></pre>
         <div class="docs-description">Returns amount of space available for reserve in buffer <code>bp</code>.</div>
       </div><div class="docs-entry" id="s-5dc2a29dbacd">
-        <div><a href="#s-5dc2a29dbacd">len</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L67">Source ↗</a></div>
+        <div><a href="#s-5dc2a29dbacd">len</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L67">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> len(bp: <span class="hljs-type">BipBuffer</span>): <span class="hljs-type">Natural</span></code></pre>
         <div class="docs-description">Returns amount of used space in buffer <code>bp</code>.</div>
       </div></section><section id="kind-iterator"><h2>Iterators <small>2</small></h2>
       <div class="docs-entry" id="s-c8a33d064493">
-        <div><a href="#s-c8a33d064493">items</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L130">Source ↗</a></div>
+        <div><a href="#s-c8a33d064493">items</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L130">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> items(bp: <span class="hljs-type">BipBuffer</span>): byte</code></pre>
         <div class="docs-description">Iterates over all the bytes in the buffer.</div>
       </div><div class="docs-entry" id="s-9fe785054aa4">
-        <div><a href="#s-9fe785054aa4">regions</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/bipbuffer.nim#L137">Source ↗</a></div>
+        <div><a href="#s-9fe785054aa4">regions</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/bipbuffer.nim#L137">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">iterator</span> regions(bp: <span class="hljs-keyword">var</span> <span class="hljs-type">BipBuffer</span>): <span class="hljs-keyword">tuple</span>[data: <span class="hljs-keyword">ptr</span> byte, size: <span class="hljs-type">Natural</span>]</code></pre>
         <div class="docs-description">Iterates over all the regions (<code>a</code> and <code>b</code>) in the buffer.</div>
       </div></section>
@@ -153,7 +153,7 @@ Returns the number of copied bytes</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

@@ -2,7 +2,7 @@
 
 > Cue configuration with JSON fallback for Nim projects
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/cueconfig.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cueconfig.html)
 
 [Repository](https://github.com/WaywardWizard/cueconfig) · [Manifest](https://github.com/WaywardWizard/cueconfig/blob/HEAD/cueconfig.nimble)
 

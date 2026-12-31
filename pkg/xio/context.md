@@ -2,7 +2,7 @@
 
 > Cross platform system API for os and net.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/xio.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/xio.html)
 
 [Repository](https://github.com/ringabout/xio) · [Manifest](https://github.com/ringabout/xio/blob/HEAD/xio.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [xio](https://nimble.eu.org/pkg/xio.md) | Selected | — | >= 1.2.6 | Apache-2.0 | 2024-07-08 | 1
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #prologue | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #prologue | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [sysinfo](https://nimble.eu.org/pkg/sysinfo.md) | #net | v0.2.1 | >= 1.1.1 | MIT | 2022-07-24 | 0
 [kairos](https://nimble.eu.org/pkg/kairos.md) | #prologue | v0.1.1 | >= 2.2.0 | MIT | 2026-05-13 | 0
 

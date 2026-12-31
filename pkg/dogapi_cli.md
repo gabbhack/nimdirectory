@@ -2,7 +2,7 @@
 
 > Tool to download dogs images
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/dogapi_cli.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/dogapi_cli.html)
 
 [Repository](https://github.com/thechampagne/dogapi-cli) · [Manifest](https://github.com/thechampagne/dogapi-cli/blob/HEAD/dogapi_cli.nimble)
 

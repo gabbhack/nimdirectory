@@ -2,7 +2,7 @@
 
 > Static blog generator using markdown and symlinks
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/blg.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/blg.html)
 
 [Repository](https://github.com/capocasa/blg) · [Manifest](https://github.com/capocasa/blg/blob/HEAD/blg.nimble)
 

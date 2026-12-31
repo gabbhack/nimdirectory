@@ -2,7 +2,7 @@
 
 > Interface for Nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/shene.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/shene.html)
 
 [Repository](https://github.com/ringabout/shene) · [Manifest](https://github.com/ringabout/shene/blob/HEAD/shene.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [shene](https://nimble.eu.org/pkg/shene.md) | Selected | — | >= 1.2.0 | Apache-2.0 | 2020-07-08 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #prologue | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #prologue | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [protocoled](https://nimble.eu.org/pkg/protocoled.md) | #interface | — | >= 1.0.9 | MIT | 2023-06-23 | 0
 [fsnotify](https://nimble.eu.org/pkg/fsnotify.md) | #prologue | v0.1.4 | >= 1.6.0 | Apache-2.0 | 2026-06-23 | 1
 

@@ -2,7 +2,7 @@
 
 > meowhash wrapper for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/meow.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/meow.html)
 
 [Repository](https://github.com/disruptek/meow) · [Manifest](https://github.com/disruptek/meow/blob/HEAD/meow.nimble)
 

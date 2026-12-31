@@ -2,7 +2,7 @@
 
 > Hackathon Web Scratchpad for teaching Nim on events using Wifi with limited or no Internet
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/hackpad.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/hackpad.html)
 
 [Repository](https://github.com/juancarlospaco/nim-hackpad) · [Manifest](https://github.com/juancarlospaco/nim-hackpad/blob/HEAD/hackpad.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hackpad](https://nimble.eu.org/pkg/hackpad.md) | Selected | — | >= 1.0.4 | MIT | 2020-01-22 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [nexus](https://nimble.eu.org/pkg/nexus.md) | #web | v2.0.1 | >= 1.6.0 | Apache-2.0 | 2026-10-01 | 0
 [zippy](https://nimble.eu.org/pkg/zippy.md) | #zip | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 50
 

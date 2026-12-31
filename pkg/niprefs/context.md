@@ -2,7 +2,7 @@
 
 > A dynamic preferences-system with a table-like structure for Nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/niprefs.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/niprefs.html)
 
 **Archived repository.**
 
@@ -44,11 +44,12 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Alternatives
 
-Discovery hints only, not drop-in replacements. [Compare packages](https://nimble.eu.org/compare.html?packages=niprefs,polymorph,dnsprotocol)
+Discovery hints only, not drop-in replacements. [Compare packages](https://nimble.eu.org/compare.html?packages=niprefs,loadline,polymorph,dnsprotocol)
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [niprefs](https://nimble.eu.org/pkg/niprefs.md) | Selected | 0.3.4 | >= 1.6.1 | MIT | 2023-10-23 | 0
+[loadline](https://nimble.eu.org/pkg/loadline.md) | system | — | >= 2.2.0 | MIT | 2026-12-27 | 1
 [polymorph](https://nimble.eu.org/pkg/polymorph.md) | system | — | >= 1.4.2 | Apache-2.0 | 2024-01-17 | 1
 [dnsprotocol](https://nimble.eu.org/pkg/dnsprotocol.md) | system | v0.2.2 | >= 1.6.0 | MIT | 2025-02-06 | 4
 

@@ -1,6 +1,6 @@
 # http packages
 
-75 packages · 23 active GitHub repositories in 90 days · 2026-12-30 UTC
+76 packages · 24 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -68,6 +68,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [promlite](https://nimble.eu.org/pkg/promlite.md): Snapshot-oriented library for small long-running Prometheus exporters · stable v0.3.4 · Nim >= 2.2.12
 - [realdentalcosts](https://nimble.eu.org/pkg/realdentalcosts.md): Client for the Real Dental Costs open data API: U.S. dental price bands by state and what Medicaid paid dentists per CDT code (HHS T-MSIS 2018-2024) · Nim >= 1.6.0
 - [server\_sent\_events](https://nimble.eu.org/pkg/server_sent_events.md): A dedicated Server-Sent Events (SSE) library for Nim - framework agnostic, production-ready. · Nim >= 2.0.0
+- [verdictan](https://nimble.eu.org/pkg/verdictan.md): Nim client for the Verdictan gateway and control-plane API · Nim >= 1.6.0
 - [Alchemist](https://nimble.eu.org/pkg/Alchemist.md): Fully async web microframework for Nim. Epoll on Linux. ExpressJS style of coding · Nim >= 2.0.0
 - [dan\_magaji](https://nimble.eu.org/pkg/dan_magaji.md): extensible performant http and web socket proxy server
 - [invoker](https://nimble.eu.org/pkg/invoker.md): An extremely fast, ExpressJS-style web microframework for Nim · Nim >= 1.6.0

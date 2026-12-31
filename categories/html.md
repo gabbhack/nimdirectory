@@ -1,6 +1,6 @@
 # html packages
 
-62 packages · 8 active GitHub repositories in 90 days · 2026-12-30 UTC
+61 packages · 7 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -47,7 +47,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [websitegenerator](https://nimble.eu.org/pkg/websitegenerator.md): Static html and css generator. · stable 2.5.3 · Nim >= 2.0.0
 - [bbcodim](https://nimble.eu.org/pkg/bbcodim.md): BBCode parser and renderer · Nim >= 2.0.0
 - [marky](https://nimble.eu.org/pkg/marky.md): A Markdown subset parser with a node tree and HTML renderer. · Nim >= 2.2.4
-- [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md): Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies. · stable v0.5.4 · Nim >= 2.4.2
 - [cattag](https://nimble.eu.org/pkg/cattag.md): A static HTML/XML and CSS generator from Nim code. · Nim >= 2.2.2
 - [html](https://nimble.eu.org/pkg/html.md): Typed HTML5 element data and builder for structured HTML · Nim >= 1.0.0
 - [midnight\_dynamite](https://nimble.eu.org/pkg/midnight_dynamite.md): Wrapper for the markdown rendering hoedown library

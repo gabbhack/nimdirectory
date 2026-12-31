@@ -2,7 +2,7 @@
 
 > A DFA based regex engine
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nregex.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nregex.html)
 
 [Repository](https://github.com/nitely/nregex) · [Manifest](https://github.com/nitely/nregex/blob/HEAD/nregex.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nregex](https://nimble.eu.org/pkg/nregex.md) | Selected | v0.0.4 | >= 1.0.4 | MIT | 2024-01-26 | 1
-[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
+[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 59
 [tinyre](https://nimble.eu.org/pkg/tinyre.md) | #regex | — | >= 2.0.0 | MIT | 2026-07-31 | 3
 [reni](https://nimble.eu.org/pkg/reni.md) | #regex | v0.5.0 | >= 2.0.2 | MIT | 2026-12-28 | 4
 

@@ -2,7 +2,7 @@
 
 > A SLR parser written in Nim with compile-time and run-time grammar generation.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/lrparser.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/lrparser.html)
 
 [Repository](https://github.com/vanyle/lrparser) · [Manifest](https://github.com/vanyle/lrparser/blob/HEAD/lrparser.nimble) · [External documentation](https://vanyle.github.io/lrparser/lrparser.html)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lrparser](https://nimble.eu.org/pkg/lrparser.md) | Selected | — | >= 1.4.0 | MIT | 2022-01-21 | 0
-[matter](https://nimble.eu.org/pkg/matter.md) | #grammar | v0.6.3 | >= 2.0.0 | MIT | 2026-12-04 | 1
+[matter](https://nimble.eu.org/pkg/matter.md) | #grammar | v0.7.0 | >= 2.0.0 | MIT | 2026-12-31 | 1
 [npeg](https://nimble.eu.org/pkg/npeg.md) | #parser | — | >= 0.19.0 | MIT | 2024-08-22 | 16
 [toktok](https://nimble.eu.org/pkg/toktok.md) | #lexer | 0.1.1 | >= 1.4.0 | MIT | 2026-06-12 | 1
 

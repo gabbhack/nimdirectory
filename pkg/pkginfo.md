@@ -2,7 +2,7 @@
 
 > A tiny utility package to extract Nimble information from any project
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/pkginfo.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/pkginfo.html)
 
 [Repository](https://github.com/openpeeps/pkginfo) · [Manifest](https://github.com/openpeeps/pkginfo/blob/HEAD/pkginfo.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [pkginfo](https://nimble.eu.org/pkg/pkginfo.md) | Selected | — | >= 1.6.4 | MIT | 2026-09-14 | 0
-[datpkgr](https://nimble.eu.org/pkg/datpkgr.md) | #semver | — | >= 2.2.12 | MIT | 2026-12-16 | 4
+[datpkgr](https://nimble.eu.org/pkg/datpkgr.md) | #semver | — | >= 2.2.12 | MIT | 2026-12-30 | 4
 [resolver](https://nimble.eu.org/pkg/resolver.md) | #semver | — | >= 1.6.0 | BSD-3-Clause | 2022-11-30 | 0
 [age](https://nimble.eu.org/pkg/age.md) | #semver | v0.12.0 | >= 2.0.0 | Apache-2.0-only | 2026-10-05 | 0
 

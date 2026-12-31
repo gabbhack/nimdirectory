@@ -2,7 +2,7 @@
 
 > library for communicating with .NET applications using MS-NRTP
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/DotNimRemoting.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/DotNimRemoting.html)
 
 [Repository](https://github.com/filvyb/DotNimRemoting) · [Manifest](https://github.com/filvyb/DotNimRemoting/blob/HEAD/DotNimRemoting.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [DotNimRemoting](https://nimble.eu.org/pkg/DotNimRemoting.md) | Selected | — | >= 2.0.0 | MIT | 2026-07-03 | 0
-[karax](https://nimble.eu.org/pkg/karax.md) | applications | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 14
+[karax](https://nimble.eu.org/pkg/karax.md) | applications | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 15
 [nimony\~aoughwl\~net](https://nimble.eu.org/pkg/nimony~aoughwl~net.md) | net | — | Nimony | MIT | 2026-11-19 | 3
 [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md) | net | — | Nimony | MIT | 2026-11-19 | 3
 

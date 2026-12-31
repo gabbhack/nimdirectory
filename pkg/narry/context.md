@@ -2,7 +2,7 @@
 
 > An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -23,11 +23,11 @@ requires "https://github.com/pietroppeter/narry"
 - License: MIT
 - Owner: pietroppeter
 - Author: Pietro Peterlongo
-- Stable release: v0.3.0
-- Latest tag: v0.3.0
-- Development manifest: 0.3.0
+- Stable release: v0.3.1
+- Latest tag: v0.3.1
+- Development manifest: 0.3.1
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-30
+- Last commit date: 2026-12-31
 - Stars: 2
 - Documentation: unavailable
 
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[narry](https://nimble.eu.org/pkg/narry.md) | Selected | v0.3.0 | Nimony >= 2.4.0 | MIT | 2026-12-30 | 0
+[narry](https://nimble.eu.org/pkg/narry.md) | Selected | v0.3.1 | Nimony >= 2.4.0 | MIT | 2026-12-31 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #array | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [nimpy\_numpy](https://nimble.eu.org/pkg/nimpy_numpy.md) | #numpy | v0.2.0 | >= 2.0.0 | MIT | 2026-10-07 | 0
 [pymod](https://nimble.eu.org/pkg/pymod.md) | #array | — | — | MIT | 2016-11-01 | 0
@@ -77,7 +77,7 @@ Fun with arrays, for Nim, for Nimony, the new Nim compiler, and for Python.
 
 - It is fun. The side quests are small projects made with it: snowflakes, old songs, planets, the history of arrays.
 
-The last release is 0.3.0. narry is young, and names and syntax can still change: the changelog says what did.
+The last release is 0.3.1. narry is young, and names and syntax can still change: the changelog says what did.
 
 Install it
 
@@ -172,7 +172,7 @@ A coding agent can also install the guide for agents. In Claude Code: claude plu
 
 Working on it
 
-sh tools/setup.sh         # Nim, the pages' dependencies, and the pinned Nimony (built from source)
+sh tools/setup.sh         # Nim, the pages' dependencies, and the pinned Nimony
 nim r tests/all.nim       # the tests on Nim
 sh tools/nimonytest.sh    # the tests on Nimony
 nim js -d:nodejs -r tests/all.nim   # the tests on JavaScript (needs Node)

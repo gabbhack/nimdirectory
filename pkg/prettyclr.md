@@ -2,7 +2,7 @@
 
 > Small library for working with colors
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/prettyclr.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/prettyclr.html)
 
 [Repository](https://github.com/prettybauble/prettyclr) · [Manifest](https://github.com/prettybauble/prettyclr/blob/HEAD/prettyclr.nimble)
 

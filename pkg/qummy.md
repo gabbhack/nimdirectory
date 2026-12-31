@@ -2,7 +2,7 @@
 
 > Multithreaded HTTP + WebSocket server (maintained fork of mummy)
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/qummy.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/qummy.html)
 
 [Repository](https://github.com/qouver/qummy) · [Manifest](https://github.com/qouver/qummy/blob/HEAD/qummy.nimble)
 
@@ -17,9 +17,9 @@ Nimble: `nimble install qummy` · Atlas: `atlas use qummy`
 - Author: Ryan Oldenburg, Fredianto
 - Stable release: 0.15.1
 - Latest tag: 0.15.1
-- Development manifest: 0.15.1
+- Development manifest: 0.16.0
 - Requires Nim: >= 2.4.2
-- Last commit date: 2026-12-29
+- Last commit date: 2026-12-31
 - Stars: 3
 - Documentation: unavailable
 
@@ -30,7 +30,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.4.2](https://nimble.eu.org/pkg/nim.md)
-- [qippy#2e9110652dea36ac2f4b7e111e152e3150ef3848](https://nimble.eu.org/pkg/qippy.md)
+- [qippy#7c4a0e7362169c20804508f20fc60485179d93b7](https://nimble.eu.org/pkg/qippy.md)
 - [webby >= 0.2.1](https://nimble.eu.org/pkg/webby.md)
 - [crunchy >= 0.1.11](https://nimble.eu.org/pkg/crunchy.md)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[qummy](https://nimble.eu.org/pkg/qummy.md) | Selected | 0.15.1 | >= 2.4.2 | MIT | 2026-12-29 | 0
+[qummy](https://nimble.eu.org/pkg/qummy.md) | Selected | 0.15.1 | >= 2.4.2 | MIT | 2026-12-31 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #web | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [hyperx](https://nimble.eu.org/pkg/hyperx.md) | #web | v0.1.60 | >= 2.0.14 | MIT | 2026-10-04 | 2
 [mummy\_utils](https://nimble.eu.org/pkg/mummy_utils.md) | #web | — | >= 1.6.8 | MIT | 2026-02-06 | 1
@@ -123,7 +123,7 @@ Alpine/musl, the production target.
 
 Pin a release
 
-nimble install qummy@0.15.1
+nimble install qummy@0.16.0
 
 The dependency floors in qummy.nimble are minimums. The exact CI-tested pins are
 in docs/DEPENDENCIES.md. The Nim version policy is
@@ -206,9 +206,9 @@ Linux glibc (amd64) | epoll | ci.yml full suite on Nim 2.4.2 | none known | supp
 
 Linux musl (Alpine, amd64) | epoll | ci.yml musl: overlapping-recv, HTTP, router, helpers, middlewares, cookies suites | production target; WebSocket and static-file paths untested on musl | supported
 
-macOS | kqueue | macos.yml (non-required): style, quality gate, test_sendfile, test_unix_socket | only the sendfile and AF_UNIX suites run on kqueue; the HTTP and WebSocket suites are Linux-only | best-effort
+macOS | kqueue | macos.yml (non-required): compile check (--styleCheck:error), test_sendfile, test_unix_socket | only the sendfile and AF_UNIX suites run on kqueue; the HTTP and WebSocket suites are Linux-only | best-effort
 
-Windows | select | windows.yml (non-required): typecheck plus ten portable suites | closing a connection with unread data sends RST, which can discard a queued response | best-effort
+Windows | select | windows.yml (non-required): ten portable suites | closing a connection with unread data sends RST, which can discard a queued response | best-effort
 
 FreeBSD, OpenBSD, NetBSD | kqueue | bsd-check.yml: FreeBSD compile gate (OpenBSD and NetBSD unchecked); no runtime runner yet | static-file containment never executed on a BSD | compile-gated
 

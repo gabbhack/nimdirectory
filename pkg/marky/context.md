@@ -2,7 +2,7 @@
 
 > A Markdown subset parser with a node tree and HTML renderer.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/marky.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/marky.html)
 
 [Repository](https://github.com/treeform/marky) · [Manifest](https://github.com/treeform/marky/blob/HEAD/marky.nimble)
 

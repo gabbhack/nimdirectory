@@ -2,7 +2,7 @@
 
 > Various networking utils
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/networkutils.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/networkutils.html)
 
 [Repository](https://github.com/Q-Master/networkutils.nim) · [Manifest](https://github.com/Q-Master/networkutils.nim/blob/HEAD/networkutils.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [networkutils](https://nimble.eu.org/pkg/networkutils.md) | Selected | — | >= 2.0 | MIT | 2026-11-18 | 2
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #networking | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #networking | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [nimony\~aoughwl\~net](https://nimble.eu.org/pkg/nimony~aoughwl~net.md) | #networking | — | Nimony | MIT | 2026-11-19 | 3
 [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md) | #networking | — | Nimony | MIT | 2026-11-19 | 3
 

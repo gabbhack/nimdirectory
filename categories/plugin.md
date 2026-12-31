@@ -1,13 +1,13 @@
 # plugin packages
 
-15 packages · 1 active GitHub repositories in 90 days · 2026-12-30 UTC
+15 packages · 1 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [plugins](https://nimble.eu.org/pkg/plugins.md): Plugin system for Nim · Nim >= 1.0.6
 - [scnim](https://nimble.eu.org/pkg/scnim.md): Develop SuperCollider UGens in Nim
 - [clap](https://nimble.eu.org/pkg/clap.md): Clap audio plugin bindings · Nim >= 2.0.2
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.15 · Nim >= 2.2.12
 - [colorcol](https://nimble.eu.org/pkg/colorcol.md): Kakoune plugin for color preview · Nim >= 1.0.0
 - [intrashell](https://nimble.eu.org/pkg/intrashell.md): A lightweight library for using shared libraries as dynamic modules · Nim >= 2.0.0
 - [pugl](https://nimble.eu.org/pkg/pugl.md): PUGL plugin graphics bindings · Nim >= 2.0.2

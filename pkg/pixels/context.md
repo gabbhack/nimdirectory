@@ -2,7 +2,7 @@
 
 > Toy support library for primitive graphics programming.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/pixels.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/pixels.html)
 
 [Repository](https://github.com/Araq/pixels) · [Manifest](https://github.com/Araq/pixels/blob/HEAD/pixels.nimble)
 

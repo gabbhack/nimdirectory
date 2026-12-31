@@ -2,7 +2,7 @@
 
 > ActivityPub library in Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/activitypub.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/activitypub.html)
 
 [Repository](https://github.com/nimbase/activitypub-nim) · [Manifest](https://github.com/nimbase/activitypub-nim/blob/HEAD/activitypub.nimble)
 
@@ -17,7 +17,7 @@ Nimble: `nimble install activitypub` · Atlas: `atlas use activitypub`
 - Author: OpenPeeps
 - Development manifest: 0.1.2
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-09-11
+- Last commit date: 2026-12-30
 - Stars: 3
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[activitypub](https://nimble.eu.org/pkg/activitypub.md) | Selected | — | >= 2.0.0 | MIT | 2026-09-11 | 0
+[activitypub](https://nimble.eu.org/pkg/activitypub.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-30 | 0
 [supranim](https://nimble.eu.org/pkg/supranim.md) | #web | — | >= 2.2.10 | MIT | 2026-12-20 | 1
 [whiz](https://nimble.eu.org/pkg/whiz.md) | #protocol | — | >= 2.4.0 | MIT | 2026-12-06 | 0
 [nostr](https://nimble.eu.org/pkg/nostr.md) | #social | — | >= 2.0.0 | GPL-3.0-or-later | 2023-11-01 | 0
@@ -78,9 +78,13 @@ Features
 
 - Federation engine: deliver activities to remote inboxes, fetch remote actors
 
-- Client-to-Server (C2S) API: postToOutbox, getOutbox, getFollowers, getFollowing
+- Shared inbox support: actors advertise endpoints.sharedInbox, delivery prefers it, and deliverToMany/forwardToFollowers deduplicate by endpoint
 
-- Inbox dispatcher with type-based routing and HTTP Signature verification
+- Client-to-Server (C2S) API: client postToOutbox, postNote, getOutbox, getFollowers, getFollowing; server POST /users/{id}/outbox (signer must be the outbox owner), stored then forwarded to followers
+
+- Object retrieval and resolution: fetchObject, signed fetchObjectSigned for authorized fetch, resolveObject/resolvedObject dereference string or id-only object references
+
+- Inbox dispatcher with type-based routing and HTTP Signature verification (personal inbox and shared POST /inbox)
 
 - Activity builders: buildFollow, buildAccept, buildReject, buildUndo, buildCreate, buildDelete, buildNote, buildCollectionPage, buildOrderedCollection, buildCollection
 
@@ -105,12 +109,6 @@ requires "ormin#head"
 Roadmap
 
 - Persistent storage backends (SQLite, PostgreSQL) using pkg/ormin
-
-- C2S client-to-server endpoints (POST /users/{id}/outbox, GET /users/{id}/following)
-
-- Activity forwarding and shared inbox support
-
-- Object retrieval with forward/fetch (object property resolution)
 
 - Linked Data Signatures (2017/2019)
 

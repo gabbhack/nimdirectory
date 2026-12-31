@@ -1,6 +1,6 @@
 # api packages
 
-77 packages · 5 active GitHub repositories in 90 days · 2026-12-30 UTC
+78 packages · 6 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -72,6 +72,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [paddle](https://nimble.eu.org/pkg/paddle.md): Paddle API client · Nim >= 2.2.0
 - [realdentalcosts](https://nimble.eu.org/pkg/realdentalcosts.md): Client for the Real Dental Costs open data API: U.S. dental price bands by state and what Medicaid paid dentists per CDT code (HHS T-MSIS 2018-2024) · Nim >= 1.6.0
 - [smsgora](https://nimble.eu.org/pkg/smsgora.md): Client for the SMS Gora SMS Gateway API: send and receive SMS through your own Android phones · stable v1.0.0 · Nim >= 1.6.0
+- [verdictan](https://nimble.eu.org/pkg/verdictan.md): Nim client for the Verdictan gateway and control-plane API · Nim >= 1.6.0
 - [vkapi](https://nimble.eu.org/pkg/vkapi.md): A wrapper for the vk.com API (russian social network) · Nim >= 0.19.0
 - [lastfm](https://nimble.eu.org/pkg/lastfm.md): Last.FM API bindings
 - [listenbrainz](https://nimble.eu.org/pkg/listenbrainz.md): Low-level multisync bindings to the ListenBrainz web API. · Nim >= 1.5.0

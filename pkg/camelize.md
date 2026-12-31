@@ -2,7 +2,7 @@
 
 > Convert json node to camelcase
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/camelize.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/camelize.html)
 
 [Repository](https://github.com/kixixixixi/camelize) · [Manifest](https://github.com/kixixixixi/camelize/blob/HEAD/camelize.nimble)
 

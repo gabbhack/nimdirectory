@@ -2,7 +2,7 @@
 
 > Result composition helpers for Nimony
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~tide.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~tide.html)
 
 Declared Nimony (Nim 3) support.
 

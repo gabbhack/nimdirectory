@@ -2,7 +2,7 @@
 
 > Utilities with dealing with 1d and 2d bit arrays.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/bitty.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/bitty.html)
 
 [Repository](https://github.com/treeform/bitty) · [Manifest](https://github.com/treeform/bitty/blob/HEAD/bitty.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bitty](https://nimble.eu.org/pkg/bitty.md) | Selected | 0.1.4 | >= 1.4.0 | MIT | 2026-05-25 | 3
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #networking | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #networking | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [netty](https://nimble.eu.org/pkg/netty.md) | #networking | 0.2.1 | >= 0.19.0 | MIT | 2026-10-02 | 1
 [powpow](https://nimble.eu.org/pkg/powpow.md) | #udp | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-28 | 13
 

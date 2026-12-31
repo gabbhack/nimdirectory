@@ -2,7 +2,7 @@
 
 > LevelDB bindings
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/leveldb.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/leveldb.html)
 
 [Repository](https://github.com/zielmicha/leveldb.nim) · [Manifest](https://github.com/zielmicha/leveldb.nim/blob/HEAD/leveldb.nimble) · [External documentation](https://zielmicha.github.io/leveldb.nim/)
 

@@ -79,40 +79,40 @@
       </noscript>
       <div class="docs">
     <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/chronicles/devel/">chronicles devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
-    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/chronicles/0.12.4/m-76d6d84be8d1.html">0.12.4</a><a href="/docs/chronicles/0.12.3/m-76d6d84be8d1.html">0.12.3</a></nav>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/chronicles/0.12.5/m-76d6d84be8d1.html">0.12.5</a><a href="/docs/chronicles/0.12.4/m-76d6d84be8d1.html">0.12.4</a><a href="/docs/chronicles/0.12.3/m-76d6d84be8d1.html">0.12.3</a></nav>
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>6</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 17</summary><a href="/docs/chronicles/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronicles/dynamic_scope_types</h1><p>Source index · <a href="https://github.com/status-im/nim-chronicles/blob/3ac91883967ce5912652d2c4eb5c7fc5367eda4c/chronicles/dynamic_scope_types.nim">View source ↗</a></p>
+    <article><h1>chronicles/dynamic_scope_types</h1><p>Source index · <a href="https://github.com/status-im/nim-chronicles/blob/1e09efbe78b5f98104277a69d64e03bf58b32b60/chronicles/dynamic_scope_types.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>6</small></h2>
       <div class="docs-entry" id="s-8b92636bc99b">
-        <div><a href="#s-8b92636bc99b">ScopeBindingBase</a> <a href="https://github.com/status-im/nim-chronicles/blob/3ac91883967ce5912652d2c4eb5c7fc5367eda4c/chronicles/dynamic_scope_types.nim#L15">Source ↗</a></div>
+        <div><a href="#s-8b92636bc99b">ScopeBindingBase</a> <a href="https://github.com/status-im/nim-chronicles/blob/1e09efbe78b5f98104277a69d64e03bf58b32b60/chronicles/dynamic_scope_types.nim#L15">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ScopeBindingBase</span>[<span class="hljs-type">LogRecord</span>] = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">RootObj</span>
   name*: <span class="hljs-type">string</span>
   appender*: select(<span class="hljs-type">LogRecord</span>, <span class="hljs-type">LogAppender</span>[<span class="hljs-type">LogRecord</span>], <span class="hljs-type">MultiLogAppender</span>[<span class="hljs-type">LogRecord</span>])
   appender*: <span class="hljs-type">pointer</span></code></pre>
         
       </div><div class="docs-entry" id="s-4e877415291c">
-        <div><a href="#s-4e877415291c">LogAppender</a> <a href="https://github.com/status-im/nim-chronicles/blob/3ac91883967ce5912652d2c4eb5c7fc5367eda4c/chronicles/dynamic_scope_types.nim#L22">Source ↗</a></div>
+        <div><a href="#s-4e877415291c">LogAppender</a> <a href="https://github.com/status-im/nim-chronicles/blob/1e09efbe78b5f98104277a69d64e03bf58b32b60/chronicles/dynamic_scope_types.nim#L22">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LogAppender</span>[<span class="hljs-type">LogRecord</span>] =</code></pre>
         
       </div><div class="docs-entry" id="s-e6828b78cb14">
-        <div><a href="#s-e6828b78cb14">MultiLogAppender</a> <a href="https://github.com/status-im/nim-chronicles/blob/3ac91883967ce5912652d2c4eb5c7fc5367eda4c/chronicles/dynamic_scope_types.nim#L25">Source ↗</a></div>
+        <div><a href="#s-e6828b78cb14">MultiLogAppender</a> <a href="https://github.com/status-im/nim-chronicles/blob/1e09efbe78b5f98104277a69d64e03bf58b32b60/chronicles/dynamic_scope_types.nim#L25">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MultiLogAppender</span>[<span class="hljs-type">LogRecord</span>] = <span class="hljs-keyword">proc</span>( x: <span class="hljs-keyword">var</span> <span class="hljs-type">LogRecord</span>, valueAddr: <span class="hljs-keyword">ptr</span> <span class="hljs-type">ScopeBindingBase</span>[<span class="hljs-type">LogRecord</span>], enabled: <span class="hljs-type">SinksBitmask</span></code></pre>
         
       </div><div class="docs-entry" id="s-5d8d1c9ef677">
-        <div><a href="#s-5d8d1c9ef677">ScopeBinding</a> <a href="https://github.com/status-im/nim-chronicles/blob/3ac91883967ce5912652d2c4eb5c7fc5367eda4c/chronicles/dynamic_scope_types.nim#L29">Source ↗</a></div>
+        <div><a href="#s-5d8d1c9ef677">ScopeBinding</a> <a href="https://github.com/status-im/nim-chronicles/blob/1e09efbe78b5f98104277a69d64e03bf58b32b60/chronicles/dynamic_scope_types.nim#L29">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ScopeBinding</span>[<span class="hljs-type">LogRecord</span>, T] = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">ScopeBindingBase</span>[<span class="hljs-type">LogRecord</span>]
   value*: T</code></pre>
         
       </div><div class="docs-entry" id="s-35c45d2f1d89">
-        <div><a href="#s-35c45d2f1d89">BindingsArray</a> <a href="https://github.com/status-im/nim-chronicles/blob/3ac91883967ce5912652d2c4eb5c7fc5367eda4c/chronicles/dynamic_scope_types.nim#L32">Source ↗</a></div>
+        <div><a href="#s-35c45d2f1d89">BindingsArray</a> <a href="https://github.com/status-im/nim-chronicles/blob/1e09efbe78b5f98104277a69d64e03bf58b32b60/chronicles/dynamic_scope_types.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BindingsArray</span>[<span class="hljs-type">LogRecord</span>] = <span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">ScopeBindingBase</span>[<span class="hljs-type">LogRecord</span>]]</code></pre>
         
       </div><div class="docs-entry" id="s-738df4b92994">
-        <div><a href="#s-738df4b92994">BindingsFrame</a> <a href="https://github.com/status-im/nim-chronicles/blob/3ac91883967ce5912652d2c4eb5c7fc5367eda4c/chronicles/dynamic_scope_types.nim#L34">Source ↗</a></div>
+        <div><a href="#s-738df4b92994">BindingsFrame</a> <a href="https://github.com/status-im/nim-chronicles/blob/1e09efbe78b5f98104277a69d64e03bf58b32b60/chronicles/dynamic_scope_types.nim#L34">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BindingsFrame</span>[<span class="hljs-type">LogRecord</span>] = <span class="hljs-keyword">object</span>
   prev*: <span class="hljs-keyword">ptr</span> <span class="hljs-type">BindingsFrame</span>[<span class="hljs-type">LogRecord</span>]
   bindings*: <span class="hljs-type">BindingsArray</span>[<span class="hljs-type">LogRecord</span>]
@@ -123,7 +123,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

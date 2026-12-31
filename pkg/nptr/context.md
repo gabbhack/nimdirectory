@@ -2,7 +2,7 @@
 
 > Nim lang smart pointers
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nptr.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nptr.html)
 
 [Repository](https://github.com/henryas/nptr) · [Manifest](https://github.com/henryas/nptr/blob/HEAD/nptr.nimble)
 

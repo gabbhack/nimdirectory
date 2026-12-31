@@ -1,6 +1,6 @@
 # parsing packages
 
-29 packages · 4 active GitHub repositories in 90 days · 2026-12-30 UTC
+30 packages · 4 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -29,6 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [intel\_hex](https://nimble.eu.org/pkg/intel_hex.md): Intel hex file utility library · Nim >= 0.18.0
 - [bouncer](https://nimble.eu.org/pkg/bouncer.md): Zod-style schema validation and parsing for untrusted data · Nim >= 2.0.0
 - [libplist](https://nimble.eu.org/pkg/libplist.md): wrapper around libplist https&#58;//github.com/libimobiledevice/libplist · Nim >= 0.16.0
+- [translateEscape](https://nimble.eu.org/pkg/translateEscape.md): A escape-character translator for string literals, in Python format · Nim > 2.0.8
 - [lapp](https://nimble.eu.org/pkg/lapp.md): Opt parser using synopsis as specification, ported from Lua.
 - [honeycomb](https://nimble.eu.org/pkg/honeycomb.md): A dead simple, no-nonsense parser combinator library written in pure Nim. (archived) · stable v0.1.2 · Nim >= 1.6.0
 - [lilt](https://nimble.eu.org/pkg/lilt.md): Parsing language (archived) · Nim >= 0.17.2

@@ -83,29 +83,29 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/debugutils</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/debugutils.nim">View source ↗</a></p>
+    <article><h1>chronos/debugutils</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/debugutils.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>4</small></h2>
       <div class="docs-entry" id="s-d919e3949018">
-        <div><a href="#s-d919e3949018">AllFutureStates</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/debugutils.nim#L19">Source ↗</a></div>
+        <div><a href="#s-d919e3949018">AllFutureStates</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/debugutils.nim#L19">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">AllFutureStates</span> = {<span class="hljs-type">FutureState</span>.<span class="hljs-type">Pending</span>, <span class="hljs-type">FutureState</span>.<span class="hljs-type">Cancelled</span>, <span class="hljs-type">FutureState</span>.<span class="hljs-type">Completed</span>, <span class="hljs-type">FutureState</span>.<span class="hljs-type">Failed</span>}</code></pre>
         
       </div><div class="docs-entry" id="s-39762b4156a2">
-        <div><a href="#s-39762b4156a2">WithoutCompleted</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/debugutils.nim#L21">Source ↗</a></div>
+        <div><a href="#s-39762b4156a2">WithoutCompleted</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/debugutils.nim#L21">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">WithoutCompleted</span> = {<span class="hljs-type">FutureState</span>.<span class="hljs-type">Pending</span>, <span class="hljs-type">FutureState</span>.<span class="hljs-type">Cancelled</span>, <span class="hljs-type">FutureState</span>.<span class="hljs-type">Failed</span>}</code></pre>
         
       </div><div class="docs-entry" id="s-541156007c3b">
-        <div><a href="#s-541156007c3b">OnlyPending</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/debugutils.nim#L23">Source ↗</a></div>
+        <div><a href="#s-541156007c3b">OnlyPending</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/debugutils.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">OnlyPending</span> = {<span class="hljs-type">FutureState</span>.<span class="hljs-type">Pending</span>}</code></pre>
         
       </div><div class="docs-entry" id="s-50275cb249b8">
-        <div><a href="#s-50275cb249b8">OnlyCompleted</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/debugutils.nim#L24">Source ↗</a></div>
+        <div><a href="#s-50275cb249b8">OnlyCompleted</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/debugutils.nim#L24">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">OnlyCompleted</span> = {<span class="hljs-type">FutureState</span>.<span class="hljs-type">Completed</span>}</code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>2</small></h2>
       <div class="docs-entry" id="s-e6cc5056a90b">
-        <div><a href="#s-e6cc5056a90b">dumpPendingFutures</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/debugutils.nim#L26">Source ↗</a></div>
+        <div><a href="#s-e6cc5056a90b">dumpPendingFutures</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/debugutils.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> dumpPendingFutures(filter = <span class="hljs-type">AllFutureStates</span>): <span class="hljs-type">string</span></code></pre>
         <div class="docs-description">Dump all <code>pending</code> Future[T] objects.
 
@@ -115,7 +115,7 @@ This list will contain:
 2. Future[T] objects with <code><span class="hljs-type">FutureState</span>.<span class="hljs-type">Finished</span>/<span class="hljs-type">Cancelled</span>/<span class="hljs-type">Failed</span></code> state
    which callbacks are scheduled, but not yet fully processed.</div>
       </div><div class="docs-entry" id="s-ba4047dddd36">
-        <div><a href="#s-ba4047dddd36">pendingFuturesCount</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/debugutils.nim#L56">Source ↗</a></div>
+        <div><a href="#s-ba4047dddd36">pendingFuturesCount</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/debugutils.nim#L56">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> pendingFuturesCount(filter: <span class="hljs-type">set</span>[<span class="hljs-type">FutureState</span>]): <span class="hljs-type">uint</span></code></pre>
         <div class="docs-description">Returns number of <code>pending</code> Future[T] objects which satisfy the <code>filter</code>
 condition.
@@ -127,7 +127,7 @@ O(1), otherwise operation&#39;s complexity is O(n).</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

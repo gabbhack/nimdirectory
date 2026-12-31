@@ -2,7 +2,7 @@
 
 > Nim bindings for stb\_truetype.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/stb_truetype.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/stb_truetype.html)
 
 **Archived repository.**
 

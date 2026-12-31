@@ -2,7 +2,7 @@
 
 > A JSON logger and prettifier CLI
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/lumber.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/lumber.html)
 
 [Repository](https://github.com/cryo2010/nim-lumber) · [Manifest](https://github.com/cryo2010/nim-lumber/blob/HEAD/lumber.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lumber](https://nimble.eu.org/pkg/lumber.md) | Selected | — | >= 2.2.10 | MIT | 2026-08-07 | 0
-[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #json | v0.12.4 | >= 2.0.16 | Apache-2.0 | 2026-10-19 | 26
+[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #json | v0.12.5 | >= 2.0.16 | Apache-2.0 | 2026-12-30 | 26
 [jsony](https://nimble.eu.org/pkg/jsony.md) | #json | 1.1.6 | >= 1.4.0 | MIT | 2026-10-28 | 44
 [logit](https://nimble.eu.org/pkg/logit.md) | #logging | — | >= 1.6.14 | Zlib | 2026-08-11 | 0
 

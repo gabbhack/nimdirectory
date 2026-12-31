@@ -1,6 +1,6 @@
 # framework packages
 
-44 packages · 10 active GitHub repositories in 90 days · 2026-12-30 UTC
+44 packages · 11 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -20,7 +20,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nerve](https://nimble.eu.org/pkg/nerve.md): A RPC framework for building web APIs · stable 0.3.0 · Nim >= 0.19.6
 - [crowngui](https://nimble.eu.org/pkg/crowngui.md): Web Technologies based Crossplatform GUI Framework · Nim >= 1.1.1
 - [happyx-native](https://nimble.eu.org/pkg/happyx-native.md): Macro-oriented web-framework compiles to native written with ♥ · stable v0.3.1 · Nim >= 1.6.14
-- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Nim wrapper for the Chromium Embedded Framework
 - [shizuka](https://nimble.eu.org/pkg/shizuka.md): The Nim framework for VK API. · stable stable-1.0.0
 - [zfcore](https://nimble.eu.org/pkg/zfcore.md): zfcore is high performance asynchttpserver and web framework for nim lang · stable abandoned · Nim >= 2.0.0
 - [FastKiss](https://nimble.eu.org/pkg/FastKiss.md): FastCGI Web Framework for Nim. · Nim >= 1.4.6
@@ -40,6 +39,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimino\_core](https://nimble.eu.org/pkg/nimino_core.md): Nimino application framework: app lifecycle, typed RPC, profiles, downloads, navigation and permission policy over native WebViews · stable v0.2.9 · Nim >= 2.2.0
 - [supra](https://nimble.eu.org/pkg/supra.md): CLI tool for managing Supranim projects · Nim >= 2.0.0
 - [tejina](https://nimble.eu.org/pkg/tejina.md): Minimal web framework for Nim · Nim >= 2.0.8
+- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nimact](https://nimble.eu.org/pkg/nimact.md): A modern, async, component-based TUI framework for Nim · Nim >= 2.0.0
 - [Alchemist](https://nimble.eu.org/pkg/Alchemist.md): Fully async web microframework for Nim. Epoll on Linux. ExpressJS style of coding · Nim >= 2.0.0
 - [invoker](https://nimble.eu.org/pkg/invoker.md): An extremely fast, ExpressJS-style web microframework for Nim · Nim >= 1.6.0

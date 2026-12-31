@@ -1,11 +1,11 @@
 # json packages
 
-59 packages · 8 active GitHub repositories in 90 days · 2026-12-30 UTC
+59 packages · 8 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [jsony](https://nimble.eu.org/pkg/jsony.md): A loose, direct to object json parser with hooks. · stable 1.1.6 · Nim >= 1.4.0
-- [chronicles](https://nimble.eu.org/pkg/chronicles.md): A crafty implementation of structured logging for Nim · stable v0.12.4 · Nim >= 2.0.16
+- [chronicles](https://nimble.eu.org/pkg/chronicles.md): A crafty implementation of structured logging for Nim · stable v0.12.5 · Nim >= 2.0.16
 - [json\_rpc](https://nimble.eu.org/pkg/json_rpc.md): Nim library for implementing JSON-RPC clients and servers · stable v0.8.0 · Nim >= 2.2.14
 - [packedjson](https://nimble.eu.org/pkg/packedjson.md): packedjson is an alternative Nim implementation for JSON. The JSON is essentially kept as a single string in order to save memory over a more traditional tree representation. · Nim >= 0.18.1
 - [jsmn](https://nimble.eu.org/pkg/jsmn.md): Jsmn - a world fastest JSON parser - in pure Nim · stable 0.2 · Nim >= 0.19.4

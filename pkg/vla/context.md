@@ -2,7 +2,7 @@
 
 > Variable length arrays for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/vla.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/vla.html)
 
 [Repository](https://github.com/bpr/vla) · [Manifest](https://github.com/bpr/vla/blob/HEAD/vla.nimble)
 

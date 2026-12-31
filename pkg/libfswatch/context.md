@@ -2,7 +2,7 @@
 
 > Nim binding to libfswatch
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/libfswatch.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/libfswatch.html)
 
 [Repository](https://github.com/paul-nameless/nim-fswatch) · [Manifest](https://github.com/paul-nameless/nim-fswatch/blob/HEAD/libfswatch.nimble)
 

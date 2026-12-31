@@ -2,7 +2,7 @@
 
 > Nim wrapper for the osdialog library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/osdialog.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/osdialog.html)
 
 [Repository](https://github.com/johnnovak/nim-osdialog) · [Manifest](https://github.com/johnnovak/nim-osdialog/blob/HEAD/osdialog.nimble)
 

@@ -1,6 +1,6 @@
 # bindings packages
 
-60 packages · 18 active GitHub repositories in 90 days · 2026-12-30 UTC
+61 packages · 19 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -18,7 +18,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [mvb](https://nimble.eu.org/pkg/mvb.md): Minimum viable bindings for OpenCV · Nim >= 1.6.12
 - [nimldap](https://nimble.eu.org/pkg/nimldap.md): LDAP client bindings · Nim >= 1.6.8
 - [nimtcl](https://nimble.eu.org/pkg/nimtcl.md): Low-level Tcl & Tk bindings for Nim · Nim >= 1.6.0
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.15 · Nim >= 2.2.12
 - [llvnim](https://nimble.eu.org/pkg/llvnim.md): Nim bindings for the LLVM-C API 23.1.1 · Nim >= 2.2.10
 - [vk14](https://nimble.eu.org/pkg/vk14.md): Vulkan 1.4 wrapper for Nim. · stable 0.1.0 · Nim >= 2.2.4
 - [metalx](https://nimble.eu.org/pkg/metalx.md): metal bindings · Nim >= 2.0.10
@@ -56,6 +56,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [webgeolocation](https://nimble.eu.org/pkg/webgeolocation.md): Bindings to the Webgeolocation Web API · Nim >= 1.6.0
 - [DxLib](https://nimble.eu.org/pkg/DxLib.md): A Nim binding for DX Library · stable 3.24.4\_1 · Nim >= 1.6.12
 - [libs3](https://nimble.eu.org/pkg/libs3.md): Nim bindings and synchronous client for bji/libs3 4.1 · stable v0.1.1 · Nim >= 1.6.0
+- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nim\_opentui](https://nimble.eu.org/pkg/nim_opentui.md): Nim bindings for OpenTUI native Zig core · Nim >= 2.0.0
 - [yyjson](https://nimble.eu.org/pkg/yyjson.md): Thin Nim bindings for yyjson with a small idiomatic high-level API · Nim >= 2.0.0
 - [alsa](https://nimble.eu.org/pkg/alsa.md): NIM bindings for ALSA-LIB c library · Nim >= 1.0.0

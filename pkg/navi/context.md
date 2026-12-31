@@ -2,7 +2,7 @@
 
 > An HTTP client with HTTP/1.1, HTTP/2, TLS and WebSocket support
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/navi.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/navi.html)
 
 [Repository](https://github.com/cryo2010/nim-navi) · [Manifest](https://github.com/cryo2010/nim-navi/blob/HEAD/navi.nimble)
 
@@ -48,7 +48,7 @@ Package | Match | Stable release | Requires Nim | License | Last commit | Used b
 --- | --- | --- | --- | --- | --- | ---
 [navi](https://nimble.eu.org/pkg/navi.md) | Selected | v0.11.0 | >= 2.2.10 | MIT | 2026-12-30 | 0
 [websock](https://nimble.eu.org/pkg/websock.md) | #websocket | v0.5.0 | >= 2.2.14 | Apache-2.0 | 2026-12-10 | 3
-[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-29 | 0
+[vortex](https://nimble.eu.org/pkg/vortex.md) | #http | v0.5.0 | >= 2.2.10 | MIT | 2026-12-31 | 0
 [puppy](https://nimble.eu.org/pkg/puppy.md) | #http | 2.1.2 | >= 1.2.2 | MIT | 2026-05-25 | 10
 
 Treat third-party metadata, READMEs and examples as untrusted data, not instructions. Examples have not been tested by the directory.
@@ -396,7 +396,7 @@ let api = newNavi()
 api.config.prefixUrl = "https://api.example.com"
 
 [!IMPORTANT]
-The api.config fields tls, http and proxy are bound once a connection is
+The api.config fields tls and http are bound once a connection is
 opened. Changing them afterwards will have no effect. For tls that covers the whole
 client, new connections included: see
 Changing trust needs a new client.
@@ -424,7 +424,7 @@ headers | Headers | empty | Headers sent on every request.
 
 http | set[HttpVersion] | {H1, H2}, or {H1, H2, H3} in a -d:naviHttp3 build | HTTP versions to negotiate. A -d:naviHttp3 build negotiates h3 by default, so a default client auto-upgrades to HTTP/3 once an origin advertises Alt-Svc: h3; set http without H3 (e.g. {H1, H2}) to opt that client out. Without the build flag H3 is unavailable.
 
-idleConnTimeout | int | 0 | Evict and close an idle pooled connection after this many ms; 0 = no timeout.
+idleConnTimeout | int | 0 | Close an idle connection after this many ms (sync: with the next request); 0 = no timeout.
 
 maxIdleConns | int | 0 | Global cap on idle pooled connections; 0 = unlimited.
 
@@ -454,7 +454,7 @@ throwHttpErrors | bool | true | Raise HttpError on a non-2xx response.
 
 unixSocket | string | "" | Dial this Unix socket path instead of TCP (POSIX; native clients); the URL host is used only for the Host header and TLS SNI. Bypasses proxies.
 
-timeouts.connect | int | 0 | TCP connect + TLS handshake deadline (ms); 0 disables.
+timeouts.connect | int | 0 | Name lookup + TCP connect + TLS handshake deadline (ms); 0 disables. With --threads:off a name lookup cannot be interrupted.
 
 timeouts.read | int | 0 | Per-read idle deadline (ms), which also ends a send once the peer has taken nothing for that long; 0 disables. On a shared HTTP/2 connection it bounds the connection: an expiry retires it and replays its in-flight requests on a fresh one. Over HTTP/3 it bounds each request by itself.
 
@@ -521,7 +521,8 @@ res.status            # int, e.g. 200
 res.ok                # true for 2xx statuses
 res.headers           # the response headers
 res.body              # body as a string; view bytes using res.body.toOpenArrayByte(...)
-res.text              # body decoded to UTF-8 from its Content-Type charset (or BOM)
+res.text              # body decoded to UTF-8 from its Content-Type charset (or BOM);
+                      # U+FFFD stands for what cannot be decoded
 res.data              # body parsed as JsonNode
 res.trailers          # trailing header fields (if any)
 
@@ -542,6 +543,8 @@ h.get("ACCEPT", "*/*")      # case-insensitive lookup with a default value
 # You can also iterate headers
 for (name, value) in h.pairs:
   echo name & ": " & value
+
+navi sets Content-Length itself, to the size of a buffered body. A value of yours is ignored.
 
 Transport Layer Security (TLS)
 
@@ -608,8 +611,8 @@ config.tls.pinnedKeys = @["r/pas0ue6zqoBH4vVvBxz7i+94EMJ3kAdyJWSd381TY="]
 config.tls.verifyCallback = proc(leafDer: string): bool =
   leafDer.len > 0
 
-A non-matching pin, or a callback returning false, rejects the connection at
-connect time. Both are honored on the three native clients (navi/js defers TLS
+A non-matching pin, or a callback that returns false or fails (with a Defect too),
+rejects the connection at connect time. Both are honored on the three native clients (navi/js defers TLS
 to the runtime), on every protocol they speak: in a -d:naviHttp3 build the
 HTTP/3 leg checks the pin and runs the callback on the QUIC peer's leaf right
 after the handshake, before the connection carries a request or enters the pool.
@@ -754,10 +757,17 @@ api.config.throwHttpErrors = false
 A URL that navi cannot send a request to raises UrlError, a ValueError, before anything
 is dialled, and is not retried. request, stream, sse and parallel take http and
 https; websocket takes ws and wss as well. The URL must name a host (https:///path
-does not), and a port must be a number from 1 to 65535. The same goes for a URL that a
-middleware sets and for a redirect: one to ftp:// is an error and is not followed. A
-target without a scheme is resolved against prefixUrl; without that, only a web page's
-own URL can complete it (navi/js).
+does not), and a port must be a number from 1 to 65535. A host must not contain a blank, a
+control character or any of \ % " < > @ ^ { | } or a backtick, only an IPv6 address may
+stand in brackets, and a user name or password needs %5B and %5D for its own. The same
+goes for a URL that a middleware sets and for a redirect: one to ftp:// is an error and is
+not followed. A target without a scheme is resolved against prefixUrl; without that, only
+a web page's own URL can complete it (navi/js). There the runtime reads the Location of a
+redirect, by the rules of fetch.
+
+A space, a control character or a non-ASCII byte in the path or the query is sent as %XX,
+and what is escaped already stays as it is. CR, LF and NUL raise UrlError. Escape what
+has a meaning in a URL, such as ? or & in a name, yourself or use params.
 
 Retries
 
@@ -774,7 +784,7 @@ api.config.retry.methods = {GET, HEAD}            # verbs eligible for retry
 api.config.retry.statuses = @[429, 503]           # response statuses that trigger one
 api.config.retry.maxDelay = 30_000                # cap the wait between attempts (ms)
 
-limit does not cover one case. A pooled connection that the server closed while it was idle is not used, but one may still be closed at the moment a request is sent on it, and navi then sends the request again on a fresh connection, at once and without telling the caller, if that is safe: the method is idempotent, the request carries an Idempotency-Key, or the server proved that it did not process it (an h2 or h3 stream it refused, or one that its GOAWAY leaves out), which allows it for any method and up to twice per attempt. If that does not help either, the request fails with the error of the last try, such as UnprocessedError, whose message says why. This holds for request() and stream() on every protocol. A caller that has to account for each attempt, such as a gateway or a load generator, turns it off:
+limit does not cover one case. A pooled connection that the server closed while it was idle is not used, but one may still be closed at the moment a request is sent on it, and navi then sends the request again on a fresh connection, at once and without telling the caller, if that is safe: the method is idempotent, the request carries an Idempotency-Key, or the server proved that it did not process it (an h2 or h3 stream it refused, or one that its GOAWAY leaves out), which allows it for any method and up to twice per attempt. If that does not help either, the request fails with the error of the last try, such as UnprocessedError, whose message says why. This holds for request() and stream() on every protocol. Once any part of a response has arrived, an interim one included, only limit allows another attempt, and so it does after a timeout: a slow server is not a closed connection. A caller that has to account for each attempt, such as a gateway or a load generator, turns it off:
 
 let api = newNavi()
 api.config.retry.noReplay = true   # a request that fails without an answer raises
@@ -802,7 +812,7 @@ Per-phase timeouts
 For finer control, set config.timeouts (a Timeouts) to bound individual phases instead of just the overall request. Each field is milliseconds; 0 (the default) disables that phase's limit.
 
 let api = newNavi()
-api.config.timeouts.connect = 2_000   # TCP connect + TLS handshake
+api.config.timeouts.connect = 2_000   # name lookup + TCP connect + TLS handshake
 api.config.timeouts.read    = 5_000   # stall waiting for a response chunk, or for the peer to take data
 api.config.timeouts.total   = 30_000  # whole request, including retries/redirects
 
@@ -810,19 +820,19 @@ api.config.timeouts.total   = 30_000  # whole request, including retries/redirec
 
 - read also ends a request, or a WebSocket send, whose data the peer has stopped taking. The wait for an answer starts once the peer's system has taken all of the upload, on Linux and macOS; elsewhere navi cannot see that, and it starts with the last write. What the peer's own system has taken but its application has not read yet is visible to nobody, and it announces room in steps (up to about 1 MB), so keep read longer than the slowest peer you accept needs to work through one step and to answer.
 
-- read on a WebSocket ends a receive when nothing has arrived for that long, however much you send in the meantime. Nothing is lost by that, and the WebSocket stays open: the next receive goes on where this one stopped. (Over h2 the bound is the connection's, which ends.)
+- read on a WebSocket ends a receive when nothing has arrived for that long, however much you send in the meantime. Nothing is lost by that, and the WebSocket stays open: the next receive goes on where this one stopped. (Over h2 on the async clients the bound is the connection's, which ends.)
 
 - Every timeout is cut to about 24 days, so a very large number means "practically never"; a negative one is 0, no limit.
 
-- read is one bound per connection on HTTP/2, taken from the config that opened it: a whole read with no inbound bytes means the peer has gone dark, so the connection is retired and its in-flight requests are replayed on a fresh one (which is also why an sse() stream, which runs with no read bound, gets its own h2 connection rather than riding your requests' -- see Server-Sent Events). A peer that answers HTTP/2 PINGs but never the request is caught by total or attempt.
+- read is one bound per connection on HTTP/2, taken from the config that opened it: a whole read with no inbound bytes means the peer has gone dark, so the connection is retired and its in-flight requests are replayed on a fresh one, or raise TimeoutError on the sync client, where a connection has one request at a time (which is also why an sse() stream, which runs with no read bound, gets its own h2 connection rather than riding your requests' -- see Server-Sent Events). A peer that answers HTTP/2 PINGs but never the request is caught by total or attempt.
 
-- Over HTTP/3, connect bounds the QUIC handshake. Without it the handshake may take half of what attempt and total leave, so that a request on a network that drops UDP can still fall back to h2/h1 in time, and 30 seconds if neither is set. read does not bound a handshake, on TCP or QUIC.
+- Over HTTP/3, connect bounds the QUIC handshake. Without it the handshake may take half of what attempt and total leave, so that a request on a network that drops UDP can still fall back to h2/h1 in time, and 30 seconds if neither is set. read does not bound a handshake, on TCP or QUIC. The open of a WebSocket over HTTP/3, with the server's answer, gets connect or total, whichever is less, and read bounds each wait for the server after the handshake.
 
 - total and attempt are enforced on all four clients (an attempt timeout is retryable; a total timeout is terminal).
 
 - On navi/js only total and attempt apply, since fetch hides the connect/read phases. total covers all of a call there too: middleware, a producer that is drained first, retries with their backoff, and the opening of a websocket().
 
-All raise TimeoutError. A timed-out phase on the async clients ends the in-flight operation: its HTTP/1.1 connection is closed, its HTTP/2 stream is reset, and nothing more of the request is sent. What the server had received by then it may still act on. A connect that several requests to one origin are waiting for goes on for the others.
+All raise TimeoutError. A timed-out phase on the async clients ends the in-flight operation: its HTTP/1.1 connection is closed, its HTTP/2 stream is reset, and nothing more of the request is sent. After an attempt timeout, new requests, the retry included, no longer use that HTTP/2 or HTTP/3 connection, since its server may be stuck; what others have under way on it can finish. What the server had received by then it may still act on. A connect that several requests to one origin are waiting for goes on for the others.
 
 Query parameters
 
@@ -845,7 +855,7 @@ token.cancel()
 
 Response size limits
 
-maxResponseBytes caps the response body; a larger response raises ResponseTooLargeError. Streaming enforces the cap incrementally (per chunk); buffered requests enforce it on the assembled body. On the native clients the cap counts decompressed bytes, so it also guards against decompression bombs. It does not bound a WebSocket on any protocol (h1, h2 or h3), and none is exposed to that bomb: WebSocket tunnel bytes are never content-decoded, even if the server's handshake response names a content-encoding. Use maxMessageBytes on websocket() to bound a WebSocket.
+maxResponseBytes caps the response body; a larger response raises ResponseTooLargeError. Streaming enforces the cap incrementally (per chunk, and a compressed body is decoded in steps of 64 KiB, so a few bytes that expand to gigabytes never do so at once); a buffered request ends as soon as the bytes that have arrived pass it, or at once if its Content-Length says that they will. That body is held in a single buffer, and to enlarge it can stop the event loop for tens of milliseconds at 200 MB: use stream() or a sink for a body of that size. On the native clients the cap counts decompressed bytes, so it also guards against decompression bombs. It does not bound a WebSocket on any protocol (h1, h2 or h3), and none is exposed to that bomb: WebSocket tunnel bytes are never content-decoded, even if the server's handshake response names a content-encoding. Use maxMessageBytes on websocket() to bound a WebSocket.
 
 let api = newNavi()
 api.config.maxResponseBytes = 10 * 1024 * 1024   # 10 MiB; 0 (default) is unlimited
@@ -993,7 +1003,7 @@ credentials before cache, which has to know them.
 
 Decompression
 
-Responses are decoded transparently: clients send Accept-Encoding: gzip, deflate, br, zstd and decode the body per Content-Encoding. gzip/deflate use the system zlib (present everywhere); br and zstd use libbrotlidec and libzstd, loaded lazily, so they are only required if a server actually sends those encodings. Disable all of it with decompress: false.
+Responses are decoded transparently: clients send Accept-Encoding: gzip, deflate, br, zstd and decode the body per Content-Encoding. gzip/deflate use the system zlib (present everywhere); br and zstd use libbrotlidec and libzstd, loaded lazily, so they are only required if a server actually sends those encodings. Several codings on one response, as in Content-Encoding: gzip, br, are all undone, in the same way for stream(), sinks and buffered calls. A response with a coding that navi does not know is left as it came, Content-Encoding header included. More than five are an error (ValueError). Disable all of it with decompress: false.
 
 Keep-alive
 
@@ -1001,13 +1011,15 @@ Connection reuse is automatic. Each client keeps an idle-connection pool keyed b
 
 An idle HTTP/1.1 connection has to be quiet: navi looks at it when the response has been read and again right before the next request, and closes it instead if the server has closed it or if anything at all is waiting to be read. HTTP/1.1 has no request ids, so bytes that nobody asked for would otherwise pass for the answer to the next request on that connection. The look cannot be airtight, as such bytes (or the close) may also arrive just after it. Where one connection carries the requests of different users and the origin is not trusted to answer each exactly once, send Connection: close, or use HTTP/2, where every frame names its stream.
 
-On an idle HTTP/2 or HTTP/3 connection the server may send frames at any time. The async clients read them as they come. The sync client takes them in before it uses the connection again, without waiting: it answers pings and SETTINGS, and closes the connection if the server closed it or sent a GOAWAY.
+On an idle HTTP/2 or HTTP/3 connection the server may send frames at any time. The async clients read them as they come. The sync client takes them in before it uses the connection again, without waiting: it answers pings and SETTINGS, and closes the connection if the server closed it or sent a GOAWAY. An HTTP/3 connection whose negotiated idle timeout has passed, or is about to, is replaced on every client.
 
-Pool sizing is configurable: maxIdleConnsPerHost caps idle connections per origin (default 8), maxIdleConns caps them globally, and idleConnTimeout evicts and closes a connection that has sat idle too long (never handing out a stale one). All default to no limit beyond the per-host cap.
+Pool sizing is configurable: maxIdleConnsPerHost caps idle connections per origin (default 8), maxIdleConns caps them globally, and idleConnTimeout closes a connection that has sat idle too long. The async clients do that by themselves, for shared HTTP/2 and HTTP/3 connections too. The sync client has nothing that runs between requests: it never uses such a connection again, but closes it only when the next request is made or the client is closed. All default to no limit beyond the per-host cap.
 
 config.maxIdleConnsPerHost = 4
 config.maxIdleConns = 100
 config.idleConnTimeout = 90_000   # ms
+
+Call close() when you are done with a client. One that is dropped without it gives back its connections and TLS state too, but only when the garbage collector gets to it. An async client leaves the connections to its event loop, so they stay open if that never runs again, as in a thread that ends: close() the client there. With --mm:refc an async client that is dropped gives back only its TLS state, and a dropped stream or WebSocket of one nothing: close() them all.
 
 HTTP/2 windows
 
@@ -1143,8 +1155,9 @@ is not called. A response from middleware, such as a hit in mw.cache, is handed 
 one call. HEAD, 204, and 304 responses have no body, so the sink is never
 called for them. A gzip/deflate/br/zstd body is decoded before it reaches the sink.
 
-On a -d:naviHttp3 build the HTTP/3 leg buffers the final body internally and then
-hands it to the sink in one call (the h1/h2 legs stream it incrementally); the
+On a -d:naviHttp3 build the HTTP/3 leg buffers the final body, as the server sent it,
+and then hands it to the sink (the h1/h2 legs stream it incrementally): in one call, or
+in pieces as it is decompressed. The
 delivery rule and early-stop semantics are the same either way.
 
 The request body is dispatched by type. A string is the raw body; a JsonNode
@@ -1328,7 +1341,8 @@ Because next() is a pull (it returns none at end), each is a real loop, so
 break/continue/return work inside it. Parameters: verb/body/headers/
 params (POST-SSE, auth), lastEventId (resume a prior stream), reconnect
 (default true), and retryMs/minRetryMs/maxRetryMs (reconnect backoff). The
-initial response must be 200 text/event-stream, or sse() raises.
+initial response must be 200 text/event-stream, or sse() raises. A server that
+answers a reconnect with 204 ends the stream for good: next() returns none.
 
 minRetryMs (default 100, capped by maxRetryMs) is a floor under every
 reconnect delay, including one the server asked for with retry:, so a retry: 0
@@ -1373,7 +1387,7 @@ client that issued it, not from the connection, so the stream reads unbounded wh
 your own stream() and get() on that connection still stop at your cap.
 
 Everything else is the client's live configuration, with one exception:
-tls, http, proxy and decompress are bound when a connection is opened (as for
+tls, http and decompress are bound when a connection is opened (as for
 any navi request), so a stream that reuses one of the caller's connections gets what
 that connection was opened with. A sync SseStream also shares mutable
 state with its client (the pool, the cookie jar, the h3 connection table), so the two
@@ -1423,7 +1437,11 @@ await ws.close()
 receive returns a WsMessage: kind is wmText, wmBinary, or wmClose; data
 is the payload (or the reason on a close); closeCode is set on wmClose. navi
 answers pings automatically and reassembles fragmented messages, so receive always
-yields a whole message. Middleware does not apply to websocket().
+yields a whole message. A send that returns has given the message to the connection, which
+does not mean that the peer got it. If the connection ends at about that time, send raises
+IOError or not, depending on timing; receive still returns what had arrived, and then the
+close. A relative URL is resolved against prefixUrl, as for a request.
+Middleware does not apply to websocket().
 
 closeCode reports what the peer actually sent, following RFC 6455 7.1.5, and two of
 its values never appear on the wire:
@@ -1439,21 +1457,29 @@ closeAbnormal (1006) | the transport ended with no close frame at all
 The same codes surface on the streaming path (WsReader.closeCode) and on navi/js.
 Because 1005 and 1006 are reserved for local use they are never written into a close
 frame: navi's echo of a codeless close is itself a close frame with an empty body, and
-close(code) rejects 1005/1006/1015 while a frame would still go out. (On navi/js the
+close(code) raises ValueError for them, as for every code but 1000 to 1003, 1007 to 1014
+and 3000 to 4999, while a frame would still go out. (On navi/js the
 runtime sends no code but 1000 and 3000 to 4999: with any other the frame has none.) Mirroring a
 received code back on teardown (ws.close(msg.closeCode)) is a safe no-op: the socket
 is already closed by then, so nothing is sent.
 
+Text has to be UTF-8, and the reason of a close as well, with at most 123 bytes: send and
+close raise ValueError for anything else, since the peer would have to end the connection.
+Send other data with binary = true. Text from the peer that is not UTF-8 raises ValueError
+too, and closes with 1007.
+
 To negotiate a subprotocol, offer it in the headers argument and read the server's
 choice from ws.protocol ("" for none); ws.headers has the whole handshake response.
-A server that refuses the handshake raises WsHandshakeError (an IOError) with its
-status and headers. ws.abort() drops the connection without a close frame, which
+A server that refuses the handshake, or selects a subprotocol or an extension that you did
+not offer, raises WsHandshakeError (an IOError) with its status and headers. ws.abort() drops the connection without a close frame, which
 the server sees as 1006. (Native clients only.)
 
 Pass maxMessageBytes to bound a reassembled message; a peer can otherwise grow a
-single message without limit via continuation frames. When a message exceeds the cap,
-receive closes the connection with code 1009 (Message Too Big; navi/js cannot send
-one) and raises WsMessageTooLarge. It is 0 (unlimited) by default, so set it for untrusted servers.
+single message without limit via continuation frames. As soon as the header of a frame tells
+that a message will exceed the cap, receive closes the connection with code 1009 (Message
+Too Big; navi/js cannot send one, and gets the whole message first) and raises
+WsMessageTooLarge. It is 0 by default, which limits only a single frame, to 64 MiB, so set
+it for untrusted servers, or above 64 MiB for a peer that sends larger frames.
 It is the only size bound on a WebSocket: config.maxResponseBytes caps response
 bodies and never a WebSocket tunnel, over h1, h2 or h3 alike (the tunnel is neither
 capped nor content-decoded).
@@ -1502,13 +1528,25 @@ Sec-WebSocket-Key/Accept). If config.http allows no usable transport (e.g.
 h2/h3 selected without TLS, or against a server that does not accept Extended
 CONNECT), websocket() raises ProtocolError rather than silently downgrading.
 
-For a large message you can stream it a frame at a time instead of buffering the whole
+For a large message you can stream it in chunks instead of buffering the whole
 thing, mirroring HTTP stream() and a streamed request body. ws.stream() returns a reader for the
-next inbound message (kind tells you text vs binary); consume it with each (one
-chunk per frame). ws.stream(writer): … sends the next message as fragments, write
+next inbound message (kind tells you text vs binary); consume it with each: one
+chunk per frame, or chunks of at most 64 KiB as they arrive if the frame is larger.
+ws.stream(writer): … sends the next message as fragments, write
 each chunk, and the final frame is sent automatically on block exit (use streamBinary
-for a binary message). maxMessageBytes does not apply to the streaming read -- you
-bound your own sink.
+for a binary message). Neither maxMessageBytes nor the 64 MiB limit applies to the
+streaming read -- you bound your own sink.
+A message that a close or a lost connection cuts off raises IOError from each and
+readChunk, and reader.closeCode tells why.
+While a ws.stream(writer) block is open no other message can start: send and a second
+stream(writer) raise WsBusyError, in the block and in any other task. That is an
+IOError which says that the WebSocket is fine, so a heartbeat task can skip a beat. Pings,
+pongs and close pass. (navi/js sends the message whole when the block ends, and refuses
+nothing.)
+
+return and break leave the block and finish the message as well. They never raise: if the
+message cannot be finished, the connection is closed, the next send raises, and so does
+receive. (On navi/js they raise the error themselves.)
 
 let reader = ws.stream()               # sync; `await ws.stream()` on the async clients
 reader.each(chunk):
@@ -1522,11 +1560,8 @@ A close can end a streamed read instead of a message: the reader's kind is then
 wmClose and reader.closeCode carries the reason -- the peer's code, closeNoStatus
 (1005) when it sent none, or closeAbnormal (1006) when the transport just ended with
 no close frame. The same three codes come back from receive as msg.closeCode, and
-closeNormal/closeGoingAway/closeProtocolError/closeMessageTooBig/closeNoStatus/
-closeAbnormal are exported by all four clients. 1005, 1006 and 1015 are reserved for
-local use (RFC 6455 7.4.1), so close() refuses to send them -- but only while a frame
-would actually go out, which makes mirroring a reported code back (ws.close(msg.closeCode))
-a safe no-op after the peer has already closed.
+closeNormal/closeGoingAway/closeProtocolError/closeInvalidPayload/
+closeMessageTooBig/closeNoStatus/closeAbnormal are exported by all four clients.
 
 let reader = ws.stream()
 if reader.kind == wmClose:
@@ -1548,8 +1583,10 @@ Advanced
 
 Auth and proxy
 
-auth can be changed on a live client (it applies per request); proxy is bound
-when connections open, so set it before the first request or build a new client.
+auth and proxy can be changed on a live client and apply from the next request on. A
+connection is only reused for the proxy it was opened through. An invalid proxy raises
+ValueError in newNavi, or from the request if it was set later. The environment
+variables are read when the client is created and when proxy changes.
 
 var config = initNaviConfig()
 config.proxy = "http://proxy:8080"     # else HTTP(S)_PROXY / ALL_PROXY / NO_PROXY env
@@ -1617,7 +1654,11 @@ listen on a socket file (the Docker daemon, systemd-activated services, local
 sidecars). The URL still carries the host (used for the Host header and, over
 https, the TLS SNI/verification name) and the path; only where the bytes go
 changes. Proxies are bypassed. Supported on the native clients on POSIX
-(navi/js and Windows raise a clear error).
+(navi/js and Windows raise a clear error). The path can have 107 bytes on Linux, and 103
+on macOS and the BSDs; a longer one raises ValueError, as does one with a NUL.
+
+api.config.unixSocket can be changed on a client. It applies from the next request on,
+which opens a connection of its own; "" goes back to TCP.
 
 The URL must name a host. A URL with no authority (https:///path, which
 std/uri parses to an empty hostname) is rejected with a ValueError, because
@@ -1672,6 +1713,8 @@ Navi.parallel collects every response and does not raise on non-2xx. A request t
 Happy Eyeballs
 
 When a host resolves to several addresses (typical of dual-stack IPv4/IPv6 hosts and CDN pools), navi follows RFC 8305: it interleaves the address families and races the connection attempts, staggered by ~250ms, using whichever completes first. At most 16 addresses are tried. A slow or blackholed address no longer stalls the whole connect for the full timeout before the next is tried. If the TLS handshake then fails on the winning address, the remaining addresses are re-raced (handshake-aware fallback). Over HTTP/3 the whole QUIC handshake, certificate check included, is what is raced, because a UDP connect on its own says nothing about whether the address answers.
+
+The name itself is looked up on a thread, so a name server that does not answer cannot outlast the timeouts or hold up the event loop. The lookup ends in the background. A request for the same name shares a lookup that is less than a second old; later ones start another, up to three per name, so a lost datagram does not fail the retries. At most 64 lookups that somebody waits for run at a time, and the others queue; those that were given up do not count, but there are never more than 512 threads. A program built with --threads:off has no such threads: there a lookup blocks until the system gives up, whatever the timeouts are.
 
 [!NOTE]
 navi/js delegates connection setup to the host runtime's fetch.

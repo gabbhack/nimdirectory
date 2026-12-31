@@ -2,7 +2,7 @@
 
 > A cool toolkit for Nim developers
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/clue.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/clue.html)
 
 [Repository](https://github.com/openpeeps/clue) · [Manifest](https://github.com/openpeeps/clue/blob/HEAD/clue.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install clue` · Atlas: `atlas use clue`
 - License: MIT
 - Owner: openpeeps
 - Author: OpenPeeps
-- Stable release: 0.3.14
-- Latest tag: 0.3.14
-- Development manifest: 0.3.14
+- Stable release: 0.3.15
+- Latest tag: 0.3.15
+- Development manifest: 0.3.15
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-26
+- Last commit date: 2026-12-30
 - Stars: 11
 - Documentation: unavailable
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[clue](https://nimble.eu.org/pkg/clue.md) | Selected | 0.3.14 | >= 2.2.12 | MIT | 2026-12-26 | 0
+[clue](https://nimble.eu.org/pkg/clue.md) | Selected | 0.3.15 | >= 2.2.12 | MIT | 2026-12-30 | 0
 [nimbase](https://nimble.eu.org/pkg/nimbase.md) | #bindings | — | >= 2.2.10 | MIT | 2026-09-18 | 0
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #ruby | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0
 [openapi](https://nimble.eu.org/pkg/openapi.md) | #openapi | 5.0.0 | >= 2.0.0 | MIT | 2026-04-17 | 3
@@ -396,6 +396,14 @@ Full reference (`clue -h`): build 0.3.1. Every flag below mirrors that output.
 - `clue doctor` — Analyze code quality with nimalyzer (lint-style checks).
 - `clue task <?taskName:string>` — List or run nimscript tasks declared in the
   current `.nimble` file (no arg = list tasks).
+- Nimble hooks (`before install:`, `after install:`, `before build:`,
+  `after build:`) run per package actually installed or built, deps included,
+  with the package dir as working directory. `before` runs in the checked-out
+  source (install) or working tree (build); `after` runs in the installed
+  version dir (install) after the copy. A failing `before` hook aborts;
+  `after` hooks still run after a failed build, and their failure fails the
+  command. Hooks always run through nimscript (`nim e`), even under
+  `--useNimony`.
 - `clue dbcheck <?query:string>` — REPL for the clue database, read-only
   SELECT (`--json:bool` for JSON output).
 - `clue dbcheck.versions <?query:string>` — REPL for the versions database,

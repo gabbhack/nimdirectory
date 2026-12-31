@@ -2,7 +2,7 @@
 
 > Systemd service notification helper
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/sdnotify.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sdnotify.html)
 
 [Repository](https://github.com/FedericoCeratto/nim-sdnotify) · [Manifest](https://github.com/FedericoCeratto/nim-sdnotify/blob/HEAD/sdnotify.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sdnotify](https://nimble.eu.org/pkg/sdnotify.md) | Selected | — | >= 0.15.2 | MIT | 2017-01-22 | 0
-[metronome](https://nimble.eu.org/pkg/metronome.md) | #systemd | v0.5.2 | >= 2.2.10 | MIT | 2026-10-26 | 0
+[metronome](https://nimble.eu.org/pkg/metronome.md) | #systemd | v0.5.2 | >= 2.2.10 | MIT | 2026-12-30 | 1
 [fsnotify](https://nimble.eu.org/pkg/fsnotify.md) | #os | v0.1.4 | >= 1.6.0 | Apache-2.0 | 2026-06-23 | 1
 [libevdev](https://nimble.eu.org/pkg/libevdev.md) | #os | — | >= 0.15.3 | MIT | 2017-01-18 | 0
 

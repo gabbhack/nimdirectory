@@ -2,7 +2,7 @@
 
 > PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
 
 [Repository](https://github.com/kbelludoo/torchnim) · [Manifest](https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble)
 
@@ -19,8 +19,8 @@ Nimble: `nimble install torchnim` · Atlas: `atlas use torchnim`
 - Latest tag: v0.6.0
 - Development manifest: 0.7.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-30
-- Stars: 11
+- Last commit date: 2026-12-31
+- Stars: 12
 - Documentation: unavailable
 
 Tags: [deep-learning](https://nimble.eu.org/categories/deep-learning.md), [machine-learning](https://nimble.eu.org/categories/machine-learning.md), [neural-network](https://nimble.eu.org/categories/neural-network.md), [tensor](https://nimble.eu.org/categories/tensor.md), [cuda](https://nimble.eu.org/categories/cuda.md)
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-30 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-31 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #tensor | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [torch](https://nimble.eu.org/pkg/torch.md) | #machine-learning | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 [hippo](https://nimble.eu.org/pkg/hippo.md) | #cuda | v0.8.0 | >= 2.1.9 | MIT | 2026-12-11 | 0
@@ -62,6 +62,23 @@ torchnim
 Um núcleo tipo PyTorch em Nim puro: tensor + autograd + nn, sem Python,
 sem libtorch/ATen e sem dependência nenhuma além da stdlib do Nim.
 API familiar para quem vem do PyTorch, binário nativo único no fim.
+
+Foco: especialista em treinar redes ternárias
+
+O centro do torchnim é treinar redes ternárias — pesos já em
+-1/0/+1 durante o treino (estilo BitNet b1.58, com escala por
+camada e STE), não quantizar depois de treinar em float. Em volta
+disso: julgar rápido na CPU (kernel direto do pacote de
+2 bits/peso, sem materializar o peso float) e especialista por
+programa (a mini IA de cada programa ajusta só o próprio
+programa, com log do que aprendeu).
+
+Número medido que sustenta o foco: no comparativo, a rede ternária
+(variante C) ficou com erro DPS de 8,1% ocupando ~3 MB contra
+47 MB do professor float. É esse o terreno onde o torchnim quer
+ser o melhor. Nas operações gerais (matmul, elementwise), o
+PyTorch segue como régua de comparação onde couber — sem promessa
+de empate geral: o centro declarado é ternário.
 
 Instalação
 
@@ -98,13 +115,14 @@ com caminho rápido para 2D contíguo
 - nn (módulos torchnim/nn, torchnim/optim, torchnim/dataset,
 torchnim/serialize; import torchnim traz tudo): Linear, Conv2d
 (stride/padding, via im2col+matmul), maxPool2d/avgPool2d, flatten,
-Embedding, LayerNorm, Dropout, crossEntropyLoss, mseLoss,
+Embedding, LayerNorm, Dropout, crossEntropyLoss,
+linearCrossEntropyLoss (cabeça+CE fundidos), mseLoss,
 otimizadores SGD com momentum e Adam/AdamW, DataLoader com shuffle
 determinístico e salvar/carregar pesos (saveStateDict/loadStateDict;
 safetensors ler/escrever com saveSafetensors/loadSafetensors,
 F32/F64, metadata, erro claro em dtype errado — fase 5)
 
-- 50 testes CPU (16 tensor + 11 nn + 6 transformer + 6 safetensors + 11 ONNX) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
+- 74 testes CPU (17 tensor + 13 nn + 6 transformer + 6 safetensors + 11 ONNX + 12 elementwise/redução + 3 GEMM + 6 mini IA) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
 views/broadcast/elementwise/reduções/softmax/cat/matmul em lote, Conv2d,
 pooling, Embedding, LayerNorm, CrossEntropy e indexSelect
 
@@ -118,9 +136,19 @@ Conv2d roda im2col (gatherFlat CUDA) + matmul na placa.
 
 - Kernels CPU via C emitido pelo Nim, fase 4: GEMM estilo GotoBLAS com
 packing de A/B em painéis, microkernel 6×16 (f32) / 6×8 (f64)
-com acumuladores em registrador via intrinsics AVX2/FMA,
-OpenMP por bloco de colunas (-d:torchnimNoThreads/
+com acumuladores em registrador via intrinsics AVX2/FMA e variante
+AVX-512 6×32/6×16 escolhida por sonda de throughput no
+primeiro GEMM grande (CPU com 1 unidade FMA de 512 bits + downclock
+pode perder pro AVX2 — nesta máquina o teto FMA puro em cpu-time foi
+~38–41 GFLOPS AVX-512 contra ~53 AVX2; TORCHNIM_GEMM=avx2|avx512
+força, TORCHNIM_GEMM_DEBUG=1 mostra a sonda). Threads: no Linux um
+pool próprio de pthreads com espera passiva (o spin do
+OpenMP/libgomp queimava cpu-time e roubava núcleo em máquina
+disputada; fora do Linux segue OpenMP), número via
+OMP_NUM_THREADS ou núcleos online (-d:torchnimNoThreads/
 -d:torchnimNoAvx2 desligam; sem AVX2 o mesmo desenho roda escalar).
+Bench reproduzível em cpu-time + wall:
+benchmarks/bench_gemm_cpu.nim (intercalar binários A/B por forma).
 Um kernel só pros três sentidos: forward, dA=G@Bᵀ e dB=Aᵀ@G são o
 mesmo GEMM com transposição no packing. Medido na mesma máquina
 compartilhada (4 núcleos), melhor de 15/7 repetições, antes → depois:
@@ -129,12 +157,220 @@ matmul 512×512 float32 24,9 → ~45–59 GFLOPS, 1024×1024 float32
 forward+backward 512 f32 115,9 → ~23 ms, 1024 f32 892 → ~196 ms
 (checksum idêntico). Com AVX-512 nesta máquina: 512 f32 até
 149,7 GFLOPS, 1024 f32 até 141,0, 1024 f64 até 127,7,
-fwd+bwd 1024 f32 ~85 ms. Ainda atrás do BLAS do PyTorch
+fwd+bwd 1024 f32 ~85 ms (máquina livre, wall). Depois, com o
+host bem disputado (steal + treino em paralelo; wall não comparável,
+régua em cpu-time, A/B intercalado forma a forma, mediana de 2):
+pool passivo + sonda AVX2/AVX-512 cortaram o cpu_ms por GEMM com
+4 threads em 65% (512 f32: 28,8 → 10,1 ms), 36% (1024 f32:
+105 → 67), 82–90% nos retangulares 64×1024×1024 e
+1024×1024×64 e 97% no 128×512×128 (25,2 → 0,68; era quase tudo
+spin do OpenMP); com 1 thread, a sonda escolhendo AVX2 cortou
+23% no 512 f32 (10,6 → 8,2 ms) e 6–15% nas demais formas f32
+(f64 ~empate). Ainda atrás do BLAS do PyTorch
 (253,6 GFLOPS no 512, medido no Kaggle), mas o buraco caiu de
 ~13× para ~2–5× conforme o caminho.
 Elementwise com threads foi medido e piorou (16M f32: ~35 ms
 sem threads vs ~117 ms com 4, limitado por memória), então threads
-ficam só no matmul. Sem PyTorch nesta máquina para comparar —
+ficam só no matmul (reconfirmado com pool passivo em protótipo:
+cpu +10–30% por wall −10–15% em host disputado).
+Elementwise/redução CPU (2026-12-30): o gargalo não era o
+kernel — era o grafo. Toda op montava parents+closure e alocava
+data+grad zerados mesmo sem gradiente; laço de inferência
+acumulava ~96 MB/rep de add 8M f32 (RSS 322→3.203 MB em 30 reps).
+Agora op sem gradiente na CPU não monta grafo nem aloca grad
+(t.grad vazio, como .grad is None; ensureGrad sob demanda),
+saída nasce sem zero, view sem gradiente não constrói mapa de
+índices, kernels despachados fora do laço, transcendentais via
+libmvec AVX2/dlopen no Linux/glibc (~1 ulp; TORCHNIM_NO_VEC_MATH=1
+desliga), soma vetorial e sum/max/argmax primeira/última dim
+diretos. Bench benchmarks/bench_elementwise_cpu.nim (cpu-time,
+A/B intercalado, host disputado): add 8M 214,2 → 6,9 ms cpu,
+relu 132,6 → 6,1, tanh 268,2 → 22,2, soma primeira dim
+448,8 → 2,3, max última dim 291,7 → 1,3, mul fwd+bwd
+54,8 → 18,3. Parte do ganho é a retenção do grafo sumir (com
+freeGraph manual o add antigo já caía para ~10 ms).
+Fusão gerada em compilação (2026-12-30, caminho Nim):
+fused1/2/3(a, b, c, expressão) é template: a expressão vira um
+laço especializado na forma/dtype da chamada, sem grafo, sem
+dispatch em runtime e sem tensor intermediário — o que o eager
+paga por op, o Nim resolve compilando. CPU, mesmo shape,
+contíguo, sem gradiente (inferência). Bench
+benchmarks/bench_fused_cpu.nim (cpu-time, 8M f32, host
+disputado): a*b+c eager 17,1–19,2 → fundido 8,9–10,1 ms
+cpu, relu(a+b) 15,1–16,4 → 8,7–10,1; já transcendente
+fundido escalar perde (tanh(a+b) 27,0 eager libmvec vs
+188–193 fundido) — para isso o kernel certo é a unária vetorizada
+(nova silu: a*sigmoid(a) 27,2 → 18,3 ms cpu num kernel
+só). empty (sem inicializar, como torch.empty) entrou junto.
+Cópia escondida na saída da op (2026-12-30): a hipótese era
+alocação nova por op (cache de buffers CPU por tamanho, estilo
+caching allocator); implementado e medido, o cache piorou
+(silu 4M 3,9 → 7,2 ms cpu; cadeia mul+add +18%) — o alocador do
+Nim já reusa os chunks grandes e o cache só fixava as mesmas
+páginas físicas contra os fluxos de entrada. O gargalo real era
+outro: fromData/node recebiam o seq de saída sem
+sink, copiando o buffer inteiro a cada op (32 MiB num add
+8M f32). Com sink+move: alocar+liberar empty 8M em laço
+4,8 → 0,0003 ms cpu/rep; bench elementwise intercalado A/B
+(host disputado, mediana cpu_ms, checksum idêntico): relu 8M
+13,0 → 6,9, silu 35,3 → 28,6, tanh 34,4 → 29,6;
+add/mul+add/mul fwd+bwd dentro do ruído do host. Casos novos
+silu/mul_add_eager no bench_elementwise_cpu (índices
+13/14).
+LayerNorm fundida + RMSNorm (2026-12-30): LN CPU virou
+kernel de um passe por linha (fwd e bwd, mu/rstd salvos) em vez
+de ~8 passes de ops compostas + grafo; RMSNorm nova no mesmo
+desenho (bloco LLM). Bench benchmarks/bench_ln_cpu.nim
+(cpu-time, 4096×1024 f32, host disputado): LN fwd+bwd
+48,5 → 20,9 ms cpu, LN inferência 20,8 → 8,4, RMSNorm
+fwd+bwd 14,7, inferência 4,8. Checksum igual a ~2e-6.
+Placar contra o PyTorch, mesma máquina (2026-12-30): lote
+Kaggle CPU (Xeon 2,20 GHz, 4 threads, PyTorch 2.11.0+cpu),
+protocolo espelhado (formas/dtype/reps iguais, warmup 3,
+mediana wall de 2 rodadas intercaladas;
+benchmarks/bench_vs_torch.nim). Onde empatou/ganhou:
+a*b+c fundido 25,7 vs 26,5 ms eager dele, relu(a+b) fundido
+23,3–23,5 vs 25,5–25,7, RMSNorm fwd+bwd 28,9–30,4 vs 61,1,
+AdamW 4M 15,3–15,4 vs 21,7–22,8, MLP step 1,23–1,46 vs
+1,40–1,49. Onde ainda perde: matmul 512² 2,74–2,81 vs
+1,97–2,00 ms (~96 vs ~135 GFLOPS; 1 thread 4,67 vs 3,90),
+matmul 1024² 19,7–19,8 vs 15,2–15,4, add 8M 23,3 vs 13,3–13,4,
+silu/tanh 8M ~36 vs 16,0/20,3, LayerNorm fwd+bwd 31,8–33,4 vs
+22,1–22,8. Diagnóstico: ele paraleliza elementwise e o BLAS é
+maduro; em resposta, elementwise/unária/softmax/LN/RMS grandes
+(≥2M elementos) agora usam o pool de threads do GEMM
+(TORCHNIM_EW_THREADS=0 desliga; em host disputado thread
+extra queima cpu-time, por isso o limiar). Re-medição (lote 2,
+mesma régua, máquina ~10% mais lenta pros dois): add 8M
+18,8–19,3 vs 14,8–15,1 (buraco 1,75× → 1,28×), silu 26,0–27,8
+vs 19,0–19,2, tanh 24,8–25,1 vs 23,0–23,4 (quase empate),
+LayerNorm 25,1–25,6 vs 25,0–27,6 (empate), RMSNorm 21,8–22,0
+vs 69,6–69,7, fundido a*b+c 25,7–26,0 vs eager dele
+29,8–30,4 (perde pro addcmul dele, 16,4–16,6), MLP step
+1,50 vs 1,51–1,59, AdamW 17,2–18,0 vs 22,8–22,9. Matmul segue
+atrás: 512² 3,06–3,09 vs 2,17–2,19 (1,41×; 1 thread 5,16 vs
+4,25), 1024² 21,5–22,1 vs 16,8–16,9 (1,29×) — BLAS maduro
+contra kernel nosso; varredura local de MC/KC/MR não achou
+ganho consistente (platô declarado nesta rodada).
+Lote 4 (2026-12-30, após cópia strided/pool/conv/CE e a
+correção da transposta; mesma régua): matmul 512² 2,54–2,60
+vs 1,84–1,86 (1,38×; 1 thread 4,32 vs 3,64), 1024² 18,8 vs
+14,7 (1,28×; 1 thread 37,1 vs 28,7); add 8M 17,9–18,0 vs
+12,6–12,8; fundido a*b+c 24,0–24,2 vs eager dele 25,2–25,5
+(ganha; perde pro addcmul 14,0–14,1); relu(a+b) fundido
+21,9 vs eager 24,1–24,3 (ganha); silu 23,9–24,0 vs 15,4;
+tanh 23,9–24,9 vs 19,5; LayerNorm 22,1–23,3 vs 20,9–21,3;
+RMSNorm 18,7–18,8 vs 56,0–62,7 (ganha ~3×); MLP step 1,13 vs
+1,27–1,29 (ganha); AdamW 15,0 vs 19,7–20,3 (ganha). Resumo
+honesto: ganha em fundido vs eager, RMSNorm, MLP e AdamW;
+perde em matmul (BLAS), add/silu/tanh puros e LayerNorm por
+pouco. Lote 6 (fechamento, máquina mais lenta pros dois):
+razões se mantêm — matmul 512² 2,56–2,61 vs 1,80–1,86,
+fundido a*b+c 30,8–31,1 vs eager 30,8–31,3 (empate),
+RMSNorm 25,4–27,6 vs 67,3–68,7, MLP 1,12–1,34 vs 1,29–1,33,
+AdamW 14,9–15,1 vs 25,1–27,8.
+Cópia strided/transposta (2026-12-30): contiguous/data
+de view CPU virou kernel C (transposta 2D e permute das duas
+últimas dims com shuffle AVX2 8×8, genérico até 4 dims, threads
+acima de 262k elementos): transposta 1024×1024 f32
+5,3 → 1,3–1,6 cpu_ms, permute 64×32×128 0,78 → 0,14
+(host disputado, checksum idêntico).
+Pooling (2026-12-30): max/avg pool CPU eram laço Nim com
+ravel/getFlat por elemento; kernel C com threads por fatia:
+64×32×28×28 k2 fwd+bwd max 61,0 → 3,8 cpu_ms, avg
+102,8 → 5,2 (checksum idêntico; bench
+benchmarks/bench_pool_cpu.nim).
+Conv2d CPU (2026-12-30): im2col/col2im em kernel C com
+threads e nó único de autograd (antes: vetor de índices montado
+em Nim a cada forward + gather/scatter escalar): fwd+bwd
+64×3×28×28→32 k3p1 675 → 252 cpu_ms, 32×32×14×14→64
+1.354 → 71 cpu_ms (host disputado; checksum difere ~0,4%
+pela ordem de soma do GEMM, gradcheck verde; bench
+benchmarks/bench_conv_cpu.nim).
+CrossEntropy CPU (2026-12-30): fundida num passe por linha
+(exp vetorizado, probs guardadas pro backward, threads):
+4096×1024 fwd+bwd 39,8 → 20,6 cpu_ms (bench
+benchmarks/bench_ce_cpu.nim).
+Correção + packed em blocos (2026-12-30): a cópia strided
+tinha bug em transposta não-quadrada (índice trocado; quadrada
+e permute estavam certos) — corrigido com teste de regressão
+(64×256, 256×64, 100×50, 37×129, f32/f64). Com isso o checksum
+do Conv2d volta a bater e o packed m=32 4096×4096 com decode
+em blocos de 128 linhas faz 53,9 cpu_ms (antes 87,8–95,3,
+checksum idêntico -59,746698).
+Grad preguiçoso + dropout (2026-12-30): todo intermediário
+com gradiente alocava e zerava um grad do tamanho dos dados —
+um mul 4096×1024 com gradiente custava ~109 cpu_ms contra
+~4 sem. Agora grad nasce vazio (como .grad is None) e
+materializa no backward/zeroGrad/otimizador: mul com grad
+~32 cpu_ms (host disputado; resto é ciclo do grafo no ORC).
+Máscara de dropout virou kernel C (xorshift64* por bloco fixo,
+determinística dado o seed sorteado do rng do chamador; fluxo
+muda contra o laço Nim antigo, estatística igual).
+Embedding backward (2026-12-30): scatter-add de linhas em
+kernel C: 4096×768 fwd+bwd 20,9 → 13,4 cpu_ms, checksum
+idêntico. Caminho Nim que NÃO ganhou (2026-12-30): matmul
+com forma conhecida em compilação (matmulStatic[M,K,N] gerando
+laço especializado) perdeu feio pro GEMM dinâmico — 64×784×128:
+3,8–7,8 vs 0,24–0,30 cpu_ms; 32³: 0,025–0,029 vs 0,002. Laço
+Nim puro não vetoriza/bloqueia como o microkernel; compile-time
+ganha em fusão elementwise (template), não em matmul ingênuo.
+MSE CPU (2026-12-30): fundido com parciais por tarefa:
+4096×1024 fwd+bwd 127 → 5,9 cpu_ms, checksum idêntico.
+gatherFlat CPU (2026-12-30): forward com threads e
+backward scatter em kernel C: 1M índices fwd+bwd 27 → 18
+cpu_ms, checksum idêntico.
+pow/clamp CPU (2026-12-30): eram laço Nim escalar com
+closure; kernel unário com threads (powf) + expoentes comuns
+virando op barata (x² = x*x): pow2 4096×1024 fwd+bwd
+266 → 11,9 cpu_ms, clamp 111 → 34, checksum idêntico.
+Views/op em view (2026-12-30): backward de view era
+indexMap construído em Nim por elemento e op binária/redução
+em view não-contígua caía no caminho genérico escalar. Agora
+scatter afim em kernel C (threads quando injetivo) e
+binária/redução materializam via contiguous AVX2:
+transpose 1024² sum(y*y) fwd+bwd 242 → 20 cpu_ms,
+permute 32×128×64 61 → 5, expand+sum 669 → 137,
+checksum idêntico.
+logSoftmax CPU (2026-12-30): fundido um passe/linha com
+probs guardadas pro backward: 4096×1024 fwd+bwd 51 → 33
+cpu_ms.
+cat CPU (2026-12-30): blocos contíguos via copyMem/axpy
+em vez de mapa de índices em Nim: 2×4096×1024 fwd+bwd
+298 → 13,8 cpu_ms, checksum idêntico.
+Linear+CrossEntropy fundido (2026-12-30): a cabeça do GPT
+fazia matmul(h, contiguous(w.t)) + CE — cópia transposta do
+peso a cada step, logits/probs/dlogits em três buffers [N, V].
+linearCrossEntropyLoss(x, weight, targets) (weight [classes, C],
+layout do embedding/cabeça amarrada, sem bias) roda os mesmos
+três GEMMs num buffer só: logits viram exp não-escalado no lugar
+(1/total por linha entra no backward) e depois dlogits no lugar,
+acumulando direto nos grads (cabeça amarrada soma com o embedding).
+Loss idêntica à composição e checksum do bench idêntico; grads
+podem diferir em ulps pela ordem de soma do GEMM. GPT.loss usa
+o fundido; forward/geração não mudam; GPU cai na composição
+(matmul + CE da GPU). Bench benchmarks/bench_linear_ce_cpu.nim
+fwd+bwd, mediana, cpu-time 1 thread (host disputado, cota ~1,5
+CPU: wall não é régua aqui): N=4096 C=128 V=96 7,1 → 6,4
+cpu_ms, V=1024 74,3 → 69,4, C=256 V=1024 123,5 → 112,9.
+Ganho modesto declarado: os GEMMs dominam e os flops são os
+mesmos; o que sai é passe de memória, cópia transposta e grafo.
+Treino ternário (2026-12-30): quantizar o peso era laço
+escalar float64 + cópia do tensor (~24,9 cpu_ms num 1024²) e o
+STE era grafo de ops compostas: step BitLinear 64×1024×1024
+custava ~104 cpu_ms contra ~10 do Linear float. Agora
+quantização vetorizada AVX2 com threads por linha
+(0,65–1,03 cpu_ms) e forward/backward STE como nó único:
+step 39,7 cpu_ms, checksum idêntico. Bench
+benchmarks/bench_bitlinear_cpu.nim casos 4/5.
+Otimizadores CPU (2026-12-30): Adam/AdamW/SGD eram laço Nim
+escalar (Adam com matemática float64 por elemento); agora são
+kernels C emitidos com restrict e variante resolvida fora do
+laço, mesma fórmula e mesma ordem (checksum idêntico caso a
+caso). Bench benchmarks/bench_optim_cpu.nim (cpu-time, A/B
+intercalado, host disputado): AdamW f32 4M 70,6 → 13,0 ms
+cpu, Adam L2 f32 4M 51,5 → 12,5, AdamW f64 2M 25,4 →
+4,8, SGD momentum+wd f32 4M 26,7 → 5,4. Sem PyTorch nesta máquina para comparar —
 baseline é o próprio torchnim anterior, declarado. Na GPU (Tesla T4) matmul 1024×1024
 entre 279 e 439 GFLOPS nas rodadas medidas; protótipo WMMA
 (tensor cores FP16, examples/wmma_bench.cu) mediu 4.276,9 GFLOPS
@@ -248,7 +484,15 @@ b1.58 — escala por linha (média dos |w|), treino com STE
 (straight-through: forward ternário, gradiente direto pro peso mestre float),
 inferência empacotada em 2 bits/peso (packWeights/forwardPacked;
 camada 128×128: 5.120 B vs 66.048 B float32, ~7,8%). Funciona na CPU e na
-GPU (dequant + matmul).
+GPU (dequant + matmul). Inferência empacotada CPU (2026-12-30):
+kernel direto do pacote de 2 bits (decode fundido no FMA, m ≤ 4;
+decode vetorizado + GEMM acima disso), sem materializar o peso
+float via laço escalar. Bench benchmarks/bench_bitlinear_cpu.nim
+(cpu-time, A/B intercalado, host disputado): 4096×4096 m=1
+219,0 → 3,0 ms cpu, m=4 228,0 → 4,0, m=32 239,3 →
+186,4 (ainda dominado por decode+transposta+GEMM; próximo
+alvo), 512×1024 m=1 3,6 → 0,09. Checksum difere ~2e-5
+(ordem de soma vetorial), declarado.
 
 Float64 na GPU (noite 2): kernels templados T=float/double,
 allocator em bytes, Adam f64 — erro vs CPU no teste T4: loss 0,00,
@@ -271,7 +515,21 @@ duas configs, loss step50 1,1435 → 1,1360 (f32: 1,1361),
 0,051 → 0,041 s/step (grid cooperativo 80 mantido com
 launch_bounds(256,2)); gpt_mega 200 steps: validação 3,088 →
 2,758. Ressalva: split-K usa atomicAdd no gradiente, ordem de soma
-não determinística entre execuções.
+não determinística entre execuções. Fases não-matmul: perfil por
+fase (TN_MEGA_PROF=1) mostrou atenção backward ~56% e forward ~25%
+do step (matmul ~11%); otimizações ligadas por default, bitmask
+TN_MEGA_OPT (0 = caminho original): balanceamento causal da atenção,
+dK/dV e tile K/V em shared, fast-math e elementwise float4. Mesma
+sessão T4: bench 38,8 → 26,7 ms/step (config v1), 412,7 → 303,9
+(config maior), gpt_mega 100 steps 0,041 → 0,027 s/step com
+validação igual (2,8235); test_mega_cuda verde com OPT=31 e OPT=0.
+Detalhe e ressalvas em PROF-RESUMO.md, bench em
+examples/mega_prof_bench.cu. Atenção backward warp-por-j
+(2026-12-30, default): Q/dY/dQ do tile de t em shared, dK/dV em
+registrador por warp, dot[t] dentro do bloco com T ≥ 256; mesma
+sessão T4: v1 26,0 → 24,8 ms/step, config maior 304,7 →
+279,8 ms/step, test_mega_cuda verde e validação do
+gpt_mega comparável (2,82–2,84). Detalhe em ATTN-BWD-RESUMO.md.
 BitLinear no transformer: initGPT(..., bitLinear = true) roda os
 Linears dos blocos ternários 1,58-bit com STE; no teste de padrão,
 loss 0,0050 vs 0,0031 do float (150 steps).
@@ -334,4 +592,28 @@ CONTRIBUTING.en.md) e pelas tarefas de entrada em
 docs/good-first-issues.md. Projeto pessoal,
 sem equipe de suporte e sem prazo de resposta garantido; código
 contribuído entra sob a licença MIT.
+
+Mini IA do torchnim (opt-in)
+
+Módulo opcional src/torchnim/mini_ia.nim (não entra no
+import torchnim): mini IA especialista somente neste programa,
+pesos ternários -1/0/+1 (1,58 bit, 5 por byte). Lê a forma medida
+do matmul (m, k, n, lote, contiguidade, elemento, núcleos) e
+sugere caminho (simples/paralelo/GEMM em blocos), threads (1–16,
+nunca acima dos núcleos) e bloco de linhas (16–512). Não conversa
+e não toca nos kernels provados — é sugestão para quem chama;
+o comportamento padrão não muda. Aprende com o tempo medido via
+aprender. Teste: tests/test_mini_ia.nim.
+Log da mini IA: cada aprendizado anexa uma linha legível em mini_ia.log (ts= entradas= ajuste= resultado= pesos=<hex ternário>), pra IA/programador ler depois; ao abrir com miniIaComLog() ela retoma os pesos da última linha válida e não perde o que coletou. Zerar: apagar o arquivo ou zerarLog(). Biblioteca não escreve sozinha: o log só liga quando o programa pede miniIaComLog(caminho).
+
+Exemplo de ligação no loop: examples/mini_ia_loop.nim mostra um
+programa ligando o aprendizado de verdade, sem mudar a biblioteca:
+mede a forma de um matmul real, pede a sugestão (caminho/threads/
+bloco — sugestão para quem chama, o kernel não muda por chamada),
+roda o matmul, confere o resultado contra o cálculo ingênuo em Nim
+puro e chama aprender com o sinal medido (matmul correto e mais
+rápido que o ingênuo, mesmas matrizes), gravando no log que o próprio
+programa pediu via miniIaComLog(caminho) e provando a retomada dos
+pesos ao reabrir. Rodar:
+nim c -r -d:release examples/mini_ia_loop.nim [log].
 ```

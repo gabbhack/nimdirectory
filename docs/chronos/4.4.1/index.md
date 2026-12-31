@@ -76,13 +76,15 @@ Isolated builds without dependencies. Not run means unknown.
 
 ## API diff
 
-4.4.1 → devel: 19 added, 8 removed, 18 changed. [4.4.1](https://nimble.eu.org/docs/chronos/4.4.1/index.md) → [devel](https://nimble.eu.org/docs/chronos/devel/index.md)
+4.4.1 → devel: 21 added, 8 removed, 19 changed. [4.4.1](https://nimble.eu.org/docs/chronos/4.4.1/index.md) → [devel](https://nimble.eu.org/docs/chronos/devel/index.md)
 
 ```diff
 - requires bearssl >= 0.2.13
 + requires bearssl >= 0.2.14
 - chronos/apps/http/httpagent.nim: const ChronosMinor {.intdefine.}: int = 4
 + chronos/apps/http/httpagent.nim: const ChronosMinor {.intdefine.}: int = 6
+- chronos/apps/http/httpcommon.nim: iterator queryParams(query: string, flags: set[QueryParamsFlag] = {}): KeyValueTuple
++ chronos/apps/http/httpcommon.nim: iterator queryParams( query: string, flags: set[QueryParamsFlag] = {}
 - chronos/apps/http/httptable.nim: proc add(ht: var HttpTables, key: string, value: string)
 + chronos/apps/http/httptable.nim: proc add(ht: var HttpTables, key: string, value: chronosSink string)
 - chronos/apps/http/httptable.nim: proc set(ht: var HttpTables, key: string, value: string)
@@ -131,6 +133,8 @@ Isolated builds without dependencies. Not run means unknown.
 - chronos/internal/asyncengine.nim: proc getTracker(id: string): TrackerBase {.
 - chronos/streams/tlsstream.nim: proc handshake(rws: SomeTLSStreamType): Future[void] {.
 - chronos/transports/common.nim: template getError(t: untyped): ref TransportError
++ chronos/apps/http/httpcommon.nim: iterator queryParamLists( query: string, flags: set[QueryParamsFlag] = {}
++ chronos/apps/http/httptable.nim: proc add(ht: var HttpTables, key: string, values: chronosSink seq[string])
 + chronos/asyncsync.nim: proc tryAcquire(lock: AsyncLock): bool
 + chronos/asyncsync.nim: proc release2(lock: AsyncLock)
 + chronos/asyncsync.nim: proc release2(s: AsyncSemaphore)

@@ -1,6 +1,6 @@
 # client packages
 
-66 packages · 12 active GitHub repositories in 90 days · 2026-12-30 UTC
+67 packages · 13 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -63,6 +63,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [simplestatsdclient](https://nimble.eu.org/pkg/simplestatsdclient.md): Pure nim interface library to send data to any StatsD compatible daemon · Nim >= 2.0.0
 - [smsgora](https://nimble.eu.org/pkg/smsgora.md): Client for the SMS Gora SMS Gateway API: send and receive SMS through your own Android phones · stable v1.0.0 · Nim >= 1.6.0
 - [tpdne](https://nimble.eu.org/pkg/tpdne.md): Fetch and optionally save AI-generated faces from thispersondoesnotexist.com · Nim >= 1.6
+- [verdictan](https://nimble.eu.org/pkg/verdictan.md): Nim client for the Verdictan gateway and control-plane API · Nim >= 1.6.0
 - [vikunja](https://nimble.eu.org/pkg/vikunja.md): Nim REST client to Vikunja · Nim >= 1.6.10
 - [waservix](https://nimble.eu.org/pkg/waservix.md): Client for the WAservix WhatsApp API Gateway: send WhatsApp messages from your own number · stable v1.0.0 · Nim >= 1.6.0
 - [turso-nim](https://nimble.eu.org/pkg/turso-nim.md): A new awesome nimble client for libsql and turso

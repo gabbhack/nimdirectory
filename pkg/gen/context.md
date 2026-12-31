@@ -2,7 +2,7 @@
 
 > Boilerplate generator for Jester web framework
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/gen.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/gen.html)
 
 [Repository](https://github.com/Adeohluwa/gen) · [Manifest](https://github.com/Adeohluwa/gen/blob/HEAD/gen.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gen](https://nimble.eu.org/pkg/gen.md) | Selected | — | >= 1.0.2 | MIT | 2020-02-20 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #jester | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #jester | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [booyaka](https://nimble.eu.org/pkg/booyaka.md) | #generator | — | >= 2.0.0 | AGPL-3.0-or-later | 2026-11-21 | 0
 [biblioteca\_guarrilla](https://nimble.eu.org/pkg/biblioteca_guarrilla.md) | #jester | 0.1.9 | >= 0.20.0 | GPL | 2019-06-06 | 0
 

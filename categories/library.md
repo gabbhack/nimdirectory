@@ -1,6 +1,6 @@
 # library packages
 
-650 packages · 71 active GitHub repositories in 90 days · 2026-12-30 UTC
+651 packages · 71 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -219,7 +219,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [asciitext](https://nimble.eu.org/pkg/asciitext.md): Ascii Text allows you to print large ASCII fonts for the console and for the web · Nim >= 1.2.6
 - [autotemplate](https://nimble.eu.org/pkg/autotemplate.md): Small library to automatically generate type-bound templates from files · Nim >= 1.6.0
 - [clibpp](https://nimble.eu.org/pkg/clibpp.md): Easy way to 'Mock' C++ interface
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.15 · Nim >= 2.2.12
 - [github\_api](https://nimble.eu.org/pkg/github_api.md): Nim wrapper for the GitHub API · Nim >= 0.17.2
 - [integers](https://nimble.eu.org/pkg/integers.md): Ergonomic arbitrary precision integers wrapping GMP · Nim >= 1.6
 - [nat\_traversal](https://nimble.eu.org/pkg/nat_traversal.md): miniupnpc and libnatpmp wrapper · Nim >= 1.6.16
@@ -438,7 +438,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [joyent\_http\_parser](https://nimble.eu.org/pkg/joyent_http_parser.md): Wrapper for high performance HTTP parsing library. · Nim >= 0.17.2
 - [keycard-sdk](https://nimble.eu.org/pkg/keycard-sdk.md): Nim SDK to interact with the Status Keycard · stable 0.2.0 · Nim >= 1.6.14
 - [lis3dhtr](https://nimble.eu.org/pkg/lis3dhtr.md): Ratel library for the LIS3DHTR 3-axis accelerometer · Nim >= 1.6.10
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.0 · Nim >= 2.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.1 · Nim >= 2.4.0
 - [nhsl](https://nimble.eu.org/pkg/nhsl.md): Nim Hessian Serialization Library encodes/decodes data into the Hessian binary protocol
 - [nshout](https://nimble.eu.org/pkg/nshout.md): Nim bindings for libshout
 - [nssh](https://nimble.eu.org/pkg/nssh.md): Pure Nim SSH client and server · Nim >= 2.2.10
@@ -516,13 +516,13 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [brightcove](https://nimble.eu.org/pkg/brightcove.md): Brightcove player parser · Nim >= 1.6.4
 - [cattag](https://nimble.eu.org/pkg/cattag.md): A static HTML/XML and CSS generator from Nim code. · Nim >= 2.2.2
 - [desim](https://nimble.eu.org/pkg/desim.md): A lightweight discrete event simulator · Nim >= 1.2.0
-- [dimage](https://nimble.eu.org/pkg/dimage.md): Pure Nim, no external dependencies, image mime type and dimension reader for images · Nim >= 1.6.0
 - [duckduckgo](https://nimble.eu.org/pkg/duckduckgo.md): Duckduckgo search · Nim >= 1.5.1
 - [finalseg](https://nimble.eu.org/pkg/finalseg.md): jieba's finalseg port to nim · Nim >= 0.19.0
 - [geocoding](https://nimble.eu.org/pkg/geocoding.md): A simple library for Google Maps Geocoding API
 - [gtrends](https://nimble.eu.org/pkg/gtrends.md): Google Trends RSS · Nim >= 1.6.0
 - [handy\_sugars](https://nimble.eu.org/pkg/handy_sugars.md): handy syntax sugars like \`impExp\` · Nim >= 2.0.8
 - [hostname](https://nimble.eu.org/pkg/hostname.md): Nim library to get/set a hostname · Nim >= 1.4.2
+- [intflags](https://nimble.eu.org/pkg/intflags.md): sugar to generate intflag enum as well as operations · Nim > 2.0.8
 - [jsFetchMock](https://nimble.eu.org/pkg/jsFetchMock.md): A simple lib to intercept Javascript fetch to capture or edit the data · Nim >= 1.6.4
 - [jsbuiltins](https://nimble.eu.org/pkg/jsbuiltins.md): extending of std/jsffi; import js types and ffi · Nim >= 2.0.8
 - [leveldbstatic](https://nimble.eu.org/pkg/leveldbstatic.md): Statically linked LevelDB wrapper for Nim · stable 0.2.3 · Nim >= 1.4.0
@@ -541,7 +541,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimvss](https://nimble.eu.org/pkg/nimvss.md): Minimal Nim library that provides simple access to Windows Volume Shadow Copy Service (VSS) · Nim >= 2.0.0
 - [osureplay](https://nimble.eu.org/pkg/osureplay.md): osu! replay parser · Nim >= 0.16.0
 - [pcsc](https://nimble.eu.org/pkg/pcsc.md): PC/SC library for smart card access · stable v0.1.1 · Nim >= 1.6.14
-- [posixglob](https://nimble.eu.org/pkg/posixglob.md): Small POSIX glob pattern matcher for Nim, backed by libc fnmatch(). · stable v0.1.7 · Nim >= 1.6.0
+- [posixglob](https://nimble.eu.org/pkg/posixglob.md): Small POSIX glob pattern matcher for Nim, backed by libc fnmatch(). · stable v0.1.9 · Nim >= 1.6.0
 - [pyrepr](https://nimble.eu.org/pkg/pyrepr.md): Python-like repr, ascii, hex/oct/bin, ... · Nim >= 1.6.8
 - [quicksort](https://nimble.eu.org/pkg/quicksort.md): Pure nim quicksort implementation · Nim >= 2.0.0
 - [scraper](https://nimble.eu.org/pkg/scraper.md): Scraping tools · Nim >= 1.0.0
@@ -652,5 +652,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [xkb](https://nimble.eu.org/pkg/xkb.md): A light wrapper over xkbcommon (archived) · Nim >= 1.6.6
 - [nimhq](https://nimble.eu.org/pkg/nimhq.md): HQ Trivia API wrapper for Nim (archived) · Nim >= 0.19.2
 - [optionals](https://nimble.eu.org/pkg/optionals.md): Option types (archived)
+- [dimage](https://nimble.eu.org/pkg/dimage.md): Pure Nim, no external dependencies, image mime type and dimension reader for images (archived) · Nim >= 1.6.0
 - [fushin](https://nimble.eu.org/pkg/fushin.md): Fetch fushinsha serif data and save as csv files (archived) · stable v0.0.0 · Nim >= 1.6.6
 - [tm\_client](https://nimble.eu.org/pkg/tm_client.md): TwineMedia API client library for Nim (archived) · Nim >= 1.4.6

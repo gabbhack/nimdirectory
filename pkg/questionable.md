@@ -2,7 +2,7 @@
 
 > Elegant optional types
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/questionable.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/questionable.html)
 
 [Repository](https://github.com/logos-storage/questionable) · [Manifest](https://github.com/logos-storage/questionable/blob/HEAD/questionable.nimble)
 
@@ -16,8 +16,8 @@ Nimble: `nimble install questionable` · Atlas: `atlas use questionable`
 - Owner: logos-storage
 - Author: Questionable Authors
 - Latest tag: 0.10.15
-- Development manifest: 0.10.15
-- Last commit date: 2025-10-22
+- Development manifest: 0.11.0
+- Last commit date: 2026-12-31
 - Stars: 123
 - Documentation: unavailable
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[questionable](https://nimble.eu.org/pkg/questionable.md) | Selected | — | — | MIT | 2025-10-22 | 6
+[questionable](https://nimble.eu.org/pkg/questionable.md) | Selected | — | — | MIT | 2026-12-31 | 6
 [results](https://nimble.eu.org/pkg/results.md) | #option | — | >= 1.2 | MIT | 2026-10-18 | 55
 [rz](https://nimble.eu.org/pkg/rz.md) | #result | — | >= 2.0.0 | MIT | 2026-02-21 | 1
 [argumint](https://nimble.eu.org/pkg/argumint.md) | #option | 1.3.1 | >= 2.2.4 | MIT | 2026-10-31 | 0
@@ -66,13 +66,12 @@ Installation
 Use the Nimble package manager to add questionable to an existing
 project. Add the following to its .nimble file:
 
-requires "questionable >= 0.10.15 & < 0.11.0"
+requires "questionable >= 0.11.0 & < 0.12.0"
 
-If you want to make use of Result types, then you also have to add either the
-result package, or the stew package:
+If you want to make use of Result types, then you also have to add the
+results package:
 
-requires "results" # either this
-requires "stew"   # or this
+requires "results"
 
 Options
 

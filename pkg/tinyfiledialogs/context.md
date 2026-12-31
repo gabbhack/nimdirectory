@@ -2,7 +2,7 @@
 
 > TinyFileDialogs for Nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/tinyfiledialogs.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tinyfiledialogs.html)
 
 [Repository](https://github.com/juancarlospaco/nim-tinyfiledialogs) · [Manifest](https://github.com/juancarlospaco/nim-tinyfiledialogs/blob/HEAD/tinyfiledialogs.nimble)
 

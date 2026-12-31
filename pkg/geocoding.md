@@ -2,7 +2,7 @@
 
 > A simple library for Google Maps Geocoding API
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/geocoding.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/geocoding.html)
 
 [Repository](https://github.com/iamd3vil/nim-geocoding) · [Manifest](https://github.com/iamd3vil/nim-geocoding/blob/HEAD/nim-geocoding.nimble)
 

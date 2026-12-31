@@ -2,7 +2,7 @@
 
 > Simple WebSocket library for nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ws.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ws.html)
 
 [Repository](https://github.com/treeform/ws) · [Manifest](https://github.com/treeform/ws/blob/HEAD/ws.nimble)
 

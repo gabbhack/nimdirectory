@@ -2,7 +2,7 @@
 
 Reference: [chronicles](https://nimble.eu.org/docs/chronicles/devel/) · source · 149 indexed declarations
 
-Commit: 3ac91883967ce5912652d2c4eb5c7fc5367eda4c · Compiler: unknown · Coverage: 1%
+Commit: 1e09efbe78b5f98104277a69d64e03bf58b32b60 · Compiler: unknown · Coverage: 1%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 
@@ -52,13 +52,4 @@ Isolated builds without dependencies. Not run means unknown.
 
 ## API diff
 
-0.12.4 → devel: 0 added, 1 removed, 1 changed. [0.12.4](https://nimble.eu.org/docs/chronicles/0.12.4/index.md) → [devel](https://nimble.eu.org/docs/chronicles/devel/index.md)
-
-```diff
-- requires testutils >= 0.8.0
-+ requires stew >= 0.6.4
-+ requires testutils >= 0.8.4
-- chronicles/textformats.nim: macro isDefaultDollar(call: typed): bool
-+ chronicles/textformats.nim: macro isDefaultDollar(value, call: typed): bool
-- chronicles/scope_helpers.nim: proc skipTypedesc(n: NimNode): NimNode
-```
+0.12.5 → devel: 0 added, 0 removed, 0 changed. [0.12.5](https://nimble.eu.org/docs/chronicles/0.12.5/index.md) → [devel](https://nimble.eu.org/docs/chronicles/devel/index.md)

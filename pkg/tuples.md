@@ -2,7 +2,7 @@
 
 > Tuple manipulation utilities
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/tuples.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tuples.html)
 
 **Archived repository.**
 

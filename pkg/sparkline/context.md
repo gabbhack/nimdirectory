@@ -2,7 +2,7 @@
 
 > Sparkline library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/sparkline.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sparkline.html)
 
 [Repository](https://github.com/aquilax/sparkline-nim) · [Manifest](https://github.com/aquilax/sparkline-nim/blob/HEAD/sparkline.nimble)
 

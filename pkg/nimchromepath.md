@@ -2,7 +2,7 @@
 
 > Thin lib to find if chrome exists on Windows, Mac, or Linux.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimchromepath.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimchromepath.html)
 
 [Repository](https://github.com/ftoraur/NimChromePath) · [Manifest](https://github.com/ftoraur/NimChromePath/blob/HEAD/nimchromepath.nimble) · [External documentation](https://github.com/ftoraur/NimChromePath)
 

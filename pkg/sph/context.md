@@ -2,7 +2,7 @@
 
 > Large number of cryptographic hashes for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/sph.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sph.html)
 
 [Repository](https://github.com/aidansteele/sph) · [Manifest](https://github.com/aidansteele/sph/blob/HEAD/sph.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sph](https://nimble.eu.org/pkg/sph.md) | Selected | — | >= 0.13.1 | MIT | 2018-10-19 | 1
-[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 47
+[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 48
 [bearssl](https://nimble.eu.org/pkg/bearssl.md) | #crypto | v0.3.0 | >= 2.2.12 | Apache-2.0 | 2026-12-04 | 15
 [crunchy](https://nimble.eu.org/pkg/crunchy.md) | #sha | 0.1.11 | >= 1.4.8 | MIT | 2026-11-15 | 10
 

@@ -83,16 +83,16 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>5</small></li><li><a href="#kind-func">Functions</a><small>1</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/ratelimit</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim">View source ↗</a></p>
+    <article><h1>chronos/ratelimit</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-68b9a6fe404e">
-        <div><a href="#s-68b9a6fe404e">ReplenishMode</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim#L18">Source ↗</a></div>
+        <div><a href="#s-68b9a6fe404e">ReplenishMode</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim#L18">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ReplenishMode</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-855a23dc6c38">
-        <div><a href="#s-855a23dc6c38">TokenBucket</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim#L31">Source ↗</a></div>
+        <div><a href="#s-855a23dc6c38">TokenBucket</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TokenBucket</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span></code></pre>
         <div class="docs-description">This implements the standard [token bucket](https://en.wikipedia.org/wiki/Token_bucket)
 algorithm used for rate limiting and traffic shaping.
@@ -115,25 +115,25 @@ Notes:
 - When <code>fillDuration</code> is zero (default Duration), automatic replenishment
   is disabled and <code>replenish()</code> must be used to advance the bucket.</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>5</small></h2>
-      <div class="docs-entry" id="s-83f7c2474fc3">
-        <div><a href="#s-83f7c2474fc3">tryConsume</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim#L129">Source ↗</a></div>
+      <div class="docs-entry" id="s-7240ad9ad978">
+        <div><a href="#s-7240ad9ad978">tryConsume</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim#L132">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> tryConsume(bucket: <span class="hljs-type">TokenBucket</span>, tokens: <span class="hljs-type">int</span>, now = <span class="hljs-type">Moment</span>.now()): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">If <code>tokens</code> are available, consume them,
 Otherwise, return false.</div>
-      </div><div class="docs-entry" id="s-5bcdfb2dacdd">
-        <div><a href="#s-5bcdfb2dacdd">consume</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim#L180">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-b1214ad43e35">
+        <div><a href="#s-b1214ad43e35">consume</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim#L183">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> consume( bucket: <span class="hljs-type">TokenBucket</span>, tokens: <span class="hljs-type">int</span>, now = <span class="hljs-type">Moment</span>.now()</code></pre>
         
-      </div><div class="docs-entry" id="s-4864a6f75a7c">
-        <div><a href="#s-4864a6f75a7c">replenish</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim#L228">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-9412922bac43">
+        <div><a href="#s-9412922bac43">replenish</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim#L231">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> replenish(bucket: <span class="hljs-type">TokenBucket</span>, tokens: <span class="hljs-type">int</span>, now = <span class="hljs-type">Moment</span>.now())</code></pre>
         <div class="docs-description">Add <code>tokens</code> to the budget (capped to the bucket capacity)</div>
-      </div><div class="docs-entry" id="s-f718cf9e3d43">
-        <div><a href="#s-f718cf9e3d43">getAvailableCapacity</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim#L236">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-1d616791e282">
+        <div><a href="#s-1d616791e282">getAvailableCapacity</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim#L239">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getAvailableCapacity( bucket: <span class="hljs-type">TokenBucket</span>, currentTime: <span class="hljs-type">Moment</span> = <span class="hljs-type">Moment</span>.now()</code></pre>
         
-      </div><div class="docs-entry" id="s-274f3260ab76">
-        <div><a href="#s-274f3260ab76">new</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim#L243">Source ↗</a></div>
+      </div><div class="docs-entry" id="s-b191bd08e2e0">
+        <div><a href="#s-b191bd08e2e0">new</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim#L246">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> new( T: <span class="hljs-keyword">type</span>[<span class="hljs-type">TokenBucket</span>], capacity: <span class="hljs-type">int</span>, fillDuration: <span class="hljs-type">Duration</span> = <span class="hljs-number">1</span>.seconds, startTime: <span class="hljs-type">Moment</span> = <span class="hljs-type">Moment</span>.now(), mode: <span class="hljs-keyword">static</span>[<span class="hljs-type">ReplenishMode</span>] = <span class="hljs-type">Continuous</span>, ): T</code></pre>
         <div class="docs-description">Initialize a new token bucket with the given parameters - over time, the
 bucket will guarantee that tokens are given out at a rate capped to
@@ -142,8 +142,8 @@ bucket will guarantee that tokens are given out at a rate capped to
 When <code>fillDuration</code> is 0, the token bucket must be manually replenished
 with tokens to progress.</div>
       </div></section><section id="kind-func"><h2>Functions <small>1</small></h2>
-      <div class="docs-entry" id="s-6b64b4e50465">
-        <div><a href="#s-6b64b4e50465">$</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ratelimit.nim#L265">Source ↗</a></div>
+      <div class="docs-entry" id="s-357791ff9423">
+        <div><a href="#s-357791ff9423">$</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ratelimit.nim#L268">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> `$`(b: <span class="hljs-type">TokenBucket</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div></section>
@@ -151,7 +151,7 @@ with tokens to progress.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

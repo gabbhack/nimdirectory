@@ -2,7 +2,7 @@
 
 > A comprehensive toolkit for all your testing needs
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/testutils.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/testutils.html)
 
 [Repository](https://github.com/status-im/nim-testutils) · [Manifest](https://github.com/status-im/nim-testutils/blob/HEAD/testutils.nimble)
 

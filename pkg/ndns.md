@@ -2,7 +2,7 @@
 
 > A pure Nim Domain Name System (DNS) client
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ndns.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ndns.html)
 
 [Repository](https://github.com/rockcavera/nim-ndns) · [Manifest](https://github.com/rockcavera/nim-ndns/blob/HEAD/ndns.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ndns](https://nimble.eu.org/pkg/ndns.md) | Selected | v0.1.4 | >= 1.4.0 | MIT | 2025-10-21 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #udp | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #udp | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [powpow](https://nimble.eu.org/pkg/powpow.md) | #udp | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-28 | 13
 [lodns](https://nimble.eu.org/pkg/lodns.md) | #dns | 0.1.9 | >= 1.6.6 | BSD-3-Clause | 2023-12-05 | 1
 

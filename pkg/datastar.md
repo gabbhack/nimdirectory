@@ -2,7 +2,7 @@
 
 > A Nim SDK for https&#58;//data-star.dev
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/datastar.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/datastar.html)
 
 [Repository](https://github.com/YuryKL/datastar.nim) · [Manifest](https://github.com/YuryKL/datastar.nim/blob/HEAD/datastar.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [datastar](https://nimble.eu.org/pkg/datastar.md) | Selected | — | >= 2.2.6 | MIT | 2026-01-23 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [puppy](https://nimble.eu.org/pkg/puppy.md) | #web | 2.1.2 | >= 1.2.2 | MIT | 2026-05-25 | 10
 [nimgent](https://nimble.eu.org/pkg/nimgent.md) | #sdk | — | >= 2.0.0 | MIT | 2026-09-18 | 0
 

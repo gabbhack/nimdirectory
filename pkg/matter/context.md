@@ -2,7 +2,7 @@
 
 > TextMate grammar engine
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/matter.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/matter.html)
 
 [Repository](https://github.com/elcritch/matter) · [Manifest](https://github.com/elcritch/matter/blob/HEAD/matter.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install matter` · Atlas: `atlas use matter`
 - License: MIT
 - Owner: elcritch
 - Author: Jaremy Creechley
-- Stable release: v0.6.3
-- Latest tag: v0.6.3
-- Development manifest: 0.6.3
+- Stable release: v0.7.0
+- Latest tag: v0.7.0
+- Development manifest: 0.7.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-04
+- Last commit date: 2026-12-31
 - Stars: 0
 - Documentation: unavailable
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[matter](https://nimble.eu.org/pkg/matter.md) | Selected | v0.6.3 | >= 2.0.0 | MIT | 2026-12-04 | 1
+[matter](https://nimble.eu.org/pkg/matter.md) | Selected | v0.7.0 | >= 2.0.0 | MIT | 2026-12-31 | 1
 [textmate](https://nimble.eu.org/pkg/textmate.md) | #textmate | — | >= 2.0.0 | MIT | 2026-05-03 | 0
 [lrparser](https://nimble.eu.org/pkg/lrparser.md) | #tokenizer | — | >= 1.4.0 | MIT | 2022-01-21 | 0
 [sonaliwan](https://nimble.eu.org/pkg/sonaliwan.md) | #grammar | — | >= 2.2.10 | CC BY-NC-SA 4.0 | 2026-09-06 | 0
@@ -168,10 +168,11 @@ if found.isSome:
   echo cpp.downloadUrl(MatterRelease)           # Latest Matter ZIP
   echo cpp.downloadUrl(Upstream)                # Pinned upstream source archive
 
-grammarReleaseAssets contains one GrammarReleaseAsset per packaged ZIP;
-use findGrammarReleaseAsset("namespace.name") to select one. Its generated
-catalog JSON is embedded with staticRead and parsed from that embedded data,
-so selecting a URL performs no runtime metadata file or network I/O. The
+grammarReleaseAssets() returns one GrammarReleaseAsset per packaged ZIP;
+use findGrammarReleaseAsset("namespace.name") to select one. The generated
+catalog JSON is embedded with staticRead and each call parses that embedded
+data, so selecting a URL performs no runtime metadata file or network I/O.
+Programs that call neither proc do not embed the catalog. The
 release workflow runs the test suite and offline archive verification before it
 creates a v* GitHub Release and uploads every
 src/data/grammars/*.zip asset. If the release already exists, the workflow uploads

@@ -2,7 +2,7 @@
 
 > IUP FFI bindings
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/niup.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/niup.html)
 
 [Repository](https://github.com/dariolah/niup) · [Manifest](https://github.com/dariolah/niup/blob/HEAD/niup.nimble)
 

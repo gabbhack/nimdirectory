@@ -1,6 +1,6 @@
 # linux packages
 
-54 packages · 13 active GitHub repositories in 90 days · 2026-12-30 UTC
+55 packages · 14 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -49,6 +49,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [lscolors](https://nimble.eu.org/pkg/lscolors.md): A library for colorizing paths according to LS\_COLORS · Nim >= 0.20.0
 - [nim-sudo](https://nimble.eu.org/pkg/nim-sudo.md): Simple wrapper to execute osproc.exec\* commands with sudo. · Nim >= 1.6.6
 - [useradd](https://nimble.eu.org/pkg/useradd.md): Linux adduser/useradd library with all batteries included. · Nim >= 1.6.4
+- [metronome\_web](https://nimble.eu.org/pkg/metronome_web.md): Linux web dashboard for scheduling shell commands, building workflows, and monitoring job runs with Metronome. · stable v0.1.0 · Nim >= 2.2.10
 - [nimlm](https://nimble.eu.org/pkg/nimlm.md): Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library. · Nim >= 2.0.0
 - [uctl](https://nimble.eu.org/pkg/uctl.md): a small UNIX control & query cli, for battery status, screen brightness, console font, etc. · Nim >= 2.0.0
 - [alsa](https://nimble.eu.org/pkg/alsa.md): NIM bindings for ALSA-LIB c library · Nim >= 1.0.0

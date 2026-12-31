@@ -2,7 +2,7 @@
 
 > dbus bindings for Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/dbus.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/dbus.html)
 
 [Repository](https://github.com/zielmicha/nim-dbus) · [Manifest](https://github.com/zielmicha/nim-dbus/blob/HEAD/dbus.nimble)
 

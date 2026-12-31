@@ -2,7 +2,7 @@
 
 > Cryptographic signing for Nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/gungnir.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/gungnir.html)
 
 [Repository](https://github.com/planety/gungnir) · [Manifest](https://github.com/planety/gungnir/blob/HEAD/gungnir.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gungnir](https://nimble.eu.org/pkg/gungnir.md) | Selected | — | >= 1.0.0 | BSD-3-Clause | 2020-02-14 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [kview](https://nimble.eu.org/pkg/kview.md) | #web | v0.1.2 | >= 1.0.0 | BSD-3-Clause | 2020-02-22 | 0
 [kairos](https://nimble.eu.org/pkg/kairos.md) | #web | v0.1.1 | >= 2.2.0 | MIT | 2026-05-13 | 0
 

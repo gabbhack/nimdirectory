@@ -2,7 +2,7 @@
 
 > A package that manages background tasks on a schedule
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/taskman.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/taskman.html)
 
 [Repository](https://github.com/ire4ever1190/taskman) · [Manifest](https://github.com/ire4ever1190/taskman/blob/HEAD/taskman.nimble) · [External documentation](https://tempdocs.netlify.app/taskman/stable)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [taskman](https://nimble.eu.org/pkg/taskman.md) | Selected | — | >= 2.2.4 | MIT | 2026-11-19 | 0
-[metronome](https://nimble.eu.org/pkg/metronome.md) | #scheduler | v0.5.2 | >= 2.2.10 | MIT | 2026-10-26 | 0
+[metronome](https://nimble.eu.org/pkg/metronome.md) | #scheduler | v0.5.2 | >= 2.2.10 | MIT | 2026-12-30 | 1
 [schedules](https://nimble.eu.org/pkg/schedules.md) | #scheduler | v0.2.0 | >= 1.0.0 | MIT | 2021-07-23 | 1
 [refresher](https://nimble.eu.org/pkg/refresher.md) | #scheduler | — | >= 2.0.0 | MIT | — | 0
 

@@ -2,7 +2,7 @@
 
 > A CSS preprocessor. Alternative to SassC and DartSass
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/bowdy.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/bowdy.html)
 
 [Repository](https://github.com/openpeeps/bowdy) · [Manifest](https://github.com/openpeeps/bowdy/blob/HEAD/bowdy.nimble)
 

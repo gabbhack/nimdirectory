@@ -83,158 +83,158 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>33</small></li><li><a href="#kind-template">Templates</a><small>2</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/ioselects/ioselectors_kqueue</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim">View source ↗</a></p>
+    <article><h1>chronos/ioselects/ioselectors_kqueue</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-294962b1d3c7">
-        <div><a href="#s-294962b1d3c7">Selector</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L34">Source ↗</a></div>
+        <div><a href="#s-294962b1d3c7">Selector</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L34">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Selector</span>[T] = <span class="hljs-keyword">ref</span> <span class="hljs-type">SelectorImpl</span>[T]</code></pre>
         
       </div><div class="docs-entry" id="s-304418531149">
-        <div><a href="#s-304418531149">SelectEvent</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L40">Source ↗</a></div>
+        <div><a href="#s-304418531149">SelectEvent</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L40">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SelectEvent</span> = <span class="hljs-keyword">ptr</span> <span class="hljs-type">SelectEventImpl</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>33</small></h2>
       <div class="docs-entry" id="s-08d10114af48">
-        <div><a href="#s-08d10114af48">new</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L108">Source ↗</a></div>
+        <div><a href="#s-08d10114af48">new</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L108">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> new(t: typedesc[<span class="hljs-type">Selector</span>], T: typedesc): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">Selector</span>[T]]</code></pre>
         
       </div><div class="docs-entry" id="s-13a6c7df93fa">
-        <div><a href="#s-13a6c7df93fa">isEmpty</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L125">Source ↗</a></div>
+        <div><a href="#s-13a6c7df93fa">isEmpty</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L125">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isEmpty[T](s: <span class="hljs-type">Selector</span>[T]): <span class="hljs-type">bool</span></code></pre>
         <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> when no descriptor is registered in the selector.</div>
       </div><div class="docs-entry" id="s-8b3a3a8e300f">
-        <div><a href="#s-8b3a3a8e300f">close2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L129">Source ↗</a></div>
+        <div><a href="#s-8b3a3a8e300f">close2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L129">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> close2[T](s: <span class="hljs-type">Selector</span>[T]): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">void</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-a59139807a4d">
-        <div><a href="#s-a59139807a4d">new</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L138">Source ↗</a></div>
+        <div><a href="#s-a59139807a4d">new</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L138">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> new(t: typedesc[<span class="hljs-type">SelectEvent</span>]): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">SelectEvent</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-201c5d0f94c9">
-        <div><a href="#s-201c5d0f94c9">trigger2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L168">Source ↗</a></div>
+        <div><a href="#s-201c5d0f94c9">trigger2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L168">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> trigger2(event: <span class="hljs-type">SelectEvent</span>): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">void</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-c455d8c82da8">
-        <div><a href="#s-c455d8c82da8">close2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L178">Source ↗</a></div>
+        <div><a href="#s-c455d8c82da8">close2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L178">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> close2(ev: <span class="hljs-type">SelectEvent</span>): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">void</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-51ca6145cbdf">
-        <div><a href="#s-51ca6145cbdf">registerHandle2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L201">Source ↗</a></div>
+        <div><a href="#s-51ca6145cbdf">registerHandle2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L201">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerHandle2[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">cint</span>, events: <span class="hljs-type">set</span>[<span class="hljs-type">Event</span>], data: T): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">void</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-487a5711d5c2">
-        <div><a href="#s-487a5711d5c2">updateHandle2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L224">Source ↗</a></div>
+        <div><a href="#s-487a5711d5c2">updateHandle2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L224">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> updateHandle2[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">cint</span>, events: <span class="hljs-type">set</span>[<span class="hljs-type">Event</span>]): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">void</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-ce716de011ad">
-        <div><a href="#s-ce716de011ad">registerTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L261">Source ↗</a></div>
+        <div><a href="#s-ce716de011ad">registerTimer</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L261">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerTimer[T](s: <span class="hljs-type">Selector</span>[T], timeout: <span class="hljs-type">int</span>, oneshot: <span class="hljs-type">bool</span>, data: T): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">cint</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-ca127cf1dc7d">
-        <div><a href="#s-ca127cf1dc7d">registerSignal</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L309">Source ↗</a></div>
+        <div><a href="#s-ca127cf1dc7d">registerSignal</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L309">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerSignal[T](s: <span class="hljs-type">Selector</span>[T], signal: <span class="hljs-type">int</span>, data: T): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">cint</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-4d79bd8fccd7">
-        <div><a href="#s-4d79bd8fccd7">registerProcess</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L351">Source ↗</a></div>
+        <div><a href="#s-4d79bd8fccd7">registerProcess</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L351">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerProcess[T](s: <span class="hljs-type">Selector</span>[T], pid: <span class="hljs-type">int</span>, data: T): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">cint</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-7010d9d70032">
-        <div><a href="#s-7010d9d70032">registerEvent2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L372">Source ↗</a></div>
+        <div><a href="#s-7010d9d70032">registerEvent2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L372">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerEvent2[T](s: <span class="hljs-type">Selector</span>[T], ev: <span class="hljs-type">SelectEvent</span>, data: T): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">cint</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-bd248b89d8a0">
-        <div><a href="#s-bd248b89d8a0">registerVnode2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L406">Source ↗</a></div>
+        <div><a href="#s-bd248b89d8a0">registerVnode2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L406">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerVnode2[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">cint</span>, events: <span class="hljs-type">set</span>[<span class="hljs-type">Event</span>], data: T): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">cint</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-4217546f5f04">
-        <div><a href="#s-4217546f5f04">unregister2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L425">Source ↗</a></div>
+        <div><a href="#s-4217546f5f04">unregister2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L425">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> unregister2[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">cint</span>): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">void</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-af1215471324">
-        <div><a href="#s-af1215471324">unregister2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L496">Source ↗</a></div>
+        <div><a href="#s-af1215471324">unregister2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L496">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> unregister2[T](s: <span class="hljs-type">Selector</span>[T], event: <span class="hljs-type">SelectEvent</span>): <span class="hljs-type">SelectResult</span>[<span class="hljs-type">void</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-f7e1b6f880bb">
-        <div><a href="#s-f7e1b6f880bb">selectInto2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L571">Source ↗</a></div>
+        <div><a href="#s-f7e1b6f880bb">selectInto2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L571">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> selectInto2[T](s: <span class="hljs-type">Selector</span>[T], timeout: <span class="hljs-type">int</span>, readyKeys: <span class="hljs-keyword">var</span> openArray[<span class="hljs-type">ReadyKey</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-306a6e2ab570">
-        <div><a href="#s-306a6e2ab570">select2</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L616">Source ↗</a></div>
+        <div><a href="#s-306a6e2ab570">select2</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L616">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> select2[T](s: <span class="hljs-type">Selector</span>[T], timeout: <span class="hljs-type">int</span>): <span class="hljs-type">Result</span>[<span class="hljs-type">seq</span>[<span class="hljs-type">ReadyKey</span>], <span class="hljs-type">OSErrorCode</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-0c721191976e">
-        <div><a href="#s-0c721191976e">newSelector</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L623">Source ↗</a></div>
+        <div><a href="#s-0c721191976e">newSelector</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L623">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newSelector[T](): owned(<span class="hljs-type">Selector</span>[T]) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-e0ac05ef808d">
-        <div><a href="#s-e0ac05ef808d">newSelectEvent</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L630">Source ↗</a></div>
+        <div><a href="#s-e0ac05ef808d">newSelectEvent</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L630">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newSelectEvent(): <span class="hljs-type">SelectEvent</span> <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-7d4a0c618f89">
-        <div><a href="#s-7d4a0c618f89">trigger</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L637">Source ↗</a></div>
+        <div><a href="#s-7d4a0c618f89">trigger</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L637">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> trigger(ev: <span class="hljs-type">SelectEvent</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-2c299bd56d98">
-        <div><a href="#s-2c299bd56d98">close</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L643">Source ↗</a></div>
+        <div><a href="#s-2c299bd56d98">close</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L643">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> close(ev: <span class="hljs-type">SelectEvent</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-05968983157d">
-        <div><a href="#s-05968983157d">registerHandle</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L649">Source ↗</a></div>
+        <div><a href="#s-05968983157d">registerHandle</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L649">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerHandle[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">cint</span> | <span class="hljs-type">SocketHandle</span>, events: <span class="hljs-type">set</span>[<span class="hljs-type">Event</span>], data: T) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-5bf8db7acc7e">
-        <div><a href="#s-5bf8db7acc7e">updateHandle</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L656">Source ↗</a></div>
+        <div><a href="#s-5bf8db7acc7e">updateHandle</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L656">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> updateHandle[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">cint</span> | <span class="hljs-type">SocketHandle</span>, events: <span class="hljs-type">set</span>[<span class="hljs-type">Event</span>]) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-9e5576d2257d">
-        <div><a href="#s-9e5576d2257d">registerEvent</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L663">Source ↗</a></div>
+        <div><a href="#s-9e5576d2257d">registerEvent</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L663">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerEvent[T](s: <span class="hljs-type">Selector</span>[T], ev: <span class="hljs-type">SelectEvent</span>, data: T) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-a309dbd6e661">
-        <div><a href="#s-a309dbd6e661">registerVnode</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L669">Source ↗</a></div>
+        <div><a href="#s-a309dbd6e661">registerVnode</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L669">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> registerVnode[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">cint</span>, events: <span class="hljs-type">set</span>[<span class="hljs-type">Event</span>], data: T) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-f9c51bc7a4f9">
-        <div><a href="#s-f9c51bc7a4f9">unregister</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L675">Source ↗</a></div>
+        <div><a href="#s-f9c51bc7a4f9">unregister</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L675">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> unregister[T](s: <span class="hljs-type">Selector</span>[T], event: <span class="hljs-type">SelectEvent</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-f2b8e041b0c8">
-        <div><a href="#s-f2b8e041b0c8">unregister</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L681">Source ↗</a></div>
+        <div><a href="#s-f2b8e041b0c8">unregister</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L681">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> unregister[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">cint</span>|<span class="hljs-type">SocketHandle</span>) <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-6debe4a5088e">
-        <div><a href="#s-6debe4a5088e">selectInto</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L687">Source ↗</a></div>
+        <div><a href="#s-6debe4a5088e">selectInto</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L687">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> selectInto[T](s: <span class="hljs-type">Selector</span>[T], timeout: <span class="hljs-type">int</span>, results: <span class="hljs-keyword">var</span> openArray[<span class="hljs-type">ReadyKey</span>]): <span class="hljs-type">int</span> <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-a2e70f12de17">
-        <div><a href="#s-a2e70f12de17">select</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L695">Source ↗</a></div>
+        <div><a href="#s-a2e70f12de17">select</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L695">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> select[T](s: <span class="hljs-type">Selector</span>[T], timeout: <span class="hljs-type">int</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">ReadyKey</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-85a550bfbb86">
-        <div><a href="#s-85a550bfbb86">close</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L702">Source ↗</a></div>
+        <div><a href="#s-85a550bfbb86">close</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L702">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> close[T](s: <span class="hljs-type">Selector</span>[T]) <span class="hljs-meta">{.raises: [IOSelectorsException].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-a1fdb01ab7d3">
-        <div><a href="#s-a1fdb01ab7d3">contains</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L707">Source ↗</a></div>
+        <div><a href="#s-a1fdb01ab7d3">contains</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L707">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> contains[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">SocketHandle</span>|<span class="hljs-type">cint</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-e4b4ee6e407d">
-        <div><a href="#s-e4b4ee6e407d">setData</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L710">Source ↗</a></div>
+        <div><a href="#s-e4b4ee6e407d">setData</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L710">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> setData[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">SocketHandle</span>|<span class="hljs-type">cint</span>, data: T): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-61358c2103e0">
-        <div><a href="#s-61358c2103e0">getFd</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L731">Source ↗</a></div>
+        <div><a href="#s-61358c2103e0">getFd</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L731">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getFd[T](s: <span class="hljs-type">Selector</span>[T]): <span class="hljs-type">cint</span></code></pre>
         
       </div></section><section id="kind-template"><h2>Templates <small>2</small></h2>
       <div class="docs-entry" id="s-9bc535723c6c">
-        <div><a href="#s-9bc535723c6c">withData</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L717">Source ↗</a></div>
+        <div><a href="#s-9bc535723c6c">withData</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L717">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> withData[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">SocketHandle</span>|<span class="hljs-type">cint</span>, value, body: untyped)</code></pre>
         
       </div><div class="docs-entry" id="s-e07c71db5f01">
-        <div><a href="#s-e07c71db5f01">withData</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/ioselects/ioselectors_kqueue.nim#L723">Source ↗</a></div>
+        <div><a href="#s-e07c71db5f01">withData</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/ioselects/ioselectors_kqueue.nim#L723">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> withData[T](s: <span class="hljs-type">Selector</span>[T], fd: <span class="hljs-type">SocketHandle</span>|<span class="hljs-type">cint</span>, value, body1, body2: untyped)</code></pre>
         
       </div></section>
@@ -242,7 +242,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

@@ -1,6 +1,6 @@
 # parser packages
 
-114 packages · 21 active GitHub repositories in 90 days · 2026-12-30 UTC
+114 packages · 20 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 

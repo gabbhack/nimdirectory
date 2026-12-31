@@ -2,7 +2,7 @@
 
 > Fast, multi-threaded recursive text and regex file searcher
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/goldie.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/goldie.html)
 
 [Repository](https://github.com/Merkoba/Goldie) · [Manifest](https://github.com/Merkoba/Goldie/blob/HEAD/goldie.nimble) · [Website](https://github.com/madprops/goldie)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [goldie](https://nimble.eu.org/pkg/goldie.md) | Selected | 0.8.0 | >= 2.0.0 | GPL-3.0-only | 2026-12-07 | 0
-[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 60
+[regex](https://nimble.eu.org/pkg/regex.md) | #regex | v0.27.0 | >= 1.6.0 | MIT | 2026-10-12 | 59
 [shirabe](https://nimble.eu.org/pkg/shirabe.md) | #search | v0.3.0 | >= 2.0.10 | MIT | 2026-12-19 | 1
 [tinyre](https://nimble.eu.org/pkg/tinyre.md) | #regex | — | >= 2.0.0 | MIT | 2026-07-31 | 3
 

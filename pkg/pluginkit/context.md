@@ -2,7 +2,7 @@
 
 > Create and manage plugins in a modular way
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/pluginkit.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/pluginkit.html)
 
 [Repository](https://github.com/openpeeps/pluginkit) · [Manifest](https://github.com/openpeeps/pluginkit/blob/HEAD/pluginkit.nimble)
 

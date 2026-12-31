@@ -1,6 +1,6 @@
 # unicode packages
 
-29 packages · 11 active GitHub repositories in 90 days · 2026-12-30 UTC
+32 packages · 12 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -28,6 +28,9 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [terminal\_deck](https://nimble.eu.org/pkg/terminal_deck.md): Meta package for eight pure-Nim terminal libraries: styling, screen control, status displays, tables, layouts, graphs, prompts, and widgets. · stable v0.1.0 · Nim >= 2.2.0
 - [terminal\_status](https://nimble.eu.org/pkg/terminal_status.md): Pure-Nim terminal spinners, single and multi-progress bars, and task step-trackers. · stable v0.1.2 · Nim >= 2.0.0
 - [terminal\_widgets](https://nimble.eu.org/pkg/terminal_widgets.md): Pure-Nim persistent, composable terminal controls and focus handling · stable v0.2.0 · Nim >= 2.0.0
+- [translateEscape](https://nimble.eu.org/pkg/translateEscape.md): A escape-character translator for string literals, in Python format · Nim > 2.0.8
+- [unicode\_case](https://nimble.eu.org/pkg/unicode_case.md): routines of unicode case like casefold · Nim >= 2.0.8
+- [unicode\_space\_decimal](https://nimble.eu.org/pkg/unicode_space_decimal.md): part of unicodedata, for spaces and decimals · Nim >= 2.0.8
 - [nimterm](https://nimble.eu.org/pkg/nimterm.md): Terminal UI primitives for Nim applications
 - [strunicode](https://nimble.eu.org/pkg/strunicode.md): Swift-like unicode string handling (archived) · stable v0.8.0 · Nim >= 0.19.0
 - [latinize](https://nimble.eu.org/pkg/latinize.md): Convert accents (diacritics) from strings to latin characters. (archived) · stable v0.1 · Nim >= 1.4.0

@@ -2,7 +2,7 @@
 
 > Asynchronous MySQL connector written in pure Nim
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/asyncmysql.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/asyncmysql.html)
 
 [Repository](https://github.com/tulayang/asyncmysql) · [Manifest](https://github.com/tulayang/asyncmysql/blob/HEAD/asyncmysql.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [asyncmysql](https://nimble.eu.org/pkg/asyncmysql.md) | Selected | 0.4.3 | >= 0.17.0 | MIT | 2020-10-10 | 0
-[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
+[chronos](https://nimble.eu.org/pkg/chronos.md) | #async | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [amysql](https://nimble.eu.org/pkg/amysql.md) | #mysql | v0.8.0 | >= 1.3.1 | MIT | 2026-12-06 | 0
 [asyncpg](https://nimble.eu.org/pkg/asyncpg.md) | #async | — | >= 0.16.0 | MIT | 2020-08-11 | 0
 

@@ -2,7 +2,7 @@
 
 > Test runner with file monitoring and desktop notification capabilities
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/testrunner.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/testrunner.html)
 
 **Archived repository.**
 

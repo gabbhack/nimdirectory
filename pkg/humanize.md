@@ -2,7 +2,7 @@
 
 > Human-readable formatting of numbers, file sizes, times, durations, and lists. Locales: en, ar, de, es, fr, it, ru, zh
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/humanize.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/humanize.html)
 
 [Repository](https://github.com/akvilary/humanize) · [Manifest](https://github.com/akvilary/humanize/blob/HEAD/humanize.nimble)
 

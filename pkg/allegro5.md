@@ -2,7 +2,7 @@
 
 > Wrapper for Allegro version 5.X
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/allegro5.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/allegro5.html)
 
 [Repository](https://github.com/fowlmouth/allegro5)
 

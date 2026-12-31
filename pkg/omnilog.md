@@ -2,7 +2,7 @@
 
 > Advanced logging library for Nim with structured logging, formatters, filters and writers.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/omnilog.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/omnilog.html)
 
 [Repository](https://github.com/nim-appkit/omnilog) · [Manifest](https://github.com/nim-appkit/omnilog/blob/HEAD/omnilog.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [omnilog](https://nimble.eu.org/pkg/omnilog.md) | Selected | — | — | LGPLv3 | 2015-12-01 | 0
-[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.4 | >= 2.0.16 | Apache-2.0 | 2026-10-19 | 26
+[chronicles](https://nimble.eu.org/pkg/chronicles.md) | #logging | v0.12.5 | >= 2.0.16 | Apache-2.0 | 2026-12-30 | 26
 [logit](https://nimble.eu.org/pkg/logit.md) | #logging | — | >= 1.6.14 | Zlib | 2026-08-11 | 0
 [chroniclers](https://nimble.eu.org/pkg/chroniclers.md) | #logging | — | >= 2.0.0 | BSD-2-Clause | 2026-09-23 | 3
 

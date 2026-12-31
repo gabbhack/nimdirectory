@@ -1,6 +1,6 @@
 # css packages
 
-18 packages · 6 active GitHub repositories in 90 days · 2026-12-30 UTC
+17 packages · 5 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -18,7 +18,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [css](https://nimble.eu.org/pkg/css.md): CSS parser and validator · Nim >= 1.0.0
 - [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md): A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti… (Nimony)
 - [websitegenerator](https://nimble.eu.org/pkg/websitegenerator.md): Static html and css generator. · stable 2.5.3 · Nim >= 2.0.0
-- [shapeshifter-nim](https://nimble.eu.org/pkg/shapeshifter-nim.md): Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies. · stable v0.5.4 · Nim >= 2.4.2
 - [cattag](https://nimble.eu.org/pkg/cattag.md): A static HTML/XML and CSS generator from Nim code. · Nim >= 2.2.2
 - [nimony\~aoughwl\~web](https://nimble.eu.org/pkg/nimony~aoughwl~web.md): HTML + validated CSS in one nimony block: a declarative DSL that builds a typed HTML tree and inline-validates every style declaration against the MDN grammar, lowering each style block to a single s… (Nimony)
 - [nimaterial](https://nimble.eu.org/pkg/nimaterial.md): nimaterial is a CSS output library based on material design. (archived) · Nim >= 1.0.6

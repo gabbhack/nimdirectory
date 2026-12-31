@@ -1,6 +1,6 @@
 # sdl3 packages
 
-10 packages · 7 active GitHub repositories in 90 days · 2026-12-30 UTC
+9 packages · 6 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -12,5 +12,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [sdl3\_nim](https://nimble.eu.org/pkg/sdl3_nim.md): SDL3 warpper for Nim language · Nim >= 2.0.16
 - [sdl3](https://nimble.eu.org/pkg/sdl3.md): Official SDL3 wrapper. · Nim >= 2.2.0
 - [nim2d](https://nimble.eu.org/pkg/nim2d.md): 2d game engine for Nim, inspired by Love2d (SDL3 / SDL\_GPU) · Nim >= 2.0.0
-- [clay\_board\_style\_system](https://nimble.eu.org/pkg/clay_board_style_system.md): A CSS-inspired primitive engine for native GUI toolkits. · stable v0.10.0 · Nim >= 2.2.0
 - [fig](https://nimble.eu.org/pkg/fig.md): Native 2D development library for Nim with UI and GPU compute. · Nim >= 2.0.0

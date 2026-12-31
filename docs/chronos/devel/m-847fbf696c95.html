@@ -83,45 +83,45 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-type">Types</a><small>8</small></li><li><a href="#kind-template">Templates</a><small>3</small></li><li><a href="#kind-proc">Procedures</a><small>26</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/asyncproc</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim">View source ↗</a></p>
+    <article><h1>chronos/asyncproc</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-c7cb7ec4698e">
-        <div><a href="#s-c7cb7ec4698e">AsyncProcessTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L23">Source ↗</a></div>
+        <div><a href="#s-c7cb7ec4698e">AsyncProcessTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">AsyncProcessTrackerName</span> = <span class="hljs-string">&quot;async.process&quot;</span></code></pre>
         <div class="docs-description">AsyncProcess leaks tracker name</div>
       </div></section><section id="kind-type"><h2>Types <small>8</small></h2>
       <div class="docs-entry" id="s-b9250b4b642e">
-        <div><a href="#s-b9250b4b642e">AsyncProcessError</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L27">Source ↗</a></div>
+        <div><a href="#s-b9250b4b642e">AsyncProcessError</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncProcessError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">AsyncError</span></code></pre>
         
       </div><div class="docs-entry" id="s-f352eed0693a">
-        <div><a href="#s-f352eed0693a">AsyncProcessTimeoutError</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L28">Source ↗</a></div>
+        <div><a href="#s-f352eed0693a">AsyncProcessTimeoutError</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L28">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncProcessTimeoutError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">AsyncProcessError</span></code></pre>
         
       </div><div class="docs-entry" id="s-870e9ab4c48c">
-        <div><a href="#s-870e9ab4c48c">AsyncProcessResult</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L30">Source ↗</a></div>
+        <div><a href="#s-870e9ab4c48c">AsyncProcessResult</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L30">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncProcessResult</span>[T] = <span class="hljs-type">Result</span>[T, <span class="hljs-type">OSErrorCode</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-b16f40eb018f">
-        <div><a href="#s-b16f40eb018f">AsyncProcessOption</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L32">Source ↗</a></div>
+        <div><a href="#s-b16f40eb018f">AsyncProcessOption</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L32">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncProcessOption</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-06de5f92c957">
-        <div><a href="#s-06de5f92c957">ProcessStreamHandle</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L50">Source ↗</a></div>
+        <div><a href="#s-06de5f92c957">ProcessStreamHandle</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ProcessStreamHandle</span> = <span class="hljs-keyword">object</span></code></pre>
         
       </div><div class="docs-entry" id="s-be203e11afa9">
-        <div><a href="#s-be203e11afa9">AsyncProcess</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L90">Source ↗</a></div>
+        <div><a href="#s-be203e11afa9">AsyncProcess</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L90">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncProcess</span> = <span class="hljs-keyword">object</span></code></pre>
         
       </div><div class="docs-entry" id="s-d1527788f839">
-        <div><a href="#s-d1527788f839">AsyncProcessRef</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L104">Source ↗</a></div>
+        <div><a href="#s-d1527788f839">AsyncProcessRef</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L104">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncProcessRef</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">AsyncProcessImpl</span></code></pre>
         
       </div><div class="docs-entry" id="s-9a1beac1eb01">
-        <div><a href="#s-9a1beac1eb01">CommandExResponse</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L106">Source ↗</a></div>
+        <div><a href="#s-9a1beac1eb01">CommandExResponse</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L106">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CommandExResponse</span> = <span class="hljs-keyword">object</span>
   stdOutput*: <span class="hljs-type">string</span>
   stdError*: <span class="hljs-type">string</span>
@@ -129,120 +129,120 @@
         
       </div></section><section id="kind-template"><h2>Templates <small>3</small></h2>
       <div class="docs-entry" id="s-a6e4ef2c92e9">
-        <div><a href="#s-a6e4ef2c92e9">Pipe</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L114">Source ↗</a></div>
+        <div><a href="#s-a6e4ef2c92e9">Pipe</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L114">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> <span class="hljs-type">Pipe</span>(t: typedesc[<span class="hljs-type">AsyncProcess</span>]): <span class="hljs-type">ProcessStreamHandle</span></code></pre>
         
       </div><div class="docs-entry" id="s-d2be4c41870f">
-        <div><a href="#s-d2be4c41870f">pipesPresent</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L287">Source ↗</a></div>
+        <div><a href="#s-d2be4c41870f">pipesPresent</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L287">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> pipesPresent(pipes: <span class="hljs-type">AsyncProcessPipes</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-180725456d33">
-        <div><a href="#s-180725456d33">processId</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1364">Source ↗</a></div>
+        <div><a href="#s-180725456d33">processId</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1364">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> processId(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">int</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>26</small></h2>
       <div class="docs-entry" id="s-7ca8288ad362">
-        <div><a href="#s-7ca8288ad362">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L117">Source ↗</a></div>
+        <div><a href="#s-7ca8288ad362">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L117">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">AsyncFD</span>], handle: <span class="hljs-type">ProcessStreamHandle</span>): <span class="hljs-type">AsyncFD</span></code></pre>
         
       </div><div class="docs-entry" id="s-d947245920ea">
-        <div><a href="#s-d947245920ea">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L134">Source ↗</a></div>
+        <div><a href="#s-d947245920ea">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L134">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">AsyncStreamHolder</span>], handle: <span class="hljs-type">AsyncStreamReader</span>, baseFlags: <span class="hljs-type">set</span>[<span class="hljs-type">StreamHolderFlag</span>] = {}): <span class="hljs-type">AsyncStreamHolder</span></code></pre>
         
       </div><div class="docs-entry" id="s-55985c3f3848">
-        <div><a href="#s-55985c3f3848">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L138">Source ↗</a></div>
+        <div><a href="#s-55985c3f3848">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L138">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">AsyncStreamHolder</span>], handle: <span class="hljs-type">AsyncStreamWriter</span>, baseFlags: <span class="hljs-type">set</span>[<span class="hljs-type">StreamHolderFlag</span>] = {}): <span class="hljs-type">AsyncStreamHolder</span></code></pre>
         
       </div><div class="docs-entry" id="s-ec3184d1bf92">
-        <div><a href="#s-ec3184d1bf92">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L142">Source ↗</a></div>
+        <div><a href="#s-ec3184d1bf92">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L142">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">AsyncStreamHolder</span>]): <span class="hljs-type">AsyncStreamHolder</span></code></pre>
         
       </div><div class="docs-entry" id="s-ae372c52b919">
-        <div><a href="#s-ae372c52b919">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L145">Source ↗</a></div>
+        <div><a href="#s-ae372c52b919">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L145">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">AsyncStreamHolder</span>], handle: <span class="hljs-type">ProcessStreamHandle</span>, kind: <span class="hljs-type">StreamKind</span>, baseFlags: <span class="hljs-type">set</span>[<span class="hljs-type">StreamHolderFlag</span>] = {}</code></pre>
         
       </div><div class="docs-entry" id="s-d03711ba865b">
-        <div><a href="#s-d03711ba865b">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L194">Source ↗</a></div>
+        <div><a href="#s-d03711ba865b">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L194">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">ProcessStreamHandle</span>]): <span class="hljs-type">ProcessStreamHandle</span></code></pre>
         
       </div><div class="docs-entry" id="s-bd18841fdb8f">
-        <div><a href="#s-bd18841fdb8f">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L197">Source ↗</a></div>
+        <div><a href="#s-bd18841fdb8f">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L197">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">ProcessStreamHandle</span>], handle: <span class="hljs-type">AsyncFD</span>): <span class="hljs-type">ProcessStreamHandle</span></code></pre>
         
       </div><div class="docs-entry" id="s-984893368074">
-        <div><a href="#s-984893368074">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L201">Source ↗</a></div>
+        <div><a href="#s-984893368074">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L201">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">ProcessStreamHandle</span>], transp: <span class="hljs-type">StreamTransport</span>): <span class="hljs-type">ProcessStreamHandle</span></code></pre>
         
       </div><div class="docs-entry" id="s-afc691e7d663">
-        <div><a href="#s-afc691e7d663">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L207">Source ↗</a></div>
+        <div><a href="#s-afc691e7d663">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L207">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">ProcessStreamHandle</span>], reader: <span class="hljs-type">AsyncStreamReader</span>): <span class="hljs-type">ProcessStreamHandle</span></code></pre>
         
       </div><div class="docs-entry" id="s-b33406002560">
-        <div><a href="#s-b33406002560">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L212">Source ↗</a></div>
+        <div><a href="#s-b33406002560">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L212">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">ProcessStreamHandle</span>], writer: <span class="hljs-type">AsyncStreamWriter</span>): <span class="hljs-type">ProcessStreamHandle</span></code></pre>
         
       </div><div class="docs-entry" id="s-a21cb6b30b21">
-        <div><a href="#s-a21cb6b30b21">isEmpty</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L217">Source ↗</a></div>
+        <div><a href="#s-a21cb6b30b21">isEmpty</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L217">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> isEmpty(handle: <span class="hljs-type">ProcessStreamHandle</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-b3a1be086742">
-        <div><a href="#s-b3a1be086742">suspend</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L220">Source ↗</a></div>
+        <div><a href="#s-b3a1be086742">suspend</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L220">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> suspend(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncProcessResult</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.apforward.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-d765a736533c">
-        <div><a href="#s-d765a736533c">resume</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L221">Source ↗</a></div>
+        <div><a href="#s-d765a736533c">resume</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L221">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> resume(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncProcessResult</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.apforward.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-719b340a9dbd">
-        <div><a href="#s-719b340a9dbd">terminate</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L222">Source ↗</a></div>
+        <div><a href="#s-719b340a9dbd">terminate</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L222">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> terminate(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncProcessResult</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.apforward.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-afe33234349d">
-        <div><a href="#s-afe33234349d">kill</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L223">Source ↗</a></div>
+        <div><a href="#s-afe33234349d">kill</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L223">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> kill(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncProcessResult</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.apforward.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-8af46d2e5f2a">
-        <div><a href="#s-8af46d2e5f2a">running</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L224">Source ↗</a></div>
+        <div><a href="#s-8af46d2e5f2a">running</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L224">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> running(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncProcessResult</span>[<span class="hljs-type">bool</span>] <span class="hljs-meta">{.apforward.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-1fdb51730fac">
-        <div><a href="#s-1fdb51730fac">peekExitCode</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L225">Source ↗</a></div>
+        <div><a href="#s-1fdb51730fac">peekExitCode</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L225">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> peekExitCode(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncProcessResult</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.apforward.}</span></code></pre>
         
       </div><div class="docs-entry" id="s-cff36cae4910">
-        <div><a href="#s-cff36cae4910">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1283">Source ↗</a></div>
+        <div><a href="#s-cff36cae4910">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1283">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closeWait(p: <span class="hljs-type">AsyncProcessRef</span>) <span class="hljs-meta">{.async: (raises: []).}</span></code></pre>
         
       </div><div class="docs-entry" id="s-1d06d7f83b89">
-        <div><a href="#s-1d06d7f83b89">stdinStream</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1291">Source ↗</a></div>
+        <div><a href="#s-1d06d7f83b89">stdinStream</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1291">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> stdinStream(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncStreamWriter</span></code></pre>
         <div class="docs-description">Returns STDIN async stream associated with process <code>p</code>.</div>
       </div><div class="docs-entry" id="s-685909f0acec">
-        <div><a href="#s-685909f0acec">stdoutStream</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1297">Source ↗</a></div>
+        <div><a href="#s-685909f0acec">stdoutStream</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1297">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> stdoutStream(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncStreamReader</span></code></pre>
         <div class="docs-description">Returns STDOUT async stream associated with process <code>p</code>.</div>
       </div><div class="docs-entry" id="s-341901b032f9">
-        <div><a href="#s-341901b032f9">stderrStream</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1303">Source ↗</a></div>
+        <div><a href="#s-341901b032f9">stderrStream</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1303">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> stderrStream(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">AsyncStreamReader</span></code></pre>
         <div class="docs-description">Returns STDERR async stream associated with process <code>p</code>.</div>
       </div><div class="docs-entry" id="s-c90bcd238081">
-        <div><a href="#s-c90bcd238081">execCommand</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1309">Source ↗</a></div>
+        <div><a href="#s-c90bcd238081">execCommand</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1309">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> execCommand(command: <span class="hljs-type">string</span>, options = {<span class="hljs-type">AsyncProcessOption</span>.<span class="hljs-type">EvalCommand</span>}, timeout = <span class="hljs-type">InfiniteDuration</span></code></pre>
         
       </div><div class="docs-entry" id="s-7b054bb5f867">
-        <div><a href="#s-7b054bb5f867">execCommandEx</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1325">Source ↗</a></div>
+        <div><a href="#s-7b054bb5f867">execCommandEx</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1325">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> execCommandEx(command: <span class="hljs-type">string</span>, options = {<span class="hljs-type">AsyncProcessOption</span>.<span class="hljs-type">EvalCommand</span>}, timeout = <span class="hljs-type">InfiniteDuration</span></code></pre>
         
       </div><div class="docs-entry" id="s-609ff3851a77">
-        <div><a href="#s-609ff3851a77">pid</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1360">Source ↗</a></div>
+        <div><a href="#s-609ff3851a77">pid</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1360">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> pid(p: <span class="hljs-type">AsyncProcessRef</span>): <span class="hljs-type">int</span></code></pre>
         <div class="docs-description">Returns process <code>p</code> unique process identifier.</div>
       </div><div class="docs-entry" id="s-a9ac53b0629b">
-        <div><a href="#s-a9ac53b0629b">killAndWaitForExit</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1366">Source ↗</a></div>
+        <div><a href="#s-a9ac53b0629b">killAndWaitForExit</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1366">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> killAndWaitForExit(p: <span class="hljs-type">AsyncProcessRef</span>, timeout = <span class="hljs-type">InfiniteDuration</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div><div class="docs-entry" id="s-c657a5a3415e">
-        <div><a href="#s-c657a5a3415e">terminateAndWaitForExit</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/asyncproc.nim#L1384">Source ↗</a></div>
+        <div><a href="#s-c657a5a3415e">terminateAndWaitForExit</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/asyncproc.nim#L1384">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> terminateAndWaitForExit(p: <span class="hljs-type">AsyncProcessRef</span>, timeout = <span class="hljs-type">InfiniteDuration</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.</span></code></pre>
         
       </div></section>
@@ -250,7 +250,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

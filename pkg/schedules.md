@@ -2,7 +2,7 @@
 
 > A Nim scheduler library that lets you kick off jobs at regular intervals.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/schedules.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/schedules.html)
 
 [Repository](https://github.com/soasme/nim-schedules) · [Manifest](https://github.com/soasme/nim-schedules/blob/HEAD/schedules.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [schedules](https://nimble.eu.org/pkg/schedules.md) | Selected | v0.2.0 | >= 1.0.0 | MIT | 2021-07-23 | 1
-[metronome](https://nimble.eu.org/pkg/metronome.md) | #scheduler | v0.5.2 | >= 2.2.10 | MIT | 2026-10-26 | 0
+[metronome](https://nimble.eu.org/pkg/metronome.md) | #scheduler | v0.5.2 | >= 2.2.10 | MIT | 2026-12-30 | 1
 [taskman](https://nimble.eu.org/pkg/taskman.md) | #scheduler | — | >= 2.2.4 | MIT | 2026-11-19 | 0
 [taskqueue](https://nimble.eu.org/pkg/taskqueue.md) | #scheduler | 0.1.1 | >= 1.2.0 | MIT | 2020-11-13 | 0
 

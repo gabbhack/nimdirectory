@@ -2,7 +2,7 @@
 
 > Declarative packets system for serializing/deserializing and marshalling
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/packets.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/packets.html)
 
 [Repository](https://github.com/Q-Master/packets.nim) · [Manifest](https://github.com/Q-Master/packets.nim/blob/HEAD/packets.nimble)
 

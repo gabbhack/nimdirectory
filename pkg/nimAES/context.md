@@ -2,7 +2,7 @@
 
 > Advanced Encryption Standard, Rijndael Algorithm
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimAES.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimAES.html)
 
 [Repository](https://github.com/jangko/nimAES) · [Manifest](https://github.com/jangko/nimAES/blob/HEAD/nimAES.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimAES](https://nimble.eu.org/pkg/nimAES.md) | Selected | — | — | MIT | 2022-08-09 | 1
-[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 47
+[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 48
 [nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #crypto | — | >= 2.2.10 | MIT | 2026-12-28 | 15
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #crypto | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1
 

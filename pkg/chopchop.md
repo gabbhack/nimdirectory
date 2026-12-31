@@ -2,7 +2,7 @@
 
 > High-level browser automation library around Chrome DevTools Protocol
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/chopchop.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/chopchop.html)
 
 [Repository](https://github.com/openpeeps/chopchop) · [Manifest](https://github.com/openpeeps/chopchop/blob/HEAD/chopchop.nimble) · [Website](https://github.com/georgelemon/chopchop)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [chopchop](https://nimble.eu.org/pkg/chopchop.md) | Selected | — | >= 2.2.0 | MIT | 2026-09-29 | 1
-[karax](https://nimble.eu.org/pkg/karax.md) | #browser | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 14
+[karax](https://nimble.eu.org/pkg/karax.md) | #browser | 1.6.0 | >= 0.18.0 | MIT | 2026-12-03 | 15
 [webui](https://nimble.eu.org/pkg/webui.md) | #browser | 2.4.2 | >= 1.2.0 | MIT | 2026-12-11 | 0
 [chronim](https://nimble.eu.org/pkg/chronim.md) | #automation | — | >= 2.0.0 | MIT | 2025-07-28 | 0
 

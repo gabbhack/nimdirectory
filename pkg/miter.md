@@ -2,7 +2,7 @@
 
 > Ratio calculator on your terminal
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/miter.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/miter.html)
 
 [Repository](https://github.com/rafmst/miter)
 

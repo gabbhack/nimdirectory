@@ -2,7 +2,7 @@
 
 > A Jester web plugin that embeds key information into a JSON object.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/jesterjson.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jesterjson.html)
 
 [Repository](https://github.com/JohnAD/jesterjson) · [Manifest](https://github.com/JohnAD/jesterjson/blob/HEAD/jesterjson.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jesterjson](https://nimble.eu.org/pkg/jesterjson.md) | Selected | v1.0.1 | >= 1.0.0 | MIT | 2020-06-14 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #web | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [jester](https://nimble.eu.org/pkg/jester.md) | #web | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 [jestercookiemsgs](https://nimble.eu.org/pkg/jestercookiemsgs.md) | #web | v1.0.1 | >= 1.2.0 | MIT | 2020-06-13 | 0
 

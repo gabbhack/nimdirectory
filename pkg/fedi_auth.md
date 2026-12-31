@@ -2,7 +2,7 @@
 
 > A basic library to authenticate to fediverse instances
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/fedi_auth.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/fedi_auth.html)
 
 [Repository](https://codeberg.org/pswilde/fedi_auth) · [Manifest](https://codeberg.org/pswilde/fedi_auth/src/branch/main/fedi_auth.nimble)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install fedi_auth` · Atlas: `atlas use fedi_auth`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.1.1
-- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 1.6.0
 - Documentation: unavailable
 

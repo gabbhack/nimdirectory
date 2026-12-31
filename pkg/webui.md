@@ -2,7 +2,7 @@
 
 > Nim wrapper for WebUI
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/webui.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/webui.html)
 
 [Repository](https://github.com/webui-dev/nim-webui) · [Manifest](https://github.com/webui-dev/nim-webui/blob/HEAD/webui.nimble) · [Website](https://webui.me/) · [External documentation](https://webui.me/docs)
 

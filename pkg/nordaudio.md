@@ -2,7 +2,7 @@
 
 > A small wrapper around PortAudio for cross-platform audio IO.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nordaudio.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nordaudio.html)
 
 [Repository](https://github.com/Psirus/nordaudio) · [Manifest](https://github.com/Psirus/nordaudio/blob/HEAD/nordaudio.nimble)
 

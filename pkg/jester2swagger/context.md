@@ -2,7 +2,7 @@
 
 > Converts a file with Jester routes to Swagger JSON which can be imported in Postman.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/jester2swagger.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jester2swagger.html)
 
 [Repository](https://github.com/ThomasTJdev/jester2swagger) · [Manifest](https://github.com/ThomasTJdev/jester2swagger/blob/HEAD/jester2swagger.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jester2swagger](https://nimble.eu.org/pkg/jester2swagger.md) | Selected | — | >= 1.4.8 | MIT | 2021-11-27 | 0
-[prologue](https://nimble.eu.org/pkg/prologue.md) | #jester | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 4
+[prologue](https://nimble.eu.org/pkg/prologue.md) | #jester | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 [gen](https://nimble.eu.org/pkg/gen.md) | #jester | — | >= 1.0.2 | MIT | 2020-02-20 | 0
 [sarcophagus](https://nimble.eu.org/pkg/sarcophagus.md) | #swagger | — | >= 2.0.0 | Apache-2.0 | 2026-09-10 | 0
 

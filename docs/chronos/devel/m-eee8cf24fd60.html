@@ -83,38 +83,38 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>12</small></li><li><a href="#kind-proc">Procedures</a><small>1</small></li><li><a href="#kind-template">Templates</a><small>5</small></li><li><a href="#kind-func">Functions</a><small>10</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/futures</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim">View source ↗</a></p>
+    <article><h1>chronos/futures</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>12</small></h2>
       <div class="docs-entry" id="s-3207dbb85ff2">
-        <div><a href="#s-3207dbb85ff2">LocationKind</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L21">Source ↗</a></div>
+        <div><a href="#s-3207dbb85ff2">LocationKind</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L21">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LocationKind</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-0b4d2cec956a">
-        <div><a href="#s-0b4d2cec956a">CallbackFunc</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L27">Source ↗</a></div>
+        <div><a href="#s-0b4d2cec956a">CallbackFunc</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CallbackFunc</span> = <span class="hljs-keyword">proc</span> (arg: <span class="hljs-type">pointer</span>) <span class="hljs-meta">{.gcsafe, raises: [].}</span></code></pre>
         
       </div><div class="docs-entry" id="s-52d377259340">
-        <div><a href="#s-52d377259340">InternalAsyncCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L30">Source ↗</a></div>
+        <div><a href="#s-52d377259340">InternalAsyncCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L30">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">InternalAsyncCallback</span> = <span class="hljs-keyword">object</span>
   function*: <span class="hljs-type">CallbackFunc</span>
   udata*: <span class="hljs-type">pointer</span></code></pre>
         
       </div><div class="docs-entry" id="s-a604be710aef">
-        <div><a href="#s-a604be710aef">FutureState</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L34">Source ↗</a></div>
+        <div><a href="#s-a604be710aef">FutureState</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L34">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureState</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-f8909aff070d">
-        <div><a href="#s-f8909aff070d">FutureFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L37">Source ↗</a></div>
+        <div><a href="#s-f8909aff070d">FutureFlag</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L37">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureFlag</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-cc61cd3958c5">
-        <div><a href="#s-cc61cd3958c5">FutureFlags</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L53">Source ↗</a></div>
+        <div><a href="#s-cc61cd3958c5">FutureFlags</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L53">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureFlags</span> = <span class="hljs-type">set</span>[<span class="hljs-type">FutureFlag</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-027d45a060d2">
-        <div><a href="#s-027d45a060d2">InternalFutureBase</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L55">Source ↗</a></div>
+        <div><a href="#s-027d45a060d2">InternalFutureBase</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L55">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">InternalFutureBase</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">RootObj</span>
   internalLocation*: <span class="hljs-type">array</span>[<span class="hljs-type">LocationKind</span>, <span class="hljs-keyword">ptr</span> <span class="hljs-type">SrcLoc</span>]
   internalCallback*: <span class="hljs-type">InternalAsyncCallback</span>
@@ -132,93 +132,93 @@
   internalPrev*: <span class="hljs-type">FutureBase</span></code></pre>
         
       </div><div class="docs-entry" id="s-c89fecfe6962">
-        <div><a href="#s-c89fecfe6962">FutureBase</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L86">Source ↗</a></div>
+        <div><a href="#s-c89fecfe6962">FutureBase</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L86">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureBase</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">InternalFutureBase</span></code></pre>
         <div class="docs-description">Untyped Future</div>
       </div><div class="docs-entry" id="s-9d868def5501">
-        <div><a href="#s-9d868def5501">Future</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L89">Source ↗</a></div>
+        <div><a href="#s-9d868def5501">Future</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L89">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Future</span>[T] = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">FutureBase</span>
   internalValue*: T</code></pre>
         <div class="docs-description">Typed future.</div>
       </div><div class="docs-entry" id="s-2a777efbadca">
-        <div><a href="#s-2a777efbadca">FutureDefect</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L93">Source ↗</a></div>
+        <div><a href="#s-2a777efbadca">FutureDefect</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L93">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureDefect</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Defect</span>
   cause*: <span class="hljs-type">FutureBase</span></code></pre>
         
       </div><div class="docs-entry" id="s-ee1dfe02eabb">
-        <div><a href="#s-ee1dfe02eabb">FutureError</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L96">Source ↗</a></div>
+        <div><a href="#s-ee1dfe02eabb">FutureError</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L96">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span>
   future*: <span class="hljs-type">FutureBase</span></code></pre>
         
       </div><div class="docs-entry" id="s-48b97510b467">
-        <div><a href="#s-48b97510b467">CancelledError</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L99">Source ↗</a></div>
+        <div><a href="#s-48b97510b467">CancelledError</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L99">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CancelledError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">FutureError</span></code></pre>
         <div class="docs-description">Exception raised when accessing the value of a cancelled future</div>
       </div></section><section id="kind-proc"><h2>Procedures <small>1</small></h2>
       <div class="docs-entry" id="s-be9cfbaf7511">
-        <div><a href="#s-be9cfbaf7511">internalInitFutureBase</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L123">Source ↗</a></div>
+        <div><a href="#s-be9cfbaf7511">internalInitFutureBase</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L123">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> internalInitFutureBase(fut: <span class="hljs-type">FutureBase</span>, loc: <span class="hljs-keyword">ptr</span> <span class="hljs-type">SrcLoc</span>, state: <span class="hljs-type">FutureState</span>, flags: <span class="hljs-type">FutureFlags</span>)</code></pre>
         
       </div></section><section id="kind-template"><h2>Templates <small>5</small></h2>
       <div class="docs-entry" id="s-e37b07414b33">
-        <div><a href="#s-e37b07414b33">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L156">Source ↗</a></div>
+        <div><a href="#s-e37b07414b33">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L156">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> init[T](F: <span class="hljs-keyword">type</span> <span class="hljs-type">Future</span>[T], fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">Future</span>[T]</code></pre>
         <div class="docs-description">Creates a new pending future.
 
 Specifying <code>fromProc</code>, which is a string specifying the name of the proc
 that this future belongs to, is a good habit as it helps with debugging.</div>
       </div><div class="docs-entry" id="s-e666fb65916a">
-        <div><a href="#s-e666fb65916a">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L165">Source ↗</a></div>
+        <div><a href="#s-e666fb65916a">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L165">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> init[T](F: <span class="hljs-keyword">type</span> <span class="hljs-type">Future</span>[T], fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>, flags: <span class="hljs-keyword">static</span>[<span class="hljs-type">FutureFlags</span>]): <span class="hljs-type">Future</span>[T]</code></pre>
         <div class="docs-description">Creates a new pending future.
 
 Specifying <code>fromProc</code>, which is a string specifying the name of the proc
 that this future belongs to, is a good habit as it helps with debugging.</div>
       </div><div class="docs-entry" id="s-a4d5d8f226eb">
-        <div><a href="#s-a4d5d8f226eb">completed</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L176">Source ↗</a></div>
+        <div><a href="#s-a4d5d8f226eb">completed</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L176">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> completed( F: <span class="hljs-keyword">type</span> <span class="hljs-type">Future</span>, fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>]</code></pre>
         <div class="docs-description">Create a new completed future</div>
       </div><div class="docs-entry" id="s-6cc4e0082ec2">
-        <div><a href="#s-6cc4e0082ec2">completed</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L184">Source ↗</a></div>
+        <div><a href="#s-6cc4e0082ec2">completed</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L184">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> completed[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>]( F: <span class="hljs-keyword">type</span> <span class="hljs-type">Future</span>, valueParam: T, fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">Future</span>[T]</code></pre>
         <div class="docs-description">Create a new completed future</div>
       </div><div class="docs-entry" id="s-5885f5cc7e27">
-        <div><a href="#s-5885f5cc7e27">failed</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L192">Source ↗</a></div>
+        <div><a href="#s-5885f5cc7e27">failed</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L192">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">template</span> failed[T]( F: <span class="hljs-keyword">type</span> <span class="hljs-type">Future</span>[T], errorParam: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span>, fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">Future</span>[T]</code></pre>
         <div class="docs-description">Create a new failed future</div>
       </div></section><section id="kind-func"><h2>Functions <small>10</small></h2>
       <div class="docs-entry" id="s-951ac526f45f">
-        <div><a href="#s-951ac526f45f">state</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L206">Source ↗</a></div>
+        <div><a href="#s-951ac526f45f">state</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L206">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> state(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">FutureState</span></code></pre>
         
       </div><div class="docs-entry" id="s-0fc187f72189">
-        <div><a href="#s-0fc187f72189">flags</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L209">Source ↗</a></div>
+        <div><a href="#s-0fc187f72189">flags</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L209">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> flags(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">FutureFlags</span></code></pre>
         
       </div><div class="docs-entry" id="s-39847dbdbb33">
-        <div><a href="#s-39847dbdbb33">finished</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L212">Source ↗</a></div>
+        <div><a href="#s-39847dbdbb33">finished</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L212">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> finished(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Determines whether <code>future</code> has finished, i.e. <code>future</code> state changed
 from state <code><span class="hljs-type">Pending</span></code> to one of the states (<code><span class="hljs-type">Finished</span></code>, <code><span class="hljs-type">Cancelled</span></code>,
 <code><span class="hljs-type">Failed</span></code>).</div>
       </div><div class="docs-entry" id="s-e18493b55d42">
-        <div><a href="#s-e18493b55d42">cancelled</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L218">Source ↗</a></div>
+        <div><a href="#s-e18493b55d42">cancelled</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L218">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> cancelled(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Determines whether <code>future</code> has cancelled.</div>
       </div><div class="docs-entry" id="s-9f93503e626a">
-        <div><a href="#s-9f93503e626a">failed</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L222">Source ↗</a></div>
+        <div><a href="#s-9f93503e626a">failed</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L222">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> failed(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Determines whether <code>future</code> finished with an error.</div>
       </div><div class="docs-entry" id="s-9a79714e447d">
-        <div><a href="#s-9a79714e447d">completed</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L226">Source ↗</a></div>
+        <div><a href="#s-9a79714e447d">completed</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L226">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> completed(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
         <div class="docs-description">Determines whether <code>future</code> finished with a value.</div>
       </div><div class="docs-entry" id="s-c7c6d1c163be">
-        <div><a href="#s-c7c6d1c163be">location</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L230">Source ↗</a></div>
+        <div><a href="#s-c7c6d1c163be">location</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L230">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> location(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">array</span>[<span class="hljs-type">LocationKind</span>, <span class="hljs-keyword">ptr</span> <span class="hljs-type">SrcLoc</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-965b3dd00297">
-        <div><a href="#s-965b3dd00297">value</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L233">Source ↗</a></div>
+        <div><a href="#s-965b3dd00297">value</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L233">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> value[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](future: <span class="hljs-type">Future</span>[T]): lent T</code></pre>
         <div class="docs-description">Return the value in a completed future - raises Defect when
 <code>fut.completed()</code> is <code><span class="hljs-literal">false</span></code>.
@@ -226,7 +226,7 @@ from state <code><span class="hljs-type">Pending</span></code> to one of the sta
 See <code>read</code> for a version that raises a catchable error when future
 has not completed.</div>
       </div><div class="docs-entry" id="s-de32fb0b33a0">
-        <div><a href="#s-de32fb0b33a0">value</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L245">Source ↗</a></div>
+        <div><a href="#s-de32fb0b33a0">value</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L245">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> value(future: <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>])</code></pre>
         <div class="docs-description">Return the value in a completed future - raises Defect when
 <code>fut.completed()</code> is <code><span class="hljs-literal">false</span></code>.
@@ -234,7 +234,7 @@ has not completed.</div>
 See <code>read</code> for a version that raises a catchable error when future
 has not completed.</div>
       </div><div class="docs-entry" id="s-66e0a3da122e">
-        <div><a href="#s-66e0a3da122e">error</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/futures.nim#L255">Source ↗</a></div>
+        <div><a href="#s-66e0a3da122e">error</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/futures.nim#L255">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> error(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span></code></pre>
         <div class="docs-description">Return the error of <code>future</code>, or <code><span class="hljs-keyword">nil</span></code> if future did not fail.
 
@@ -245,7 +245,7 @@ future has not failed.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

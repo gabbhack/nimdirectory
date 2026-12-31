@@ -2,7 +2,7 @@
 
 > Hash algorithms in Nim.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/checksums.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/checksums.html)
 
 [Repository](https://github.com/nim-lang/checksums) · [Manifest](https://github.com/nim-lang/checksums/blob/HEAD/checksums.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [checksums](https://nimble.eu.org/pkg/checksums.md) | Selected | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 34
-[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 47
+[nimcrypto](https://nimble.eu.org/pkg/nimcrypto.md) | #crypto | — | >= 1.6 | MIT | 2026-07-06 | 48
 [db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #official | — | >= 1.7.3 | MIT | 2026-02-11 | 23
 [constantine](https://nimble.eu.org/pkg/constantine.md) | #hash | v0.2.0 | >= 2.2.0 | MIT or Apache License 2.0 | 2026-12-26 | 0
 

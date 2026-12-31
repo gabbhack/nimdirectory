@@ -2,7 +2,7 @@
 
 > Async HTTP, WebSocket, and IPC client for Nim with native await, typed errors, retries, streaming, and TLS.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/joubako.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/joubako.html)
 
 [Repository](https://github.com/puffball1567/joubako) · [Manifest](https://github.com/puffball1567/joubako/blob/HEAD/joubako.nimble)
 

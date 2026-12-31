@@ -83,60 +83,60 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>2</small></li><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>6</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/apps/http/httpbodyrw</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim">View source ↗</a></p>
+    <article><h1>chronos/apps/http/httpbodyrw</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>2</small></h2>
       <div class="docs-entry" id="s-977dfcd816ea">
-        <div><a href="#s-977dfcd816ea">HttpBodyReaderTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L17">Source ↗</a></div>
+        <div><a href="#s-977dfcd816ea">HttpBodyReaderTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L17">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpBodyReaderTrackerName</span> = <span class="hljs-string">&quot;http.body.reader&quot;</span></code></pre>
         <div class="docs-description">HTTP body reader leaks tracker name</div>
       </div><div class="docs-entry" id="s-89aa5edada97">
-        <div><a href="#s-89aa5edada97">HttpBodyWriterTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L19">Source ↗</a></div>
+        <div><a href="#s-89aa5edada97">HttpBodyWriterTrackerName</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L19">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HttpBodyWriterTrackerName</span> = <span class="hljs-string">&quot;http.body.writer&quot;</span></code></pre>
         <div class="docs-description">HTTP body writer leaks tracker name</div>
       </div></section><section id="kind-type"><h2>Types <small>2</small></h2>
       <div class="docs-entry" id="s-8c17b4f5fe8c">
-        <div><a href="#s-8c17b4f5fe8c">HttpBodyReader</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L23">Source ↗</a></div>
+        <div><a href="#s-8c17b4f5fe8c">HttpBodyReader</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpBodyReader</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">AsyncStreamReader</span>
   bstate*: <span class="hljs-type">HttpState</span>
   streams*: <span class="hljs-type">seq</span>[<span class="hljs-type">AsyncStreamReader</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-31ecafcb7dea">
-        <div><a href="#s-31ecafcb7dea">HttpBodyWriter</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L27">Source ↗</a></div>
+        <div><a href="#s-31ecafcb7dea">HttpBodyWriter</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L27">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpBodyWriter</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">AsyncStreamWriter</span>
   bstate*: <span class="hljs-type">HttpState</span>
   streams*: <span class="hljs-type">seq</span>[<span class="hljs-type">AsyncStreamWriter</span>]</code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>6</small></h2>
       <div class="docs-entry" id="s-e1c30e69f878">
-        <div><a href="#s-e1c30e69f878">newHttpBodyReader</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L31">Source ↗</a></div>
+        <div><a href="#s-e1c30e69f878">newHttpBodyReader</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L31">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newHttpBodyReader(streams: <span class="hljs-type">varargs</span>[<span class="hljs-type">AsyncStreamReader</span>]): <span class="hljs-type">HttpBodyReader</span></code></pre>
         <div class="docs-description">HttpBodyReader is AsyncStreamReader which holds references to all the
 <code>streams</code>. Also on close it will close all the <code>streams</code>.
 
 First stream in sequence will be used as a source.</div>
       </div><div class="docs-entry" id="s-4220d577240d">
-        <div><a href="#s-4220d577240d">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L42">Source ↗</a></div>
+        <div><a href="#s-4220d577240d">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L42">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closeWait(bstream: <span class="hljs-type">HttpBodyReader</span>) <span class="hljs-meta">{.async: (raises: []).}</span></code></pre>
         <div class="docs-description">Close and free resource allocated by body reader.</div>
       </div><div class="docs-entry" id="s-b2270d30aaff">
-        <div><a href="#s-b2270d30aaff">newHttpBodyWriter</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L56">Source ↗</a></div>
+        <div><a href="#s-b2270d30aaff">newHttpBodyWriter</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L56">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> newHttpBodyWriter(streams: <span class="hljs-type">varargs</span>[<span class="hljs-type">AsyncStreamWriter</span>]): <span class="hljs-type">HttpBodyWriter</span></code></pre>
         <div class="docs-description">HttpBodyWriter is AsyncStreamWriter which holds references to all the
 <code>streams</code>. Also on close it will close all the <code>streams</code>.
 
 First stream in sequence will be used as a destination.</div>
       </div><div class="docs-entry" id="s-262ac2184b3a">
-        <div><a href="#s-262ac2184b3a">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L67">Source ↗</a></div>
+        <div><a href="#s-262ac2184b3a">closeWait</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L67">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closeWait(bstream: <span class="hljs-type">HttpBodyWriter</span>) <span class="hljs-meta">{.async: (raises: []).}</span></code></pre>
         <div class="docs-description">Close and free all the resources allocated by body writer.</div>
       </div><div class="docs-entry" id="s-b48a1d68e6a1">
-        <div><a href="#s-b48a1d68e6a1">hasOverflow</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L79">Source ↗</a></div>
+        <div><a href="#s-b48a1d68e6a1">hasOverflow</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L79">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> hasOverflow(bstream: <span class="hljs-type">HttpBodyReader</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-7777999226ee">
-        <div><a href="#s-7777999226ee">closed</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpbodyrw.nim#L95">Source ↗</a></div>
+        <div><a href="#s-7777999226ee">closed</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpbodyrw.nim#L95">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> closed(bstream: <span class="hljs-type">HttpBodyReader</span> | <span class="hljs-type">HttpBodyWriter</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div></section>
@@ -144,7 +144,7 @@ First stream in sequence will be used as a destination.</div>
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

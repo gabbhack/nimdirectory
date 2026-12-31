@@ -1,6 +1,6 @@
 # js packages
 
-24 packages · 6 active GitHub repositories in 90 days · 2026-12-30 UTC
+24 packages · 6 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -16,7 +16,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [webaudio](https://nimble.eu.org/pkg/webaudio.md): API for Web Audio (JS) · Nim >= 1.0.0
 - [react16](https://nimble.eu.org/pkg/react16.md): React.js 16.x bindings for Nim · Nim >= 1.0.0
 - [duktape](https://nimble.eu.org/pkg/duktape.md): wrapper for the Duktape embeddable Javascript engine
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.14 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.15 · Nim >= 2.2.12
 - [snail](https://nimble.eu.org/pkg/snail.md): Simple linear algebra for nim. Js too. · Nim >= 0.17.0
 - [webidl2nim](https://nimble.eu.org/pkg/webidl2nim.md): webidl to Nim bindings generator · Nim >= 1.9.1
 - [tic80](https://nimble.eu.org/pkg/tic80.md): TIC-80 bindings · Nim >= 1.5.1

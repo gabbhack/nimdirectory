@@ -83,20 +83,20 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>6</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 43</summary><a href="/docs/chronos/devel/">Module index</a></details>
     </aside>
-    <article><h1>chronos/apps/http/httpdebug</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim">View source ↗</a></p>
+    <article><h1>chronos/apps/http/httpdebug</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim">View source ↗</a></p>
     
     
     <section id="kind-type"><h2>Types <small>4</small></h2>
       <div class="docs-entry" id="s-05250437a5e1">
-        <div><a href="#s-05250437a5e1">ConnectionType</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L23">Source ↗</a></div>
+        <div><a href="#s-05250437a5e1">ConnectionType</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L23">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ConnectionType</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-d652ef173871">
-        <div><a href="#s-d652ef173871">ConnectionState</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L26">Source ↗</a></div>
+        <div><a href="#s-d652ef173871">ConnectionState</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L26">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ConnectionState</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-0e3ac12e69bb">
-        <div><a href="#s-0e3ac12e69bb">ServerConnectionInfo</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L29">Source ↗</a></div>
+        <div><a href="#s-0e3ac12e69bb">ServerConnectionInfo</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L29">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ServerConnectionInfo</span> = <span class="hljs-keyword">object</span>
   handle*: <span class="hljs-type">SocketHandle</span>
   connectionType*: <span class="hljs-type">ConnectionType</span>
@@ -108,7 +108,7 @@
   createMoment*: <span class="hljs-type">Opt</span>[<span class="hljs-type">Moment</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-10668a38fb94">
-        <div><a href="#s-10668a38fb94">ServerInfo</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L39">Source ↗</a></div>
+        <div><a href="#s-10668a38fb94">ServerInfo</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ServerInfo</span> = <span class="hljs-keyword">object</span>
   connectionType*: <span class="hljs-type">ConnectionType</span>
   address*: <span class="hljs-type">TransportAddress</span>
@@ -126,27 +126,27 @@
         
       </div></section><section id="kind-proc"><h2>Procedures <small>6</small></h2>
       <div class="docs-entry" id="s-c0053b5625c0">
-        <div><a href="#s-c0053b5625c0">getConnectionType</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L54">Source ↗</a></div>
+        <div><a href="#s-c0053b5625c0">getConnectionType</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L54">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getConnectionType( server: <span class="hljs-type">HttpServerRef</span> | <span class="hljs-type">SecureHttpServerRef</span>): <span class="hljs-type">ConnectionType</span></code></pre>
         
       </div><div class="docs-entry" id="s-4ea01d7247d5">
-        <div><a href="#s-4ea01d7247d5">getServerInfo</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L64">Source ↗</a></div>
+        <div><a href="#s-4ea01d7247d5">getServerInfo</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L64">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getServerInfo(server: <span class="hljs-type">HttpServerRef</span>|<span class="hljs-type">SecureHttpServerRef</span>): <span class="hljs-type">ServerInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-bce04cac3fad">
-        <div><a href="#s-bce04cac3fad">getConnectionState</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L81">Source ↗</a></div>
+        <div><a href="#s-bce04cac3fad">getConnectionState</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L81">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getConnectionState(holder: <span class="hljs-type">HttpConnectionHolderRef</span>): <span class="hljs-type">ConnectionState</span></code></pre>
         
       </div><div class="docs-entry" id="s-c21be3d21912">
-        <div><a href="#s-c21be3d21912">getQueryString</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L90">Source ↗</a></div>
+        <div><a href="#s-c21be3d21912">getQueryString</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L90">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getQueryString(holder: <span class="hljs-type">HttpConnectionHolderRef</span>): <span class="hljs-type">Opt</span>[<span class="hljs-type">string</span>]</code></pre>
         
       </div><div class="docs-entry" id="s-d7c0c5f4a6f3">
-        <div><a href="#s-d7c0c5f4a6f3">init</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L96">Source ↗</a></div>
+        <div><a href="#s-d7c0c5f4a6f3">init</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L96">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> init(t: typedesc[<span class="hljs-type">ServerConnectionInfo</span>], holder: <span class="hljs-type">HttpConnectionHolderRef</span>): <span class="hljs-type">ServerConnectionInfo</span></code></pre>
         
       </div><div class="docs-entry" id="s-951896f8c886">
-        <div><a href="#s-951896f8c886">getConnections</a> <a href="https://github.com/status-im/nim-chronos/blob/4df99a511ad12ee90fe758004c22d9e6fac83e60/chronos/apps/http/httpdebug.nim#L126">Source ↗</a></div>
+        <div><a href="#s-951896f8c886">getConnections</a> <a href="https://github.com/status-im/nim-chronos/blob/931be224d3904f44b7e2d762040831b8cccb8bfd/chronos/apps/http/httpdebug.nim#L126">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> getConnections(server: <span class="hljs-type">HttpServerRef</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">ServerConnectionInfo</span>]</code></pre>
         
       </div></section>
@@ -154,7 +154,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2026-12-30 10:35 UTC</span>
+        <span>Index updated 2026-12-31 06:23 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

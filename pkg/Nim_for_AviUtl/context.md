@@ -2,7 +2,7 @@
 
 > This is a tool to make AviUtl's dll script.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/Nim_for_AviUtl.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/Nim_for_AviUtl.html)
 
 [Repository](https://github.com/K-Kentaro-dev/Nim_for_AviUtl) · [Manifest](https://github.com/K-Kentaro-dev/Nim_for_AviUtl/blob/HEAD/Nim_for_AviUtl.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [Nim\_for\_AviUtl](https://nimble.eu.org/pkg/Nim_for_AviUtl.md) | Selected | 1.1.0 | >= 2.2.2 | MIT | 2026-04-16 | 0
-[dynasm](https://nimble.eu.org/pkg/dynasm.md) | #lua | — | >= 2.2.0 | MIT | 2026-12-22 | 4
+[dynasm](https://nimble.eu.org/pkg/dynasm.md) | #lua | — | >= 2.2.0 | MIT | 2026-12-22 | 5
 [nimLUA](https://nimble.eu.org/pkg/nimLUA.md) | #lua | v0.3.8 | — | MIT | 2020-12-16 | 0
 [spellua](https://nimble.eu.org/pkg/spellua.md) | #lua | — | >= 2.0.0 | MIT | 2024-11-02 | 0
 

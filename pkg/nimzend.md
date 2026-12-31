@@ -2,7 +2,7 @@
 
 > Native Nim Zend API glue for easy PHP extension development.
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/nimzend.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimzend.html)
 
 **Archived repository.**
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimzend](https://nimble.eu.org/pkg/nimzend.md) | Selected | — | >= 0.13.0 | MIT | 2016-06-20 | 0
-[clue](https://nimble.eu.org/pkg/clue.md) | #php | 0.3.14 | >= 2.2.12 | MIT | 2026-12-26 | 0
+[clue](https://nimble.eu.org/pkg/clue.md) | #php | 0.3.15 | >= 2.2.12 | MIT | 2026-12-30 | 0
 [treesitter\_php](https://nimble.eu.org/pkg/treesitter_php.md) | #php | — | — | MIT | 2019-07-18 | 0
 [snorlogue](https://nimble.eu.org/pkg/snorlogue.md) | #extension | — | >= 1.6.8 | MIT | 2023-10-27 | 0
 

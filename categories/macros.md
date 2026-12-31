@@ -1,6 +1,6 @@
 # macros packages
 
-29 packages · 4 active GitHub repositories in 90 days · 2026-12-30 UTC
+30 packages · 5 active GitHub repositories in 90 days · 2026-12-31 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -29,6 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [astiife](https://nimble.eu.org/pkg/astiife.md): AST IIFE for nim. Generate code with AST. · Nim >= 1.0.0
 - [autoconf\_sugars](https://nimble.eu.org/pkg/autoconf_sugars.md): sugars allowing to write autoconf functions in Nim; e.g. inspect if a C func exist · Nim >= 2.0.8
 - [handy\_sugars](https://nimble.eu.org/pkg/handy_sugars.md): handy syntax sugars like \`impExp\` · Nim >= 2.0.8
+- [intflags](https://nimble.eu.org/pkg/intflags.md): sugar to generate intflag enum as well as operations · Nim > 2.0.8
 - [nimpatch](https://nimble.eu.org/pkg/nimpatch.md): patches for older versions of Nim (bug fixer) · Nim >= 1.6.8
 - [htmly](https://nimble.eu.org/pkg/htmly.md): Dead-simple, easy-to-use HTML generation macros. · Nim >= 2.0.0
 - [classy](https://nimble.eu.org/pkg/classy.md): typeclasses for Nim (archived) · Nim >= 0.15.2

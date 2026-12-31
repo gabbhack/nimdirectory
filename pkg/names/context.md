@@ -2,7 +2,7 @@
 
 > String interning library
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/names.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/names.html)
 
 [Repository](https://github.com/pragmagic/names) · [Manifest](https://github.com/pragmagic/names/blob/HEAD/names.nimble)
 

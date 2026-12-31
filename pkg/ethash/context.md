@@ -2,7 +2,7 @@
 
 > A Nim implementation of Ethash, the ethereum proof-of-work hashing function
 
-Nim Directory · 2026-12-30 UTC · [Package page](https://nimble.eu.org/pkg/ethash.html)
+Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ethash.html)
 
 [Repository](https://github.com/status-im/nim-ethash) · [Manifest](https://github.com/status-im/nim-ethash/blob/HEAD/ethash.nimble)
 
