@@ -2,7 +2,7 @@
 
 > A simple timing library for benchmarking code and other things.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/stopwatch.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/stopwatch.html)
 
 [Repository](https://gitlab.com/define-private-public/stopwatch) · [Manifest](https://gitlab.com/define-private-public/stopwatch/-/blob/HEAD/stopwatch.nimble)
 

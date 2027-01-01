@@ -2,7 +2,7 @@
 
 > 2048 game clone runs in your terminal, written in Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nim_2048.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nim_2048.html)
 
 [Repository](https://github.com/enklht/nim_2048) · [Manifest](https://github.com/enklht/nim_2048/blob/HEAD/nim_2048.nimble)
 

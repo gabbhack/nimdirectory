@@ -2,7 +2,7 @@
 
 > Spotlightr basic extractor to get the video
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/spotlightr.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/spotlightr.html)
 
 [Repository](https://github.com/thisago/spotlightr) · [Manifest](https://github.com/thisago/spotlightr/blob/HEAD/spotlightr.nimble)
 

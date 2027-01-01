@@ -2,7 +2,7 @@
 
 > Gif Encoder
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/gifenc.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gifenc.html)
 
 [Repository](https://github.com/ftsf/gifenc) · [Manifest](https://github.com/ftsf/gifenc/blob/HEAD/gifenc.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gifenc](https://nimble.eu.org/pkg/gifenc.md) | Selected | — | >= 0.16.0 | Public Domain | 2018-12-14 | 1
-[image](https://nimble.eu.org/pkg/image.md) | #gif | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #gif | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [gifwriter](https://nimble.eu.org/pkg/gifwriter.md) | #gif | v0.1.0 | >= 0.16.0 | MIT | 2017-05-21 | 0
 [nimwebp](https://nimble.eu.org/pkg/nimwebp.md) | #encoder | — | >= 1.0.4 | MIT | 2025-08-03 | 1
 

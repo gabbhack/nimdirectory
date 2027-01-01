@@ -2,7 +2,7 @@
 
 > Snapshot-oriented library for small long-running Prometheus exporters
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/promlite.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/promlite.html)
 
 [Repository](https://github.com/zystem/nim-promlite) · [Manifest](https://github.com/zystem/nim-promlite/blob/HEAD/promlite.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install promlite` · Atlas: `atlas use promlite`
 - Latest tag: v0.3.4
 - Development manifest: 0.3.4
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-30
+- Last commit date: 2026-12-31
 - Stars: 0
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[promlite](https://nimble.eu.org/pkg/promlite.md) | Selected | v0.3.4 | >= 2.2.12 | MIT | 2026-12-30 | 0
+[promlite](https://nimble.eu.org/pkg/promlite.md) | Selected | v0.3.4 | >= 2.2.12 | MIT | 2026-12-31 | 0
 [metrics](https://nimble.eu.org/pkg/metrics.md) | #metrics | v0.2.3 | >= 2.0.6 | Apache-2.0 | 2026-12-23 | 7
 [prometheus](https://nimble.eu.org/pkg/prometheus.md) | #metrics | — | >= 0.19.4 | MIT | 2020-07-23 | 0
 [promexplorer](https://nimble.eu.org/pkg/promexplorer.md) | #prometheus | v0.0.5 | >= 1.6.6 | MIT | 2026-10-25 | 0
@@ -289,7 +289,7 @@ The TLS tests make their certificates with the openssl program, which must be on
 nimble test runs the tests twice: with TLS, and built with -d:promliteNoTls (TLS suite left
 out).
 Each test program also writes its results as JUnit XML: build/junit/t_basic.xml,
-build/junit/t_check_junit.xml and build/junit-notls/t_basic.xml (set PROMLITE_JUNIT_DIR to use another folder). After the tests,
+build/junit/t_check_junit.xml, build/junit/t_tlsglue.xml and build/junit-notls/t_basic.xml (set PROMLITE_JUNIT_DIR to use another folder). After the tests,
 nimble test runs tools/check_junit.nim, which reads those files with an XML parser and fails
 when a file is missing, is not closed, has no test, or holds a failed, errored or skipped test. So
 a test program that stops early with exit code 0 still fails the run. Example output (checked on
@@ -297,8 +297,17 @@ a test program that stops early with exit code 0 still fails the run. Example ou
 
 build/junit/t_check_junit.xml: 6 tests, all passed
 build/junit/t_basic.xml: 23 tests, all passed
+build/junit/t_tlsglue.xml: 3 tests, all passed
 build/junit-notls/t_basic.xml: 18 tests, all passed
 
+
+nimble coverage (needs GCC's gcov) builds tests/t_basic.nim and tests/t_tlsglue.nim with
+--coverage, runs them, and reads the line counts with tools/coverage.py (results in
+build/junit-coverage/coverage.xml, text in build/coverage/summary.txt). It fails when fewer than
+80% of the lines of src/promlite.nim and src/promlite/tlsglue.nim ran. The vendored
+darkhttpd.c is reported with its own number and is not in the threshold: most of it is
+features this exporter does not use (directory listing, keep-alive, logging). Line coverage, not
+branch coverage: gcov counts the branches of the C that Nim generates, which is noise.
 
 nimble sanitize builds tests/t_basic.nim with -fsanitize=address,undefined and runs it. The
 test servers that the tests start are children whose exit code and stderr the tests do not read, so

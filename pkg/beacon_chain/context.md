@@ -2,7 +2,7 @@
 
 > An efficient Ethereum beacon chain client
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/beacon_chain.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/beacon_chain.html)
 
 [Repository](https://github.com/status-im/nimbus-eth2) · [Manifest](https://github.com/status-im/nimbus-eth2/blob/HEAD/beacon_chain.nimble)
 
@@ -21,7 +21,7 @@ Nimble: `nimble install beacon_chain` · Atlas: `atlas use beacon_chain`
 - Pre-release: nightly
 - Requires Nim: == 2.4.4
 - Last commit date: 2026-12-27
-- Stars: 669
+- Stars: 670
 - Documentation: unavailable
 
 Tags: [ethereum](https://nimble.eu.org/categories/ethereum.md)

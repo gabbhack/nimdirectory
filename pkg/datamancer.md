@@ -2,7 +2,7 @@
 
 > A dataframe library with a dplyr like API
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/datamancer.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/datamancer.html)
 
 [Repository](https://github.com/SciNim/Datamancer) · [Manifest](https://github.com/SciNim/Datamancer/blob/HEAD/datamancer.nimble) · [Website](https://github.com/SciNim/datamancer)
 

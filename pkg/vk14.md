@@ -2,7 +2,7 @@
 
 > Vulkan 1.4 wrapper for Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/vk14.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/vk14.html)
 
 [Repository](https://github.com/treeform/vk14) · [Manifest](https://github.com/treeform/vk14/blob/HEAD/vk14.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [vk14](https://nimble.eu.org/pkg/vk14.md) | Selected | 0.1.0 | >= 2.2.4 | MIT | 2026-10-01 | 2
-[figdraw](https://nimble.eu.org/pkg/figdraw.md) | #vulkan | v0.55.3 | >= 2.2.12 | MIT | 2026-12-31 | 1
+[figdraw](https://nimble.eu.org/pkg/figdraw.md) | #vulkan | v0.56.0 | >= 2.2.12 | MIT | 2027-01-01 | 1
 [metal4](https://nimble.eu.org/pkg/metal4.md) | #graphics | 0.1.0 | >= 2.2.4 | MIT | 2026-11-16 | 2
 [webui](https://nimble.eu.org/pkg/webui.md) | #bindings | 2.4.2 | >= 1.2.0 | MIT | 2026-12-11 | 0
 

@@ -2,7 +2,7 @@
 
 > numpy arrays for nimpy: Nim procs that take and return numpy arrays
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimpy_numpy.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimpy_numpy.html)
 
 [Repository](https://github.com/pietroppeter/nimpy-numpy) · [Manifest](https://github.com/pietroppeter/nimpy-numpy/blob/HEAD/nimpy_numpy.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimpy\_numpy](https://nimble.eu.org/pkg/nimpy_numpy.md) | Selected | v0.2.0 | >= 2.0.0 | MIT | 2026-10-07 | 0
-[narry](https://nimble.eu.org/pkg/narry.md) | #numpy | v0.3.1 | Nimony >= 2.4.0 | MIT | 2026-12-31 | 0
+[narry](https://nimble.eu.org/pkg/narry.md) | #numpy | v0.3.1 | Nimony >= 2.4.0 | MIT | 2027-01-01 | 0
 [numnim](https://nimble.eu.org/pkg/numnim.md) | #numpy | v0.1.0 | >= 1.0.0 | MIT | 2020-08-06 | 0
 [pymod](https://nimble.eu.org/pkg/pymod.md) | #numpy | — | — | MIT | 2016-11-01 | 0
 

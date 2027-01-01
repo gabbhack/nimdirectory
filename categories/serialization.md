@@ -1,6 +1,6 @@
 # serialization packages
 
-47 packages · 14 active GitHub repositories in 90 days · 2026-12-31 UTC
+47 packages · 15 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -20,7 +20,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [kdl](https://nimble.eu.org/pkg/kdl.md): KDL document language Nim implementation · stable 2.0.3 · Nim >= 1.6.0
 - [msgpack](https://nimble.eu.org/pkg/msgpack.md): A MessagePack binding for Nim
 - [gura](https://nimble.eu.org/pkg/gura.md): Gura Configuration Language for Nim
-- [serde](https://nimble.eu.org/pkg/serde.md): Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json. · stable v1.2.3
+- [serde](https://nimble.eu.org/pkg/serde.md): Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json. · stable v1.2.4
 - [nimkdl](https://nimble.eu.org/pkg/nimkdl.md): KDL 2.0 document parser with 100% spec compliance (670/670 tests) · stable v2.2.0 · Nim >= 2.0.0
 - [ssz\_serialization](https://nimble.eu.org/pkg/ssz_serialization.md): Nim implementation of the Ethereum SSZ serialization format · Nim >= 2.2.12
 - [yanyl](https://nimble.eu.org/pkg/yanyl.md): A library for using YAML with Nim · stable v1.0.1 · Nim >= 2.0.2

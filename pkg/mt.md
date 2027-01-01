@@ -2,7 +2,7 @@
 
 > A simple TLDR pages client
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/mt.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mt.html)
 
 [Repository](https://codeberg.org/eqf0/mt)
 

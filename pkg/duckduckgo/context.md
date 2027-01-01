@@ -2,7 +2,7 @@
 
 > Duckduckgo search
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/duckduckgo.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/duckduckgo.html)
 
 [Repository](https://github.com/thisago/duckduckgo) · [Manifest](https://github.com/thisago/duckduckgo/blob/HEAD/duckduckgo.nimble)
 

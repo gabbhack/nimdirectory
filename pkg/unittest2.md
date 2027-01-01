@@ -2,7 +2,7 @@
 
 > Unit test framework evolved from std/unittest
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/unittest2.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/unittest2.html)
 
 [Repository](https://github.com/status-im/nim-unittest2) · [Manifest](https://github.com/status-im/nim-unittest2/blob/HEAD/unittest2.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install unittest2` · Atlas: `atlas use unittest2`
 - License: MIT
 - Owner: status-im
 - Author: Status Research & Development GmbH
-- Stable release: v0.3.1
-- Latest tag: v0.3.1
-- Development manifest: 0.3.1
+- Stable release: v0.3.2
+- Latest tag: v0.3.2
+- Development manifest: 0.3.2
 - Requires Nim: >= 2.0.6
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-31
 - Stars: 32
 - Documentation: full
 
@@ -35,7 +35,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## API and examples
 
-Hosted API: [Latest indexed](https://nimble.eu.org/docs/unittest2/latest/index.md) · [devel](https://nimble.eu.org/docs/unittest2/devel/index.md) (full) · [0.3.1](https://nimble.eu.org/docs/unittest2/0.3.1/index.md) (full) · [0.3.0](https://nimble.eu.org/docs/unittest2/0.3.0/index.md) (full) · [0.2.6](https://nimble.eu.org/docs/unittest2/0.2.6/index.md) (full)
+Hosted API: [Latest indexed](https://nimble.eu.org/docs/unittest2/latest/index.md) · [devel](https://nimble.eu.org/docs/unittest2/devel/index.md) (full) · [0.3.2](https://nimble.eu.org/docs/unittest2/0.3.2/index.md) (full) · [0.3.1](https://nimble.eu.org/docs/unittest2/0.3.1/index.md) (full) · [0.3.0](https://nimble.eu.org/docs/unittest2/0.3.0/index.md) (full) · [0.2.6](https://nimble.eu.org/docs/unittest2/0.2.6/index.md) (full)
 
 [README examples (1)](https://nimble.eu.org/examples/unittest2.md)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[unittest2](https://nimble.eu.org/pkg/unittest2.md) | Selected | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
+[unittest2](https://nimble.eu.org/pkg/unittest2.md) | Selected | v0.3.2 | >= 2.0.6 | MIT | 2026-12-31 | 37
 [einheit](https://nimble.eu.org/pkg/einheit.md) | #tests | — | >= 0.18.0 | MIT | 2019-11-05 | 1
 [findtests](https://nimble.eu.org/pkg/findtests.md) | #tests | — | >= 0.18.0 | ISC | 2018-05-27 | 0
 [contracts](https://nimble.eu.org/pkg/contracts.md) | #tests | — | >= 1.4.0 | MIT | 2022-09-26 | 1

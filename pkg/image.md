@@ -2,7 +2,7 @@
 
 > Pure-Nim image encoders/decoders supporting PNG, JPEG, TIFF, WebP, GIF, OpenEXR, BMP, HEIF/HEIC and RAW formats
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/image.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/image.html)
 
 [Repository](https://github.com/nimbase/image) · [Manifest](https://github.com/nimbase/image/blob/HEAD/image.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install image` · Atlas: `atlas use image`
 - Latest tag: 0.1.1
 - Development manifest: 0.1.1
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-01
+- Last commit date: 2026-12-31
 - Stars: 8
 - Documentation: unavailable
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[image](https://nimble.eu.org/pkg/image.md) | Selected | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | Selected | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [libvips](https://nimble.eu.org/pkg/libvips.md) | #png | — | >= 2.0.0 | MIT | 2026-09-16 | 0
 [striptease](https://nimble.eu.org/pkg/striptease.md) | #tiff | 0.2.0 | >= 2.2.10 | MIT | 2026-10-07 | 0
 [immaginim](https://nimble.eu.org/pkg/immaginim.md) | #png | — | >= 1.6.0 | MIT | — | 0

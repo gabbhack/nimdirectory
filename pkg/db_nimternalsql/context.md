@@ -2,7 +2,7 @@
 
 > An in-memory SQL database library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/db_nimternalsql.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/db_nimternalsql.html)
 
 [Repository](https://github.com/rehartmann/nimternalsql) · [Manifest](https://github.com/rehartmann/nimternalsql/blob/HEAD/db_nimternalsql.nimble)
 

@@ -1,6 +1,6 @@
 # linux packages
 
-55 packages · 14 active GitHub repositories in 90 days · 2026-12-31 UTC
+55 packages · 14 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 

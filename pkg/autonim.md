@@ -2,7 +2,7 @@
 
 > Wrapper for AutoIt v3.3.14.2
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/autonim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/autonim.html)
 
 [Repository](https://github.com/Guevara-chan/AutoNim) · [Manifest](https://github.com/Guevara-chan/AutoNim/blob/HEAD/autonim.nimble)
 

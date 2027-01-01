@@ -2,7 +2,7 @@
 
 > The economical coding agent. Free and open source command-line coding agent, efficient enough to use 3rd party token providers without a coding plan.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/threecode.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/threecode.html)
 
 [Repository](https://github.com/capocasa/3code) · [Manifest](https://github.com/capocasa/3code/blob/HEAD/threecode.nimble) · [Website](https://3code.capocasa.dev/)
 

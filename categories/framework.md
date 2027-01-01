@@ -1,6 +1,6 @@
 # framework packages
 
-44 packages · 11 active GitHub repositories in 90 days · 2026-12-31 UTC
+44 packages · 11 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -36,10 +36,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.22.0 · Nim >= 1.6.0
 - [denim\_ui\_canvas](https://nimble.eu.org/pkg/denim_ui_canvas.md): HTML Canvas backend for the denim ui engine · Nim >= 1.4.0
 - [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0
+- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nimino\_core](https://nimble.eu.org/pkg/nimino_core.md): Nimino application framework: app lifecycle, typed RPC, profiles, downloads, navigation and permission policy over native WebViews · stable v0.2.9 · Nim >= 2.2.0
 - [supra](https://nimble.eu.org/pkg/supra.md): CLI tool for managing Supranim projects · Nim >= 2.0.0
 - [tejina](https://nimble.eu.org/pkg/tejina.md): Minimal web framework for Nim · Nim >= 2.0.8
-- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nimact](https://nimble.eu.org/pkg/nimact.md): A modern, async, component-based TUI framework for Nim · Nim >= 2.0.0
 - [Alchemist](https://nimble.eu.org/pkg/Alchemist.md): Fully async web microframework for Nim. Epoll on Linux. ExpressJS style of coding · Nim >= 2.0.0
 - [invoker](https://nimble.eu.org/pkg/invoker.md): An extremely fast, ExpressJS-style web microframework for Nim · Nim >= 1.6.0

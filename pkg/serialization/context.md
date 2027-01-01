@@ -2,7 +2,7 @@
 
 > A modern and extensible serialization framework for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/serialization.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/serialization.html)
 
 [Repository](https://github.com/status-im/nim-serialization) · [Manifest](https://github.com/status-im/nim-serialization/blob/HEAD/serialization.nimble)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [serialization](https://nimble.eu.org/pkg/serialization.md) | Selected | v0.5.5 | >= 2.0.16 | Apache-2.0 | 2026-10-18 | 14
-[serde](https://nimble.eu.org/pkg/serde.md) | #serialization | v1.2.3 | — | MIT | 2026-04-20 | 1
+[serde](https://nimble.eu.org/pkg/serde.md) | #serialization | v1.2.4 | — | MIT | 2026-12-31 | 1
 [msgpack4nim](https://nimble.eu.org/pkg/msgpack4nim.md) | #serialization | v0.4.4 | >= 1.6.0 | MIT | 2026-12-08 | 9
 [yaml](https://nimble.eu.org/pkg/yaml.md) | #serialization | — | >= 2.0.0 | MIT | 2026-12-01 | 21
 

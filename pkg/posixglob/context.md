@@ -2,7 +2,7 @@
 
 > Small POSIX glob pattern matcher for Nim, backed by libc fnmatch().
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/posixglob.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/posixglob.html)
 
 [Repository](https://github.com/zystem/nim-posixglob) · [Manifest](https://github.com/zystem/nim-posixglob/blob/HEAD/posixglob.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install posixglob` · Atlas: `atlas use posixglob`
 - Latest tag: v0.1.9
 - Development manifest: 0.1.9
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-12-30
+- Last commit date: 2026-12-31
 - Stars: 0
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[posixglob](https://nimble.eu.org/pkg/posixglob.md) | Selected | v0.1.9 | >= 1.6.0 | MIT | 2026-12-30 | 0
+[posixglob](https://nimble.eu.org/pkg/posixglob.md) | Selected | v0.1.9 | >= 1.6.0 | MIT | 2026-12-31 | 0
 [glob](https://nimble.eu.org/pkg/glob.md) | #glob | v0.11.3 | >= 1.0.0 | MIT | 2024-02-27 | 8
 [bu](https://nimble.eu.org/pkg/bu.md) | #posix | 0.20.0 | >= 2.0.0 | MIT/ISC | 2026-12-27 | 1
 [globby](https://nimble.eu.org/pkg/globby.md) | #glob | 0.1.0 | >= 1.4.6 | MIT | 2022-07-24 | 0

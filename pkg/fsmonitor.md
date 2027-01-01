@@ -2,7 +2,7 @@
 
 > The ex-stdlib module fsmonitor.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/fsmonitor.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fsmonitor.html)
 
 [Repository](https://github.com/nim-lang/graveyard) · [Manifest](https://github.com/nim-lang/graveyard/blob/HEAD/fsmonitor/fsmonitor.nimble) · [Website](https://github.com/nim-lang/graveyard/tree/master/fsmonitor)
 

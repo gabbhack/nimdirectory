@@ -2,7 +2,7 @@
 
 > errno library like that in Python's stdlib
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/errno.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/errno.html)
 
 [Repository](https://github.com/nimpylib/errno) · [Manifest](https://github.com/nimpylib/errno/blob/HEAD/errno.nimble) · [External documentation](https://errno.nimpylib.org/)
 

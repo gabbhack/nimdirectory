@@ -2,7 +2,7 @@
 
 > Pure Nim gRPC client and server
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/grpc.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/grpc.html)
 
 [Repository](https://github.com/nitely/nim-grpc) · [Manifest](https://github.com/nitely/nim-grpc/blob/HEAD/grpc.nimble)
 

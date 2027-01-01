@@ -1,6 +1,6 @@
 # gui packages
 
-88 packages · 23 active GitHub repositories in 90 days · 2026-12-31 UTC
+88 packages · 23 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -20,11 +20,11 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [webview](https://nimble.eu.org/pkg/webview.md): Nim bindings for https&#58;//github.com/zserge/webview, a cross platform single header webview library · Nim >= 0.17.2
 - [imguin](https://nimble.eu.org/pkg/imguin.md): Nim binding for Dear ImGui / CImGui · stable v1.89.4 · Nim >= 2.0.16
 - [uirelays](https://nimble.eu.org/pkg/uirelays.md): Native Nim UI library based on "relays" (dependency injection via global callbacks). Has Windows API, X11, Cocoa and SDL 3 support. · Nim >= 2.0.0
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.55.3 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.0 · Nim >= 2.2.12
 - [cssgrid](https://nimble.eu.org/pkg/cssgrid.md): pure Nim CSS Grid layout engine · Nim >= 1.2
 - [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.45.0 · Nim >= 2.2.12
 - [iup](https://nimble.eu.org/pkg/iup.md): Bindings for the IUP widget toolkit
-- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.40.9 · Nim >= 2.4.4
+- [merenda](https://nimble.eu.org/pkg/merenda.md): full-featured pure Nim UI toolkit based on Cocoa · stable v0.41.0 · Nim >= 2.4.4
 - [nimrad](https://nimble.eu.org/pkg/nimrad.md): A Delphi-style RAD IDE with a visual form designer for building nimvcl applications · Nim >= 2.4.0
 - [sigui](https://nimble.eu.org/pkg/sigui.md): Easy to use and flexible UI framework in pure Nim · stable 0.3.2 · Nim >= 2.2.12
 - [silky](https://nimble.eu.org/pkg/silky.md): Silky immediate mode UI graphics. · stable 0.1.0 · Nim >= 2.2.4
@@ -76,6 +76,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [denim\_ui\_canvas](https://nimble.eu.org/pkg/denim_ui_canvas.md): HTML Canvas backend for the denim ui engine · Nim >= 1.4.0
 - [denim\_ui\_cairo](https://nimble.eu.org/pkg/denim_ui_cairo.md): Cairo backend for the denim ui engine · Nim >= 1.4.2
 - [gintro](https://nimble.eu.org/pkg/gintro.md): High level GObject-Introspection based GTK4/GTK3 bindings (Nim 2.x compatible) · Nim >= 2.0.0
+- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nimclutter](https://nimble.eu.org/pkg/nimclutter.md): Nim bindings for Clutter toolkit. · Nim >= 0.18.0
 - [nimino\_core](https://nimble.eu.org/pkg/nimino_core.md): Nimino application framework: app lifecycle, typed RPC, profiles, downloads, navigation and permission policy over native WebViews · stable v0.2.9 · Nim >= 2.2.0
 - [nimino\_native](https://nimble.eu.org/pkg/nimino_native.md): Thin native Window/WebView layer for Nimino: Win32 + WebView2, GTK 4 + WebKitGTK 6.0, and AppKit + WKWebView · stable v0.2.9 · Nim >= 2.2.0
@@ -83,7 +84,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nsdl1](https://nimble.eu.org/pkg/nsdl1.md): High level SDL 1.2 shared library wrapper · stable 0.9.6
 - [wisp](https://nimble.eu.org/pkg/wisp.md): Native compiled GUI library for Nimony (Nim 3) 6.0.0+: declarative widgets, constraint layout, UTF-8 text, OpenGL/Vulkan/CPU 2D/3D rendering over Wayland, X11, Win32 and Cocoa. Zero SDL2. (Nimony) · stable v0.1.0
 - [hashbrowns](https://nimble.eu.org/pkg/hashbrowns.md): Small GUI utility for hashing files or mass hashing directories · Nim >= 1.6
-- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nimx2](https://nimble.eu.org/pkg/nimx2.md): GUI framework
 - [powernim](https://nimble.eu.org/pkg/powernim.md): Basic power menu for Linux (with systemd)
 - [yukiko](https://nimble.eu.org/pkg/yukiko.md): The Nim GUI asynchronous framework based on SDL2.

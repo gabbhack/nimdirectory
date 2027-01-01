@@ -2,7 +2,7 @@
 
 > Expat wrapper for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/expat.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/expat.html)
 
 [Repository](https://github.com/nim-lang/expat) · [Manifest](https://github.com/nim-lang/expat/blob/HEAD/expat.nimble)
 

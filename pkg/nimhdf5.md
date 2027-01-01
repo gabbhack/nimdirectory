@@ -2,7 +2,7 @@
 
 > Bindings for the HDF5 data format C library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimhdf5.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimhdf5.html)
 
 [Repository](https://github.com/Vindaar/nimhdf5) · [Manifest](https://github.com/Vindaar/nimhdf5/blob/HEAD/nimhdf5.nimble)
 

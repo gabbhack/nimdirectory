@@ -2,7 +2,7 @@
 
 > An extremely fast, ExpressJS-style web microframework for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/invoker.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/invoker.html)
 
 [Repository](https://gitlab.com/aceoflaguna/invoker) · [Manifest](https://gitlab.com/aceoflaguna/invoker/-/blob/HEAD/invoker.nimble)
 

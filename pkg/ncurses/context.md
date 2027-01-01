@@ -2,7 +2,7 @@
 
 > A wrapper for NCurses
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ncurses.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ncurses.html)
 
 [Repository](https://github.com/walkre-niboshi/nim-ncurses) · [Manifest](https://github.com/walkre-niboshi/nim-ncurses/blob/HEAD/ncurses.nimble)
 

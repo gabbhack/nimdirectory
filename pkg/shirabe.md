@@ -2,7 +2,7 @@
 
 > Gitignore-aware recursive file listing and grep
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/shirabe.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/shirabe.html)
 
 [Repository](https://github.com/fox0430/shirabe) · [Manifest](https://github.com/fox0430/shirabe/blob/HEAD/shirabe.nimble)
 

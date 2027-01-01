@@ -2,7 +2,7 @@
 
 > Simple RCON client in Nim lang.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimrcon.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimrcon.html)
 
 [Repository](https://github.com/ada-af/nimrcon) · [Manifest](https://github.com/ada-af/nimrcon/blob/HEAD/nimrcon.nimble)
 

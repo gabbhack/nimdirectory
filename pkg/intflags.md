@@ -2,7 +2,7 @@
 
 > sugar to generate intflag enum as well as operations
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/intflags.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/intflags.html)
 
 [Repository](https://github.com/nim-meta/intflags) · [Manifest](https://github.com/nim-meta/intflags/blob/HEAD/intflags.nimble) · [External documentation](https://nim-meta.github.io/intflags)
 

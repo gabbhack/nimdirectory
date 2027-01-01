@@ -2,7 +2,7 @@
 
 > Render LaTeX math as multiline Unicode text
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/matext.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/matext.html)
 
 [Repository](https://git.sr.ht/~xigoi/matext) · [Manifest](https://git.sr.ht/~xigoi/matext/tree/HEAD/item/matext.nimble)
 

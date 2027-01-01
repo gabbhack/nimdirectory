@@ -2,7 +2,7 @@
 
 > Wrapper for the TCL programming language
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tcl.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tcl.html)
 
 [Repository](https://github.com/nim-lang/tcl) · [Manifest](https://github.com/nim-lang/tcl/blob/HEAD/tcl.nimble)
 

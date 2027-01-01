@@ -1,8 +1,8 @@
 # nigui devel API
 
-Reference: [nigui](https://nimble.eu.org/docs/nigui/devel/) · full · 731 indexed declarations
+Reference: [nigui](https://nimble.eu.org/docs/nigui/devel/) · full · 734 indexed declarations
 
-Commit: ea5dd14c9bad94c0922667ae17cc8602a73cc27c · Compiler: 2.4.4 · Coverage: 1%
+Commit: a3372c3830027f1a047a1e16278df05549b80a3c · Compiler: 2.4.4 · Coverage: 1%
 
 ## Declared requirements
 
@@ -19,18 +19,45 @@ Isolated builds without dependencies. Not run means unknown.
 
 ## Modules
 
-- [nigui](https://nimble.eu.org/docs/nigui/devel/m-7e44e6127d70.md): 410 declarations
+- [nigui](https://nimble.eu.org/docs/nigui/devel/m-7e44e6127d70.md): 413 declarations
 - [nigui/private/gtk3/gtk3](https://nimble.eu.org/docs/nigui/devel/m-473340500f12.md): 321 declarations
 
 ## API diff
 
-0.2.8 → devel: 20 added, 1 removed, 23 changed. [0.2.8](https://nimble.eu.org/docs/nigui/0.2.8/index.md) → [devel](https://nimble.eu.org/docs/nigui/devel/index.md)
+0.2.8 → devel: 23 added, 1 removed, 59 changed. [0.2.8](https://nimble.eu.org/docs/nigui/0.2.8/index.md) → [devel](https://nimble.eu.org/docs/nigui/devel/index.md)
 
 ```diff
 - src/nigui.nim: proc init(window: WindowImpl) {.raises: [Exception], tags: [RootEffect,
     ReadIOEffect, ReadDirEffect], forbids: [].}
 + src/nigui.nim: proc init(window: WindowImpl) {.raises: [CatchableError, Exception], tags: [
     RootEffect, ReadIOEffect, ReadDirEffect], forbids: [].}
+- src/nigui.nim: method destroy(canvas: Canvas) {.base, locks: "unknown", raises: [], tags: [],
+                                 forbids: [].}
++ src/nigui.nim: method destroy(canvas: Canvas) {.base, raises: [], tags: [], forbids: [].}
+- src/nigui.nim: method fontFamily=(canvas: Canvas; fontFamily: string) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method fontFamily=(canvas: Canvas; fontFamily: string) {.base, raises: [],
+    tags: [], forbids: [].}
+- src/nigui.nim: method fontSize=(canvas: Canvas; fontSize: float) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method fontSize=(canvas: Canvas; fontSize: float) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method fontBold=(canvas: Canvas; fontBold: bool) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method fontBold=(canvas: Canvas; fontBold: bool) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method textColor=(canvas: Canvas; color: Color) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method textColor=(canvas: Canvas; color: Color) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method lineColor=(canvas: Canvas; color: Color) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method lineColor=(canvas: Canvas; color: Color) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method areaColor=(canvas: Canvas; color: Color) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method areaColor=(canvas: Canvas; color: Color) {.base, raises: [], tags: [],
+    forbids: [].}
 - src/nigui.nim: method drawText(canvas: Canvas; text: string; x, y = 0) {.base,
     raises: [Exception], tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method drawText(canvas: Canvas; text: string; x, y = 0) {.base,
@@ -69,6 +96,22 @@ Isolated builds without dependencies. Not run means unknown.
     raises: [Exception], tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method setPixel(canvas: Canvas; x, y: int; color: Color) {.base,
     raises: [CatchableError, Exception], tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method getTextLineWidth(canvas: Canvas; text: string): int {.base,
+    locks: "unknown", raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method getTextLineWidth(canvas: Canvas; text: string): int {.base, raises: [],
+    tags: [], forbids: [].}
+- src/nigui.nim: method getTextLineWidth(control: Control; text: string): int {.base,
+    locks: "unknown", raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method getTextLineWidth(control: Control; text: string): int {.base, raises: [],
+    tags: [], forbids: [].}
+- src/nigui.nim: method getTextLineHeight(canvas: Canvas): int {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method getTextLineHeight(canvas: Canvas): int {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method getTextLineHeight(control: Control): int {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method getTextLineHeight(control: Control): int {.base, raises: [], tags: [],
+    forbids: [].}
 - src/nigui.nim: method loadFromFile(image: Image; filePath: string) {.base, raises: [Exception],
     tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method loadFromFile(image: Image; filePath: string) {.base,
@@ -85,6 +128,10 @@ Isolated builds without dependencies. Not run means unknown.
     raises: [Exception], tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method saveToJpegFile(image: Image; filePath: string; quality = 80) {.base,
     raises: [Exception, CatchableError], tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method control=(window: Window; control: Control) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method control=(window: Window; control: Control) {.base, raises: [], tags: [],
+    forbids: [].}
 - src/nigui.nim: method add(window: Window; control: Control) {.base, raises: [Exception],
     tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method add(window: Window; control: Control) {.base,
@@ -93,22 +140,113 @@ Isolated builds without dependencies. Not run means unknown.
     tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method add(container: Container; control: Control) {.base,
     raises: [CatchableError, Exception], tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method title=(window: Window; title: string) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method title=(window: Window; title: string) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method x=(window: Window; x: int) {.base, locks: "unknown", raises: [],
+                                    tags: [], forbids: [].}
++ src/nigui.nim: method x=(window: Window; x: int) {.base, raises: [], tags: [], forbids: [].}
 - src/nigui.nim: method x=(control: Control; x: int) {.base, raises: [Exception],
                                       tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method x=(control: Control; x: int) {.base, raises: [CatchableError, Exception],
                                       tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method y=(window: Window; y: int) {.base, locks: "unknown", raises: [],
+                                    tags: [], forbids: [].}
++ src/nigui.nim: method y=(window: Window; y: int) {.base, raises: [], tags: [], forbids: [].}
 - src/nigui.nim: method y=(control: Control; y: int) {.base, raises: [Exception],
                                       tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method y=(control: Control; y: int) {.base, raises: [CatchableError, Exception],
                                       tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method centerOnScreen(window: Window) {.base, locks: "unknown", raises: [],
+                                        tags: [], forbids: [].}
++ src/nigui.nim: method centerOnScreen(window: Window) {.base, raises: [], tags: [], forbids: [].}
+- src/nigui.nim: method width=(window: Window; width: int) {.base, locks: "unknown", raises: [],
+    tags: [], forbids: [].}
++ src/nigui.nim: method width=(window: Window; width: int) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method height=(window: Window; height: int) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method height=(window: Window; height: int) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method minWidth(control: Control): int {.base, locks: "unknown", raises: [],
+    tags: [], forbids: [].}
++ src/nigui.nim: method minWidth(control: Control): int {.base, raises: [], tags: [], forbids: [].}
+- src/nigui.nim: method minWidth=(window: Window; minWidth: int) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method minWidth=(window: Window; minWidth: int) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method minHeight(control: Control): int {.base, locks: "unknown", raises: [],
+    tags: [], forbids: [].}
++ src/nigui.nim: method minHeight(control: Control): int {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method minHeight=(window: Window; minHeight: int) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method minHeight=(window: Window; minHeight: int) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method resizable=(window: Window; resizable: bool) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method resizable=(window: Window; resizable: bool) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method iconPath=(window: Window; iconPath: string) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method iconPath=(window: Window; iconPath: string) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method setPosition(control: Control; x, y: int) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method setPosition(control: Control; x, y: int) {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method naturalWidth(control: Control): int {.base, locks: "unknown",
+    raises: [Exception], tags: [RootEffect], forbids: [].}
++ src/nigui.nim: method naturalWidth(control: Control): int {.base, raises: [Exception],
+    tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method naturalHeight(control: Control): int {.base, locks: "unknown",
+    raises: [Exception], tags: [RootEffect], forbids: [].}
++ src/nigui.nim: method naturalHeight(control: Control): int {.base, raises: [Exception],
+    tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method xScrollPos=(control: Control; xScrollPos: int) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method xScrollPos=(control: Control; xScrollPos: int) {.base, raises: [],
+    tags: [], forbids: [].}
+- src/nigui.nim: method yScrollPos=(control: Control; yScrollPos: int) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method yScrollPos=(control: Control; yScrollPos: int) {.base, raises: [],
+    tags: [], forbids: [].}
+- src/nigui.nim: method setFontSize(control: Control; fontSize: float) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method setFontSize(control: Control; fontSize: float) {.base, raises: [],
+    tags: [], forbids: [].}
+- src/nigui.nim: method setFontBold(control: Control; fontBold: bool) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method setFontBold(control: Control; fontBold: bool) {.base, raises: [],
+    tags: [], forbids: [].}
 - src/nigui.nim: method frame=(container: Container; frame: Frame) {.base, raises: [Exception],
     tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method frame=(container: Container; frame: Frame) {.base,
     raises: [CatchableError, Exception], tags: [RootEffect], forbids: [].}
 - src/nigui.nim: method remove(container: Container; control: Control) {.base, locks: "unknown",
     raises: [Exception], tags: [RootEffect], forbids: [].}
-+ src/nigui.nim: method remove(container: Container; control: Control) {.base, locks: "unknown",
++ src/nigui.nim: method remove(container: Container; control: Control) {.base,
     raises: [CatchableError, Exception], tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method getPadding(frame: Frame): Spacing {.base, locks: "unknown", raises: [],
+    tags: [], forbids: [].}
++ src/nigui.nim: method getPadding(frame: Frame): Spacing {.base, raises: [], tags: [],
+    forbids: [].}
+- src/nigui.nim: method setInnerSize(container: Container; width, height: int) {.base,
+    locks: "unknown", raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method setInnerSize(container: Container; width, height: int) {.base,
+    raises: [], tags: [], forbids: [].}
+- src/nigui.nim: method text(textBox: TextBox): string {.base, locks: "unknown", raises: [],
+                                        tags: [], forbids: [].}
++ src/nigui.nim: method text(textBox: TextBox): string {.base, raises: [], tags: [], forbids: [].}
+- src/nigui.nim: method text=(frame: Frame; text: string) {.base, locks: "unknown",
+    raises: [Exception], tags: [RootEffect], forbids: [].}
++ src/nigui.nim: method text=(frame: Frame; text: string) {.base, raises: [Exception],
+    tags: [RootEffect], forbids: [].}
+- src/nigui.nim: method text=(textBox: TextBox; text: string) {.base, locks: "unknown",
+    raises: [], tags: [], forbids: [].}
++ src/nigui.nim: method text=(textBox: TextBox; text: string) {.base, raises: [], tags: [],
+    forbids: [].}
 - src/nigui/private/gtk3/gtk3.nim: proc g_slist_length(list: pointer): int {.importc, cdecl, dynlib: libgtk3Path,
     raises: [], tags: [], forbids: [].}
 + src/nigui/private/gtk3/gtk3.nim: proc g_slist_length(list: pointer): cint {.importc, cdecl, dynlib: libgtk3Path,
@@ -128,6 +266,12 @@ Isolated builds without dependencies. Not run means unknown.
 + src/nigui.nim: MouseMoveProc = proc (event: MouseEvent)
 + src/nigui.nim: MouseEnterProc = proc (event: MouseEvent)
 + src/nigui.nim: MouseLeaveProc = proc (event: MouseEvent)
++ src/nigui.nim: method handleMouseMoveEvent(control: Control; event: MouseEvent) {.base,
+    raises: [Exception], tags: [RootEffect], forbids: [].}
++ src/nigui.nim: method handleMouseEnterEvent(control: Control; event: MouseEvent) {.base,
+    raises: [Exception], tags: [RootEffect], forbids: [].}
++ src/nigui.nim: method handleMouseLeaveEvent(control: Control; event: MouseEvent) {.base,
+    raises: [Exception], tags: [RootEffect], forbids: [].}
 + src/nigui.nim: method onMouseMove(control: Control): MouseMoveProc {.base, raises: [],
     tags: [], forbids: [].}
 + src/nigui.nim: method onMouseMove=(control: Control; callback: MouseMoveProc) {.base,

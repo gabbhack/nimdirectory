@@ -31,6 +31,7 @@
 - [odt](https://nimble.eu.org/categories/odt.md): 1 packages
 - [office](https://nimble.eu.org/categories/office.md): 1 packages
 - [official](https://nimble.eu.org/categories/official.md): 9 packages
+- [offline](https://nimble.eu.org/categories/offline.md): 1 packages
 - [offsetting](https://nimble.eu.org/categories/offsetting.md): 1 packages
 - [og](https://nimble.eu.org/categories/og.md): 1 packages
 - [ogg](https://nimble.eu.org/categories/ogg.md): 3 packages

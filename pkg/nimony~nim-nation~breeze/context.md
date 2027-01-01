@@ -2,7 +2,7 @@
 
 > HTTP policy and SQL glue for the Nimony web stack
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~breeze.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~breeze.html)
 
 Declared Nimony (Nim 3) support.
 

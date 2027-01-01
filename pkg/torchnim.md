@@ -2,7 +2,7 @@
 
 > PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
 
 [Repository](https://github.com/kbelludoo/torchnim) · [Manifest](https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install torchnim` · Atlas: `atlas use torchnim`
 - Latest tag: v0.6.0
 - Development manifest: 0.7.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-31
+- Last commit date: 2027-01-01
 - Stars: 12
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-31 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2027-01-01 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #tensor | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [torch](https://nimble.eu.org/pkg/torch.md) | #machine-learning | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 [hippo](https://nimble.eu.org/pkg/hippo.md) | #cuda | v0.8.0 | >= 2.1.9 | MIT | 2026-12-11 | 0
@@ -122,7 +122,7 @@ determinístico e salvar/carregar pesos (saveStateDict/loadStateDict;
 safetensors ler/escrever com saveSafetensors/loadSafetensors,
 F32/F64, metadata, erro claro em dtype errado — fase 5)
 
-- 74 testes CPU (17 tensor + 13 nn + 6 transformer + 6 safetensors + 11 ONNX + 12 elementwise/redução + 3 GEMM + 6 mini IA) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
+- 75 testes CPU (17 tensor + 14 nn + 6 transformer + 6 safetensors + 11 ONNX + 12 elementwise/redução + 3 GEMM + 6 mini IA) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
 views/broadcast/elementwise/reduções/softmax/cat/matmul em lote, Conv2d,
 pooling, Embedding, LayerNorm, CrossEntropy e indexSelect
 

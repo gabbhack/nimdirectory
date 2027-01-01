@@ -2,7 +2,7 @@
 
 > Nim CMAES library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimcmaes.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcmaes.html)
 
 [Repository](https://github.com/zevv/nimcmaes) · [Manifest](https://github.com/zevv/nimcmaes/blob/HEAD/nimcmaes.nimble)
 

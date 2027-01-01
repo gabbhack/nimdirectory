@@ -2,7 +2,7 @@
 
 > \`Section\` macro with BDD aliases for testing
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sections.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sections.html)
 
 [Repository](https://github.com/c0ffeeartc/nim-sections) · [Manifest](https://github.com/c0ffeeartc/nim-sections/blob/HEAD/sections.nimble)
 

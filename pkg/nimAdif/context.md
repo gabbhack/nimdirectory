@@ -2,7 +2,7 @@
 
 > An Amateur Data Interchange Format (ADIF) formatter and parser.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimAdif.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimAdif.html)
 
 [Repository](https://github.com/clzls/nimAdif) · [Manifest](https://github.com/clzls/nimAdif/blob/HEAD/nimAdif.nimble)
 

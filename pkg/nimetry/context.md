@@ -2,7 +2,7 @@
 
 > Plotting module in pure nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimetry.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimetry.html)
 
 [Repository](https://github.com/refaqtor/nimetry) · [Manifest](https://github.com/refaqtor/nimetry/blob/HEAD/nimetry.nimble) · [External documentation](https://benjif.github.io/nimetry)
 

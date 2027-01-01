@@ -2,7 +2,7 @@
 
 > rect is a command to crop/paste rectangle text.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/rect.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rect.html)
 
 [Repository](https://github.com/jiro4989/rect) · [Manifest](https://github.com/jiro4989/rect/blob/HEAD/rect.nimble)
 

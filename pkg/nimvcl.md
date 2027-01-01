@@ -2,7 +2,7 @@
 
 > Delphi VCL-style UI library for Nim, drawn with SDL3
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
 
 [Repository](https://github.com/Vyrnexis/nimvcl) · [Manifest](https://github.com/Vyrnexis/nimvcl/blob/HEAD/nimvcl.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install nimvcl` · Atlas: `atlas use nimvcl`
 - License: MIT
 - Owner: Vyrnexis
 - Author: Vyrnexis
-- Latest tag: v0.11.4
-- Development manifest: 0.11.4
+- Latest tag: v0.11.5
+- Development manifest: 0.11.5
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-27
+- Last commit date: 2026-12-30
 - Stars: 28
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-27 | 1
+[nimvcl](https://nimble.eu.org/pkg/nimvcl.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-30 | 1
 [sdl3\_nim](https://nimble.eu.org/pkg/sdl3_nim.md) | #sdl3 | — | >= 2.0.16 | MIT | 2026-12-21 | 2
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #gui | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 [nim2d](https://nimble.eu.org/pkg/nim2d.md) | #sdl3 | — | >= 2.0.0 | zlib | 2026-07-10 | 0
@@ -65,7 +65,7 @@ events, actions, menus, and a form macro that works like a .dfm checked by
 the compiler. Forms can also live in text form files, in NIF (.nif),
 which is what the visual designer edits.
 
-Status: version 0.11.4. The API can still change before 1.0; see the
+Status: version 0.11.5. The API can still change before 1.0; see the
 Component Reference and
 changelog. Source: https://github.com/Vyrnexis/nimvcl.
 

@@ -2,7 +2,7 @@
 
 > Read and write to Xiaomi IOT devices.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/xiaomi.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/xiaomi.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_xiaomi) · [Manifest](https://github.com/ThomasTJdev/nim_xiaomi/blob/HEAD/xiaomi.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [xiaomi](https://nimble.eu.org/pkg/xiaomi.md) | Selected | — | >= 0.19.0 | MIT | 2019-02-15 | 1
-[nmqtt](https://nimble.eu.org/pkg/nmqtt.md) | #iot | v1.1.2 | >= 1.0.6 | MIT | 2026-10-15 | 2
+[nmqtt](https://nimble.eu.org/pkg/nmqtt.md) | #iot | v1.1.2 | >= 1.0.6 | MIT | 2026-12-31 | 2
 [jazzy](https://nimble.eu.org/pkg/jazzy.md) | write | v0.5.0 | >= 2.2.4 | MIT | 2026-11-23 | 1
 [amysql](https://nimble.eu.org/pkg/amysql.md) | write | v0.8.0 | >= 1.3.1 | MIT | 2026-12-06 | 0
 

@@ -2,7 +2,7 @@
 
 > Programmatically manage jobs in a Nomad cluster
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nmgr.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nmgr.html)
 
 [Repository](https://github.com/cycneuramus/nmgr) · [Manifest](https://github.com/cycneuramus/nmgr/blob/HEAD/nmgr.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nmgr](https://nimble.eu.org/pkg/nmgr.md) | Selected | v2.0.1 | >= 2.2.2 | GPL-3.0-only | 2026-12-08 | 0
-[nimver](https://nimble.eu.org/pkg/nimver.md) | #cli | v5.7.1 | >= 2.2.12 | MIT | 2026-12-15 | 0
+[nimver](https://nimble.eu.org/pkg/nimver.md) | #cli | v5.8.0 | >= 2.2.12 | MIT | 2026-12-31 | 0
 [moe](https://nimble.eu.org/pkg/moe.md) | #cli | v0.5.0 | >= 2.2.4 | GPLv3 | 2026-12-31 | 0
 [ttop](https://nimble.eu.org/pkg/ttop.md) | #cli | v1.8.1 | >= 2.4.4 | MIT | 2026-12-15 | 0
 

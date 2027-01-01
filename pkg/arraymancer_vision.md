@@ -2,7 +2,7 @@
 
 > Image transformation and visualization utilities for arraymancer
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/arraymancer_vision.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/arraymancer_vision.html)
 
 **Archived repository.**
 

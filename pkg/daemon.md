@@ -2,7 +2,7 @@
 
 > Cross-platform process daemonization library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/daemon.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/daemon.html)
 
 [Repository](https://github.com/status-im/nim-daemon) · [Manifest](https://github.com/status-im/nim-daemon/blob/HEAD/daemon.nimble)
 

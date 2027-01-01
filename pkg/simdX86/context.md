@@ -2,7 +2,7 @@
 
 > Wrappers for X86 SIMD intrinsics
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/simdX86.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/simdX86.html)
 
 [Repository](https://github.com/nimlibs/simdX86) · [Manifest](https://github.com/nimlibs/simdX86/blob/HEAD/simdX86.nimble)
 

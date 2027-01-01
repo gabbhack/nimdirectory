@@ -2,7 +2,7 @@
 
 > Tiny object relational mapper (torm) for SQLite in Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/torm.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/torm.html)
 
 [Repository](https://github.com/enimatek-nl/torm) · [Manifest](https://github.com/enimatek-nl/torm/blob/HEAD/torm.nimble)
 

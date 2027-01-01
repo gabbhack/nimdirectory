@@ -2,7 +2,7 @@
 
 > a wrapper for the Canvas API
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jscanvas.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jscanvas.html)
 
 [Repository](https://github.com/planetis-m/jscanvas) · [Manifest](https://github.com/planetis-m/jscanvas/blob/HEAD/jscanvas.nimble)
 

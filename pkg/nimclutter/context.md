@@ -2,7 +2,7 @@
 
 > Nim bindings for Clutter toolkit.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimclutter.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimclutter.html)
 
 [Repository](https://github.com/KeepCoolWithCoolidge/nimclutter) · [Manifest](https://github.com/KeepCoolWithCoolidge/nimclutter/blob/HEAD/nimclutter.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimclutter](https://nimble.eu.org/pkg/nimclutter.md) | Selected | — | >= 0.18.0 | LGPLv2.1 | 2018-09-16 | 0
-[nigui](https://nimble.eu.org/pkg/nigui.md) | #gtk | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
+[nigui](https://nimble.eu.org/pkg/nigui.md) | #gtk | v0.2.8 | >= 1.0.0 | MIT | 2026-12-31 | 4
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #gtk | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 [gintro](https://nimble.eu.org/pkg/gintro.md) | #gtk | — | >= 2.0.0 | MIT | 2026-04-07 | 1
 

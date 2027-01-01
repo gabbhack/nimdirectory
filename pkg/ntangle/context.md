@@ -2,7 +2,7 @@
 
 > Command-line utility for Tangling of Org mode documents
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/ntangle.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ntangle.html)
 
 [Repository](https://github.com/OrgTangle/ntangle) · [Manifest](https://github.com/OrgTangle/ntangle/blob/HEAD/ntangle.nimble)
 

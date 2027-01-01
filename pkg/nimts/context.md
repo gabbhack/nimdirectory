@@ -2,7 +2,7 @@
 
 > Seamless TypeScript & WebAssembly bridge for Nim with Vite integration, sync/async loaders, and Future<->Promise bridge
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimts.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimts.html)
 
 [Repository](https://github.com/axiomantic/nimts) · [Manifest](https://github.com/axiomantic/nimts/blob/HEAD/nimts.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimts](https://nimble.eu.org/pkg/nimts.md) | Selected | v0.4.0 | >= 2.0.0 | MIT | 2026-12-14 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #typescript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #typescript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-31 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #codegen | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [wasmrt](https://nimble.eu.org/pkg/wasmrt.md) | #webassembly | 0.2.0 | — | MIT | 2026-04-07 | 2
 

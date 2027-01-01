@@ -1,6 +1,6 @@
 # library packages
 
-651 packages · 71 active GitHub repositories in 90 days · 2026-12-31 UTC
+651 packages · 71 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -170,7 +170,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [clapfn](https://nimble.eu.org/pkg/clapfn.md): A fast and simple command line argument parser inspired by Python's argparse. · Nim >= 1.2.0
 - [nimAGG](https://nimble.eu.org/pkg/nimAGG.md): Hi Fidelity Rendering Engine
 - [nre](https://nimble.eu.org/pkg/nre.md): A better regular expression library
-- [serde](https://nimble.eu.org/pkg/serde.md): Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json. · stable v1.2.3
+- [serde](https://nimble.eu.org/pkg/serde.md): Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json. · stable v1.2.4
 - [testutils](https://nimble.eu.org/pkg/testutils.md): A comprehensive toolkit for all your testing needs · stable v0.9.0 · Nim >= 2.2.2
 - [bcrypt](https://nimble.eu.org/pkg/bcrypt.md): Wraps the bcrypt (blowfish) library for creating encrypted hashes (useful for passwords)
 - [boneIO](https://nimble.eu.org/pkg/boneIO.md): A low level GPIO library for the BeagleBone board family
@@ -219,7 +219,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [asciitext](https://nimble.eu.org/pkg/asciitext.md): Ascii Text allows you to print large ASCII fonts for the console and for the web · Nim >= 1.2.6
 - [autotemplate](https://nimble.eu.org/pkg/autotemplate.md): Small library to automatically generate type-bound templates from files · Nim >= 1.6.0
 - [clibpp](https://nimble.eu.org/pkg/clibpp.md): Easy way to 'Mock' C++ interface
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.15 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.16 · Nim >= 2.2.12
 - [github\_api](https://nimble.eu.org/pkg/github_api.md): Nim wrapper for the GitHub API · Nim >= 0.17.2
 - [integers](https://nimble.eu.org/pkg/integers.md): Ergonomic arbitrary precision integers wrapping GMP · Nim >= 1.6
 - [nat\_traversal](https://nimble.eu.org/pkg/nat_traversal.md): miniupnpc and libnatpmp wrapper · Nim >= 1.6.16
@@ -320,6 +320,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimip](https://nimble.eu.org/pkg/nimip.md): Asynchronously lookup IP addresses with this tiny, hybrid Nim application. · stable 1.3 · Nim >= 2.0.0
 - [pnm](https://nimble.eu.org/pkg/pnm.md): pnm is library for PNM (Portable AnyMap). · stable v2.1.1 · Nim >= 0.19.4
 - [stdx](https://nimble.eu.org/pkg/stdx.md): A collection of extra utilities for Nim. · stable v0.2.3 · Nim >= 2.0.0
+- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
 - [RC4](https://nimble.eu.org/pkg/RC4.md): RC4 library implementation · Nim >= 0.20.0
 - [alignment](https://nimble.eu.org/pkg/alignment.md): alignment is a library to align strings. · stable v1.3.0 · Nim >= 1.0.0
 - [bitseqs](https://nimble.eu.org/pkg/bitseqs.md): Utility for a bit manipulation · Nim >= 1.6.0
@@ -337,7 +338,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [package\_visible\_types](https://nimble.eu.org/pkg/package_visible_types.md): A hacky helper lib for authoring Nim packages with package-level visiblity · Nim >= 0.18.0
 - [rclnim](https://nimble.eu.org/pkg/rclnim.md): Nim bindings for ROS2 · Nim >= 2.0
 - [shiftfields](https://nimble.eu.org/pkg/shiftfields.md): ShiftField type and sugar for c-style shift bitfields in nim. · Nim >= 1.6.6
-- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
 - [utils](https://nimble.eu.org/pkg/utils.md): Collection of string, parsing, pointer, ... utilities.
 - [argument\_parser](https://nimble.eu.org/pkg/argument_parser.md): Provides a complex command-line parser
 - [basic2d](https://nimble.eu.org/pkg/basic2d.md): Deprecated module for vector/matrices operations. · Nim >= 0.17.2
@@ -402,6 +402,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [luhny](https://nimble.eu.org/pkg/luhny.md): Luhn's Algorithm implementation in Nim · Nim >= 0.17.2
 - [moduleinit](https://nimble.eu.org/pkg/moduleinit.md): Nim module/thread initialisation ordering library · Nim >= 0.18.0
 - [mongrel2](https://nimble.eu.org/pkg/mongrel2.md): Handler framework for the Mongrel2 web server. · Nim >= 1.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.1 · Nim >= 2.4.0
 - [networkutils](https://nimble.eu.org/pkg/networkutils.md): Various networking utils · Nim >= 2.0
 - [nimgeos](https://nimble.eu.org/pkg/nimgeos.md): Nim wrapper for the GEOS geometry engine (\`libgeos\_c\`). · stable v1.0.0 · Nim >= 2.0.0
 - [nimosc](https://nimble.eu.org/pkg/nimosc.md): A wrapper around liblo for the Open Sound Control (OSC) protocol · Nim >= 1.0
@@ -438,7 +439,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [joyent\_http\_parser](https://nimble.eu.org/pkg/joyent_http_parser.md): Wrapper for high performance HTTP parsing library. · Nim >= 0.17.2
 - [keycard-sdk](https://nimble.eu.org/pkg/keycard-sdk.md): Nim SDK to interact with the Status Keycard · stable 0.2.0 · Nim >= 1.6.14
 - [lis3dhtr](https://nimble.eu.org/pkg/lis3dhtr.md): Ratel library for the LIS3DHTR 3-axis accelerometer · Nim >= 1.6.10
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.1 · Nim >= 2.4.0
 - [nhsl](https://nimble.eu.org/pkg/nhsl.md): Nim Hessian Serialization Library encodes/decodes data into the Hessian binary protocol
 - [nshout](https://nimble.eu.org/pkg/nshout.md): Nim bindings for libshout
 - [nssh](https://nimble.eu.org/pkg/nssh.md): Pure Nim SSH client and server · Nim >= 2.2.10

@@ -2,7 +2,7 @@
 
 > A line editing library in pure Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/minline.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/minline.html)
 
 [Repository](https://git.sr.ht/~h3rald/minline) · [Manifest](https://git.sr.ht/~h3rald/minline/tree/HEAD/item/minline.nimble) · [Website](https://h3rald.com/minline)
 

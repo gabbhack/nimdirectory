@@ -2,7 +2,7 @@
 
 > Pure nim fuzzy search implementation. Supports substrings etc
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/fuzzy.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fuzzy.html)
 
 [Repository](https://github.com/pigmej/fuzzy) · [Manifest](https://github.com/pigmej/fuzzy/blob/HEAD/fuzzy.nimble)
 

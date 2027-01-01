@@ -2,7 +2,7 @@
 
 > UTF-8 test cases and supporting code.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/utf8tests.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/utf8tests.html)
 
 [Repository](https://github.com/flenniken/utf8tests) · [Manifest](https://github.com/flenniken/utf8tests/blob/HEAD/utf8tests.nimble) · [External documentation](https://github.com/flenniken/utf8tests/)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [utf8tests](https://nimble.eu.org/pkg/utf8tests.md) | Selected | v0.1.2 | >= 2.0.2 | MIT | 2026-12-01 | 0
-[image](https://nimble.eu.org/pkg/image.md) | #decoder | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #decoder | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [ustring](https://nimble.eu.org/pkg/ustring.md) | #utf-8 | 0.2.2 | >= 0.20.0 | MIT | 2019-07-01 | 0
 [mutf8](https://nimble.eu.org/pkg/mutf8.md) | #utf-8 | — | >= 1.6.0 | Apache-2.0 | 2025-08-27 | 0
 

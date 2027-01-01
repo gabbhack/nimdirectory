@@ -2,7 +2,7 @@
 
 > MQTT wrapper for nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/mqtt.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mqtt.html)
 
 [Repository](https://github.com/barnybug/nim-mqtt) · [Manifest](https://github.com/barnybug/nim-mqtt/blob/HEAD/mqtt.nimble)
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [mqtt](https://nimble.eu.org/pkg/mqtt.md) | Selected | — | — | MIT | 2015-07-07 | 0
-[nmqtt](https://nimble.eu.org/pkg/nmqtt.md) | #mqtt | v1.1.2 | >= 1.0.6 | MIT | 2026-10-15 | 2
+[nmqtt](https://nimble.eu.org/pkg/nmqtt.md) | #mqtt | v1.1.2 | >= 1.0.6 | MIT | 2026-12-31 | 2
 [mq\_bridge](https://nimble.eu.org/pkg/mq_bridge.md) | #mqtt | v2.2.0 | >= 2.0.0 | MIT OR Apache-2.0 | 2026-12-27 | 0
 [nimha](https://nimble.eu.org/pkg/nimha.md) | #mqtt | — | >= 1.0.4 | GPLv3 | 2019-11-30 | 0
 

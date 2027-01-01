@@ -2,7 +2,7 @@
 
 > A port of ManimCE in Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimanim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimanim.html)
 
 [Repository](https://github.com/himanshm/nimanim) · [Manifest](https://github.com/himanshm/nimanim/blob/HEAD/nimanim.nimble)
 

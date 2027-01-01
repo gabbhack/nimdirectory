@@ -2,7 +2,7 @@
 
 > Get information about colors and convert them in the command line
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/clr.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/clr.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Arbitrary base encoding-decoding functions, defaulting to Base-62.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/base62.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/base62.html)
 
 [Repository](https://github.com/singularperturbation/base62-encode) · [Manifest](https://github.com/singularperturbation/base62-encode/blob/HEAD/base62.nimble)
 

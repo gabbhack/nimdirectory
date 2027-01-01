@@ -2,7 +2,7 @@
 
 > Infer & generate command-line interface/option/argument parsers
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cligen.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cligen.html)
 
 [Repository](https://github.com/c-blake/cligen) · [Manifest](https://github.com/c-blake/cligen/blob/HEAD/cligen.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install cligen` · Atlas: `atlas use cligen`
 - Development manifest: 1.13.2
 - Requires Nim: >= 1.4.0
 - Last commit date: 2026-12-26
-- Stars: 584
+- Stars: 585
 - Documentation: full
 
 Tags: [library](https://nimble.eu.org/categories/library.md), [cli](https://nimble.eu.org/categories/cli.md), [command-line](https://nimble.eu.org/categories/command-line.md), [command line](https://nimble.eu.org/categories/x~57d82648e267fb96799e.md), [commandline](https://nimble.eu.org/categories/commandline.md), [arguments](https://nimble.eu.org/categories/arguments.md), [switches](https://nimble.eu.org/categories/switches.md), [options](https://nimble.eu.org/categories/options.md), [argparse](https://nimble.eu.org/categories/argparse.md), [optparse](https://nimble.eu.org/categories/optparse.md), [parser](https://nimble.eu.org/categories/parser.md), [parsing](https://nimble.eu.org/categories/parsing.md), [formatter](https://nimble.eu.org/categories/formatter.md), [formatting](https://nimble.eu.org/categories/formatting.md), [template engines](https://nimble.eu.org/categories/x~8f94b7570e5b9d0bf0e0.md), [highlighting](https://nimble.eu.org/categories/highlighting.md), [terminal](https://nimble.eu.org/categories/terminal.md), [color](https://nimble.eu.org/categories/color.md), [completion](https://nimble.eu.org/categories/completion.md), [help generation](https://nimble.eu.org/categories/x~e6bf2a463ae5a0a1904d.md), [abbreviation](https://nimble.eu.org/categories/abbreviation.md), [multiprocessing](https://nimble.eu.org/categories/multiprocessing.md)

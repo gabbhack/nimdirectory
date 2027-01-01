@@ -2,7 +2,7 @@
 
 > Nim wrapper of the liblzf C library.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimlzf.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimlzf.html)
 
 [Repository](https://github.com/Anuken/nimlzf) · [Manifest](https://github.com/Anuken/nimlzf/blob/HEAD/nimlzf.nimble)
 

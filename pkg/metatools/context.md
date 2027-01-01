@@ -2,7 +2,7 @@
 
 > Metaprogramming tools for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/metatools.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/metatools.html)
 
 [Repository](https://github.com/jxy/metatools) · [Manifest](https://github.com/jxy/metatools/blob/HEAD/metatools.nimble)
 

@@ -2,7 +2,7 @@
 
 > ThorVG Nim Wrapper
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/thorvg.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/thorvg.html)
 
 [Repository](https://github.com/elcritch/thorvg-nim) · [Manifest](https://github.com/elcritch/thorvg-nim/blob/HEAD/thorvg.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [thorvg](https://nimble.eu.org/pkg/thorvg.md) | Selected | — | — | Unlicense | 2025-06-07 | 0
-[figdraw](https://nimble.eu.org/pkg/figdraw.md) | #graphics | v0.55.3 | >= 2.2.12 | MIT | 2026-12-31 | 1
+[figdraw](https://nimble.eu.org/pkg/figdraw.md) | #graphics | v0.56.0 | >= 2.2.12 | MIT | 2027-01-01 | 1
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #graphics | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [impeller](https://nimble.eu.org/pkg/impeller.md) | #graphics | — | >= 2.0.0 | MIT | 2026-09-18 | 0
 

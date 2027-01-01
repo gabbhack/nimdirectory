@@ -2,7 +2,7 @@
 
 > Signal processing primitives (FFT, ...)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/impulse.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/impulse.html)
 
 [Repository](https://github.com/SciNim/impulse) · [Manifest](https://github.com/SciNim/impulse/blob/HEAD/impulse.nimble)
 

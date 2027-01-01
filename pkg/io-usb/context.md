@@ -2,7 +2,7 @@
 
 > Obsolete - please use libusb instead!
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/io-usb.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/io-usb.html)
 
 [Repository](https://github.com/nimious/libusb) · [Manifest](https://github.com/nimious/libusb/blob/HEAD/libusb.nimble) · [Website](https://github.com/nimious/io-usb)
 

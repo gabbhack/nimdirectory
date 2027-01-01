@@ -2,7 +2,7 @@
 
 > DNS client implementation using chronos
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/chronos_dnsc.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/chronos_dnsc.html)
 
 [Repository](https://github.com/fox0430/chronos-dnsc) · [Manifest](https://github.com/fox0430/chronos-dnsc/blob/HEAD/chronos_dnsc.nimble)
 

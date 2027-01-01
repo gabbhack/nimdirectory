@@ -2,7 +2,7 @@
 
 > Color printing interface for nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimcolor.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcolor.html)
 
 [Repository](https://github.com/JessaTehCrow/NimColor) · [Manifest](https://github.com/JessaTehCrow/NimColor/blob/HEAD/nimcolor.nimble)
 

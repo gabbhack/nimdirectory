@@ -2,7 +2,7 @@
 
 > Strip metadata tags from audio, image, raw and video files (WAV, JPEG, PNG, GIF, WebP, TIFF RAW, CR3, HEIC, MP4/MOV, AVI, MKV)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/striptease.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/striptease.html)
 
 [Repository](https://github.com/openpeeps/striptease) · [Manifest](https://github.com/openpeeps/striptease/blob/HEAD/striptease.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [striptease](https://nimble.eu.org/pkg/striptease.md) | Selected | 0.2.0 | >= 2.2.10 | MIT | 2026-10-07 | 0
-[image](https://nimble.eu.org/pkg/image.md) | #tiff | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #tiff | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [metar](https://nimble.eu.org/pkg/metar.md) | #metadata | v0.1.26 | >= 2.2.4 | MIT | 2026-08-31 | 0
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #jpg | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 

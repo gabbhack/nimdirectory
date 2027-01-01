@@ -2,7 +2,7 @@
 
 > Design by Contract (DbC) library with minimal runtime.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/contracts.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/contracts.html)
 
 [Repository](https://github.com/Udiknedormin/NimContracts) · [Manifest](https://github.com/Udiknedormin/NimContracts/blob/HEAD/contracts.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [contracts](https://nimble.eu.org/pkg/contracts.md) | Selected | — | >= 1.4.0 | MIT | 2022-09-26 | 1
-[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
+[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.2 | >= 2.0.6 | MIT | 2026-12-31 | 37
 [contra](https://nimble.eu.org/pkg/contra.md) | #contract | — | >= 1.0.0 | MIT | 2022-01-26 | 1
 [findtests](https://nimble.eu.org/pkg/findtests.md) | #test | — | >= 0.18.0 | ISC | 2018-05-27 | 0
 

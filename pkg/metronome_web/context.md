@@ -2,7 +2,7 @@
 
 > Linux web dashboard for scheduling shell commands, building workflows, and monitoring job runs with Metronome.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/metronome_web.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/metronome_web.html)
 
 [Repository](https://github.com/titanomachy/Metronome-Web) · [Manifest](https://github.com/titanomachy/Metronome-Web/blob/HEAD/metronome_web.nimble)
 

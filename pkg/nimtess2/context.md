@@ -2,7 +2,7 @@
 
 > Nim wrapper for libtess2
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimtess2.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimtess2.html)
 
 [Repository](https://github.com/genotrance/nimtess2) · [Manifest](https://github.com/genotrance/nimtess2/blob/HEAD/nimtess2.nimble)
 

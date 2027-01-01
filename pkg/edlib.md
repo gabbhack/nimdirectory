@@ -2,7 +2,7 @@
 
 > Nim wrapper for edlib
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/edlib.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/edlib.html)
 
 [Repository](https://github.com/bio-nim/nim-edlib) · [Manifest](https://github.com/bio-nim/nim-edlib/blob/HEAD/edlib.nimble) · [Website](https://github.com/Martinsos/edlib)
 

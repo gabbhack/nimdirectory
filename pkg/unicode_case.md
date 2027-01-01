@@ -2,7 +2,7 @@
 
 > routines of unicode case like casefold
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/unicode_case.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/unicode_case.html)
 
 [Repository](https://github.com/nimpylib/unicode_case) · [Manifest](https://github.com/nimpylib/unicode_case/blob/HEAD/unicode_case.nimble) · [External documentation](https://unicode-case.nimpylib.org/)
 

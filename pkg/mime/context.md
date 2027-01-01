@@ -2,7 +2,7 @@
 
 > Library for attaching files to emails.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/mime.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mime.html)
 
 **Archived repository.**
 

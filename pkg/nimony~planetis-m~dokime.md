@@ -2,7 +2,7 @@
 
 > Compile-time validated SQL for Nimony
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.html)
 
 Declared Nimony (Nim 3) support.
 

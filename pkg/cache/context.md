@@ -2,7 +2,7 @@
 
 > A cache library.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cache.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cache.html)
 
 [Repository](https://github.com/planety/cached) · [Manifest](https://github.com/planety/cached/blob/HEAD/cache.nimble)
 

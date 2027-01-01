@@ -2,7 +2,7 @@
 
 > c2nim is a tool to translate Ansi C code to Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/c2nim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/c2nim.html)
 
 [Repository](https://github.com/nim-lang/c2nim) · [Manifest](https://github.com/nim-lang/c2nim/blob/HEAD/c2nim.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [c2nim](https://nimble.eu.org/pkg/c2nim.md) | Selected | 0.9.19 | >= 1.2.0 | MIT | 2026-05-15 | 4
-[nimble](https://nimble.eu.org/pkg/nimble.md) | #app | v0.28.1 | >= 1.6.20 | BSD | 2026-12-30 | 2
+[nimble](https://nimble.eu.org/pkg/nimble.md) | #app | v0.28.1 | >= 1.6.20 | BSD | 2026-12-31 | 2
 [nimterop](https://nimble.eu.org/pkg/nimterop.md) | #c | — | >= 0.20.2 | MIT | 2023-04-03 | 23
 [futhark](https://nimble.eu.org/pkg/futhark.md) | #c | v0.16.0 | >= 1.4.8 | MIT | 2026-10-29 | 3
 

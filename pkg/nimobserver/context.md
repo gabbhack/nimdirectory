@@ -2,7 +2,7 @@
 
 > An implementation of the observer pattern
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimobserver.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimobserver.html)
 
 [Repository](https://github.com/Tangdongle/nimobserver) · [Manifest](https://github.com/Tangdongle/nimobserver/blob/HEAD/nimobserver.nimble)
 

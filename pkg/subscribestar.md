@@ -2,7 +2,7 @@
 
 > Subscribestar extractor
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/subscribestar.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/subscribestar.html)
 
 [Repository](https://github.com/thisago/subscribestar) · [Manifest](https://github.com/thisago/subscribestar/blob/HEAD/subscribestar.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install subscribestar` · Atlas: `atlas use subscribestar`
 - Development manifest: 1.2.2
 - Requires Nim: >= 1.6.4
 - Last commit date: 2023-03-14
-- Stars: 5
+- Stars: 6
 - Documentation: unavailable
 
 Tags: [web](https://nimble.eu.org/categories/web.md), [library](https://nimble.eu.org/categories/library.md), [scraper](https://nimble.eu.org/categories/scraper.md), [data](https://nimble.eu.org/categories/data.md), [extracting](https://nimble.eu.org/categories/extracting.md)

@@ -2,7 +2,7 @@
 
 > OpenStreetMap Elevation API MultiSync Client for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/open_elevation.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/open_elevation.html)
 
 [Repository](https://github.com/juancarlospaco/nim-open-elevation) · [Manifest](https://github.com/juancarlospaco/nim-open-elevation/blob/HEAD/open_elevation.nimble)
 

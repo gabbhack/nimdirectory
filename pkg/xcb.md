@@ -2,7 +2,7 @@
 
 > xcb bindings
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/xcb.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/xcb.html)
 
 [Repository](https://github.com/SolitudeSF/xcb) · [Manifest](https://github.com/SolitudeSF/xcb/blob/HEAD/xcb.nimble)
 

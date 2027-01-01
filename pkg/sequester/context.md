@@ -2,7 +2,7 @@
 
 > Library for converting sequences to strings. Also has PHP-inspired explode and implode procs.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sequester.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sequester.html)
 
 [Repository](https://github.com/jackvandrunen/sequester) · [Manifest](https://github.com/jackvandrunen/sequester/blob/HEAD/sequester.nimble)
 

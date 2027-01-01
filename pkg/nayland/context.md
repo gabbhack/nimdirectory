@@ -2,7 +2,7 @@
 
 > High-level wrappers for various Wayland protocols (core, fractional scale, etc.)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nayland.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nayland.html)
 
 [Repository](https://github.com/nim-windowing/nayland) · [Manifest](https://github.com/nim-windowing/nayland/blob/HEAD/nayland.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nayland](https://nimble.eu.org/pkg/nayland.md) | Selected | 0.3.3 | >= 2.2.0 | BSD-3-Clause | 2026-11-08 | 1
-[wisp](https://nimble.eu.org/pkg/wisp.md) | #wayland | v0.1.0 | Nimony | MIT | 2026-12-30 | 0
+[wisp](https://nimble.eu.org/pkg/wisp.md) | #wayland | v0.1.0 | Nimony | MIT | 2026-12-31 | 0
 [windy](https://nimble.eu.org/pkg/windy.md) | #wayland | 0.5.0 | >= 1.4.8 | MIT | 2026-12-22 | 6
 [gbm](https://nimble.eu.org/pkg/gbm.md) | #wayland | — | >= 2.2.0 | MIT | 2025-04-08 | 0
 

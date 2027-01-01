@@ -2,7 +2,7 @@
 
 > A high-level async TDLib wrapper for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/telenim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/telenim.html)
 
 [Repository](https://github.com/nimbackup/telenim) · [Manifest](https://github.com/nimbackup/telenim/blob/HEAD/telenim.nimble)
 

@@ -2,7 +2,7 @@
 
 > NiGui is a cross-platform, desktop GUI toolkit using native widgets.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nigui.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nigui.html)
 
 [Repository](https://github.com/simonkrauter/NiGui) · [Manifest](https://github.com/simonkrauter/NiGui/blob/HEAD/nigui.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install nigui` · Atlas: `atlas use nigui`
 - Latest tag: v0.2.8
 - Development manifest: 0.2.8
 - Requires Nim: >= 1.0.0
-- Last commit date: 2026-12-04
+- Last commit date: 2026-12-31
 - Stars: 792
 - Documentation: full
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nigui](https://nimble.eu.org/pkg/nigui.md) | Selected | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
+[nigui](https://nimble.eu.org/pkg/nigui.md) | Selected | v0.2.8 | >= 1.0.0 | MIT | 2026-12-31 | 4
 [nimx](https://nimble.eu.org/pkg/nimx.md) | #gui | — | — | MIT | 2026-07-07 | 0
 [illwill](https://nimble.eu.org/pkg/illwill.md) | cross | — | >= 1.6.10 | WTFPL | 2026-05-15 | 15
 [nimwave](https://nimble.eu.org/pkg/nimwave.md) | gui | 1.2.1 | >= 1.6.4 | Public Domain | 2023-09-29 | 3

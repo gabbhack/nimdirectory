@@ -2,7 +2,7 @@
 
 > JSON / Object mapper
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jsonob.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jsonob.html)
 
 [Repository](https://github.com/cjxgm/jsonob) · [Manifest](https://github.com/cjxgm/jsonob/blob/HEAD/jsonob.nimble)
 

@@ -2,7 +2,7 @@
 
 > Simple parser for mmCIF files (macromolecular structural data)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/mmcif.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mmcif.html)
 
 [Repository](https://github.com/lucidrains/nim-mmcif) · [Manifest](https://github.com/lucidrains/nim-mmcif/blob/HEAD/mmcif.nimble)
 

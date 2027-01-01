@@ -2,7 +2,7 @@
 
 > rssatom is a package designed to read and create RSS and Atom feeds
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/rssatom.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rssatom.html)
 
 [Repository](https://codeberg.org/samsamros/rssatom) · [Manifest](https://codeberg.org/samsamros/rssatom/src/branch/main/rssatom.nimble)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install rssatom` · Atlas: `atlas use rssatom`
 - Owner: samsamros
 - Author: Samuel Rosado
 - Development manifest: 2.7
-- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 1.6.10
 - Documentation: unavailable
 

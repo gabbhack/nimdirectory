@@ -2,7 +2,7 @@
 
 > Nemini is a very basic Gemini server able to host static files and with virtual host support
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nemini.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nemini.html)
 
 [Repository](https://codeberg.org/pswilde/Nemini) · [Manifest](https://codeberg.org/pswilde/Nemini/src/branch/main/nemini.nimble)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install nemini` · Atlas: `atlas use nemini`
 - Owner: pswilde
 - Author: Paul Wilde
 - Development manifest: 0.3.0
-- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 1.6.0
 - Documentation: unavailable
 

@@ -2,7 +2,7 @@
 
 > Multithreaded HTTP + WebSocket server
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/mummy.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mummy.html)
 
 [Repository](https://github.com/guzba/mummy) · [Manifest](https://github.com/guzba/mummy/blob/HEAD/mummy.nimble)
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [mummy](https://nimble.eu.org/pkg/mummy.md) | Selected | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
-[qummy](https://nimble.eu.org/pkg/qummy.md) | #web | 0.15.1 | >= 2.4.2 | MIT | 2026-12-31 | 0
+[qummy](https://nimble.eu.org/pkg/qummy.md) | #web | 0.16.0 | >= 2.4.2 | MIT | 2026-12-31 | 0
 [httpbeast](https://nimble.eu.org/pkg/httpbeast.md) | #http | — | >= 0.18.0 | MIT | 2023-12-10 | 9
 [puppy](https://nimble.eu.org/pkg/puppy.md) | #web | 2.1.2 | >= 1.2.2 | MIT | 2026-05-25 | 10
 

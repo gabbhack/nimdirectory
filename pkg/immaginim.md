@@ -2,7 +2,7 @@
 
 > A dependency-free image processing library for Nim, inspired by ImageMagick
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/immaginim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/immaginim.html)
 
 [Repository](https://gitlab.com/aceoflaguna/immaginim) · [Manifest](https://gitlab.com/aceoflaguna/immaginim/-/blob/HEAD/immaginim.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [immaginim](https://nimble.eu.org/pkg/immaginim.md) | Selected | — | >= 1.6.0 | MIT | — | 0
-[image](https://nimble.eu.org/pkg/image.md) | #jpeg | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #jpeg | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [libvips](https://nimble.eu.org/pkg/libvips.md) | #jpeg | — | >= 2.0.0 | MIT | 2026-09-16 | 0
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #bmp | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 

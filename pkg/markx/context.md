@@ -2,7 +2,7 @@
 
 > markx selects execution targets with editor and executes commands.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/markx.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/markx.html)
 
 [Repository](https://github.com/jiro4989/markx) · [Manifest](https://github.com/jiro4989/markx/blob/HEAD/markx.nimble)
 

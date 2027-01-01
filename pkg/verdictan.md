@@ -2,7 +2,7 @@
 
 > Nim client for the Verdictan gateway and control-plane API
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/verdictan.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/verdictan.html)
 
 [Repository](https://github.com/verdictan/sdk) · [Manifest](https://github.com/verdictan/sdk/blob/HEAD/nim/verdictan.nimble) · [Website](https://verdictan.com/docs/api/)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install verdictan` · Atlas: `atlas use verdictan`
 - Latest tag: go/v0.1.1
 - Development manifest: 0.1.0
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-12-30
+- Last commit date: 2027-01-01
 - Stars: 0
 - Documentation: unavailable
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[verdictan](https://nimble.eu.org/pkg/verdictan.md) | Selected | — | >= 1.6.0 | MIT | 2026-12-30 | 0
+[verdictan](https://nimble.eu.org/pkg/verdictan.md) | Selected | — | >= 1.6.0 | MIT | 2027-01-01 | 0
 [telebot](https://nimble.eu.org/pkg/telebot.md) | #api | 2025.02.22 | >= 1.6.2 | MIT | 2026-08-20 | 2
 [presto](https://nimble.eu.org/pkg/presto.md) | #client | v0.1.3 | >= 1.6.18 | Apache-2.0 | 2026-09-04 | 2
 [hyperx](https://nimble.eu.org/pkg/hyperx.md) | #client | v0.1.60 | >= 2.0.14 | MIT | 2026-10-04 | 2

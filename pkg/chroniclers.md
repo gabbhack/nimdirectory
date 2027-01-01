@@ -2,7 +2,7 @@
 
 > Compile-time selectable structured logging facade for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/chroniclers.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/chroniclers.html)
 
 [Repository](https://github.com/elcritch/chroniclers) · [Manifest](https://github.com/elcritch/chroniclers/blob/HEAD/chroniclers.nimble)
 

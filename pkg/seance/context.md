@@ -2,7 +2,7 @@
 
 > A CLI tool and library for interacting with various LLMs
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/seance.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/seance.html)
 
 [Repository](https://github.com/esafak/seance) · [Manifest](https://github.com/esafak/seance/blob/HEAD/seance.nimble)
 

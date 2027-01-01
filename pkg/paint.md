@@ -2,7 +2,7 @@
 
 > Colorize strings in a simple and clean way
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/paint.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/paint.html)
 
 [Repository](https://github.com/pNeal0/paint) · [Manifest](https://github.com/pNeal0/paint/blob/HEAD/paint.nimble)
 

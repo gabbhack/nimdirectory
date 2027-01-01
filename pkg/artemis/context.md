@@ -2,7 +2,7 @@
 
 > A simple Nim server for the Gemini protocol. Forked from geminim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/artemis.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/artemis.html)
 
 [Repository](https://git.skylarhill.me/skylar/artemis)
 

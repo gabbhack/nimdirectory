@@ -2,7 +2,7 @@
 
 > Pseudo-random number generation library inspired by Python
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/random.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/random.html)
 
 **Archived repository.**
 

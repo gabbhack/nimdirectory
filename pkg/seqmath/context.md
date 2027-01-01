@@ -2,7 +2,7 @@
 
 > Nim math library for sequences and nested sequences (extends math library)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/seqmath.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/seqmath.html)
 
 [Repository](https://github.com/jlp765/seqmath) · [Manifest](https://github.com/jlp765/seqmath/blob/HEAD/seqmath.nimble)
 

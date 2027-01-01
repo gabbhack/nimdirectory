@@ -2,7 +2,7 @@
 
 > Multithreaded HTTP + WebSocket server (maintained fork of mummy)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/qummy.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/qummy.html)
 
 [Repository](https://github.com/qouver/qummy) · [Manifest](https://github.com/qouver/qummy/blob/HEAD/qummy.nimble)
 
@@ -15,8 +15,8 @@ Nimble: `nimble install qummy` · Atlas: `atlas use qummy`
 - License: MIT
 - Owner: qouver
 - Author: Ryan Oldenburg, Fredianto
-- Stable release: 0.15.1
-- Latest tag: 0.15.1
+- Stable release: 0.16.0
+- Latest tag: 0.16.0
 - Development manifest: 0.16.0
 - Requires Nim: >= 2.4.2
 - Last commit date: 2026-12-31
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[qummy](https://nimble.eu.org/pkg/qummy.md) | Selected | 0.15.1 | >= 2.4.2 | MIT | 2026-12-31 | 0
+[qummy](https://nimble.eu.org/pkg/qummy.md) | Selected | 0.16.0 | >= 2.4.2 | MIT | 2026-12-31 | 0
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #web | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 [hyperx](https://nimble.eu.org/pkg/hyperx.md) | #web | v0.1.60 | >= 2.0.14 | MIT | 2026-10-04 | 2
 [mummy\_utils](https://nimble.eu.org/pkg/mummy_utils.md) | #web | — | >= 1.6.8 | MIT | 2026-02-06 | 1

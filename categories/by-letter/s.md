@@ -267,7 +267,7 @@
 - [spawn](https://nimble.eu.org/categories/spawn.md): 1 packages
 - [spdx](https://nimble.eu.org/categories/spdx.md): 2 packages
 - [special functions](https://nimble.eu.org/categories/x~e60a1f983103ccca54ec.md): 1 packages
-- [speech](https://nimble.eu.org/categories/speech.md): 1 packages
+- [speech](https://nimble.eu.org/categories/speech.md): 2 packages
 - [speech to text](https://nimble.eu.org/categories/x~94bf83953f864b5ab2fb.md): 1 packages
 - [speed](https://nimble.eu.org/categories/speed.md): 3 packages
 - [spell-check](https://nimble.eu.org/categories/spell-check.md): 1 packages

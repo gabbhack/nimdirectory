@@ -2,7 +2,7 @@
 
 > Test runner with file monitoring and desktop notification capabilities
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/testrunner.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/testrunner.html)
 
 **Archived repository.**
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [testrunner](https://nimble.eu.org/pkg/testrunner.md) | Selected | — | — | GPLv3 | 2020-03-15 | 0
-[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
+[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.2 | >= 2.0.6 | MIT | 2026-12-31 | 37
 [checkmate](https://nimble.eu.org/pkg/checkmate.md) | #test | v0.4.0 | >= 2.0.0 | MIT | 2026-08-23 | 0
 [einheit](https://nimble.eu.org/pkg/einheit.md) | #tests | — | >= 0.18.0 | MIT | 2019-11-05 | 1
 

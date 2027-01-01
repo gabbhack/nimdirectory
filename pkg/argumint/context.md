@@ -2,7 +2,7 @@
 
 > A fresh command-line argument parsing library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/argumint.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/argumint.html)
 
 [Repository](https://github.com/squattingmonk/argumint) · [Manifest](https://github.com/squattingmonk/argumint/blob/HEAD/argumint.nimble)
 

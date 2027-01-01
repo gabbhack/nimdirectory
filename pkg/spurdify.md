@@ -2,7 +2,7 @@
 
 > Spurdification library and CLI
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/spurdify.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/spurdify.html)
 
 [Repository](https://github.com/paradox460/spurdify)
 

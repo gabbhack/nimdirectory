@@ -2,7 +2,7 @@
 
 > Macro-based HTML generation/templating with CSS validation
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/web.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/web.html)
 
 [Repository](https://github.com/thing-king/web) · [Manifest](https://github.com/thing-king/web/blob/HEAD/web.nimble)
 

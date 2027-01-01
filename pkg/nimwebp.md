@@ -2,7 +2,7 @@
 
 > Webp encoder and decoder bindings for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimwebp.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimwebp.html)
 
 [Repository](https://github.com/Tormund/nimwebp) · [Manifest](https://github.com/Tormund/nimwebp/blob/HEAD/nimwebp.nimble) · [Website](https://github.com/tormund/nimwebp)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimwebp](https://nimble.eu.org/pkg/nimwebp.md) | Selected | — | >= 1.0.4 | MIT | 2025-08-03 | 1
-[image](https://nimble.eu.org/pkg/image.md) | #webp | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #webp | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [openh264](https://nimble.eu.org/pkg/openh264.md) | #encoder | — | >= 2.2.0 | MIT | 2026-11-10 | 0
 [webp](https://nimble.eu.org/pkg/webp.md) | #webp | — | >= 1.0.0 | MIT | 2019-11-04 | 2
 

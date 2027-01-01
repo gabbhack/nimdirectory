@@ -2,7 +2,7 @@
 
 > A flexible AST, Codegen and Virtual Machine library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/vancode.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/vancode.html)
 
 [Repository](https://github.com/openpeeps/vancode) · [Manifest](https://github.com/openpeeps/vancode/blob/HEAD/vancode.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install vancode` · Atlas: `atlas use vancode`
 - License: LGPL-3.0-or-later
 - Owner: openpeeps
 - Author: George Lemon
-- Latest tag: 0.5.10
-- Development manifest: 0.5.10
+- Latest tag: 0.5.12
+- Development manifest: 0.5.12
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-31
+- Last commit date: 2027-01-01
 - Stars: 7
 - Documentation: unavailable
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[vancode](https://nimble.eu.org/pkg/vancode.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-31 | 3
+[vancode](https://nimble.eu.org/pkg/vancode.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2027-01-01 | 3
 [arturo](https://nimble.eu.org/pkg/arturo.md) | #vm | v0.11.1 | — | MIT | 2026-12-27 | 0
 [NPython](https://nimble.eu.org/pkg/NPython.md) | #vm | v0.2.2 | > 2.0.8 | MIT | 2026-09-20 | 0
 [bassy](https://nimble.eu.org/pkg/bassy.md) | #vm | v0.1.0 | >= 2.2.10 | MIT | 2026-12-10 | 0

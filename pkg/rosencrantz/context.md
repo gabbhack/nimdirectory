@@ -2,7 +2,7 @@
 
 > A web DSL for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/rosencrantz.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rosencrantz.html)
 
 [Repository](https://github.com/andreaferretti/rosencrantz) · [Manifest](https://github.com/andreaferretti/rosencrantz/blob/HEAD/rosencrantz.nimble)
 

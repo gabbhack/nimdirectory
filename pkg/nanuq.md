@@ -2,7 +2,7 @@
 
 > Polars DataFrames for Nim, by wrapping the Rust library through a C ABI
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nanuq.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nanuq.html)
 
 [Repository](https://github.com/pietroppeter/nanuq) · [Manifest](https://github.com/pietroppeter/nanuq/blob/HEAD/nanuq.nimble)
 

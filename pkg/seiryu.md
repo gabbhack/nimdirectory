@@ -2,7 +2,7 @@
 
 > A nimble package for improving your Nim code
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/seiryu.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/seiryu.html)
 
 [Repository](https://github.com/glassesneo/seiryu) · [Manifest](https://github.com/glassesneo/seiryu/blob/HEAD/seiryu.nimble)
 

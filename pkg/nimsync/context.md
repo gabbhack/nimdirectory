@@ -2,7 +2,7 @@
 
 > Production-ready async runtime with lock-free SPSC channels (615M ops/sec, 31ns P99)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimsync.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimsync.html)
 
 [Repository](https://github.com/codenimja/nimsync) · [Manifest](https://github.com/codenimja/nimsync/blob/HEAD/nimsync.nimble)
 

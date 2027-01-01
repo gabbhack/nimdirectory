@@ -2,7 +2,7 @@
 
 > Bindings for Cisco's H.264 codec library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/openh264.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/openh264.html)
 
 [Repository](https://github.com/nimbase/openh264-nim) · [Manifest](https://github.com/nimbase/openh264-nim/blob/HEAD/openh264.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [openh264](https://nimble.eu.org/pkg/openh264.md) | Selected | — | >= 2.2.0 | MIT | 2026-11-10 | 0
-[image](https://nimble.eu.org/pkg/image.md) | #encoder | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #encoder | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [nimwebp](https://nimble.eu.org/pkg/nimwebp.md) | #encoder | — | >= 1.0.4 | MIT | 2025-08-03 | 1
 [nbrotli](https://nimble.eu.org/pkg/nbrotli.md) | #encoder | — | >= 2.2.10 | MIT | 2026-12-23 | 1
 

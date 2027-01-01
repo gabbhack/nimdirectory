@@ -2,7 +2,7 @@
 
 > A high performance Nim implementation of a Cyclic Polynomial Hash, aka BuzHash, and the Rabin-Karp algorithm
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/RollingHash.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/RollingHash.html)
 
 [Repository](https://github.com/MarcAzar/RollingHash) · [Manifest](https://github.com/MarcAzar/RollingHash/blob/HEAD/RollingHash.nimble) · [Website](https://marcazar.github.io/RollingHash)
 

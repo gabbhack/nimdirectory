@@ -2,7 +2,7 @@
 
 > Text generator, based on Markov Chains (Markov text generator)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimkov.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimkov.html)
 
 [Repository](https://github.com/bit0r1n/nimkov) · [Manifest](https://github.com/bit0r1n/nimkov/blob/HEAD/nimkov.nimble) · [External documentation](https://nimkov.bitor.in/)
 

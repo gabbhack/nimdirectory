@@ -2,7 +2,7 @@
 
 > A pure-Nim port of Monocypher 4.0.3: a small, easy to use crypto library.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimcypher.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcypher.html)
 
 [Repository](https://github.com/nimbase/nimcypher) · [Manifest](https://github.com/nimbase/nimcypher/blob/HEAD/nimcypher.nimble)
 
@@ -16,9 +16,9 @@ Nimble: `nimble install nimcypher` · Atlas: `atlas use nimcypher`
 - Owner: nimbase
 - Author: George Lemon
 - Latest tag: 0.5.2
-- Development manifest: 0.5.2
+- Development manifest: 0.5.3
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-31
 - Stars: 5
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-28 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-31 | 15
 [monocypher](https://nimble.eu.org/pkg/monocypher.md) | #crypto | — | — | MIT | 2026-12-20 | 3
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | #crypto | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 [pelagic](https://nimble.eu.org/pkg/pelagic.md) | #crypto | — | >= 2.0.0 | Apache-2.0 | 2026-12-05 | 0
@@ -70,28 +70,32 @@ About
 NimCypher is a pure-Nim cryptographic library that started as a faithful port of
 Monocypher 4.0.3 and has grown beyond it with the addition
 of AES-128/192/256 block cipher and AES-GCM authenticated encryption, the full SHA-2
-family (SHA-224/256/384/512/512-224/512-256) plus raw SHA-1, HMAC-SHA-1
-and HKDF-SHA-256, legacy MD5
+family (SHA-224/256/384/512/512-224/512-256) plus SHA-3/SHAKE, raw SHA-1,
+HMAC-SHA-1 and HKDF-SHA-256, legacy MD5
 and HMAC-MD5 for interop, and the non-cryptographic xxHash family (XXH32,
 XXH64, XXH3_64, XXH128) for checksums, and asymmetric
-primitives: RSA (PKCS#1 v1.5, PSS, OAEP) and ECDSA/ECDH over P-256/P-384/P-521 and
-secp256k1. It has zero C dependency and no runtime dependencies beyond the Nim
-standard library, so it is easy to deploy and easy to audit.
+primitives: RSA (PKCS#1 v1.5, PSS, OAEP), ECDSA/ECDH over P-256/P-384/P-521 and
+secp256k1, ML-KEM key establishment, ML-DSA signatures, and TLS 1.3 hybrid
+key exchange with ML-DSA CertificateVerify. It has zero C dependency and no
+runtime dependencies beyond the Nim standard library, so it is easy to deploy
+and easy to audit.
 
 It ships two layers:
 
 - A high-level, easy-to-remember API (import nimcypher) for the common tasks:
-AES-GCM sealing, hashing, authenticated encryption and sealing, X25519 and ECDH
-key exchange, EdDSA and ECDSA signatures, RSA signing and encryption, and
-password hashing.
+AES-GCM sealing, hashing, authenticated encryption and sealing, X25519, ECDH
+and ML-KEM key exchange, EdDSA, ECDSA, ML-DSA and RSA signatures, RSA
+encryption, and password hashing.
 
 - The low-level primitives (nimcypher/algos/...) for fine-grained control, exposing
 the full surface with an idiomatic Nim style: openArray[byte] in,
 seq[byte] / array[N, byte] out, contexts as objects with init / update / final,
 and Option / bool where an operation can fail.
 
-Every primitive is cross-checked byte-for-byte against the reference C Monocypher
-implementation and the NIST test-vector suite.
+The Monocypher-ported primitives are cross-checked byte-for-byte against the
+reference C Monocypher implementation and the NIST test-vector suite. The
+newer SHA-3/SHAKE, ML-KEM, and ML-DSA primitives are checked against FIPS
+vectors and OpenSSL interoperability tests.
 
 [!NOTE]
 This is an ambitious, experimental community project written in pure Nim with
@@ -107,15 +111,15 @@ High-level API (import nimcypher):
 
 - Authenticated encryption and sealing with XChaCha20-Poly1305, including streaming
 
-- Hashing with BLAKE2b and the full SHA-2 family, SHA-1, HMAC variants, and HKDF key derivation
+- Hashing with BLAKE2b, the full SHA-2 family, SHA-3/SHAKE, SHA-1, HMAC variants, and HKDF key derivation
 
 - Legacy MD5 / HMAC-MD5 for interop and xxHash (XXH32/XXH64/XXH3) checksums
 
 - Argon2id password hashing, verification, and key derivation
 
-- Key exchange with X25519 and ECDH over standard curves
+- Key exchange with X25519, ECDH over standard curves, and ML-KEM
 
-- Signatures: EdDSA, deterministic ECDSA, and RSA PKCS#1 v1.5 plus PSS
+- Signatures: EdDSA, deterministic ECDSA, ML-DSA, and RSA PKCS#1 v1.5 plus PSS
 
 - Asymmetric encryption with RSA-OAEP (legacy PKCS#1 v1.5 padding also available)
 
@@ -126,13 +130,13 @@ Low-level primitives (nimcypher/algos/...):
 
 - AES block cipher and AES-GCM with streaming support, checked against NIST vectors
 
-- BLAKE2b, full SHA-2 plus SHA-1, HMAC, and HKDF building blocks
+- BLAKE2b, full SHA-2, SHA-3/SHAKE plus SHA-1, HMAC, and HKDF building blocks
 
 - hashes/md5 (RFC 1321, HMAC-MD5) and hashes/xxhash (XXH32/XXH64/XXH3_64/XXH128)
 
 - Argon2 password hashing in all three variants
 
-- X25519 and ECDH key exchange, EdDSA and ECDSA signatures
+- X25519 and ECDH key exchange, ML-KEM encapsulation, EdDSA, ECDSA, and ML-DSA signatures
 
 - RSA signing, encryption, and key generation on an internal Montgomery engine
 
@@ -226,17 +230,7 @@ let (cipher2, mac2) = aeadStreamWrite(stream, toBytes(message[16 ..^ 1]))
 
 var decStream = aeadStreamInitX(key, nonce)
 let plain1 = aeadStreamRead(decStream, cipher1, mac1)
-let plain2 = aeadStreamRead(decStream, cipher2, mac2)
-assert plain1 & plain2 == toBytes(message)
-
-Hashing: BLAKE2b, full SHA-2, SHA-1, HMAC, HKDF, MD5, xxHash
-
-import nimcypher/hash
-import nimcypher/utils
-
-let digest = blake(toBytes("hello world"))              # 32-byte BLAKE2b digest
-let mac    = blakeKeyed(toBytes("msg"), toBytes("key")) # keyed (MAC)
-l
+let plain2 = aeadStr
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/nimcypher/context.md)

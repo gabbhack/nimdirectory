@@ -2,7 +2,7 @@
 
 > Animated GIF writing library based on jo\_gif
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/gifwriter.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gifwriter.html)
 
 [Repository](https://github.com/rxi/gifwriter) · [Manifest](https://github.com/rxi/gifwriter/blob/HEAD/gifwriter.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [gifwriter](https://nimble.eu.org/pkg/gifwriter.md) | Selected | v0.1.0 | >= 0.16.0 | MIT | 2017-05-21 | 0
-[image](https://nimble.eu.org/pkg/image.md) | #gif | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #gif | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [gifenc](https://nimble.eu.org/pkg/gifenc.md) | #gif | — | >= 0.16.0 | Public Domain | 2018-12-14 | 1
 [libvips](https://nimble.eu.org/pkg/libvips.md) | #gif | — | >= 2.0.0 | MIT | 2026-09-16 | 0
 

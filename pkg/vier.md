@@ -2,7 +2,7 @@
 
 > Vim-Inspired Editor of Rasters
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/vier.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/vier.html)
 
 [Repository](https://git.sr.ht/~xigoi/vier) · [Manifest](https://git.sr.ht/~xigoi/vier/tree/HEAD/item/vier.nimble) · [Website](https://xigoi.srht.site/vier/)
 

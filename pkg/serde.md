@@ -2,7 +2,7 @@
 
 > Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/serde.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/serde.html)
 
 [Repository](https://github.com/logos-storage/nim-serde) · [Manifest](https://github.com/logos-storage/nim-serde/blob/HEAD/serde.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install serde` · Atlas: `atlas use serde`
 - License: MIT
 - Owner: logos-storage
 - Author: nim-serde authors
-- Stable release: v1.2.3
-- Latest tag: v1.2.3
-- Development manifest: 1.2.3
-- Last commit date: 2026-04-20
+- Stable release: v1.2.4
+- Latest tag: v1.2.4
+- Development manifest: 1.2.4
+- Last commit date: 2026-12-31
 - Stars: 17
 - Documentation: unavailable
 
@@ -28,7 +28,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [questionable >= 0.10.13 & < 0.11.0](https://nimble.eu.org/pkg/questionable.md)
+- [questionable >= 0.10.13 & < 0.12.0](https://nimble.eu.org/pkg/questionable.md)
 - [stint](https://nimble.eu.org/pkg/stint.md)
 - [stew](https://nimble.eu.org/pkg/stew.md)
 - [asynctest >= 0.5.1 & < 0.6.0](https://nimble.eu.org/pkg/asynctest.md)
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[serde](https://nimble.eu.org/pkg/serde.md) | Selected | v1.2.3 | — | MIT | 2026-04-20 | 1
+[serde](https://nimble.eu.org/pkg/serde.md) | Selected | v1.2.4 | — | MIT | 2026-12-31 | 1
 [serialization](https://nimble.eu.org/pkg/serialization.md) | #serialization | v0.5.5 | >= 2.0.16 | Apache-2.0 | 2026-10-18 | 14
 [json\_serialization](https://nimble.eu.org/pkg/json_serialization.md) | #serialization | v0.5.1 | >= 2.0.16 | Apache-2.0 | 2026-12-05 | 9
 [json\_rpc](https://nimble.eu.org/pkg/json_rpc.md) | #json | v0.8.0 | >= 2.2.14 | Apache-2.0 | 2026-12-16 | 5

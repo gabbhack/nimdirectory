@@ -93,7 +93,7 @@ Isolated builds without dependencies. Not run means unknown.
 - src/nimblepkg/downloadnim.nim: proc getBinaryUrlFromReleases(version: Version, arch: int, disableSslCertCheck = false): Future[Option[string]] {.async.}
 + src/nimblepkg/downloadnim.nim: proc getBinaryUrlFromReleases(version: Version, arch: int, disableSslCertCheck = false): Future[Option[NimArchive]] {.async.}
 - src/nimblepkg/packageinfo.nim: proc getPackage(pkg: string, options: Options, resPkg: var Package, ignorePackageCache = false): bool {.gcsafe, raises: [CatchableError].}
-+ src/nimblepkg/packageinfo.nim: proc getPackage(pkg: string, options: Options, resPkg: var Package, ignorePackageCache = false, warnRenamed = true): bool {.gcsafe, raises: [CatchableError].}
++ src/nimblepkg/packageinfo.nim: proc getPackage(pkg: string, options: Options, resPkg: var Package, ignorePackageCache = false, warnRenamed = true, download = true): bool {.gcsafe, raises: [CatchableError].}
 - src/nimblepkg/packageinfotypes.nim: type PackageMetaData = object
   url*: string
   downloadMethod*: DownloadMethod

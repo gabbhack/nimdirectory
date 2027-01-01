@@ -2,7 +2,7 @@
 
 > User-friendly nimcli.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/unimcli.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/unimcli.html)
 
 [Repository](https://github.com/unimorg/unimcli) · [Manifest](https://github.com/unimorg/unimcli/blob/HEAD/unimcli.nimble)
 

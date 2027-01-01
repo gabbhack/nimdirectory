@@ -2,7 +2,7 @@
 
 > Raw system calls for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/syscall.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/syscall.html)
 
 [Repository](https://github.com/def-/nim-syscall) · [Manifest](https://github.com/def-/nim-syscall/blob/HEAD/syscall.nimble)
 

@@ -2,7 +2,7 @@
 
 > Pure Nim audio encoders and decoders: WAV, FLAC, Vorbis, MP3, AAC, ALAC, AIFF, CAF
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/audio.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/audio.html)
 
 [Repository](https://github.com/nimbase/audio) · [Manifest](https://github.com/nimbase/audio/blob/HEAD/audio.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [audio](https://nimble.eu.org/pkg/audio.md) | Selected | — | >= 2.4.0 | MPL-2.0 | 2026-12-23 | 0
-[image](https://nimble.eu.org/pkg/image.md) | #encoder | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #encoder | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [omni](https://nimble.eu.org/pkg/omni.md) | #audio | 0.4.2 | >= 1.4.0 | MIT | 2026-10-18 | 2
 [clap](https://nimble.eu.org/pkg/clap.md) | #audio | — | >= 2.0.2 | MIT | 2026-07-04 | 0
 

@@ -2,7 +2,7 @@
 
 > Pub/Sub engine
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/suber.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/suber.html)
 
 **Archived repository.**
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [suber](https://nimble.eu.org/pkg/suber.md) | Selected | 2.0.1 | >= 1.4.8 | MIT | 2021-09-07 | 0
-[nimib](https://nimble.eu.org/pkg/nimib.md) | #publish | v0.4.3 | >= 1.4.0 | MIT | 2026-11-10 | 5
+[nimib](https://nimble.eu.org/pkg/nimib.md) | #publish | v0.4.3 | >= 1.4.0 | MIT | 2027-01-01 | 5
 [nimibook](https://nimble.eu.org/pkg/nimibook.md) | #publish | v0.4.0 | >= 2.0.0 | MIT | 2026-06-18 | 1
 [emitter](https://nimble.eu.org/pkg/emitter.md) | #subscribe | — | >= 2.2.10 | MIT | 2026-09-13 | 2
 

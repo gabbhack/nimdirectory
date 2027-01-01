@@ -2,7 +2,7 @@
 
 > a state-of-the-art multithreading runtime
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/weave.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/weave.html)
 
 [Repository](https://github.com/mratsim/weave) · [Manifest](https://github.com/mratsim/weave/blob/HEAD/weave.nimble)
 

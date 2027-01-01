@@ -2,7 +2,7 @@
 
 > The symmetrical, zero-baggage dialect of Nim for tiny binaries and constrained runtimes.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimin.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimin.html)
 
 [Repository](https://github.com/nimin-lang/nimin) · [Manifest](https://github.com/nimin-lang/nimin/blob/HEAD/nimin.nimble)
 

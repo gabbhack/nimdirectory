@@ -2,7 +2,7 @@
 
 > A performant Nim parsing library built for humans.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/microparsec.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/microparsec.html)
 
 **Archived repository.**
 

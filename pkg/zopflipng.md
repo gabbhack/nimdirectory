@@ -2,7 +2,7 @@
 
 > zopflipng-like png optimization
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/zopflipng.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/zopflipng.html)
 
 [Repository](https://github.com/bung87/zopflipng) · [Manifest](https://github.com/bung87/zopflipng/blob/HEAD/zopflipng.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [zopflipng](https://nimble.eu.org/pkg/zopflipng.md) | Selected | v0.1.11 | >= 1.6.0 | MIT | 2026-12-29 | 0
-[image](https://nimble.eu.org/pkg/image.md) | #png | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #png | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [nimcso](https://nimble.eu.org/pkg/nimcso.md) | #optimization | v0.6.6 | >= 2.0.0 | MIT | 2026-02-21 | 0
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #png | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 

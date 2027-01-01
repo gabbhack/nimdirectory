@@ -2,7 +2,7 @@
 
 > iterate through files and lines
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/fileinput.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fileinput.html)
 
 [Repository](https://github.com/achesak/nim-fileinput)
 

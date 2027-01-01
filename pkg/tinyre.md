@@ -2,7 +2,7 @@
 
 > Tiny Regex Engine for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tinyre.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tinyre.html)
 
 [Repository](https://github.com/khchen/tinyre) · [Manifest](https://github.com/khchen/tinyre/blob/HEAD/tinyre.nimble)
 

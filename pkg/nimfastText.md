@@ -2,7 +2,7 @@
 
 > fastText wrapper for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimfastText.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimfastText.html)
 
 [Repository](https://github.com/genotrance/nimfastText) · [Manifest](https://github.com/genotrance/nimfastText/blob/HEAD/nimfastText.nimble)
 

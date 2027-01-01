@@ -2,7 +2,7 @@
 
 > The Nim asynchronous web framework.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/akane.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/akane.html)
 
 [Repository](https://github.com/Ethosa/akane) · [Manifest](https://github.com/Ethosa/akane/blob/HEAD/akane.nimble) · [Website](https://github.com/ethosa/akane)
 

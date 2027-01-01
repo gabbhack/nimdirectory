@@ -2,7 +2,7 @@
 
 > Simple Graph Library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/simple_graph.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/simple_graph.html)
 
 [Repository](https://github.com/erhlee-bird/simple_graph) · [Manifest](https://github.com/erhlee-bird/simple_graph/blob/HEAD/simple_graph.nimble)
 

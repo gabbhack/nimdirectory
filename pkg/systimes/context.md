@@ -2,7 +2,7 @@
 
 > An alternative DateTime implementation
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/systimes.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/systimes.html)
 
 [Repository](https://github.com/GULPF/systimes) · [Manifest](https://github.com/GULPF/systimes/blob/HEAD/systimes.nimble)
 

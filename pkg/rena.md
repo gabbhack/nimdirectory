@@ -2,7 +2,7 @@
 
 > rena is a tiny fire/directory renaming command.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/rena.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rena.html)
 
 [Repository](https://github.com/jiro4989/rena) · [Manifest](https://github.com/jiro4989/rena/blob/HEAD/rena.nimble)
 

@@ -2,7 +2,7 @@
 
 > gyaric is a module to encode/decode text to unreadable gyaru's text.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/gyaric.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gyaric.html)
 
 [Repository](https://github.com/jiro4989/gyaric) · [Manifest](https://github.com/jiro4989/gyaric/blob/HEAD/gyaric.nimble)
 

@@ -2,7 +2,7 @@
 
 > Dependency graph primitives for FlowBrigade Toolkit flows.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/flowdependency.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/flowdependency.html)
 
 [Repository](https://github.com/puffball1567/flowdependency) · [Manifest](https://github.com/puffball1567/flowdependency/blob/HEAD/flowdependency.nimble)
 

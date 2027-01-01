@@ -2,7 +2,7 @@
 
 > Implementation of various LZ77 algorithms
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/lz77.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lz77.html)
 
 [Repository](https://github.com/sealmove/LZ77) · [Manifest](https://github.com/sealmove/LZ77/blob/HEAD/lz77.nimble)
 

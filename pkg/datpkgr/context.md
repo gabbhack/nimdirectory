@@ -2,7 +2,7 @@
 
 > App/Lang-agnostic package manager library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/datpkgr.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/datpkgr.html)
 
 [Repository](https://github.com/openpeeps/datpkgr) · [Manifest](https://github.com/openpeeps/datpkgr/blob/HEAD/datpkgr.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install datpkgr` · Atlas: `atlas use datpkgr`
 - License: MIT
 - Owner: openpeeps
 - Author: George Lemon
-- Latest tag: 0.1.15
-- Development manifest: 0.1.15
+- Latest tag: 0.1.16
+- Development manifest: 0.1.16
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-30
+- Last commit date: 2026-12-31
 - Stars: 1
 - Documentation: unavailable
 
@@ -49,8 +49,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[datpkgr](https://nimble.eu.org/pkg/datpkgr.md) | Selected | — | >= 2.2.12 | MIT | 2026-12-30 | 4
-[nimble](https://nimble.eu.org/pkg/nimble.md) | #manager | v0.28.1 | >= 1.6.20 | BSD | 2026-12-30 | 2
+[datpkgr](https://nimble.eu.org/pkg/datpkgr.md) | Selected | — | >= 2.2.12 | MIT | 2026-12-31 | 4
+[nimble](https://nimble.eu.org/pkg/nimble.md) | #manager | v0.28.1 | >= 1.6.20 | BSD | 2026-12-31 | 2
 [nimp](https://nimble.eu.org/pkg/nimp.md) | #manager | 0.3.3 | >= 1.4.0 | MIT/ISC | 2026-06-18 | 0
 [slim](https://nimble.eu.org/pkg/slim.md) | #manager | — | — | MIT | 2026-05-07 | 0
 

@@ -2,7 +2,7 @@
 
 > a nim library for drawing 2d shapes, text, and images to 32bit software pixel buffers
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/suffer.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/suffer.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > a library for manipulating data storage units
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/bytesized.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bytesized.html)
 
 [Repository](https://gitlab.com/Maxb0tbeep/bytesized) · [Manifest](https://gitlab.com/Maxb0tbeep/bytesized/-/blob/HEAD/bytesized.nimble)
 

@@ -1,6 +1,6 @@
 # http packages
 
-76 packages · 24 active GitHub repositories in 90 days · 2026-12-31 UTC
+76 packages · 24 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -26,8 +26,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [httputils](https://nimble.eu.org/pkg/httputils.md): Common utilities for implementing HTTP servers · stable v0.6.0 · Nim >= 2.0.14
 - [pharao](https://nimble.eu.org/pkg/pharao.md): Quick 'n easy Nim web programming, auto compile & run .nim from the web root · Nim >= 2.0.0
 - [grpc](https://nimble.eu.org/pkg/grpc.md): Pure Nim gRPC client and server · stable v0.1.22 · Nim >= 2.0.14
-- [zfblast](https://nimble.eu.org/pkg/zfblast.md): High performance http server (https&#58;//tools.ietf.org/html/rfc2616) with persistent connection for nim language. · stable abandoned · Nim >= 2.0.0
 - [powpow](https://nimble.eu.org/pkg/powpow.md): High-performance event notification library for Nim · Nim >= 2.2.0
+- [zfblast](https://nimble.eu.org/pkg/zfblast.md): High performance http server (https&#58;//tools.ietf.org/html/rfc2616) with persistent connection for nim language. · stable abandoned · Nim >= 2.0.0
 - [zfcore](https://nimble.eu.org/pkg/zfcore.md): zfcore is high performance asynchttpserver and web framework for nim lang · stable abandoned · Nim >= 2.0.0
 - [httpkit](https://nimble.eu.org/pkg/httpkit.md): An efficient HTTP tool suite written in pure nim. Help you to write HTTP services or clients via TCP, UDP, or even Unix Domain socket, etc. · Nim >= 0.17.0
 - [carne](https://nimble.eu.org/pkg/carne.md): JavaScript runtime on JavaScriptCore · stable 0.1.11 · Nim >= 2.2.10
@@ -52,7 +52,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [zfplugs](https://nimble.eu.org/pkg/zfplugs.md): This is the plugins for the zfcore framework https&#58;//github.com/zendbit/nim\_zfcore · stable v0.5.5 · Nim >= 1.4.0
 - [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.8 · Nim >= 2.0.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
-- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.1 · Nim >= 2.4.2
+- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.16.0 · Nim >= 2.4.2
 - [batchsend](https://nimble.eu.org/pkg/batchsend.md): Nim / Python library to feed HTTP server quickly with custom messages · Nim >= 1.2.10
 - [stagecoach](https://nimble.eu.org/pkg/stagecoach.md): HTTP/1.1 server on the stagelane M:N async runtime (HTTP only on this branch) · Nim >= 2.2.0
 - [vortex](https://nimble.eu.org/pkg/vortex.md): A fast HTTP/1.1-3 server with TLS, streaming, SSE and WebSockets · stable v0.5.0 · Nim >= 2.2.10

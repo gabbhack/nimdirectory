@@ -2,7 +2,7 @@
 
 > A high level SQLite API for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sqliteral.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sqliteral.html)
 
 [Repository](https://github.com/olliNiinivaara/SQLiteral) · [Manifest](https://github.com/olliNiinivaara/SQLiteral/blob/HEAD/sqliteral.nimble)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sqliteral](https://nimble.eu.org/pkg/sqliteral.md) | Selected | 7.0.0 | >= 2.2 | MIT | 2026-12-28 | 0
-[nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md) | #sqlite | v0.5.1 | >= 2.2.10 | MIT | 2026-12-30 | 2
+[nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md) | #sqlite | v0.5.1 | >= 2.2.10 | MIT | 2026-12-31 | 2
 [libsql](https://nimble.eu.org/pkg/libsql.md) | #sqlite | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [sqlite3\_abi](https://nimble.eu.org/pkg/sqlite3_abi.md) | #sqlite | — | >= 0.18.1 | Apache License 2.0 or MIT | 2026-12-07 | 4
 

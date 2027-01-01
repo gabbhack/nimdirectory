@@ -2,7 +2,7 @@
 
 > Binding to libvorbis
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/vorbis.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/vorbis.html)
 
 [Repository](https://bitbucket.org/BitPuffin/nim-vorbis)
 

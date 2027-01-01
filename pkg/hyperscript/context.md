@@ -2,7 +2,7 @@
 
 > Create HyperText with Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/hyperscript.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hyperscript.html)
 
 **Archived repository.**
 

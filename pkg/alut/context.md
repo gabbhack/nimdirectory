@@ -2,7 +2,7 @@
 
 > OpenAL Utility Toolkit (ALUT)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/alut.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/alut.html)
 
 [Repository](https://github.com/rmt/alut) · [Manifest](https://github.com/rmt/alut/blob/HEAD/alut.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [alut](https://nimble.eu.org/pkg/alut.md) | Selected | — | >= 1.0.6 | LGPL-2.1 | 2020-03-26 | 0
-[slappy](https://nimble.eu.org/pkg/slappy.md) | #openal | 0.4.0 | >= 2.0.0 | MIT | 2026-12-24 | 0
+[slappy](https://nimble.eu.org/pkg/slappy.md) | #openal | 0.4.0 | >= 2.0.0 | MIT | 2026-12-31 | 0
 [omni](https://nimble.eu.org/pkg/omni.md) | #audio | 0.4.2 | >= 1.4.0 | MIT | 2026-10-18 | 2
 [clap](https://nimble.eu.org/pkg/clap.md) | #audio | — | >= 2.0.2 | MIT | 2026-07-04 | 0
 

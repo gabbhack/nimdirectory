@@ -1,6 +1,6 @@
 # ruby packages
 
-5 packages · 3 active GitHub repositories in 90 days · 2026-12-31 UTC
+5 packages · 3 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -8,4 +8,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [arturo](https://nimble.eu.org/pkg/arturo.md): Simple, modern and portable interpreted programming language for efficient scripting · stable v0.11.1
 - [treesitter\_ruby](https://nimble.eu.org/pkg/treesitter_ruby.md): Nim wrapper for Ruby language support within tree-sitter
 - [ruby](https://nimble.eu.org/pkg/ruby.md): Bindings for libruby and high-level Ruby embedding framework · Nim >= 1.6.0
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.15 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.16 · Nim >= 2.2.12

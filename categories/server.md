@@ -1,6 +1,6 @@
 # server packages
 
-55 packages · 16 active GitHub repositories in 90 days · 2026-12-31 UTC
+55 packages · 16 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -21,8 +21,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [microasynchttpserver](https://nimble.eu.org/pkg/microasynchttpserver.md): A thin asynchronous HTTP server library, API compatible with Nim's built-in asynchttpserver. · stable 0.11.0 · Nim >= 1.6.12
 - [pharao](https://nimble.eu.org/pkg/pharao.md): Quick 'n easy Nim web programming, auto compile & run .nim from the web root · Nim >= 2.0.0
 - [grpc](https://nimble.eu.org/pkg/grpc.md): Pure Nim gRPC client and server · stable v0.1.22 · Nim >= 2.0.14
-- [zfblast](https://nimble.eu.org/pkg/zfblast.md): High performance http server (https&#58;//tools.ietf.org/html/rfc2616) with persistent connection for nim language. · stable abandoned · Nim >= 2.0.0
 - [powpow](https://nimble.eu.org/pkg/powpow.md): High-performance event notification library for Nim · Nim >= 2.2.0
+- [zfblast](https://nimble.eu.org/pkg/zfblast.md): High performance http server (https&#58;//tools.ietf.org/html/rfc2616) with persistent connection for nim language. · stable abandoned · Nim >= 2.0.0
 - [mummy\_utils](https://nimble.eu.org/pkg/mummy_utils.md): Utility package for mummy multithreaded server · Nim >= 1.6.8
 - [broly](https://nimble.eu.org/pkg/broly.md): High Performance Stub Server · stable v1.0.0 · Nim >= 1.6.10
 - [host](https://nimble.eu.org/pkg/host.md): A program to staticlly host files or directories over HTTP · Nim >= 1.4.2
@@ -36,7 +36,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [lwhttp](https://nimble.eu.org/pkg/lwhttp.md): Friendly embedded web server based on the lwip TCP/IP stack for the Raspberry Pi Pico W · Nim >= 2.0.0
 - [cps\_http](https://nimble.eu.org/pkg/cps_http.md): HTTP/1.1, HTTP/2 and HTTP/3 clients and servers for the CPS Nim runtime · stable v2.1.8 · Nim >= 2.0.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
-- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.1 · Nim >= 2.4.2
+- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.16.0 · Nim >= 2.4.2
 - [rtmp](https://nimble.eu.org/pkg/rtmp.md): Real-Time Messaging Protocol for Nim · Nim >= 2.2.0
 - [Kinto](https://nimble.eu.org/pkg/Kinto.md): Kinto Client for Nim · stable 0.2.2
 - [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0

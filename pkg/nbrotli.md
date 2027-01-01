@@ -2,7 +2,7 @@
 
 > Pure Nim Brotli compressor/decompressor
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nbrotli.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nbrotli.html)
 
 [Repository](https://github.com/nimbase/nbrotli) · [Manifest](https://github.com/nimbase/nbrotli/blob/HEAD/nbrotli.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nbrotli](https://nimble.eu.org/pkg/nbrotli.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-23 | 1
-[image](https://nimble.eu.org/pkg/image.md) | #encoder | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #encoder | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [brotli](https://nimble.eu.org/pkg/brotli.md) | #brotli | 0.1.0 | >= 2.0.0 | MIT | 2025-05-02 | 0
 [nimony\~aoughwl\~compress](https://nimble.eu.org/pkg/nimony~aoughwl~compress.md) | #brotli | — | Nimony | MIT | 2026-11-19 | 2
 

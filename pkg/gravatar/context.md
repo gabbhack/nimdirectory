@@ -2,7 +2,7 @@
 
 > Gravatar API wrapper
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/gravatar.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gravatar.html)
 
 [Repository](https://github.com/achesak/nim-gravatar)
 

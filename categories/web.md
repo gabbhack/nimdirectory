@@ -1,6 +1,6 @@
 # web packages
 
-136 packages · 20 active GitHub repositories in 90 days · 2026-12-31 UTC
+136 packages · 20 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -71,12 +71,12 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimpath](https://nimble.eu.org/pkg/nimpath.md): Interface to libxml2's XPath parser · stable v0.1.10 · Nim >= 1.6.10
 - [picohttpparser](https://nimble.eu.org/pkg/picohttpparser.md): Bindings for picohttpparser. · stable 0.11.0 · Nim >= 1.6.12
 - [static\_server](https://nimble.eu.org/pkg/static_server.md): A tiny static file web server. · Nim >= 1.2.0
+- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
 - [gungnir](https://nimble.eu.org/pkg/gungnir.md): Cryptographic signing for Nim. · Nim >= 1.0.0
 - [hackpad](https://nimble.eu.org/pkg/hackpad.md): Hackathon Web Scratchpad for teaching Nim on events using Wifi with limited or no Internet · Nim >= 1.0.4
 - [jestercookiemsgs](https://nimble.eu.org/pkg/jestercookiemsgs.md): A Jester web plugin that allows easy message passing between pages using a browser cookie. · stable v1.0.1 · Nim >= 1.2.0
 - [jestermongopool](https://nimble.eu.org/pkg/jestermongopool.md): A Jester web plugin that gets a pooled MongoDB connection for each web query. · stable v1.0.1 · Nim >= 1.2.0
 - [nimwin](https://nimble.eu.org/pkg/nimwin.md): Platform Agnostic Windowing Library for Nim · Nim >= 1.6.6
-- [subscribestar](https://nimble.eu.org/pkg/subscribestar.md): Subscribestar extractor · Nim >= 1.6.4
 - [tiara](https://nimble.eu.org/pkg/tiara.md): Pure Nim UI component library for SSR-first applications · Nim >= 2.2.0
 - [hyps](https://nimble.eu.org/pkg/hyps.md): An async pub/sub client and server · stable v0.1.1 · Nim >= 2.2.0
 - [kxrouter](https://nimble.eu.org/pkg/kxrouter.md): A karax router with life-time events · stable v0.1.1 · Nim >= 2.2.0
@@ -88,7 +88,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [flowbrigade\_prologue](https://nimble.eu.org/pkg/flowbrigade_prologue.md): Prologue middleware bridge for FlowBrigade. · stable v0.5.0 · Nim >= 2.2.0
 - [highlightjs](https://nimble.eu.org/pkg/highlightjs.md): highlight.js bindings for Nim · Nim >= 2.0.0
 - [jesterjson](https://nimble.eu.org/pkg/jesterjson.md): A Jester web plugin that embeds key information into a JSON object. · stable v1.0.1 · Nim >= 1.0.0
-- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.1 · Nim >= 2.4.2
+- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.16.0 · Nim >= 2.4.2
 - [squeezy](https://nimble.eu.org/pkg/squeezy.md): JS & CSS validator, bundler and minifier · Nim >= 2.0.0
 - [templater](https://nimble.eu.org/pkg/templater.md): HTML Template Engine · Nim >= 2.1.1
 - [zuhyo](https://nimble.eu.org/pkg/zuhyo.md): The easiest way to interact with a graphql api · Nim >= 2.0.0

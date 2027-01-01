@@ -2,7 +2,7 @@
 
 > InMemory Key-Value-Store
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/envmw.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/envmw.html)
 
 [Repository](https://pf4sh.eu/git/pulux/envmw)
 

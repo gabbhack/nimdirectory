@@ -2,7 +2,7 @@
 
 Reference: [nimble](https://nimble.eu.org/docs/nimble/devel/) · source · 800 indexed declarations
 
-Commit: 469caf6675ab55dd8f5113bc329187990b966044 · Compiler: unknown · Coverage: 36%
+Commit: 295187b772b41bbb3c456ebc3dae09e21e0669d0 · Compiler: unknown · Coverage: 36%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 
@@ -81,9 +81,11 @@ Isolated builds without dependencies. Not run means unknown.
 
 ## API diff
 
-0.28.1 → devel: 6 added, 1 removed, 0 changed. [0.28.1](https://nimble.eu.org/docs/nimble/0.28.1/index.md) → [devel](https://nimble.eu.org/docs/nimble/devel/index.md)
+0.28.1 → devel: 6 added, 1 removed, 1 changed. [0.28.1](https://nimble.eu.org/docs/nimble/0.28.1/index.md) → [devel](https://nimble.eu.org/docs/nimble/devel/index.md)
 
 ```diff
+- src/nimblepkg/packageinfo.nim: proc getPackage(pkg: string, options: Options, resPkg: var Package, ignorePackageCache = false, warnRenamed = true): bool {.gcsafe, raises: [CatchableError].}
++ src/nimblepkg/packageinfo.nim: proc getPackage(pkg: string, options: Options, resPkg: var Package, ignorePackageCache = false, warnRenamed = true, download = true): bool {.gcsafe, raises: [CatchableError].}
 - src/nimblepkg/tools.nim: proc getNimbleUserTempDir(): string
 + src/nimblepkg/packageinfo.nim: const packageListMaxAge = initDuration(hours = 1)
 + src/nimblepkg/packageinfo.nim: proc packageListsAreStale(options: Options): bool

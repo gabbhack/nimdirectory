@@ -2,7 +2,7 @@
 
 > A simple and lightweight terminal coloring library.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/colorize.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/colorize.html)
 
 [Repository](https://github.com/molnarmark/colorize) · [Manifest](https://github.com/molnarmark/colorize/blob/HEAD/colorize.nimble)
 

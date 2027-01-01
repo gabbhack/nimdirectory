@@ -2,7 +2,7 @@
 
 > Yet another async/await for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/yasync.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/yasync.html)
 
 [Repository](https://github.com/yglukhov/yasync) · [Manifest](https://github.com/yglukhov/yasync/blob/HEAD/yasync.nimble)
 

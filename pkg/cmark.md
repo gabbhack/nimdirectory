@@ -2,7 +2,7 @@
 
 > libcmark wrapper for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cmark.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cmark.html)
 
 [Repository](https://github.com/zengxs/nim-cmark) · [Manifest](https://github.com/zengxs/nim-cmark/blob/HEAD/cmark.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cmark](https://nimble.eu.org/pkg/cmark.md) | Selected | — | >= 1.0.0 | Apache-2.0 | 2020-08-21 | 0
-[nimib](https://nimble.eu.org/pkg/nimib.md) | #markdown | v0.4.3 | >= 1.4.0 | MIT | 2026-11-10 | 5
+[nimib](https://nimble.eu.org/pkg/nimib.md) | #markdown | v0.4.3 | >= 1.4.0 | MIT | 2027-01-01 | 5
 [nimibook](https://nimble.eu.org/pkg/nimibook.md) | #markdown | v0.4.0 | >= 2.0.0 | MIT | 2026-06-18 | 1
 [margrave](https://nimble.eu.org/pkg/margrave.md) | #markdown | v0.4.0 | >= 1.0.4 | MIT | 2026-08-23 | 0
 

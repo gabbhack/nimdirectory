@@ -2,7 +2,7 @@
 
 > Interactive command handler for Dimscord
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/dimslash.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dimslash.html)
 
 [Repository](https://github.com/gaato/dimslash) · [Manifest](https://github.com/gaato/dimslash/blob/HEAD/dimslash.nimble)
 

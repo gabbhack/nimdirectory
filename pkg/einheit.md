@@ -2,7 +2,7 @@
 
 > Pretty looking, full featured, Python-inspired unit test library.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/einheit.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/einheit.html)
 
 [Repository](https://github.com/jyapayne/einheit) · [Manifest](https://github.com/jyapayne/einheit/blob/HEAD/einheit.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [einheit](https://nimble.eu.org/pkg/einheit.md) | Selected | — | >= 0.18.0 | MIT | 2019-11-05 | 1
-[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
+[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.2 | >= 2.0.6 | MIT | 2026-12-31 | 37
 [checkmate](https://nimble.eu.org/pkg/checkmate.md) | #unit | v0.4.0 | >= 2.0.0 | MIT | 2026-08-23 | 0
 [Unit](https://nimble.eu.org/pkg/Unit.md) | #unit | — | >= 1.0.6 | MIT | 2022-07-29 | 0
 

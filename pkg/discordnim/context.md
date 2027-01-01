@@ -2,7 +2,7 @@
 
 > Discord library for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/discordnim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/discordnim.html)
 
 [Repository](https://github.com/Krognol/discordnim) · [Manifest](https://github.com/Krognol/discordnim/blob/HEAD/discord.nimble)
 

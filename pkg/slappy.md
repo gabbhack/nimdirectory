@@ -2,7 +2,7 @@
 
 > A 3d sound API for nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/slappy.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/slappy.html)
 
 [Repository](https://github.com/treeform/slappy) · [Manifest](https://github.com/treeform/slappy/blob/HEAD/slappy.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install slappy` · Atlas: `atlas use slappy`
 - Latest tag: 0.4.0
 - Development manifest: 0.4.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-24
+- Last commit date: 2026-12-31
 - Stars: 50
 - Documentation: unavailable
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[slappy](https://nimble.eu.org/pkg/slappy.md) | Selected | 0.4.0 | >= 2.0.0 | MIT | 2026-12-24 | 0
+[slappy](https://nimble.eu.org/pkg/slappy.md) | Selected | 0.4.0 | >= 2.0.0 | MIT | 2026-12-31 | 0
 [sound](https://nimble.eu.org/pkg/sound.md) | #sound | — | >= 0.10.0 | MIT | 2020-12-23 | 1
 [wave](https://nimble.eu.org/pkg/wave.md) | #sound | v1.0.0 | >= 1.0.4 | MIT | 2023-10-11 | 1
 [omni](https://nimble.eu.org/pkg/omni.md) | #sound | 0.4.2 | >= 1.4.0 | MIT | 2026-10-18 | 2

@@ -2,7 +2,7 @@
 
 > An entity component system package
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/arksys.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/arksys.html)
 
 [Repository](https://github.com/wolfadex/arksys) · [Manifest](https://github.com/wolfadex/arksys/blob/HEAD/arksys.nimble)
 

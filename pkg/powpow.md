@@ -2,7 +2,7 @@
 
 > High-performance event notification library for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/powpow.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/powpow.html)
 
 [Repository](https://github.com/openpeeps/powpow) · [Manifest](https://github.com/openpeeps/powpow/blob/HEAD/powpow.nimble)
 
@@ -18,8 +18,8 @@ Nimble: `nimble install powpow` · Atlas: `atlas use powpow`
 - Latest tag: 0.3.0
 - Development manifest: 0.3.0
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-28
-- Stars: 23
+- Last commit date: 2026-12-31
+- Stars: 24
 - Documentation: unavailable
 
 Tags: [http](https://nimble.eu.org/categories/http.md), [server](https://nimble.eu.org/categories/server.md), [udp](https://nimble.eu.org/categories/udp.md), [unix](https://nimble.eu.org/categories/unix.md), [zero-copy](https://nimble.eu.org/categories/zero-copy.md), [tcp](https://nimble.eu.org/categories/tcp.md), [posix](https://nimble.eu.org/categories/posix.md), [websocket](https://nimble.eu.org/categories/websocket.md), [event-driven](https://nimble.eu.org/categories/event-driven.md), [epoll](https://nimble.eu.org/categories/epoll.md), [kqueue](https://nimble.eu.org/categories/kqueue.md)
@@ -52,7 +52,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[powpow](https://nimble.eu.org/pkg/powpow.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-28 | 13
+[powpow](https://nimble.eu.org/pkg/powpow.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-31 | 13
 [chronos](https://nimble.eu.org/pkg/chronos.md) | #udp | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md) | #tcp | — | Nimony | MIT | 2026-11-19 | 3
 [bu](https://nimble.eu.org/pkg/bu.md) | #unix | 0.20.0 | >= 2.0.0 | MIT/ISC | 2026-12-27 | 1
@@ -84,7 +84,7 @@ PowPow 💥 A high-performance event notification library for Nim
 
 - Built-in WebSocket client and server: standalone + HTTP-upgrade modes, plus RFC 8441 WebSocket over HTTP/2 (acceptWsH2 / connectWsH2)
 
-- TLS/SSL support (implicit + STARTTLS-style upgrades)
+- TLS/SSL support (implicit + STARTTLS-style upgrades; OpenSSL by default, opt-in pure-Nim ntls backend via --features:ntls — TLS 1.3 only, no libssl link, works on Windows)
 
 - DTLS 1.2 over UDP, one socket, per-peer sessions, stateless cookie exchange
 
@@ -118,7 +118,7 @@ full IOUring API binding, documentation
 
 - Support for MIME type detection based on file extensions
 
-- FileSystem Monitoring via inotify (Linux) and kqueue (BSD, macOS) (Windows - not yet implemented)
+- FileSystem Monitoring via inotify (Linux), kqueue (BSD, macOS) and ReadDirectoryChangesW (Windows, with debounce; recursive honored on Windows)
 
 [!NOTE]
 💥 PowPow is now available in Supranim as a backend.
@@ -130,7 +130,7 @@ are serialized per connection, so IOUring doesn't dramatically outpace epoll
 on a single-connection benchmark, it's a way to reach parity with headroom
 as concurrency scales and for zero-copy file serving. See the
 performance docs for details. Experimental
-HTTP/2 multiplexing (see docs/contents/http/http2.md) is where that
+HTTP/2 multiplexing (see the HTTP/2 guide) is where that
 parallelism counts; QUIC is still future work.
 
 📚 Documentation
@@ -176,8 +176,11 @@ server.readTimeoutMs  = 5_000                 # slowloris / partial-request clos
 server.setKeepAliveTimeout(5_000)             # idle keep-alive close
 
 The same caps apply to the standalone WsServer via maxFrameSize,
-handshakeTimeoutMs, maxHandshakeSessions, and (once enabled) a
-post-upgrade idleTimeoutMs.
+handshakeTimeoutMs, maxHandshakeSessions, and the post-upgrade
+idleTimeoutMs. All of these knobs (compression and PROXY-protocol
+ingress included) can also be carried in one shareable HttpSettings
+object: defaultHttpSettings() + applySettings(server, settings)
+(nil settings = the const defaults).
 
 Smuggler is a grammar-based
 HTTP/1.x request-smuggling fuzzer built for this library: it generates and
@@ -204,20 +207,14 @@ discard tp.submitWork(
 closeThreadPool(tp)   # drain queued jobs, then tear down
 
 shutdownThreadPool(tp) discards queued-but-unstarted jobs for fast teardown;
-in-flight jobs still finish and deliver. Both are idempotent.
+in-flight jobs still finish and deliver. Both are idempotent. Per-job
+control is also available: submitJob returns a handle for
+tp.cancel(handle) (queued jobs only) and both submitters accept a
+priority = JobHigh | JobNormal | JobLow lane.
 
 Unlike std/threadpool (deprecated), taskpools or malebolgia, powpow's
 threadpool never blocks the calling thread, making it safe inside
-event-driven services. Work-stealing forks like weave or taskpools still
-win for numeric crunching; powpow's pool optimizes for service workloads
-where results must flow back into an event loop. See the
-concurrency guide for the full comparison.
-
-Examples (the fun part)
-
-Most web servers out there are all rainbows and flowers, until you upload or stream a file, and it transforms into a nightmare at runtime. PowPow is slowly moving toward a production-ready server. Everything below is runnable and lives in the examples/ directory.
-
-  Check runnable ex
+event-driven serv
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/powpow/context.md)

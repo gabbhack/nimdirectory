@@ -2,7 +2,7 @@
 
 > Packed ASTs for compact and efficient JSON representation, with JSON Pointer, JSON Patch support.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jsonpak.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jsonpak.html)
 
 **Archived repository.**
 

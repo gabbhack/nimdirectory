@@ -2,7 +2,7 @@
 
 > IPC interface to sway (or i3) compositors
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/swayipc.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/swayipc.html)
 
 [Repository](https://github.com/disruptek/swayipc) · [Manifest](https://github.com/disruptek/swayipc/blob/HEAD/swayipc.nimble)
 

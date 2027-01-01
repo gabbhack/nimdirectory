@@ -2,7 +2,7 @@
 
 > Library to support work with pathnames in Windows and Posix-based systems. Inspired by Rubies pathname.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/pathname.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pathname.html)
 
 [Repository](https://github.com/RaimundHuebel/nimpathname) · [Manifest](https://github.com/RaimundHuebel/nimpathname/blob/HEAD/pathname.nimble)
 

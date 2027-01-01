@@ -2,7 +2,7 @@
 
 > Nim bindings for libshout
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nshout.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nshout.html)
 
 [Repository](https://github.com/Senketsu/nshout) · [Manifest](https://github.com/Senketsu/nshout/blob/HEAD/nshout.nimble)
 

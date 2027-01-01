@@ -2,7 +2,7 @@
 
 > Websockets wrapper for nim js backend.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jswebsockets.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jswebsockets.html)
 
 [Repository](https://github.com/stisa/jswebsockets) · [Manifest](https://github.com/stisa/jswebsockets/blob/HEAD/jswebsockets.nimble) · [Website](https://stisa.space/jswebsockets/)
 

@@ -2,7 +2,7 @@
 
 > Figma based UI library for nim, with HTML and OpenGL backends.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/fidget.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fidget.html)
 
 [Repository](https://github.com/treeform/fidget) · [Manifest](https://github.com/treeform/fidget/blob/HEAD/fidget.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install fidget` · Atlas: `atlas use fidget`
 - Development manifest: 0.7.10
 - Requires Nim: >= 1.4.0
 - Last commit date: 2026-11-15
-- Stars: 805
+- Stars: 804
 - Documentation: source
 
 Tags: [ui](https://nimble.eu.org/categories/ui.md), [glfw](https://nimble.eu.org/categories/glfw.md), [opengl](https://nimble.eu.org/categories/opengl.md), [js](https://nimble.eu.org/categories/js.md), [android](https://nimble.eu.org/categories/android.md), [ios](https://nimble.eu.org/categories/ios.md)

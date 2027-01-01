@@ -2,7 +2,7 @@
 
 > Cross-platform GUI framework
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimx.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimx.html)
 
 [Repository](https://github.com/yglukhov/nimx) · [Manifest](https://github.com/yglukhov/nimx/blob/HEAD/nimx.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install nimx` · Atlas: `atlas use nimx`
 - Latest tag: v0.2
 - Development manifest: 0.3
 - Last commit date: 2026-07-07
-- Stars: 1196
+- Stars: 1195
 - Documentation: source
 
 Tags: [gui](https://nimble.eu.org/categories/gui.md), [ui](https://nimble.eu.org/categories/ui.md), [library](https://nimble.eu.org/categories/library.md)
@@ -64,7 +64,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimx](https://nimble.eu.org/pkg/nimx.md) | Selected | — | — | MIT | 2026-07-07 | 0
-[nigui](https://nimble.eu.org/pkg/nigui.md) | #gui | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
+[nigui](https://nimble.eu.org/pkg/nigui.md) | #gui | v0.2.8 | >= 1.0.0 | MIT | 2026-12-31 | 4
 [fidget](https://nimble.eu.org/pkg/fidget.md) | #ui | 0.7.10 | >= 1.4.0 | MIT | 2026-11-15 | 2
 [prologue](https://nimble.eu.org/pkg/prologue.md) | framework | v0.6.8 | >= 2.0.0 | MIT | 2026-09-07 | 5
 

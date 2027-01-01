@@ -2,7 +2,7 @@
 
 > Make sending HTML and file emails easier.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/simpleMail.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/simpleMail.html)
 
 [Repository](https://github.com/up7down8/simpleMail) · [Manifest](https://github.com/up7down8/simpleMail/blob/HEAD/simpleMail.nimble)
 

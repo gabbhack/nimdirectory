@@ -2,7 +2,7 @@
 
 > A simple pomodoro timer for the comandline with cli-output and notifications.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/pomTimer.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pomTimer.html)
 
 [Repository](https://github.com/MnlPhlp/pomTimer) · [Manifest](https://github.com/MnlPhlp/pomTimer/blob/HEAD/pomTimer.nimble)
 

@@ -2,7 +2,7 @@
 
 > String interpolation with printf syntax
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/stringinterpolation.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/stringinterpolation.html)
 
 [Repository](https://github.com/bluenote10/nim-stringinterpolation) · [Manifest](https://github.com/bluenote10/nim-stringinterpolation/blob/HEAD/stringinterpolation.nimble)
 

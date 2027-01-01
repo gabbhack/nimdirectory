@@ -2,7 +2,7 @@
 
 > A CLI framework inspired by Go-Cobra
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimbra.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimbra.html)
 
 [Repository](https://github.com/Undeadguy0/Nimbra) · [Manifest](https://github.com/Undeadguy0/Nimbra/blob/HEAD/nimbra.nimble)
 

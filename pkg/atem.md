@@ -2,7 +2,7 @@
 
 > Facebook Page management CLI via Meta Graph API
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/atem.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/atem.html)
 
 [Repository](https://github.com/capocasa/atem) · [Manifest](https://github.com/capocasa/atem/blob/HEAD/atem.nimble)
 

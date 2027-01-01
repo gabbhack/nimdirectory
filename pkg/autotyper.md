@@ -2,7 +2,7 @@
 
 > Keyboard typing emulator
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/autotyper.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/autotyper.html)
 
 [Repository](https://github.com/kijowski/autotyper) · [Manifest](https://github.com/kijowski/autotyper/blob/HEAD/autotyper.nimble)
 

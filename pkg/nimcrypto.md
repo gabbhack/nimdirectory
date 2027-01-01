@@ -2,7 +2,7 @@
 
 > Nim cryptographic library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypto.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcrypto.html)
 
 [Repository](https://github.com/cheatfate/nimcrypto) · [Manifest](https://github.com/cheatfate/nimcrypto/blob/HEAD/nimcrypto.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim Home Assistant (NimHA) is a hub for combining multiple home automation devices and automating jobs
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimha.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimha.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_homeassistant) · [Manifest](https://github.com/ThomasTJdev/nim_homeassistant/blob/HEAD/nimha.nimble)
 
@@ -51,7 +51,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimha](https://nimble.eu.org/pkg/nimha.md) | Selected | — | >= 1.0.4 | GPLv3 | 2019-11-30 | 0
-[nmqtt](https://nimble.eu.org/pkg/nmqtt.md) | #mqtt | v1.1.2 | >= 1.0.6 | MIT | 2026-10-15 | 2
+[nmqtt](https://nimble.eu.org/pkg/nmqtt.md) | #mqtt | v1.1.2 | >= 1.0.6 | MIT | 2026-12-31 | 2
 [halonium](https://nimble.eu.org/pkg/halonium.md) | #automation | 0.2.7 | >= 1.0.6 | MIT | 2024-04-09 | 0
 [chopchop](https://nimble.eu.org/pkg/chopchop.md) | #automation | — | >= 2.2.0 | MIT | 2026-09-29 | 1
 

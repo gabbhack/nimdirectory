@@ -2,7 +2,7 @@
 
 > Package providing the Nim compiler binaries plus all its source files that can be used as a library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nim.html)
 
 [Repository](https://github.com/nim-lang/Nim) · [Manifest](https://github.com/nim-lang/Nim/blob/HEAD/nim.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install nim` · Atlas: `atlas use nim`
 - Aliases: compiler
 - Latest tag: v2.4.4
 - Last commit date: 2026-12-31
-- Stars: 18384
+- Stars: 18385
 - Documentation: unavailable
 
 Tags: [library](https://nimble.eu.org/categories/library.md), [compiler](https://nimble.eu.org/categories/compiler.md)

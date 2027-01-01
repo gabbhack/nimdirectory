@@ -1,6 +1,6 @@
 # Package categories
 
-Nim Directory · 2026-12-31 UTC. Counts include Nimony projects.
+Nim Directory · 2027-01-01 UTC. Counts include Nimony projects.
 
 ## Most common tags
 
@@ -26,7 +26,7 @@ Nim Directory · 2026-12-31 UTC. Counts include Nimony projects.
 - [json](https://nimble.eu.org/categories/json.md): 59 packages
 - [linux](https://nimble.eu.org/categories/linux.md): 55 packages
 - [server](https://nimble.eu.org/categories/server.md): 55 packages
-- [audio](https://nimble.eu.org/categories/audio.md): 53 packages
+- [audio](https://nimble.eu.org/categories/audio.md): 54 packages
 - [ui](https://nimble.eu.org/categories/ui.md): 53 packages
 - [opengl](https://nimble.eu.org/categories/opengl.md): 52 packages
 - [security](https://nimble.eu.org/categories/security.md): 51 packages
@@ -38,7 +38,7 @@ Nim Directory · 2026-12-31 UTC. Counts include Nimony projects.
 ## Browse by first letter
 
 - [Digits and other characters](https://nimble.eu.org/categories/by-letter/other.md): 20 categories
-- [A](https://nimble.eu.org/categories/by-letter/a.md): 207 categories
+- [A](https://nimble.eu.org/categories/by-letter/a.md): 208 categories
 - [B](https://nimble.eu.org/categories/by-letter/b.md): 190 categories
 - [C](https://nimble.eu.org/categories/by-letter/c.md): 372 categories
 - [D](https://nimble.eu.org/categories/by-letter/d.md): 272 categories
@@ -52,7 +52,7 @@ Nim Directory · 2026-12-31 UTC. Counts include Nimony projects.
 - [L](https://nimble.eu.org/categories/by-letter/l.md): 191 categories
 - [M](https://nimble.eu.org/categories/by-letter/m.md): 269 categories
 - [N](https://nimble.eu.org/categories/by-letter/n.md): 165 categories
-- [O](https://nimble.eu.org/categories/by-letter/o.md): 125 categories
+- [O](https://nimble.eu.org/categories/by-letter/o.md): 126 categories
 - [P](https://nimble.eu.org/categories/by-letter/p.md): 309 categories
 - [Q](https://nimble.eu.org/categories/by-letter/q.md): 33 categories
 - [R](https://nimble.eu.org/categories/by-letter/r.md): 235 categories

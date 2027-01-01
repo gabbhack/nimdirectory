@@ -2,7 +2,7 @@
 
 > sha3 - cryptographic hash function
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sha3.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sha3.html)
 
 [Repository](https://github.com/nim-community/sha3) · [Manifest](https://github.com/nim-community/sha3/blob/HEAD/sha3.nimble)
 

@@ -2,7 +2,7 @@
 
 > A cross platform jobscheduler app made using Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jobscheduler.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jobscheduler.html)
 
 [Repository](https://github.com/YesDrX/nim-jobscheduler) · [Manifest](https://github.com/YesDrX/nim-jobscheduler/blob/HEAD/jobscheduler.nimble)
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jobscheduler](https://nimble.eu.org/pkg/jobscheduler.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-29 | 0
-[nigui](https://nimble.eu.org/pkg/nigui.md) | cross | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
+[nigui](https://nimble.eu.org/pkg/nigui.md) | cross | v0.2.8 | >= 1.0.0 | MIT | 2026-12-31 | 4
 [fidget2](https://nimble.eu.org/pkg/fidget2.md) | cross | 0.1.2 | >= 2.2.4 | MIT | 2026-11-15 | 0
 [sokol](https://nimble.eu.org/pkg/sokol.md) | cross | — | >= 1.4.4 | MIT | 2026-12-23 | 1
 

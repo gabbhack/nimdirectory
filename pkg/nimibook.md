@@ -2,7 +2,7 @@
 
 > A port of mdbook to nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimibook.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimibook.html)
 
 [Repository](https://github.com/pietroppeter/nimibook) · [Manifest](https://github.com/pietroppeter/nimibook/blob/HEAD/nimibook.nimble)
 

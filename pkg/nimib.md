@@ -2,7 +2,7 @@
 
 > nimib 🐳 - nim 👑 driven ⛵ publishing ✍
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimib.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimib.html)
 
 [Repository](https://github.com/pietroppeter/nimib) · [Manifest](https://github.com/pietroppeter/nimib/blob/HEAD/nimib.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install nimib` · Atlas: `atlas use nimib`
 - Latest tag: v0.4.3
 - Development manifest: 0.4.3
 - Requires Nim: >= 1.4.0
-- Last commit date: 2026-11-10
+- Last commit date: 2027-01-01
 - Stars: 207
 - Documentation: unavailable
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimib](https://nimble.eu.org/pkg/nimib.md) | Selected | v0.4.3 | >= 1.4.0 | MIT | 2026-11-10 | 5
+[nimib](https://nimble.eu.org/pkg/nimib.md) | Selected | v0.4.3 | >= 1.4.0 | MIT | 2027-01-01 | 5
 [margrave](https://nimble.eu.org/pkg/margrave.md) | #html | v0.4.0 | >= 1.0.4 | MIT | 2026-08-23 | 0
 [bbcodim](https://nimble.eu.org/pkg/bbcodim.md) | #html | — | >= 2.0.0 | MIT | 2026-05-04 | 0
 [marky](https://nimble.eu.org/pkg/marky.md) | #html | — | >= 2.2.4 | MIT | 2026-12-11 | 0

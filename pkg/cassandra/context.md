@@ -2,7 +2,7 @@
 
 > Bindings to Cassandra DB driver
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cassandra.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cassandra.html)
 
 [Repository](https://github.com/yglukhov/cassandra) · [Manifest](https://github.com/yglukhov/cassandra/blob/HEAD/cassandra.nimble)
 

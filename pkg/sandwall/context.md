@@ -2,7 +2,7 @@
 
 > A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sandwall.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sandwall.html)
 
 [Repository](https://github.com/capocasa/sandwall) · [Manifest](https://github.com/capocasa/sandwall/blob/HEAD/sandwall.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install sandwall` · Atlas: `atlas use sandwall`
 - Development manifest: 0.5.41
 - Requires Nim: >= 2.0.0
 - Last commit date: 2026-12-21
-- Stars: 1
+- Stars: 2
 - Documentation: unavailable
 
 Tags: [landlock](https://nimble.eu.org/categories/landlock.md), [seatbelt](https://nimble.eu.org/categories/seatbelt.md), [sandbox](https://nimble.eu.org/categories/sandbox.md), [security](https://nimble.eu.org/categories/security.md)

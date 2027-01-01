@@ -2,7 +2,7 @@
 
 > Turn TSV file or stream into JSON file or stream
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tsv2json.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tsv2json.html)
 
 [Repository](https://github.com/hectormonacci/tsv2json) · [Manifest](https://github.com/hectormonacci/tsv2json/blob/HEAD/tsv2json.nimble)
 

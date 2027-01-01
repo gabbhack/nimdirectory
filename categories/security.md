@@ -1,6 +1,6 @@
 # security packages
 
-51 packages · 12 active GitHub repositories in 90 days · 2026-12-31 UTC
+51 packages · 12 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -27,10 +27,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nostr](https://nimble.eu.org/pkg/nostr.md): NOSTR Protocol implementation. · Nim >= 2.0.0
 - [xpath](https://nimble.eu.org/pkg/xpath.md): Advanced XPath injection scanner for authorized security testing · stable v1.0.0 · Nim >= 2.0.0
 - [blackpaper](https://nimble.eu.org/pkg/blackpaper.md): A simple Password Strength Estimator · Nim >= 2.2.10
+- [sandwall](https://nimble.eu.org/pkg/sandwall.md): A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs) · stable 0.5.37 · Nim >= 2.0.0
 - [entgrep](https://nimble.eu.org/pkg/entgrep.md): A grep but for secrets (based on entropy). · Nim >= 1.6.6
 - [hyperscan](https://nimble.eu.org/pkg/hyperscan.md): Bindings for Intel's Hyperscan library · Nim >= 2.0.0
 - [passy](https://nimble.eu.org/pkg/passy.md): A fast little password generator · Nim >= 1.4.8
-- [sandwall](https://nimble.eu.org/pkg/sandwall.md): A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs) · stable 0.5.37 · Nim >= 2.0.0
 - [useradd](https://nimble.eu.org/pkg/useradd.md): Linux adduser/useradd library with all batteries included. · Nim >= 1.6.4
 - [winrm](https://nimble.eu.org/pkg/winrm.md): Native WinRM client library for Nim with NTLM, Kerberos, PSRP, and WinRS support · Nim >= 1.6.0
 - [blake2](https://nimble.eu.org/pkg/blake2.md): blake2 - cryptographic hash function

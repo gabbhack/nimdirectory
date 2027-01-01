@@ -2,7 +2,7 @@
 
 > A high-performance ini parse library for nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/parseini.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/parseini.html)
 
 [Repository](https://github.com/lihf8515/parseini) · [Manifest](https://github.com/lihf8515/parseini/blob/HEAD/parseini.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [parseini](https://nimble.eu.org/pkg/parseini.md) | Selected | — | >= 0.19.0 | MIT | 2024-02-29 | 0
-[powpow](https://nimble.eu.org/pkg/powpow.md) | high | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-28 | 13
+[powpow](https://nimble.eu.org/pkg/powpow.md) | high | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-31 | 13
 [configparser](https://nimble.eu.org/pkg/configparser.md) | ini | — | >= 0.18.0 | MIT | 2019-07-11 | 0
 [joltnim](https://nimble.eu.org/pkg/joltnim.md) | high | v0.2.0 | >= 2.0.0 | MIT | 2026-09-04 | 0
 

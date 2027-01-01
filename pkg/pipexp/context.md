@@ -2,7 +2,7 @@
 
 > Expression-based pipe operators with placeholder argument
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/pipexp.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pipexp.html)
 
 [Repository](https://codeberg.org/emanresu3/nim-pipexp) · [Manifest](https://codeberg.org/emanresu3/nim-pipexp/src/branch/main/pipexp.nimble)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install pipexp` · Atlas: `atlas use pipexp`
 - Owner: emanresu3
 - Author: emanresu3
 - Development manifest: 0.4.0
-- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 1.6.6
 - Documentation: unavailable
 

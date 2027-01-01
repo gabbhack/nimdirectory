@@ -2,7 +2,7 @@
 
 > create db util sources from csv
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/csv2dbsrc.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/csv2dbsrc.html)
 
 [Repository](https://github.com/z-kk/csv2dbsrc) · [Manifest](https://github.com/z-kk/csv2dbsrc/blob/HEAD/csv2dbsrc.nimble)
 

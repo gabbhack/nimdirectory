@@ -2,7 +2,7 @@
 
 > A uf2 library for nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/uf2lib.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/uf2lib.html)
 
 [Repository](https://github.com/patrick-skamarak/uf2lib)
 

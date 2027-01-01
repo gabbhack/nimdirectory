@@ -2,7 +2,7 @@
 
 > Semantic versioning parser for Nim. Allows the parsing of version strings into objects and the comparing of version objects.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/semver.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/semver.html)
 
 [Repository](https://github.com/euantorano/semver.nim) · [Manifest](https://github.com/euantorano/semver.nim/blob/HEAD/semver.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [semver](https://nimble.eu.org/pkg/semver.md) | Selected | v1.2.3 | >= 1.0.0 | BSD-3-Clause | 2024-10-04 | 13
-[nimver](https://nimble.eu.org/pkg/nimver.md) | #semver | v5.7.1 | >= 2.2.12 | MIT | 2026-12-15 | 0
+[nimver](https://nimble.eu.org/pkg/nimver.md) | #semver | v5.8.0 | >= 2.2.12 | MIT | 2026-12-31 | 0
 [resolver](https://nimble.eu.org/pkg/resolver.md) | #semver | — | >= 1.6.0 | BSD-3-Clause | 2022-11-30 | 0
 [age](https://nimble.eu.org/pkg/age.md) | #semver | v0.12.0 | >= 2.0.0 | Apache-2.0-only | 2026-10-05 | 0
 

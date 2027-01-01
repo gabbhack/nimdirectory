@@ -1,6 +1,6 @@
 # embedded packages
 
-27 packages · 8 active GitHub repositories in 90 days · 2026-12-31 UTC
+28 packages · 9 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -25,9 +25,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [fletcher](https://nimble.eu.org/pkg/fletcher.md): Implementation of the Fletcher checksum algorithm. · Nim >= 0.20.0
 - [lis3dhtr](https://nimble.eu.org/pkg/lis3dhtr.md): Ratel library for the LIS3DHTR 3-axis accelerometer · Nim >= 1.6.10
 - [greskewel](https://nimble.eu.org/pkg/greskewel.md): Embedded Postgres in a Box · Nim >= 2.0.0
+- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
+- [kanti\_tts](https://nimble.eu.org/pkg/kanti_tts.md): A small English voice that speaks offline: text to speech in 254 KB, voice included · Nim >= 2.0.0
 - [lutra\_espat](https://nimble.eu.org/pkg/lutra_espat.md): Wi-Fi through an ESP32 running Espressif's AT firmware, for Lutra · Nim >= 2.2.6
 - [lutra\_lis3mdl](https://nimble.eu.org/pkg/lutra_lis3mdl.md): The LIS3MDL magnetometer, for Lutra · Nim >= 2.2.6
 - [lutra\_lsm6ds33](https://nimble.eu.org/pkg/lutra_lsm6ds33.md): The LSM6DS33 accelerometer and gyroscope, for Lutra · Nim >= 2.2.6
-- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nimin](https://nimble.eu.org/pkg/nimin.md): The symmetrical, zero-baggage dialect of Nim for tiny binaries and constrained runtimes.
 - [steadytensor](https://nimble.eu.org/pkg/steadytensor.md): An ultra-light, ultra-flexible tensor library written in pure Nim. Intended for microcontrollers. · Nim >= 2.2.0

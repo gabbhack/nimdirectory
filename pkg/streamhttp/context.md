@@ -2,7 +2,7 @@
 
 > Tiny synchronous streaming HTTP/1.1 client. Reads chunked bodies as they arrive.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/streamhttp.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/streamhttp.html)
 
 [Repository](https://github.com/capocasa/streamhttp) · [Manifest](https://github.com/capocasa/streamhttp/blob/HEAD/streamhttp.nimble)
 

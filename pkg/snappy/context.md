@@ -2,7 +2,7 @@
 
 > Nim implementation of Snappy compression algorithm
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/snappy.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/snappy.html)
 
 [Repository](https://github.com/status-im/nim-snappy) · [Manifest](https://github.com/status-im/nim-snappy/blob/HEAD/snappy.nimble)
 

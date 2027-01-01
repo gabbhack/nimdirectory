@@ -2,7 +2,7 @@
 
 > A fixed point number library in pure Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/fpn.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fpn.html)
 
 [Repository](https://gitlab.com/lbartoletti/fpn) · [Manifest](https://gitlab.com/lbartoletti/fpn/-/blob/HEAD/fpn.nimble)
 

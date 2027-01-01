@@ -2,7 +2,7 @@
 
 > The fastest Fourier transform in the Rhein (so far)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/fftr.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fftr.html)
 
 [Repository](https://github.com/arnetheduck/nim-fftr) · [Manifest](https://github.com/arnetheduck/nim-fftr/blob/HEAD/fftr.nimble)
 

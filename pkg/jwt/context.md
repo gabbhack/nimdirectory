@@ -2,7 +2,7 @@
 
 > JSON Web Tokens for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/jwt.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jwt.html)
 
 [Repository](https://github.com/yglukhov/nim-jwt) · [Manifest](https://github.com/yglukhov/nim-jwt/blob/HEAD/jwt.nimble)
 

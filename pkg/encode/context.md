@@ -2,7 +2,7 @@
 
 > Encode/decode utf8 utf16 and utf32.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/encode.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/encode.html)
 
 [Repository](https://github.com/treeform/encode) · [Manifest](https://github.com/treeform/encode/blob/HEAD/encode.nimble)
 

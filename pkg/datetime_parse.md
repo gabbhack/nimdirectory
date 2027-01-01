@@ -2,7 +2,7 @@
 
 > parse datetime from various resources
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/datetime_parse.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/datetime_parse.html)
 
 [Repository](https://github.com/bung87/datetime_parse) · [Manifest](https://github.com/bung87/datetime_parse/blob/HEAD/datetime_parse.nimble)
 

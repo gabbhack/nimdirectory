@@ -2,7 +2,7 @@
 
 > Voicepeak Server
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/voicepeaky.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/voicepeaky.html)
 
 [Repository](https://github.com/solaoi/voicepeaky) · [Manifest](https://github.com/solaoi/voicepeaky/blob/HEAD/voicepeaky.nimble)
 

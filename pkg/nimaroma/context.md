@@ -2,7 +2,7 @@
 
 > A Nim code-metric analyzer for cyclomatic complexity, maintainability, and Halstead volume
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimaroma.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimaroma.html)
 
 [Repository](https://github.com/cheeseonamonkey/nimaroma) · [Manifest](https://github.com/cheeseonamonkey/nimaroma/blob/HEAD/nimaroma.nimble)
 

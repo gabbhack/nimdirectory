@@ -2,7 +2,7 @@
 
 > Flexible JSON serialization not relying on run-time type information
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/json_serialization.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/json_serialization.html)
 
 [Repository](https://github.com/status-im/nim-json-serialization) · [Manifest](https://github.com/status-im/nim-json-serialization/blob/HEAD/json_serialization.nimble)
 
@@ -50,7 +50,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [json\_serialization](https://nimble.eu.org/pkg/json_serialization.md) | Selected | v0.5.1 | >= 2.0.16 | Apache-2.0 | 2026-12-05 | 9
-[toml\_serialization](https://nimble.eu.org/pkg/toml_serialization.md) | #serialization | v0.2.20 | >= 2.2.14 | Apache-2.0 | 2026-10-29 | 5
+[toml\_serialization](https://nimble.eu.org/pkg/toml_serialization.md) | #serialization | v0.2.20 | >= 2.2.14 | Apache-2.0 | 2027-01-01 | 5
 [cbor\_serialization](https://nimble.eu.org/pkg/cbor_serialization.md) | #serialization | v0.4.2 | >= 2.0.0 | Apache-2.0 | 2026-07-30 | 3
 [protobuf\_serialization](https://nimble.eu.org/pkg/protobuf_serialization.md) | #serialization | v0.6.2 | >= 2.2.6 | Apache-2.0 | 2026-10-18 | 6
 

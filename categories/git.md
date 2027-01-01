@@ -1,6 +1,6 @@
 # git packages
 
-14 packages · 2 active GitHub repositories in 90 days · 2026-12-31 UTC
+14 packages · 2 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -9,7 +9,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimgit2](https://nimble.eu.org/pkg/nimgit2.md): libgit2 wrapper for Nim
 - [gigi](https://nimble.eu.org/pkg/gigi.md): GitIgnore Generation Interface · stable v0.2.1 · Nim >= 2.0.0
 - [libgit2](https://nimble.eu.org/pkg/libgit2.md): Libgit2 low level wrapper · Nim >= 0.17.1
-- [nimver](https://nimble.eu.org/pkg/nimver.md): A package to manage semantic versioning from commit messages · stable v5.7.1 · Nim >= 2.2.12
+- [nimver](https://nimble.eu.org/pkg/nimver.md): A package to manage semantic versioning from commit messages · stable v5.8.0 · Nim >= 2.2.12
 - [gitman](https://nimble.eu.org/pkg/gitman.md): Cross-platform git repository manager. · stable 2.3.1 · Nim >= 2.0.0
 - [stage](https://nimble.eu.org/pkg/stage.md): nim tasks apply to git hooks · Nim >= 1.2.4
 - [dira](https://nimble.eu.org/pkg/dira.md): git profile manager · Nim >= 2.0.2

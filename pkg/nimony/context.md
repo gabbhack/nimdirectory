@@ -2,7 +2,7 @@
 
 > Nimony is a new Nim implementation that is in heavy development.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimony.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony.html)
 
 [Repository](https://github.com/nim-lang/nimony)
 
@@ -15,7 +15,7 @@ Nimble: `nimble install nimony` · Atlas: `atlas use nimony`
 - License: MIT
 - Owner: nim-lang
 - Latest tag: v6.0.0
-- Last commit date: 2026-12-31
+- Last commit date: 2027-01-01
 - Stars: 516
 - Documentation: unavailable
 
@@ -41,7 +41,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimony](https://nimble.eu.org/pkg/nimony.md) | Selected | — | — | MIT | 2026-12-31 | 1
+[nimony](https://nimble.eu.org/pkg/nimony.md) | Selected | — | — | MIT | 2027-01-01 | 1
 [madam](https://nimble.eu.org/pkg/madam.md) | development | — | >= 1.6.0 | MIT | 2023-06-03 | 0
 [mdlldk](https://nimble.eu.org/pkg/mdlldk.md) | development | v0.2.0 | >= 2.0.0 | MIT | 2024-03-30 | 0
 
@@ -77,6 +77,22 @@ Highlights
 Read more about the design philosophy.
 
 Installation
+
+On Linux (x86_64, arm64) and macOS (Apple silicon):
+
+curl -fsSL https://raw.githubusercontent.com/nim-lang/nimony/master/tools/install.sh | sh
+
+
+On Windows (x86_64), in PowerShell:
+
+irm https://raw.githubusercontent.com/nim-lang/nimony/master/tools/install.ps1 | iex
+
+
+This installs the latest release into ~/nimony-releases/<version> and prints how to put it on your PATH. On Linux and macOS that is one line for your shell's startup file, . ~/nimony-releases/path.sh; on Windows it is a PowerShell command. The installer itself edits no startup files and no registry entries. You need a C compiler for the C backend, and curl, which Windows includes.
+
+For example, hastur install 6.0.2 switches to another version, downloading it if need be; hastur install latest updates. On Windows it prints the command that changes the PATH accordingly. To use a version in the current shell only, run . ~/nimony-releases/<version>/activate.sh (on Windows activate.ps1 or, in cmd, activate.bat); deactivate undoes it. To uninstall, delete ~/nimony-releases and the PATH entry.
+
+From source
 
 Clone Nimony and build with hastur:
 

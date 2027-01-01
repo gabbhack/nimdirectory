@@ -2,7 +2,7 @@
 
 > Syntax sugar which helps to define C++ classes from Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cppclass.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cppclass.html)
 
 [Repository](https://github.com/sls1005/NimCPPClass) · [Manifest](https://github.com/sls1005/NimCPPClass/blob/HEAD/cppclass.nimble)
 

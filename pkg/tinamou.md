@@ -2,7 +2,7 @@
 
 > Game Library in Nim with SDL2
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tinamou.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tinamou.html)
 
 [Repository](https://github.com/Double-oxygeN/tinamou) · [Manifest](https://github.com/Double-oxygeN/tinamou/blob/HEAD/tinamou.nimble)
 

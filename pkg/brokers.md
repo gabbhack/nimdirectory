@@ -2,7 +2,7 @@
 
 > Type-safe, thread-local, decoupled messaging patterns for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/brokers.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/brokers.html)
 
 [Repository](https://github.com/NagyZoltanPeter/nim-brokers) · [Manifest](https://github.com/NagyZoltanPeter/nim-brokers/blob/HEAD/brokers.nimble)
 

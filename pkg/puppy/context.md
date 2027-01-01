@@ -2,7 +2,7 @@
 
 > Fetch url resources via HTTP and HTTPS.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/puppy.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/puppy.html)
 
 [Repository](https://github.com/treeform/puppy) · [Manifest](https://github.com/treeform/puppy/blob/HEAD/puppy.nimble)
 

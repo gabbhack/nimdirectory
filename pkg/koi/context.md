@@ -2,7 +2,7 @@
 
 > Immediate mode UI for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/koi.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/koi.html)
 
 [Repository](https://github.com/johnnovak/koi) · [Manifest](https://github.com/johnnovak/koi/blob/HEAD/koi.nimble)
 

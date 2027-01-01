@@ -2,7 +2,7 @@
 
 > Rust-style expect procedures
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/expect.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/expect.html)
 
 [Repository](https://codeberg.org/penguinite/expect) · [Manifest](https://codeberg.org/penguinite/expect/src/branch/main/expect.nimble) · [Website](https://docs.penguinite.dev/expect/)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install expect` · Atlas: `atlas use expect`
 - Owner: penguinite
 - Author: penguinite
 - Development manifest: 0.2.0
-- Cached manifest: 2026-12-30T06:28:33Z
 - Requires Nim: >= 1.6.14
 - Documentation: unavailable
 
@@ -43,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [expect](https://nimble.eu.org/pkg/expect.md) | Selected | — | >= 1.6.14 | BSD-3-Clause | — | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #rust | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #rust | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-31 | 0
 [fungus](https://nimble.eu.org/pkg/fungus.md) | #rust | — | >= 1.9.1 | MIT | 2025-07-07 | 1
 [cap10](https://nimble.eu.org/pkg/cap10.md) | #expect | — | >= 2.0.0 | Apache-2.0 | 2023-12-05 | 0
 

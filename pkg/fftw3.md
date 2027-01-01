@@ -2,7 +2,7 @@
 
 > Bindings to the FFTW library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/fftw3.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fftw3.html)
 
 [Repository](https://github.com/SciNim/nimfftw3) · [Manifest](https://github.com/SciNim/nimfftw3/blob/HEAD/fftw3.nimble)
 

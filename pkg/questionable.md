@@ -2,7 +2,7 @@
 
 > Elegant optional types
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/questionable.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/questionable.html)
 
 [Repository](https://github.com/logos-storage/questionable) · [Manifest](https://github.com/logos-storage/questionable/blob/HEAD/questionable.nimble)
 
@@ -15,7 +15,7 @@ Nimble: `nimble install questionable` · Atlas: `atlas use questionable`
 - License: MIT
 - Owner: logos-storage
 - Author: Questionable Authors
-- Latest tag: 0.10.15
+- Latest tag: 0.11.0
 - Development manifest: 0.11.0
 - Last commit date: 2026-12-31
 - Stars: 123

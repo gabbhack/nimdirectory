@@ -2,7 +2,7 @@
 
 > Statistic-driven microbenchmark framework
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/criterion.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/criterion.html)
 
 [Repository](https://github.com/disruptek/criterion) · [Manifest](https://github.com/disruptek/criterion/blob/HEAD/criterion.nimble)
 

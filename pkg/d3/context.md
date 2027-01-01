@@ -2,7 +2,7 @@
 
 > A D3.js wrapper for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/d3.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/d3.html)
 
 [Repository](https://github.com/hiteshjasani/nim-d3) · [Manifest](https://github.com/hiteshjasani/nim-d3/blob/HEAD/d3.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [d3](https://nimble.eu.org/pkg/d3.md) | Selected | — | >= 0.20.0 | MIT | 2020-04-23 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #javascript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #javascript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-31 | 0
 [nodejs](https://nimble.eu.org/pkg/nodejs.md) | #javascript | — | >= 1.0.0 | MIT | 2026-12-16 | 1
 [nimview](https://nimble.eu.org/pkg/nimview.md) | #javascript | 0.4.2 | >= 1.4.8 | MIT | 2026-11-05 | 0
 

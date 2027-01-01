@@ -2,7 +2,7 @@
 
 > Simple utility for diffing values in tests.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/testdiff.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/testdiff.html)
 
 [Repository](https://github.com/geotre/testdiff) · [Manifest](https://github.com/geotre/testdiff/blob/HEAD/testdiff.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [testdiff](https://nimble.eu.org/pkg/testdiff.md) | Selected | — | >= 1.6.10 | MIT | 2023-12-11 | 0
-[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
+[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #tests | v0.3.2 | >= 2.0.6 | MIT | 2026-12-31 | 37
 [testutils](https://nimble.eu.org/pkg/testutils.md) | #tests | v0.9.0 | >= 2.2.2 | Apache-2.0 | 2026-12-27 | 8
 [findtests](https://nimble.eu.org/pkg/findtests.md) | #tests | — | >= 0.18.0 | ISC | 2018-05-27 | 0
 

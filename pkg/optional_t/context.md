@@ -2,7 +2,7 @@
 
 > Basic Option\[T\] library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/optional_t.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/optional_t.html)
 
 [Repository](https://github.com/flaviut/optional_t) · [Manifest](https://github.com/flaviut/optional_t/blob/HEAD/optional_t.nimble)
 

@@ -2,7 +2,7 @@
 
 > library for libharu
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/libharu.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libharu.html)
 
 [Repository](https://github.com/z-kk/libharu) · [Manifest](https://github.com/z-kk/libharu/blob/HEAD/libharu.nimble)
 

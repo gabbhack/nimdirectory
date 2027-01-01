@@ -2,7 +2,7 @@
 
 > A lightweight 2D game framework for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/kirpi.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/kirpi.html)
 
 [Repository](https://github.com/erayzesen/kirpi) · [Manifest](https://github.com/erayzesen/kirpi/blob/HEAD/kirpi.nimble)
 

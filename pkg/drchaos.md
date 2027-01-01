@@ -2,7 +2,7 @@
 
 > A powerful and easy-to-use fuzzing framework in Nim for C/C++/Obj-C targets
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/drchaos.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/drchaos.html)
 
 [Repository](https://github.com/status-im/nim-drchaos) · [Manifest](https://github.com/status-im/nim-drchaos/blob/HEAD/drchaos.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [drchaos](https://nimble.eu.org/pkg/drchaos.md) | Selected | — | >= 1.2.0 | Apache-2.0 | 2023-05-10 | 1
-[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #unit-testing | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
+[unittest2](https://nimble.eu.org/pkg/unittest2.md) | #unit-testing | v0.3.2 | >= 2.0.6 | MIT | 2026-12-31 | 37
 [testutils](https://nimble.eu.org/pkg/testutils.md) | #fuzzing | v0.9.0 | >= 2.2.2 | Apache-2.0 | 2026-12-27 | 8
 [nimfuzz](https://nimble.eu.org/pkg/nimfuzz.md) | #security | v1.3.0 | — | Apache-2.0 | 2015-07-04 | 0
 

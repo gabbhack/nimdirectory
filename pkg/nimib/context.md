@@ -2,7 +2,7 @@
 
 > nimib 🐳 - nim 👑 driven ⛵ publishing ✍
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimib.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimib.html)
 
 [Repository](https://github.com/pietroppeter/nimib) · [Manifest](https://github.com/pietroppeter/nimib/blob/HEAD/nimib.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install nimib` · Atlas: `atlas use nimib`
 - Latest tag: v0.4.3
 - Development manifest: 0.4.3
 - Requires Nim: >= 1.4.0
-- Last commit date: 2026-11-10
+- Last commit date: 2027-01-01
 - Stars: 207
 - Documentation: unavailable
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimib](https://nimble.eu.org/pkg/nimib.md) | Selected | v0.4.3 | >= 1.4.0 | MIT | 2026-11-10 | 5
+[nimib](https://nimble.eu.org/pkg/nimib.md) | Selected | v0.4.3 | >= 1.4.0 | MIT | 2027-01-01 | 5
 [margrave](https://nimble.eu.org/pkg/margrave.md) | #html | v0.4.0 | >= 1.0.4 | MIT | 2026-08-23 | 0
 [bbcodim](https://nimble.eu.org/pkg/bbcodim.md) | #html | — | >= 2.0.0 | MIT | 2026-05-04 | 0
 [marky](https://nimble.eu.org/pkg/marky.md) | #html | — | >= 2.2.4 | MIT | 2026-12-11 | 0
@@ -411,10 +411,10 @@ on a number of fields of nb object:
 
 - partials: a Table[string, string] that contains the templates/partials for every command (e.g. nb.partials["nbCode"]);
 
-- templateDirs: a seq[string] of folders where to look for .mustache templates that can complement/override
-the templates in partials.
-A common usage is to add a head_other.mustache template that contain additional content added to head section
-of every document (in many repositories - including nimib - it is used to add a plausible analytics script)
+- a file head_other.mustache in homeDir (or in its folder templates) is added as it is, without expanding mustache tags,
+at the end of the head section of every document
+(in many repositories - including nimib - it is used to add a plausible analytics script).
+To set it in code instead, change nb.backend.partials["head_other"]
 
 - renderPlans: a Table[string, seq[string]] that contains the render plan (a seq[string]) for every step of render plan
 an associated renderProc is called;

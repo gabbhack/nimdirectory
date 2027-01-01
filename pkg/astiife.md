@@ -2,7 +2,7 @@
 
 > AST IIFE for nim. Generate code with AST.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/astiife.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/astiife.html)
 
 [Repository](https://github.com/therebe4/astiife) · [Manifest](https://github.com/therebe4/astiife/blob/HEAD/astiife.nimble)
 

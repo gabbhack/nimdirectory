@@ -2,7 +2,7 @@
 
 > An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -27,8 +27,8 @@ requires "https://github.com/pietroppeter/narry"
 - Latest tag: v0.3.1
 - Development manifest: 0.3.1
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-31
-- Stars: 2
+- Last commit date: 2027-01-01
+- Stars: 3
 - Documentation: unavailable
 
 Tags: [array](https://nimble.eu.org/categories/array.md), [tensor](https://nimble.eu.org/categories/tensor.md), [numpy](https://nimble.eu.org/categories/numpy.md), [scientific](https://nimble.eu.org/categories/scientific.md), [nimony](https://nimble.eu.org/categories/nimony.md), [library](https://nimble.eu.org/categories/library.md)
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[narry](https://nimble.eu.org/pkg/narry.md) | Selected | v0.3.1 | Nimony >= 2.4.0 | MIT | 2026-12-31 | 0
+[narry](https://nimble.eu.org/pkg/narry.md) | Selected | v0.3.1 | Nimony >= 2.4.0 | MIT | 2027-01-01 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #array | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [nimpy\_numpy](https://nimble.eu.org/pkg/nimpy_numpy.md) | #numpy | v0.2.0 | >= 2.0.0 | MIT | 2026-10-07 | 0
 [pymod](https://nimble.eu.org/pkg/pymod.md) | #array | — | — | MIT | 2016-11-01 | 0
@@ -142,7 +142,9 @@ Follow the work
 
 - Ideas: What we could do and have not started, for the library, for fun and for this site: where each idea comes from, and what speaks for it and against it.
 
-- How to review a page: Every page of this site can be commented on, in writing or by voice. How to do it, and where to send your comments.
+- Visitors: How many people read this site, which pages, and where they come from: the count is public. What is counted, and how to be left out.
+
+- How to review a page: Every page of this site can be commented on with Bubble Star, in writing or by voice. How to do it, and where to send your comments.
 
 How it is made
 
@@ -179,9 +181,7 @@ nim js -d:nodejs -r tests/all.nim   # the tests on JavaScript (needs Node)
 sh tools/arraymancer.sh r tests/all.nim   # the tests with the Arraymancer backend
 sh tools/gpu.sh r tests/all.nim     # the tests with the GPU backend
 uv run --project python pytest python/tests   # the tests of the Python package
-nim r tools/difftest.nim  # narry against NumPy's values (reference/values/)
-nim r tools/guide.nim     # the user guide's examples (guide/), on the three targets
-nim r too
+nim r to
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/narry/context.md)

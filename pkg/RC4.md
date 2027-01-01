@@ -2,7 +2,7 @@
 
 > RC4 library implementation
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/RC4.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/RC4.html)
 
 [Repository](https://github.com/OHermesJunior/nimRC4) · [Manifest](https://github.com/OHermesJunior/nimRC4/blob/HEAD/RC4.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [RC4](https://nimble.eu.org/pkg/RC4.md) | Selected | — | >= 0.20.0 | MIT | 2019-06-27 | 1
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-28 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-31 | 15
 [nimsodium](https://nimble.eu.org/pkg/nimsodium.md) | #encryption | v0.2.4 | >= 2.0.0 | MIT | 2026-10-11 | 1
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | #encryption | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 

@@ -2,7 +2,7 @@
 
 > WebP Tools wrapper for Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/webp.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/webp.html)
 
 [Repository](https://github.com/juancarlospaco/nim-webp-tools) · [Manifest](https://github.com/juancarlospaco/nim-webp-tools/blob/HEAD/webp.nimble) · [Website](https://github.com/juancarlospaco/nim-webp)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [webp](https://nimble.eu.org/pkg/webp.md) | Selected | — | >= 1.0.0 | MIT | 2019-11-04 | 2
-[image](https://nimble.eu.org/pkg/image.md) | #webp | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #webp | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [nimwebp](https://nimble.eu.org/pkg/nimwebp.md) | #webp | — | >= 1.0.4 | MIT | 2025-08-03 | 1
 [libvips](https://nimble.eu.org/pkg/libvips.md) | #webp | — | >= 2.0.0 | MIT | 2026-09-16 | 0
 

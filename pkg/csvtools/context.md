@@ -2,7 +2,7 @@
 
 > Manage CSV files
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/csvtools.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/csvtools.html)
 
 [Repository](https://github.com/andreaferretti/csvtools) · [Manifest](https://github.com/andreaferretti/csvtools/blob/HEAD/csvtools.nimble)
 

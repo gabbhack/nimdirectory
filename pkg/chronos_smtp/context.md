@@ -2,7 +2,7 @@
 
 > SMTP client implementation using chronos in Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/chronos_smtp.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/chronos_smtp.html)
 
 [Repository](https://github.com/fox0430/chronos-smtp) · [Manifest](https://github.com/fox0430/chronos-smtp/blob/HEAD/chronos_smtp.nimble)
 

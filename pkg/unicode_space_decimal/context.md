@@ -2,7 +2,7 @@
 
 > part of unicodedata, for spaces and decimals
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/unicode_space_decimal.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/unicode_space_decimal.html)
 
 [Repository](https://github.com/nimpylib/unicode_space_decimal) · [Manifest](https://github.com/nimpylib/unicode_space_decimal/blob/HEAD/unicode_space_decimal.nimble) · [External documentation](https://unicode-space-decimal.nimpylib.org/)
 

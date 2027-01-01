@@ -2,7 +2,7 @@
 
 > Check if a passphrase has been pwned using the Pwned Passwords v3 API
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/pwnedpass.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pwnedpass.html)
 
 [Repository](https://github.com/foxoman/pwnedpass) · [Manifest](https://github.com/foxoman/pwnedpass/blob/HEAD/pwnedpass.nimble)
 

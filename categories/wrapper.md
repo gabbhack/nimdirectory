@@ -1,6 +1,6 @@
 # wrapper packages
 
-261 packages · 25 active GitHub repositories in 90 days · 2026-12-31 UTC
+261 packages · 24 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -84,7 +84,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nats](https://nimble.eu.org/pkg/nats.md): Nim wrapper for the nats.c - NATS client library · stable v3.0.0 · Nim >= 0.19.0
 - [nimtcl](https://nimble.eu.org/pkg/nimtcl.md): Low-level Tcl & Tk bindings for Nim · Nim >= 1.6.0
 - [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md): ONNX Runtime wrapper for Nim - High-level interface for loading and running ONNX models · Nim >= 2.2.0
-- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.15 · Nim >= 2.2.12
+- [clue](https://nimble.eu.org/pkg/clue.md): A cool toolkit for Nim developers · stable 0.3.16 · Nim >= 2.2.12
 - [integers](https://nimble.eu.org/pkg/integers.md): Ergonomic arbitrary precision integers wrapping GMP · Nim >= 1.6
 - [nat\_traversal](https://nimble.eu.org/pkg/nat_traversal.md): miniupnpc and libnatpmp wrapper · Nim >= 1.6.16
 - [sophia](https://nimble.eu.org/pkg/sophia.md): Nim wrapper of the Sophia key/value store
@@ -200,6 +200,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [libXapian](https://nimble.eu.org/pkg/libXapian.md): Nim wrapper and high-level indexing/search API for Xapian >= 2.0 · Nim >= 2.2.8
 - [libsndfile](https://nimble.eu.org/pkg/libsndfile.md): A C-style wrapper of libsndfile for Nim · Nim >= 2.0.8
 - [libsvm\_legacy](https://nimble.eu.org/pkg/libsvm_legacy.md): Wrapper for libsvm. · Nim >= 0.17.2
+- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nimalpm](https://nimble.eu.org/pkg/nimalpm.md): A nimrod wrapper for libalpm
 - [nimproj](https://nimble.eu.org/pkg/nimproj.md): Nim wrapper for the PROJ (libproj) coordinate transformation library. · stable v0.2.0 · Nim >= 2.0.0
 - [nimssh2](https://nimble.eu.org/pkg/nimssh2.md): libssh2 wrapper for Nim
@@ -226,7 +227,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [midnight\_dynamite](https://nimble.eu.org/pkg/midnight_dynamite.md): Wrapper for the markdown rendering hoedown library
 - [myip](https://nimble.eu.org/pkg/myip.md): Nim client for the MyIP (https&#58;//my-ip.io) API · Nim >= 1.6
 - [nationalize](https://nimble.eu.org/pkg/nationalize.md): Nim wrapper for the Nationalize.io API · Nim >= 1.6
-- [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0
 - [nim\_opentui](https://nimble.eu.org/pkg/nim_opentui.md): Nim bindings for OpenTUI native Zig core · Nim >= 2.0.0
 - [nimvss](https://nimble.eu.org/pkg/nimvss.md): Minimal Nim library that provides simple access to Windows Volume Shadow Copy Service (VSS) · Nim >= 2.0.0
 - [notmuch](https://nimble.eu.org/pkg/notmuch.md): wrapper for the notmuch mail library · Nim >= 0.16.0

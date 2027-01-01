@@ -2,7 +2,7 @@
 
 > Write GUI automation scripts with Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/autome.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/autome.html)
 
 [Repository](https://github.com/miere43/autome) · [Manifest](https://github.com/miere43/autome/blob/HEAD/autome.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [autome](https://nimble.eu.org/pkg/autome.md) | Selected | — | >= 0.11.2 | MIT | 2016-11-18 | 0
-[nigui](https://nimble.eu.org/pkg/nigui.md) | #gui | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
+[nigui](https://nimble.eu.org/pkg/nigui.md) | #gui | v0.2.8 | >= 1.0.0 | MIT | 2026-12-31 | 4
 [xdo](https://nimble.eu.org/pkg/xdo.md) | #gui | — | >= 1.6.0 | MIT | 2022-01-26 | 0
 [wAuto](https://nimble.eu.org/pkg/wAuto.md) | #automation | — | >= 1.0.0 | MIT | 2023-08-16 | 0
 

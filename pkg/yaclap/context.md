@@ -2,7 +2,7 @@
 
 > Yet another command line argument parser for Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/yaclap.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/yaclap.html)
 
 [Repository](https://codeberg.org/emanresu3/yaclap) · [Manifest](https://codeberg.org/emanresu3/yaclap/src/branch/main/yaclap.nimble)
 

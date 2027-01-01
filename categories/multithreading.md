@@ -1,6 +1,6 @@
 # multithreading packages
 
-12 packages · 4 active GitHub repositories in 90 days · 2026-12-31 UTC
+12 packages · 4 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -12,7 +12,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md): Continuation-passing-style async runtime, event loop, I/O, concurrency, and multithreaded scheduler for Nim · stable v2.1.7 · Nim >= 2.0.0
 - [threadButler](https://nimble.eu.org/pkg/threadButler.md): Use threads as if they were servers/microservices to enable multi-threading with a simple mental model. · Nim >= 2.0.0
 - [cozytaskpool](https://nimble.eu.org/pkg/cozytaskpool.md): Cozy Task Pool for threaded concurrency based on tasks and channels. · Nim >= 1.6.8
-- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.15.1 · Nim >= 2.4.2
+- [qummy](https://nimble.eu.org/pkg/qummy.md): Multithreaded HTTP + WebSocket server (maintained fork of mummy) · stable 0.16.0 · Nim >= 2.4.2
 - [threadproxy](https://nimble.eu.org/pkg/threadproxy.md): Simplify Nim Inter-Thread Communication (archived) · stable 0.2.2 · Nim >= 1.2.0
 - [computesim](https://nimble.eu.org/pkg/computesim.md): Learn and understand compute shader operations and control flow. (archived) · Nim >= 2.2.0
 - [sync](https://nimble.eu.org/pkg/sync.md): Useful synchronization primitives (archived) · Nim >= 1.0.0

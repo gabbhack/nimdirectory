@@ -2,7 +2,7 @@
 
 > A wrapper for C++'s std::tuple
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cpptuples.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cpptuples.html)
 
 [Repository](https://github.com/sls1005/cpptuples) · [Manifest](https://github.com/sls1005/cpptuples/blob/HEAD/cpptuples.nimble)
 

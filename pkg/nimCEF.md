@@ -2,7 +2,7 @@
 
 > Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,…
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimCEF.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimCEF.html)
 
 [Repository](https://github.com/emilianomsilva/nim-cef) · [Manifest](https://github.com/emilianomsilva/nim-cef/blob/HEAD/nimCEF.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install nimCEF` · Atlas: `atlas use nimCEF`
 - License: MIT
 - Owner: emilianomsilva
 - Author: Emiliano M. Silva
-- Latest tag: v0.1.1
-- Development manifest: 0.1.1
+- Latest tag: v2.0
+- Development manifest: 2.0.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-14
-- Stars: 0
+- Last commit date: 2026-12-31
+- Stars: 1
 - Documentation: unavailable
 
 Tags: [chromium](https://nimble.eu.org/categories/chromium.md), [embedded](https://nimble.eu.org/categories/embedded.md), [framework](https://nimble.eu.org/categories/framework.md), [cef](https://nimble.eu.org/categories/cef.md), [wrapper](https://nimble.eu.org/categories/wrapper.md), [bindings](https://nimble.eu.org/categories/bindings.md), [gui](https://nimble.eu.org/categories/gui.md)
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimCEF](https://nimble.eu.org/pkg/nimCEF.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-14 | 0
+[nimCEF](https://nimble.eu.org/pkg/nimCEF.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-31 | 0
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #framework | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 [jazzy\_desktop](https://nimble.eu.org/pkg/jazzy_desktop.md) | #framework | v0.1.1 | >= 2.0.0 | MIT | 2026-07-17 | 0
 [nesper](https://nimble.eu.org/pkg/nesper.md) | #embedded | v0.8.1 | >= 1.4.0 | Apache-2.0 | 2026-01-10 | 0
@@ -61,14 +61,14 @@ generated from CEF's C API. Clean-room successor to the unmaintained
 nimCEF (CEF3/Chromium 54 era): the raw layer is regenerated from a pinned
 modern CEF distribution, and the safe layer is designed for Nim 2.x.
 
-Status: 0.1.1 — feature-complete for the pinned CEF
+Status: 2.0.0 — feature-complete for the pinned CEF
 158.0.7+g8900448+chromium-158.0.8127.108. The raw C API layer
 compiles strict-clean; all 198 bound struct sizes, 1781 field
 offsets and 1394 enum values match the C headers (generated layout
 probe, see below), and every callback/free-proc signature was diffed
 against the headers (nimble check_coverage enforces symbol coverage
 against libcef).
-Verified on Linux x86_64 with nimble test plus a 22-case runtime
+Verified on Linux x86_64 with nimble test and memory-safe Nimony (nimony check --mm:yrc --boundchecks:on) plus a 22-case runtime
 smoke suite (nimble smoke_bridge): bridge queries/push events,
 dual request contexts, downloads, permission denial, keyboard
 events, custom scheme handlers, context menus, find, JS dialogs,
@@ -185,9 +185,7 @@ hand-transcribed), and marks every C proc {.raises: [].}.
 the raw layer is self-contained (Nim emits its own struct
 definitions, verified by the layout test) and links libcef
 directly. This avoids C compile conflicts from const-ness, which
-Nim's ptr cannot express. Procs keep importc symbol names.
-
-- Compiles tools/layout_probe.c against the distribution and 
+Nim's ptr cannot express. Procs keep importc symbol names
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/nimCEF/context.md)

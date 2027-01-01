@@ -2,7 +2,7 @@
 
 > LetterXpress client for sending German postal letters from PDF
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/lxprs.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lxprs.html)
 
 [Repository](https://github.com/capocasa/lxprs) · [Manifest](https://github.com/capocasa/lxprs/blob/HEAD/lxprs.nimble)
 

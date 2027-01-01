@@ -2,7 +2,7 @@
 
 > Amazon Web Services (AWS) APIs
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/atoz.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/atoz.html)
 
 [Repository](https://github.com/disruptek/atoz) · [Manifest](https://github.com/disruptek/atoz/blob/HEAD/atoz.nimble)
 

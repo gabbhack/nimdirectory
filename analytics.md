@@ -1,15 +1,15 @@
 # Nim ecosystem
 
-Snapshot: 2026-12-31 UTC · 3022 packages · 40 Nimony projects
+Snapshot: 2027-01-01 UTC · 3023 packages · 40 Nimony projects
 
 Active repositories are distinct non-archived GitHub repositories with a commit in the period. Releases are not installations. A dash means unavailable.
 
 Period | Active repositories | New packages | Releases | Stable | Pre-releases
 --- | --- | --- | --- | --- | ---
-7d | 101 | 14 | 127 | 125 | 2
-30d | 262 | 54 | 400 | 389 | 11
-90d | 461 | 125 | 953 | 922 | 31
-1y | 870 | 449 | 1974 | 1917 | 57
-all | 2617 | 3127 | 8183 | 7786 | 397
+7d | 110 | 14 | 129 | 127 | 2
+30d | 266 | 55 | 402 | 391 | 11
+90d | 462 | 125 | 956 | 925 | 31
+1y | 870 | 450 | 1985 | 1928 | 57
+all | 2618 | 3128 | 8194 | 7797 | 397
 
 [Coverage, history and compiler trends (JSON)](https://nimble.eu.org/api/v1/analytics.json) · [Categories](https://nimble.eu.org/categories/index.md)

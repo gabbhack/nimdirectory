@@ -2,7 +2,7 @@
 
 > Nim ffi bindings for boringssl
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/boringssl.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/boringssl.html)
 
 [Repository](https://github.com/iftech/nim-boringssl) · [Manifest](https://github.com/iftech/nim-boringssl/blob/HEAD/boringssl.nimble) · [Website](https://github.com/vacp2p/nim-boringssl)
 

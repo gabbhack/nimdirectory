@@ -2,7 +2,7 @@
 
 > Generic buffer reuse with zero-cost compile-time DSL
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/buffalo.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/buffalo.html)
 
 [Repository](https://github.com/nimbase/buffalo) · [Manifest](https://github.com/nimbase/buffalo/blob/HEAD/buffalo.nimble)
 

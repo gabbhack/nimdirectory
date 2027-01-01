@@ -2,7 +2,7 @@
 
 > Async TLS client and server streams for the CPS Nim runtime
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/cps_tls.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cps_tls.html)
 
 [Repository](https://github.com/gabearro/cps-tls) · [Manifest](https://github.com/gabearro/cps-tls/blob/HEAD/cps_tls.nimble)
 

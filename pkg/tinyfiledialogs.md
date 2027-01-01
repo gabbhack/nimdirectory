@@ -2,7 +2,7 @@
 
 > TinyFileDialogs for Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tinyfiledialogs.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tinyfiledialogs.html)
 
 [Repository](https://github.com/juancarlospaco/nim-tinyfiledialogs) · [Manifest](https://github.com/juancarlospaco/nim-tinyfiledialogs/blob/HEAD/tinyfiledialogs.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tinyfiledialogs](https://nimble.eu.org/pkg/tinyfiledialogs.md) | Selected | — | >= 1.6.0 | MIT | 2026-04-09 | 0
-[nigui](https://nimble.eu.org/pkg/nigui.md) | #gui | v0.2.8 | >= 1.0.0 | MIT | 2026-12-04 | 4
+[nigui](https://nimble.eu.org/pkg/nigui.md) | #gui | v0.2.8 | >= 1.0.0 | MIT | 2026-12-31 | 4
 [uing](https://nimble.eu.org/pkg/uing.md) | #gui | 0.8.2 | >= 1.2.0 | MIT | 2026-07-08 | 0
 [owlkettle](https://nimble.eu.org/pkg/owlkettle.md) | #gui | v3.1.0 | >= 1.6.0 | MIT | 2026-09-14 | 2
 

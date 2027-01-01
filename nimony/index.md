@@ -1,6 +1,6 @@
 # Nimony (Nim 3)
 
-2026-12-31 UTC · 40 projects
+2027-01-01 UTC · 40 projects
 
 Support is declared by manifest, tag or topic, not verified by a Nimony build. Only registry packages have Nimble commands. Use the exact ID, including any `nimony~owner~` prefix.
 

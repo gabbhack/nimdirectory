@@ -2,7 +2,7 @@
 
 > Cross-platform sound mixer library
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/sound.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sound.html)
 
 [Repository](https://github.com/yglukhov/sound) · [Manifest](https://github.com/yglukhov/sound/blob/HEAD/sound.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [sound](https://nimble.eu.org/pkg/sound.md) | Selected | — | >= 0.10.0 | MIT | 2020-12-23 | 1
-[slappy](https://nimble.eu.org/pkg/slappy.md) | #sound | 0.4.0 | >= 2.0.0 | MIT | 2026-12-24 | 0
+[slappy](https://nimble.eu.org/pkg/slappy.md) | #sound | 0.4.0 | >= 2.0.0 | MIT | 2026-12-31 | 0
 [cmixer](https://nimble.eu.org/pkg/cmixer.md) | #sound | — | >= 0.17.0 | MIT | 2017-06-24 | 1
 [cmixer\_sdl2](https://nimble.eu.org/pkg/cmixer_sdl2.md) | #sound | — | >= 0.17.0 | MIT | 2017-06-24 | 0
 

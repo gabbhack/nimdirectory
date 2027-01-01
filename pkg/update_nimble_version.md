@@ -2,7 +2,7 @@
 
 > Cli tool to update the nimble version of a package.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/update_nimble_version.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/update_nimble_version.html)
 
 [Repository](https://github.com/philolo1/update_nimble_version) · [Manifest](https://github.com/philolo1/update_nimble_version/blob/HEAD/update_nimble_version.nimble)
 

@@ -2,7 +2,7 @@
 
 > A port of libnx to Nim
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/libnx.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libnx.html)
 
 [Repository](https://github.com/jyapayne/nim-libnx) · [Manifest](https://github.com/jyapayne/nim-libnx/blob/HEAD/libnx.nimble)
 

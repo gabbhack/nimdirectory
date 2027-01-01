@@ -1,6 +1,6 @@
 # cli packages
 
-173 packages · 42 active GitHub repositories in 90 days · 2026-12-31 UTC
+173 packages · 42 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -72,7 +72,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [jsonfmt](https://nimble.eu.org/pkg/jsonfmt.md): Ridiculously simple and effective JSON formatter. · Nim >= 1.6.10
 - [nimagehide](https://nimble.eu.org/pkg/nimagehide.md): A library to hide data in images. Usable as library or cli tool. · Nim >= 1.0.0
 - [nimo](https://nimble.eu.org/pkg/nimo.md): nano-inspired terminal text editor written in pure Nim. · stable v0.2.0 · Nim >= 2.0.0
-- [nimver](https://nimble.eu.org/pkg/nimver.md): A package to manage semantic versioning from commit messages · stable v5.7.1 · Nim >= 2.2.12
+- [nimver](https://nimble.eu.org/pkg/nimver.md): A package to manage semantic versioning from commit messages · stable v5.8.0 · Nim >= 2.2.12
 - [rconv](https://nimble.eu.org/pkg/rconv.md): Universal Rhythm-Game File parser and converter · stable v0.1.0 · Nim >= 1.6.0
 - [shellopt](https://nimble.eu.org/pkg/shellopt.md): Command line argument parser in the form commonly used in ordinary shell. · Nim >= 1.6.6
 - [striptease](https://nimble.eu.org/pkg/striptease.md): Strip metadata tags from audio, image, raw and video files (WAV, JPEG, PNG, GIF, WebP, TIFF RAW, CR3, HEIC, MP4/MOV, AVI, MKV) · stable 0.2.0 · Nim >= 2.2.10
@@ -95,7 +95,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [gyaric](https://nimble.eu.org/pkg/gyaric.md): gyaric is a module to encode/decode text to unreadable gyaru's text. · stable v1.0.2 · Nim >= 1.0.4
 - [nimblex](https://nimble.eu.org/pkg/nimblex.md): Run command line tools directly from the Nimble Directory · stable v0.1.0 · Nim >= 1.6.10
 - [nimcat](https://nimble.eu.org/pkg/nimcat.md): An implementation of cat in Nim
-- [nimvault](https://nimble.eu.org/pkg/nimvault.md): GPG-encrypted opaque-blob vault with hidden filenames · stable v0.7.0 · Nim >= 2.0.0
+- [nimvault](https://nimble.eu.org/pkg/nimvault.md): GPG-encrypted opaque-blob vault with hidden filenames · stable v0.8.0 · Nim >= 2.0.0
 - [pricecsv](https://nimble.eu.org/pkg/pricecsv.md): Easily calculate the total of all products in csv · stable 0.7.1 · Nim >= 1.5.1
 - [rect](https://nimble.eu.org/pkg/rect.md): rect is a command to crop/paste rectangle text. · stable v1.0.1 · Nim >= 0.19.4
 - [rodcli](https://nimble.eu.org/pkg/rodcli.md): making Nim development easier in the command-line · Nim >= 2.2.0

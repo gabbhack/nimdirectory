@@ -2,7 +2,7 @@
 
 > PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
 
 [Repository](https://github.com/kbelludoo/torchnim) · [Manifest](https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install torchnim` · Atlas: `atlas use torchnim`
 - Latest tag: v0.6.0
 - Development manifest: 0.7.0
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-31
+- Last commit date: 2027-01-01
 - Stars: 12
 - Documentation: unavailable
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2026-12-31 | 0
+[torchnim](https://nimble.eu.org/pkg/torchnim.md) | Selected | v0.6.0 | >= 2.0.0 | MIT | 2027-01-01 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #tensor | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [torch](https://nimble.eu.org/pkg/torch.md) | #machine-learning | v0.2.0 | >= 0.19.2 | MIT | 2019-06-08 | 0
 [hippo](https://nimble.eu.org/pkg/hippo.md) | #cuda | v0.8.0 | >= 2.1.9 | MIT | 2026-12-11 | 0
@@ -122,7 +122,7 @@ determinístico e salvar/carregar pesos (saveStateDict/loadStateDict;
 safetensors ler/escrever com saveSafetensors/loadSafetensors,
 F32/F64, metadata, erro claro em dtype errado — fase 5)
 
-- 74 testes CPU (17 tensor + 13 nn + 6 transformer + 6 safetensors + 11 ONNX + 12 elementwise/redução + 3 GEMM + 6 mini IA) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
+- 75 testes CPU (17 tensor + 14 nn + 6 transformer + 6 safetensors + 11 ONNX + 12 elementwise/redução + 3 GEMM + 6 mini IA) (+ testes GPU em tests/test_cuda.nim, tests/test_gpt_cuda.nim e tests/test_mega_cuda.nim, com skip limpo sem GPU), incluindo gradcheck (analítico vs numérico, erro < 1e-6) de
 views/broadcast/elementwise/reduções/softmax/cat/matmul em lote, Conv2d,
 pooling, Embedding, LayerNorm, CrossEntropy e indexSelect
 
@@ -217,6 +217,165 @@ sink, copiando o buffer inteiro a cada op (32 MiB num add
 add/mul+add/mul fwd+bwd dentro do ruído do host. Casos novos
 silu/mul_add_eager no bench_elementwise_cpu (índices
 13/14).
+Cópia escondida no backward de nó customizado (2026-12-31):
+a hipótese era backwardFn(outT.grad) copiar o grad por nó —
+refutada: parâmetro seq imutável no Nim não copia (mesmo
+endereço, conferido); a assinatura virou openArray[T] mesmo
+assim, pra vista ficar explícita (LN fwd+bwd 4096×1024 mediana
+33,0 → 31,4 ms cpu, RMSNorm 24,8 → 24,7, mul fwd+bwd controle
+44,3 → 44,0; host disputado). As cópias reais estavam dentro
+dos nós: conv/BitLinear faziam tensor(grad, shape) +
+contiguous(g.t) no backward e node(..., t.data, ...)
+copiando a saída do forward. Agora: takeData rouba o buffer
+do intermediário, backward acumula direto no ponteiro do grad
+(mmKernel/mmTaKernel exportados) e o permute do conv é um
+passe só do openArray. A/B intercalado, mediana cpu_ms,
+checksum idêntico: conv fwd+bwd 64×3×28×28→32 251,9 →
+142,7 (−43%), 32×32×14×14→64 101,5 → 69,1 (−32%),
+BitLinear fwd+bwd 64×1024 25,4 → 24,0 (−6%).
+Transcendental AVX-512 + NT store (2026-12-31): onde ainda
+perdíamos pro PyTorch (add/silu/tanh puros), dois achados. (1) A
+libmvec tem variantes AVX-512 (16 vias f32, 8 f64) que não
+usávamos — só as AVX2; agora dispatch por CPUID+símbolos via
+dlopen (fallback AVX2/escalar; TORCHNIM_NO_VEC512=1 desliga),
+cobrindo gelu/tanh/sigmoid/exp/log/silu fwd+bwd e o exp do
+softmax/CE. (2) Binária mesmo-shape com faixa ≥ 1M elementos
+escreve com NT store (streaming), evitando o
+read-for-ownership da saída (TORCHNIM_NO_NT=1 desliga; em
+protótipo o NT perde em cadeia ≤ 1M e ganha ≥ 4M, daí o
+limiar por faixa). Bench elementwise A/B intercalado (8M f32,
+host disputado, mediana cpu_ms): tanh 34,6 → 9,4, silu
+31,1 → 14,0, sigmoid 48,7 → 13,1 (rodada única), add
+14,5 → 12,3 (NT; sem NT 14,5), cadeia mul+add 28,9 →
+26,3 com NT. Checksum de add/cadeia idêntico; o de
+tanh/silu/sigmoid muda ~1 ulp (libmvec 512 vs 256). Régua
+contra o PyTorch segue a do lote Kaggle de 2026-12-30 — falta
+remediar lá com o binário atual pra declarar empate nesses
+casos. NT também em unária e broadcast (2026-12-31): relu/
+tanh/silu e bias grandes escrevem streaming igual à binária
+(mesmo limiar/desligamento); A/B contra a fatia anterior,
+mediana cpu_ms: relu 6,7 → 5,3, tanh 10,0 → 7,5, silu
+12,4 → 11,3, add_bias ~11,4 → ~11,3 (primeira versão
+do broadcast pagava i%mod por chunk e piorou +9%; fase
+incremental corrigiu), add controle inalterado, checksum
+idêntico. exp AVX2 próprio + NT só com AVX-512 (2026-12-31):
+lote Kaggle CPU (Xeon 2,20 GHz, 4 threads, sem AVX-512,
+PyTorch 2.11.0+cpu) mostrou tanh/relu empatados e silu
+perdendo 0,48× — a libmvec AVX2 de exp é lenta contra o Sleef.
+exp f32 AVX2 próprio (redução Cody-Waite + polinômio grau 7,
+erro relativo máximo 1,17e-7 ≈ 1 ulp em [-80,80],
+overflow→inf/underflow→0/NaN preservado;
+TORCHNIM_NO_FAST_EXP=1 volta p/ libmvec) cortou silu 8M de
+10,7 → 5,2–6,2 ms (0,85× do PyTorch). NT store virou
+padrão só com AVX-512 (TORCHNIM_NT=1 força): na CPU do
+Kaggle ele não ajudou o add. Binária mesmo-shape ganhou loop
+AVX2 explícito unroll ×4 (neutro medido, determinístico).
+Placar Kaggle da fatia (melhor ms torchnim × PyTorch, mesma
+sessão): tanh 8,6×8,5, relu 2,5×2,5, silu 5,2×4,4, MLP step
+1,75×1,79, cadeia a·b+a 19,3×18,2, matmul 0,79–0,86× e
+add puro 9,7×3,6 (0,37×, ainda perdemos) — skew de
+endereço, chunk menor, prefetch e NT ligado/desligado não
+fecharam o add naquela CPU; causa segue aberta.
+exp Estrin + softmax vetorizada (2026-12-31): bench Kaggle
+ampliado (gelu/sigmoid/exp/softmax puros) achou softmax 0,50×
+e exp 0,51×. Linha softmax vetorizada (max exato, soma com 4
+acumuladores — ordem muda como na soma grande —, escala
+vetorizada) cortou softmax 8000×1000 de 11,6 → 5,7 ms
+(0,90×); exp em Estrin par/impar cortou exp 8M de 5,5 →
+4,4 ms (0,62×, erro máx 1,65e-7), silu 0,89×, sigmoid
+0,86×, gelu 1,40× ganhando, tanh 0,89–1,00×, relu
+0,94–0,99×, MLP step 1,05–1,09×. Restam add puro (0,38×),
+exp puro (0,62×) e matmul (0,78–0,87×) atrás naquela CPU.
+Packed ternário paralelo (2026-12-31): bench ternário novo
+contra Linear float do PyTorch (não há BitLinear lá; checksum
+difere de propósito) achou o kernel empacotado serial:
+paralelizar decode+FMA e unpack por faixas de linhas cortou
+packed m=1 4096×4096 de 4,85 → 1,90 ms (1,32–1,49× contra
+o Linear float, lendo 16× menos bytes de peso); m=256
+1024×1024 com decode inteiro + GEMM B-transposto (sem
+transposta materializada) foi de 9,2–11,1 → 5,61 ms
+(0,79×). Adam/SGD CPU paralelizados por faixas (antes
+seriais) cortaram o BitLinear step de treino 256×1024 de
+19,0 → 15,6 ms (0,74× do Linear float+Adam, 11,5 ms) —
+resto é GEMM (0,79–0,87×) + preparo ternário. Adam f32
+virou AVX2 em float32 (1M params local 2,37 → 0,46 ms).
+LN/RMS AVX2 (2026-12-31): bench novo de normas/CE achou
+LayerNorm fwd+bwd 4096×1024 em 0,47×; kernels f32
+vetorizados (reduções com 4 acumuladores) cortaram LN de
+13,3 → 9,3 ms (0,66×) e RMSNorm de 9,9 → 9,0 ms
+(4,43× contra o RMSNorm do PyTorch naquela CPU);
+CrossEntropy/logSoftmax f32 vetorizados (max/soma/escala)
+cortaram CE fwd+bwd 4096×1000 de 8,5 → 4,2 ms (1,58×
+ganhando do PyTorch). Conv2d (2026-12-31): bench novo
+8×32×32×32→64 k3 fwd+bwd achou 0,18× (52,8 ms contra 9,3 do
+PyTorch): permute NHWC→NCHW ganhou hook de transposta AVX2
+por imagem (cópia genérica com div/mod por elemento custava
+3,6 ms local num tensor de 2 MB → 0,39) e o backward ganhou
+transposta do grad em blocos + dbias em kernel C, cortando
+para 24,1 ms (0,31×) — resto é im2col/col2im + GEMMs de
+N pequeno, próximo alvo. Pool k2/s2 AVX2: MaxPool Kaggle
+4,3 → 1,8 ms (2,2–2,8×) e AvgPool 7,3 → 1,5 ms
+(4,1–5,6×); embedding paralelo 6,6 → 3,5–3,7 ms (0,63×);
+transposta 4096² 2,53×; soma total paralela 2,19 →
+0,78 ms (0,95×). Placar final do dia no Kaggle CPU
+(torchnim × PyTorch, mesma sessão): ganhamos gelu, CE,
+RMSNorm, pool, transposta, MLP step e packed m=1; empatamos
+tanh/relu/soma; atrás add/mul/sub puros (~0,38×, causa
+aberta), exp (0,59×), conv (0,36×), embedding (0,65×),
+LayerNorm (0,72×) e matmul (0,82–0,89×). Suíte CPU 76/76.
+Depois do placar: dropout fundido máscara byte (2,9–3,4×),
+reduções (max_last 6,39×, mean_first 1,19×, mean/sum_last
+~0,95×; bug de escrita fora do buffer no max grande achado e
+corrigido com regressão) e cat paralelo (10,5/11,8 →
+7,3/8,1 ms, 0,28–0,31×).
+Fatia 2026-12-31 noite (alvos do placar): embedding backward
+particiona por faixa de índice (destino contíguo por tarefa;
+antes idx % nthreads espalhava o gradiente inteiro por
+tarefa) + prefetch da linha seguinte no forward — A/B local
+intercalado 2,76–3,15 → melhor tempo ~10–14% menor, checksum
+idêntico (TORCHNIM_EMB_OLD=1 volta). LayerNorm f32 forward
+em uma passada (soma e soma de quadrados de x - x0, com
+fallback exato se houver cancelamento; teste com x≈1000) e
+backward desenrolado (TORCHNIM_LN_OLD=1 volta). Grad
+zerado conhecido (gradZero): depois de zeroGrad ou
+alocação nova, backward binário/unário/LN/RMS/conv escreve sem
+ler/acumular o grad (o PyTorch faz o equivalente com
+grad=None); segundo ramo no mesmo pai volta a acumular.
+Escrita manual em grad depois de zeroGrad exige
+touchGrad(t). Conv2d f32 k3/s1 pad 0/1 ganhou kernel direto
+(entrada copiada p/ buffer com borda zero, bloco de 16 saídas
+em registrador, backward direto nos três lados; sem im2col
+nem GEMMs por imagem; TORCHNIM_CONV_OLD=1 volta) — valores e
+grads conferidos contra o caminho im2col em pad 0/1 e largura
+ímpar. Host local muito disputado nesta fatia: A/B de conv/LN
+local ficou em paridade/ruído. Lote Kaggle CPU da noite
+(Xeon 2,20 GHz, 4 threads, mesma sessão, workloads _old):
+conv direta 19,6 ms (0,44×) contra 23,0 do im2col na mesma
+sessão (antes 0,36×); embedding 4,21 ms (0,71×) contra
+5,06 do particionamento antigo; LN 8,42 ms (0,72×),
+uma passada empatada com duas (8,89 × 8,91 na rodada 1) —
+ganho da LN veio do grad zerado, não da passada. Add/mul/sub
+seguem ~0,37× e exp 0,62×: causa do add segue aberta (relu
+empata 0,97× no mesmo pool/alocador; skew, NT, chunk, prefetch
+e loop explícito já descartados com número). Threads agora
+respeitam afinidade do processo e cota cgroup v2
+(cpu.max), não as CPUs do host — em container o pool não
+superinscreve mais a cota. Resultado bruto em
+colab/bench-pytorch/resultados/kaggle-cpu-2026-12-31-noite.json.
+Suíte CPU 79/79.
+Cat gradZero + diagnóstico do add (2026-12-31 noite): backward
+do cat com grad zerado conhecido copia sem ler/acumular
+(memcpy no lugar do axpy; segundo ramo acumula, teste de
+regressão nos dois dims). Kaggle mesma sessão: cat dim1
+9,11 → 8,03 ms (0,30× → 0,34×), dim0 8,14 → 7,83 ms.
+Diagnóstico novo do add: a+a (2 fluxos) 8,82 ms contra
+a+0 unary 2,84 ms e relu 2,84 ms — o gargalo é o caminho
+binário em si, não o terceiro fluxo nem alocação/pool.
+A/B no mesmo processo (interruptores de ambiente sem cache):
+padrão 10,24, sem vec explícito 9,05, NT forçado 9,93,
+serial 13,98 ms. Causa segue aberta; próximo passo é comparar
+o assembly do kernel binário com o unary. Resultados brutos
+kaggle-cpu-2026-12-31-noite2/3/4.json. Suíte CPU 80/80.
 LayerNorm fundida + RMSNorm (2026-12-30): LN CPU virou
 kernel de um passe por linha (fwd e bwd, mu/rstd salvos) em vez
 de ~8 passes de ops compostas + grafo; RMSNorm nova no mesmo

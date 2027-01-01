@@ -2,7 +2,7 @@
 
 > Rapid serial text presenter
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/hottext.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hottext.html)
 
 [Repository](https://git.sr.ht/~ehmry/hottext) · [Manifest](https://git.sr.ht/~ehmry/hottext/tree/HEAD/item/hottext.nimble)
 

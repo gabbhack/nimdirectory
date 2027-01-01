@@ -2,7 +2,7 @@
 
 > A go routine like nim implementation
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimroutine.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimroutine.html)
 
 [Repository](https://github.com/rogercloud/nim-routine) · [Manifest](https://github.com/rogercloud/nim-routine/blob/HEAD/nimroutine.nimble)
 

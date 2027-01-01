@@ -2,7 +2,7 @@
 
 > Rename files to their sha1sums
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/shaname.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/shaname.html)
 
 [Repository](https://github.com/Torro/nimble-packages) · [Manifest](https://github.com/Torro/nimble-packages/blob/HEAD/shaname/shaname.nimble) · [Website](https://github.com/Torro/nimble-packages/tree/master/shaname)
 

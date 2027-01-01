@@ -1,6 +1,6 @@
 # audio packages
 
-53 packages · 4 active GitHub repositories in 90 days · 2026-12-31 UTC
+54 packages · 5 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -46,6 +46,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [silerovad](https://nimble.eu.org/pkg/silerovad.md): Silero VAD Voice Activity Detection · stable v0.2.0 · Nim >= 2.2.0
 - [alut](https://nimble.eu.org/pkg/alut.md): OpenAL Utility Toolkit (ALUT) · Nim >= 1.0.6
 - [dewitt](https://nimble.eu.org/pkg/dewitt.md): Discrete Wavelet Transform (DWT - here 'dewitt') for Audio Analysis · Nim >= 1.6.0
+- [kanti\_tts](https://nimble.eu.org/pkg/kanti_tts.md): A small English voice that speaks offline: text to speech in 254 KB, voice included · Nim >= 2.0.0
 - [alsa](https://nimble.eu.org/pkg/alsa.md): NIM bindings for ALSA-LIB c library · Nim >= 1.0.0
 - [audio2json](https://nimble.eu.org/pkg/audio2json.md): Generate sample peak data in JSON format from audio files
 - [ffmpeg\_cli](https://nimble.eu.org/pkg/ffmpeg_cli.md): Nim library for interfacing with the FFmpeg CLI to start, observe and terminate encode jobs with an intuitive API

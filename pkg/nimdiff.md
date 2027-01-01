@@ -2,7 +2,7 @@
 
 > Fast unified diffs in pure Nim. Myers O(ND) algorithm, git-xdiff grade performance.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimdiff.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimdiff.html)
 
 [Repository](https://github.com/capocasa/nimdiff) · [Manifest](https://github.com/capocasa/nimdiff/blob/HEAD/nimdiff.nimble)
 

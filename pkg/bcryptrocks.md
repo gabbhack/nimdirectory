@@ -2,7 +2,7 @@
 
 > bcrypt wrapper using Solar Designer's crypt\_blowfish (Windows-compatible)
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/bcryptrocks.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bcryptrocks.html)
 
 [Repository](https://codeberg.org/penguinite/bcryptrocks) · [Manifest](https://codeberg.org/penguinite/bcryptrocks/src/branch/main/bcryptrocks.nimble) · [Website](https://docs.penguinite.dev/bcryptrocks/)
 
@@ -16,7 +16,6 @@ Nimble: `nimble install bcryptrocks` · Atlas: `atlas use bcryptrocks`
 - Owner: penguinite
 - Author: penguinite
 - Development manifest: 0.1.1
-- Cached manifest: 2026-12-30T10:35:18Z
 - Requires Nim: >= 2.0.0
 - Documentation: unavailable
 

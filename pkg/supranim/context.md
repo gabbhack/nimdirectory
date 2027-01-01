@@ -2,7 +2,7 @@
 
 > A fast Hyper Server & Web Framework
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/supranim.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/supranim.html)
 
 [Repository](https://github.com/supranim/supranim) · [Manifest](https://github.com/supranim/supranim/blob/HEAD/supranim.nimble)
 
@@ -16,9 +16,9 @@ Nimble: `nimble install supranim` · Atlas: `atlas use supranim`
 - Owner: supranim
 - Author: OpenPeeps
 - Latest tag: 0.1.14
-- Development manifest: 0.1.14
+- Development manifest: 0.1.15
 - Requires Nim: >= 2.2.10
-- Last commit date: 2026-12-20
+- Last commit date: 2026-12-31
 - Stars: 47
 - Documentation: unavailable
 
@@ -32,13 +32,13 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [threading >= 0.3.0](https://nimble.eu.org/pkg/threading.md)
 - [semver >= 1.2.3](https://nimble.eu.org/pkg/semver.md)
 - [kapsis >= 0.5.1](https://nimble.eu.org/pkg/kapsis.md)
-- [powpow >= 0.2.4](https://nimble.eu.org/pkg/powpow.md)
+- [powpow >= 0.3.0](https://nimble.eu.org/pkg/powpow.md)
 - [supranim\_tasks >= 0.1.0](https://nimble.eu.org/pkg/supranim_tasks.md)
 - [ozark >= 0.2.0](https://nimble.eu.org/pkg/ozark.md)
 - [emitter >= 0.3.0](https://nimble.eu.org/pkg/emitter.md)
-- [nimcypher >= 0.1.0](https://nimble.eu.org/pkg/nimcypher.md)
+- [nimcypher >= 0.5.2](https://nimble.eu.org/pkg/nimcypher.md)
 - [openparser >= 0.4.2](https://nimble.eu.org/pkg/openparser.md)
-- [mimedb >= 0.1.1](https://nimble.eu.org/pkg/mimedb.md)
+- [mimedb >= 0.1.5](https://nimble.eu.org/pkg/mimedb.md)
 - [flysystem >= 0.2.3](https://nimble.eu.org/pkg/flysystem.md)
 
 [Direct dependents: 1](https://nimble.eu.org/api/v1/packages/supranim/dependents.json)
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[supranim](https://nimble.eu.org/pkg/supranim.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-20 | 1
+[supranim](https://nimble.eu.org/pkg/supranim.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-31 | 1
 [jester](https://nimble.eu.org/pkg/jester.md) | #framework | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 [supra](https://nimble.eu.org/pkg/supra.md) | #framework | — | >= 2.0.0 | MIT | 2026-10-19 | 1
 [jazzy](https://nimble.eu.org/pkg/jazzy.md) | #framework | v0.5.0 | >= 2.2.4 | MIT | 2026-11-23 | 1

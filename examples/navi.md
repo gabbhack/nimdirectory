@@ -383,26 +383,21 @@ config.h2StreamWindow = 256 * 1024         # 16384 to 2^31-1
 config.h2ConnWindow = 16 * 1024 * 1024     # 65535 to 2^31-1
 ```
 
-## [Example 36](https://nimble.eu.org/examples/?example=navi-f2a2acb7fb7c26ee)
+## [Example 36](https://nimble.eu.org/examples/?example=navi-1f11f02a4415f58c)
 
 ```nim
 let api = newNavi()
-
-proc saveChunk(chunk: string) =
-  # INSERT file write
-
-let res = await api.get(url, sink = saveChunk)
+let file = open("out.bin", fmWrite)
+let res = api.get(url, sink = proc(chunk: string) = file.write(chunk))
+file.close()
 ```
 
-## [Example 37](https://nimble.eu.org/examples/?example=navi-70971310bd037137)
+## [Example 37](https://nimble.eu.org/examples/?example=navi-71999b38b81f8027)
 
 ```nim
-let api = newNavi()
-
-let res = await api.stream.get(url)
-
+let res = api.stream.get(url)
 res.each(chunk):
-  await saveChunk(chunk)
+  file.write(chunk)
 ```
 
 ## [Example 38](https://nimble.eu.org/examples/?example=navi-c42635c95c53f942)
@@ -488,7 +483,7 @@ type Note = object
 discard api.post("https://example.com/notes", body = Note(title: "hi", body: "there"))
 ```
 
-## [Example 47](https://nimble.eu.org/examples/?example=navi-e96113ae7e3b3836)
+## [Example 47](https://nimble.eu.org/examples/?example=navi-49a8efe0f3af9311)
 
 ```nim
 proc forward(inbound: Inbound) {.async.} =
@@ -496,7 +491,7 @@ proc forward(inbound: Inbound) {.async.} =
     headers = inbound.headers,
     body = proc(): Future[string] {.async.} = return await inbound.nextChunk(),
     trailersAtEnd = proc(): Headers = inbound.trailers)   # known only at the end
-  await inbound.reply(res.status, res.headers)
+  await inbound.reply(res.status, res.headers)     # all but Connection and Transfer-Encoding
   res.each(chunk):
     await inbound.write(chunk)
   await inbound.finish(res.trailers)
@@ -513,14 +508,14 @@ let res = api.request(POST, "https://example.com/upload",
   body = openFileProducer("big.bin"))     # never pulled if the server refuses first
 ```
 
-## [Example 49](https://nimble.eu.org/examples/?example=navi-ea7bc2739e32fa9a)
+## [Example 49](https://nimble.eu.org/examples/?example=navi-0a3566028e5e51f9)
 
 ```nim
 let s = await api.sse("https://example.com/events")   # sync: no await
 s.each(ev):
   echo ev.event, " #", ev.id, ": ", ev.data
   if ev.event == "done": break                        # a real loop, so break works
-s.close()
+await s.close()
 ```
 
 ## [Example 50](https://nimble.eu.org/examples/?example=navi-fce5642128dea59e)

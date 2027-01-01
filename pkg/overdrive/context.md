@@ -2,7 +2,7 @@
 
 > A CPU-agnostic, high-performance SIMD abstraction library in pure Nim.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/overdrive.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/overdrive.html)
 
 [Repository](https://github.com/xTrayambak/overdrive) · [Manifest](https://github.com/xTrayambak/overdrive/blob/HEAD/overdrive.nimble)
 

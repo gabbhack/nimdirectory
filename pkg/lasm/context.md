@@ -2,7 +2,7 @@
 
 > A configurable LSP server for debugging/testing LSP clients
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/lasm.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lasm.html)
 
 [Repository](https://github.com/fox0430/lasm) · [Manifest](https://github.com/fox0430/lasm/blob/HEAD/lasm.nimble)
 

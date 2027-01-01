@@ -2,7 +2,7 @@
 
 > A Delphi-style RAD IDE with a visual form designer for building nimvcl applications
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimrad.html)
 
 [Repository](https://github.com/Vyrnexis/NimRAD) · [Manifest](https://github.com/Vyrnexis/NimRAD/blob/HEAD/nimrad.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install nimrad` · Atlas: `atlas use nimrad`
 - License: MIT
 - Owner: Vyrnexis
 - Author: Vyrnexis
-- Latest tag: v0.14.1
-- Development manifest: 0.14.1
+- Latest tag: v0.15.1
+- Development manifest: 0.15.1
 - Requires Nim: >= 2.4.0
-- Last commit date: 2026-12-28
+- Last commit date: 2026-12-31
 - Stars: 46
 - Documentation: unavailable
 
@@ -29,7 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.4.0](https://nimble.eu.org/pkg/nim.md)
-- [nimvcl >= 0.11.4 & < 0.12.0](https://nimble.eu.org/pkg/nimvcl.md)
+- [nimvcl >= 0.11.5 & < 0.12.0](https://nimble.eu.org/pkg/nimvcl.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/nimrad/dependents.json)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimrad](https://nimble.eu.org/pkg/nimrad.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-28 | 0
+[nimrad](https://nimble.eu.org/pkg/nimrad.md) | Selected | — | >= 2.4.0 | MIT | 2026-12-31 | 0
 [ned](https://nimble.eu.org/pkg/ned.md) | #ide | v6.60.1 | >= 2.2.0 | MIT | 2026-12-25 | 0
 [sdl3](https://nimble.eu.org/pkg/sdl3.md) | #sdl3 | — | >= 2.2.0 | MIT | 2026-12-17 | 1
 [nimium](https://nimble.eu.org/pkg/nimium.md) | #ide | v1.0.0 | >= 2.2.12 | MIT | 2026-12-10 | 0
@@ -72,8 +72,10 @@ build and run the program with one key. Forms are saved as plain-text .nif
 runtime. (NimRAD was called nimvcl-ide before 0.2.0; see
 Upgrading.)
 
-Status: version 0.14.1, built on nimvcl 0.11.4 (nimrad.nimble requires
->= 0.11.4 & < 0.12.0), with optional nimlangserver LSP integration (and on-demand nimsuggest fallback). Linux is the supported platform; Windows and macOS are
+Status: version 0.15.1, built on nimvcl 0.11.5 (nimrad.nimble requires
+>= 0.11.5 & < 0.12.0), with the built-in nimnav Nim & Nimony navigation
+engine, optional nimlangserver LSP integration (and on-demand nimsuggest
+fallback), and opt-in AI integration. Linux is the supported platform; Windows and macOS are
 experimental. New to it? Start with the tutorial; the
 user guide covers the rest, and the online
 nimvcl Component Reference documents every
@@ -160,15 +162,19 @@ Editor).
 - Multi-cursor editing (Ctrl+D, Shift+Ctrl+L, Alt+Click), automatic
 Highlight Occurrences, Maximize Editor / Focus Mode (Shift+Ctrl+F12).
 
-- Code Insight: instant local completion, signatures and Go to Definition
-(scoped locals, UFCS and inherited fields, camel-hump matching, cross-unit
-exports), with a word-completion fallback ([word]) from the open files when
-nothing else answers.
+- Code Insight & built-in nimnav engine: instant local completion,
+signatures, hover tooltips, Go to Definition and Find Usages powered by the
+in-process nimnav Nim & Nimony (Nim 3) navigation engine (scoped locals,
+UFCS, generics, inherited fields, cross-unit exports, stdlib, camel-hump
+matching, and automatic Nimony project detection via nimony.args /
+nimony.paths / pnak.nif) — no external language server required. Falls
+back to word completion ([word]) from open files when nothing else
+answers.
 
-- Language server (optional nimlangserver, falling back to on-demand
-nimsuggest): live diagnostic squiggles, hover tooltips, async merged
-completion, parameter hints and Go to Definition (Ctrl+Alt+G). Changed
-ranges are sent incrementally to servers that support it.
+- Language server (optional nimlangserver, falling back to nimnav and
+on-demand nimsuggest): live diagnostic squiggles, hover tooltips, async
+merged completion, parameter hints and Go to Definition (Ctrl+Alt+G).
+Changed ranges are sent incrementally to servers that support it.
 
 - Refactoring: Rename Symbol (F2) with a per-file review before it is
 applied, Introduce Variable (Shift+Ctrl+V), Extract Proc
@@ -177,17 +183,7 @@ applied, Introduce Variable (Shift+Ctrl+V), Extract Proc
 - Quick fixes (Ctrl+.) add a missing nimvcl import or correct a component's
 case; Find Unit (Shift+Ctrl+A) adds the import for the name at the caret.
 
-- Reload with undo: an unmodified file changed by another program or a
-branch switch reloads as one undo step, keeping caret, folds and bookmarks.
-Read-only [RO] tabs show nimvcl and standard-library definitions.
-
-- Branching undo (Edit > Undo Branches...): text you undid before editing
-again is kept as a branch you can preview and restore. See
-Undo branches.
-
-Navigation and search
-
-- Quick Open (Ctrl+P), 
+- Reload with undo: an unmodified file changed by another progr
 ```
 
 Excerpt only. [Full context](https://nimble.eu.org/pkg/nimrad/context.md)

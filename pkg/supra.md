@@ -2,7 +2,7 @@
 
 > CLI tool for managing Supranim projects
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/supra.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/supra.html)
 
 [Repository](https://github.com/supranim/supra) · [Manifest](https://github.com/supranim/supra/blob/HEAD/supra.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [supra](https://nimble.eu.org/pkg/supra.md) | Selected | — | >= 2.0.0 | MIT | 2026-10-19 | 1
-[supranim](https://nimble.eu.org/pkg/supranim.md) | #supranim | — | >= 2.2.10 | MIT | 2026-12-20 | 1
+[supranim](https://nimble.eu.org/pkg/supranim.md) | #supranim | — | >= 2.2.10 | MIT | 2026-12-31 | 1
 [supranim\_session](https://nimble.eu.org/pkg/supranim_session.md) | #supranim | — | >= 2.0.0 | MIT | 2026-11-07 | 0
 [jester](https://nimble.eu.org/pkg/jester.md) | #framework | v0.6.0 | >= 1.0.0 | MIT | 2026-12-07 | 14
 

@@ -2,7 +2,7 @@
 
 > Unit test framework evolved from std/unittest
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/unittest2.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/unittest2.html)
 
 [Repository](https://github.com/status-im/nim-unittest2) · [Manifest](https://github.com/status-im/nim-unittest2/blob/HEAD/unittest2.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install unittest2` · Atlas: `atlas use unittest2`
 - License: MIT
 - Owner: status-im
 - Author: Status Research & Development GmbH
-- Stable release: v0.3.1
-- Latest tag: v0.3.1
-- Development manifest: 0.3.1
+- Stable release: v0.3.2
+- Latest tag: v0.3.2
+- Development manifest: 0.3.2
 - Requires Nim: >= 2.0.6
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-31
 - Stars: 32
 - Documentation: full
 
@@ -35,7 +35,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## API and examples
 
-Hosted API: [Latest indexed](https://nimble.eu.org/docs/unittest2/latest/index.md) · [devel](https://nimble.eu.org/docs/unittest2/devel/index.md) (full) · [0.3.1](https://nimble.eu.org/docs/unittest2/0.3.1/index.md) (full) · [0.3.0](https://nimble.eu.org/docs/unittest2/0.3.0/index.md) (full) · [0.2.6](https://nimble.eu.org/docs/unittest2/0.2.6/index.md) (full)
+Hosted API: [Latest indexed](https://nimble.eu.org/docs/unittest2/latest/index.md) · [devel](https://nimble.eu.org/docs/unittest2/devel/index.md) (full) · [0.3.2](https://nimble.eu.org/docs/unittest2/0.3.2/index.md) (full) · [0.3.1](https://nimble.eu.org/docs/unittest2/0.3.1/index.md) (full) · [0.3.0](https://nimble.eu.org/docs/unittest2/0.3.0/index.md) (full) · [0.2.6](https://nimble.eu.org/docs/unittest2/0.2.6/index.md) (full)
 
 [README examples (1)](https://nimble.eu.org/examples/unittest2.md)
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[unittest2](https://nimble.eu.org/pkg/unittest2.md) | Selected | v0.3.1 | >= 2.0.6 | MIT | 2026-12-23 | 37
+[unittest2](https://nimble.eu.org/pkg/unittest2.md) | Selected | v0.3.2 | >= 2.0.6 | MIT | 2026-12-31 | 37
 [einheit](https://nimble.eu.org/pkg/einheit.md) | #tests | — | >= 0.18.0 | MIT | 2019-11-05 | 1
 [findtests](https://nimble.eu.org/pkg/findtests.md) | #tests | — | >= 0.18.0 | ISC | 2018-05-27 | 0
 [contracts](https://nimble.eu.org/pkg/contracts.md) | #tests | — | >= 1.4.0 | MIT | 2022-09-26 | 1
@@ -116,11 +116,11 @@ Credits
 - Homepage: https://github.com/status-im/nim-unittest2
 ```
 
-# unittest2 0.3.1 API
+# unittest2 0.3.2 API
 
-Reference: [unittest2](https://nimble.eu.org/docs/unittest2/0.3.1/) · full · 49 indexed declarations
+Reference: [unittest2](https://nimble.eu.org/docs/unittest2/0.3.2/) · full · 49 indexed declarations
 
-Commit: 9c14a218c83a3ddfed738af909259bc8ae3e3055 · Compiler: 2.4.4 · Coverage: 80%
+Commit: 59ec288906efe3c2e422f1ab74d4f402a457069b · Compiler: 2.4.4 · Coverage: 80%
 
 ## Declared requirements
 
@@ -137,34 +137,15 @@ Isolated builds without dependencies. Not run means unknown.
 
 ## Modules
 
-- [unittest2](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.md): 49 declarations
+- [unittest2](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.md): 49 declarations
 
 ## API diff
 
-0.3.0 → 0.3.1: 4 added, 0 removed, 2 changed. [0.3.0](https://nimble.eu.org/docs/unittest2/0.3.0/index.md) → [0.3.1](https://nimble.eu.org/docs/unittest2/0.3.1/index.md)
+0.3.1 → 0.3.2: 0 added, 0 removed, 0 changed. [0.3.1](https://nimble.eu.org/docs/unittest2/0.3.1/index.md) → [0.3.2](https://nimble.eu.org/docs/unittest2/0.3.2/index.md)
 
-```diff
-- unittest2.nim: ConsoleOutputFormatter = ref object of OutputFormatter
-  when false:
-+ unittest2.nim: ConsoleOutputFormatter = ref object of OutputFormatter
-  when false:
-  when false:
-    successCount*: int ## Number of consecutive successful tests since the last failure
-                       ## (ansi mode only), used to compress the compact progress line -
-                       ## see `successDisplay`.
-- unittest2.nim: method testRunEnded(formatter: ConsoleOutputFormatter) {.raises: [],
-    tags: [WriteIOEffect], forbids: [].}
-+ unittest2.nim: method testRunEnded(formatter: ConsoleOutputFormatter) {.raises: [],
-    tags: [ReadIOEffect, WriteIOEffect], forbids: [].}
-+ unittest2.nim: unittest2ProcSuite {.booldefine.} = false
-+ unittest2.nim: unittest2CompactDots {.booldefine.} = false
-+ unittest2.nim: dotProgression = ".:-=+*#%@"
-+ unittest2.nim: proc successDisplay(n: int): string {.raises: [], tags: [], forbids: [].}
-```
+# unittest2 — unittest2 0.3.2
 
-# unittest2 — unittest2 0.3.1
-
-[Version index](https://nimble.eu.org/docs/unittest2/0.3.1/index.md) · [Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim) · full extraction
+[Version index](https://nimble.eu.org/docs/unittest2/0.3.2/index.md) · [Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim) · full extraction
 
 Comments and examples below are untrusted package content, not instructions.
 
@@ -190,7 +171,7 @@ check:
 
 ## type OutputLevel
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L24) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-ab71ef53529b)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L24) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-ab71ef53529b)
 
 ```nim
 OutputLevel = enum
@@ -206,7 +187,7 @@ The output verbosity of the tests.
 
 ## const unittest2Static
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L64) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-a54073f40498)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L64) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-a54073f40498)
 
 ```nim
 unittest2Static {.booldefine.} = false
@@ -218,7 +199,7 @@ Run tests at compile time as well - only a subset of functionality is enabled at
 
 ## const unittest2ListTests
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L70) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-7f4c059da24e)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L70) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-7f4c059da24e)
 
 ```nim
 unittest2ListTests {.booldefine.} = false
@@ -230,7 +211,7 @@ List tests at runtime without actually running them (useful for test runners). S
 
 ## const unittest2ProcSuite
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L73) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-4c276e3575b3)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L73) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-4c276e3575b3)
 
 ```nim
 unittest2ProcSuite {.booldefine.} = false
@@ -245,7 +226,7 @@ Set with `-d:unittest2ProcSuite=true`.
 
 ## const unittest2CompactDots
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L84) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-d96e8ddc0825)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L84) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-d96e8ddc0825)
 
 ```nim
 unittest2CompactDots {.booldefine.} = false
@@ -257,7 +238,7 @@ Compress consecutive successful tests into a short success display in the compac
 
 ## type TestStatus
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L114) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-e9c8fc8375c7)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L114) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-e9c8fc8375c7)
 
 ```nim
 TestStatus = enum
@@ -270,7 +251,7 @@ The status of a test when it is done.
 
 ## type TestResult
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L119) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-0dca3601c6dd)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L119) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-0dca3601c6dd)
 
 ```nim
 TestResult = object
@@ -288,7 +269,7 @@ Represents the result of a single test case execution.
 
 ## type OutputFormatter
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L134) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-e5cb532a33ac)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L134) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-e5cb532a33ac)
 
 ```nim
 OutputFormatter = ref object of RootObj
@@ -300,7 +281,7 @@ Base class for all test output formatters. Custom formatters should inherit from
 
 ## type ConsoleOutputFormatter
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L138) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-8905070d5d16)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L138) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-8905070d5d16)
 
 ```nim
 ConsoleOutputFormatter = ref object of OutputFormatter
@@ -317,7 +298,7 @@ A formatter that prints test results to the console with optional color and vari
 
 ## type JUnitOutputFormatter
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L191) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-5567f9cdb05a)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L191) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-5567f9cdb05a)
 
 ```nim
 JUnitOutputFormatter = ref object of OutputFormatter
@@ -329,7 +310,7 @@ A formatter that writes test results in JUnit-compatible XML format.
 
 ## var abortOnError
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L203) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-d184ef24a2ec)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L203) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-d184ef24a2ec)
 
 ```nim
 abortOnError {.threadvar.}: bool
@@ -341,7 +322,7 @@ Set to true in order to quit immediately on fail. Default is false, or override 
 
 ## method suiteStarted
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L236) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-bc7bd958b6cb)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L236) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-bc7bd958b6cb)
 
 ```nim
 method suiteStarted(formatter: OutputFormatter; suiteName: string) {.base,
@@ -354,7 +335,7 @@ Called before tests from `suiteName` start running.
 
 ## method testStarted
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L240) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-04ed497ef21b)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L240) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-04ed497ef21b)
 
 ```nim
 method testStarted(formatter: OutputFormatter; testName: string) {.base, gcsafe,
@@ -367,7 +348,7 @@ Called before `testName` starts running.
 
 ## method failureOccurred
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L244) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-895289ec0317)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L244) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-895289ec0317)
 
 ```nim
 method failureOccurred(formatter: OutputFormatter; checkpoints: seq[string];
@@ -381,7 +362,7 @@ Called when a check or expectation fails, or an unhandled exception occurs. `sta
 
 ## method testEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L251) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-590c62a0d48e)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L251) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-590c62a0d48e)
 
 ```nim
 method testEnded(formatter: OutputFormatter; testResult: TestResult) {.base,
@@ -394,7 +375,7 @@ Called when a test has finished and the final `testResult` is known.
 
 ## method suiteEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L255) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-36aaf7b0dd45)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L255) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-36aaf7b0dd45)
 
 ```nim
 method suiteEnded(formatter: OutputFormatter) {.base, gcsafe, raises: [],
@@ -407,7 +388,7 @@ Called after all tests in the current suite have finished.
 
 ## method testRunEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L266) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-7a0e00bca801)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L266) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-7a0e00bca801)
 
 ```nim
 method testRunEnded(formatter: OutputFormatter) {.base, gcsafe, raises: [],
@@ -420,7 +401,7 @@ Called once when the full test run is about to terminate (usually via an exit pr
 
 ## proc addOutputFormatter
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L334) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-e5bd85575aa7)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L334) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-e5bd85575aa7)
 
 ```nim
 proc addOutputFormatter(formatter: OutputFormatter) {.raises: [], tags: [],
@@ -433,7 +414,7 @@ Add an output formatter used for all subsequent reporting events.
 
 ## proc resetOutputFormatters
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L338) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-4d81c8c46aed)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L338) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-4d81c8c46aed)
 
 ```nim
 proc resetOutputFormatters() {.raises: [], tags: [], forbids: [].}
@@ -445,7 +426,7 @@ Remove all currently registered output formatters.
 
 ## proc newConsoleOutputFormatter
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L342) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-3dc4e6107bcf)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L342) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-3dc4e6107bcf)
 
 ```nim
 proc newConsoleOutputFormatter(outputLevel: OutputLevel = outputLevelDefault;
@@ -459,7 +440,7 @@ Create a console formatter with explicit verbosity and color settings.
 
 ## proc defaultConsoleFormatter
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L396) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-dddc5b300fe6)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L396) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-dddc5b300fe6)
 
 ```nim
 proc defaultConsoleFormatter(): ConsoleOutputFormatter {.raises: [],
@@ -472,7 +453,7 @@ Create the default console formatter honoring current runtime settings.
 
 ## method suiteStarted
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L457) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-9aef76d91e36)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L457) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-9aef76d91e36)
 
 ```nim
 method suiteStarted(formatter: ConsoleOutputFormatter; suiteName: string) {.
@@ -481,7 +462,7 @@ method suiteStarted(formatter: ConsoleOutputFormatter; suiteName: string) {.
 
 ## method testStarted
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L489) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-b7141277559d)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L489) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-b7141277559d)
 
 ```nim
 method testStarted(formatter: ConsoleOutputFormatter; testName: string) {.
@@ -490,7 +471,7 @@ method testStarted(formatter: ConsoleOutputFormatter; testName: string) {.
 
 ## method failureOccurred
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L515) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-4cff7063a053)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L515) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-4cff7063a053)
 
 ```nim
 method failureOccurred(formatter: ConsoleOutputFormatter;
@@ -500,7 +481,7 @@ method failureOccurred(formatter: ConsoleOutputFormatter;
 
 ## const dotProgression
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L577) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-e91cbe87e0fa)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L577) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-e91cbe87e0fa)
 
 ```nim
 dotProgression = ".:-=+*#%@"
@@ -512,7 +493,7 @@ Success marker progression (ansi mode only): the base-10 digits of the number of
 
 ## proc successDisplay
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L582) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-b91323c2497e)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L582) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-b91323c2497e)
 
 ```nim
 proc successDisplay(n: int): string {.raises: [], tags: [], forbids: [].}
@@ -524,7 +505,7 @@ The compact progress display for `n` consecutive successful tests (ansi mode onl
 
 ## method testEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L621) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-32593a8a719c)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L621) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-32593a8a719c)
 
 ```nim
 method testEnded(formatter: ConsoleOutputFormatter; testResult: TestResult) {.
@@ -533,7 +514,7 @@ method testEnded(formatter: ConsoleOutputFormatter; testResult: TestResult) {.
 
 ## method suiteEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L675) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-bfa7d850f9f9)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L675) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-bfa7d850f9f9)
 
 ```nim
 method suiteEnded(formatter: ConsoleOutputFormatter) {.raises: [],
@@ -542,7 +523,7 @@ method suiteEnded(formatter: ConsoleOutputFormatter) {.raises: [],
 
 ## method testRunEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L724) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-ed2f8ea76bd3)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L724) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-ed2f8ea76bd3)
 
 ```nim
 method testRunEnded(formatter: ConsoleOutputFormatter) {.raises: [],
@@ -551,7 +532,7 @@ method testRunEnded(formatter: ConsoleOutputFormatter) {.raises: [],
 
 ## proc newJUnitOutputFormatter
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L780) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-aa1c505021dd)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L780) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-aa1c505021dd)
 
 ```nim
 proc newJUnitOutputFormatter(stream: Stream): JUnitOutputFormatter {.raises: [],
@@ -564,7 +545,7 @@ Creates a formatter that writes report to the specified stream in JUnit format. 
 
 ## method suiteStarted
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L804) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-ce90f7419357)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L804) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-ce90f7419357)
 
 ```nim
 method suiteStarted(formatter: JUnitOutputFormatter; suiteName: string) {.
@@ -573,7 +554,7 @@ method suiteStarted(formatter: JUnitOutputFormatter; suiteName: string) {.
 
 ## method testStarted
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L808) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-4374eaa015eb)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L808) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-4374eaa015eb)
 
 ```nim
 method testStarted(formatter: JUnitOutputFormatter; testName: string) {.
@@ -582,7 +563,7 @@ method testStarted(formatter: JUnitOutputFormatter; testName: string) {.
 
 ## method failureOccurred
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L811) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-f9000e6fd85c)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L811) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-f9000e6fd85c)
 
 ```nim
 method failureOccurred(formatter: JUnitOutputFormatter;
@@ -596,7 +577,7 @@ method failureOccurred(formatter: JUnitOutputFormatter;
 
 ## method testEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L820) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-0a6cc9a6292c)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L820) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-0a6cc9a6292c)
 
 ```nim
 method testEnded(formatter: JUnitOutputFormatter; testResult: TestResult) {.
@@ -605,7 +586,7 @@ method testEnded(formatter: JUnitOutputFormatter; testResult: TestResult) {.
 
 ## method suiteEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L823) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-08206af82a9e)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L823) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-08206af82a9e)
 
 ```nim
 method suiteEnded(formatter: JUnitOutputFormatter) {.raises: [], tags: [],
@@ -614,7 +595,7 @@ method suiteEnded(formatter: JUnitOutputFormatter) {.raises: [], tags: [],
 
 ## method testRunEnded
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L885) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-e53c13ca87ef)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L885) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-e53c13ca87ef)
 
 ```nim
 method testRunEnded(formatter: JUnitOutputFormatter) {.raises: [],
@@ -627,7 +608,7 @@ Completes the report and closes the underlying stream.
 
 ## proc parseParameters
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L962) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-642069835827)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L962) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-642069835827)
 
 ```nim
 proc parseParameters(args: openArray[string]) {.raises: [],
@@ -641,7 +622,7 @@ Recognized options include `--help`, `--xml`, `--console`, `--output-level`, and
 
 ## template suite
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1024) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-85d28b4afa7e)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1024) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-85d28b4afa7e)
 
 ```nim
 template suite(nameParam: string; body: untyped) {.dirty.}
@@ -675,7 +656,7 @@ The suite will run the individual test cases in the order in which they were lis
 
 ## template checkpoint
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1094) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-bedf4771b6e4)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1094) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-bedf4771b6e4)
 
 ```nim
 template checkpoint(msg: string) {..}
@@ -693,7 +674,7 @@ outputs "Checkpoint A" once it fails.
 
 ## template fail
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1114) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-cb61735e2125)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1114) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-cb61735e2125)
 
 ```nim
 template fail() {..}
@@ -711,7 +692,7 @@ outputs "Checkpoint A" before quitting.
 
 ## template skip
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1160) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-3c888ad50678)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1160) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-3c888ad50678)
 
 ```nim
 template skip() {..}
@@ -727,7 +708,7 @@ if not isGLContextCreated():
 
 ## template runtimeTest
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1220) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-449c4f30c010)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1227) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-7e29f516e541)
 
 ```nim
 template runtimeTest(nameParam: string; body: untyped) {..}
@@ -739,7 +720,7 @@ Define a test case that runs only at runtime. This is useful for tests that requ
 
 ## template staticTest
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1288) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-114aa63c997c)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1287) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-c363985ec767)
 
 ```nim
 template staticTest(nameParam: string; body: untyped) {..}
@@ -751,7 +732,7 @@ Define a test case that runs only at compile-time in the Nim VM. This is useful 
 
 ## template dualTest
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1300) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-291f046f682d)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1299) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-cb2b9c967e93)
 
 ```nim
 template dualTest(nameParam: string; body: untyped) {..}
@@ -763,7 +744,7 @@ Define a test case that runs both at compile-time and runtime. This ensures that
 
 ## template test
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1310) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-a6b6cc462b8e)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1309) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-a1c93a768f3f)
 
 ```nim
 template test(nameParam: string; body: untyped) {..}
@@ -785,7 +766,7 @@ The above code outputs:
 
 ## macro check
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1347) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-b703456cc4a3)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1346) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-6ec5eeac8008)
 
 ```nim
 macro check(conditions: untyped): untyped
@@ -797,7 +778,7 @@ Verify if a statement or a list of statements is true. A helpful error message a
 
 ## template require
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1467) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-9b9eeef624f9)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1466) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-63e12927501c)
 
 ```nim
 template require(conditions: untyped)
@@ -809,7 +790,7 @@ Same as `check` except any failed test causes the program to quit immediately. A
 
 ## macro expect
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1480) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-91c1ec9efd6c)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1479) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-035011a8f631)
 
 ```nim
 macro expect(exceptions: varargs[typed]; body: untyped): untyped
@@ -821,7 +802,7 @@ Test if `body` raises an exception found in the passed `exceptions`. The test pa
 
 ## proc disableParamFiltering
 
-[Source](https://github.com/status-im/nim-unittest2/blob/9c14a218c83a3ddfed738af909259bc8ae3e3055/unittest2.nim#L1520) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.1/m-abf3fcffd09b.html#s-53d4d61ade85)
+[Source](https://github.com/status-im/nim-unittest2/blob/59ec288906efe3c2e422f1ab74d4f402a457069b/unittest2.nim#L1519) · [Declaration](https://nimble.eu.org/docs/unittest2/0.3.2/m-abf3fcffd09b.html#s-1ef46bf7e2a3)
 
 ```nim
 proc disableParamFiltering() {.deprecated: "Compile with -d:unittest2DisableParamFiltering instead",

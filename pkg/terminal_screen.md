@@ -2,7 +2,7 @@
 
 > Pure-Nim Terminal screen and cursor manipulation library providing alternate screen buffers, raw mode toggling, and terminal geometry detection.
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/terminal_screen.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/terminal_screen.html)
 
 [Repository](https://github.com/titanomachy/terminal-screen) · [Manifest](https://github.com/titanomachy/terminal-screen/blob/HEAD/terminal_screen.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [terminal\_screen](https://nimble.eu.org/pkg/terminal_screen.md) | Selected | v0.1.2 | >= 2.0.0 | MIT | 2026-10-22 | 4
-[image](https://nimble.eu.org/pkg/image.md) | #raw | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-01 | 1
+[image](https://nimble.eu.org/pkg/image.md) | #raw | — | >= 2.4.0 | MIT OR Apache-2.0 | 2026-12-31 | 1
 [ndup](https://nimble.eu.org/pkg/ndup.md) | #detection | 0.3.2 | >= 1.6.0 | MIT/ISC | 2026-12-24 | 0
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #cli | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 

@@ -2,7 +2,7 @@
 
 > A Nim wrapper for librtlsdr
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/nimrtlsdr.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimrtlsdr.html)
 
 [Repository](https://github.com/jpoirier/nimrtlsdr) · [Manifest](https://github.com/jpoirier/nimrtlsdr/blob/HEAD/rtlsdr.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimrtlsdr](https://nimble.eu.org/pkg/nimrtlsdr.md) | Selected | v0.1.4 | — | BSD | 2015-01-14 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #bindings | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-28 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #bindings | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-31 | 0
 [webui](https://nimble.eu.org/pkg/webui.md) | #bindings | 2.4.2 | >= 1.2.0 | MIT | 2026-12-11 | 0
 [playdate](https://nimble.eu.org/pkg/playdate.md) | #bindings | v0.26.0 | >= 2.0.0 | MIT | 2026-11-09 | 0
 

@@ -1,6 +1,6 @@
 # opengl packages
 
-52 packages · 16 active GitHub repositories in 90 days · 2026-12-31 UTC
+52 packages · 16 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -19,7 +19,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [csfml](https://nimble.eu.org/pkg/csfml.md): Bindings for Simple and Fast Multimedia Library (through CSFML) · stable v2.5.0
 - [imguin](https://nimble.eu.org/pkg/imguin.md): Nim binding for Dear ImGui / CImGui · stable v1.89.4 · Nim >= 2.0.16
 - [fidgetty](https://nimble.eu.org/pkg/fidgetty.md): Widget library built on Fidget written in pure Nim and OpenGL rendered · Nim >= 1.6.5
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.55.3 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.0 · Nim >= 2.2.12
 - [bgfx](https://nimble.eu.org/pkg/bgfx.md): BGFX wrapper for the nim programming language. · Nim >= 0.16.1
 - [fowltek](https://nimble.eu.org/pkg/fowltek.md): A collection of reusable modules and wrappers.
 - [sigui](https://nimble.eu.org/pkg/sigui.md): Easy to use and flexible UI framework in pure Nim · stable 0.3.2 · Nim >= 2.2.12

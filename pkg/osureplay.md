@@ -2,7 +2,7 @@
 
 > osu! replay parser
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/osureplay.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/osureplay.html)
 
 [Repository](https://github.com/nimbackup/nim-osureplay) · [Manifest](https://github.com/nimbackup/nim-osureplay/blob/HEAD/osureplay.nimble)
 

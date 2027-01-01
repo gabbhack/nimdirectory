@@ -2,7 +2,7 @@
 
 > A thin SQLite wrapper with proper type safety
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/tiny_sqlite.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tiny_sqlite.html)
 
 [Repository](https://github.com/GULPF/tiny_sqlite) · [Manifest](https://github.com/GULPF/tiny_sqlite/blob/HEAD/tiny_sqlite.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tiny\_sqlite](https://nimble.eu.org/pkg/tiny_sqlite.md) | Selected | — | >= 1.4.8 | MIT | 2022-12-06 | 5
-[nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md) | #database | v0.5.1 | >= 2.2.10 | MIT | 2026-12-30 | 2
+[nim\_sqlite](https://nimble.eu.org/pkg/nim_sqlite.md) | #database | v0.5.1 | >= 2.2.10 | MIT | 2026-12-31 | 2
 [sqlite3\_abi](https://nimble.eu.org/pkg/sqlite3_abi.md) | #database | — | >= 0.18.1 | Apache License 2.0 or MIT | 2026-12-07 | 4
 [lowdb](https://nimble.eu.org/pkg/lowdb.md) | #database | — | >= 2.0.0 | MIT | 2026-04-26 | 3
 

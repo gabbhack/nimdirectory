@@ -1,6 +1,6 @@
 # game packages
 
-74 packages · 11 active GitHub repositories in 90 days · 2026-12-31 UTC
+74 packages · 11 active GitHub repositories in 90 days · 2027-01-01 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -47,10 +47,10 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [assimp](https://nimble.eu.org/pkg/assimp.md): Wrapper for the assimp library
 - [chipmunk6](https://nimble.eu.org/pkg/chipmunk6.md): Bindings for Chipmunk2D 6.x physics library · Nim >= 0.14.0
 - [hangover](https://nimble.eu.org/pkg/hangover.md): A game engine in Nim with an opengl backend · Nim >= 1.6.4
+- [nimchess](https://nimble.eu.org/pkg/nimchess.md): A chess library for Nim · stable 0.10.4 · Nim >= 2.2.4
 - [cglm](https://nimble.eu.org/pkg/cglm.md): Nim wrapper for cglm, an optimized 3D math library written in C99 · Nim >= 2.0.0
 - [chipmunk7](https://nimble.eu.org/pkg/chipmunk7.md): Bindings for Chipmunk, a fast and lightweight 2D game physics library. · Nim >= 1.4.6
 - [freeimage](https://nimble.eu.org/pkg/freeimage.md): Wrapper for the FreeImage library
-- [nimchess](https://nimble.eu.org/pkg/nimchess.md): A chess library for Nim · stable 0.10.3 · Nim >= 2.2.4
 - [chipmunk7\_demos](https://nimble.eu.org/pkg/chipmunk7_demos.md): Chipmunk7 demos for Nim · Nim >= 0.18.0
 - [paddy](https://nimble.eu.org/pkg/paddy.md): Paddy is a gamepad API for Nim. · Nim >= 1.4.8
 - [steam](https://nimble.eu.org/pkg/steam.md): Steam API Client for Nim · Nim >= 0.20.0

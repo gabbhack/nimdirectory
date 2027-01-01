@@ -2,7 +2,7 @@
 
 > Minimal secure URL shortener with CLI
 
-Nim Directory · 2026-12-31 UTC · [Package page](https://nimble.eu.org/pkg/shorten.html)
+Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/shorten.html)
 
 [Repository](https://github.com/capocasa/shorten) · [Manifest](https://github.com/capocasa/shorten/blob/HEAD/shorten.nimble)
 
