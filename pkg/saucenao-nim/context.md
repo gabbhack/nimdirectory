@@ -2,7 +2,7 @@
 
 > Asynchronous Nim wrapper for SauceNAO's API
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/saucenao-nim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/saucenao-nim.html)
 
 [Repository](https://github.com/filvyb/saucenao-nim) · [Manifest](https://github.com/filvyb/saucenao-nim/blob/HEAD/saucenao.nimble)
 

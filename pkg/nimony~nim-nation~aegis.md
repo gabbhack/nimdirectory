@@ -2,7 +2,7 @@
 
 > Principals, roles, grants and composable decisions for Nimony
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~aegis.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~aegis.html)
 
 Declared Nimony (Nim 3) support.
 

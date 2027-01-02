@@ -67,14 +67,14 @@
 - [tetris](https://nimble.eu.org/categories/tetris.md): 1 packages
 - [tex](https://nimble.eu.org/categories/tex.md): 1 packages
 - [texas railroad commission](https://nimble.eu.org/categories/x~adbe2647bfc7457741ec.md): 1 packages
-- [text](https://nimble.eu.org/categories/text.md): 39 packages
+- [text](https://nimble.eu.org/categories/text.md): 40 packages
 - [text processing](https://nimble.eu.org/categories/x~f34ecd088f82fbe48c4a.md): 1 packages
 - [text-clustering](https://nimble.eu.org/categories/text-clustering.md): 1 packages
 - [text-editor](https://nimble.eu.org/categories/text-editor.md): 1 packages
 - [text-generation](https://nimble.eu.org/categories/text-generation.md): 1 packages
 - [text-generator](https://nimble.eu.org/categories/text-generator.md): 1 packages
 - [text-manipulation](https://nimble.eu.org/categories/text-manipulation.md): 1 packages
-- [text-processing](https://nimble.eu.org/categories/text-processing.md): 3 packages
+- [text-processing](https://nimble.eu.org/categories/text-processing.md): 4 packages
 - [text-segmentation](https://nimble.eu.org/categories/text-segmentation.md): 1 packages
 - [text-to-speech](https://nimble.eu.org/categories/text-to-speech.md): 2 packages
 - [textedit](https://nimble.eu.org/categories/textedit.md): 1 packages

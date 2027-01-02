@@ -2,7 +2,7 @@
 
 > Zero-cost structured tracing framework for Nim, inspired by Rust's tracing crate
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimtrace.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimtrace.html)
 
 [Repository](https://github.com/copyleftdev/nimtrace)
 

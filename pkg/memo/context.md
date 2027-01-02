@@ -2,7 +2,7 @@
 
 > Memoize Nim functions
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/memo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/memo.html)
 
 [Repository](https://github.com/andreaferretti/memo) · [Manifest](https://github.com/andreaferretti/memo/blob/HEAD/memo.nimble)
 

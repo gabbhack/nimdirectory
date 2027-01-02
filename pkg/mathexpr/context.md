@@ -2,7 +2,7 @@
 
 > MathExpr - pure-Nim mathematical expression evaluator library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mathexpr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mathexpr.html)
 
 [Repository](https://github.com/nimbackup/nim-mathexpr) · [Manifest](https://github.com/nimbackup/nim-mathexpr/blob/HEAD/mathexpr.nimble)
 

@@ -2,7 +2,7 @@
 
 > Deterministic fixed-point numbers and 2D vectors.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fixxy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fixxy.html)
 
 [Repository](https://github.com/treeform/fixxy) · [Manifest](https://github.com/treeform/fixxy/blob/HEAD/fixxy.nimble)
 

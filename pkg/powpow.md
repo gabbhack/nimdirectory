@@ -2,7 +2,7 @@
 
 > High-performance event notification library for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/powpow.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/powpow.html)
 
 [Repository](https://github.com/openpeeps/powpow) · [Manifest](https://github.com/openpeeps/powpow/blob/HEAD/powpow.nimble)
 
@@ -16,9 +16,9 @@ Nimble: `nimble install powpow` · Atlas: `atlas use powpow`
 - Owner: openpeeps
 - Author: OpenPeeps
 - Latest tag: 0.3.0
-- Development manifest: 0.3.0
+- Development manifest: 0.3.1
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-12-31
+- Last commit date: 2027-01-02
 - Stars: 24
 - Documentation: unavailable
 
@@ -33,7 +33,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimsimd >= 1.3.2](https://nimble.eu.org/pkg/nimsimd.md)
 - [mimedb >= 0.1.5](https://nimble.eu.org/pkg/mimedb.md)
 - [openparser >= 0.4.11](https://nimble.eu.org/pkg/openparser.md)
-- [multipart >= 0.1.4](https://nimble.eu.org/pkg/multipart.md)
+- [multipart >= 0.1.5](https://nimble.eu.org/pkg/multipart.md)
 - [checksums >= 0.2.2](https://nimble.eu.org/pkg/checksums.md)
 - [archive >= 0.1.1](https://nimble.eu.org/pkg/archive.md)
 - [buffalo >= 0.1.0](https://nimble.eu.org/pkg/buffalo.md)
@@ -52,7 +52,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[powpow](https://nimble.eu.org/pkg/powpow.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-31 | 13
+[powpow](https://nimble.eu.org/pkg/powpow.md) | Selected | — | >= 2.2.0 | LGPL-3.0-or-later | 2027-01-02 | 13
 [chronos](https://nimble.eu.org/pkg/chronos.md) | #udp | — | >= 1.6.16 | Apache-2.0 | 2026-12-30 | 37
 [nimony\~aoughwl\~tcp](https://nimble.eu.org/pkg/nimony~aoughwl~tcp.md) | #tcp | — | Nimony | MIT | 2026-11-19 | 3
 [bu](https://nimble.eu.org/pkg/bu.md) | #unix | 0.20.0 | >= 2.0.0 | MIT/ISC | 2026-12-27 | 1

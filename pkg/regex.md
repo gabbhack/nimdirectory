@@ -2,7 +2,7 @@
 
 > Linear time regex matching
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/regex.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/regex.html)
 
 [Repository](https://github.com/nitely/nim-regex) · [Manifest](https://github.com/nitely/nim-regex/blob/HEAD/regex.nimble)
 

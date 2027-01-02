@@ -2,7 +2,7 @@
 
 > bidirectional {maps, tables, dictionaries} in nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bitables.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bitables.html)
 
 [Repository](https://github.com/albassort/bitables) · [Manifest](https://github.com/albassort/bitables/blob/HEAD/bitables.nimble)
 

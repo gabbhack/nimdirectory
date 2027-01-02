@@ -2,7 +2,7 @@
 
 > SHA-1 produces a 160-bit (20-byte) hash value from arbitrary input
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sha1.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sha1.html)
 
 [Repository](https://github.com/onionhammer/sha1) · [Manifest](https://github.com/onionhammer/sha1/blob/HEAD/sha1.nimble)
 

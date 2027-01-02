@@ -2,7 +2,7 @@
 
 > Command line interface for ChatGPT
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cligpt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cligpt.html)
 
 [Repository](https://github.com/thisago/cligpt) · [Manifest](https://github.com/thisago/cligpt/blob/HEAD/cligpt.nimble)
 

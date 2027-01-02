@@ -2,7 +2,7 @@
 
 > 🚋 Traffic Analysis in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tram.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tram.html)
 
 [Repository](https://github.com/facorazza/tram) · [Manifest](https://github.com/facorazza/tram/blob/HEAD/tram.nimble)
 

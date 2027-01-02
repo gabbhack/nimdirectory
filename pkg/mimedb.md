@@ -2,7 +2,7 @@
 
 > A large Database of MIME types
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mimedb.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mimedb.html)
 
 [Repository](https://github.com/openpeeps/mimedb) · [Manifest](https://github.com/openpeeps/mimedb/blob/HEAD/mimedb.nimble)
 
@@ -31,7 +31,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
 - [openparser >= 0.1.2](https://nimble.eu.org/pkg/openparser.md)
 
-[Direct dependents: 6](https://nimble.eu.org/api/v1/packages/mimedb/dependents.json)
+[Direct dependents: 5](https://nimble.eu.org/api/v1/packages/mimedb/dependents.json)
 
 ## API and examples
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[mimedb](https://nimble.eu.org/pkg/mimedb.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-15 | 6
+[mimedb](https://nimble.eu.org/pkg/mimedb.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-15 | 5
 [find](https://nimble.eu.org/pkg/find.md) | #files | — | >= 2.0.0 | MIT | 2026-08-07 | 0
 [dmon](https://nimble.eu.org/pkg/dmon.md) | #files | — | >= 2.0 | BSD-2-Clause | 2026-09-30 | 0
 [nife](https://nimble.eu.org/pkg/nife.md) | #files | v0.2.0 | >= 1.6.0 | GPL-3.0-only | 2026-12-29 | 0

@@ -2,7 +2,7 @@
 
 > Bindings for Intel's Hyperscan library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hyperscan.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hyperscan.html)
 
 [Repository](https://github.com/nimbase/hyperscan-nim) · [Manifest](https://github.com/nimbase/hyperscan-nim/blob/HEAD/hyperscan.nimble)
 

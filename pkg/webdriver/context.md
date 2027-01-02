@@ -2,7 +2,7 @@
 
 > Implementation of the WebDriver w3c spec.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/webdriver.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/webdriver.html)
 
 [Repository](https://github.com/dom96/webdriver) · [Manifest](https://github.com/dom96/webdriver/blob/HEAD/webdriver.nimble)
 

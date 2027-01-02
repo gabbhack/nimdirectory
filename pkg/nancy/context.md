@@ -2,7 +2,7 @@
 
 > Nancy - Nim fancy ANSI tables
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nancy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nancy.html)
 
 [Repository](https://github.com/PMunch/nancy) · [Manifest](https://github.com/PMunch/nancy/blob/HEAD/nancy.nimble)
 

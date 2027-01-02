@@ -2,7 +2,7 @@
 
 > Tool to clean up filenames shared on Dropbox
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dropbox_filename_sanitizer.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dropbox_filename_sanitizer.html)
 
 [Repository](https://github.com/Araq/dropbox_filename_sanitizer) · [Manifest](https://github.com/Araq/dropbox_filename_sanitizer/blob/HEAD/dropbox_filename_sanitizer.nimble)
 

@@ -2,7 +2,7 @@
 
 > Latent Dirichlet Allocation
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lda.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lda.html)
 
 [Repository](https://github.com/andreaferretti/lda) · [Manifest](https://github.com/andreaferretti/lda/blob/HEAD/lda.nimble)
 

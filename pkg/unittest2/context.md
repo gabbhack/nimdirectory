@@ -2,7 +2,7 @@
 
 > Unit test framework evolved from std/unittest
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/unittest2.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/unittest2.html)
 
 [Repository](https://github.com/status-im/nim-unittest2) · [Manifest](https://github.com/status-im/nim-unittest2/blob/HEAD/unittest2.nimble)
 

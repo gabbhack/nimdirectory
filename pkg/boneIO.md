@@ -2,7 +2,7 @@
 
 > A low level GPIO library for the BeagleBone board family
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/boneIO.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/boneIO.html)
 
 [Repository](https://github.com/xyz32/boneIO) · [Manifest](https://github.com/xyz32/boneIO/blob/HEAD/boneIO.nimble)
 

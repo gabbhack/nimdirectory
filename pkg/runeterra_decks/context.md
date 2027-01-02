@@ -2,7 +2,7 @@
 
 > Legends of Runeterra deck/card code encoder/decoder
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/runeterra_decks.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/runeterra_decks.html)
 
 [Repository](https://github.com/SolitudeSF/runeterra_decks) · [Manifest](https://github.com/SolitudeSF/runeterra_decks/blob/HEAD/runeterra_decks.nimble)
 

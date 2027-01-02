@@ -2,7 +2,7 @@
 
 > Fetch fushinsha serif data and save as csv files
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fushin.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fushin.html)
 
 **Archived repository.**
 

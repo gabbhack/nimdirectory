@@ -2,7 +2,7 @@
 
 > Convert accents (diacritics) from strings to latin characters.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/latinize.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/latinize.html)
 
 **Archived repository.**
 

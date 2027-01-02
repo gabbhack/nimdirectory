@@ -2,7 +2,7 @@
 
 > An asynchronous Nim wrapper for the Luduvo API.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/Nimduvo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/Nimduvo.html)
 
 [Repository](https://github.com/sednoids/Nimduvo) · [Manifest](https://github.com/sednoids/Nimduvo/blob/HEAD/Nimduvo.nimble)
 

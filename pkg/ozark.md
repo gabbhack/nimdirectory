@@ -2,7 +2,7 @@
 
 > A magical ORM for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ozark.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ozark.html)
 
 [Repository](https://github.com/openpeeps/ozark) · [Manifest](https://github.com/openpeeps/ozark/blob/HEAD/ozark.nimble)
 

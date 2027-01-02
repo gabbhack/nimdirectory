@@ -2,7 +2,7 @@
 
 > Bindings for the IUP widget toolkit
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/iup.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/iup.html)
 
 [Repository](https://github.com/nim-lang/iup) · [Manifest](https://github.com/nim-lang/iup/blob/HEAD/iup.nimble)
 

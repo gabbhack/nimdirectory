@@ -2,7 +2,7 @@
 
 > Module to provide an interface as similar as possible to Python's math libary
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pythonmath.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pythonmath.html)
 
 [Repository](https://github.com/achesak/nim-pythonmath)
 

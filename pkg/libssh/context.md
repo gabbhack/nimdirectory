@@ -2,7 +2,7 @@
 
 > libssh FFI bindings
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libssh.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libssh.html)
 
 [Repository](https://github.com/dariolah/libssh-nim) · [Manifest](https://github.com/dariolah/libssh-nim/blob/HEAD/libssh.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim for Godot GDExtension. A pure library and a CLI tool.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gdext.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/gdext.html)
 
 [Repository](https://github.com/godot-nim/gdext-nim) · [Manifest](https://github.com/godot-nim/gdext-nim/blob/HEAD/gdext.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install gdext` · Atlas: `atlas use gdext`
 - Development manifest: 0.17.1
 - Requires Nim: >= 2.2.0
 - Last commit date: 2026-10-25
-- Stars: 227
+- Stars: 228
 - Documentation: unavailable
 
 Tags: [godot](https://nimble.eu.org/categories/godot.md), [godot4](https://nimble.eu.org/categories/godot4.md), [gdextension](https://nimble.eu.org/categories/gdextension.md), [game](https://nimble.eu.org/categories/game.md)

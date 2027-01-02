@@ -2,7 +2,7 @@
 
 > Nim library to get/set a hostname
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hostname.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hostname.html)
 
 [Repository](https://github.com/rominf/nim-hostname) · [Manifest](https://github.com/rominf/nim-hostname/blob/HEAD/hostname.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hostname](https://nimble.eu.org/pkg/hostname.md) | Selected | — | >= 1.4.2 | Apache-2.0 | 2021-01-10 | 0
-[powpow](https://nimble.eu.org/pkg/powpow.md) | #posix | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-31 | 13
+[powpow](https://nimble.eu.org/pkg/powpow.md) | #posix | — | >= 2.2.0 | LGPL-3.0-or-later | 2027-01-02 | 13
 [bu](https://nimble.eu.org/pkg/bu.md) | #posix | 0.20.0 | >= 2.0.0 | MIT/ISC | 2026-12-27 | 1
 [fidget](https://nimble.eu.org/pkg/fidget.md) | #android | 0.7.10 | >= 1.4.0 | MIT | 2026-11-15 | 2
 

@@ -2,7 +2,7 @@
 
 > Nim wrapper for librdkafka
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimrdkafka.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimrdkafka.html)
 
 [Repository](https://github.com/dfdeshom/nimrdkafka) · [Manifest](https://github.com/dfdeshom/nimrdkafka/blob/HEAD/nimrdkafka.nimble)
 

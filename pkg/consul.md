@@ -2,7 +2,7 @@
 
 > A simple interface to a running Consul agent.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/consul.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/consul.html)
 
 [Repository](https://github.com/makingspace/nim_consul) · [Manifest](https://github.com/makingspace/nim_consul/blob/HEAD/consul.nimble)
 

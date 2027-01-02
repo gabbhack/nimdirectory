@@ -2,7 +2,7 @@
 
 > This is a tool to make AviUtl's dll script.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/Nim_for_AviUtl.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/Nim_for_AviUtl.html)
 
 [Repository](https://github.com/K-Kentaro-dev/Nim_for_AviUtl) · [Manifest](https://github.com/K-Kentaro-dev/Nim_for_AviUtl/blob/HEAD/Nim_for_AviUtl.nimble)
 

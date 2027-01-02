@@ -2,7 +2,7 @@
 
 > T-Reqs Grammar-based HTTP/1.x fuzzer for request-smuggling detection
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/smuggler.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/smuggler.html)
 
 [Repository](https://github.com/openpeeps/smuggler) · [Manifest](https://github.com/openpeeps/smuggler/blob/HEAD/smuggler.nimble)
 
@@ -15,10 +15,10 @@ Nimble: `nimble install smuggler` · Atlas: `atlas use smuggler`
 - License: MIT
 - Owner: openpeeps
 - Author: OpenPeeps
-- Latest tag: 0.1.0
-- Development manifest: 0.1.0
+- Latest tag: 0.1.1
+- Development manifest: 0.1.1
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-11-08
+- Last commit date: 2027-01-02
 - Stars: 1
 - Documentation: unavailable
 
@@ -29,6 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 ## Dependencies
 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
+- [drchaos >= 0.1.9](https://nimble.eu.org/pkg/drchaos.md)
 
 [Direct dependents: 0](https://nimble.eu.org/api/v1/packages/smuggler/dependents.json)
 
@@ -44,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[smuggler](https://nimble.eu.org/pkg/smuggler.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-08 | 0
+[smuggler](https://nimble.eu.org/pkg/smuggler.md) | Selected | — | >= 2.0.0 | MIT | 2027-01-02 | 0
 [webby](https://nimble.eu.org/pkg/webby.md) | #http | 0.2.1 | >= 2.0.0 | MIT | 2026-08-23 | 8
 [nimony\~aoughwl\~http](https://nimble.eu.org/pkg/nimony~aoughwl~http.md) | #http | — | Nimony | MIT | 2026-11-19 | 2
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7

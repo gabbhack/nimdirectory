@@ -2,7 +2,7 @@
 
 > Library for parsing text/gemini
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/parsegemini.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/parsegemini.html)
 
 [Repository](https://github.com/autumngray/parsegemini) · [Manifest](https://github.com/autumngray/parsegemini/blob/HEAD/parsegemini.nimble)
 

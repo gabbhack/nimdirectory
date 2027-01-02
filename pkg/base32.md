@@ -2,7 +2,7 @@
 
 > Base32 library for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/base32.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/base32.html)
 
 [Repository](https://github.com/OpenSystemsLab/base32.nim) · [Manifest](https://github.com/OpenSystemsLab/base32.nim/blob/HEAD/base32.nimble)
 

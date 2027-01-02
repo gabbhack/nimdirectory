@@ -2,7 +2,7 @@
 
 > Nim bindings for OpenTUI native Zig core
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nim_opentui.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nim_opentui.html)
 
 [Repository](https://github.com/hmbemba/nim-opentui) · [Manifest](https://github.com/hmbemba/nim-opentui/blob/HEAD/nim_opentui.nimble)
 

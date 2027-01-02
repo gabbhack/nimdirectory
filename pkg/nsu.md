@@ -2,7 +2,7 @@
 
 > Simple screenshot library & cli tool made in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nsu.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nsu.html)
 
 [Repository](https://github.com/Senketsu/nsu) · [Manifest](https://github.com/Senketsu/nsu/blob/HEAD/nsu.nimble)
 

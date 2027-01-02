@@ -2,7 +2,7 @@
 
 > Unix process&system query&formatting library&multi-command CLI in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/procs.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/procs.html)
 
 [Repository](https://github.com/c-blake/procs) · [Manifest](https://github.com/c-blake/procs/blob/HEAD/procs.nimble)
 

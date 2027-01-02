@@ -2,7 +2,7 @@
 
 > A very simple micro web framework
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mike.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mike.html)
 
 [Repository](https://github.com/ire4ever1190/mike) · [Manifest](https://github.com/ire4ever1190/mike/blob/HEAD/mike.nimble)
 

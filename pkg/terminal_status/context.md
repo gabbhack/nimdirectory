@@ -2,7 +2,7 @@
 
 > Pure-Nim terminal spinners, single and multi-progress bars, and task step-trackers.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/terminal_status.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/terminal_status.html)
 
 [Repository](https://github.com/titanomachy/terminal-status) · [Manifest](https://github.com/titanomachy/terminal-status/blob/HEAD/terminal_status.nimble)
 

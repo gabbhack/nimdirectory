@@ -2,7 +2,7 @@
 
 > Task manager for ICS files synced by vdirsyncer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/td.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/td.html)
 
 [Repository](https://github.com/capocasa/td) · [Manifest](https://github.com/capocasa/td/blob/HEAD/td.nimble)
 

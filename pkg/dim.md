@@ -2,7 +2,7 @@
 
 > Dimensional Analysis in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dim.html)
 
 [Repository](https://github.com/lorenzoliuzzo/dim) · [Manifest](https://github.com/lorenzoliuzzo/dim/blob/HEAD/dim.nimble)
 

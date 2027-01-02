@@ -2,7 +2,7 @@
 
 > Runned is a simple tool to check the execution time of terminal commands.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/Runned.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/Runned.html)
 
 **Archived repository.**
 

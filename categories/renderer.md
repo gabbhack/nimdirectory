@@ -1,10 +1,10 @@
 # renderer packages
 
-7 packages · 3 active GitHub repositories in 90 days · 2027-01-01 UTC
+7 packages · 3 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.0 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.1 · Nim >= 2.2.12
 - [thorvg](https://nimble.eu.org/pkg/thorvg.md): ThorVG Nim Wrapper
 - [nimAGG](https://nimble.eu.org/pkg/nimAGG.md): Hi Fidelity Rendering Engine
 - [nimaki](https://nimble.eu.org/pkg/nimaki.md): Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte · stable v0.4.0 · Nim >= 2.2.4

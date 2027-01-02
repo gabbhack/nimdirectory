@@ -2,7 +2,7 @@
 
 > Unified database connector.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/db_connector.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/db_connector.html)
 
 [Repository](https://github.com/nim-lang/db_connector) · [Manifest](https://github.com/nim-lang/db_connector/blob/HEAD/db_connector.nimble)
 
@@ -29,7 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 - [nim >= 1.7.3](https://nimble.eu.org/pkg/nim.md)
 
-[Direct dependents: 23](https://nimble.eu.org/api/v1/packages/db_connector/dependents.json)
+[Direct dependents: 22](https://nimble.eu.org/api/v1/packages/db_connector/dependents.json)
 
 ## API and examples
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | Selected | — | >= 1.7.3 | MIT | 2026-02-11 | 23
+[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | Selected | — | >= 1.7.3 | MIT | 2026-02-11 | 22
 [checksums](https://nimble.eu.org/pkg/checksums.md) | #official | v0.2.2 | >= 2.0.0 | MIT | 2026-07-21 | 34
 [smtp](https://nimble.eu.org/pkg/smtp.md) | #stdlib | — | >= 0.15.0 | MIT | 2026-06-22 | 5
 [LimDB](https://nimble.eu.org/pkg/LimDB.md) | #database | — | >= 0.20.0 | MIT | 2026-02-11 | 2

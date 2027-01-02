@@ -2,7 +2,7 @@
 
 > Nim Library for sequence (protein/nucleotide) bioinformatics
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimbioseq.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimbioseq.html)
 
 [Repository](https://github.com/jhbadger/nimbioseq) · [Manifest](https://github.com/jhbadger/nimbioseq/blob/HEAD/nimbioseq.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimbioseq](https://nimble.eu.org/pkg/nimbioseq.md) | Selected | — | >= 0.17.2 | BSD-3-Clause | 2018-11-27 | 0
-[readfx](https://nimble.eu.org/pkg/readfx.md) | #bioinformatics | v0.9.0 | >= 2.2.0 | MIT | 2026-10-10 | 3
+[readfx](https://nimble.eu.org/pkg/readfx.md) | #bioinformatics | v0.10.0 | >= 2.2.0 | MIT | 2027-01-01 | 3
 [bio\_seq](https://nimble.eu.org/pkg/bio_seq.md) | #bioinformatics | v0.2.4 | >= 1.6.0 | MIT | 2023-03-06 | 1
 [abif](https://nimble.eu.org/pkg/abif.md) | #bioinformatics | 0.3.0 | >= 2.2.0 | MIT | 2026-09-08 | 0
 

@@ -2,7 +2,7 @@
 
 > Zero-cost abstractions for microcontrollers
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ratel.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ratel.html)
 
 [Repository](https://github.com/PMunch/ratel) · [Manifest](https://github.com/PMunch/ratel/blob/HEAD/ratel.nimble)
 

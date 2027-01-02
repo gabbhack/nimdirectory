@@ -2,7 +2,7 @@
 
 > Helper procs for SCGI applications
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/scgi.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/scgi.html)
 
 [Repository](https://github.com/nim-lang/graveyard) · [Manifest](https://github.com/nim-lang/graveyard/blob/HEAD/scgi/scgi.nimble) · [Website](https://github.com/nim-lang/graveyard/tree/master/scgi)
 

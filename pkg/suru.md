@@ -2,7 +2,7 @@
 
 > A tqdm-style progress bar in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/suru.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/suru.html)
 
 [Repository](https://github.com/de-odex/suru) · [Manifest](https://github.com/de-odex/suru/blob/HEAD/suru.nimble)
 

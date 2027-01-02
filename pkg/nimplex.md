@@ -2,7 +2,7 @@
 
 > NIM simPLEX: A concise scientific Nim library (with CLI and Python binding) providing samplings, uniform grids, and traversal graphs in compositional (simplex) spaces.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimplex.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimplex.html)
 
 [Repository](https://github.com/amkrajewski/nimplex) · [Manifest](https://github.com/amkrajewski/nimplex/blob/HEAD/nimplex.nimble) · [External documentation](https://nimplex.phaseslab.org/)
 

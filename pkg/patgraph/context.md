@@ -2,7 +2,7 @@
 
 > Graph data structure library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/patgraph.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/patgraph.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Nim wrapper for wyhash
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/wyhash.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/wyhash.html)
 
 [Repository](https://github.com/jackhftang/wyhash.nim) · [Manifest](https://github.com/jackhftang/wyhash.nim/blob/HEAD/wyhash.nimble)
 

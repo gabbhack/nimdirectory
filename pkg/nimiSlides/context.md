@@ -2,7 +2,7 @@
 
 > Create Reveal.js slideshows in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimiSlides.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimiSlides.html)
 
 [Repository](https://github.com/HugoGranstrom/nimiSlides) · [Manifest](https://github.com/HugoGranstrom/nimiSlides/blob/HEAD/nimiSlides.nimble) · [Website](https://github.com/HugoGranstrom/nimib-reveal/)
 

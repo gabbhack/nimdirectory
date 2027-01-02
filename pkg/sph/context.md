@@ -2,7 +2,7 @@
 
 > Large number of cryptographic hashes for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sph.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sph.html)
 
 [Repository](https://github.com/aidansteele/sph) · [Manifest](https://github.com/aidansteele/sph/blob/HEAD/sph.nimble)
 

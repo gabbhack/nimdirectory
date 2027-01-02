@@ -2,7 +2,7 @@
 
 > A wrapper for the libsass library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sass.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sass.html)
 
 [Repository](https://github.com/dom96/sass) · [Manifest](https://github.com/dom96/sass/blob/HEAD/sass.nimble)
 

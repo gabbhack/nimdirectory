@@ -2,7 +2,7 @@
 
 > Least recently used (LRU) cache
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lrucache.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lrucache.html)
 
 [Repository](https://github.com/jackhftang/lrucache.nim) · [Manifest](https://github.com/jackhftang/lrucache.nim/blob/HEAD/lrucache.nimble) · [Website](https://github.com/jackhftang/lrucache)
 

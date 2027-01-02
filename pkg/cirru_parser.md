@@ -2,7 +2,7 @@
 
 > Parser for Cirru syntax
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cirru_parser.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cirru_parser.html)
 
 [Repository](https://github.com/Cirru/parser.nim) · [Manifest](https://github.com/Cirru/parser.nim/blob/HEAD/cirru_parser.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cirru\_parser](https://nimble.eu.org/pkg/cirru_parser.md) | Selected | v0.3.0 | >= 0.20.0 | MIT | 2021-01-25 | 1
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #parser | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #parser | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [cirru\_writer](https://nimble.eu.org/pkg/cirru_writer.md) | #cirru | v0.1.4 | >= 1.2.6 | MIT | 2021-03-14 | 1
 [multipart](https://nimble.eu.org/pkg/multipart.md) | #parser | — | >= 2.0.0 | MIT | 2026-09-30 | 2
 

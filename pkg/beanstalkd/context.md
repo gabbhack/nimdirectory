@@ -2,7 +2,7 @@
 
 > A beanstalkd work queue client library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/beanstalkd.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/beanstalkd.html)
 
 [Repository](https://github.com/tormaroe/beanstalkd.nim) · [Manifest](https://github.com/tormaroe/beanstalkd.nim/blob/HEAD/beanstalkd.nimble)
 

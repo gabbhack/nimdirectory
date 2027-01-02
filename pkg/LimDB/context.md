@@ -2,7 +2,7 @@
 
 > A wrapper for LMDB the Lightning Memory-Mapped Database
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/LimDB.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/LimDB.html)
 
 [Repository](https://github.com/capocasa/limdb) · [Manifest](https://github.com/capocasa/limdb/blob/HEAD/limdb.nimble) · [External documentation](https://capocasa.github.io/limdb/limdb.html)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [LimDB](https://nimble.eu.org/pkg/LimDB.md) | Selected | — | >= 0.20.0 | MIT | 2026-02-11 | 2
-[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #database | — | >= 1.7.3 | MIT | 2026-02-11 | 23
+[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #database | — | >= 1.7.3 | MIT | 2026-02-11 | 22
 [koutendb](https://nimble.eu.org/pkg/koutendb.md) | #database | v0.15.2 | >= 2.0.0 | Apache-2.0 | 2026-11-11 | 0
 [nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | #database | v0.5.4 | >= 2.2.4 | MIT | 2026-12-26 | 0
 

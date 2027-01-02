@@ -2,7 +2,7 @@
 
 > mofuw is \*MO\*re \*F\*aster, \*U\*ltra \*W\*ebserver
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mofuw.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mofuw.html)
 
 **Archived repository.**
 

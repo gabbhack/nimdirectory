@@ -2,7 +2,7 @@
 
 > Editly config generation tools and types
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/editlyconf.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/editlyconf.html)
 
 [Repository](https://github.com/thisago/editlyconf) · [Manifest](https://github.com/thisago/editlyconf/blob/HEAD/editlyconf.nimble)
 

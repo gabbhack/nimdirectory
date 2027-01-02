@@ -2,7 +2,7 @@
 
 > library that resolves the inaccuracies of normal float math.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pmath.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pmath.html)
 
 [Repository](https://github.com/nlits-projects/pmath) · [Manifest](https://github.com/nlits-projects/pmath/blob/HEAD/pmath.nimble)
 

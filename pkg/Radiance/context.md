@@ -2,7 +2,7 @@
 
 > A fully asynchronous PostgreSQL, MySQL and MariaDB driver for Nim 2
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/Radiance.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/Radiance.html)
 
 [Repository](https://gitlab.com/aceoflaguna/radiance) · [Manifest](https://gitlab.com/aceoflaguna/radiance/-/blob/HEAD/radiance.nimble) · [External documentation](https://gitlab.com/aceoflaguna/radiance/-/blob/main/DOCS.md)
 

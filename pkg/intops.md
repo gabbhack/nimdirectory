@@ -2,7 +2,7 @@
 
 > Core arithmetic operations for CPU-sized integers.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/intops.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/intops.html)
 
 [Repository](https://github.com/iftech/nim-intops) · [Manifest](https://github.com/iftech/nim-intops/blob/HEAD/intops.nimble)
 

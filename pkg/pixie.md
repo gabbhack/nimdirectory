@@ -2,7 +2,7 @@
 
 > Full-featured 2d graphics library for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pixie.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pixie.html)
 
 [Repository](https://github.com/treeform/pixie) · [Manifest](https://github.com/treeform/pixie/blob/HEAD/pixie.nimble)
 

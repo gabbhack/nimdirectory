@@ -2,7 +2,7 @@
 
 > make nimib look beautiful with nimitheme
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimitheme.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimitheme.html)
 
 [Repository](https://github.com/neroist/nimitheme) · [Manifest](https://github.com/neroist/nimitheme/blob/HEAD/nimitheme.nimble) · [Website](https://neroist.github.io/nimitheme/index.html)
 

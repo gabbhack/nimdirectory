@@ -2,7 +2,7 @@
 
 > FIX Protocol streaming parser (Financial Information eXchange)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/streamfix.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/streamfix.html)
 
 [Repository](https://github.com/inv2004/streamfix) · [Manifest](https://github.com/inv2004/streamfix/blob/HEAD/streamfix.nimble)
 

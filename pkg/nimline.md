@@ -2,7 +2,7 @@
 
 > Wrapper-less C/C++ interop for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimline.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimline.html)
 
 [Repository](https://github.com/sinkingsugar/nimline) · [Manifest](https://github.com/sinkingsugar/nimline/blob/HEAD/nimline.nimble)
 

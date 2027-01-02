@@ -2,7 +2,7 @@
 
 > ffmpeg.nim is the Nim binding for FFMpeg(4.3.2).
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ffmpeg.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ffmpeg.html)
 
 [Repository](https://github.com/momeemt/ffmpeg.nim) · [Manifest](https://github.com/momeemt/ffmpeg.nim/blob/HEAD/ffmpeg.nimble)
 

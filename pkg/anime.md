@@ -2,7 +2,7 @@
 
 > The Nim wrapper for tracemoe.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/anime.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/anime.html)
 
 [Repository](https://github.com/Ethosa/anime) · [Manifest](https://github.com/Ethosa/anime/blob/HEAD/anime.nimble) · [Website](https://github.com/ethosa/anime)
 

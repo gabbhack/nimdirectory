@@ -2,7 +2,7 @@
 
 > Nim bindings for liblxc
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lxc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lxc.html)
 
 [Repository](https://github.com/nimbase/lxc-nim) · [Manifest](https://github.com/nimbase/lxc-nim/blob/HEAD/lxc.nimble)
 

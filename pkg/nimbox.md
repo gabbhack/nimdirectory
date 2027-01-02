@@ -2,7 +2,7 @@
 
 > A Rustbox-inspired termbox wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimbox.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimbox.html)
 
 [Repository](https://github.com/dom96/nimbox) · [Manifest](https://github.com/dom96/nimbox/blob/HEAD/nimbox.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimbox](https://nimble.eu.org/pkg/nimbox.md) | Selected | — | >= 0.14.3 | MIT | 2019-06-13 | 1
-[celina](https://nimble.eu.org/pkg/celina.md) | #command-line | v0.19.0 | >= 2.0.6 | MIT | 2026-12-24 | 1
+[celina](https://nimble.eu.org/pkg/celina.md) | #command-line | v0.19.0 | >= 2.0.6 | MIT | 2027-01-01 | 1
 [illwill](https://nimble.eu.org/pkg/illwill.md) | #ui | — | >= 1.6.10 | WTFPL | 2026-05-15 | 15
 [nimx](https://nimble.eu.org/pkg/nimx.md) | #ui | — | — | MIT | 2026-07-07 | 0
 

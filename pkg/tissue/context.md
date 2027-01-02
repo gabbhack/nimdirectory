@@ -2,7 +2,7 @@
 
 > Test failing snippets from Nim's issues
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tissue.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tissue.html)
 
 [Repository](https://github.com/genotrance/tissue) · [Manifest](https://github.com/genotrance/tissue/blob/HEAD/tissue.nimble)
 

@@ -2,7 +2,7 @@
 
 > tool to generate installers for Nim programs
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/niminst.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/niminst.html)
 
 **Archived repository.**
 

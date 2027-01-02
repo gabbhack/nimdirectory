@@ -2,7 +2,7 @@
 
 > HTTP Authentication and Authorization
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/httpauth.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/httpauth.html)
 
 **Archived repository.**
 

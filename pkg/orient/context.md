@@ -2,7 +2,7 @@
 
 > OrientDB driver written in pure Nim, uses the OrientDB 2.0 Binary Protocol with Binary Serialization.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/orient.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/orient.html)
 
 [Repository](https://github.com/philip-wernersbach/nim-orient)
 

@@ -2,7 +2,7 @@
 
 > Configurable Nim code linter / formatter / style checker with heuristics
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimfmt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimfmt.html)
 
 **Archived repository.**
 

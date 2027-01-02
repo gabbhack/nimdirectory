@@ -2,7 +2,7 @@
 
 > HTTP Cookies for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cookiejar.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cookiejar.html)
 
 [Repository](https://github.com/planety/cookiejar) · [Manifest](https://github.com/planety/cookiejar/blob/HEAD/cookiejar.nimble)
 

@@ -2,7 +2,7 @@
 
 > Library for detecting the format of a sound file
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sndhdr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sndhdr.html)
 
 [Repository](https://github.com/achesak/nim-sndhdr)
 

@@ -2,7 +2,7 @@
 
 > Command line tools for Prologue.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/logue.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/logue.html)
 
 [Repository](https://github.com/planety/logue) · [Manifest](https://github.com/planety/logue/blob/HEAD/logue.nimble)
 

@@ -2,7 +2,7 @@
 
 > A pure-nim implementation of the STOMP protocol for machine messaging.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/stomp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/stomp.html)
 
 [Repository](https://github.com/mahlonsmith/nim-stomp) · [Manifest](https://github.com/mahlonsmith/nim-stomp/blob/HEAD/stomp.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [stomp](https://nimble.eu.org/pkg/stomp.md) | Selected | — | >= 1.4.0 | MIT | 2025-06-29 | 0
-[waku](https://nimble.eu.org/pkg/waku.md) | #messaging | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2026-12-31 | 0
+[waku](https://nimble.eu.org/pkg/waku.md) | #messaging | v0.42.0 | >= 2.2.12 | Apache-2.0 | 2027-01-01 | 0
 [zmq](https://nimble.eu.org/pkg/zmq.md) | #messaging | v1.5.3 | >= 2.0.0 | MIT | 2026-10-03 | 2
 [mq\_bridge](https://nimble.eu.org/pkg/mq_bridge.md) | #messaging | v2.2.0 | >= 2.0.0 | MIT OR Apache-2.0 | 2026-12-27 | 0
 

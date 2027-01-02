@@ -2,7 +2,7 @@
 
 > A chess library for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimchess.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimchess.html)
 
 [Repository](https://github.com/tsoj/nimchess) · [Manifest](https://github.com/tsoj/nimchess/blob/HEAD/nimchess.nimble) · [External documentation](https://tsoj.github.io/nimchess)
 

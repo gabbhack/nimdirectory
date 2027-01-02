@@ -2,7 +2,7 @@
 
 > Static blog generator ala Jekyll.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ipsumgenera.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ipsumgenera.html)
 
 [Repository](https://github.com/dom96/ipsumgenera) · [Manifest](https://github.com/dom96/ipsumgenera/blob/HEAD/ipsumgenera.nimble)
 

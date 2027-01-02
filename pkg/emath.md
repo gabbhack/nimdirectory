@@ -2,7 +2,7 @@
 
 > math parser/evaluator library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/emath.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/emath.html)
 
 [Repository](https://github.com/hamidb80/emath) · [Manifest](https://github.com/hamidb80/emath/blob/HEAD/emath.nimble)
 

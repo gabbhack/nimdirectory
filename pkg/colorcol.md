@@ -2,7 +2,7 @@
 
 > Kakoune plugin for color preview
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/colorcol.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/colorcol.html)
 
 [Repository](https://github.com/SolitudeSF/colorcol) · [Manifest](https://github.com/SolitudeSF/colorcol/blob/HEAD/colorcol.nimble)
 

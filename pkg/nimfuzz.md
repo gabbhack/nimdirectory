@@ -2,7 +2,7 @@
 
 > Simple and compact fuzzing
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimfuzz.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimfuzz.html)
 
 [Repository](https://github.com/apense/nimfuzz) · [Manifest](https://github.com/apense/nimfuzz/blob/HEAD/nimfuzz.nimble) · [Website](https://apense.github.io/nimfuzz)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimfuzz](https://nimble.eu.org/pkg/nimfuzz.md) | Selected | v1.3.0 | — | Apache-2.0 | 2015-07-04 | 0
-[drchaos](https://nimble.eu.org/pkg/drchaos.md) | #fuzzing | — | >= 1.2.0 | Apache-2.0 | 2023-05-10 | 1
+[drchaos](https://nimble.eu.org/pkg/drchaos.md) | #fuzzing | — | >= 1.2.0 | Apache-2.0 | 2023-05-10 | 2
 [testutils](https://nimble.eu.org/pkg/testutils.md) | #fuzzing | v0.9.0 | >= 2.2.2 | Apache-2.0 | 2026-12-27 | 8
 [unittest2](https://nimble.eu.org/pkg/unittest2.md) | #unit-testing | v0.3.2 | >= 2.0.6 | MIT | 2026-12-31 | 37
 

@@ -2,7 +2,7 @@
 
 > A macro to create special procedural types for parameters.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/anycallconv.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/anycallconv.html)
 
 [Repository](https://github.com/sls1005/anycallconv) · [Manifest](https://github.com/sls1005/anycallconv/blob/HEAD/anycallconv.nimble)
 

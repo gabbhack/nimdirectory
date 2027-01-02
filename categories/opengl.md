@@ -1,6 +1,6 @@
 # opengl packages
 
-52 packages · 16 active GitHub repositories in 90 days · 2027-01-01 UTC
+52 packages · 17 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -19,11 +19,11 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [csfml](https://nimble.eu.org/pkg/csfml.md): Bindings for Simple and Fast Multimedia Library (through CSFML) · stable v2.5.0
 - [imguin](https://nimble.eu.org/pkg/imguin.md): Nim binding for Dear ImGui / CImGui · stable v1.89.4 · Nim >= 2.0.16
 - [fidgetty](https://nimble.eu.org/pkg/fidgetty.md): Widget library built on Fidget written in pure Nim and OpenGL rendered · Nim >= 1.6.5
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.0 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.1 · Nim >= 2.2.12
 - [bgfx](https://nimble.eu.org/pkg/bgfx.md): BGFX wrapper for the nim programming language. · Nim >= 0.16.1
 - [fowltek](https://nimble.eu.org/pkg/fowltek.md): A collection of reusable modules and wrappers.
 - [sigui](https://nimble.eu.org/pkg/sigui.md): Easy to use and flexible UI framework in pure Nim · stable 0.3.2 · Nim >= 2.2.12
-- [glfw](https://nimble.eu.org/pkg/glfw.md): A high-level GLFW 3 wrapper · Nim >= 2.0.8
+- [glfw](https://nimble.eu.org/pkg/glfw.md): A high-level GLFW 3 wrapper · stable v3.5.1.0 · Nim >= 2.0.8
 - [fidget2](https://nimble.eu.org/pkg/fidget2.md): Cross platform UI, with Figma API and OpenGL backend. · stable 0.1.2 · Nim >= 2.2.4
 - [staticglfw](https://nimble.eu.org/pkg/staticglfw.md): Static GLFW for nim · stable 4.1.3 · Nim >= 1.0.2
 - [libtcod\_nim](https://nimble.eu.org/pkg/libtcod_nim.md): Wrapper of the libtcod library for the Nim language. · Nim >= 0.18.1

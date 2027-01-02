@@ -2,7 +2,7 @@
 
 > Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ngum.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ngum.html)
 
 [Repository](https://github.com/cheeseonamonkey/nim-ngum) · [Manifest](https://github.com/cheeseonamonkey/nim-ngum/blob/HEAD/ngum.nimble)
 

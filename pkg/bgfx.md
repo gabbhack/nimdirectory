@@ -2,7 +2,7 @@
 
 > BGFX wrapper for the nim programming language.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bgfx.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bgfx.html)
 
 [Repository](https://github.com/auRose94/nim-bgfx) · [Manifest](https://github.com/auRose94/nim-bgfx/blob/HEAD/bgfx.nimble)
 

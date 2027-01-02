@@ -2,7 +2,7 @@
 
 > Minimal web framework for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tejina.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tejina.html)
 
 [Repository](https://github.com/bctnry/tejina) · [Manifest](https://github.com/bctnry/tejina/blob/HEAD/tejina.nimble)
 

@@ -2,7 +2,7 @@
 
 > A modern and extensible serialization framework for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/serialization.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/serialization.html)
 
 [Repository](https://github.com/status-im/nim-serialization) · [Manifest](https://github.com/status-im/nim-serialization/blob/HEAD/serialization.nimble)
 

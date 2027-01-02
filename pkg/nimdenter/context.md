@@ -2,7 +2,7 @@
 
 > A tool for people who don't like Nim's indentation-based syntax
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimdenter.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimdenter.html)
 
 [Repository](https://github.com/xigoi/nimdenter) · [Manifest](https://github.com/xigoi/nimdenter/blob/HEAD/nimdenter.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimdenter](https://nimble.eu.org/pkg/nimdenter.md) | Selected | — | >= 1.6.0 | GPL-3.0-or-later | 2022-01-07 | 0
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #syntax | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #syntax | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [letUtils](https://nimble.eu.org/pkg/letUtils.md) | #syntax | v1.1.2 | >= 0.19.0 | MIT | 2023-07-08 | 1
 [foreach](https://nimble.eu.org/pkg/foreach.md) | #syntax | 1.0.2 | >= 0.20.0 | MIT | 2019-11-04 | 1
 

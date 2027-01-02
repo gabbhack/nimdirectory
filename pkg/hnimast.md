@@ -2,7 +2,7 @@
 
 > User-friendly wrapper for nim ast
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hnimast.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hnimast.html)
 
 **Archived repository.**
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [hnimast](https://nimble.eu.org/pkg/hnimast.md) | Selected | — | >= 1.6.0 | Apache-2.0 | 2022-02-27 | 5
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [nuance](https://nimble.eu.org/pkg/nuance.md) | #ast | — | >= 1.6.12 | MIT | 2026-04-10 | 0
 [astdot](https://nimble.eu.org/pkg/astdot.md) | #ast | — | >= 1.2.0 | MIT | 2022-09-18 | 0
 

@@ -2,7 +2,7 @@
 
 > etcd client library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/etcd_client.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/etcd_client.html)
 
 **Archived repository.**
 

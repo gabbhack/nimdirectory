@@ -2,7 +2,7 @@
 
 > Huenim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/huenim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/huenim.html)
 
 [Repository](https://github.com/IoTone/huenim) · [Manifest](https://github.com/IoTone/huenim/blob/HEAD/huenim.nimble)
 

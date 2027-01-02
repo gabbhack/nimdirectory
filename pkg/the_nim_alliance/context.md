@@ -2,7 +2,7 @@
 
 > A Nim wrapper for TheBlueAlliance
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/the_nim_alliance.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/the_nim_alliance.html)
 
 [Repository](https://github.com/tervay/the-nim-alliance)
 

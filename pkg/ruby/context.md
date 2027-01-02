@@ -2,7 +2,7 @@
 
 > Bindings for libruby and high-level Ruby embedding framework
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ruby.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ruby.html)
 
 [Repository](https://github.com/ryukoposting/ruby-nim) · [Manifest](https://github.com/ryukoposting/ruby-nim/blob/HEAD/ruby.nimble)
 

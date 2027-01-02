@@ -2,7 +2,7 @@
 
 > macro for partially applied calls
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dirtydeeds.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dirtydeeds.html)
 
 [Repository](https://github.com/metagn/dirtydeeds) · [Manifest](https://github.com/metagn/dirtydeeds/blob/HEAD/dirtydeeds.nimble)
 

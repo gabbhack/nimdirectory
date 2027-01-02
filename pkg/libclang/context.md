@@ -2,7 +2,7 @@
 
 > wrapper for libclang (the C-interface of the clang LLVM frontend)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libclang.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libclang.html)
 
 [Repository](https://github.com/jovial/nim-libclang) · [Manifest](https://github.com/jovial/nim-libclang/blob/HEAD/libclang.nimble)
 

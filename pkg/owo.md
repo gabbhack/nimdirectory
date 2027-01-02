@@ -2,7 +2,7 @@
 
 > OwO text convewtew fow Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/owo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/owo.html)
 
 [Repository](https://github.com/lmariscal/owo) · [Manifest](https://github.com/lmariscal/owo/blob/HEAD/owo.nimble)
 

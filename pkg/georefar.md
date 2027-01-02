@@ -2,7 +2,7 @@
 
 > GeoRef Argentina Government MultiSync API Client for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/georefar.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/georefar.html)
 
 [Repository](https://github.com/juancarlospaco/nim-georefar) · [Manifest](https://github.com/juancarlospaco/nim-georefar/blob/HEAD/georefar.nimble)
 

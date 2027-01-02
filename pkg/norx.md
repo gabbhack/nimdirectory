@@ -2,7 +2,7 @@
 
 > A wrapper of the ORX 2.5D game engine
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/norx.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/norx.html)
 
 [Repository](https://github.com/tankfeud/norx) · [Manifest](https://github.com/tankfeud/norx/blob/HEAD/norx.nimble) · [Website](https://github.com/gokr/norx)
 

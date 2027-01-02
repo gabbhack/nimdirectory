@@ -2,7 +2,7 @@
 
 > OAuth library for nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/oauth.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/oauth.html)
 
 [Repository](https://github.com/CORDEA/oauth) · [Manifest](https://github.com/CORDEA/oauth/blob/HEAD/oauth.nimble) · [Website](https://cordea.github.io/oauth)
 

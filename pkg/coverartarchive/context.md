@@ -2,7 +2,7 @@
 
 > Cover Art Archive API wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/coverartarchive.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/coverartarchive.html)
 
 [Repository](https://github.com/achesak/nim-coverartarchive)
 

@@ -2,7 +2,7 @@
 
 > Wrapper for the FreeImage library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/freeimage.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/freeimage.html)
 
 [Repository](https://github.com/barcharcraz/nim-FreeImage) · [Manifest](https://github.com/barcharcraz/nim-FreeImage/blob/HEAD/freeimage.nimble) · [Website](https://github.com/barcharcraz/nim-freeimage)
 

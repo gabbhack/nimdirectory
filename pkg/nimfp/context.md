@@ -2,7 +2,7 @@
 
 > Nim functional programming library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimfp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimfp.html)
 
 [Repository](https://github.com/vegansk/nimfp) · [Manifest](https://github.com/vegansk/nimfp/blob/HEAD/nimfp.nimble)
 

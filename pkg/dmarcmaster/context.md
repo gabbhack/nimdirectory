@@ -2,7 +2,7 @@
 
 > Extract and display DMARC aggregate reports from Maildir
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dmarcmaster.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dmarcmaster.html)
 
 [Repository](https://github.com/capocasa/dmarcmaster) · [Manifest](https://github.com/capocasa/dmarcmaster/blob/HEAD/dmarcmaster.nimble)
 

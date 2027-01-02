@@ -2,7 +2,7 @@
 
 > Small and dependency free Nim package to infer file and MIME type checking the magic numbers signature.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/filetype.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/filetype.html)
 
 [Repository](https://github.com/jiro4989/filetype) · [Manifest](https://github.com/jiro4989/filetype/blob/HEAD/filetype.nimble)
 

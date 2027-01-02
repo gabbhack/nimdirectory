@@ -2,7 +2,7 @@
 
 > Nim bindings for libmpv
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mpv.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mpv.html)
 
 [Repository](https://github.com/WeebNetsu/nim-mpv) · [Manifest](https://github.com/WeebNetsu/nim-mpv/blob/HEAD/mpv.nimble)
 

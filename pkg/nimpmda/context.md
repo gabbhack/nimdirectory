@@ -2,7 +2,7 @@
 
 > PCP PMDA module bindings
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimpmda.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimpmda.html)
 
 [Repository](https://github.com/jasonk000/nimpmda) · [Manifest](https://github.com/jasonk000/nimpmda/blob/HEAD/nimpmda.nimble)
 

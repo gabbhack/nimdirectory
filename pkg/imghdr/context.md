@@ -2,7 +2,7 @@
 
 > Library for detecting the format of an image
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/imghdr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/imghdr.html)
 
 [Repository](https://github.com/achesak/nim-imghdr) · [Manifest](https://github.com/achesak/nim-imghdr/blob/HEAD/imghdr.nimble)
 

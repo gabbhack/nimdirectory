@@ -2,7 +2,7 @@
 
 > wrapper for the sendmail command
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/easymail.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/easymail.html)
 
 [Repository](https://github.com/coocheenin/easymail) · [Manifest](https://github.com/coocheenin/easymail/blob/HEAD/easymail.nimble)
 

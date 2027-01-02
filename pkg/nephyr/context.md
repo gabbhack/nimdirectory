@@ -2,7 +2,7 @@
 
 > Nim wrapper for Zephyr RTOS
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nephyr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nephyr.html)
 
 [Repository](https://github.com/EmbeddedNim/nephyr) · [Manifest](https://github.com/EmbeddedNim/nephyr/blob/HEAD/nephyr.nimble)
 

@@ -2,7 +2,7 @@
 
 > Variant type and type matching
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/variant.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/variant.html)
 
 [Repository](https://github.com/yglukhov/variant) · [Manifest](https://github.com/yglukhov/variant/blob/HEAD/variant.nimble)
 

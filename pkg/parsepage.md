@@ -2,7 +2,7 @@
 
 > Automatically extracts the data of sites
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/parsepage.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/parsepage.html)
 
 [Repository](https://github.com/thisago/parsepage) · [Manifest](https://github.com/thisago/parsepage/blob/HEAD/parsepage.nimble)
 

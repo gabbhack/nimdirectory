@@ -2,7 +2,7 @@
 
 > Simple async Gemini server
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/geminim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/geminim.html)
 
 [Repository](https://github.com/ardek66/geminim) · [Manifest](https://github.com/ardek66/geminim/blob/HEAD/geminim.nimble)
 

@@ -2,7 +2,7 @@
 
 > A Nim wrapper around the Apache Arrow C API.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/narrow.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/narrow.html)
 
 [Repository](https://github.com/BontaVlad/narrow) · [Manifest](https://github.com/BontaVlad/narrow/blob/HEAD/narrow.nimble)
 

@@ -2,7 +2,7 @@
 
 > Portable, type-checked SIMD kernels for Nimony (Nim 3)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~gabbhack~simdfony.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimony~gabbhack~simdfony.html)
 
 Declared Nimony (Nim 3) support.
 

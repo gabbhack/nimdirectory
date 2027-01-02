@@ -2,7 +2,7 @@
 
 > getch() for Windows and Unix
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/getch.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/getch.html)
 
 **Archived repository.**
 

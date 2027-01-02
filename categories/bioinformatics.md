@@ -1,6 +1,6 @@
 # bioinformatics packages
 
-8 packages · 1 active GitHub repositories in 90 days · 2027-01-01 UTC
+8 packages · 1 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,4 +11,4 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [abif](https://nimble.eu.org/pkg/abif.md): Parser for ABIF traces (output of capillary DNA sequencing machines) · stable 0.3.0 · Nim >= 2.2.0
 - [dsrclib](https://nimble.eu.org/pkg/dsrclib.md): Cross-platform memory profiler · stable v0.2.0 · Nim >= 2.0.0
 - [edlib](https://nimble.eu.org/pkg/edlib.md): Nim wrapper for edlib · Nim >= 1.2.0
-- [readfx](https://nimble.eu.org/pkg/readfx.md): FASTX parser for SeqFu (klib) · stable v0.9.0 · Nim >= 2.2.0
+- [readfx](https://nimble.eu.org/pkg/readfx.md): FASTX parser for SeqFu (klib) · stable v0.10.0 · Nim >= 2.2.0

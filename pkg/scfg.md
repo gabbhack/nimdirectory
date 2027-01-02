@@ -2,7 +2,7 @@
 
 > Simple configuration file format (scfg) parser
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/scfg.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/scfg.html)
 
 [Repository](https://codeberg.org/xoich/nim-scfg)
 

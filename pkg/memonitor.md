@@ -2,7 +2,7 @@
 
 > Cross-platform memory profiler
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/memonitor.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/memonitor.html)
 
 [Repository](https://github.com/quadram-institute-bioscience/memonitor) · [Manifest](https://github.com/quadram-institute-bioscience/memonitor/blob/HEAD/memonitor.nimble)
 

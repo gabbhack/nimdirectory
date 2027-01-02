@@ -2,7 +2,7 @@
 
 > JWT/JWS compact tokens for Nimony
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~sigil.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~sigil.html)
 
 Declared Nimony (Nim 3) support.
 

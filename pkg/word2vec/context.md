@@ -2,7 +2,7 @@
 
 > Word2vec implemented in nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/word2vec.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/word2vec.html)
 
 [Repository](https://github.com/treeform/word2vec) · [Manifest](https://github.com/treeform/word2vec/blob/HEAD/word2vec.nimble)
 

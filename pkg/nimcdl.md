@@ -2,7 +2,7 @@
 
 > Circuit Design language made in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcdl.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimcdl.html)
 
 [Repository](https://gitlab.com/endes123321/nimcdl)
 

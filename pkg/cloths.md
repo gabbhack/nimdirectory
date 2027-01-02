@@ -2,7 +2,7 @@
 
 > Cloths provides the way to process and structure string easily.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cloths.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cloths.html)
 
 [Repository](https://github.com/panno8M/cloths) · [Manifest](https://github.com/panno8M/cloths/blob/HEAD/cloths.nimble)
 

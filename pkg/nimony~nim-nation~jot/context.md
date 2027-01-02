@@ -2,7 +2,7 @@
 
 > JSON extensions for Nimony on the std/json flat NIF buffer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~jot.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~jot.html)
 
 Declared Nimony (Nim 3) support.
 

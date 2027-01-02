@@ -2,7 +2,7 @@
 
 > Sitmo parallel random number generator in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sitmo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sitmo.html)
 
 [Repository](https://github.com/jxy/sitmo) · [Manifest](https://github.com/jxy/sitmo/blob/HEAD/sitmo.nimble)
 

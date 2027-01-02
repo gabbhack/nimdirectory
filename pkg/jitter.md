@@ -2,7 +2,7 @@
 
 > A git-based binary manager for linux.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jitter.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jitter.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Make your terminal interfaces prettier!
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/prettyterm.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/prettyterm.html)
 
 [Repository](https://github.com/CodeLibraty/prettyterm) · [Manifest](https://github.com/CodeLibraty/prettyterm/blob/HEAD/prettyterm.nimble)
 

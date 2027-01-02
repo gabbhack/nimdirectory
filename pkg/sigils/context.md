@@ -2,7 +2,7 @@
 
 > A slot and signals implementation for the Nim programming language
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sigils.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sigils.html)
 
 [Repository](https://github.com/elcritch/sigils) · [Manifest](https://github.com/elcritch/sigils/blob/HEAD/sigils.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install sigils` · Atlas: `atlas use sigils`
 - Development manifest: 0.45.0
 - Requires Nim: >= 2.2.12
 - Last commit date: 2026-12-29
-- Stars: 55
+- Stars: 56
 - Documentation: unavailable
 
 Tags: [slots](https://nimble.eu.org/categories/slots.md), [signals](https://nimble.eu.org/categories/signals.md), [event](https://nimble.eu.org/categories/event.md), [broadcast](https://nimble.eu.org/categories/broadcast.md), [gui](https://nimble.eu.org/categories/gui.md), [ui](https://nimble.eu.org/categories/ui.md), [multithreading](https://nimble.eu.org/categories/multithreading.md)

@@ -2,7 +2,7 @@
 
 > A Nim interface to gnuplot loosely based on pygnuplot.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimgnuplot.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimgnuplot.html)
 
 [Repository](https://github.com/nervecenter/nimgnuplot) · [Manifest](https://github.com/nervecenter/nimgnuplot/blob/HEAD/nimgnuplot.nimble)
 

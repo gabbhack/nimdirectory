@@ -2,7 +2,7 @@
 
 > Disk-based sequences
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/spills.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/spills.html)
 
 [Repository](https://github.com/andreaferretti/spills) · [Manifest](https://github.com/andreaferretti/spills/blob/HEAD/spills.nimble)
 

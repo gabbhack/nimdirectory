@@ -2,7 +2,7 @@
 
 > Auto-generate a Python module that wraps a Nim module.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pymod.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pymod.html)
 
 [Repository](https://github.com/jboy/nim-pymod) · [Manifest](https://github.com/jboy/nim-pymod/blob/HEAD/pymod.nimble)
 

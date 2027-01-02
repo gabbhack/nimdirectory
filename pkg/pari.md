@@ -2,7 +2,7 @@
 
 > Pari/GP C library wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pari.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pari.html)
 
 [Repository](https://github.com/Lompik/pari.nim) · [Manifest](https://github.com/Lompik/pari.nim/blob/HEAD/pari.nimble) · [Website](https://github.com/lompik/pari.nim)
 

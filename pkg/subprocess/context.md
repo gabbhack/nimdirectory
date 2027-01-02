@@ -2,7 +2,7 @@
 
 > A cross-platform subprocess management library for Nim that makes redirecting stdin/stdout/stderr easy.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/subprocess.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/subprocess.html)
 
 [Repository](https://github.com/YesDrX/nim-subprocess) · [Manifest](https://github.com/YesDrX/nim-subprocess/blob/HEAD/subprocess.nimble)
 

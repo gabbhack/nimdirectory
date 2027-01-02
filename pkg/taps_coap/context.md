@@ -2,7 +2,7 @@
 
 > Pure Nim CoAP implementation
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/taps_coap.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/taps_coap.html)
 
 [Repository](https://codeberg.org/eris/coap-nim)
 

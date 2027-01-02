@@ -2,7 +2,7 @@
 
 > Build Postgres extensions in Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pgxcrown.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pgxcrown.html)
 
 [Repository](https://github.com/luisacosta828/pgxcrown) · [Manifest](https://github.com/luisacosta828/pgxcrown/blob/HEAD/pgxcrown.nimble)
 

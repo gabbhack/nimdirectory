@@ -2,7 +2,7 @@
 
 > Write GUI automation scripts with Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/autome.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/autome.html)
 
 [Repository](https://github.com/miere43/autome) · [Manifest](https://github.com/miere43/autome/blob/HEAD/autome.nimble)
 

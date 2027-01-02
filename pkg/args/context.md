@@ -2,7 +2,7 @@
 
 > argv and argc for command line arguments
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/args.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/args.html)
 
 [Repository](https://github.com/threatfender/args) · [Manifest](https://github.com/threatfender/args/blob/HEAD/args.nimble)
 

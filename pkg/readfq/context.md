@@ -2,7 +2,7 @@
 
 > Wrapper for Heng Li's kseq
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/readfq.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/readfq.html)
 
 [Repository](https://github.com/andreas-wilm/nimreadfq) · [Manifest](https://github.com/andreas-wilm/nimreadfq/blob/HEAD/readfq.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [readfq](https://nimble.eu.org/pkg/readfq.md) | Selected | — | >= 0.19 | MIT | 2023-06-28 | 0
-[readfx](https://nimble.eu.org/pkg/readfx.md) | #fasta | v0.9.0 | >= 2.2.0 | MIT | 2026-10-10 | 3
+[readfx](https://nimble.eu.org/pkg/readfx.md) | #fasta | v0.10.0 | >= 2.2.0 | MIT | 2027-01-01 | 3
 [nimbioseq](https://nimble.eu.org/pkg/nimbioseq.md) | #fasta | — | >= 0.17.2 | BSD-3-Clause | 2018-11-27 | 0
 [abif](https://nimble.eu.org/pkg/abif.md) | #fastq | 0.3.0 | >= 2.2.0 | MIT | 2026-09-08 | 0
 

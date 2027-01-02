@@ -2,7 +2,7 @@
 
 > Genetic Algorithm Library for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimga.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimga.html)
 
 [Repository](https://github.com/toshikionogi/nimga) · [Manifest](https://github.com/toshikionogi/nimga/blob/HEAD/nimga.nimble)
 

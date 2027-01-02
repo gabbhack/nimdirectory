@@ -2,7 +2,7 @@
 
 > MessagePack for Sersir on Nimony: typed codecs, borrowed text and bytes, native maps and optional dynamic values.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimony~gabbhack~sersir_msgpack.html)
 
 Declared Nimony (Nim 3) support.
 

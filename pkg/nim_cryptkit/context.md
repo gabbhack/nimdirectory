@@ -2,7 +2,7 @@
 
 > Nim's General Cryptography Library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nim_cryptkit.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nim_cryptkit.html)
 
 [Repository](https://github.com/zkopt-dev/nim_cryptkit) · [Manifest](https://github.com/zkopt-dev/nim_cryptkit/blob/HEAD/nim_cryptkit.nimble)
 

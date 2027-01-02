@@ -2,7 +2,7 @@
 
 > Removing specific language's character.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/langremover.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/langremover.html)
 
 [Repository](https://github.com/zkopt-dev/langremover) · [Manifest](https://github.com/zkopt-dev/langremover/blob/HEAD/langremover.nimble)
 

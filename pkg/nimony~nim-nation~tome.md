@@ -2,7 +2,7 @@
 
 > TOML 1.0 parser, writer and typed codec for Nimony
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~tome.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~tome.html)
 
 Declared Nimony (Nim 3) support.
 

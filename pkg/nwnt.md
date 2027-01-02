@@ -2,7 +2,7 @@
 
 > GFF <-> NWNT Converter (NeverWinter Nights Text)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nwnt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nwnt.html)
 
 [Repository](https://github.com/WilliamDraco/NWNT) · [Manifest](https://github.com/WilliamDraco/NWNT/blob/HEAD/nwnt.nimble)
 

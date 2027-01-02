@@ -2,7 +2,7 @@
 
 > A client for the Arch Linux User Repository (AUR)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/aur.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/aur.html)
 
 [Repository](https://github.com/hnicke/aur.nim) · [Manifest](https://github.com/hnicke/aur.nim/blob/HEAD/aur.nimble)
 

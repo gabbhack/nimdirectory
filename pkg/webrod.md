@@ -2,7 +2,7 @@
 
 > webrod
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/webrod.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/webrod.html)
 
 [Repository](https://github.com/j-a-s-d/webrod) · [Manifest](https://github.com/j-a-s-d/webrod/blob/HEAD/webrod.nimble)
 

@@ -2,7 +2,7 @@
 
 > R-Tree
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rtree.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/rtree.html)
 
 [Repository](https://github.com/StefanSalewski/RTree) · [Manifest](https://github.com/StefanSalewski/RTree/blob/HEAD/rtree.nimble) · [Website](https://github.com/stefansalewski/RTree)
 

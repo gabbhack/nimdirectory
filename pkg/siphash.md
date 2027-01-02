@@ -2,7 +2,7 @@
 
 > SipHash, a pseudorandom function optimized for short messages.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/siphash.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/siphash.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim_siphash) · [Manifest](https://git.sr.ht/~ehmry/nim_siphash/tree/HEAD/item/siphash.nimble)
 

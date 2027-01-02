@@ -2,7 +2,7 @@
 
 > Create and manage plugins in a modular way
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pluginkit.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pluginkit.html)
 
 [Repository](https://github.com/openpeeps/pluginkit) · [Manifest](https://github.com/openpeeps/pluginkit/blob/HEAD/pluginkit.nimble)
 
@@ -33,7 +33,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [checksums >= 0.2.2](https://nimble.eu.org/pkg/checksums.md)
 - [openparser >= 0.1.9](https://nimble.eu.org/pkg/openparser.md)
 
-[Direct dependents: 3](https://nimble.eu.org/api/v1/packages/pluginkit/dependents.json)
+[Direct dependents: 2](https://nimble.eu.org/api/v1/packages/pluginkit/dependents.json)
 
 ## API and examples
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[pluginkit](https://nimble.eu.org/pkg/pluginkit.md) | Selected | — | >= 2.0.0 | MIT | 2026-08-22 | 3
+[pluginkit](https://nimble.eu.org/pkg/pluginkit.md) | Selected | — | >= 2.0.0 | MIT | 2026-08-22 | 2
 [rdgui](https://nimble.eu.org/pkg/rdgui.md) | #modular | — | >= 1.0.2 | MIT | 2022-01-05 | 0
 [jesterwithplugins](https://nimble.eu.org/pkg/jesterwithplugins.md) | #plugins | v0.5.2 | >= 1.2.0 | MIT | 2021-04-24 | 4
 [nimjson](https://nimble.eu.org/pkg/nimjson.md) | #lib | v3.3.0 | >= 1.4.0 | MIT | 2026-04-19 | 0

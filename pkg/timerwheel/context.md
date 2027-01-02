@@ -2,7 +2,7 @@
 
 > A high performance timer based on timerwheel for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/timerwheel.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/timerwheel.html)
 
 [Repository](https://github.com/ringabout/timerwheel) · [Manifest](https://github.com/ringabout/timerwheel/blob/HEAD/timerwheel.nimble)
 

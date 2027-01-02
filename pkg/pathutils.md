@@ -2,7 +2,7 @@
 
 > Utilities for handling paths
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pathutils.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pathutils.html)
 
 [Repository](https://github.com/hmbemba/pathutils)
 

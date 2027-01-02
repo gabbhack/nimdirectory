@@ -2,7 +2,7 @@
 
 > Standards-compliant HTML5 parser in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/chame.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/chame.html)
 
 [Repository](https://git.sr.ht/~bptato/chame) · [Manifest](https://git.sr.ht/~bptato/chame/tree/HEAD/item/chame.nimble) · [Website](https://chawan.net/doc/chame/)
 

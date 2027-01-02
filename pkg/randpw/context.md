@@ -2,7 +2,7 @@
 
 > Random password and passphrase generator
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/randpw.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/randpw.html)
 
 [Repository](https://github.com/pdrb/nim-randpw) · [Manifest](https://github.com/pdrb/nim-randpw/blob/HEAD/randpw.nimble)
 

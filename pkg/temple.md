@@ -2,7 +2,7 @@
 
 > A templating library for run-time templating with support for simple conditionals and attributes.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/temple.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/temple.html)
 
 [Repository](https://codeberg.org/onbox/temple) · [Manifest](https://codeberg.org/onbox/temple/src/branch/main/temple.nimble) · [Website](https://docs.penguinite.dev/temple/)
 

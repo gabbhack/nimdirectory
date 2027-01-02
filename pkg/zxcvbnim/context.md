@@ -2,7 +2,7 @@
 
 > A zxcvbn clone for Nim. Written in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/zxcvbnim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/zxcvbnim.html)
 
 [Repository](https://github.com/jiiihpeeh/zxcvbnim) · [Manifest](https://github.com/jiiihpeeh/zxcvbnim/blob/HEAD/zxcvbnim.nimble)
 

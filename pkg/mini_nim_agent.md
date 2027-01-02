@@ -2,7 +2,7 @@
 
 > A minimal terminal-based software engineering agent for interactive use and CI workflows
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mini_nim_agent.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mini_nim_agent.html)
 
 [Repository](https://github.com/cheeseonamonkey/mini-nim-agent) · [Manifest](https://github.com/cheeseonamonkey/mini-nim-agent/blob/HEAD/mini_nim_agent.nimble)
 

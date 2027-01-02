@@ -2,7 +2,7 @@
 
 > minimal, performant mass file renamer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rn.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/rn.html)
 
 **Archived repository.**
 

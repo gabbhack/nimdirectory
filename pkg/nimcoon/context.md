@@ -2,7 +2,7 @@
 
 > A command-line YouTube player and more
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcoon.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimcoon.html)
 
 [Repository](https://njoseph.me/gitweb/nimcoon.git) · [Website](https://gitlab.com/njoseph/nimcoon)
 

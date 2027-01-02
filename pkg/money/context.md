@@ -2,7 +2,7 @@
 
 > Create, calculate and format money in Nim language
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/money.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/money.html)
 
 [Repository](https://github.com/openpeeps/money) · [Manifest](https://github.com/openpeeps/money/blob/HEAD/money.nimble)
 

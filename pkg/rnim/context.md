@@ -2,7 +2,7 @@
 
 > A bridge between R and Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rnim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/rnim.html)
 
 [Repository](https://github.com/SciNim/rnim) · [Manifest](https://github.com/SciNim/rnim/blob/HEAD/rnim.nimble)
 

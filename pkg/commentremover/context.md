@@ -2,7 +2,7 @@
 
 > Multi Programming Language Comment Remover Library and Application that written in pure nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/commentremover.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/commentremover.html)
 
 [Repository](https://github.com/zkopt-dev/commentremover) · [Manifest](https://github.com/zkopt-dev/commentremover/blob/HEAD/commentremover.nimble)
 

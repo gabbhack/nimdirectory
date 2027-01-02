@@ -2,7 +2,7 @@
 
 > A simple bitarray library for nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimbitarray.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimbitarray.html)
 
 [Repository](https://github.com/YesDrX/bitarray) · [Manifest](https://github.com/YesDrX/bitarray/blob/HEAD/bitarray.nimble) · [Website](https://yesdrx.github.io/bitarray/) · [External documentation](https://yesdrx.github.io/bitarray/)
 

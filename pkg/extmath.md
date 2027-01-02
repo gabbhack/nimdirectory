@@ -2,7 +2,7 @@
 
 > Nim math library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/extmath.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/extmath.html)
 
 [Repository](https://github.com/achesak/extmath.nim)
 

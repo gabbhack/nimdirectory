@@ -2,7 +2,7 @@
 
 > Easily create .gitignore files from your terminal
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gitty.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/gitty.html)
 
 [Repository](https://github.com/chrischtel/gitty) · [Manifest](https://github.com/chrischtel/gitty/blob/HEAD/gitty.nimble)
 

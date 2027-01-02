@@ -2,7 +2,7 @@
 
 > Redneck Translator for Y'all
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/redneck_translator.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/redneck_translator.html)
 
 [Repository](https://github.com/juancarlospaco/redneck-translator)
 

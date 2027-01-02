@@ -2,7 +2,7 @@
 
 > Color gradients generation
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gradient.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/gradient.html)
 
 [Repository](https://github.com/luminosoda/gradient)
 

@@ -2,7 +2,7 @@
 
 > Aria2 API lib for Nim for any backend https&#58;//aria2.github.io
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/aria.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/aria.html)
 
 [Repository](https://github.com/juancarlospaco/aria) · [Manifest](https://github.com/juancarlospaco/aria/blob/HEAD/aria.nimble)
 

@@ -2,7 +2,7 @@
 
 > Ethereum Web3 API
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/web3.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/web3.html)
 
 [Repository](https://github.com/status-im/nim-web3) · [Manifest](https://github.com/status-im/nim-web3/blob/HEAD/web3.nimble)
 

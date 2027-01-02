@@ -2,7 +2,7 @@
 
 > Easy safe signal handling
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/selfpipe.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/selfpipe.html)
 
 [Repository](https://github.com/tdely/selfpipe) · [Manifest](https://github.com/tdely/selfpipe/blob/HEAD/selfpipe.nimble)
 

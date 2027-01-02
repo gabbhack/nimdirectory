@@ -1,6 +1,6 @@
 # ai packages
 
-24 packages · 8 active GitHub repositories in 90 days · 2027-01-01 UTC
+24 packages · 8 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -14,7 +14,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [gpt4free](https://nimble.eu.org/pkg/gpt4free.md): implementation of python library called as same as this one which provides free providers for AI · stable v0.2.6 · Nim >= 2.2.8
 - [chachachat](https://nimble.eu.org/pkg/chachachat.md): Embeddable LLM chat with RAG capabilities · Nim >= 2.2.0
 - [datcontext](https://nimble.eu.org/pkg/datcontext.md): MCP Client/Server based on PowPow. Supporting streamable HTTP, TCP, and Unix Domain · Nim >= 2.2.12
-- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.22.0 · Nim >= 1.6.0
+- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.23.0 · Nim >= 1.6.0
 - [cursorsdk](https://nimble.eu.org/pkg/cursorsdk.md): Cursor SDK Bridge client for the Nim programming language · stable 1.0.38.1 · Nim >= 2.2.10
 - [opencode](https://nimble.eu.org/pkg/opencode.md): opencode api · Nim >= 2.0.0
 - [openvino](https://nimble.eu.org/pkg/openvino.md): Community-maintained Nim bindings for the OpenVINO Runtime C API. Not an official Intel or OpenVINO project. · stable v0.2.2 · Nim >= 2.0.0

@@ -2,7 +2,7 @@
 
 > Build lightning-fast, cross-platform desktop applications using Nim and modern web technologies.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jazzy_desktop.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jazzy_desktop.html)
 
 [Repository](https://github.com/canermastan/jazzy-desktop) · [Manifest](https://github.com/canermastan/jazzy-desktop/blob/HEAD/jazzy_desktop.nimble)
 

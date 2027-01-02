@@ -2,7 +2,7 @@
 
 > TipTap content validator for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tiptap.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tiptap.html)
 
 [Repository](https://github.com/openpeeps/tiptap-nim) · [Manifest](https://github.com/openpeeps/tiptap-nim/blob/HEAD/tiptap.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tiptap](https://nimble.eu.org/pkg/tiptap.md) | Selected | — | >= 2.0.0 | MIT | 2026-09-29 | 0
-[squeezy](https://nimble.eu.org/pkg/squeezy.md) | #js | — | >= 2.0.0 | MIT | 2026-12-16 | 2
+[squeezy](https://nimble.eu.org/pkg/squeezy.md) | #js | — | >= 2.0.0 | MIT | 2026-12-16 | 1
 [jschema](https://nimble.eu.org/pkg/jschema.md) | #validator | — | >= 2.2.10 | MIT | 2026-07-10 | 0
 [valido](https://nimble.eu.org/pkg/valido.md) | #validator | — | >= 2.0.0 | MIT | 2026-12-11 | 3
 

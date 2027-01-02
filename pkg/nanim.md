@@ -2,7 +2,7 @@
 
 > Create smooth GPU-accelerated animations that can be previewed live or rendered to videos.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nanim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nanim.html)
 
 [Repository](https://github.com/ErikWDev/nanim) · [Manifest](https://github.com/ErikWDev/nanim/blob/HEAD/nanim.nimble)
 

@@ -2,7 +2,7 @@
 
 > G-Code parser
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/geecode.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/geecode.html)
 
 [Repository](https://github.com/elcritch/geecode) · [Manifest](https://github.com/elcritch/geecode/blob/HEAD/geecode.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [geecode](https://nimble.eu.org/pkg/geecode.md) | Selected | — | >= 1.6.0 | MIT | 2025-11-26 | 0
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #parser | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #parser | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [nimhuml](https://nimble.eu.org/pkg/nimhuml.md) | #parser | v0.2.0 | >= 2.0.0 | MIT | 2026-03-15 | 0
 [url](https://nimble.eu.org/pkg/url.md) | #parser | 0.1.9 | >= 2.2.0 | BSD-3-Clause | 2026-12-17 | 1
 

@@ -2,7 +2,7 @@
 
 > KDialog Qt5 Wrapper, easy API, KISS design
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/kdialog.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/kdialog.html)
 
 [Repository](https://github.com/juancarlospaco/nim-kdialog) · [Manifest](https://github.com/juancarlospaco/nim-kdialog/blob/HEAD/kdialog.nimble)
 

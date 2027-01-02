@@ -2,7 +2,7 @@
 
 > Unified Nim library for archives and compression: Supporting tar, zip, gz, rar, zstd, lzip zz, lz4, bz2, brotli
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/archive.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/archive.html)
 
 [Repository](https://github.com/nimbase/archive) · [Manifest](https://github.com/nimbase/archive/blob/HEAD/archive.nimble)
 
@@ -34,7 +34,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [buffalo >= 0.1.0](https://nimble.eu.org/pkg/buffalo.md)
 - [nimsimd >= 1.3.0](https://nimble.eu.org/pkg/nimsimd.md)
 
-[Direct dependents: 5](https://nimble.eu.org/api/v1/packages/archive/dependents.json)
+[Direct dependents: 4](https://nimble.eu.org/api/v1/packages/archive/dependents.json)
 
 ## API and examples
 
@@ -48,8 +48,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[archive](https://nimble.eu.org/pkg/archive.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-23 | 5
-[zippy](https://nimble.eu.org/pkg/zippy.md) | #deflate | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 50
+[archive](https://nimble.eu.org/pkg/archive.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-23 | 4
+[zippy](https://nimble.eu.org/pkg/zippy.md) | #deflate | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 51
 [untar](https://nimble.eu.org/pkg/untar.md) | #tar | — | >= 0.16.0 | MIT | 2022-05-02 | 1
 [zlib](https://nimble.eu.org/pkg/zlib.md) | #deflate | v0.3.1 | >= 2.2.10 | Apache-2.0 | 2026-11-12 | 7
 

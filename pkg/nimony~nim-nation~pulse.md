@@ -2,7 +2,7 @@
 
 > WebSocket runtime for Nimony
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~pulse.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~pulse.html)
 
 Declared Nimony (Nim 3) support.
 

@@ -2,7 +2,7 @@
 
 > map/mapIt for arrays
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/arrayutils.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/arrayutils.html)
 
 [Repository](https://github.com/choltreppe/arrayutils) · [Manifest](https://github.com/choltreppe/arrayutils/blob/HEAD/arrayutils.nimble)
 

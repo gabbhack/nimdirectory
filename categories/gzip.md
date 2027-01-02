@@ -1,6 +1,6 @@
 # gzip packages
 
-7 packages · 6 active GitHub repositories in 90 days · 2027-01-01 UTC
+7 packages · 6 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 

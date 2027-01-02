@@ -2,7 +2,7 @@
 
 > TIC-80 bindings
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tic80.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tic80.html)
 
 [Repository](https://github.com/thisago/tic80) · [Manifest](https://github.com/thisago/tic80/blob/HEAD/tic80.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [tic80](https://nimble.eu.org/pkg/tic80.md) | Selected | — | >= 1.5.1 | MIT | 2022-06-19 | 0
-[javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md) | #js | — | >= 2.2.10 | MIT | 2026-10-28 | 1
+[javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md) | #js | — | >= 2.2.10 | MIT | 2026-10-28 | 0
 [playdate](https://nimble.eu.org/pkg/playdate.md) | #bindings | v0.26.0 | >= 2.0.0 | MIT | 2026-11-09 | 0
 [necsus](https://nimble.eu.org/pkg/necsus.md) | #games | 0.15.0 | >= 1.6.0 | MIT | 2026-10-29 | 0
 

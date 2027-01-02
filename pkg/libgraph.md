@@ -2,7 +2,7 @@
 
 > Converts 2D linear graph coordinates to pixels on screen
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libgraph.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libgraph.html)
 
 [Repository](https://github.com/Mnenmenth/libgraphnim) · [Manifest](https://github.com/Mnenmenth/libgraphnim/blob/HEAD/libgraph.nimble)
 

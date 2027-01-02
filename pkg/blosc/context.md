@@ -2,7 +2,7 @@
 
 > Bit Shuffling Block Compressor (C-Blosc)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/blosc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/blosc.html)
 
 [Repository](https://github.com/Vindaar/nblosc) · [Manifest](https://github.com/Vindaar/nblosc/blob/HEAD/blosc.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [blosc](https://nimble.eu.org/pkg/blosc.md) | Selected | — | >= 1.0.0 | BSD | 2020-11-25 | 0
-[zippy](https://nimble.eu.org/pkg/zippy.md) | #compression | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 50
+[zippy](https://nimble.eu.org/pkg/zippy.md) | #compression | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 51
 [shoco](https://nimble.eu.org/pkg/shoco.md) | #compression | — | — | MIT | 2014-04-26 | 0
 [snappy](https://nimble.eu.org/pkg/snappy.md) | #compression | — | >= 1.6.0 | MIT | 2026-10-27 | 3
 

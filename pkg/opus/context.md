@@ -2,7 +2,7 @@
 
 > A nimterop wrapper for the opus audio decoder
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/opus.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/opus.html)
 
 [Repository](https://github.com/capocasa/nim-opus) · [Manifest](https://github.com/capocasa/nim-opus/blob/HEAD/opus.nimble)
 

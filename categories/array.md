@@ -1,6 +1,6 @@
 # array packages
 
-15 packages · 2 active GitHub repositories in 90 days · 2027-01-01 UTC
+15 packages · 2 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,7 +11,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [BitVector](https://nimble.eu.org/pkg/BitVector.md): A high performance Nim implementation of BitVector with base SomeUnsignedInt(i.e: uint8-64) with support for slices, and seq supported operations · Nim >= 0.19.2
 - [seqmath](https://nimble.eu.org/pkg/seqmath.md): Nim math library for sequences and nested sequences (extends math library) · stable 0.1.2 · Nim >= 0.18.0
 - [ndarray](https://nimble.eu.org/pkg/ndarray.md): Nim bindings for ndarray-c library · stable v0.4.0 · Nim >= 2.0
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.1 · Nim >= 2.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.2 · Nim >= 2.4.0
 - [arrayutils](https://nimble.eu.org/pkg/arrayutils.md): map/mapIt for arrays · Nim >= 2.0.0
 - [manta](https://nimble.eu.org/pkg/manta.md): runtime array types with destructors · Nim >= 1.6.0
 - [memviews](https://nimble.eu.org/pkg/memviews.md): Unsafe in-place slicing · Nim >= 0.20.0

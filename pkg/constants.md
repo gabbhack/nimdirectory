@@ -2,7 +2,7 @@
 
 > Mathematical numerical named static constants useful for different disciplines
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/constants.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/constants.html)
 
 [Repository](https://github.com/SciNim/nim-constants) · [Manifest](https://github.com/SciNim/nim-constants/blob/HEAD/constants.nimble) · [Website](https://github.com/juancarlospaco/nim-constants)
 

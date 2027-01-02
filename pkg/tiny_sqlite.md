@@ -2,7 +2,7 @@
 
 > A thin SQLite wrapper with proper type safety
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tiny_sqlite.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tiny_sqlite.html)
 
 [Repository](https://github.com/GULPF/tiny_sqlite) · [Manifest](https://github.com/GULPF/tiny_sqlite/blob/HEAD/tiny_sqlite.nimble)
 

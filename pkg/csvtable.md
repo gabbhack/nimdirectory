@@ -2,7 +2,7 @@
 
 > tools for handling CSV files (comma or tab-separated) with an API similar to Python's CSVDictReader and -Writer.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/csvtable.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/csvtable.html)
 
 [Repository](https://github.com/apahl/csvtable) · [Manifest](https://github.com/apahl/csvtable/blob/HEAD/csvtable.nimble)
 

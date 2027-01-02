@@ -2,7 +2,7 @@
 
 > An async pub/sub client and server
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hyps.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hyps.html)
 
 [Repository](https://github.com/nitely/nim-hyps) · [Manifest](https://github.com/nitely/nim-hyps/blob/HEAD/hyps.nimble)
 

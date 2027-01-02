@@ -2,7 +2,7 @@
 
 > Youtube data extractor
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ytextractor.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ytextractor.html)
 
 [Repository](https://github.com/thisago/ytextractor) · [Manifest](https://github.com/thisago/ytextractor/blob/HEAD/ytextractor.nimble)
 

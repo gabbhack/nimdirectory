@@ -2,7 +2,7 @@
 
 > BBCode parser and renderer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bbcodim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bbcodim.html)
 
 [Repository](https://github.com/filvyb/bbcodim) · [Manifest](https://github.com/filvyb/bbcodim/blob/HEAD/bbcodim.nimble)
 

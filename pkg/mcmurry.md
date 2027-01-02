@@ -2,7 +2,7 @@
 
 > A module for generating lexer/parser.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mcmurry.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mcmurry.html)
 
 [Repository](https://github.com/chocobo333/mcmurry) · [Manifest](https://github.com/chocobo333/mcmurry/blob/HEAD/mcmurry.nimble)
 

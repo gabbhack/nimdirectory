@@ -2,7 +2,7 @@
 
 > Async Kafka client
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/async_kafka.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/async_kafka.html)
 
 [Repository](https://github.com/fox0430/async-kafka) · [Manifest](https://github.com/fox0430/async-kafka/blob/HEAD/async_kafka.nimble)
 

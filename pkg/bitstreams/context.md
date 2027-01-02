@@ -2,7 +2,7 @@
 
 > Interface for reading per bits
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bitstreams.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bitstreams.html)
 
 [Repository](https://github.com/sealmove/bitstreams) · [Manifest](https://github.com/sealmove/bitstreams/blob/HEAD/bitstreams.nimble)
 

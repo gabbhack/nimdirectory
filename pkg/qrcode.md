@@ -2,7 +2,7 @@
 
 > module for creating and reading QR codes using https&#58;//goqr.me/
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/qrcode.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/qrcode.html)
 
 [Repository](https://github.com/achesak/nim-qrcode)
 

@@ -2,7 +2,7 @@
 
 > A safe, high-level, optimized OpenGL wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/aglet.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/aglet.html)
 
 [Repository](https://github.com/liquidev/aglet) · [Manifest](https://github.com/liquidev/aglet/blob/HEAD/aglet.nimble)
 

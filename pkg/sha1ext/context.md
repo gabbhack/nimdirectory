@@ -2,7 +2,7 @@
 
 > std / sha1 extension
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sha1ext.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sha1ext.html)
 
 [Repository](https://github.com/CORDEA/sha1ext) · [Manifest](https://github.com/CORDEA/sha1ext/blob/HEAD/sha1ext.nimble)
 

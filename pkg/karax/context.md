@@ -2,7 +2,7 @@
 
 > Karax is a framework for developing single page applications in Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/karax.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/karax.html)
 
 [Repository](https://github.com/karaxnim/karax) · [Manifest](https://github.com/karaxnim/karax/blob/HEAD/karax.nimble)
 

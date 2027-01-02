@@ -2,7 +2,7 @@
 
 > Bindings for Cisco's H.264 codec library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/openh264.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/openh264.html)
 
 [Repository](https://github.com/nimbase/openh264-nim) · [Manifest](https://github.com/nimbase/openh264-nim/blob/HEAD/openh264.nimble)
 

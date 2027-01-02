@@ -2,7 +2,7 @@
 
 > Advanced XPath injection scanner for authorized security testing
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/xpath.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/xpath.html)
 
 [Repository](https://github.com/blue0x1/xpath) · [Manifest](https://github.com/blue0x1/xpath/blob/HEAD/xpath.nimble)
 

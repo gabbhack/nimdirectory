@@ -2,7 +2,7 @@
 
 > Port of ethers.js to Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ethers.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ethers.html)
 
 [Repository](https://github.com/logos-storage/nim-ethers) · [Manifest](https://github.com/logos-storage/nim-ethers/blob/HEAD/ethers.nimble) · [Website](https://github.com/status-im/nim-ethers)
 

@@ -2,7 +2,7 @@
 
 > A pure-Nim port of Monocypher 4.0.3: a small, easy to use crypto library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcypher.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimcypher.html)
 
 [Repository](https://github.com/nimbase/nimcypher) · [Manifest](https://github.com/nimbase/nimcypher/blob/HEAD/nimcypher.nimble)
 
@@ -31,7 +31,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim >= 2.2.10](https://nimble.eu.org/pkg/nim.md)
 - [bigints >= 1.0.0](https://nimble.eu.org/pkg/bigints.md)
 
-[Direct dependents: 15](https://nimble.eu.org/api/v1/packages/nimcypher/dependents.json)
+[Direct dependents: 14](https://nimble.eu.org/api/v1/packages/nimcypher/dependents.json)
 
 ## API and examples
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-31 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | Selected | — | >= 2.2.10 | MIT | 2026-12-31 | 14
 [monocypher](https://nimble.eu.org/pkg/monocypher.md) | #crypto | — | — | MIT | 2026-12-20 | 3
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | #crypto | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 [pelagic](https://nimble.eu.org/pkg/pelagic.md) | #crypto | — | >= 2.0.0 | Apache-2.0 | 2026-12-05 | 0

@@ -2,7 +2,7 @@
 
 > Minimalistic libnotify wrapper for desktop notifications
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libnotify.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libnotify.html)
 
 **Archived repository.**
 

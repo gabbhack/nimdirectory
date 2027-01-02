@@ -2,7 +2,7 @@
 
 > A simple GUI front for Nimble.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimblegui.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimblegui.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_nimble_gui) · [Manifest](https://github.com/ThomasTJdev/nim_nimble_gui/blob/HEAD/nimblegui.nimble)
 

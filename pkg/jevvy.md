@@ -2,7 +2,7 @@
 
 > Run CSV rows through Jev with YAML-defined questions
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jevvy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jevvy.html)
 
 [Repository](https://github.com/aboisvert/jevvy-nim) · [Manifest](https://github.com/aboisvert/jevvy-nim/blob/HEAD/jevvy.nimble)
 

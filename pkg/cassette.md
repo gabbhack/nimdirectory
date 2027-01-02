@@ -2,7 +2,7 @@
 
 > Record and replay your HTTP sessions!
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cassette.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cassette.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > A wrapper for libui
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ui.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ui.html)
 
 [Repository](https://github.com/nim-lang/ui) · [Manifest](https://github.com/nim-lang/ui/blob/HEAD/ui.nimble)
 

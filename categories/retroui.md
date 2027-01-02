@@ -1,7 +1,7 @@
 # retroui packages
 
-1 packages · 1 active GitHub repositories in 90 days · 2027-01-01 UTC
+1 packages · 1 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.60 · Nim >= 2.4.4
+- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.62 · Nim >= 2.4.4

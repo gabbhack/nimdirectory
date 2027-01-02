@@ -2,7 +2,7 @@
 
 > Nim discovery library supporting EIP-1459
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dnsdisc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dnsdisc.html)
 
 [Repository](https://github.com/status-im/nim-dnsdisc) · [Manifest](https://github.com/status-im/nim-dnsdisc/blob/HEAD/dnsdisc.nimble)
 

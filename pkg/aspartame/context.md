@@ -2,7 +2,7 @@
 
 > More syntactic sugar for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/aspartame.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/aspartame.html)
 
 [Repository](https://git.sr.ht/~xigoi/aspartame) · [Manifest](https://git.sr.ht/~xigoi/aspartame/tree/HEAD/item/aspartame.nimble)
 

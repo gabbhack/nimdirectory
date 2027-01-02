@@ -2,7 +2,7 @@
 
 > A file system monitor in Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fsnotify.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fsnotify.html)
 
 [Repository](https://github.com/planety/fsnotify) · [Manifest](https://github.com/planety/fsnotify/blob/HEAD/fsnotify.nimble)
 

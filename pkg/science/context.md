@@ -2,7 +2,7 @@
 
 > A library for scientific computations in pure Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/science.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/science.html)
 
 [Repository](https://github.com/ruivieira/nim-science) · [Manifest](https://github.com/ruivieira/nim-science/blob/HEAD/science.nimble)
 

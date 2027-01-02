@@ -83,48 +83,48 @@
       <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-type">Types</a><small>3</small></li><li><a href="#kind-func">Functions</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>3</small></li></ul></nav>
       <details id="docs-modules"><summary>All modules · 7</summary><a href="/docs/nimony~planetis-m~dokime/devel/">Module index</a></details>
     </aside>
-    <article><h1>dokime/private/cacheio</h1><p>Source index · <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim">View source ↗</a></p>
+    <article><h1>dokime/private/cacheio</h1><p>Source index · <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim">View source ↗</a></p>
     
     
     <section id="kind-const"><h2>Constants <small>1</small></h2>
       <div class="docs-entry" id="s-1039965d2fe2">
-        <div><a href="#s-1039965d2fe2">DefaultCacheRoot</a> <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim#L5">Source ↗</a></div>
+        <div><a href="#s-1039965d2fe2">DefaultCacheRoot</a> <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim#L5">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">DefaultCacheRoot</span> = <span class="hljs-string">&quot;.dokime&quot;</span></code></pre>
         
       </div></section><section id="kind-type"><h2>Types <small>3</small></h2>
       <div class="docs-entry" id="s-631b92342001">
-        <div><a href="#s-631b92342001">ColumnKind</a> <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim#L8">Source ↗</a></div>
+        <div><a href="#s-631b92342001">ColumnKind</a> <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim#L8">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ColumnKind</span> = <span class="hljs-keyword">enum</span></code></pre>
         
       </div><div class="docs-entry" id="s-3188c2a8d200">
-        <div><a href="#s-3188c2a8d200">ColumnMeta</a> <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim#L11">Source ↗</a></div>
+        <div><a href="#s-3188c2a8d200">ColumnMeta</a> <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim#L11">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ColumnMeta</span> = <span class="hljs-keyword">object</span>
   name*: <span class="hljs-type">string</span>
   kind*: <span class="hljs-type">ColumnKind</span>
   nullable*: <span class="hljs-type">bool</span></code></pre>
         
       </div><div class="docs-entry" id="s-405fe1c0a8c1">
-        <div><a href="#s-405fe1c0a8c1">SqlMeta</a> <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim#L16">Source ↗</a></div>
+        <div><a href="#s-405fe1c0a8c1">SqlMeta</a> <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim#L16">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SqlMeta</span> = <span class="hljs-keyword">object</span>
   columns*: <span class="hljs-type">seq</span>[<span class="hljs-type">ColumnMeta</span>]
   params*: <span class="hljs-type">int</span></code></pre>
         
       </div></section><section id="kind-func"><h2>Functions <small>1</small></h2>
       <div class="docs-entry" id="s-a8ab5254e9a1">
-        <div><a href="#s-a8ab5254e9a1">isValidIdent</a> <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim#L28">Source ↗</a></div>
+        <div><a href="#s-a8ab5254e9a1">isValidIdent</a> <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim#L28">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">func</span> isValidIdent(name: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
         
       </div></section><section id="kind-proc"><h2>Procedures <small>3</small></h2>
       <div class="docs-entry" id="s-e53cdd4426b3">
-        <div><a href="#s-e53cdd4426b3">cacheFilePath</a> <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim#L39">Source ↗</a></div>
+        <div><a href="#s-e53cdd4426b3">cacheFilePath</a> <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim#L39">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> cacheFilePath(sql: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
         
       </div><div class="docs-entry" id="s-6188f05b9708">
-        <div><a href="#s-6188f05b9708">writeCache</a> <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim#L42">Source ↗</a></div>
+        <div><a href="#s-6188f05b9708">writeCache</a> <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim#L42">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> writeCache(sql: <span class="hljs-type">string</span>; columns: <span class="hljs-type">seq</span>[<span class="hljs-type">ColumnMeta</span>]; params: <span class="hljs-type">int</span>)</code></pre>
         
       </div><div class="docs-entry" id="s-a4849da45962">
-        <div><a href="#s-a4849da45962">readCache</a> <a href="https://github.com/planetis-m/dokime/blob/036352d9d77a8fc3d12881f32df3716548ff8863/src/dokime/private/cacheio.nim#L50">Source ↗</a></div>
+        <div><a href="#s-a4849da45962">readCache</a> <a href="https://github.com/planetis-m/dokime/blob/a26f8f880e5116b3186c5f3e53271c5c3cf9eabf/src/dokime/private/cacheio.nim#L50">Source ↗</a></div>
         <pre><code><span class="hljs-keyword">proc</span> readCache(sql: <span class="hljs-type">string</span>): <span class="hljs-type">Result</span>[<span class="hljs-type">SqlMeta</span>, <span class="hljs-type">string</span>]</code></pre>
         
       </div></section>
@@ -132,7 +132,7 @@
     </main>
     <footer>
       <div class="wrap footer-inner">
-        <span>Index updated 2027-01-01 06:56 UTC</span>
+        <span>Index updated 2027-01-02 06:17 UTC</span>
         <a href="/packages/">All packages</a>
         <a href="/categories/">Categories</a>
         <a href="/author/">Owners</a>

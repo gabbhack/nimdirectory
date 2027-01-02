@@ -2,7 +2,7 @@
 
 > Monocypher E2EE, Hashing, Password Hashing, Sealing and Key Exchange
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/e2ee.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/e2ee.html)
 
 [Repository](https://github.com/openpeeps/e2ee) · [Manifest](https://github.com/openpeeps/e2ee/blob/HEAD/e2ee.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | Selected | — | >= 2.0.0 | MIT | 2026-09-29 | 0
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #monocypher | — | >= 2.2.10 | MIT | 2026-12-31 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #monocypher | — | >= 2.2.10 | MIT | 2026-12-31 | 14
 [monocypher](https://nimble.eu.org/pkg/monocypher.md) | #monocypher | — | — | MIT | 2026-12-20 | 3
 [nimword](https://nimble.eu.org/pkg/nimword.md) | #password | — | >= 1.6.10 | MIT | 2024-10-28 | 0
 

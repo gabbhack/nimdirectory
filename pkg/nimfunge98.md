@@ -2,7 +2,7 @@
 
 > A Funge-98 interpreter written in nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimfunge98.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimfunge98.html)
 
 [Repository](https://git.adyxax.org/adyxax/nimfunge98)
 

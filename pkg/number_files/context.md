@@ -2,7 +2,7 @@
 
 > Command to add counter suffix/prefix to a list of files.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/number_files.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/number_files.html)
 
 [Repository](https://github.com/Araq/number_files)
 

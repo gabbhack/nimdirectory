@@ -2,7 +2,7 @@
 
 > A client for the Pwned passwords API.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pwned.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pwned.html)
 
 [Repository](https://github.com/dom96/pwned) · [Manifest](https://github.com/dom96/pwned/blob/HEAD/pwned.nimble)
 

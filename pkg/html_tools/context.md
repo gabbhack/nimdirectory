@@ -2,7 +2,7 @@
 
 > HTML5 Tools for Nim, all Templates, No CSS, No Libs, No JS Framework
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/html_tools.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/html_tools.html)
 
 [Repository](https://github.com/juancarlospaco/nim-html-tools) · [Manifest](https://github.com/juancarlospaco/nim-html-tools/blob/HEAD/html_tools.nimble)
 

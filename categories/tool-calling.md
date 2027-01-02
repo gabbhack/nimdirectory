@@ -1,7 +1,7 @@
 # tool-calling packages
 
-1 packages · 1 active GitHub repositories in 90 days · 2027-01-01 UTC
+1 packages · 1 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
-- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.22.0 · Nim >= 1.6.0
+- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.23.0 · Nim >= 1.6.0

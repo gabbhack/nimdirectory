@@ -2,7 +2,7 @@
 
 > Nim library to fetch weather using wttr.in
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bttrwttrin.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bttrwttrin.html)
 
 [Repository](https://github.com/nirokay/bttrwttrin) · [Manifest](https://github.com/nirokay/bttrwttrin/blob/HEAD/bttrwttrin.nimble) · [External documentation](https://nirokay.github.io/nim-docs/bttrwttrin/bttrwttrin.html)
 

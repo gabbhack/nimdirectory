@@ -2,7 +2,7 @@
 
 > View and set the metadata for audio files
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/meta.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/meta.html)
 
 [Repository](https://github.com/micycle8778/meta) · [Manifest](https://github.com/micycle8778/meta/blob/HEAD/meta.nimble)
 

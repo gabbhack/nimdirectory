@@ -2,7 +2,7 @@
 
 > like {.since.} in std/sugar but for custom versions and is nimdoc friendly
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/since_version.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/since_version.html)
 
 [Repository](https://github.com/nimpylib/since_version) · [Manifest](https://github.com/nimpylib/since_version/blob/HEAD/since_version.nimble) · [External documentation](https://since-version.nimpylib.org/)
 

@@ -2,7 +2,7 @@
 
 > Sparsets for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sparseset.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sparseset.html)
 
 [Repository](https://github.com/planetis-m/sparseset) · [Manifest](https://github.com/planetis-m/sparseset/blob/HEAD/sparseset.nimble)
 

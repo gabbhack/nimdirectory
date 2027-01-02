@@ -2,7 +2,7 @@
 
 > a high performance SQL file parser
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/parsesql.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/parsesql.html)
 
 [Repository](https://github.com/nim-lang/parsesql) · [Manifest](https://github.com/nim-lang/parsesql/blob/HEAD/parsesql.nimble)
 

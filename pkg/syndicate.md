@@ -2,7 +2,7 @@
 
 > Syndicated actors for conversational concurrency
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/syndicate.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/syndicate.html)
 
 [Repository](https://git.syndicate-lang.org/ehmry/syndicate-nim) · [Website](https://syndicate-lang.org/)
 

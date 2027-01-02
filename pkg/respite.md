@@ -2,7 +2,7 @@
 
 > Redis protocol backed by SQLite
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/respite.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/respite.html)
 
 **Archived repository.**
 

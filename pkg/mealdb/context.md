@@ -2,7 +2,7 @@
 
 > TheMealDB API client
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mealdb.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mealdb.html)
 
 [Repository](https://github.com/thechampagne/mealdb-nim) · [Manifest](https://github.com/thechampagne/mealdb-nim/blob/HEAD/mealdb.nimble)
 

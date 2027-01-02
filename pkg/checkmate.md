@@ -2,7 +2,7 @@
 
 > A jest-like test runner for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/checkmate.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/checkmate.html)
 
 [Repository](https://github.com/cryo2010/nim-checkmate) · [Manifest](https://github.com/cryo2010/nim-checkmate/blob/HEAD/checkmate.nimble)
 

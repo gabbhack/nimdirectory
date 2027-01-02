@@ -2,7 +2,7 @@
 
 > libcoap C library wrapped in Nim with full async integration
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/coap.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/coap.html)
 
 [Repository](https://github.com/PMunch/libcoap) · [Manifest](https://github.com/PMunch/libcoap/blob/HEAD/coap.nimble)
 

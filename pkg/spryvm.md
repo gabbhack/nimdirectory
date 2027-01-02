@@ -2,7 +2,7 @@
 
 > Homoiconic dynamic language interpreter in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/spryvm.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/spryvm.html)
 
 [Repository](https://github.com/gokr/spryvm) · [Manifest](https://github.com/gokr/spryvm/blob/HEAD/spryvm.nimble)
 

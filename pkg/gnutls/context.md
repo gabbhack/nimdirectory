@@ -2,7 +2,7 @@
 
 > GnuTLS wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gnutls.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/gnutls.html)
 
 [Repository](https://github.com/FedericoCeratto/nim-gnutls) · [Manifest](https://github.com/FedericoCeratto/nim-gnutls/blob/HEAD/gnutls.nimble)
 

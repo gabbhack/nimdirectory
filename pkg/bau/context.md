@@ -2,7 +2,7 @@
 
 > A modern build tool for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bau.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bau.html)
 
 [Repository](https://github.com/bitstormFA/bau) · [Manifest](https://github.com/bitstormFA/bau/blob/HEAD/bau.nimble)
 

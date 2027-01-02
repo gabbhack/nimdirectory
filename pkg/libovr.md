@@ -2,7 +2,7 @@
 
 > Nim bindings for libOVR (Oculus Rift)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libovr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libovr.html)
 
 [Repository](https://github.com/bluenote10/nim-ovr) · [Manifest](https://github.com/bluenote10/nim-ovr/blob/HEAD/libovr.nimble)
 

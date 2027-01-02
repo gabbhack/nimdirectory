@@ -2,7 +2,7 @@
 
 > Openai API client For Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/openaiClient.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/openaiClient.html)
 
 [Repository](https://github.com/Uzo2005/openai) · [Manifest](https://github.com/Uzo2005/openai/blob/HEAD/openaiClient.nimble)
 

@@ -2,7 +2,7 @@
 
 > libffi wrapper for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libffi.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libffi.html)
 
 [Repository](https://github.com/Araq/libffi) · [Manifest](https://github.com/Araq/libffi/blob/HEAD/libffi.nimble)
 

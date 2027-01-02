@@ -2,7 +2,7 @@
 
 > File-based unit testing system
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/testify.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/testify.html)
 
 [Repository](https://github.com/sealmove/testify) · [Manifest](https://github.com/sealmove/testify/blob/HEAD/testify.nimble)
 

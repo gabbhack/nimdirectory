@@ -2,7 +2,7 @@
 
 > Code writer for Cirru syntax
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cirru_writer.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cirru_writer.html)
 
 [Repository](https://github.com/Cirru/writer.nim) · [Manifest](https://github.com/Cirru/writer.nim/blob/HEAD/cirru_writer.nimble)
 

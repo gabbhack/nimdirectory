@@ -2,7 +2,7 @@
 
 > wraps GTK+ or Windows' open file dialogs
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dialogs.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dialogs.html)
 
 [Repository](https://github.com/nim-lang/dialogs) · [Manifest](https://github.com/nim-lang/dialogs/blob/HEAD/dialogs.nimble)
 

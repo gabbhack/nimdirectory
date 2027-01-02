@@ -2,7 +2,7 @@
 
 > Bindings for the Music Player Daemon C client library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libmpdclient.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libmpdclient.html)
 
 [Repository](https://github.com/Lompik/libmpdclient.nim) · [Manifest](https://github.com/Lompik/libmpdclient.nim/blob/HEAD/libmpdclient.nimble) · [Website](https://github.com/lompik/libmpdclient.nim)
 

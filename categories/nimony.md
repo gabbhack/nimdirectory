@@ -1,18 +1,19 @@
 # nimony packages
 
-40 packages · 34 active GitHub repositories in 90 days · 2027-01-01 UTC
+126 packages · 120 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
 - [nimony\~planetis-m\~dokime](https://nimble.eu.org/pkg/nimony~planetis-m~dokime.md): Compile-time validated SQL for Nimony (Nimony)
 - [nimony\~planetis-m\~smartcli](https://nimble.eu.org/pkg/nimony~planetis-m~smartcli.md): smartcli turns a help text block into a small CLI parser and a typed options object. (Nimony)
 - [nimony\~planetis-m\~tsuru](https://nimble.eu.org/pkg/nimony~planetis-m~tsuru.md): WebSocket and HTTP/1.1 clients for Nimony, with passive I/O, verified TLS, deadlines and streaming responses. (Nimony)
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.1 · Nim >= 2.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.2 · Nim >= 2.4.0
 - [nimony\~aoughwl\~css](https://nimble.eu.org/pkg/nimony~aoughwl~css.md): A CSS engine for nimony / Nim 3.0: MDN-typed validation of values, selectors and at-rules, a whole-stylesheet linter, selector matching, the cascade with computed values (var(), layers, @media, nesti… (Nimony)
 - [nimony\~gabbhack\~simdfony](https://nimble.eu.org/pkg/nimony~gabbhack~simdfony.md): Portable, type-checked SIMD kernels for Nimony (Nim 3) (Nimony)
 - [nimony\~nim-nation\~siphon](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.md): Typed SQL, schema, migrations and seeders for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~stratus](https://nimble.eu.org/pkg/nimony~nim-nation~stratus.md): Nimony backend framework (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~vessel](https://nimble.eu.org/pkg/nimony~nim-nation~vessel.md): Typed dependency injection for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nimcrates\~staticassertions](https://nimble.eu.org/pkg/nimony~nimcrates~staticassertions.md): Nimony port of Rust's static\_assertions crate: Compile-time assertions to ensure that invariants are met (Nimony) · Nim >= 2.0.0
 - [wisp](https://nimble.eu.org/pkg/wisp.md): Native compiled GUI library for Nimony (Nim 3) 6.0.0+: declarative widgets, constraint layout, UTF-8 text, OpenGL/Vulkan/CPU 2D/3D rendering over Wayland, X11, Win32 and Cocoa. Zero SDL2. (Nimony) · stable v0.1.0
 - [nimony\~aoughwl\~aowlui](https://nimble.eu.org/pkg/nimony~aoughwl~aowlui.md): The aoughwl/ui component pack, authored in .aowl: a themed UI kit (button, card, dialog, toast, tabs, meter, ...) built on the web: DSL, with token theming (renderTheme), scoped component styles (ren… (Nimony)
 - [nimony\~aoughwl\~compress](https://nimble.eu.org/pkg/nimony~aoughwl~compress.md): One-shot gzip / brotli / zstd compression codecs for the aoughwl stack — encode/decode feeding the net and HTTP layers. (Nimony)
@@ -44,3 +45,88 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimony\~nim-nation\~tide](https://nimble.eu.org/pkg/nimony~nim-nation~tide.md): Result composition helpers for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~tome](https://nimble.eu.org/pkg/nimony~nim-nation~tome.md): TOML 1.0 parser, writer and typed codec for Nimony (Nimony) · Nim >= 0.6.5
 - [nimony\~nim-nation\~yurt](https://nimble.eu.org/pkg/nimony~nim-nation~yurt.md): YAML 1.2 subset parser, writer and typed codec for Nimony (Nimony) · Nim >= 0.6.5
+- [nimony\~nimcrates\~adler32](https://nimble.eu.org/pkg/nimony~nimcrates~adler32.md): Nimony port of Rust's adler crate: A clean-room implementation of the Adler-32 checksum (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~ahocorasick](https://nimble.eu.org/pkg/nimony~nimcrates~ahocorasick.md): Nimony port of Rust's aho-corasick crate: Fast multiple substring searching (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~arcswap](https://nimble.eu.org/pkg/nimony~nimcrates~arcswap.md): Nimony port of Rust's arc-swap crate: Atomically swappable Arc (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~arraydeque](https://nimble.eu.org/pkg/nimony~nimcrates~arraydeque.md): Nimony port of Rust's arraydeque crate: A ring buffer with a fixed capacity, which can be stored on the stack (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~arrayvec](https://nimble.eu.org/pkg/nimony~nimcrates~arrayvec.md): Nimony port of Rust's arrayvec crate: A vector with fixed capacity, backed by an array (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~ascii](https://nimble.eu.org/pkg/nimony~nimcrates~ascii.md): Nimony port of Rust's ascii crate: ASCII-only equivalents to char, str and String (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~base58](https://nimble.eu.org/pkg/nimony~nimcrates~base58.md): Nimony port of Rust's bs58 crate: Another Base58 codec implementation (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~bech32](https://nimble.eu.org/pkg/nimony~nimcrates~bech32.md): Nimony port of Rust's bech32 crate: Encodes and decodes the Bech32 and Bech32m formats (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~bigint](https://nimble.eu.org/pkg/nimony~nimcrates~bigint.md): Nimony port of Rust's num-bigint crate: Big integer implementation (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~bitflags](https://nimble.eu.org/pkg/nimony~nimcrates~bitflags.md): Nimony port of Rust's bitflags crate: A macro to generate structures which behave like bitflags (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~bytemuck](https://nimble.eu.org/pkg/nimony~nimcrates~bytemuck.md): Nimony port of Rust's bytemuck crate: A crate for mucking around with piles of bytes (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~byteorder](https://nimble.eu.org/pkg/nimony~nimcrates~byteorder.md): Nimony port of Rust's byteorder crate: Library for reading/writing numbers in big-endian and little-endian (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~crc16](https://nimble.eu.org/pkg/nimony~nimcrates~crc16.md): Nimony port of Rust's crc crate: Implementation of CRC with support of various standards (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~crc32fast](https://nimble.eu.org/pkg/nimony~nimcrates~crc32fast.md): Nimony port of Rust's crc32fast crate: Fast CRC32 (IEEE) checksum computation (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~crossbeamutils](https://nimble.eu.org/pkg/nimony~nimcrates~crossbeamutils.md): Nimony port of Rust's crossbeam-utils crate: Utilities for concurrent programming (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~csv](https://nimble.eu.org/pkg/nimony~nimcrates~csv.md): Nimony port of Rust's csv crate: Fast CSV parsing with support for serde (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~ctcodecs](https://nimble.eu.org/pkg/nimony~nimcrates~ctcodecs.md): Nimony port of Rust's ct-codecs crate: Constant-time Base64, Base32 and hex encoding and decoding (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~datetime](https://nimble.eu.org/pkg/nimony~nimcrates~datetime.md): Nimony port of Rust's time crate: Date and time library (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~decimal](https://nimble.eu.org/pkg/nimony~nimcrates~decimal.md): Nimony port of Rust's rust\_decimal crate: Decimal number implementation for financial and fixed-precision math (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~derivemore](https://nimble.eu.org/pkg/nimony~nimcrates~derivemore.md): Nimony port of Rust's derive\_more crate: Adds #\[derive(x)\] macros for more traits (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~dotenv](https://nimble.eu.org/pkg/nimony~nimcrates~dotenv.md): Nimony port of Rust's dotenv crate: A dotenv implementation (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~either](https://nimble.eu.org/pkg/nimony~nimcrates~either.md): Nimony port of Rust's either crate: The enum Either with variants Left and Right is a general purpose sum type with two cases (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~fallibleiterator](https://nimble.eu.org/pkg/nimony~nimcrates~fallibleiterator.md): Nimony port of Rust's fallible-iterator crate: Fallible iterator traits (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~fastrand](https://nimble.eu.org/pkg/nimony~nimcrates~fastrand.md): Nimony port of Rust's fastrand crate: A simple and fast random number generator (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~fixedbitset](https://nimble.eu.org/pkg/nimony~nimcrates~fixedbitset.md): Nimony port of Rust's fixedbitset crate: A simple bitset collection (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~fnv](https://nimble.eu.org/pkg/nimony~nimcrates~fnv.md): Nimony port of Rust's fnv crate: Fowler–Noll–Vo hash function (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~fserr](https://nimble.eu.org/pkg/nimony~nimcrates~fserr.md): Nimony port of Rust's fs-err crate: Drop-in replacement for std::fs with more helpful error messages (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~fxhash](https://nimble.eu.org/pkg/nimony~nimcrates~fxhash.md): Nimony port of Rust's rustc-hash crate: A speedy non-cryptographic hash (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~getrandom](https://nimble.eu.org/pkg/nimony~nimcrates~getrandom.md): Nimony port of Rust's getrandom crate: A small cross-platform library for retrieving random data from system source (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~glob](https://nimble.eu.org/pkg/nimony~nimcrates~glob.md): Nimony port of Rust's glob crate: Support for matching file paths against Unix shell style patterns (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~globset](https://nimble.eu.org/pkg/nimony~nimcrates~globset.md): Nimony port of Rust's globset crate: Cross-platform single glob and glob set matching (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~heck](https://nimble.eu.org/pkg/nimony~nimcrates~heck.md): Nimony port of Rust's heck crate: heck is a case conversion library (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~httparse](https://nimble.eu.org/pkg/nimony~nimcrates~httparse.md): Nimony port of Rust's httparse crate: A tiny, safe, speedy, zero-copy HTTP/1.x parser (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~httptypes](https://nimble.eu.org/pkg/nimony~nimcrates~httptypes.md): Nimony port of Rust's http crate: A set of types for representing HTTP requests and responses (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~humansize](https://nimble.eu.org/pkg/nimony~nimcrates~humansize.md): Nimony port of Rust's humansize crate: A configurable crate to easily represent sizes in a human-readable format (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~humantime](https://nimble.eu.org/pkg/nimony~nimcrates~humantime.md): Nimony port of Rust's humantime crate: A parser and formatter for std::time::{Duration, SystemTime} (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~indexmap](https://nimble.eu.org/pkg/nimony~nimcrates~indexmap.md): Nimony port of Rust's indexmap crate: A hash table with consistent order and fast iteration (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~ipcidr](https://nimble.eu.org/pkg/nimony~nimcrates~ipcidr.md): Nimony port of Rust's cidr crate: IP network and IP host within network types (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~itertools](https://nimble.eu.org/pkg/nimony~nimcrates~itertools.md): Nimony port of Rust's itertools crate: Extra iterator adaptors, functions and macros (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~itoa](https://nimble.eu.org/pkg/nimony~nimcrates~itoa.md): Nimony port of Rust's itoa crate: Fast integer primitive to string conversion (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~lexopt](https://nimble.eu.org/pkg/nimony~nimcrates~lexopt.md): Nimony port of Rust's lexopt crate: Minimalist pedantic command line parser (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~matchit](https://nimble.eu.org/pkg/nimony~nimcrates~matchit.md): Nimony port of Rust's matchit crate: A high performance, zero-copy URL router (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~memchr](https://nimble.eu.org/pkg/nimony~nimcrates~memchr.md): Nimony port of Rust's memchr crate: Fast search for one, two or three bytes, and for substrings (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~mime](https://nimble.eu.org/pkg/nimony~nimcrates~mime.md): Nimony port of Rust's mime crate: Strongly Typed Mimes (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~minizoxide](https://nimble.eu.org/pkg/nimony~nimcrates~minizoxide.md): Nimony port of Rust's miniz\_oxide crate: DEFLATE compression and decompression library based on miniz (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~msgpack](https://nimble.eu.org/pkg/nimony~nimcrates~msgpack.md): Nimony port of Rust's rmp crate: MessagePack serialization primitives (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~multimap](https://nimble.eu.org/pkg/nimony~nimcrates~multimap.md): Nimony port of Rust's multimap crate: A multimap implementation (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~nomcombinators](https://nimble.eu.org/pkg/nimony~nimcrates~nomcombinators.md): Nimony port of Rust's nom crate: A byte-oriented, zero-copy, parser combinators library (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~oncecell](https://nimble.eu.org/pkg/nimony~nimcrates~oncecell.md): Nimony port of Rust's once\_cell crate: Single assignment cells and lazy values (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~orderedfloat](https://nimble.eu.org/pkg/nimony~nimcrates~orderedfloat.md): Nimony port of Rust's ordered-float crate: Wrappers for total ordering on floats (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~parkinglot](https://nimble.eu.org/pkg/nimony~nimcrates~parkinglot.md): Nimony port of Rust's parking\_lot crate: More compact and efficient implementations of the standard synchronization primitives (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~patch](https://nimble.eu.org/pkg/nimony~nimcrates~patch.md): Nimony port of Rust's patch crate: Parse patches in the unified diff format (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~percentencoding](https://nimble.eu.org/pkg/nimony~nimcrates~percentencoding.md): Nimony port of Rust's percent-encoding crate: Percent encoding and decoding (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~petgraph](https://nimble.eu.org/pkg/nimony~nimcrates~petgraph.md): Nimony port of Rust's petgraph crate: Graph data structure library (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~picoargs](https://nimble.eu.org/pkg/nimony~nimcrates~picoargs.md): Nimony port of Rust's pico-args crate: An ultra simple CLI arguments parser (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~punycode](https://nimble.eu.org/pkg/nimony~nimcrates~punycode.md): Nimony port of Rust's punycode crate: Functions to decode and encode Punycode (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~qrcode](https://nimble.eu.org/pkg/nimony~nimcrates~qrcode.md): Nimony port of Rust's qrcode crate: QR code encoder (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~regexlite](https://nimble.eu.org/pkg/nimony~nimcrates~regexlite.md): Nimony port of Rust's regex-lite crate: A lightweight regex engine that optimizes for binary size and compilation time (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~ryu](https://nimble.eu.org/pkg/nimony~nimcrates~ryu.md): Nimony port of Rust's ryu crate: Fast floating point to string conversion (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~scopeguard](https://nimble.eu.org/pkg/nimony~nimcrates~scopeguard.md): Nimony port of Rust's scopeguard crate: A RAII scope guard that runs a closure when it goes out of scope (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~semver](https://nimble.eu.org/pkg/nimony~nimcrates~semver.md): Nimony port of Rust's semver crate: Parser and evaluator for Cargo's flavor of Semantic Versioning (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~shlex](https://nimble.eu.org/pkg/nimony~nimcrates~shlex.md): Nimony port of Rust's shlex crate: Split a string into shell words, like Python's shlex (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~similar](https://nimble.eu.org/pkg/nimony~nimcrates~similar.md): Nimony port of Rust's similar crate: A diff library (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~slab](https://nimble.eu.org/pkg/nimony~nimcrates~slab.md): Nimony port of Rust's slab crate: Pre-allocated storage for a uniform data type (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~slotmap](https://nimble.eu.org/pkg/nimony~nimcrates~slotmap.md): Nimony port of Rust's slotmap crate: Slotmap data structure (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~smallstr](https://nimble.eu.org/pkg/nimony~nimcrates~smallstr.md): Nimony port of Rust's smallstr crate: String-like container based on smallvec (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~smallvec](https://nimble.eu.org/pkg/nimony~nimcrates~smallvec.md): Nimony port of Rust's smallvec crate: Small-vector optimization: store a few items inline before spilling to the heap (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~strsim](https://nimble.eu.org/pkg/nimony~nimcrates~strsim.md): Nimony port of Rust's strsim crate: String similarity metrics: Hamming, Levenshtein, Jaro-Winkler and more (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~strum](https://nimble.eu.org/pkg/nimony~nimcrates~strum.md): Nimony port of Rust's strum crate: Helpful macros for working with enums and strings (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~textwrap](https://nimble.eu.org/pkg/nimony~nimcrates~textwrap.md): Nimony port of Rust's textwrap crate: Word wrapping, indenting and dedenting of strings (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~tini](https://nimble.eu.org/pkg/nimony~nimcrates~tini.md): Nimony port of Rust's tini crate: A tiny ini parsing library (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~tinyjson](https://nimble.eu.org/pkg/nimony~nimcrates~tinyjson.md): Nimony port of Rust's tinyjson crate: Tiny simple JSON parser/generator (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~tinytemplate](https://nimble.eu.org/pkg/nimony~nimcrates~tinytemplate.md): Nimony port of Rust's tinytemplate crate: Simple, lightweight template engine (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~tinyvec](https://nimble.eu.org/pkg/nimony~nimcrates~tinyvec.md): Nimony port of Rust's tinyvec crate: Safe vec-like data structures with inline storage (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~toml](https://nimble.eu.org/pkg/nimony~nimcrates~toml.md): Nimony port of Rust's toml crate: A native encoder and decoder of TOML documents (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~tungstenite](https://nimble.eu.org/pkg/nimony~nimcrates~tungstenite.md): Nimony port of Rust's tungstenite crate: Lightweight stream-based WebSocket implementation (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~uint128](https://nimble.eu.org/pkg/nimony~nimcrates~uint128.md): Nimony port of Rust's uint crate: Large fixed-size integer arithmetic (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~ulid](https://nimble.eu.org/pkg/nimony~nimcrates~ulid.md): Nimony port of Rust's ulid crate: a Universally Unique Lexicographically Sortable Identifier implementation (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~unicodebidi](https://nimble.eu.org/pkg/nimony~nimcrates~unicodebidi.md): Nimony port of Rust's unicode-bidi crate: Implementation of the Unicode Bidirectional Algorithm (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~unicodenormalization](https://nimble.eu.org/pkg/nimony~nimcrates~unicodenormalization.md): Nimony port of Rust's unicode-normalization crate: Unicode normalization forms NFC, NFD, NFKC and NFKD (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~unicodesegmentation](https://nimble.eu.org/pkg/nimony~nimcrates~unicodesegmentation.md): Nimony port of Rust's unicode-segmentation crate: Grapheme cluster, word and sentence boundaries per Unicode (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~unicodewidth](https://nimble.eu.org/pkg/nimony~nimcrates~unicodewidth.md): Nimony port of Rust's unicode-width crate: Displayed width of characters and strings per Unicode Standard Annex #11 (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~url](https://nimble.eu.org/pkg/nimony~nimcrates~url.md): Nimony port of Rust's url crate: URL library, based on the WHATWG URL Standard (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~uuid](https://nimble.eu.org/pkg/nimony~nimcrates~uuid.md): Nimony port of Rust's uuid crate: A library to generate and parse UUIDs (Nimony) · Nim >= 2.0.0
+- [nimony\~nimcrates\~xxhash](https://nimble.eu.org/pkg/nimony~nimcrates~xxhash.md): Nimony port of Rust's twox-hash crate: An implementation of the XXHash and XXH3 algorithms (Nimony) · Nim >= 2.0.0

@@ -2,7 +2,7 @@
 
 > WebDAV, CalDAV/CardDAV server and client. Powered by PowPow
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ndav.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ndav.html)
 
 [Repository](https://github.com/nimbase/ndav) · [Manifest](https://github.com/nimbase/ndav/blob/HEAD/ndav.nimble) · [Website](https://github.com/nimbase/webdav)
 

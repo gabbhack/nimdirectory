@@ -2,7 +2,7 @@
 
 > Cloudbet Virtual Crypto Casino API Client
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cloudbet.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cloudbet.html)
 
 [Repository](https://github.com/juancarlospaco/cloudbet) · [Manifest](https://github.com/juancarlospaco/cloudbet/blob/HEAD/cloudbet.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cloudbet](https://nimble.eu.org/pkg/cloudbet.md) | Selected | — | >= 1.6.0 | MIT | 2025-12-16 | 0
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #crypto | — | >= 2.2.10 | MIT | 2026-12-31 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #crypto | — | >= 2.2.10 | MIT | 2026-12-31 | 14
 [tradingview](https://nimble.eu.org/pkg/tradingview.md) | #crypto | — | >= 1.6.0 | MIT | 2026-11-10 | 0
 [proven](https://nimble.eu.org/pkg/proven.md) | #crypto | v1.0.0 | >= 2.0.0 | PMPL-1.0 | 2026-12-29 | 0
 

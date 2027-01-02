@@ -2,7 +2,7 @@
 
 > Vimeo extractor
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/vimeo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/vimeo.html)
 
 [Repository](https://github.com/thisago/vimeo) · [Manifest](https://github.com/thisago/vimeo/blob/HEAD/vimeo.nimble)
 

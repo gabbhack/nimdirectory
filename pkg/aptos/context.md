@@ -2,7 +2,7 @@
 
 > aptos library for nim lang
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/aptos.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/aptos.html)
 
 [Repository](https://github.com/C-NERD/nimAptos)
 

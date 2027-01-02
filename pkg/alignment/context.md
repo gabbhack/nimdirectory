@@ -2,7 +2,7 @@
 
 > alignment is a library to align strings.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/alignment.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/alignment.html)
 
 [Repository](https://github.com/jiro4989/alignment) · [Manifest](https://github.com/jiro4989/alignment/blob/HEAD/alignment.nimble)
 

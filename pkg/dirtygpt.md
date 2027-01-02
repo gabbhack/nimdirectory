@@ -2,7 +2,7 @@
 
 > A dirty and free way to use ChatGPT in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dirtygpt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dirtygpt.html)
 
 **Archived repository.**
 

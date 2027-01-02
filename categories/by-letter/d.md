@@ -215,7 +215,7 @@
 - [documentation](https://nimble.eu.org/categories/documentation.md): 9 packages
 - [documentation generation](https://nimble.eu.org/categories/x~ce5019108cc2c87ce977.md): 1 packages
 - [documents](https://nimble.eu.org/categories/documents.md): 2 packages
-- [docx](https://nimble.eu.org/categories/docx.md): 4 packages
+- [docx](https://nimble.eu.org/categories/docx.md): 5 packages
 - [docx-files](https://nimble.eu.org/categories/docx-files.md): 1 packages
 - [dod](https://nimble.eu.org/categories/dod.md): 1 packages
 - [dog](https://nimble.eu.org/categories/dog.md): 1 packages

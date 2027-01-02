@@ -2,7 +2,7 @@
 
 > a general ast pattern matching library with a focus on correctness and good error messages
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ast_pattern_matching.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ast_pattern_matching.html)
 
 [Repository](https://github.com/nim-lang/ast-pattern-matching) · [Manifest](https://github.com/nim-lang/ast-pattern-matching/blob/HEAD/ast_pattern_matching.nimble)
 
@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ast\_pattern\_matching](https://nimble.eu.org/pkg/ast_pattern_matching.md) | Selected | — | >= 0.18.1 | MIT | 2022-10-10 | 5
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [nuance](https://nimble.eu.org/pkg/nuance.md) | #ast | — | >= 1.6.12 | MIT | 2026-04-10 | 0
 [holo\_match](https://nimble.eu.org/pkg/holo_match.md) | #macros | v0.9.0 | >= 1.0.0 | MIT | 2026-04-10 | 0
 

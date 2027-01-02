@@ -2,7 +2,7 @@
 
 > Obsolete - please use egl instead!
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/io-egl.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/io-egl.html)
 
 [Repository](https://github.com/nimious/egl) · [Manifest](https://github.com/nimious/egl/blob/HEAD/egl.nimble) · [Website](https://github.com/nimious/io-egl)
 

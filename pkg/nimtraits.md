@@ -2,7 +2,7 @@
 
 > Trait system for nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimtraits.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimtraits.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Cap'n Proto implementation for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/capnp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/capnp.html)
 
 [Repository](https://github.com/zielmicha/capnp.nim) · [Manifest](https://github.com/zielmicha/capnp.nim/blob/HEAD/capnp.nimble)
 

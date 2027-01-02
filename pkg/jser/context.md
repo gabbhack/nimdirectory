@@ -2,7 +2,7 @@
 
 > json de/serializer for tuples and more
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jser.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jser.html)
 
 [Repository](https://github.com/niv/jser.nim) · [Manifest](https://github.com/niv/jser.nim/blob/HEAD/jser.nimble)
 

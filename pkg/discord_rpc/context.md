@@ -2,7 +2,7 @@
 
 > Discord RPC/Rich Presence client
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/discord_rpc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/discord_rpc.html)
 
 [Repository](https://github.com/SolitudeSF/discord_rpc) · [Manifest](https://github.com/SolitudeSF/discord_rpc/blob/HEAD/discord_rpc.nimble)
 

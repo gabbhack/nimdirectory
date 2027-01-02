@@ -2,7 +2,7 @@
 
 > This package allows you to determine the running version of the Windows operating system.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/winversion.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/winversion.html)
 
 [Repository](https://github.com/rockcavera/winversion) · [Manifest](https://github.com/rockcavera/winversion/blob/HEAD/winversion.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [winversion](https://nimble.eu.org/pkg/winversion.md) | Selected | v0.1.3 | >= 1.2.0 | MIT | 2023-01-17 | 0
-[semver](https://nimble.eu.org/pkg/semver.md) | #version | v1.2.3 | >= 1.0.0 | BSD-3-Clause | 2024-10-04 | 13
+[semver](https://nimble.eu.org/pkg/semver.md) | #version | v1.2.3 | >= 1.0.0 | BSD-3-Clause | 2024-10-04 | 12
 [winim](https://nimble.eu.org/pkg/winim.md) | #windows | — | >= 2.0.0 | MIT | 2026-08-31 | 20
 [uirelays](https://nimble.eu.org/pkg/uirelays.md) | #windows | — | >= 2.0.0 | MIT | 2026-12-29 | 0
 

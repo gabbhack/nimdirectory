@@ -2,7 +2,7 @@
 
 > 🍕🍺 emoji support for Nim 👑 and the world 🌍
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimoji.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimoji.html)
 
 [Repository](https://github.com/pietroppeter/nimoji) · [Manifest](https://github.com/pietroppeter/nimoji/blob/HEAD/nimoji.nimble)
 

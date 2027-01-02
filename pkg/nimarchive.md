@@ -2,7 +2,7 @@
 
 > libarchive wrapper for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimarchive.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimarchive.html)
 
 [Repository](https://github.com/genotrance/nimarchive) · [Manifest](https://github.com/genotrance/nimarchive/blob/HEAD/nimarchive.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimarchive](https://nimble.eu.org/pkg/nimarchive.md) | Selected | — | — | MIT | 2020-10-21 | 0
-[archive](https://nimble.eu.org/pkg/archive.md) | #zip | — | >= 2.2.10 | MIT | 2026-12-23 | 5
+[archive](https://nimble.eu.org/pkg/archive.md) | #zip | — | >= 2.2.10 | MIT | 2026-12-23 | 4
 [untar](https://nimble.eu.org/pkg/untar.md) | #tar | — | >= 0.16.0 | MIT | 2022-05-02 | 1
 [nim7z](https://nimble.eu.org/pkg/nim7z.md) | #7z | — | — | MIT | 2020-01-31 | 0
 

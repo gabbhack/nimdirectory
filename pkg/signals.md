@@ -2,7 +2,7 @@
 
 > Signals/slots library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/signals.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/signals.html)
 
 [Repository](https://github.com/fowlmouth/signals.nim) · [Manifest](https://github.com/fowlmouth/signals.nim/blob/HEAD/signals.nimble)
 

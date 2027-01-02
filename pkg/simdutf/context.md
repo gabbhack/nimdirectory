@@ -2,7 +2,7 @@
 
 > High performance, SIMD accelerated routines for unicode and base64 processing
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/simdutf.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/simdutf.html)
 
 **Archived repository.**
 

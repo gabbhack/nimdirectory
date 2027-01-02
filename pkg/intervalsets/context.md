@@ -2,7 +2,7 @@
 
 > Set implementation of disjoint intervals
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/intervalsets.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/intervalsets.html)
 
 [Repository](https://github.com/autumngray/intervalsets) · [Manifest](https://github.com/autumngray/intervalsets/blob/HEAD/intervalsets.nimble)
 

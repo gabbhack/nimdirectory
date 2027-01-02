@@ -2,7 +2,7 @@
 
 > OpenAPI Code Generator
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/openapi.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/openapi.html)
 
 [Repository](https://github.com/disruptek/openapi) · [Manifest](https://github.com/disruptek/openapi/blob/HEAD/openapi.nimble)
 

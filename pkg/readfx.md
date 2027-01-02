@@ -2,7 +2,7 @@
 
 > FASTX parser for SeqFu (klib)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/readfx.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/readfx.html)
 
 [Repository](https://github.com/quadram-institute-bioscience/readfx) · [Manifest](https://github.com/quadram-institute-bioscience/readfx/blob/HEAD/readfx.nimble)
 
@@ -15,12 +15,12 @@ Nimble: `nimble install readfx` · Atlas: `atlas use readfx`
 - License: MIT
 - Owner: quadram-institute-bioscience
 - Author: Andreas Wilm and SeqFu team
-- Stable release: v0.9.0
-- Latest tag: v0.9.0
-- Development manifest: 0.9.0
+- Stable release: v0.10.0
+- Latest tag: v0.10.0
+- Development manifest: 0.10.0
 - Pre-release: v0.1.0
 - Requires Nim: >= 2.2.0
-- Last commit date: 2026-10-10
+- Last commit date: 2027-01-01
 - Stars: 0
 - Documentation: unavailable
 
@@ -47,7 +47,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[readfx](https://nimble.eu.org/pkg/readfx.md) | Selected | v0.9.0 | >= 2.2.0 | MIT | 2026-10-10 | 3
+[readfx](https://nimble.eu.org/pkg/readfx.md) | Selected | v0.10.0 | >= 2.2.0 | MIT | 2027-01-01 | 3
 [readfq](https://nimble.eu.org/pkg/readfq.md) | #fasta | — | >= 0.19 | MIT | 2023-06-28 | 0
 [nimbioseq](https://nimble.eu.org/pkg/nimbioseq.md) | #fasta | — | >= 0.17.2 | BSD-3-Clause | 2018-11-27 | 0
 [bio\_seq](https://nimble.eu.org/pkg/bio_seq.md) | #fasta | v0.2.4 | >= 1.6.0 | MIT | 2023-03-06 | 1

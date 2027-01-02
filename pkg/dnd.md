@@ -2,7 +2,7 @@
 
 > Drag and drop source / target
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dnd.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dnd.html)
 
 [Repository](https://github.com/adokitkat/dnd) · [Manifest](https://github.com/adokitkat/dnd/blob/HEAD/dnd.nimble)
 

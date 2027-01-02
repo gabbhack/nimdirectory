@@ -2,7 +2,7 @@
 
 > Arduino bindings for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/arduino.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/arduino.html)
 
 [Repository](https://github.com/markspanbroek/nim-arduino) · [Manifest](https://github.com/markspanbroek/nim-arduino/blob/HEAD/arduino.nimble)
 

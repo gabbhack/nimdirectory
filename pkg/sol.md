@@ -2,7 +2,7 @@
 
 > A SIMD-accelerated vector library written in C99 with Nim bindings.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sol.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sol.html)
 
 [Repository](https://github.com/davidgarland/sol)
 

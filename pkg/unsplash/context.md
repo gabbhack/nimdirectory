@@ -2,7 +2,7 @@
 
 > Unsplash API Client for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/unsplash.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/unsplash.html)
 
 [Repository](https://github.com/juancarlospaco/nim-unsplash) · [Manifest](https://github.com/juancarlospaco/nim-unsplash/blob/HEAD/unsplash.nimble)
 

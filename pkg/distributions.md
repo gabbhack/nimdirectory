@@ -2,7 +2,7 @@
 
 > Distributions is a Nim library for distributions and their functions.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/distributions.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/distributions.html)
 
 [Repository](https://github.com/ayman-albaz/distributions) · [Manifest](https://github.com/ayman-albaz/distributions/blob/HEAD/distributions.nimble)
 

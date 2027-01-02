@@ -2,7 +2,7 @@
 
 > Print-testing for nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ptest.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ptest.html)
 
 [Repository](https://github.com/treeform/ptest) · [Manifest](https://github.com/treeform/ptest/blob/HEAD/ptest.nimble)
 

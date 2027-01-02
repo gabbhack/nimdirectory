@@ -2,7 +2,7 @@
 
 > A fast, multithreaded miner for DuinoCoin
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ducominer.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ducominer.html)
 
 **Archived repository.**
 

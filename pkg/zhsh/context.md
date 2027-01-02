@@ -2,7 +2,7 @@
 
 > This module is a port of the Java implementation of the Zhang-Shasha algorithm for tree edit distance
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/zhsh.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/zhsh.html)
 
 [Repository](https://github.com/PMunch/zhangshasha) · [Manifest](https://github.com/PMunch/zhangshasha/blob/HEAD/zhsh.nimble)
 

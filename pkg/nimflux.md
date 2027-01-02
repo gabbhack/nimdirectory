@@ -2,7 +2,7 @@
 
 > InfluxDB API client library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimflux.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimflux.html)
 
 [Repository](https://github.com/tdely/nimflux) · [Manifest](https://github.com/tdely/nimflux/blob/HEAD/nimflux.nimble)
 

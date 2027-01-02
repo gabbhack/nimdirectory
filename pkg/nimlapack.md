@@ -2,7 +2,7 @@
 
 > LAPACK bindings
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimlapack.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimlapack.html)
 
 [Repository](https://github.com/SciNim/nimlapack) · [Manifest](https://github.com/SciNim/nimlapack/blob/HEAD/nimlapack.nimble) · [Website](https://github.com/andreaferretti/nimlapack)
 

@@ -2,7 +2,7 @@
 
 > Static website generation
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/baker.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/baker.html)
 
 [Repository](https://github.com/jasonrbriggs/baker) · [Manifest](https://github.com/jasonrbriggs/baker/blob/HEAD/baker.nimble)
 

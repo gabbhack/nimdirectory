@@ -2,7 +2,7 @@
 
 > Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,…
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimCEF.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimCEF.html)
 
 [Repository](https://github.com/emilianomsilva/nim-cef) · [Manifest](https://github.com/emilianomsilva/nim-cef/blob/HEAD/nimCEF.nimble)
 

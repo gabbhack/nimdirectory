@@ -2,7 +2,7 @@
 
 > Nim wrapper for the GEOS geometry engine (\`libgeos\_c\`).
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimgeos.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimgeos.html)
 
 [Repository](https://github.com/JohnMoutafis/nimgeos) · [Manifest](https://github.com/JohnMoutafis/nimgeos/blob/HEAD/nimgeos.nimble)
 

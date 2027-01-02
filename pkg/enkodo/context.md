@@ -2,7 +2,7 @@
 
 > A cross platform encyption and serialization library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/enkodo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/enkodo.html)
 
 [Repository](https://github.com/hortinstein/enkodo) · [Manifest](https://github.com/hortinstein/enkodo/blob/HEAD/enkodo.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [enkodo](https://nimble.eu.org/pkg/enkodo.md) | Selected | V0.1.9 | >= 1.0.00 | MIT | 2026-05-25 | 0
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #monocypher | — | >= 2.2.10 | MIT | 2026-12-31 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #monocypher | — | >= 2.2.10 | MIT | 2026-12-31 | 14
 [e2ee](https://nimble.eu.org/pkg/e2ee.md) | #monocypher | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 [metacall](https://nimble.eu.org/pkg/metacall.md) | #javascript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-31 | 0
 

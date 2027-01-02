@@ -2,7 +2,7 @@
 
 > Libvips - image processing library with low memory needs
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libvips.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libvips.html)
 
 [Repository](https://github.com/nimbase/libvips-nim) · [Manifest](https://github.com/nimbase/libvips-nim/blob/HEAD/libvips.nimble)
 

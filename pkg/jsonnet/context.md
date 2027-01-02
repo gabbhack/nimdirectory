@@ -2,7 +2,7 @@
 
 > Binding for Jsonnet the data templating language
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jsonnet.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jsonnet.html)
 
 [Repository](https://github.com/thechampagne/jsonnet-nim) · [Manifest](https://github.com/thechampagne/jsonnet-nim/blob/HEAD/jsonnet.nimble)
 

@@ -2,7 +2,7 @@
 
 > read & write subtitle files with sbttl
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sbttl.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sbttl.html)
 
 [Repository](https://github.com/hamidb80/sbttl) · [Manifest](https://github.com/hamidb80/sbttl/blob/HEAD/sbttl.nimble)
 

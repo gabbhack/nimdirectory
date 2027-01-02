@@ -2,7 +2,7 @@
 
 > FFI framework with custom header generation
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ffi.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ffi.html)
 
 [Repository](https://github.com/logos-messaging/nim-ffi) · [Manifest](https://github.com/logos-messaging/nim-ffi/blob/HEAD/ffi.nimble)
 

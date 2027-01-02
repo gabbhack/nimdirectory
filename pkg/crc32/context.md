@@ -2,7 +2,7 @@
 
 > CRC32, 2 proc, copied from RosettaCode.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/crc32.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/crc32.html)
 
 [Repository](https://github.com/juancarlospaco/nim-crc32) · [Manifest](https://github.com/juancarlospaco/nim-crc32/blob/HEAD/crc32.nimble)
 

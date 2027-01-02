@@ -2,7 +2,7 @@
 
 > Brainly data extractor
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/brainlyextractor.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/brainlyextractor.html)
 
 [Repository](https://github.com/thisago/brainlyextractor) · [Manifest](https://github.com/thisago/brainlyextractor/blob/HEAD/brainlyextractor.nimble)
 

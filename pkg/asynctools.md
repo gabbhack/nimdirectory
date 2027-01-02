@@ -2,7 +2,7 @@
 
 > Various asynchronous tools for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/asynctools.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/asynctools.html)
 
 [Repository](https://github.com/cheatfate/asynctools) · [Manifest](https://github.com/cheatfate/asynctools/blob/HEAD/asynctools.nimble)
 

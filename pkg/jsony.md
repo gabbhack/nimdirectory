@@ -2,7 +2,7 @@
 
 > A loose, direct to object json parser with hooks.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jsony.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jsony.html)
 
 [Repository](https://github.com/treeform/jsony) · [Manifest](https://github.com/treeform/jsony/blob/HEAD/jsony.nimble)
 

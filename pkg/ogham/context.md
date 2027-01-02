@@ -2,7 +2,7 @@
 
 > Convert Ogham inscriptions to latin text & vice versa.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ogham.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ogham.html)
 
 [Repository](https://github.com/stscoundrel/ogham-nim) · [Manifest](https://github.com/stscoundrel/ogham-nim/blob/HEAD/ogham.nimble)
 

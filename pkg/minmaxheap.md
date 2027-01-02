@@ -2,7 +2,7 @@
 
 > MinMaxHeap
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/minmaxheap.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/minmaxheap.html)
 
 [Repository](https://github.com/StefanSalewski/minmaxheap) · [Manifest](https://github.com/StefanSalewski/minmaxheap/blob/HEAD/minmaxheap.nimble) · [Website](https://github.com/stefansalewski/minmaxheap)
 

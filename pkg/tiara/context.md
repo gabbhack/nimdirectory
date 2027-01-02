@@ -2,7 +2,7 @@
 
 > Pure Nim UI component library for SSR-first applications
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tiara.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tiara.html)
 
 [Repository](https://github.com/nimmer-jp/tiara) · [Manifest](https://github.com/nimmer-jp/tiara/blob/HEAD/tiara.nimble)
 

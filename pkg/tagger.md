@@ -2,7 +2,7 @@
 
 > A library to generate xml and html tags
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tagger.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tagger.html)
 
 [Repository](https://github.com/aruZeta/tagger) · [Manifest](https://github.com/aruZeta/tagger/blob/HEAD/tagger.nimble)
 

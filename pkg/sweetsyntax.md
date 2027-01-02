@@ -2,7 +2,7 @@
 
 > A generic syntax highlighter, tokenizer, parser and AST explorer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sweetsyntax.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sweetsyntax.html)
 
 [Repository](https://github.com/openpeeps/sweetsyntax) · [Manifest](https://github.com/openpeeps/sweetsyntax/blob/HEAD/sweetsyntax.nimble)
 
@@ -31,7 +31,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
 - [openparser >= 0.3.4](https://nimble.eu.org/pkg/openparser.md)
 
-[Direct dependents: 5](https://nimble.eu.org/api/v1/packages/sweetsyntax/dependents.json)
+[Direct dependents: 4](https://nimble.eu.org/api/v1/packages/sweetsyntax/dependents.json)
 
 ## API and examples
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | Selected | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [nuance](https://nimble.eu.org/pkg/nuance.md) | #ast | — | >= 1.6.12 | MIT | 2026-04-10 | 0
 [kapsis](https://nimble.eu.org/pkg/kapsis.md) | #toolkit | — | >= 2.0.0 | MIT | 2026-12-16 | 7
 [toktok](https://nimble.eu.org/pkg/toktok.md) | generic | 0.1.1 | >= 1.4.0 | MIT | 2026-06-12 | 1

@@ -2,7 +2,7 @@
 
 > library for generating PDF files
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimPDF.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimPDF.html)
 
 [Repository](https://github.com/jangko/nimpdf) · [Manifest](https://github.com/jangko/nimpdf/blob/HEAD/nimPDF.nimble)
 

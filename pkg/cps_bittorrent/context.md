@@ -2,7 +2,7 @@
 
 > BitTorrent client with DHT, uTP, trackers and disk storage for the CPS Nim runtime
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cps_bittorrent.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cps_bittorrent.html)
 
 [Repository](https://github.com/gabearro/cps-bittorrent) · [Manifest](https://github.com/gabearro/cps-bittorrent/blob/HEAD/cps_bittorrent.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install cps_bittorrent` · Atlas: `atlas use cps_bittorrent`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v1.2.3
-- Latest tag: v1.2.3
-- Development manifest: 1.2.3
+- Stable release: v1.2.4
+- Latest tag: v1.2.4
+- Development manifest: 1.2.4
 - Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-29
+- Last commit date: 2027-01-01
 - Stars: 1
 - Documentation: unavailable
 
@@ -48,8 +48,8 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | v1.2.3 | >= 2.0.0 | MIT | 2026-12-29 | 0
-[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 1
+[cps\_bittorrent](https://nimble.eu.org/pkg/cps_bittorrent.md) | Selected | v1.2.4 | >= 2.0.0 | MIT | 2027-01-01 | 0
+[cps\_quic](https://nimble.eu.org/pkg/cps_quic.md) | #networking | v3.0.0 | >= 2.4.4 | MIT | 2027-01-01 | 1
 [cps\_irc](https://nimble.eu.org/pkg/cps_irc.md) | #networking | — | >= 2.0.0 | MIT | 2026-12-23 | 0
 [libp2pdht](https://nimble.eu.org/pkg/libp2pdht.md) | #networking | v0.6.4 | >= 2.2.4 & < 3.0.0 | Apache-2.0 | 2026-08-03 | 0
 
@@ -109,7 +109,7 @@ On macOS the linker looks in /opt/homebrew/opt/openssl@3/lib. On Linux
 install the OpenSSL development package. When embedding the engine in
 another project, use the same OpenSSL 3 defines and linker settings as
 config.nims. For a versioned dependency, use
-requires "https://github.com/gabearro/cps-bittorrent == 1.2.3".
+requires "https://github.com/gabearro/cps-bittorrent == 1.2.4".
 
 The checkout enables threads and deep copies in nim.cfg.
 For a consuming project that can form cycles, use ORC.
@@ -455,6 +455,13 @@ the rest as capacity becomes available. It remembers recently disconnected
 seeds to avoid repeating the same handshakes. Under a full connection
 budget it rotates at most one idle seed per 30 seconds, protecting active
 uploads, introductions and useful PEX contacts.
+
+On a public swarm with at least two connected PEX contacts, a seed
+gradually spaces out connection attempts to unclassified peers when
+they bring no new interest. It keeps looking and returns to normal
+pacing when a peer becomes interested or the swarm loses coverage.
+Direct requests, fresh referrals and downloads retain their usual
+connection budgets.
 
 When a seed has spare capacity but few interested peers, DHT lookups
 run more often. Repeated lookups can reuse a recent successful publication
@@ -984,12 +991,12 @@ optional external-volume sizing and reopen checks in test_storage.
 
 Client identification
 
-The engine identifies itself as NimCPS/1.2.3 in the BEP 10 handshake and
+The engine identifies itself as NimCPS/1.2.4 in the BEP 10 handshake and
 the HTTP and WebSocket tracker User-Agent. An embedding application can
-set -d:cpsBtProduct=Swell -d:cpsBtVersion=1.2.3 at build time. The
+set -d:cpsBtProduct=Swell -d:cpsBtVersion=1.2.10 at build time. The
 version is three decimal components, each encoded in one base-36 digit
 in the shared NC peer ID. The last 12 bytes are random. For example,
-1.2.3 produces the prefix -NC1230-. The prefix alone cannot distinguish
+1.2.4 produces the prefix -NC1240-. The prefix alone cannot distinguish
 Swell from another application using the library.
 
 WebTorrent

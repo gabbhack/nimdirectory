@@ -2,7 +2,7 @@
 
 > Prints a dot graph of a nim ast dumped using the \`dumpTree\` macro.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/astdot.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/astdot.html)
 
 [Repository](https://github.com/hugh-fox/astdot) · [Manifest](https://github.com/hugh-fox/astdot/blob/HEAD/astdot.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [astdot](https://nimble.eu.org/pkg/astdot.md) | Selected | — | >= 1.2.0 | MIT | 2022-09-18 | 0
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [pixie](https://nimble.eu.org/pkg/pixie.md) | #jpg | 6.1.0 | >= 2.0.0 | MIT | 2026-12-28 | 20
 [nuance](https://nimble.eu.org/pkg/nuance.md) | #ast | — | >= 1.6.12 | MIT | 2026-04-10 | 0
 

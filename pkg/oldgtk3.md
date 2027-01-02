@@ -2,7 +2,7 @@
 
 > Low level bindings for GTK3 related libraries
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/oldgtk3.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/oldgtk3.html)
 
 [Repository](https://github.com/StefanSalewski/oldgtk3) · [Manifest](https://github.com/StefanSalewski/oldgtk3/blob/HEAD/oldgtk3.nimble) · [Website](https://github.com/stefansalewski/oldgtk3)
 

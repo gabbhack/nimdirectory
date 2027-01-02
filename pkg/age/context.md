@@ -2,7 +2,7 @@
 
 > Version bumping tool.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/age.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/age.html)
 
 [Repository](https://github.com/attakei/age) · [Manifest](https://github.com/attakei/age/blob/HEAD/age.nimble) · [Website](https://age.attakei.dev/)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [age](https://nimble.eu.org/pkg/age.md) | Selected | v0.12.0 | >= 2.0.0 | Apache-2.0-only | 2026-10-05 | 0
-[semver](https://nimble.eu.org/pkg/semver.md) | #semver | v1.2.3 | >= 1.0.0 | BSD-3-Clause | 2024-10-04 | 13
+[semver](https://nimble.eu.org/pkg/semver.md) | #semver | v1.2.3 | >= 1.0.0 | BSD-3-Clause | 2024-10-04 | 12
 [ttop](https://nimble.eu.org/pkg/ttop.md) | #cli | v1.8.1 | >= 2.4.4 | MIT | 2026-12-15 | 0
 [nimver](https://nimble.eu.org/pkg/nimver.md) | #cli | v5.8.0 | >= 2.2.12 | MIT | 2026-12-31 | 0
 

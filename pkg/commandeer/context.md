@@ -2,7 +2,7 @@
 
 > Provides a small command line parsing DSL (domain specific language)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/commandeer.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/commandeer.html)
 
 [Repository](https://github.com/fenekku/commandeer) · [Manifest](https://github.com/fenekku/commandeer/blob/HEAD/commandeer.nimble)
 

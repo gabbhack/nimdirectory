@@ -2,7 +2,7 @@
 
 > Encoding for Robust Immutable Storage (ERIS)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/eris.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/eris.html)
 
 [Repository](https://codeberg.org/eris/nim-eris) · [Website](https://eris.codeberg.page/)
 

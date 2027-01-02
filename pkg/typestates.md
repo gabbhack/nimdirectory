@@ -2,7 +2,7 @@
 
 > Compile-time state machine validation for Nim. Invalid transitions don't compile.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/typestates.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/typestates.html)
 
 [Repository](https://github.com/elijahr/nim-typestates) · [Manifest](https://github.com/elijahr/nim-typestates/blob/HEAD/typestates.nimble) · [External documentation](https://elijahr.github.io/nim-typestates/)
 

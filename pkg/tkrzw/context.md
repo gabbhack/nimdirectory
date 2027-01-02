@@ -2,7 +2,7 @@
 
 > Wrappers over the Tkrzw Database Manager C++ library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tkrzw.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tkrzw.html)
 
 [Repository](https://git.sr.ht/~ehmry/nim-tkrzw) · [Manifest](https://git.sr.ht/~ehmry/nim-tkrzw/tree/HEAD/item/tkrzw.nimble)
 

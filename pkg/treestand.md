@@ -2,7 +2,7 @@
 
 > A full tree-sitter (parser generator) clone/re-implementation for nim with powerful macros.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/treestand.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/treestand.html)
 
 [Repository](https://github.com/YesDrX/nim-treestand) · [Manifest](https://github.com/YesDrX/nim-treestand/blob/HEAD/treestand.nimble)
 

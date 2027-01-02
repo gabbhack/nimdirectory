@@ -2,7 +2,7 @@
 
 > Bindings for zstd
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/zstd.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/zstd.html)
 
 [Repository](https://github.com/wltsmrz/nim_zstd) · [Manifest](https://github.com/wltsmrz/nim_zstd/blob/HEAD/zstd.nimble)
 

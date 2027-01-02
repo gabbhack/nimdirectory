@@ -18,16 +18,20 @@ newAddon("hello", "0.1.0"):
       return toJS(ctx, "Hello, " & name & "!")
 ```
 
-## [Example 2](https://nimble.eu.org/examples/?example=carne-3454f3008a80b333)
+## [Example 2](https://nimble.eu.org/examples/?example=carne-94fdad61c3d24751)
 
 ```nim
-import javascriptcore
+import vancode/abi/value
+import vancode/abi/instr
+import vancode/frontend/symbols
+import vancode/ffi/client
+
 import carne/bridge
 
 init proc(module: Module) =
   exportObject:
     module.exportClass Point(x: int):
-      let point = newObject(ctx)
-      setProp(ctx, point, "x", toJS(ctx, x), exception)
+      let point = newObjectValue(ctx)
+      setProp(ctx, point, "x", toJS(ctx, x))
       point
 ```

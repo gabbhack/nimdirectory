@@ -2,7 +2,7 @@
 
 > Simple API wrapper for Mailcow
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mailcow.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mailcow.html)
 
 [Repository](https://github.com/Vaipex/Mailcow-API) · [Manifest](https://github.com/Vaipex/Mailcow-API/blob/HEAD/mailcow.nimble)
 

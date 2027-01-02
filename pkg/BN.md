@@ -2,7 +2,7 @@
 
 > A Nim Wrapper of the imath BigNumber library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/BN.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/BN.html)
 
 [Repository](https://github.com/MerosCrypto/BN)
 

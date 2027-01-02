@@ -2,7 +2,7 @@
 
 > A simple and easy-to-use memory manipulation library for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/memkit.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/memkit.html)
 
 [Repository](https://github.com/nimamasl114514/memkit) · [Manifest](https://github.com/nimamasl114514/memkit/blob/HEAD/memkit.nimble)
 

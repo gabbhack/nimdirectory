@@ -2,7 +2,7 @@
 
 > Nim library for shared types
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/shared.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/shared.html)
 
 [Repository](https://github.com/genotrance/shared) · [Manifest](https://github.com/genotrance/shared/blob/HEAD/shared.nimble)
 

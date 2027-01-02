@@ -2,7 +2,7 @@
 
 > A simple Google Translate implementation
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/googleTranslate.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/googleTranslate.html)
 
 [Repository](https://github.com/thisago/googleTranslate) · [Manifest](https://github.com/thisago/googleTranslate/blob/HEAD/googleTranslate.nimble)
 

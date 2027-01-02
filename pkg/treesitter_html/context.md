@@ -2,7 +2,7 @@
 
 > Nim wrapper for HTML language support within tree-sitter
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/treesitter_html.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/treesitter_html.html)
 
 [Repository](https://github.com/genotrance/nimtreesitter) · [Manifest](https://github.com/genotrance/nimtreesitter/blob/HEAD/treesitter_html/treesitter_html.nimble)
 

@@ -2,7 +2,7 @@
 
 > A static site generator written in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimatic.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimatic.html)
 
 [Repository](https://github.com/DangerOnTheRanger/nimatic) · [Manifest](https://github.com/DangerOnTheRanger/nimatic/blob/HEAD/nimatic.nimble)
 

@@ -2,7 +2,7 @@
 
 > Converts JSON schema definitions to nim types
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/json_schema_import.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/json_schema_import.html)
 
 [Repository](https://github.com/Nycto/NimJsonSchemaImporter) · [Manifest](https://github.com/Nycto/NimJsonSchemaImporter/blob/HEAD/json_schema_import.nimble)
 

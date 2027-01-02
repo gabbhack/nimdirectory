@@ -2,7 +2,7 @@
 
 > Semver parser and dependency management tools
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/resolver.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/resolver.html)
 
 [Repository](https://github.com/ryukoposting/resolver) · [Manifest](https://github.com/ryukoposting/resolver/blob/HEAD/resolver.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [resolver](https://nimble.eu.org/pkg/resolver.md) | Selected | — | >= 1.6.0 | BSD-3-Clause | 2022-11-30 | 0
-[semver](https://nimble.eu.org/pkg/semver.md) | #semver | v1.2.3 | >= 1.0.0 | BSD-3-Clause | 2024-10-04 | 13
+[semver](https://nimble.eu.org/pkg/semver.md) | #semver | v1.2.3 | >= 1.0.0 | BSD-3-Clause | 2024-10-04 | 12
 [pkginfo](https://nimble.eu.org/pkg/pkginfo.md) | #dependencies | — | >= 1.6.4 | MIT | 2026-09-14 | 0
 [conventional\_semver](https://nimble.eu.org/pkg/conventional_semver.md) | #semver | — | >= 1.6.2 | MIT | — | 0
 

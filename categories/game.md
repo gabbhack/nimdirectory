@@ -1,6 +1,6 @@
 # game packages
 
-74 packages · 11 active GitHub repositories in 90 days · 2027-01-01 UTC
+74 packages · 12 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -21,7 +21,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [platformer](https://nimble.eu.org/pkg/platformer.md): Writing a 2D Platform Game in Nim with SDL2 · Nim >= 0.10.0
 - [nasher](https://nimble.eu.org/pkg/nasher.md): A build tool for Neverwinter Nights projects · stable 1.2.3 · Nim >= 2.0.14
 - [fowltek](https://nimble.eu.org/pkg/fowltek.md): A collection of reusable modules and wrappers.
-- [glfw](https://nimble.eu.org/pkg/glfw.md): A high-level GLFW 3 wrapper · Nim >= 2.0.8
+- [glfw](https://nimble.eu.org/pkg/glfw.md): A high-level GLFW 3 wrapper · stable v3.5.1.0 · Nim >= 2.0.8
 - [staticglfw](https://nimble.eu.org/pkg/staticglfw.md): Static GLFW for nim · stable 4.1.3 · Nim >= 1.0.2
 - [libtcod\_nim](https://nimble.eu.org/pkg/libtcod_nim.md): Wrapper of the libtcod library for the Nim language. · Nim >= 0.18.1
 - [tigr](https://nimble.eu.org/pkg/tigr.md): TIGR is a tiny cross-platform graphics library · Nim >= 1.6.6

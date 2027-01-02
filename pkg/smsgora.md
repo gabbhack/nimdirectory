@@ -2,7 +2,7 @@
 
 > Client for the SMS Gora SMS Gateway API: send and receive SMS through your own Android phones
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/smsgora.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/smsgora.html)
 
 [Repository](https://github.com/TekservixHQ/smsgora-nim) · [Manifest](https://github.com/TekservixHQ/smsgora-nim/blob/HEAD/smsgora.nimble)
 

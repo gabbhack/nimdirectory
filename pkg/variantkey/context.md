@@ -2,7 +2,7 @@
 
 > encode/decode variants to/from uint64
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/variantkey.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/variantkey.html)
 
 [Repository](https://github.com/brentp/variantkey-nim) · [Manifest](https://github.com/brentp/variantkey-nim/blob/HEAD/variantkey.nimble)
 

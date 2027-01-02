@@ -2,7 +2,7 @@
 
 > A Nim scheduler library that lets you kick off jobs at regular intervals.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/schedules.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/schedules.html)
 
 [Repository](https://github.com/soasme/nim-schedules) · [Manifest](https://github.com/soasme/nim-schedules/blob/HEAD/schedules.nimble)
 

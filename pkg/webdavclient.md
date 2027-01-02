@@ -2,7 +2,7 @@
 
 > WebDAV Client for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/webdavclient.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/webdavclient.html)
 
 [Repository](https://github.com/beshrkayali/webdavclient) · [Manifest](https://github.com/beshrkayali/webdavclient/blob/HEAD/webdavclient.nimble)
 

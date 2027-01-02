@@ -2,7 +2,7 @@
 
 > A game engine in Nim with an opengl backend
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hangover.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hangover.html)
 
 [Repository](https://github.com/prestosilver/Hangover) · [Manifest](https://github.com/prestosilver/Hangover/blob/HEAD/hangover.nimble)
 

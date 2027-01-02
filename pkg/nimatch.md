@@ -2,7 +2,7 @@
 
 > Rust-like match syntax macros for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimatch.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimatch.html)
 
 [Repository](https://github.com/voidpunk/NiMatch) · [Manifest](https://github.com/voidpunk/NiMatch/blob/HEAD/nimatch.nimble)
 

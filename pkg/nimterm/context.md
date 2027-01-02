@@ -2,7 +2,7 @@
 
 > Terminal UI primitives for Nim applications
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimterm.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimterm.html)
 
 [Repository](https://github.com/martineastwood/nimterm)
 

@@ -2,7 +2,7 @@
 
 > tagged pointer types with destructors
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/froth.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/froth.html)
 
 [Repository](https://github.com/holo-nim/froth) · [Manifest](https://github.com/holo-nim/froth/blob/HEAD/froth.nimble) · [Website](https://github.com/metagn/froth)
 

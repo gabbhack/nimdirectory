@@ -1,16 +1,19 @@
 # Package categories
 
-Nim Directory · 2027-01-01 UTC. Counts include Nimony projects.
+Nim Directory · 2027-01-02 UTC. Counts include Nimony projects.
 
 ## Most common tags
 
 - [library](https://nimble.eu.org/categories/library.md): 651 packages
 - [wrapper](https://nimble.eu.org/categories/wrapper.md): 261 packages
 - [cli](https://nimble.eu.org/categories/cli.md): 173 packages
+- [nim](https://nimble.eu.org/categories/nim.md): 172 packages
 - [web](https://nimble.eu.org/categories/web.md): 136 packages
+- [nimony](https://nimble.eu.org/categories/nimony.md): 126 packages
 - [parser](https://nimble.eu.org/categories/parser.md): 114 packages
 - [gui](https://nimble.eu.org/categories/gui.md): 88 packages
-- [nim](https://nimble.eu.org/categories/nim.md): 86 packages
+- [nimcrates](https://nimble.eu.org/categories/nimcrates.md): 86 packages
+- [rust-port](https://nimble.eu.org/categories/rust-port.md): 86 packages
 - [async](https://nimble.eu.org/categories/async.md): 85 packages
 - [terminal](https://nimble.eu.org/categories/terminal.md): 80 packages
 - [api](https://nimble.eu.org/categories/api.md): 78 packages
@@ -31,9 +34,6 @@ Nim Directory · 2027-01-01 UTC. Counts include Nimony projects.
 - [opengl](https://nimble.eu.org/categories/opengl.md): 52 packages
 - [security](https://nimble.eu.org/categories/security.md): 51 packages
 - [windows](https://nimble.eu.org/categories/windows.md): 50 packages
-- [binary](https://nimble.eu.org/categories/binary.md): 49 packages
-- [binding](https://nimble.eu.org/categories/binding.md): 47 packages
-- [serialization](https://nimble.eu.org/categories/serialization.md): 47 packages
 
 ## Browse by first letter
 
@@ -51,11 +51,11 @@ Nim Directory · 2027-01-01 UTC. Counts include Nimony projects.
 - [K](https://nimble.eu.org/categories/by-letter/k.md): 51 categories
 - [L](https://nimble.eu.org/categories/by-letter/l.md): 191 categories
 - [M](https://nimble.eu.org/categories/by-letter/m.md): 269 categories
-- [N](https://nimble.eu.org/categories/by-letter/n.md): 165 categories
+- [N](https://nimble.eu.org/categories/by-letter/n.md): 166 categories
 - [O](https://nimble.eu.org/categories/by-letter/o.md): 126 categories
 - [P](https://nimble.eu.org/categories/by-letter/p.md): 309 categories
 - [Q](https://nimble.eu.org/categories/by-letter/q.md): 33 categories
-- [R](https://nimble.eu.org/categories/by-letter/r.md): 235 categories
+- [R](https://nimble.eu.org/categories/by-letter/r.md): 236 categories
 - [S](https://nimble.eu.org/categories/by-letter/s.md): 471 categories
 - [T](https://nimble.eu.org/categories/by-letter/t.md): 248 categories
 - [U](https://nimble.eu.org/categories/by-letter/u.md): 70 categories

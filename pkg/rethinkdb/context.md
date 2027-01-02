@@ -2,7 +2,7 @@
 
 > RethinkDB driver for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rethinkdb.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/rethinkdb.html)
 
 [Repository](https://github.com/nim-community/rethinkdb.nim) · [Manifest](https://github.com/nim-community/rethinkdb.nim/blob/HEAD/rethinkdb.nimble)
 

@@ -2,7 +2,7 @@
 
 > Simple 2FA QR CodeGen based on otp & qr packages
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/twofa.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/twofa.html)
 
 [Repository](https://github.com/openpeeps/twofa) · [Manifest](https://github.com/openpeeps/twofa/blob/HEAD/twofa.nimble)
 

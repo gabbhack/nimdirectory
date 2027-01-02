@@ -2,7 +2,7 @@
 
 > Complete Nim bindings for the bgfx C99 API.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bgfxim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bgfxim.html)
 
 [Repository](https://github.com/puffball1567/bgfxim) · [Manifest](https://github.com/puffball1567/bgfxim/blob/HEAD/bgfxim.nimble)
 

@@ -2,7 +2,7 @@
 
 > Color and utilities library for linux terminal.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcx.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimcx.html)
 
 [Repository](https://github.com/qqtop/nimcx)
 

@@ -2,7 +2,7 @@
 
 > Bindings to the Keystone Assembler.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/keystone.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/keystone.html)
 
 [Repository](https://github.com/71/Keystone.nim) · [Manifest](https://github.com/71/Keystone.nim/blob/HEAD/keystone.nimble) · [Website](https://github.com/6A/Keystone.nim)
 

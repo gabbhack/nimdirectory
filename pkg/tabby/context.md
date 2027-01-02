@@ -2,7 +2,7 @@
 
 > Fast CSV parser with hooks.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tabby.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tabby.html)
 
 [Repository](https://github.com/treeform/tabby) · [Manifest](https://github.com/treeform/tabby/blob/HEAD/tabby.nimble)
 

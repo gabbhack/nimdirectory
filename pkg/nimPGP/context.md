@@ -2,7 +2,7 @@
 
 > A high-level and easy to use PGP library. Using Rust & Sequoia-PGP on the backend!
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimPGP.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimPGP.html)
 
 [Repository](https://gitlab.com/IAlbassort/nimPGP) · [Manifest](https://gitlab.com/IAlbassort/nimPGP/-/blob/HEAD/nimPGP.nimble)
 

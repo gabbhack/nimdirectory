@@ -2,7 +2,7 @@
 
 > Wrapper for the fswatch library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fswatch.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fswatch.html)
 
 **Archived repository.**
 

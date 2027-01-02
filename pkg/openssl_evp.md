@@ -2,7 +2,7 @@
 
 > Wrapper for OpenSSL's EVP interface
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/openssl_evp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/openssl_evp.html)
 
 [Repository](https://github.com/jovial/nim-openssl-evp) · [Manifest](https://github.com/jovial/nim-openssl-evp/blob/HEAD/openssl_evp.nimble)
 

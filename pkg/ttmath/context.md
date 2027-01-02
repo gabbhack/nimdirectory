@@ -2,7 +2,7 @@
 
 > A Nim wrapper for ttmath: big numbers with fixed size
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ttmath.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ttmath.html)
 
 [Repository](https://github.com/status-im/nim-ttmath) · [Manifest](https://github.com/status-im/nim-ttmath/blob/HEAD/ttmath.nimble)
 

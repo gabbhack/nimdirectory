@@ -2,7 +2,7 @@
 
 > A wrapper of the C++ cast operators
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/casting.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/casting.html)
 
 [Repository](https://github.com/sls1005/nim-casting) · [Manifest](https://github.com/sls1005/nim-casting/blob/HEAD/casting.nimble)
 

@@ -2,7 +2,7 @@
 
 > Utility package for mummy multithreaded server
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mummy_utils.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mummy_utils.html)
 
 [Repository](https://github.com/ThomasTJdev/mummy_utils) · [Manifest](https://github.com/ThomasTJdev/mummy_utils/blob/HEAD/mummy_utils.nimble)
 

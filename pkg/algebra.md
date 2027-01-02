@@ -2,7 +2,7 @@
 
 > Algebraic expression parser and evaluator
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/algebra.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/algebra.html)
 
 [Repository](https://github.com/refaqtor/nim-algebra) · [Manifest](https://github.com/refaqtor/nim-algebra/blob/HEAD/algebra.nimble)
 

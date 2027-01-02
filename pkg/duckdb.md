@@ -2,7 +2,7 @@
 
 > Bindings for DuckDB analytical database
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/duckdb.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/duckdb.html)
 
 [Repository](https://github.com/nimbase/duckdb-nim) · [Manifest](https://github.com/nimbase/duckdb-nim/blob/HEAD/duckdb.nimble)
 

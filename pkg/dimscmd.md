@@ -2,7 +2,7 @@
 
 > A command handler for the dimscord discord library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dimscmd.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dimscmd.html)
 
 [Repository](https://github.com/ire4ever1190/dimscmd) · [Manifest](https://github.com/ire4ever1190/dimscmd/blob/HEAD/dimscmd.nimble) · [Website](https://github.com/ire4ever1190/dimscordCommandHandler)
 

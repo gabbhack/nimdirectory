@@ -2,7 +2,7 @@
 
 > Typed HTML5 element data and builder for structured HTML
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/html.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/html.html)
 
 [Repository](https://github.com/thing-king/html) · [Manifest](https://github.com/thing-king/html/blob/HEAD/html.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [html](https://nimble.eu.org/pkg/html.md) | Selected | — | >= 1.0.0 | MIT | 2025-08-07 | 1
-[htmlparser](https://nimble.eu.org/pkg/htmlparser.md) | #html | v0.1.0 | >= 1.6.0 | MIT | 2026-12-24 | 5
+[htmlparser](https://nimble.eu.org/pkg/htmlparser.md) | #html | v0.1.0 | >= 1.6.0 | MIT | 2026-12-24 | 6
 [nimview](https://nimble.eu.org/pkg/nimview.md) | #html | 0.4.2 | >= 1.4.8 | MIT | 2026-11-05 | 0
 [nimony\~aoughwl\~html](https://nimble.eu.org/pkg/nimony~aoughwl~html.md) | #html | — | Nimony | MIT | 2026-07-08 | 1
 

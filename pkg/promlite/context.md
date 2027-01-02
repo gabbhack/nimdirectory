@@ -2,7 +2,7 @@
 
 > Snapshot-oriented library for small long-running Prometheus exporters
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/promlite.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/promlite.html)
 
 [Repository](https://github.com/zystem/nim-promlite) · [Manifest](https://github.com/zystem/nim-promlite/blob/HEAD/promlite.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install promlite` · Atlas: `atlas use promlite`
 - Latest tag: v0.3.4
 - Development manifest: 0.3.4
 - Requires Nim: >= 2.2.12
-- Last commit date: 2026-12-31
+- Last commit date: 2027-01-01
 - Stars: 0
 - Documentation: unavailable
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[promlite](https://nimble.eu.org/pkg/promlite.md) | Selected | v0.3.4 | >= 2.2.12 | MIT | 2026-12-31 | 0
+[promlite](https://nimble.eu.org/pkg/promlite.md) | Selected | v0.3.4 | >= 2.2.12 | MIT | 2027-01-01 | 0
 [metrics](https://nimble.eu.org/pkg/metrics.md) | #metrics | v0.2.3 | >= 2.0.6 | Apache-2.0 | 2026-12-23 | 7
 [prometheus](https://nimble.eu.org/pkg/prometheus.md) | #metrics | — | >= 0.19.4 | MIT | 2020-07-23 | 0
 [promexplorer](https://nimble.eu.org/pkg/promexplorer.md) | #prometheus | v0.0.5 | >= 1.6.6 | MIT | 2026-10-25 | 0
@@ -323,6 +323,15 @@ certificates and a real Prometheus 2.51.0 (the image prom/prometheus, pinned by 
 2026-12-14, 7 scenarios passed: scrape over HTTPS with the right CA (up, and tcp_metric is 3);
 an answer of 6000 samples (300 KB, count(big_metric) is 6000); a wrong CA is refused (x509: certificate signed by unknown authority); plain HTTP to the HTTPS port fails (malformed HTTP response); mutual TLS works with a client certificate and is refused without one (remote error: tls: certificate required); a certificate renewed while Prometheus scrapes is served to new
 connections and the target stays up.
+
+nimble hardening builds examples/basic.nim with -fno-stack-protector -U_FORTIFY_SOURCE for the
+whole program, as a toolchain without those defaults would, and checks that the vendored C core still
+has them: the compile command Nim recorded holds its own flags (-D_FORTIFY_SOURCE=2 -fstack-protector-strong -fstack-clash-protection -Wformat -Wformat-security, vendoredCFlags in
+src/promlite.nim), and the program imports __stack_chk_fail and fortified __*_chk functions. Without
+the flags in src/promlite.nim the check fails (tried on 2026-12-31). Only the vendored file gets
+them. Linking is the build of your exporter: for a program that serves the network, build it as a
+position-independent executable with -Wl,-z,relro,-z,now (--passL), as the distributions' gcc does
+by default.
 
 Nim does not rebuild the C object when only src/promlite/vendor/darkhttpd.c changes (the
 compiled file is darkhttpd_promlite.c, which includes it): delete the *darkhttpd* files from

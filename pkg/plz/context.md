@@ -2,7 +2,7 @@
 
 > PLZ Python PIP alternative
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/plz.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/plz.html)
 
 [Repository](https://github.com/juancarlospaco/plz) · [Manifest](https://github.com/juancarlospaco/plz/blob/HEAD/plz.nimble) · [Website](https://github.com/juancarlospaco/nim-pypi)
 

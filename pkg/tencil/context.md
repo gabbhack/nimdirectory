@@ -2,7 +2,7 @@
 
 > Tencil is a mustache-compatible JSON based template engine for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tencil.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tencil.html)
 
 [Repository](https://github.com/enimatek-nl/tencil) · [Manifest](https://github.com/enimatek-nl/tencil/blob/HEAD/tencil.nimble)
 

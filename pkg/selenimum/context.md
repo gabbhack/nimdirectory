@@ -2,7 +2,7 @@
 
 > WebDriver for Selenium(selenium-hub).
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/selenimum.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/selenimum.html)
 
 [Repository](https://github.com/myamyu/selenimum) · [Manifest](https://github.com/myamyu/selenimum/blob/HEAD/selenimum.nimble)
 

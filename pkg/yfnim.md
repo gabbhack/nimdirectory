@@ -2,7 +2,7 @@
 
 > A Yahoo Finance historical data retriever with support for multiple intervals
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/yfnim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/yfnim.html)
 
 **Archived repository.**
 

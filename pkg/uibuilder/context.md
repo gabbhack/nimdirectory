@@ -2,7 +2,7 @@
 
 > UI building with Gnome's Glade
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/uibuilder.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/uibuilder.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Pure Nim asyncronous driver for Redis DB
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/asyncredis.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/asyncredis.html)
 
 [Repository](https://github.com/Q-Master/redis.nim) · [Manifest](https://github.com/Q-Master/redis.nim/blob/HEAD/asyncredis.nimble)
 

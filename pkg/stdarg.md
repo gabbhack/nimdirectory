@@ -2,7 +2,7 @@
 
 > A wrapper for &lt;stdarg.h>
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/stdarg.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/stdarg.html)
 
 [Repository](https://github.com/sls1005/stdarg) · [Manifest](https://github.com/sls1005/stdarg/blob/HEAD/stdarg.nimble)
 

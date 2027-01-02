@@ -2,7 +2,7 @@
 
 > ADB protocol implementation in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/adb.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/adb.html)
 
 [Repository](https://github.com/nimbackup/nim-adb) · [Manifest](https://github.com/nimbackup/nim-adb/blob/HEAD/adb.nimble)
 

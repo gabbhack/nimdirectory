@@ -2,7 +2,7 @@
 
 > Interactive table viewer for the terminal
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tableview.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tableview.html)
 
 [Repository](https://github.com/telatin/tabview) · [Manifest](https://github.com/telatin/tabview/blob/HEAD/tableview.nimble) · [Website](https://telatin.github.io/tabview)
 

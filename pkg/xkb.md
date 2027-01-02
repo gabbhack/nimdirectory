@@ -2,7 +2,7 @@
 
 > A light wrapper over xkbcommon
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/xkb.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/xkb.html)
 
 **Archived repository.**
 

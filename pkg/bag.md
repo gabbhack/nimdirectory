@@ -2,7 +2,7 @@
 
 > Validate HTTP input data in a fancy way
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bag.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bag.html)
 
 [Repository](https://github.com/openpeeps/bag) · [Manifest](https://github.com/openpeeps/bag/blob/HEAD/bag.nimble)
 

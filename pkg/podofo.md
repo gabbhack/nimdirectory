@@ -2,7 +2,7 @@
 
 > Nim bindings for PoDoFo libary
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/podofo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/podofo.html)
 
 [Repository](https://github.com/fox0430/nim-podofo) · [Manifest](https://github.com/fox0430/nim-podofo/blob/HEAD/podofo.nimble)
 

@@ -2,7 +2,7 @@
 
 > Finds files and directories based on different criteria via an intuitive fluent interface
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/find.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/find.html)
 
 [Repository](https://github.com/openpeeps/find) · [Manifest](https://github.com/openpeeps/find/blob/HEAD/find.nimble)
 

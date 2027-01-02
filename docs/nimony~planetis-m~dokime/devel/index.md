@@ -1,8 +1,8 @@
 # dokime devel API
 
-Reference: [nimony\~planetis-m\~dokime](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/) · source · 118 indexed declarations
+Reference: [nimony\~planetis-m\~dokime](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/) · source · 114 indexed declarations
 
-Commit: 036352d9d77a8fc3d12881f32df3716548ff8863 · Compiler: unknown · Coverage: 3%
+Commit: a26f8f880e5116b3186c5f3e53271c5c3cf9eabf · Compiler: unknown · Coverage: 3%
 
 Static source index only. Conditional declarations, macros and inferred types may be missing.
 
@@ -27,6 +27,6 @@ Isolated builds without dependencies. Not run means unknown.
 - [dokime/private/cacheio](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/m-0a1923361343.md): 8 declarations
 - [dokime/private/dynamicquery](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/m-77f4cfb89852.md): 9 declarations
 - [dokime/private/queryplugin](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/m-09918f1d14fd.md): 2 declarations
-- [dokime/private/runtime](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/m-8ea48b095311.md): 22 declarations
+- [dokime/private/runtime](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/m-8ea48b095311.md): 18 declarations
 - [dokime/private/sqlvalidate](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/m-e0b6701d5c54.md): 2 declarations
 - [dokime/sqlite3](https://nimble.eu.org/docs/nimony~planetis-m~dokime/devel/m-e6ed7abbd214.md): 71 declarations

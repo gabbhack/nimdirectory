@@ -79,7 +79,17 @@ for user in rows(db, "SELECT id, name FROM users"):
   echo user.name
 ```
 
-## [Example 7](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-3486e550a9dcf4a9)
+## [Example 7](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-9888aac6d2f80e74)
+
+```nim
+type User = typeof(rows(db, "SELECT id, name FROM users"))
+
+var users: seq[User] = @[]
+for user in rows(db, "SELECT id, name FROM users"):
+  users.add user
+```
+
+## [Example 8](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-3486e550a9dcf4a9)
 
 ```nim
 let minAge = some(30'i64)
@@ -95,7 +105,7 @@ ORDER BY id
   echo user.name
 ```
 
-## [Example 8](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-24f7a65961dbd925)
+## [Example 9](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-24f7a65961dbd925)
 
 ```nim
 let profile = query(db, "SELECT id, nickname FROM profiles WHERE id = ?", id)
@@ -103,7 +113,7 @@ if profile.nickname.isSome:
   echo profile.nickname.unsafeGet
 ```
 
-## [Example 9](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-b21833c8eea9c48b)
+## [Example 10](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-b21833c8eea9c48b)
 
 ```nim
 for hit in rows(db, """
@@ -117,7 +127,7 @@ for hit in rows(db, """
   echo hit.author    # Opt[string], though authors.name is NOT NULL
 ```
 
-## [Example 10](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-eebe887da5a6b219)
+## [Example 11](https://nimble.eu.org/examples/?example=nimony~planetis-m~dokime-eebe887da5a6b219)
 
 ```nim
 type Status = enum

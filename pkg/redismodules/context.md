@@ -2,7 +2,7 @@
 
 > A new awesome nimble package
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/redismodules.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/redismodules.html)
 
 [Repository](https://github.com/luisacosta828/redismodules) · [Manifest](https://github.com/luisacosta828/redismodules/blob/HEAD/redismodules.nimble)
 

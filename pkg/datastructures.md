@@ -2,7 +2,7 @@
 
 > Useful datastructures for algorithms. BiMap, BiMapSeq, IndexedList
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/datastructures.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/datastructures.html)
 
 [Repository](https://github.com/WaywardWizard/nim-datastructures) · [Manifest](https://github.com/WaywardWizard/nim-datastructures/blob/HEAD/datastructures.nimble)
 

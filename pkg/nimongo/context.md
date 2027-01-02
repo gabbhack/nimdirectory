@@ -2,7 +2,7 @@
 
 > MongoDB driver in pure Nim language with synchronous and asynchronous I/O support
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimongo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimongo.html)
 
 [Repository](https://github.com/SSPkrolik/nimongo) · [Manifest](https://github.com/SSPkrolik/nimongo/blob/HEAD/nimongo.nimble)
 

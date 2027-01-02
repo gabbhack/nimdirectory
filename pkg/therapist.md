@@ -2,7 +2,7 @@
 
 > Type-safe commandline parsing with minimal magic
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/therapist.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/therapist.html)
 
 [Repository](https://bitbucket.org/maxgrenderjones/therapist) · [Manifest](https://bitbucket.org/maxgrenderjones/therapist/src/HEAD/therapist.nimble)
 

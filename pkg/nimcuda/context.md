@@ -2,7 +2,7 @@
 
 > CUDA bindings
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimcuda.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimcuda.html)
 
 [Repository](https://github.com/SciNim/nimcuda) · [Manifest](https://github.com/SciNim/nimcuda/blob/HEAD/nimcuda.nimble) · [Website](https://github.com/andreaferretti/nimcuda)
 

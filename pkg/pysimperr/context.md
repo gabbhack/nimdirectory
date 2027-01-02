@@ -2,7 +2,7 @@
 
 > Simple error(exception) types like Python's in pure Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pysimperr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pysimperr.html)
 
 [Repository](https://github.com/nimpylib/pysimperr) · [Manifest](https://github.com/nimpylib/pysimperr/blob/HEAD/pysimperr.nimble) · [External documentation](https://pysimperr.nimpylib.org/)
 

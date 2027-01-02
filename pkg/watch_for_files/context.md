@@ -2,7 +2,7 @@
 
 > cross-platform file watcher with database
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/watch_for_files.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/watch_for_files.html)
 
 **Archived repository.**
 

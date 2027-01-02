@@ -2,7 +2,7 @@
 
 > PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
 
 [Repository](https://github.com/kbelludoo/torchnim) · [Manifest](https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble)
 

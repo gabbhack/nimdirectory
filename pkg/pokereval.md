@@ -2,7 +2,7 @@
 
 > A poker hand evaluator
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pokereval.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pokereval.html)
 
 [Repository](https://github.com/jasonlu7/pokereval) · [Manifest](https://github.com/jasonlu7/pokereval/blob/HEAD/pokereval.nimble)
 

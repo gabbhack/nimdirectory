@@ -2,7 +2,7 @@
 
 > Wrapper for libevdev, Linux input device processing library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libevdev.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libevdev.html)
 
 [Repository](https://github.com/luked99/libevdev.nim) · [Manifest](https://github.com/luked99/libevdev.nim/blob/HEAD/libevdev.nimble)
 

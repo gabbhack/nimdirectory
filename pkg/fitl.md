@@ -2,7 +2,7 @@
 
 > Self-contained fit of linear models with regression diagnostics
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fitl.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fitl.html)
 
 [Repository](https://github.com/c-blake/fitl) · [Manifest](https://github.com/c-blake/fitl/blob/HEAD/fitl.nimble)
 

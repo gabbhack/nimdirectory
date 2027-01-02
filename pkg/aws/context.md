@@ -2,7 +2,7 @@
 
 > Rudimentary \`aws-cli\` wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/aws.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/aws.html)
 
 [Repository](https://github.com/thing-king/aws) · [Manifest](https://github.com/thing-king/aws/blob/HEAD/aws.nimble)
 

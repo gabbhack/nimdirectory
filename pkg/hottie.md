@@ -2,7 +2,7 @@
 
 > Sampling profiler that finds hot paths in your code.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hottie.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hottie.html)
 
 [Repository](https://github.com/treeform/hottie) · [Manifest](https://github.com/treeform/hottie/blob/HEAD/hottie.nimble)
 

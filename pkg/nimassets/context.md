@@ -2,7 +2,7 @@
 
 > bundle your assets to a nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimassets.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimassets.html)
 
 [Repository](https://github.com/xmonader/nimassets) · [Manifest](https://github.com/xmonader/nimassets/blob/HEAD/nimassets.nimble)
 

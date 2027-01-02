@@ -2,7 +2,7 @@
 
 > Nim interface to plotly
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/plotly.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/plotly.html)
 
 [Repository](https://github.com/SciNim/nim-plotly) · [Manifest](https://github.com/SciNim/nim-plotly/blob/HEAD/plotly.nimble)
 

@@ -2,7 +2,7 @@
 
 > sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/yammy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/yammy.html)
 
 [Repository](https://github.com/pietroppeter/yammy) · [Manifest](https://github.com/pietroppeter/yammy/blob/HEAD/yammy.nimble) · [Website](https://pietroppeter.github.io/yammy/)
 

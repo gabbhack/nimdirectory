@@ -2,7 +2,7 @@
 
 > Full-featured CRC library for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/w8crc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/w8crc.html)
 
 [Repository](https://github.com/sumatoshi/w8crc) · [Manifest](https://github.com/sumatoshi/w8crc/blob/HEAD/w8crc.nimble)
 

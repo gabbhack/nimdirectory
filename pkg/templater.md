@@ -2,7 +2,7 @@
 
 > HTML Template Engine
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/templater.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/templater.html)
 
 [Repository](https://github.com/Wraith29/templater) · [Manifest](https://github.com/Wraith29/templater/blob/HEAD/templater.nimble) · [External documentation](https://wraith29.github.io/templater/templater.html)
 

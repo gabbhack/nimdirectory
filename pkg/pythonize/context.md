@@ -2,7 +2,7 @@
 
 > A higher-level wrapper for the Python Programing Language
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pythonize.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pythonize.html)
 
 [Repository](https://github.com/marcoapintoo/nim-pythonize) · [Manifest](https://github.com/marcoapintoo/nim-pythonize/blob/HEAD/pythonize.nimble)
 

@@ -2,7 +2,7 @@
 
 > Easy way to 'Mock' C++ interface
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/clibpp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/clibpp.html)
 
 [Repository](https://github.com/onionhammer/clibpp)
 

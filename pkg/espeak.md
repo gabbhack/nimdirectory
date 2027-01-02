@@ -2,7 +2,7 @@
 
 > Nim Espeak NG wrapper, for super easy Voice and Text-To-Speech
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/espeak.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/espeak.html)
 
 [Repository](https://github.com/juancarlospaco/nim-espeak) · [Manifest](https://github.com/juancarlospaco/nim-espeak/blob/HEAD/espeak.nimble)
 

@@ -2,7 +2,7 @@
 
 > Interface for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/shene.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/shene.html)
 
 [Repository](https://github.com/ringabout/shene) · [Manifest](https://github.com/ringabout/shene/blob/HEAD/shene.nimble)
 

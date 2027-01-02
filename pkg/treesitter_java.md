@@ -2,7 +2,7 @@
 
 > Nim wrapper for Java language support within tree-sitter
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/treesitter_java.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/treesitter_java.html)
 
 [Repository](https://github.com/genotrance/nimtreesitter) · [Manifest](https://github.com/genotrance/nimtreesitter/blob/HEAD/treesitter_java/treesitter_java.nimble)
 

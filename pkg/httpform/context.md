@@ -2,7 +2,7 @@
 
 > Http request form parser
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/httpform.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/httpform.html)
 
 [Repository](https://github.com/tulayang/httpform) · [Manifest](https://github.com/tulayang/httpform/blob/HEAD/httpform.nimble)
 

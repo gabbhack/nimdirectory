@@ -2,7 +2,7 @@
 
 > Easy specification of text formats for structured data
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/textformats.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/textformats.html)
 
 [Repository](https://github.com/ggonnella/textformats) · [Manifest](https://github.com/ggonnella/textformats/blob/HEAD/textformats.nimble)
 

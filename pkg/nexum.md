@@ -2,7 +2,7 @@
 
 > Compile-time reactive web framework for Nim with SSR & Islands
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nexum.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nexum.html)
 
 [Repository](https://github.com/nim-community/nexum) · [Manifest](https://github.com/nim-community/nexum/blob/HEAD/nexum.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim bindings for Ghostscript
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ghostscript.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ghostscript.html)
 
 [Repository](https://github.com/fox0430/nim-ghostscript) · [Manifest](https://github.com/fox0430/nim-ghostscript/blob/HEAD/ghostscript.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ghostscript](https://nimble.eu.org/pkg/ghostscript.md) | Selected | — | >= 2.0.6 | MIT | 2025-12-03 | 0
-[javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md) | #script | — | >= 2.2.10 | MIT | 2026-10-28 | 1
+[javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md) | #script | — | >= 2.2.10 | MIT | 2026-10-28 | 0
 [darwin](https://nimble.eu.org/pkg/darwin.md) | #binding | — | >= 0.17.0 | MIT | 2026-07-20 | 6
 [podofo](https://nimble.eu.org/pkg/podofo.md) | #binding | — | >= 2.0.6 | MIT | 2025-12-08 | 0
 

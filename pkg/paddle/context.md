@@ -2,7 +2,7 @@
 
 > Paddle API client
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/paddle.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/paddle.html)
 
 [Repository](https://github.com/nimbase/paddle-nim) · [Manifest](https://github.com/nimbase/paddle-nim/blob/HEAD/paddle.nimble)
 

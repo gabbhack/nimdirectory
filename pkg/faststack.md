@@ -2,7 +2,7 @@
 
 > Dynamically resizable data structure optimized for fast iteration.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/faststack.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/faststack.html)
 
 [Repository](https://github.com/Vladar4/FastStack) · [Manifest](https://github.com/Vladar4/FastStack/blob/HEAD/faststack.nimble)
 

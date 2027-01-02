@@ -2,7 +2,7 @@
 
 > Clear range maker
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rangex.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/rangex.html)
 
 [Repository](https://github.com/PegasusPlusUS/rangex-nim) · [Manifest](https://github.com/PegasusPlusUS/rangex-nim/blob/HEAD/rangex.nimble)
 

@@ -2,7 +2,7 @@
 
 > A small English voice that speaks offline: text to speech in 254 KB, voice included
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/kanti_tts.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/kanti_tts.html)
 
 [Repository](https://github.com/kantiai/kanti-tts-nim) · [Manifest](https://github.com/kantiai/kanti-tts-nim/blob/HEAD/kanti_tts.nimble)
 

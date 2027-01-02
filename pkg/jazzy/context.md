@@ -2,7 +2,7 @@
 
 > Productive, developer-friendly web framework for Nim. Write less code, build more features.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jazzy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jazzy.html)
 
 [Repository](https://github.com/canermastan/jazzy-framework) · [Manifest](https://github.com/canermastan/jazzy-framework/blob/HEAD/jazzy.nimble)
 

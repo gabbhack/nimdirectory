@@ -2,7 +2,7 @@
 
 > URL Object Notation implemented in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/urlon.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/urlon.html)
 
 [Repository](https://github.com/Double-oxygeN/urlon-nim) · [Manifest](https://github.com/Double-oxygeN/urlon-nim/blob/HEAD/urlon.nimble)
 

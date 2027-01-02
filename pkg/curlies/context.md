@@ -2,7 +2,7 @@
 
 > A macro for object construction using {} (curlies).
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/curlies.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/curlies.html)
 
 [Repository](https://github.com/svenrdz/curlies) · [Manifest](https://github.com/svenrdz/curlies/blob/HEAD/curlies.nimble)
 

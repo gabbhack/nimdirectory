@@ -2,7 +2,7 @@
 
 > Nim / Python / C library to run webview with HTML/JS as UI
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimview.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimview.html)
 
 [Repository](https://github.com/marcomq/nimview) · [Manifest](https://github.com/marcomq/nimview/blob/HEAD/nimview.nimble)
 

@@ -1,6 +1,6 @@
 # js packages
 
-24 packages · 6 active GitHub repositories in 90 days · 2027-01-01 UTC
+24 packages · 6 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -11,7 +11,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [kraut](https://nimble.eu.org/pkg/kraut.md): Router for Karax frontend framework. · Nim >= 1.6.14
 - [WebGL](https://nimble.eu.org/pkg/WebGL.md): Experimental wrapper to webgl for Nim
 - [ajax](https://nimble.eu.org/pkg/ajax.md): AJAX wrapper for nim js backend.
-- [carne](https://nimble.eu.org/pkg/carne.md): JavaScript runtime on JavaScriptCore · stable 0.1.11 · Nim >= 2.2.10
+- [carne](https://nimble.eu.org/pkg/carne.md): JavaScript runtime on JavaScriptCore · stable 0.1.11 · Nim >= 2.2.0
 - [jswebsockets](https://nimble.eu.org/pkg/jswebsockets.md): Websockets wrapper for nim js backend.
 - [webaudio](https://nimble.eu.org/pkg/webaudio.md): API for Web Audio (JS) · Nim >= 1.0.0
 - [react16](https://nimble.eu.org/pkg/react16.md): React.js 16.x bindings for Nim · Nim >= 1.0.0

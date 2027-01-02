@@ -2,7 +2,7 @@
 
 > A comprehensive and standards-compliant UUID library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/uuidgen.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/uuidgen.html)
 
 [Repository](https://github.com/jamesfrancis2004/uuidgen) · [Manifest](https://github.com/jamesfrancis2004/uuidgen/blob/HEAD/uuidgen.nimble)
 

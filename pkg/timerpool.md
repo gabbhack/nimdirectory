@@ -2,7 +2,7 @@
 
 > threadsafe timerpool implementation for event purpose
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/timerpool.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/timerpool.html)
 
 [Repository](https://github.com/mikra01/timerpool) · [Manifest](https://github.com/mikra01/timerpool/blob/HEAD/timerpool.nimble)
 

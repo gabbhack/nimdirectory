@@ -2,7 +2,7 @@
 
 > Simple AST in NIM
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/simpleAST.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/simpleAST.html)
 
 [Repository](https://github.com/lguzzon-NIM/simpleAST) · [Manifest](https://github.com/lguzzon-NIM/simpleAST/blob/HEAD/simpleAST.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [simpleAST](https://nimble.eu.org/pkg/simpleAST.md) | Selected | — | >= 0.20.0 | MIT | 2021-11-06 | 0
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [nuance](https://nimble.eu.org/pkg/nuance.md) | #ast | — | >= 1.6.12 | MIT | 2026-04-10 | 0
 [astdot](https://nimble.eu.org/pkg/astdot.md) | #ast | — | >= 1.2.0 | MIT | 2022-09-18 | 0
 

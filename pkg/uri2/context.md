@@ -2,7 +2,7 @@
 
 > Nim module for better URI handling
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/uri2.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/uri2.html)
 
 [Repository](https://github.com/achesak/nim-uri2)
 

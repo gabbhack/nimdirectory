@@ -2,7 +2,7 @@
 
 > A nim wrapper for the Argon2 hashing library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/argon2.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/argon2.html)
 
 [Repository](https://github.com/Ahrotahn/argon2) · [Manifest](https://github.com/Ahrotahn/argon2/blob/HEAD/argon2.nimble)
 

@@ -2,7 +2,7 @@
 
 > Low level db\_sqlite and db\_postgres forks with a proper typing
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lowdb.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lowdb.html)
 
 [Repository](https://github.com/PhilippMDoerner/lowdb) · [Manifest](https://github.com/PhilippMDoerner/lowdb/blob/HEAD/lowdb.nimble)
 

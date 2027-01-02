@@ -2,7 +2,7 @@
 
 > eachdo executes commands with each multidimensional values
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/eachdo.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/eachdo.html)
 
 [Repository](https://github.com/jiro4989/eachdo) · [Manifest](https://github.com/jiro4989/eachdo/blob/HEAD/eachdo.nimble)
 

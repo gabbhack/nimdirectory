@@ -2,7 +2,7 @@
 
 > A simple pastebin, inspired by w4/bin
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/note.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/note.html)
 
 [Repository](https://codeberg.org/pswilde/note) · [Manifest](https://codeberg.org/pswilde/note/src/branch/main/note.nimble)
 

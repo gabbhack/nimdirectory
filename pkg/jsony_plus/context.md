@@ -2,7 +2,7 @@
 
 > An extension of \`jsony\` supporting better hooks, and type creation from schemas
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jsony_plus.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jsony_plus.html)
 
 [Repository](https://github.com/thing-king/jsony_plus) · [Manifest](https://github.com/thing-king/jsony_plus/blob/HEAD/jsony_plus.nimble)
 

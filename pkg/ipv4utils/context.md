@@ -2,7 +2,7 @@
 
 > Simple library to work with IPv4 addresses. Made for fun for everyone.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ipv4utils.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ipv4utils.html)
 
 [Repository](https://github.com/TelegramXPlus/ipv4utils) · [Manifest](https://github.com/TelegramXPlus/ipv4utils/blob/HEAD/ipv4utils.nimble)
 

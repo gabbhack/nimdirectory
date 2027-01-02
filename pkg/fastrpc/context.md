@@ -2,7 +2,7 @@
 
 > fast binary rpc designed for embedded
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fastrpc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fastrpc.html)
 
 [Repository](https://github.com/elcritch/fastrpc) · [Manifest](https://github.com/elcritch/fastrpc/blob/HEAD/fastrpc.nimble)
 

@@ -2,7 +2,7 @@
 
 > Native compiled GUI library for Nimony (Nim 3) 6.0.0+: declarative widgets, constraint layout, UTF-8 text, OpenGL/Vulkan/CPU 2D/3D rendering over Wayland, X11, Win32 and Cocoa. Zero SDL2.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/wisp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/wisp.html)
 
 Declared Nimony (Nim 3) support.
 

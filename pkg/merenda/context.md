@@ -2,7 +2,7 @@
 
 > full-featured pure Nim UI toolkit based on Cocoa
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/merenda.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/merenda.html)
 
 [Repository](https://github.com/elcritch/merenda) · [Manifest](https://github.com/elcritch/merenda/blob/HEAD/merenda.nimble)
 

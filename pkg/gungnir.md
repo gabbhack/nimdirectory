@@ -2,7 +2,7 @@
 
 > Cryptographic signing for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gungnir.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/gungnir.html)
 
 [Repository](https://github.com/planety/gungnir) · [Manifest](https://github.com/planety/gungnir/blob/HEAD/gungnir.nimble)
 

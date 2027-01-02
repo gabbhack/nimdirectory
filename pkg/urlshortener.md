@@ -2,7 +2,7 @@
 
 > A URL shortener cli app. using bit.ly
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/urlshortener.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/urlshortener.html)
 
 [Repository](https://github.com/jabbalaci/UrlShortener-nim) · [Manifest](https://github.com/jabbalaci/UrlShortener-nim/blob/HEAD/urlshortener.nimble) · [Website](https://github.com/jabbalaci/UrlShortener)
 

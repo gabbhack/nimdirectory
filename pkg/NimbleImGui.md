@@ -2,7 +2,7 @@
 
 > ImGui Frontend for Nimble
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/NimbleImGui.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/NimbleImGui.html)
 
 [Repository](https://github.com/qb-0/NimbleImGui) · [Manifest](https://github.com/qb-0/NimbleImGui/blob/HEAD/NimbleImGui.nimble)
 

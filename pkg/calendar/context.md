@@ -2,7 +2,7 @@
 
 > A tiny calendar program
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/calendar.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/calendar.html)
 
 [Repository](https://github.com/adam-mcdaniel/calendar) · [Manifest](https://github.com/adam-mcdaniel/calendar/blob/HEAD/calendar.nimble)
 

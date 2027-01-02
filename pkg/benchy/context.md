@@ -2,7 +2,7 @@
 
 > Simple benchmarking to time your code.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/benchy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/benchy.html)
 
 [Repository](https://github.com/treeform/benchy) · [Manifest](https://github.com/treeform/benchy/blob/HEAD/benchy.nimble)
 

@@ -2,7 +2,7 @@
 
 > Wrapper around physfs
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/physfs_static.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/physfs_static.html)
 
 [Repository](https://github.com/konsumer/nim-physfs_static) · [Manifest](https://github.com/konsumer/nim-physfs_static/blob/HEAD/physfs_static.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [physfs\_static](https://nimble.eu.org/pkg/physfs_static.md) | Selected | — | >= 1.6.12 | MIT | 2023-05-22 | 0
-[zippy](https://nimble.eu.org/pkg/zippy.md) | #zip | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 50
+[zippy](https://nimble.eu.org/pkg/zippy.md) | #zip | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 51
 [zip](https://nimble.eu.org/pkg/zip.md) | #zip | — | >= 0.10.0 | MIT | 2024-11-26 | 18
 [nimarchive](https://nimble.eu.org/pkg/nimarchive.md) | #zip | — | — | MIT | 2020-10-21 | 0
 

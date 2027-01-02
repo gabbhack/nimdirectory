@@ -1,6 +1,6 @@
 # udp packages
 
-13 packages · 3 active GitHub repositories in 90 days · 2027-01-01 UTC
+13 packages · 3 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -9,7 +9,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [qwatcher](https://nimble.eu.org/pkg/qwatcher.md): Monitor TCP connections and diagnose buffer and connectivity issues on Linux machines related to input and output queues · stable v0.7.0 · Nim >= 2.0.0
 - [ndns](https://nimble.eu.org/pkg/ndns.md): A pure Nim Domain Name System (DNS) client · stable v0.1.4 · Nim >= 1.4.0
 - [powpow](https://nimble.eu.org/pkg/powpow.md): High-performance event notification library for Nim · Nim >= 2.2.0
-- [carne](https://nimble.eu.org/pkg/carne.md): JavaScript runtime on JavaScriptCore · stable 0.1.11 · Nim >= 2.2.10
+- [carne](https://nimble.eu.org/pkg/carne.md): JavaScript runtime on JavaScriptCore · stable 0.1.11 · Nim >= 2.2.0
 - [multicast](https://nimble.eu.org/pkg/multicast.md): proc to join (and leave) a multicast group · Nim >= 1.0.10
 - [proxyproto](https://nimble.eu.org/pkg/proxyproto.md): PROXY Protocol enabler for aged programs · stable 0.1.4 · Nim >= 1.0.2
 - [bitty](https://nimble.eu.org/pkg/bitty.md): Utilities with dealing with 1d and 2d bit arrays. · stable 0.1.4 · Nim >= 1.4.0

@@ -2,7 +2,7 @@
 
 > event emitter for nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/eventemitter.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/eventemitter.html)
 
 [Repository](https://github.com/0cube1/eventemitter) · [Manifest](https://github.com/0cube1/eventemitter/blob/HEAD/eventemitter.nimble)
 

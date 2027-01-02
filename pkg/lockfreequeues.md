@@ -2,7 +2,7 @@
 
 > Lock-free queue implementations for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lockfreequeues.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lockfreequeues.html)
 
 [Repository](https://github.com/elijahr/lockfreequeues) · [Manifest](https://github.com/elijahr/lockfreequeues/blob/HEAD/lockfreequeues.nimble) · [External documentation](https://elijahr.github.io/lockfreequeues/)
 

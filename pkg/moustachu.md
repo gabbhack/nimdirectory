@@ -2,7 +2,7 @@
 
 > Mustache templating for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/moustachu.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/moustachu.html)
 
 [Repository](https://github.com/fenekku/moustachu) · [Manifest](https://github.com/fenekku/moustachu/blob/HEAD/moustachu.nimble)
 

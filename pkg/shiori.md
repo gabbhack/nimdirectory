@@ -2,7 +2,7 @@
 
 > SHIORI Protocol Parser/Builder
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/shiori.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/shiori.html)
 
 [Repository](https://github.com/Narazaka/shiori-nim) · [Manifest](https://github.com/Narazaka/shiori-nim/blob/HEAD/shiori.nimble)
 

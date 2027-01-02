@@ -2,7 +2,7 @@
 
 > mmap-persistent SymSpell spell checking algorithm
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/suggest.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/suggest.html)
 
 [Repository](https://github.com/c-blake/suggest) · [Manifest](https://github.com/c-blake/suggest/blob/HEAD/suggest.nimble) · [Website](https://github.com/c-blake/suggest.git)
 

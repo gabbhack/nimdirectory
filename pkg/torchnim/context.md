@@ -2,7 +2,7 @@
 
 > PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/torchnim.html)
 
 [Repository](https://github.com/kbelludoo/torchnim) · [Manifest](https://github.com/kbelludoo/torchnim/blob/HEAD/torchnim.nimble)
 
@@ -376,6 +376,46 @@ padrão 10,24, sem vec explícito 9,05, NT forçado 9,93,
 serial 13,98 ms. Causa segue aberta; próximo passo é comparar
 o assembly do kernel binário com o unary. Resultados brutos
 kaggle-cpu-2026-12-31-noite2/3/4.json. Suíte CPU 80/80.
+Broadcast vetorizado + cerco do add (2027-01-01): binária
+broadcast (bias/escalar por linha) sem NT caía no laço escalar
+— só o caminho NT tinha vec e NT fica desligado no AVX2 do
+Kaggle. Kernel vec broadcast (fase/linha incrementais) cortou
+add_bias 8M de 10,43 → 8,93 ms entre sessões comparáveis
+(add cheio ~10,3–10,6 nas duas). Cerco do add cheio fechou sem
+causa: assembly ymm normal; prefetch 2 KiB, unroll ×8, mult de
+chunk 1/4/8, skew de 64 B e de 2 MiB, saída viva em anel e
+alocação (0,003 ms) todos neutros (~10,1–10,5 ms contra 3,8–4,1
+do PyTorch, relu empatado 2,76×2,77 no mesmo pool/alocador).
+Interruptores diagnósticos ficam desligados por padrão
+(TORCHNIM_BIN_PREFETCH, TORCHNIM_BIN_UNROLL8); granularidade
+TORCHNIM_EW_MULT/EW_MIN agora sem cache p/ A/B. exp com 4
+cadeias não ganhou e voltou p/ 2. Resultados brutos
+kaggle-cpu-2027-01-01-{addab,adddiag2,biasexp,skew}.json.
+Correção antes de subir: chunk que cruza a fronteira do mod
+usava fase/linha velhas nos elementos da linha seguinte
+(forward broadcast errado com mod não múltiplo do passo);
+pego pelo teste elementwise, índice por elemento nesse chunk.
+Cat multi (2027-01-01): forward e backward do cat agora
+copiam TODOS os tensores num despacho só do pool (antes um
+parfor por tensor: 2 fwd + 2 bwd no bench 2×4096×512, cada um
+com barreira), tarefas ×4 threads. Teste novo: 3 tensores
+desiguais grandes, dim 0 e 1, valor+grad+acúmulo. Kaggle CPU
+mesma sessão: cat dim0 5,98 ms contra 2,31 do PyTorch
+(0,39×), dim1 5,96 contra 2,46 (0,41×) — antes 0,34×;
+ressalva: host Kaggle varia entre sessões (add fez 6,33 nesta
+contra ~10,3 nas anteriores), ratio vale dentro da sessão.
+Resultado bruto kaggle-cpu-2027-01-01-catmulti.json.
+Redução paralela (2027-01-01): kernels de backward da
+redução eram seriais (add_scalar, broadcast última/primeira
+dim) — agora paralelizam acima de 2M elementos no pool, e o
+backward de sum total com grad zerado conhecido escreve sem
+ler (fill). Teste novo >2M: sobrescreve/acumula nos três
+caminhos. Kaggle CPU: cat 0,37× na sessão (neutro dentro da
+variação do host; o gargalo do cat não era esse fill),
+mean_first 0,82×. Tentativa de paralelizar sum_first por
+faixa de colunas regrediu mean_first 0,73→4,44 ms e foi
+revertida (serial com saída em cache ganha). Brutos
+kaggle-cpu-2027-01-01-redpar{,2}.json.
 LayerNorm fundida + RMSNorm (2026-12-30): LN CPU virou
 kernel de um passe por linha (fwd e bwd, mu/rstd salvos) em vez
 de ~8 passes de ops compostas + grafo; RMSNorm nova no mesmo
@@ -765,14 +805,37 @@ o comportamento padrão não muda. Aprende com o tempo medido via
 aprender. Teste: tests/test_mini_ia.nim.
 Log da mini IA: cada aprendizado anexa uma linha legível em mini_ia.log (ts= entradas= ajuste= resultado= pesos=<hex ternário>), pra IA/programador ler depois; ao abrir com miniIaComLog() ela retoma os pesos da última linha válida e não perde o que coletou. Zerar: apagar o arquivo ou zerarLog(). Biblioteca não escreve sozinha: o log só liga quando o programa pede miniIaComLog(caminho).
 
-Exemplo de ligação no loop: examples/mini_ia_loop.nim mostra um
-programa ligando o aprendizado de verdade, sem mudar a biblioteca:
-mede a forma de um matmul real, pede a sugestão (caminho/threads/
-bloco — sugestão para quem chama, o kernel não muda por chamada),
-roda o matmul, confere o resultado contra o cálculo ingênuo em Nim
-puro e chama aprender com o sinal medido (matmul correto e mais
-rápido que o ingênuo, mesmas matrizes), gravando no log que o próprio
-programa pediu via miniIaComLog(caminho) e provando a retomada dos
-pesos ao reabrir. Rodar:
-nim c -r -d:release examples/mini_ia_loop.nim [log].
+Exemplo de ligação no loop: examples/mini_ia_loop.nim mede
+uma multiplicação real e compara a saída e o tempo com a referência
+ingênua. A rota sugerida não é aplicada explicitamente; portanto
+registra uma observação JSONL, sem atribuir recompensa a essa rota
+e sem alterar pesos. Rodar:
+nim c -r -d:release examples/mini_ia_loop.nim [observacoes.jsonl].
+
+Treinar dos logs: treinador offline em Nim puro
+aceita logs rotulados e auditados de um projeto, separa treino e teste
+cronologicamente e exporta somente um candidato ternário validado.
+Observações sem ação aplicada não constituem rótulos de treinamento.
+
+Mini IA: coleta em chamadas reais de matmul CPU
+
+Para habilitar a coleta no aplicativo que usa TorchNim, compile-o
+com -d:torchnimMiniIa. Cada matmul CPU concluído registra
+dimensões reais, lote, contiguidade, bytes por elemento, CPUs lógicas,
+tempo monotônico da operação (inclui construção do grafo, não a escrita
+do log), caminho de execução externo (2D contíguo, lote contíguo ou
+strided) e o regime sugerido pela mini IA. Não registra conteúdo
+de tensores, gradientes ou dados do usuário. A sugestão não altera
+kernels nem threads; não há aprendizado automático sem A/B real.
+
+O log local mini_ia.observations.jsonl pode ser escolhido por
+TORCHNIM_MINI_IA_OBSERVATIONS (vazio desativa) e limita-se a 16 MiB,
+sem excluir dados anteriores. Os pesos existentes são lidos na primeira
+observação da thread de TORCHNIM_MINI_IA_WEIGHTS (padrão
+mini_ia.log). Uma falha de log não interrompe a operação. Sem a flag,
+não há coleta nem I/O. CUDA não é instrumentado por este especialista
+de CPU; isso evita confundir tempo de lançamento assíncrono com tempo
+real de GPU.
+
+nim c -r -d:release -d:torchnimMiniIa tests/test_matmul_observer.nim
 ```

@@ -2,7 +2,7 @@
 
 > Nim bindings for Godot Engine
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/godot.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/godot.html)
 
 [Repository](https://github.com/pragmagic/godot-nim) · [Manifest](https://github.com/pragmagic/godot-nim/blob/HEAD/godot.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install godot` · Atlas: `atlas use godot`
 - Development manifest: 0.8.5
 - Requires Nim: >= 0.17.3
 - Last commit date: 2022-12-17
-- Stars: 504
+- Stars: 505
 - Documentation: unavailable
 
 Tags: [game](https://nimble.eu.org/categories/game.md), [engine](https://nimble.eu.org/categories/engine.md), [2d](https://nimble.eu.org/categories/2d.md), [3d](https://nimble.eu.org/categories/3d.md)

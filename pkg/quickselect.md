@@ -2,7 +2,7 @@
 
 > Nim implementations of the QuickSelect and Floyd-Rivest selection algorithms
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/quickselect.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/quickselect.html)
 
 [Repository](https://github.com/nnsee/nim-quickselect) · [Manifest](https://github.com/nnsee/nim-quickselect/blob/HEAD/quickselect.nimble) · [Website](https://git.dog/xx/nim-quickselect)
 

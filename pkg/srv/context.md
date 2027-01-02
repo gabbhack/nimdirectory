@@ -2,7 +2,7 @@
 
 > A tiny static file web server.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/srv.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/srv.html)
 
 [Repository](https://github.com/me7/srv) · [Manifest](https://github.com/me7/srv/blob/HEAD/srv.nimble)
 

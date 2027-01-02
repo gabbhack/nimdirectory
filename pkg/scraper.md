@@ -2,7 +2,7 @@
 
 > Scraping tools
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/scraper.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/scraper.html)
 
 [Repository](https://github.com/thisago/scraper) · [Manifest](https://github.com/thisago/scraper/blob/HEAD/scraper.nimble)
 

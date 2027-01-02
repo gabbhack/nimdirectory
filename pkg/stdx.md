@@ -2,7 +2,7 @@
 
 > A collection of extra utilities for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/stdx.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/stdx.html)
 
 [Repository](https://github.com/jjv360/nim-stdx) · [Manifest](https://github.com/jjv360/nim-stdx/blob/HEAD/stdx.nimble)
 
@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [stdx](https://nimble.eu.org/pkg/stdx.md) | Selected | v0.2.3 | >= 2.0.0 | MIT | 2023-10-29 | 0
-[pluginkit](https://nimble.eu.org/pkg/pluginkit.md) | #lib | — | >= 2.0.0 | MIT | 2026-08-22 | 3
+[pluginkit](https://nimble.eu.org/pkg/pluginkit.md) | #lib | — | >= 2.0.0 | MIT | 2026-08-22 | 2
 [libssh2](https://nimble.eu.org/pkg/libssh2.md) | #lib | 0.1.9 | — | MIT | 2025-03-19 | 2
 [decimal128](https://nimble.eu.org/pkg/decimal128.md) | #standard | v0.1.2 | >= 1.2.0 | MIT | 2021-06-23 | 0
 

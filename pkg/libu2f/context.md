@@ -2,7 +2,7 @@
 
 > A wrapper for libu2f, a library for FIDO/U2F
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libu2f.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libu2f.html)
 
 **Archived repository.**
 

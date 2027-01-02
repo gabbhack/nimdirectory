@@ -2,7 +2,7 @@
 
 > Embedded Postgres in a Box
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/greskewel.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/greskewel.html)
 
 [Repository](https://github.com/openpeeps/greskewel) · [Manifest](https://github.com/openpeeps/greskewel/blob/HEAD/greskewel.nimble)
 

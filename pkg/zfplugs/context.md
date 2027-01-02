@@ -2,7 +2,7 @@
 
 > This is the plugins for the zfcore framework https&#58;//github.com/zendbit/nim\_zfcore
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/zfplugs.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/zfplugs.html)
 
 [Repository](https://github.com/zendbit/nim_zfplugs) · [Manifest](https://github.com/zendbit/nim_zfplugs/blob/HEAD/zfplugs.nimble)
 

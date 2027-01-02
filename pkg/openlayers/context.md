@@ -2,7 +2,7 @@
 
 > openlayer javascript bindings
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/openlayers.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/openlayers.html)
 
 [Repository](https://github.com/elcritch/openlayers-nim) · [Manifest](https://github.com/elcritch/openlayers-nim/blob/HEAD/openlayers.nimble)
 

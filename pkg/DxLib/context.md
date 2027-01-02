@@ -2,7 +2,7 @@
 
 > A Nim binding for DX Library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/DxLib.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/DxLib.html)
 
 [Repository](https://github.com/777shuang/DxLib) · [Manifest](https://github.com/777shuang/DxLib/blob/HEAD/DxLib.nimble)
 

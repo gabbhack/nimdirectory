@@ -2,7 +2,7 @@
 
 > Nim - Java bridge
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jnim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jnim.html)
 
 [Repository](https://github.com/yglukhov/jnim) · [Manifest](https://github.com/yglukhov/jnim/blob/HEAD/jnim.nimble)
 

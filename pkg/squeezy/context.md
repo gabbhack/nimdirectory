@@ -2,7 +2,7 @@
 
 > JS & CSS validator, bundler and minifier
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/squeezy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/squeezy.html)
 
 [Repository](https://github.com/openpeeps/squeezy) · [Manifest](https://github.com/openpeeps/squeezy/blob/HEAD/squeezy.nimble)
 
@@ -31,7 +31,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [openparser >= 0.4.10](https://nimble.eu.org/pkg/openparser.md)
 - [sweetsyntax >= 0.2.3](https://nimble.eu.org/pkg/sweetsyntax.md)
 
-[Direct dependents: 2](https://nimble.eu.org/api/v1/packages/squeezy/dependents.json)
+[Direct dependents: 1](https://nimble.eu.org/api/v1/packages/squeezy/dependents.json)
 
 ## API and examples
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[squeezy](https://nimble.eu.org/pkg/squeezy.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-16 | 2
+[squeezy](https://nimble.eu.org/pkg/squeezy.md) | Selected | — | >= 2.0.0 | MIT | 2026-12-16 | 1
 [webgui](https://nimble.eu.org/pkg/webgui.md) | #js | 0.9.0 | >= 1.6.0 | MIT | 2026-09-07 | 2
 [tiptap](https://nimble.eu.org/pkg/tiptap.md) | #js | — | >= 2.0.0 | MIT | 2026-09-29 | 0
 [css](https://nimble.eu.org/pkg/css.md) | #css | — | >= 1.0.0 | MIT | 2025-08-07 | 1

@@ -2,7 +2,7 @@
 
 > Elegant sugar
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tang.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tang.html)
 
 [Repository](https://github.com/5-6-1/tang-nim) · [Manifest](https://github.com/5-6-1/tang-nim/blob/HEAD/tang.nimble)
 

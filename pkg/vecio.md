@@ -2,7 +2,7 @@
 
 > vectored io for nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/vecio.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/vecio.html)
 
 [Repository](https://github.com/emekoi/vecio.nim) · [Manifest](https://github.com/emekoi/vecio.nim/blob/HEAD/vecio.nimble)
 

@@ -1,6 +1,6 @@
 # framework packages
 
-44 packages · 11 active GitHub repositories in 90 days · 2027-01-01 UTC
+44 packages · 11 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -33,7 +33,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimbra](https://nimble.eu.org/pkg/nimbra.md): A CLI framework inspired by Go-Cobra · Nim >= 2.2.10
 - [nimtest](https://nimble.eu.org/pkg/nimtest.md): Simple testing framework for Nim · Nim >= 1.6.6
 - [noiseprotocol](https://nimble.eu.org/pkg/noiseprotocol.md): Noise protocol framework implementation in Nim · Nim >= 2.2.4
-- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.22.0 · Nim >= 1.6.0
+- [praxo\_core](https://nimble.eu.org/pkg/praxo_core.md): Embeddable MIT-licensed agent framework for Nim: tools, policy, events, memory, middleware, and an agent loop · stable v0.23.0 · Nim >= 1.6.0
 - [denim\_ui\_canvas](https://nimble.eu.org/pkg/denim_ui_canvas.md): HTML Canvas backend for the denim ui engine · Nim >= 1.4.0
 - [moonlight](https://nimble.eu.org/pkg/moonlight.md): Super fast async SSR framework — type-safe layouts, zero-copy rendering, compile-time HTML optimization, uses Chronos · Nim >= 2.0.0
 - [nimCEF](https://nimble.eu.org/pkg/nimCEF.md): Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge,… · Nim >= 2.0.0

@@ -2,7 +2,7 @@
 
 > Nim client for the Verdictan gateway and control-plane API
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/verdictan.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/verdictan.html)
 
 [Repository](https://github.com/verdictan/sdk) · [Manifest](https://github.com/verdictan/sdk/blob/HEAD/nim/verdictan.nimble) · [Website](https://verdictan.com/docs/api/)
 

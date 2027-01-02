@@ -2,7 +2,7 @@
 
 > A stupid simple Markdown library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/marvdown.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/marvdown.html)
 
 [Repository](https://github.com/openpeeps/marvdown) · [Manifest](https://github.com/openpeeps/marvdown/blob/HEAD/marvdown.nimble)
 
@@ -32,7 +32,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
 - [openparser >= 0.4.2](https://nimble.eu.org/pkg/openparser.md)
 
-[Direct dependents: 3](https://nimble.eu.org/api/v1/packages/marvdown/dependents.json)
+[Direct dependents: 2](https://nimble.eu.org/api/v1/packages/marvdown/dependents.json)
 
 ## API and examples
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[marvdown](https://nimble.eu.org/pkg/marvdown.md) | Selected | 0.2.7 | >= 2.0.0 | MIT | 2026-12-14 | 3
+[marvdown](https://nimble.eu.org/pkg/marvdown.md) | Selected | 0.2.7 | >= 2.0.0 | MIT | 2026-12-14 | 2
 [markdown](https://nimble.eu.org/pkg/markdown.md) | #markdown | — | >= 0.19.0 | MIT | 2026-09-03 | 9
 [nimtomd](https://nimble.eu.org/pkg/nimtomd.md) | #markdown | — | >= 1.0.4 | MIT | 2023-09-30 | 0
 [marky](https://nimble.eu.org/pkg/marky.md) | #markdown | — | >= 2.2.4 | MIT | 2026-12-11 | 0

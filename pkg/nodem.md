@@ -2,7 +2,7 @@
 
 > Call remote Nim functions as if it's local
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nodem.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nodem.html)
 
 [Repository](https://github.com/al6x/nim) · [Manifest](https://github.com/al6x/nim/blob/HEAD/nodem/nodem.nimble) · [Website](https://github.com/al6x/nim/tree/main/nodem)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nodem](https://nimble.eu.org/pkg/nodem.md) | Selected | — | >= 1.4.2 | MIT | 2023-07-11 | 0
-[powpow](https://nimble.eu.org/pkg/powpow.md) | #tcp | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-31 | 13
+[powpow](https://nimble.eu.org/pkg/powpow.md) | #tcp | — | >= 2.2.0 | LGPL-3.0-or-later | 2027-01-02 | 13
 [qwatcher](https://nimble.eu.org/pkg/qwatcher.md) | #network | v0.7.0 | >= 2.0.0 | MIT | 2026-09-26 | 0
 [nimux](https://nimble.eu.org/pkg/nimux.md) | #network | v1.0.9 | >= 1.6.10 | AGPL-3.0-only | 2026-11-30 | 0
 

@@ -2,7 +2,7 @@
 
 > Extract Podia sites courses data
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/getpodia.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/getpodia.html)
 
 [Repository](https://github.com/thisago/getpodia) · [Manifest](https://github.com/thisago/getpodia/blob/HEAD/getpodia.nimble)
 

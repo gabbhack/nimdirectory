@@ -2,7 +2,7 @@
 
 > Nim bindings for qpdf C++ library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/qpdf.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/qpdf.html)
 
 [Repository](https://github.com/fox0430/nim-qpdf) · [Manifest](https://github.com/fox0430/nim-qpdf/blob/HEAD/qpdf.nimble)
 

@@ -2,7 +2,7 @@
 
 > Password generation library in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/passgen.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/passgen.html)
 
 [Repository](https://github.com/rustomax/nim-passgen) · [Manifest](https://github.com/rustomax/nim-passgen/blob/HEAD/passgen.nimble)
 

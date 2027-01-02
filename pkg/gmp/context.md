@@ -2,7 +2,7 @@
 
 > wrapper for the GNU multiple precision arithmetic library (GMP)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gmp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/gmp.html)
 
 [Repository](https://github.com/subsetpark/nim-gmp) · [Manifest](https://github.com/subsetpark/nim-gmp/blob/HEAD/gmp.nimble)
 

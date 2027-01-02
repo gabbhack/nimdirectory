@@ -2,7 +2,7 @@
 
 > Spinny is a tiny terminal spinner package for the Nim Programming Language.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/spinny.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/spinny.html)
 
 [Repository](https://github.com/nimbackup/spinny) · [Manifest](https://github.com/nimbackup/spinny/blob/HEAD/spinny.nimble)
 

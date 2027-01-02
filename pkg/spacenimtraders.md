@@ -2,7 +2,7 @@
 
 > A new awesome nimble package
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/spacenimtraders.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/spacenimtraders.html)
 
 [Repository](https://github.com/ire4ever1190/SpaceNimTraders) · [Manifest](https://github.com/ire4ever1190/SpaceNimTraders/blob/HEAD/spacenimtraders.nimble)
 

@@ -2,7 +2,7 @@
 
 > Bali is an embeddable JavaScript engine written in Nim from scratch.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bali.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bali.html)
 
 [Repository](https://github.com/ferus-web/bali) · [Manifest](https://github.com/ferus-web/bali/blob/HEAD/bali.nimble) · [Website](https://ferus-web.github.io/bali/)
 

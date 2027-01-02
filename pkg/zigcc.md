@@ -2,7 +2,7 @@
 
 > wraps \`zig cc\` to be able to be called by the nim compiler
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/zigcc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/zigcc.html)
 
 [Repository](https://github.com/enthus1ast/zigcc) · [Manifest](https://github.com/enthus1ast/zigcc/blob/HEAD/zigcc.nimble)
 

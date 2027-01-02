@@ -2,7 +2,7 @@
 
 > Read PMTiles v3 tile archives: header, directories, tile lookup and tile bytes
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pmtiles.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pmtiles.html)
 
 [Repository](https://github.com/Xenoglyphiq/pmtiles-nim) · [Manifest](https://github.com/Xenoglyphiq/pmtiles-nim/blob/HEAD/pmtiles.nimble)
 

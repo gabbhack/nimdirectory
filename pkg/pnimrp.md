@@ -2,7 +2,7 @@
 
 > simple terminal radio station player in nim making life easier
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pnimrp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pnimrp.html)
 
 [Repository](https://github.com/antonl-dev/pnimrp) · [Manifest](https://github.com/antonl-dev/pnimrp/blob/HEAD/pnimrp.nimble)
 
@@ -20,7 +20,7 @@ Nimble: `nimble install pnimrp` · Atlas: `atlas use pnimrp`
 - Development manifest: 0.3.1
 - Requires Nim: >= 1.4.0
 - Last commit date: 2026-12-13
-- Stars: 6
+- Stars: 7
 - Documentation: unavailable
 
 Tags: [radio](https://nimble.eu.org/categories/radio.md), [terminal](https://nimble.eu.org/categories/terminal.md), [minimal](https://nimble.eu.org/categories/minimal.md), [mpv](https://nimble.eu.org/categories/mpv.md), [libmpv](https://nimble.eu.org/categories/libmpv.md), [nim-lang](https://nimble.eu.org/categories/nim-lang.md)

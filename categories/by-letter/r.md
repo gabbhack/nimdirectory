@@ -230,6 +230,7 @@
 - [russian](https://nimble.eu.org/categories/russian.md): 2 packages
 - [rust](https://nimble.eu.org/categories/rust.md): 8 packages
 - [rust update syntax](https://nimble.eu.org/categories/x~b87507b037dec0188ea0.md): 1 packages
+- [rust-port](https://nimble.eu.org/categories/rust-port.md): 86 packages
 - [rustls](https://nimble.eu.org/categories/rustls.md): 1 packages
 - [rustup](https://nimble.eu.org/categories/rustup.md): 1 packages
 - [rx](https://nimble.eu.org/categories/rx.md): 2 packages

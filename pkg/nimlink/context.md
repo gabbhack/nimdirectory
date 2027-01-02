@@ -2,7 +2,7 @@
 
 > Links Nim packages via \`srcDir\` correctly
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimlink.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimlink.html)
 
 [Repository](https://github.com/thing-king/nimlink) · [Manifest](https://github.com/thing-king/nimlink/blob/HEAD/nimlink.nimble)
 

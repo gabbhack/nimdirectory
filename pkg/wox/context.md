@@ -2,7 +2,7 @@
 
 > Helper library for writing Wox plugins in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/wox.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/wox.html)
 
 [Repository](https://github.com/roose/nim-wox) · [Manifest](https://github.com/roose/nim-wox/blob/HEAD/wox.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [wox](https://nimble.eu.org/pkg/wox.md) | Selected | — | >= 0.19.0 | MIT | 2020-10-15 | 0
-[pluginkit](https://nimble.eu.org/pkg/pluginkit.md) | #plugins | — | >= 2.0.0 | MIT | 2026-08-22 | 3
+[pluginkit](https://nimble.eu.org/pkg/pluginkit.md) | #plugins | — | >= 2.0.0 | MIT | 2026-08-22 | 2
 [jesterwithplugins](https://nimble.eu.org/pkg/jesterwithplugins.md) | #plugins | v0.5.2 | >= 1.2.0 | MIT | 2021-04-24 | 4
 [zfplugs](https://nimble.eu.org/pkg/zfplugs.md) | #plugins | v0.5.5 | >= 1.4.0 | BSD | 2023-08-30 | 0
 

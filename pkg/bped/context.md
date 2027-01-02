@@ -2,7 +2,7 @@
 
 > Nim implementation of the Bittorrent ascii serialization protocol
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bped.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bped.html)
 
 [Repository](https://github.com/twist-vector/nim-bped) · [Manifest](https://github.com/twist-vector/nim-bped/blob/HEAD/nbped.nimble)
 

@@ -2,7 +2,7 @@
 
 > Small GUI utility for hashing files or mass hashing directories
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hashbrowns.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hashbrowns.html)
 
 [Repository](https://github.com/bk20x/Hashbrowns) · [Manifest](https://github.com/bk20x/Hashbrowns/blob/HEAD/hashbrowns.nimble)
 

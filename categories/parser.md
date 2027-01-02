@@ -1,6 +1,6 @@
 # parser packages
 
-114 packages · 20 active GitHub repositories in 90 days · 2027-01-01 UTC
+114 packages · 20 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -104,7 +104,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [nimony\~aoughwl\~http](https://nimble.eu.org/pkg/nimony~aoughwl~http.md): Transport-free HTTP helpers for nimony: headers, URL/query/form codecs, request parsing, typed methods and status codes, response building, chunked-transfer codec. No socket loop — backs any transpor… (Nimony)
 - [osureplay](https://nimble.eu.org/pkg/osureplay.md): osu! replay parser · Nim >= 0.16.0
 - [parseFixed](https://nimble.eu.org/pkg/parseFixed.md): Parse fixed-width fields within lines of text (complementary to parsecsv) · stable 0.1.2
-- [readfx](https://nimble.eu.org/pkg/readfx.md): FASTX parser for SeqFu (klib) · stable v0.9.0 · Nim >= 2.2.0
+- [readfx](https://nimble.eu.org/pkg/readfx.md): FASTX parser for SeqFu (klib) · stable v0.10.0 · Nim >= 2.2.0
 - [sonaliwan](https://nimble.eu.org/pkg/sonaliwan.md): Parser is a syntaxtic analyzer based on a formal grammar. It verifies that a string adheres to defined rules and generates its syntax tree. It is lightweight, extensible, and suitable for analyzing t… · Nim >= 2.2.10
 - [toon](https://nimble.eu.org/pkg/toon.md): Nim implementation of TOON (Token-Oriented Object Notation): compact, human-readable JSON serialization and parsing for AI and LLM prompt workflows. · Nim >= 2.2.0
 - [usu](https://nimble.eu.org/pkg/usu.md): usu stores usu · Nim >= 2.0.0

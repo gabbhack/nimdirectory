@@ -2,7 +2,7 @@
 
 > A DSL for quickly writing parsers
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/glossolalia.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/glossolalia.html)
 
 [Repository](https://github.com/fowlmouth/glossolalia)
 

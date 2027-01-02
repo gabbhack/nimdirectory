@@ -2,7 +2,7 @@
 
 > a collection of useful macro functionalities
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/macroplus.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/macroplus.html)
 
 [Repository](https://github.com/hamidb80/macroplus) · [Manifest](https://github.com/hamidb80/macroplus/blob/HEAD/macroplus.nimble)
 

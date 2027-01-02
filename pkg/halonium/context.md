@@ -2,7 +2,7 @@
 
 > A browser automation library written in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/halonium.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/halonium.html)
 
 [Repository](https://github.com/halonium/halonium) · [Manifest](https://github.com/halonium/halonium/blob/HEAD/halonium.nimble)
 

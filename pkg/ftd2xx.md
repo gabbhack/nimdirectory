@@ -2,7 +2,7 @@
 
 > Nim wrapper for FTDI ftd2xx library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ftd2xx.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ftd2xx.html)
 
 [Repository](https://github.com/leeooox/ftd2xx) · [Manifest](https://github.com/leeooox/ftd2xx/blob/HEAD/ftd2xx.nimble)
 

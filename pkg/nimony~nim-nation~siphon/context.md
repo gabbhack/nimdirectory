@@ -2,7 +2,7 @@
 
 > Typed SQL, schema, migrations and seeders for Nimony
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimony~nim-nation~siphon.html)
 
 Declared Nimony (Nim 3) support.
 

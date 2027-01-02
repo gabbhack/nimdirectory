@@ -2,7 +2,7 @@
 
 > macro-based HTML templating engine
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/emerald.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/emerald.html)
 
 **Archived repository.**
 

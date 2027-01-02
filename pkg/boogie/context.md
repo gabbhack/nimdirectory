@@ -2,7 +2,7 @@
 
 > A suite of WAL-based data stores
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/boogie.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/boogie.html)
 
 [Repository](https://github.com/openpeeps/boogie) · [Manifest](https://github.com/openpeeps/boogie/blob/HEAD/boogie.nimble)
 

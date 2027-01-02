@@ -2,7 +2,7 @@
 
 > Calculate gematria values for Alphanumeric Qabbala
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/aqcalc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/aqcalc.html)
 
 [Repository](https://github.com/VitorGoatman/aqcalc) · [Manifest](https://github.com/VitorGoatman/aqcalc/blob/HEAD/aqcalc.nimble)
 

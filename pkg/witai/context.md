@@ -2,7 +2,7 @@
 
 > wit.ai client
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/witai.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/witai.html)
 
 [Repository](https://github.com/xmonader/witai-nim) · [Manifest](https://github.com/xmonader/witai-nim/blob/HEAD/witai.nimble)
 

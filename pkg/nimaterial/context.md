@@ -2,7 +2,7 @@
 
 > nimaterial is a CSS output library based on material design.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimaterial.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimaterial.html)
 
 **Archived repository.**
 

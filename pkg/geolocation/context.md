@@ -2,7 +2,7 @@
 
 > Retreive geolocation details from an IP
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/geolocation.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/geolocation.html)
 
 [Repository](https://github.com/HazeCS/geolocation) · [Manifest](https://github.com/HazeCS/geolocation/blob/HEAD/geolocation.nimble)
 

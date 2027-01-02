@@ -2,7 +2,7 @@
 
 > Stupid simple YAML-like implementation from YAML to JsonNode
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nyml.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nyml.html)
 
 **Archived repository.**
 

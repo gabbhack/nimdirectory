@@ -2,7 +2,7 @@
 
 > Predictable state container.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/redux.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/redux.html)
 
 [Repository](https://github.com/pragmagic/redux.nim) · [Manifest](https://github.com/pragmagic/redux.nim/blob/HEAD/redux.nimble)
 

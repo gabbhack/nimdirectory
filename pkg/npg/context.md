@@ -2,7 +2,7 @@
 
 > Password generator in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/npg.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/npg.html)
 
 [Repository](https://github.com/rustomax/npg) · [Manifest](https://github.com/rustomax/npg/blob/HEAD/npg.nimble)
 

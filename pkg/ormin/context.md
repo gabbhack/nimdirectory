@@ -2,7 +2,7 @@
 
 > Prepared SQL statement generator. A lightweight ORM.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ormin.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ormin.html)
 
 [Repository](https://github.com/Araq/ormin) · [Manifest](https://github.com/Araq/ormin/blob/HEAD/ormin.nimble)
 

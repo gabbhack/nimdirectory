@@ -2,7 +2,7 @@
 
 > App/Lang-agnostic package manager library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/datpkgr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/datpkgr.html)
 
 [Repository](https://github.com/openpeeps/datpkgr) · [Manifest](https://github.com/openpeeps/datpkgr/blob/HEAD/datpkgr.nimble)
 
@@ -35,7 +35,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [threading >= 0.3.0](https://nimble.eu.org/pkg/threading.md)
 - [flysystem >= 0.2.3](https://nimble.eu.org/pkg/flysystem.md)
 
-[Direct dependents: 4](https://nimble.eu.org/api/v1/packages/datpkgr/dependents.json)
+[Direct dependents: 3](https://nimble.eu.org/api/v1/packages/datpkgr/dependents.json)
 
 ## API and examples
 
@@ -49,7 +49,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[datpkgr](https://nimble.eu.org/pkg/datpkgr.md) | Selected | — | >= 2.2.12 | MIT | 2026-12-31 | 4
+[datpkgr](https://nimble.eu.org/pkg/datpkgr.md) | Selected | — | >= 2.2.12 | MIT | 2026-12-31 | 3
 [nimble](https://nimble.eu.org/pkg/nimble.md) | #manager | v0.28.1 | >= 1.6.20 | BSD | 2026-12-31 | 2
 [nimp](https://nimble.eu.org/pkg/nimp.md) | #manager | 0.3.3 | >= 1.4.0 | MIT/ISC | 2026-06-18 | 0
 [slim](https://nimble.eu.org/pkg/slim.md) | #manager | — | — | MIT | 2026-05-07 | 0

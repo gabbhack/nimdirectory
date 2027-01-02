@@ -2,7 +2,7 @@
 
 > libmagic for nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/magic.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/magic.html)
 
 [Repository](https://github.com/xmonader/nim-magic) · [Manifest](https://github.com/xmonader/nim-magic/blob/HEAD/magic.nimble)
 

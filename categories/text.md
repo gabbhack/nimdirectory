@@ -1,6 +1,6 @@
 # text packages
 
-39 packages · 10 active GitHub repositories in 90 days · 2027-01-01 UTC
+40 packages · 11 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -29,6 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [rect](https://nimble.eu.org/pkg/rect.md): rect is a command to crop/paste rectangle text. · stable v1.0.1 · Nim >= 0.19.4
 - [undo](https://nimble.eu.org/pkg/undo.md): A persistent undo/redo history manager with snapshot, diff, and JSON support · Nim >= 2.2.10
 - [SDF](https://nimble.eu.org/pkg/SDF.md): Signed Distance Field builder for contour texturing in Nim · Nim >= 0.14.2
+- [TextProcessing](https://nimble.eu.org/pkg/TextProcessing.md): Text extraction and processing for books and office documents (English, Belarusian, Russian) · Nim >= 2.0
 - [harfbuzz](https://nimble.eu.org/pkg/harfbuzz.md): Nim bindings to HarfBuzz text shaping engine · Nim >= 2.2.10
 - [ista](https://nimble.eu.org/pkg/ista.md): Ista - A versatile command line speed reader to enhance your reading efficiency · Nim >= 2.2.0
 - [bibleTools](https://nimble.eu.org/pkg/bibleTools.md): Bible tools! · Nim >= 1.6.4

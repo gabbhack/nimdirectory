@@ -2,7 +2,7 @@
 
 > Little game library using opengl and sfml
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ludens.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ludens.html)
 
 [Repository](https://github.com/rnentjes/nim-ludens)
 

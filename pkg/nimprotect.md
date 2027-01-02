@@ -2,7 +2,7 @@
 
 > NimProtect is a tiny single-macro library for protecting sensitive strings in compiled binaries
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimprotect.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimprotect.html)
 
 [Repository](https://github.com/itaymigdal/NimProtect) · [Manifest](https://github.com/itaymigdal/NimProtect/blob/HEAD/nimprotect.nimble)
 
@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimprotect](https://nimble.eu.org/pkg/nimprotect.md) | Selected | — | >= 1.4.8 | MIT | 2024-10-08 | 0
-[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-31 | 15
+[nimcypher](https://nimble.eu.org/pkg/nimcypher.md) | #encryption | — | >= 2.2.10 | MIT | 2026-12-31 | 14
 [quickcrypt](https://nimble.eu.org/pkg/quickcrypt.md) | #encryption | — | >= 1.4.0 | GPL-3.0-or-later | 2021-07-01 | 0
 [neoid](https://nimble.eu.org/pkg/neoid.md) | #encryption | — | >= 1.4.0 | GPL-3.0-or-later | 2021-07-02 | 1
 

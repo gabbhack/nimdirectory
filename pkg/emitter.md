@@ -2,7 +2,7 @@
 
 > Supranim's Event Emitter - Subscribe & listen for various events within your application
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/emitter.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/emitter.html)
 
 [Repository](https://github.com/supranim/emitter) · [Manifest](https://github.com/supranim/emitter/blob/HEAD/emitter.nimble)
 

@@ -2,7 +2,7 @@
 
 > casting macro for procedure parameters
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/caster.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/caster.html)
 
 [Repository](https://github.com/hamidb80/caster) · [Manifest](https://github.com/hamidb80/caster/blob/HEAD/caster.nimble)
 

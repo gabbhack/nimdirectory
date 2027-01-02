@@ -2,7 +2,7 @@
 
 > High level SDL 1.2 shared library wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nsdl1.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nsdl1.html)
 
 [Repository](https://github.com/amnr/nsdl1) · [Manifest](https://github.com/amnr/nsdl1/blob/HEAD/nsdl1.nimble)
 

@@ -2,7 +2,7 @@
 
 > Simple multidimensional vector math
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/vectors.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/vectors.html)
 
 [Repository](https://github.com/blamestross/nimrod-vectors)
 

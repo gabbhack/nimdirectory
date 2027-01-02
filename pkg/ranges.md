@@ -2,7 +2,7 @@
 
 > Exploration of various implementations of memory range types
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ranges.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ranges.html)
 
 **Archived repository.**
 

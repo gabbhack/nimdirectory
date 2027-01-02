@@ -2,7 +2,7 @@
 
 > Bindings for Libevent
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libevent.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libevent.html)
 
 [Repository](https://github.com/nimbase/libevent-nim) · [Manifest](https://github.com/nimbase/libevent-nim/blob/HEAD/libevent.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [libevent](https://nimble.eu.org/pkg/libevent.md) | Selected | — | >= 2.0.0 | MIT | 2026-08-16 | 1
-[powpow](https://nimble.eu.org/pkg/powpow.md) | #http | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-31 | 13
+[powpow](https://nimble.eu.org/pkg/powpow.md) | #http | — | >= 2.2.0 | LGPL-3.0-or-later | 2027-01-02 | 13
 [rtmp](https://nimble.eu.org/pkg/rtmp.md) | #libevent | — | >= 2.2.0 | MIT | 2026-09-10 | 1
 [mummy](https://nimble.eu.org/pkg/mummy.md) | #http | 0.4.8 | >= 1.6.8 | MIT | 2026-04-30 | 7
 

@@ -2,7 +2,7 @@
 
 > Module for working with RIS citation files
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ris.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ris.html)
 
 [Repository](https://github.com/achesak/nim-ris)
 

@@ -2,7 +2,7 @@
 
 > Document readers and writers: DOCX, PDF, RTF, ODT, TXT, XLSX, PPTX
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/opendocs.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/opendocs.html)
 
 [Repository](https://github.com/nimbase/opendocs) · [Manifest](https://github.com/nimbase/opendocs/blob/HEAD/opendocs.nimble)
 

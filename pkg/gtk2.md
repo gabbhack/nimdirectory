@@ -2,7 +2,7 @@
 
 > Wrapper for gtk2, a feature rich toolkit for creating graphical user interfaces
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gtk2.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/gtk2.html)
 
 [Repository](https://github.com/nim-lang/gtk2) · [Manifest](https://github.com/nim-lang/gtk2/blob/HEAD/gtk2.nimble)
 

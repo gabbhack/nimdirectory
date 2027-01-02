@@ -2,7 +2,7 @@
 
 > Conway's Game of Life implemented in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hayaa.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hayaa.html)
 
 [Repository](https://github.com/angus-lherrou/hayaa) · [Manifest](https://github.com/angus-lherrou/hayaa/blob/HEAD/hayaa.nimble)
 

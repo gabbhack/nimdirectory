@@ -2,7 +2,7 @@
 
 > Nim wasm runtime
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/wasmrt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/wasmrt.html)
 
 [Repository](https://github.com/yglukhov/wasmrt) · [Manifest](https://github.com/yglukhov/wasmrt/blob/HEAD/wasmrt.nimble)
 

@@ -2,7 +2,7 @@
 
 > Router for Karax frontend framework.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/kraut.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/kraut.html)
 
 [Repository](https://github.com/moigagoo/kraut) · [Manifest](https://github.com/moigagoo/kraut/blob/HEAD/kraut.nimble)
 

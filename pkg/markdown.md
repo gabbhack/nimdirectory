@@ -2,7 +2,7 @@
 
 > A Beautiful Markdown Parser in the Nim World.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/markdown.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/markdown.html)
 
 [Repository](https://github.com/soasme/nim-markdown) · [Manifest](https://github.com/soasme/nim-markdown/blob/HEAD/markdown.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [markdown](https://nimble.eu.org/pkg/markdown.md) | Selected | — | >= 0.19.0 | MIT | 2026-09-03 | 9
-[marvdown](https://nimble.eu.org/pkg/marvdown.md) | #markdown | 0.2.7 | >= 2.0.0 | MIT | 2026-12-14 | 3
+[marvdown](https://nimble.eu.org/pkg/marvdown.md) | #markdown | 0.2.7 | >= 2.0.0 | MIT | 2026-12-14 | 2
 [booyaka](https://nimble.eu.org/pkg/booyaka.md) | #markdown | — | >= 2.0.0 | AGPL-3.0-or-later | 2026-11-21 | 0
 [marky](https://nimble.eu.org/pkg/marky.md) | #markdown | — | >= 2.2.4 | MIT | 2026-12-11 | 0
 

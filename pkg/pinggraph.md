@@ -2,7 +2,7 @@
 
 > Simple terminal ping graph
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pinggraph.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pinggraph.html)
 
 [Repository](https://github.com/SolitudeSF/pinggraph) · [Manifest](https://github.com/SolitudeSF/pinggraph/blob/HEAD/pinggraph.nimble)
 

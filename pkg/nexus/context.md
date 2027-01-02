@@ -2,7 +2,7 @@
 
 > Nexus provides a high-level web framework for Nim, with batteries included.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nexus.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nexus.html)
 
 [Repository](https://github.com/jfilby/nexus) · [Manifest](https://github.com/jfilby/nexus/blob/HEAD/nexus.nimble)
 

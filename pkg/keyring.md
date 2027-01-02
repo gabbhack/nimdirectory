@@ -2,7 +2,7 @@
 
 > Cross-platform access to OS keychain
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/keyring.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/keyring.html)
 
 [Repository](https://github.com/iffy/nim-keyring) · [Manifest](https://github.com/iffy/nim-keyring/blob/HEAD/keyring.nimble)
 

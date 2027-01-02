@@ -2,7 +2,7 @@
 
 > Negamax AI search-tree algorithm for two player games
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/negamax.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/negamax.html)
 
 [Repository](https://github.com/JohnAD/negamax) · [Manifest](https://github.com/JohnAD/negamax/blob/HEAD/negamax.nimble)
 

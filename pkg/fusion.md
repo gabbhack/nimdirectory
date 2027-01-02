@@ -2,7 +2,7 @@
 
 > Nim's official stdlib extension
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fusion.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fusion.html)
 
 [Repository](https://github.com/nim-lang/fusion) · [Manifest](https://github.com/nim-lang/fusion/blob/HEAD/fusion.nimble)
 

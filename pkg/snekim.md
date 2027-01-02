@@ -2,7 +2,7 @@
 
 > A simple implementation of the classic snake game
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/snekim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/snekim.html)
 
 [Repository](https://codeberg.org/annaaurora/snekim) · [Manifest](https://codeberg.org/annaaurora/snekim/src/branch/main/snekim.nimble)
 

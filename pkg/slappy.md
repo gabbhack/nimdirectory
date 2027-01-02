@@ -2,7 +2,7 @@
 
 > A 3d sound API for nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/slappy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/slappy.html)
 
 [Repository](https://github.com/treeform/slappy) · [Manifest](https://github.com/treeform/slappy/blob/HEAD/slappy.nimble)
 

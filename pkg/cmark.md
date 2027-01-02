@@ -2,7 +2,7 @@
 
 > libcmark wrapper for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cmark.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cmark.html)
 
 [Repository](https://github.com/zengxs/nim-cmark) · [Manifest](https://github.com/zengxs/nim-cmark/blob/HEAD/cmark.nimble)
 

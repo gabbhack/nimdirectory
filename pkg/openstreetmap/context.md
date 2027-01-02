@@ -2,7 +2,7 @@
 
 > OpenStreetMap API Lib for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/openstreetmap.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/openstreetmap.html)
 
 [Repository](https://github.com/juancarlospaco/nim-openstreetmap) · [Manifest](https://github.com/juancarlospaco/nim-openstreetmap/blob/HEAD/openstreetmap.nimble)
 

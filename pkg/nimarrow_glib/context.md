@@ -2,7 +2,7 @@
 
 > apache arrow and parquet c api bindings
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimarrow_glib.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimarrow_glib.html)
 
 [Repository](https://github.com/emef/nimarrow_glib) · [Manifest](https://github.com/emef/nimarrow_glib/blob/HEAD/nimarrow_glib.nimble)
 

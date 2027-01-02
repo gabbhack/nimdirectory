@@ -2,7 +2,7 @@
 
 > Very fast and lightweight YouTube scraper for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/youtubescraper.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/youtubescraper.html)
 
 [Repository](https://github.com/TaxMachine/youtubescraper) · [Manifest](https://github.com/TaxMachine/youtubescraper/blob/HEAD/youtubescraper.nimble)
 

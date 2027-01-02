@@ -2,7 +2,7 @@
 
 > A helper module for writing unit tests in Nim with nake or similar build system.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/findtests.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/findtests.html)
 
 [Repository](https://github.com/jackvandrunen/findtests) · [Manifest](https://github.com/jackvandrunen/findtests/blob/HEAD/findtests.nimble)
 

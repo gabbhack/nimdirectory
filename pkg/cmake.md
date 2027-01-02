@@ -2,7 +2,7 @@
 
 > CMake for Nimble
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cmake.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cmake.html)
 
 [Repository](https://github.com/genotrance/cmake) · [Manifest](https://github.com/genotrance/cmake/blob/HEAD/cmake.nimble)
 

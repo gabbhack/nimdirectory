@@ -2,7 +2,7 @@
 
 > A simple chunked external protocol interface for Splunk custom search commands.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nim_cexc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nim_cexc.html)
 
 [Repository](https://github.com/metasyn/nim-cexc-splunk) · [Manifest](https://github.com/metasyn/nim-cexc-splunk/blob/HEAD/nim_cexc.nimble)
 

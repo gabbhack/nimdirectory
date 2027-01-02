@@ -2,7 +2,7 @@
 
 > A Java version manager and build tool written in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jv.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jv.html)
 
 [Repository](https://github.com/meenbeese/jv) · [Manifest](https://github.com/meenbeese/jv/blob/HEAD/jv.nimble)
 

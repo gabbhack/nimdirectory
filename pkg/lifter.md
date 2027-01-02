@@ -2,7 +2,7 @@
 
 > Lifts compile-time object to AST
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lifter.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lifter.html)
 
 [Repository](https://github.com/thing-king/lifter) · [Manifest](https://github.com/thing-king/lifter/blob/HEAD/lifter.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [lifter](https://nimble.eu.org/pkg/lifter.md) | Selected | — | >= 1.0.0 | MIT | 2025-10-15 | 1
-[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 5
+[sweetsyntax](https://nimble.eu.org/pkg/sweetsyntax.md) | #ast | — | >= 2.0.0 | MIT | 2026-11-15 | 4
 [nuance](https://nimble.eu.org/pkg/nuance.md) | #ast | — | >= 1.6.12 | MIT | 2026-04-10 | 0
 [skinsuit](https://nimble.eu.org/pkg/skinsuit.md) | #object | v0.2.6 | >= 1.6.0 | MIT | 2026-04-10 | 0
 

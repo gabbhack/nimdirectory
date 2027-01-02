@@ -2,7 +2,7 @@
 
 > A web framework inspired by ExpressJS 🐇⚡
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/phoon.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/phoon.html)
 
 **Archived repository.**
 

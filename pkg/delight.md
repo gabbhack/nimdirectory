@@ -2,7 +2,7 @@
 
 > Engine-agnostic library for computing 2D raycasted lights
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/delight.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/delight.html)
 
 [Repository](https://github.com/liquidev/delight) · [Manifest](https://github.com/liquidev/delight/blob/HEAD/delight.nimble)
 

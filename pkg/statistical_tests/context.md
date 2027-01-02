@@ -2,7 +2,7 @@
 
 > Statistical tests in Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/statistical_tests.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/statistical_tests.html)
 
 [Repository](https://github.com/ayman-albaz/statistical-tests) · [Manifest](https://github.com/ayman-albaz/statistical-tests/blob/HEAD/statistical_tests.nimble)
 

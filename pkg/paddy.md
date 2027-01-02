@@ -2,7 +2,7 @@
 
 > Paddy is a gamepad API for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/paddy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/paddy.html)
 
 [Repository](https://github.com/treeform/paddy) · [Manifest](https://github.com/treeform/paddy/blob/HEAD/paddy.nimble)
 

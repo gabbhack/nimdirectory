@@ -2,7 +2,7 @@
 
 > Nim wrapper for (and with) Celtoys's Remotery
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/Remotery.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/Remotery.html)
 
 [Repository](https://github.com/auRose94/Nim-Remotery) · [Manifest](https://github.com/auRose94/Nim-Remotery/blob/HEAD/Remotery.nimble)
 

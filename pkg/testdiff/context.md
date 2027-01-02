@@ -2,7 +2,7 @@
 
 > Simple utility for diffing values in tests.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/testdiff.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/testdiff.html)
 
 [Repository](https://github.com/geotre/testdiff) · [Manifest](https://github.com/geotre/testdiff/blob/HEAD/testdiff.nimble)
 

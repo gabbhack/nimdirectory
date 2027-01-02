@@ -2,7 +2,7 @@
 
 > Headless ANSI VT grid renderer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ttty.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ttty.html)
 
 [Repository](https://github.com/capocasa/ttty) · [Manifest](https://github.com/capocasa/ttty/blob/HEAD/ttty.nimble)
 

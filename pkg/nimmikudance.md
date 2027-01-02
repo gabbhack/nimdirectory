@@ -2,7 +2,7 @@
 
 > MMD I/O!
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimmikudance.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimmikudance.html)
 
 [Repository](https://github.com/aphkyle/NimMikuDance) · [Manifest](https://github.com/aphkyle/NimMikuDance/blob/HEAD/nimmikudance.nimble)
 

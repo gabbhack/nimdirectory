@@ -2,7 +2,7 @@
 
 > UUIDs in pure Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/uuid4.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/uuid4.html)
 
 [Repository](https://github.com/vtbassmatt/nim-uuid4) · [Manifest](https://github.com/vtbassmatt/nim-uuid4/blob/HEAD/uuid4.nimble)
 

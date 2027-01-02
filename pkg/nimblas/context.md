@@ -2,7 +2,7 @@
 
 > BLAS for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimblas.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimblas.html)
 
 [Repository](https://github.com/SciNim/nimblas) · [Manifest](https://github.com/SciNim/nimblas/blob/HEAD/nimblas.nimble) · [Website](https://github.com/andreaferretti/nimblas)
 

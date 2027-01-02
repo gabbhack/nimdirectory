@@ -2,7 +2,7 @@
 
 > High level, asynchronous file API mimicking Python's file interface.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/asyncpythonfile.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/asyncpythonfile.html)
 
 [Repository](https://github.com/jackvandrunen/asyncpythonfile-nim) · [Manifest](https://github.com/jackvandrunen/asyncpythonfile-nim/blob/HEAD/asyncpythonfile.nimble)
 

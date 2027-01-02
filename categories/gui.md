@@ -1,6 +1,6 @@
 # gui packages
 
-88 packages · 23 active GitHub repositories in 90 days · 2027-01-01 UTC
+88 packages · 23 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -20,7 +20,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [webview](https://nimble.eu.org/pkg/webview.md): Nim bindings for https&#58;//github.com/zserge/webview, a cross platform single header webview library · Nim >= 0.17.2
 - [imguin](https://nimble.eu.org/pkg/imguin.md): Nim binding for Dear ImGui / CImGui · stable v1.89.4 · Nim >= 2.0.16
 - [uirelays](https://nimble.eu.org/pkg/uirelays.md): Native Nim UI library based on "relays" (dependency injection via global callbacks). Has Windows API, X11, Cocoa and SDL 3 support. · Nim >= 2.0.0
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.0 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.1 · Nim >= 2.2.12
 - [cssgrid](https://nimble.eu.org/pkg/cssgrid.md): pure Nim CSS Grid layout engine · Nim >= 1.2
 - [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.45.0 · Nim >= 2.2.12
 - [iup](https://nimble.eu.org/pkg/iup.md): Bindings for the IUP widget toolkit

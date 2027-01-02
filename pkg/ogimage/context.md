@@ -2,7 +2,7 @@
 
 > Pure-Nim OpenGraph image generator on top of nvg
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ogimage.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ogimage.html)
 
 [Repository](https://github.com/nimbase/ogimage) · [Manifest](https://github.com/nimbase/ogimage/blob/HEAD/ogimage.nimble)
 

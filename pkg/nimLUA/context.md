@@ -2,7 +2,7 @@
 
 > glue code generator to bind Nim and Lua together using Nim's powerful macro
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimLUA.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimLUA.html)
 
 [Repository](https://github.com/jangko/nimLUA) · [Manifest](https://github.com/jangko/nimLUA/blob/HEAD/nimLUA.nimble)
 

@@ -2,7 +2,7 @@
 
 > Nim port of Python's grp module for working with the UNIX group database file
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/grp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/grp.html)
 
 [Repository](https://github.com/achesak/nim-grp)
 

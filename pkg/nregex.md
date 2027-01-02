@@ -2,7 +2,7 @@
 
 > A DFA based regex engine
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nregex.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nregex.html)
 
 [Repository](https://github.com/nitely/nregex) · [Manifest](https://github.com/nitely/nregex/blob/HEAD/nregex.nimble)
 

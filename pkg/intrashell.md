@@ -2,7 +2,7 @@
 
 > A lightweight library for using shared libraries as dynamic modules
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/intrashell.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/intrashell.html)
 
 [Repository](https://github.com/CarmeloMaitaO/intrashell) · [Manifest](https://github.com/CarmeloMaitaO/intrashell/blob/HEAD/intrashell.nimble)
 

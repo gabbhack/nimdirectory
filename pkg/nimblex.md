@@ -2,7 +2,7 @@
 
 > Run command line tools directly from the Nimble Directory
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimblex.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimblex.html)
 
 [Repository](https://github.com/jjv360/nimblex) · [Manifest](https://github.com/jjv360/nimblex/blob/HEAD/nimblex.nimble)
 

@@ -2,7 +2,7 @@
 
 > Silero VAD Voice Activity Detection
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/silerovad.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/silerovad.html)
 
 [Repository](https://github.com/nitely/nim-silero-vad) · [Manifest](https://github.com/nitely/nim-silero-vad/blob/HEAD/silerovad.nimble)
 

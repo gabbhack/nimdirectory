@@ -2,7 +2,7 @@
 
 > Simple plugin implementation
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pluginmanager.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pluginmanager.html)
 
 [Repository](https://github.com/samdmarshall/plugin-manager) · [Manifest](https://github.com/samdmarshall/plugin-manager/blob/HEAD/pluginmanager.nimble)
 

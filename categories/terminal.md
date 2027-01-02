@@ -1,6 +1,6 @@
 # terminal packages
 
-80 packages · 23 active GitHub repositories in 90 days · 2027-01-01 UTC
+80 packages · 23 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -38,12 +38,12 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [conio](https://nimble.eu.org/pkg/conio.md): .NET-inspired lightweight terminal library · Nim >= 0.18.0
 - [QRterm](https://nimble.eu.org/pkg/QRterm.md): A simple QR generator in your terminal. · stable v1.0.1 · Nim >= 1.6.0
 - [autotyper](https://nimble.eu.org/pkg/autotyper.md): Keyboard typing emulator · Nim >= 1.0.2
+- [pnimrp](https://nimble.eu.org/pkg/pnimrp.md): simple terminal radio station player in nim making life easier · stable v0.3.1 · Nim >= 1.4.0
 - [rain](https://nimble.eu.org/pkg/rain.md): Rain simulation in your terminal · Nim >= 0.20.0
 - [terminal\_style](https://nimble.eu.org/pkg/terminal_style.md): ANSI styling and terminal-aware text utilities for Nim · stable v0.1.2 · Nim >= 2.0.0
 - [cliprompts](https://nimble.eu.org/pkg/cliprompts.md): Interactive CLI prompt library for Nim. Simple, typed, cross-platform, still cozy. · Nim >= 2.0.0
 - [ncurses](https://nimble.eu.org/pkg/ncurses.md): A wrapper for NCurses · Nim >= 0.19.0
 - [nimpretty\_t](https://nimble.eu.org/pkg/nimpretty_t.md): Use nimpretty with tab indentation. · stable v0.4.0 · Nim >= 2.0.4
-- [pnimrp](https://nimble.eu.org/pkg/pnimrp.md): simple terminal radio station player in nim making life easier · stable v0.3.1 · Nim >= 1.4.0
 - [tatui](https://nimble.eu.org/pkg/tatui.md): TATUÍ is a ergonomic, immediate-mode Terminal User Interface library for Nim. · stable v0.1.2 · Nim >= 2.0.0
 - [bearlibterminal](https://nimble.eu.org/pkg/bearlibterminal.md): Wrapper for the C\[++\] library BearLibTerminal · Nim >= 0.19.0
 - [webterminal](https://nimble.eu.org/pkg/webterminal.md): Very simple browser Javascript TTY web terminal · stable v0.0.2 · Nim >= 1.0.0

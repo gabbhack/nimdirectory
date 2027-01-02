@@ -2,7 +2,7 @@
 
 > Universally Unique Lexicographically Sortable Identifier
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ulid.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ulid.html)
 
 [Repository](https://github.com/adelq/ulid) · [Manifest](https://github.com/adelq/ulid/blob/HEAD/ulid.nimble)
 

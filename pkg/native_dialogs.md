@@ -2,7 +2,7 @@
 
 > Implements framework-agnostic native operating system dialogs calls
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/native_dialogs.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/native_dialogs.html)
 
 **Archived repository.**
 

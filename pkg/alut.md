@@ -2,7 +2,7 @@
 
 > OpenAL Utility Toolkit (ALUT)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/alut.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/alut.html)
 
 [Repository](https://github.com/rmt/alut) · [Manifest](https://github.com/rmt/alut/blob/HEAD/alut.nimble)
 

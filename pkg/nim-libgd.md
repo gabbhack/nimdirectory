@@ -2,7 +2,7 @@
 
 > Nim Wrapper for LibGD 2.x
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nim-libgd.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nim-libgd.html)
 
 [Repository](https://github.com/mrhdias/nim-libgd) · [Manifest](https://github.com/mrhdias/nim-libgd/blob/HEAD/libgd.nimble)
 

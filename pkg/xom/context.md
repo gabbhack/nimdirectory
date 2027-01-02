@@ -2,7 +2,7 @@
 
 > Transform XML trees into performant JavaScript DOM calls at compile-time.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/xom.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/xom.html)
 
 **Archived repository.**
 

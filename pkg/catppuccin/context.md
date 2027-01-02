@@ -2,7 +2,7 @@
 
 > Catppuccin colors for nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/catppuccin.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/catppuccin.html)
 
 [Repository](https://github.com/catppuccin/nim) · [Manifest](https://github.com/catppuccin/nim/blob/HEAD/catppuccin.nimble) · [External documentation](https://catppuccin.github.io/nim)
 

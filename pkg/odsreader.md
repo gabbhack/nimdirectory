@@ -2,7 +2,7 @@
 
 > OpenDocument Spreadhseet reader
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/odsreader.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/odsreader.html)
 
 [Repository](https://github.com/dariolah/odsreader) · [Manifest](https://github.com/dariolah/odsreader/blob/HEAD/odsreader.nimble)
 

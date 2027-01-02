@@ -2,7 +2,7 @@
 
 > Lua convenience library for nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/luna.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/luna.html)
 
 [Repository](https://github.com/smallfx/luna.nim)
 

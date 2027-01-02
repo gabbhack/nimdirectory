@@ -2,7 +2,7 @@
 
 > sqlite wrapper with fts5 and cflags configuration for sqlite.c. Builds sqlite from source
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/niqlite.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/niqlite.html)
 
 [Repository](https://github.com/mentalonigiri/niqlite) · [Manifest](https://github.com/mentalonigiri/niqlite/blob/HEAD/niqlite.nimble)
 

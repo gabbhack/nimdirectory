@@ -2,7 +2,7 @@
 
 > A new awesome nimble package
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rcedit.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/rcedit.html)
 
 [Repository](https://github.com/nimpacker/rcedit) · [Manifest](https://github.com/nimpacker/rcedit/blob/HEAD/rcedit.nimble) · [Website](https://github.com/bung87/rcedit)
 

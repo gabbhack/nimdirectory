@@ -2,7 +2,7 @@
 
 > A vectorized Quicksort (AVX2-only)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/vqsort.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/vqsort.html)
 
 [Repository](https://github.com/Asc2011/vqsort) · [Manifest](https://github.com/Asc2011/vqsort/blob/HEAD/vqsort.nimble)
 

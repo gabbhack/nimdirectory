@@ -2,7 +2,7 @@
 
 > Obsolete - please use oculus instead!
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/io-oculus.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/io-oculus.html)
 
 [Repository](https://github.com/nimious/oculus) · [Manifest](https://github.com/nimious/oculus/blob/HEAD/oculus.nimble) · [Website](https://github.com/nimious/io-oculus)
 

@@ -2,7 +2,7 @@
 
 > Interpolation routines for data and animation.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/skinterpolate.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/skinterpolate.html)
 
 [Repository](https://github.com/Skrylar/skInterpolate) · [Manifest](https://github.com/Skrylar/skInterpolate/blob/HEAD/skinterpolate.nimble)
 

@@ -2,7 +2,7 @@
 
 > OpenWeatherMap API Lib for Nim, Free world wide Creative Commons & Open Data Licensed Weather data
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/openweathermap.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/openweathermap.html)
 
 [Repository](https://github.com/juancarlospaco/nim-openweathermap) · [Manifest](https://github.com/juancarlospaco/nim-openweathermap/blob/HEAD/openweathermap.nimble)
 

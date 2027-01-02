@@ -2,7 +2,7 @@
 
 > A 2D\|3D game engine
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/frag.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/frag.html)
 
 **Archived repository.**
 

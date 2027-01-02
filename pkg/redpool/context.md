@@ -2,7 +2,7 @@
 
 > Redis connection pool
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/redpool.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/redpool.html)
 
 [Repository](https://github.com/zedeus/redpool) · [Manifest](https://github.com/zedeus/redpool/blob/HEAD/redpool.nimble)
 

@@ -2,7 +2,7 @@
 
 > Fast persistent key-value store, based on libmdbx
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/NimDBX.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/NimDBX.html)
 
 **Archived repository.**
 

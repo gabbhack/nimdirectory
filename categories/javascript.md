@@ -1,6 +1,6 @@
 # javascript packages
 
-37 packages · 9 active GitHub repositories in 90 days · 2027-01-01 UTC
+37 packages · 9 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -15,7 +15,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [treesitter\_javascript](https://nimble.eu.org/pkg/treesitter_javascript.md): Nim wrapper for Javascript language support within tree-sitter
 - [NPython](https://nimble.eu.org/pkg/NPython.md): Python interpreter implemented in Nim, supporting JS backends · stable v0.2.2 · Nim > 2.0.8
 - [WebGL](https://nimble.eu.org/pkg/WebGL.md): Experimental wrapper to webgl for Nim
-- [carne](https://nimble.eu.org/pkg/carne.md): JavaScript runtime on JavaScriptCore · stable 0.1.11 · Nim >= 2.2.10
+- [carne](https://nimble.eu.org/pkg/carne.md): JavaScript runtime on JavaScriptCore · stable 0.1.11 · Nim >= 2.2.0
 - [d3](https://nimble.eu.org/pkg/d3.md): A D3.js wrapper for Nim · Nim >= 0.20.0
 - [jscanvas](https://nimble.eu.org/pkg/jscanvas.md): a wrapper for the Canvas API · Nim >= 1.0.9
 - [webaudio](https://nimble.eu.org/pkg/webaudio.md): API for Web Audio (JS) · Nim >= 1.0.0

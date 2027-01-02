@@ -2,7 +2,7 @@
 
 > Efficient Bloom filter implementation in Nim using MurmurHash3.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bloom.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bloom.html)
 
 [Repository](https://github.com/boydgreenfield/nimrod-bloom) · [Manifest](https://github.com/boydgreenfield/nimrod-bloom/blob/HEAD/bloom.nimble) · [Website](https://www.github.com/boydgreenfield/nimrod-bloom)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bloom](https://nimble.eu.org/pkg/bloom.md) | Selected | v0.1.0 | >= 1.0.0 | MIT | 2020-07-27 | 0
-[eth](https://nimble.eu.org/pkg/eth.md) | #bloom-filter | v0.9.5 | >= 2.2.14 | Apache-2.0 | 2026-12-29 | 5
+[eth](https://nimble.eu.org/pkg/eth.md) | #bloom-filter | v0.9.5 | >= 2.2.14 | Apache-2.0 | 2027-01-01 | 5
 [BitVector](https://nimble.eu.org/pkg/BitVector.md) | #bloom | — | >= 0.19.2 | MIT | 2026-06-15 | 0
 [murmur3](https://nimble.eu.org/pkg/murmur3.md) | #murmurhash | v0.2.0 | — | MIT | 2017-03-09 | 0
 

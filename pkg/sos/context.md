@@ -2,7 +2,7 @@
 
 > Nim wrapper for Sandia OpenSHMEM, a high performance computing (HPC), distributed shared symmetric memory library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sos.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sos.html)
 
 [Repository](https://github.com/ct-clmsn/nim-sos) · [Manifest](https://github.com/ct-clmsn/nim-sos/blob/HEAD/sos.nimble)
 

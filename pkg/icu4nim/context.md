@@ -2,7 +2,7 @@
 
 > Non-mature ICU 76.x bindings in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/icu4nim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/icu4nim.html)
 
 [Repository](https://github.com/ferus-web/icu4nim) · [Manifest](https://github.com/ferus-web/icu4nim/blob/HEAD/icu4nim.nimble)
 

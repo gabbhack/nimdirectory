@@ -2,7 +2,7 @@
 
 > Auth & Session Management for Supranim apps
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/supranim_session.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/supranim_session.html)
 
 [Repository](https://github.com/supranim/session) · [Manifest](https://github.com/supranim/session/blob/HEAD/supranim_session.nimble)
 

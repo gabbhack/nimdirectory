@@ -2,7 +2,7 @@
 
 > Encode and decode the logfmt (key=value) structured logging format. Zero dependencies.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/logfmt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/logfmt.html)
 
 [Repository](https://github.com/Uyuz-ux/logfmt) · [Manifest](https://github.com/Uyuz-ux/logfmt/blob/HEAD/logfmt.nimble)
 

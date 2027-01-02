@@ -2,7 +2,7 @@
 
 > Proton template engine for xml and xhtml files
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/proton.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/proton.html)
 
 [Repository](https://github.com/jasonrbriggs/proton-nim) · [Manifest](https://github.com/jasonrbriggs/proton-nim/blob/HEAD/proton.nimble)
 

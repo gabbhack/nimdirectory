@@ -2,7 +2,7 @@
 
 > Friendly value-or-error type
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/results.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/results.html)
 
 [Repository](https://github.com/arnetheduck/nim-results) · [Manifest](https://github.com/arnetheduck/nim-results/blob/HEAD/results.nimble)
 

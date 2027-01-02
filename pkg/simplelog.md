@@ -2,7 +2,7 @@
 
 > A deadly simply log package supporting very simple colorful logging.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/simplelog.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/simplelog.html)
 
 [Repository](https://github.com/sslime336/simplelog)
 

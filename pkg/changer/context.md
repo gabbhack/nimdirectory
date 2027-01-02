@@ -2,7 +2,7 @@
 
 > A tool for managing a project's changelog
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/changer.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/changer.html)
 
 [Repository](https://github.com/iffy/changer) · [Manifest](https://github.com/iffy/changer/blob/HEAD/changer.nimble)
 

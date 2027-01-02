@@ -2,7 +2,7 @@
 
 > ANSI art + MIDI music editor
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ansiwave.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ansiwave.html)
 
 [Repository](https://github.com/ansiwave/ansiwave) · [Manifest](https://github.com/ansiwave/ansiwave/blob/HEAD/ansiwave.nimble)
 

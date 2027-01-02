@@ -2,7 +2,7 @@
 
 > A high-level Nim Argon2 password hashing library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/argon2_highlevel.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/argon2_highlevel.html)
 
 [Repository](https://github.com/termermc/argon2-highlevel) · [Manifest](https://github.com/termermc/argon2-highlevel/blob/HEAD/argon2_highlevel.nimble)
 

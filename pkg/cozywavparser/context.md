@@ -2,7 +2,7 @@
 
 > Basic WAV file header parser
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cozywavparser.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cozywavparser.html)
 
 [Repository](https://github.com/indiscipline/cozywavparser) · [Manifest](https://github.com/indiscipline/cozywavparser/blob/HEAD/cozywavparser.nimble)
 

@@ -2,7 +2,7 @@
 
 > Algebraic data types and pattern matching
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/patty.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/patty.html)
 
 [Repository](https://github.com/andreaferretti/patty) · [Manifest](https://github.com/andreaferretti/patty/blob/HEAD/patty.nimble)
 

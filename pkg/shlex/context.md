@@ -2,7 +2,7 @@
 
 > Library for splitting a string into shell words
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/shlex.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/shlex.html)
 
 [Repository](https://github.com/SolitudeSF/shlex) · [Manifest](https://github.com/SolitudeSF/shlex/blob/HEAD/shlex.nimble)
 

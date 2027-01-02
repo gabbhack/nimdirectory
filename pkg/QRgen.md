@@ -2,7 +2,7 @@
 
 > A QR code generation library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/QRgen.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/QRgen.html)
 
 [Repository](https://github.com/aruZeta/QRgen) · [Manifest](https://github.com/aruZeta/QRgen/blob/HEAD/QRgen.nimble)
 

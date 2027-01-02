@@ -2,7 +2,7 @@
 
 > DENIM - Nim code to Bun.js/Node.js in seconds via NAPI
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/denim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/denim.html)
 
 [Repository](https://github.com/openpeeps/denim) · [Manifest](https://github.com/openpeeps/denim/blob/HEAD/denim.nimble)
 

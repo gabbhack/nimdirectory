@@ -2,7 +2,7 @@
 
 > Converts html to karax.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/html2karax.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/html2karax.html)
 
 [Repository](https://github.com/nim-lang-cn/html2karax) · [Manifest](https://github.com/nim-lang-cn/html2karax/blob/HEAD/html2karax.nimble)
 

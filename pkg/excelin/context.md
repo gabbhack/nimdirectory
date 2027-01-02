@@ -2,7 +2,7 @@
 
 > Create and read Excel purely in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/excelin.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/excelin.html)
 
 [Repository](https://github.com/mashingan/excelin) · [Manifest](https://github.com/mashingan/excelin/blob/HEAD/excelin.nimble)
 

@@ -2,7 +2,7 @@
 
 > libvlc bindings for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libvlc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libvlc.html)
 
 [Repository](https://github.com/nimbackup/nim-libvlc) · [Manifest](https://github.com/nimbackup/nim-libvlc/blob/HEAD/libvlc.nimble)
 

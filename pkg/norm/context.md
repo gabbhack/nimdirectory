@@ -2,7 +2,7 @@
 
 > Nim ORM.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/norm.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/norm.html)
 
 [Repository](https://github.com/moigagoo/norm) · [Manifest](https://github.com/moigagoo/norm/blob/HEAD/norm.nimble)
 

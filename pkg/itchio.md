@@ -2,7 +2,7 @@
 
 > itch.io API Client for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/itchio.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/itchio.html)
 
 [Repository](https://github.com/juancarlospaco/nim-itchio) · [Manifest](https://github.com/juancarlospaco/nim-itchio/blob/HEAD/itchio.nimble)
 

@@ -2,7 +2,7 @@
 
 > The Ultimate Raylib gaming library wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimraylib_now.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimraylib_now.html)
 
 **Archived repository.**
 

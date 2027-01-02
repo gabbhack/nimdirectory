@@ -2,7 +2,7 @@
 
 > Nim GUI library on top of SDL3 modelled on WD-style controls and API
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/wdgui.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/wdgui.html)
 
 [Repository](https://github.com/lipunila-sonaliwan-fr/nim.wdgui) · [Manifest](https://github.com/lipunila-sonaliwan-fr/nim.wdgui/blob/HEAD/wdgui.nimble)
 

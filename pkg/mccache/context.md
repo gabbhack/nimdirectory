@@ -2,7 +2,7 @@
 
 > mccache package: in-memory caching
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mccache.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mccache.html)
 
 [Repository](https://github.com/abbeymart/mccache-nim) · [Manifest](https://github.com/abbeymart/mccache-nim/blob/HEAD/mccache.nimble)
 

@@ -2,7 +2,7 @@
 
 > Amazon Web Services Signature Version 4
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sigv4.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sigv4.html)
 
 [Repository](https://github.com/disruptek/sigv4) · [Manifest](https://github.com/disruptek/sigv4/blob/HEAD/sigv4.nimble)
 

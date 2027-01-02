@@ -2,7 +2,7 @@
 
 > Extensible bit vector integer encoding library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bitvec.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bitvec.html)
 
 [Repository](https://github.com/keyme/nim_bitvec) · [Manifest](https://github.com/keyme/nim_bitvec/blob/HEAD/bitvec.nimble)
 

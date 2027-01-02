@@ -2,7 +2,7 @@
 
 > Perlin noise and Simplex noise generation
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/perlin.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/perlin.html)
 
 [Repository](https://github.com/Nycto/PerlinNim) · [Manifest](https://github.com/Nycto/PerlinNim/blob/HEAD/perlin.nimble)
 

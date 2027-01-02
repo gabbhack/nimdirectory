@@ -2,7 +2,7 @@
 
 > Command-line args parser based on Usage message
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/docopt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/docopt.html)
 
 [Repository](https://github.com/docopt/docopt.nim) · [Manifest](https://github.com/docopt/docopt.nim/blob/HEAD/docopt.nimble)
 

@@ -2,7 +2,7 @@
 
 > Wrapper for linenoise, a free, self-contained alternative to GNU readline.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/linenoise.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/linenoise.html)
 
 [Repository](https://github.com/jackvandrunen/linenoise-nim) · [Manifest](https://github.com/jackvandrunen/linenoise-nim/blob/HEAD/linenoise.nimble)
 

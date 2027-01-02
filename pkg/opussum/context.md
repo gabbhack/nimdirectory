@@ -2,7 +2,7 @@
 
 > Wrapper around libopus
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/opussum.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/opussum.html)
 
 [Repository](https://github.com/ire4ever1190/opussum) · [Manifest](https://github.com/ire4ever1190/opussum/blob/HEAD/opussum.nimble) · [External documentation](https://tempdocs.netlify.app/opussum/stable/)
 

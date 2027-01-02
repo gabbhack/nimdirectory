@@ -2,7 +2,7 @@
 
 > Nim library with python-like functions, syntax sugars and libraries
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pylib.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pylib.html)
 
 [Repository](https://github.com/nimpylib/nimpylib) · [Manifest](https://github.com/nimpylib/nimpylib/blob/HEAD/pylib.nimble) · [Website](https://nimpylib.org/) · [External documentation](https://docs.nimpylib.org/)
 

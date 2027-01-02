@@ -2,7 +2,7 @@
 
 > FastQ and Fasta readers for NIM
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fastx_reader.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fastx_reader.html)
 
 [Repository](https://github.com/ahcm/fastx_reader) · [Manifest](https://github.com/ahcm/fastx_reader/blob/HEAD/fastx_reader.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [fastx\_reader](https://nimble.eu.org/pkg/fastx_reader.md) | Selected | — | >= 0.20.0 | LGPL-3.0 | 2019-07-22 | 0
-[readfx](https://nimble.eu.org/pkg/readfx.md) | #fastq | v0.9.0 | >= 2.2.0 | MIT | 2026-10-10 | 3
+[readfx](https://nimble.eu.org/pkg/readfx.md) | #fastq | v0.10.0 | >= 2.2.0 | MIT | 2027-01-01 | 3
 [abif](https://nimble.eu.org/pkg/abif.md) | #fastq | 0.3.0 | >= 2.2.0 | MIT | 2026-09-08 | 0
 [dsrclib](https://nimble.eu.org/pkg/dsrclib.md) | #fastq | v0.2.0 | >= 2.0.0 | GPL-2.0 | 2026-02-23 | 0
 

@@ -2,7 +2,7 @@
 
 > 7z extraction for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nim7z.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nim7z.html)
 
 [Repository](https://github.com/genotrance/nim7z) · [Manifest](https://github.com/genotrance/nim7z/blob/HEAD/nim7z.nimble)
 
@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nim7z](https://nimble.eu.org/pkg/nim7z.md) | Selected | — | — | MIT | 2020-01-31 | 0
-[archive](https://nimble.eu.org/pkg/archive.md) | #archive | — | >= 2.2.10 | MIT | 2026-12-23 | 5
+[archive](https://nimble.eu.org/pkg/archive.md) | #archive | — | >= 2.2.10 | MIT | 2026-12-23 | 4
 [nimarchive](https://nimble.eu.org/pkg/nimarchive.md) | #7z | — | — | MIT | 2020-10-21 | 0
 [untar](https://nimble.eu.org/pkg/untar.md) | #archive | — | >= 0.16.0 | MIT | 2022-05-02 | 1
 

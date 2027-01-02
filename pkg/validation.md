@@ -2,7 +2,7 @@
 
 > Nim object validation using type field pragmas
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/validation.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/validation.html)
 
 [Repository](https://github.com/captainbland/nim-validation) · [Manifest](https://github.com/captainbland/nim-validation/blob/HEAD/validation.nimble)
 

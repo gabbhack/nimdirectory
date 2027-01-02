@@ -2,7 +2,7 @@
 
 > Nim library for One Time Password verification and generation.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nauthy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nauthy.html)
 
 [Repository](https://github.com/cteea/nauthy) · [Manifest](https://github.com/cteea/nauthy/blob/HEAD/nauthy.nimble)
 

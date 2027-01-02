@@ -2,7 +2,7 @@
 
 > A simple string templating library for Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/templates.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/templates.html)
 
 [Repository](https://github.com/onionhammer/nim-templates) · [Manifest](https://github.com/onionhammer/nim-templates/blob/HEAD/templates.nimble)
 

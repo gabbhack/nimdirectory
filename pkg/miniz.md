@@ -2,7 +2,7 @@
 
 > Bindings for Miniz lib.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/miniz.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/miniz.html)
 
 [Repository](https://github.com/treeform/miniz) · [Manifest](https://github.com/treeform/miniz/blob/HEAD/miniz.nimble)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [miniz](https://nimble.eu.org/pkg/miniz.md) | Selected | 0.2.0 | >= 1.0 | MIT | 2021-09-30 | 0
-[zippy](https://nimble.eu.org/pkg/zippy.md) | #zlib | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 50
+[zippy](https://nimble.eu.org/pkg/zippy.md) | #zlib | 0.10.20 | >= 1.0.10 | MIT | 2026-10-13 | 51
 [zlib](https://nimble.eu.org/pkg/zlib.md) | #zlib | v0.3.1 | >= 2.2.10 | Apache-2.0 | 2026-11-12 | 7
 [nim\_miniz](https://nimble.eu.org/pkg/nim_miniz.md) | #zip | — | — | MIT | — | 0
 

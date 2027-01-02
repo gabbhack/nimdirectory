@@ -2,7 +2,7 @@
 
 > A Nim wrapper for librtlsdr
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimrtlsdr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimrtlsdr.html)
 
 [Repository](https://github.com/jpoirier/nimrtlsdr) · [Manifest](https://github.com/jpoirier/nimrtlsdr/blob/HEAD/rtlsdr.nimble)
 

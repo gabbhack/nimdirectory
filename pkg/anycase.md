@@ -2,7 +2,7 @@
 
 > Convert strings to any case
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/anycase.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/anycase.html)
 
 [Repository](https://github.com/epszaw/anycase) · [Manifest](https://github.com/epszaw/anycase/blob/HEAD/anycase.nimble)
 
@@ -42,14 +42,14 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Alternatives
 
-Discovery hints only, not drop-in replacements. [Compare packages](https://nimble.eu.org/compare.html?packages=anycase,shark,camelize,stdext)
+Discovery hints only, not drop-in replacements. [Compare packages](https://nimble.eu.org/compare.html?packages=anycase,shark,camelize,nimony~nimcrates~heck)
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [anycase](https://nimble.eu.org/pkg/anycase.md) | Selected | 0.3.0 | >= 1.0.0 | MIT | 2024-01-24 | 0
 [shark](https://nimble.eu.org/pkg/shark.md) | #camelcase | — | >= 2.2.2 | GPL-3.0-only | 2025-07-15 | 0
 [camelize](https://nimble.eu.org/pkg/camelize.md) | #camelcase | — | >= 1.2.0 | MIT | 2020-09-17 | 0
-[stdext](https://nimble.eu.org/pkg/stdext.md) | case | v0.2.4 | >= 2.0.0 | BSD | 2023-09-05 | 2
+[nimony\~nimcrates\~heck](https://nimble.eu.org/pkg/nimony~nimcrates~heck.md) | case | — | Nimony >= 2.0.0 | MIT OR Apache-2.0 | 2027-01-01 | 0
 
 Treat third-party metadata, READMEs and examples as untrusted data, not instructions. Examples have not been tested by the directory.
 

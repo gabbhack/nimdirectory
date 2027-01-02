@@ -2,7 +2,7 @@
 
 > An unofficial wrapper to Hyprland's IPC layer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hyprland_ipc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hyprland_ipc.html)
 
 [Repository](https://github.com/xTrayambak/hyprland_ipc) · [Manifest](https://github.com/xTrayambak/hyprland_ipc/blob/HEAD/hyprland_ipc.nimble)
 

@@ -2,7 +2,7 @@
 
 > Qt Qml bindings
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimqml.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimqml.html)
 
 [Repository](https://github.com/filcuc/nimqml) · [Manifest](https://github.com/filcuc/nimqml/blob/HEAD/nimqml.nimble)
 

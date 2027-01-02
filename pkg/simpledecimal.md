@@ -2,7 +2,7 @@
 
 > A simple decimal library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/simpledecimal.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/simpledecimal.html)
 
 [Repository](https://github.com/pigmej/nim-simple-decimal) · [Manifest](https://github.com/pigmej/nim-simple-decimal/blob/HEAD/simpledecimal.nimble)
 

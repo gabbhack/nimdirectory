@@ -1,6 +1,6 @@
 # ui packages
 
-53 packages · 17 active GitHub repositories in 90 days · 2027-01-01 UTC
+53 packages · 17 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -18,7 +18,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [react](https://nimble.eu.org/pkg/react.md): React.js bindings for Nim · Nim >= 0.18.0
 - [uirelays](https://nimble.eu.org/pkg/uirelays.md): Native Nim UI library based on "relays" (dependency injection via global callbacks). Has Windows API, X11, Cocoa and SDL 3 support. · Nim >= 2.0.0
 - [fidgetty](https://nimble.eu.org/pkg/fidgetty.md): Widget library built on Fidget written in pure Nim and OpenGL rendered · Nim >= 1.6.5
-- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.0 · Nim >= 2.2.12
+- [figdraw](https://nimble.eu.org/pkg/figdraw.md): UI Engine for Nim · stable v0.56.1 · Nim >= 2.2.12
 - [cssgrid](https://nimble.eu.org/pkg/cssgrid.md): pure Nim CSS Grid layout engine · Nim >= 1.2
 - [progress](https://nimble.eu.org/pkg/progress.md): A simple progress bar for Nim. · stable v1.1.1 · Nim >= 0.13.0
 - [sigils](https://nimble.eu.org/pkg/sigils.md): A slot and signals implementation for the Nim programming language · stable v0.45.0 · Nim >= 2.2.12
@@ -29,7 +29,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [textalot](https://nimble.eu.org/pkg/textalot.md): A High-Performance Terminal I/O & TUI Engine written in Nim
 - [celina](https://nimble.eu.org/pkg/celina.md): A CLI library inspired by Ratatui · stable v0.19.0 · Nim >= 2.0.6
 - [fidget2](https://nimble.eu.org/pkg/fidget2.md): Cross platform UI, with Figma API and OpenGL backend. · stable 0.1.2 · Nim >= 2.2.4
-- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.60 · Nim >= 2.4.4
+- [retroui](https://nimble.eu.org/pkg/retroui.md): Windows 3.1 style UI toolkit for Nim · stable v0.99.62 · Nim >= 2.4.4
 - [tigr](https://nimble.eu.org/pkg/tigr.md): TIGR is a tiny cross-platform graphics library · Nim >= 1.6.6
 - [termui](https://nimble.eu.org/pkg/termui.md): Simple UI components for the terminal. · stable v0.1.11 · Nim >= 1.4.4
 - [nimbox](https://nimble.eu.org/pkg/nimbox.md): A Rustbox-inspired termbox wrapper · Nim >= 0.14.3

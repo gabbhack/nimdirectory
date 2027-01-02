@@ -2,7 +2,7 @@
 
 > Async TLS client and server streams for the CPS Nim runtime
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/cps_tls.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/cps_tls.html)
 
 [Repository](https://github.com/gabearro/cps-tls) · [Manifest](https://github.com/gabearro/cps-tls/blob/HEAD/cps_tls.nimble)
 
@@ -15,11 +15,11 @@ Nimble: `nimble install cps_tls` · Atlas: `atlas use cps_tls`
 - License: MIT
 - Owner: gabearro
 - Author: Gabriel Arrouye
-- Stable release: v2.1.7
-- Latest tag: v2.1.7
-- Development manifest: 2.1.7
-- Requires Nim: >= 2.0.0
-- Last commit date: 2026-12-30
+- Stable release: v3.0.0
+- Latest tag: v3.0.0
+- Development manifest: 3.0.0
+- Requires Nim: >= 2.4.4
+- Last commit date: 2027-01-01
 - Stars: 0
 - Documentation: unavailable
 
@@ -29,8 +29,8 @@ A declared compiler requirement is not evidence that a package builds or passes 
 
 ## Dependencies
 
-- [nim >= 2.0.0](https://nimble.eu.org/pkg/nim.md)
-- [https&#58;//github.com/gabearro/cps-runtime == 2.1.7](https://nimble.eu.org/pkg/cps_runtime.md)
+- [nim >= 2.4.4](https://nimble.eu.org/pkg/nim.md)
+- [https&#58;//github.com/gabearro/cps-runtime == 3.0.0](https://nimble.eu.org/pkg/cps_runtime.md)
 
 [Direct dependents: 4](https://nimble.eu.org/api/v1/packages/cps_tls/dependents.json)
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[cps\_tls](https://nimble.eu.org/pkg/cps_tls.md) | Selected | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 4
+[cps\_tls](https://nimble.eu.org/pkg/cps_tls.md) | Selected | v3.0.0 | >= 2.4.4 | MIT | 2027-01-01 | 4
 [nimony\~aoughwl\~tls](https://nimble.eu.org/pkg/nimony~aoughwl~tls.md) | #networking | — | Nimony | MIT | 2026-11-19 | 2
 [caprese](https://nimble.eu.org/pkg/caprese.md) | #ssl | — | >= 1.6.4 | MIT | 2026-12-23 | 0
 [nimtls](https://nimble.eu.org/pkg/nimtls.md) | #networking | v0.3.1 | >= 2.0.0 | MIT | 2026-11-27 | 0
@@ -86,7 +86,7 @@ certificate-compression advertisement
 
 Requirements
 
-- Nim 2.0 or newer
+- Nim 2.4.4 or newer
 
 - cps-runtime
 
@@ -94,7 +94,7 @@ Requirements
 
 Install
 
-nimble install https://github.com/gabearro/cps-tls@2.1.7
+nimble install https://github.com/gabearro/cps-tls@3.0.0
 
 TLS client
 

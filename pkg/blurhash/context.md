@@ -2,7 +2,7 @@
 
 > Encoder/decoder for blurhash algorithm
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/blurhash.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/blurhash.html)
 
 [Repository](https://github.com/SolitudeSF/blurhash) · [Manifest](https://github.com/SolitudeSF/blurhash/blob/HEAD/blurhash.nimble)
 

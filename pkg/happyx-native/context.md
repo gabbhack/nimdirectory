@@ -2,7 +2,7 @@
 
 > Macro-oriented web-framework compiles to native written with ♥
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/happyx-native.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/happyx-native.html)
 
 [Repository](https://github.com/HapticX/happyx-native) · [Manifest](https://github.com/HapticX/happyx-native/blob/HEAD/happyx_native.nimble)
 

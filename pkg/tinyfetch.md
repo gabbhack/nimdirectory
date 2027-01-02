@@ -2,7 +2,7 @@
 
 > A minimal system fetch tool
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/tinyfetch.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/tinyfetch.html)
 
 [Repository](https://github.com/hello-btw/tinyfetch) · [Manifest](https://github.com/hello-btw/tinyfetch/blob/HEAD/tinyfetch.nimble)
 

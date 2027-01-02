@@ -2,7 +2,7 @@
 
 > Desktop notifications
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/notification.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/notification.html)
 
 [Repository](https://github.com/SolitudeSF/notification) · [Manifest](https://github.com/SolitudeSF/notification/blob/HEAD/notification.nimble)
 

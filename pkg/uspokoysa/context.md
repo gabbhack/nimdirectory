@@ -2,7 +2,7 @@
 
 > Dead simple Nim app for making timebreaks
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/uspokoysa.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/uspokoysa.html)
 
 [Repository](https://github.com/ioplker/uspokoysa) · [Manifest](https://github.com/ioplker/uspokoysa/blob/HEAD/uspokoysa.nimble)
 

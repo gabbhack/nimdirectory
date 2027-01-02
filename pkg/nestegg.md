@@ -2,7 +2,7 @@
 
 > A nimterop wrapper for the nestegg portable webm video demuxer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nestegg.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nestegg.html)
 
 [Repository](https://github.com/capocasa/nim-nestegg) · [Manifest](https://github.com/capocasa/nim-nestegg/blob/HEAD/nestegg.nimble)
 

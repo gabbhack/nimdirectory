@@ -2,7 +2,7 @@
 
 > Database schema migration library for Nim language.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dbschema.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dbschema.html)
 
 [Repository](https://github.com/vegansk/dbschema) · [Manifest](https://github.com/vegansk/dbschema/blob/HEAD/dbschema.nimble)
 

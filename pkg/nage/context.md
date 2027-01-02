@@ -2,7 +2,7 @@
 
 > Not Another Game Engine; CLI text adventure engine
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nage.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nage.html)
 
 [Repository](https://github.com/acikek/nage)
 

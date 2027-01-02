@@ -2,7 +2,7 @@
 
 > Moss (Measure of Software Similarity) implementation in Nim.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/moss_nim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/moss_nim.html)
 
 [Repository](https://github.com/D4D3VD4V3/moss_nim) · [Manifest](https://github.com/D4D3VD4V3/moss_nim/blob/HEAD/moss_nim.nimble)
 

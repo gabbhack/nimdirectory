@@ -2,7 +2,7 @@
 
 > RESP(REdis Serialization Protocol) Serialization for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/redisparser.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/redisparser.html)
 
 [Repository](https://github.com/xmonader/nim-redisparser) · [Manifest](https://github.com/xmonader/nim-redisparser/blob/HEAD/redisparser.nimble)
 

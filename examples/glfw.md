@@ -27,3 +27,12 @@ proc main =
 
 main()
 ```
+
+## [Example 2](https://nimble.eu.org/examples/?example=glfw-d8f5e0dde19075db)
+
+```nim
+import glfw
+import glfw/native
+
+let nsWindow = getCocoaWindow(w.getHandle)
+```

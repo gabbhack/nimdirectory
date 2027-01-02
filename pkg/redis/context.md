@@ -2,7 +2,7 @@
 
 > official redis client for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/redis.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/redis.html)
 
 [Repository](https://github.com/nim-lang/redis) · [Manifest](https://github.com/nim-lang/redis/blob/HEAD/redis.nimble)
 

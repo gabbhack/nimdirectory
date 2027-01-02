@@ -2,7 +2,7 @@
 
 > List out block-devices, including disks, partitions and their mountpoints
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lsblk.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lsblk.html)
 
 [Repository](https://github.com/FyraLabs/lsblk.nim) · [Manifest](https://github.com/FyraLabs/lsblk.nim/blob/HEAD/lsblk.nimble)
 

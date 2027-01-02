@@ -2,7 +2,7 @@
 
 > MIDI file parser in Nim, for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/niMIDI.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/niMIDI.html)
 
 [Repository](https://github.com/Mycsina/niMIDI) · [Manifest](https://github.com/Mycsina/niMIDI/blob/HEAD/niMIDI.nimble) · [Website](https://github.com/Mycsina/NiMIDI)
 

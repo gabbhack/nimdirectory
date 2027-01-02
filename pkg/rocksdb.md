@@ -2,7 +2,7 @@
 
 > A wrapper for Facebook's RocksDB, an embeddable, persistent key-value store for fast storage
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/rocksdb.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/rocksdb.html)
 
 [Repository](https://github.com/status-im/nim-rocksdb) · [Manifest](https://github.com/status-im/nim-rocksdb/blob/HEAD/rocksdb.nimble)
 

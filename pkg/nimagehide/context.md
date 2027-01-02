@@ -2,7 +2,7 @@
 
 > A library to hide data in images. Usable as library or cli tool.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimagehide.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimagehide.html)
 
 [Repository](https://github.com/MnlPhlp/nimagehide) · [Manifest](https://github.com/MnlPhlp/nimagehide/blob/HEAD/nimagehide.nimble)
 

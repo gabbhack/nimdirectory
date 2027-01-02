@@ -2,7 +2,7 @@
 
 > micro and elegant web framework
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/scorper.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/scorper.html)
 
 [Repository](https://github.com/bung87/scorper) · [Manifest](https://github.com/bung87/scorper/blob/HEAD/scorper.nimble)
 

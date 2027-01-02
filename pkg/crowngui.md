@@ -2,7 +2,7 @@
 
 > Web Technologies based Crossplatform GUI Framework
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/crowngui.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/crowngui.html)
 
 [Repository](https://github.com/bung87/crowngui) · [Manifest](https://github.com/bung87/crowngui/blob/HEAD/crowngui.nimble)
 

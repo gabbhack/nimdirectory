@@ -2,7 +2,7 @@
 
 > A friendly JSON library in the spirit of Newtonsoft.Json: a mutable document model, path queries, typed (de)serialization, and errors you can actually debug
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/Midas.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/Midas.html)
 
 [Repository](https://gitlab.com/aceoflaguna/midas) · [Manifest](https://gitlab.com/aceoflaguna/midas/-/blob/HEAD/midas.nimble) · [External documentation](https://gitlab.com/aceoflaguna/midas/-/blob/main/DOCS.md)
 

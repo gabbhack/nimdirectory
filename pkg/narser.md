@@ -2,7 +2,7 @@
 
 > A small lightweight combinational parsing library in nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/narser.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/narser.html)
 
 [Repository](https://github.com/AzizMejbri/narser) · [Manifest](https://github.com/AzizMejbri/narser/blob/HEAD/narser.nimble)
 

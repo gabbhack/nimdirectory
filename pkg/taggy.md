@@ -2,7 +2,7 @@
 
 > Everything to do with HTML and XML
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/taggy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/taggy.html)
 
 [Repository](https://github.com/treeform/taggy) · [Manifest](https://github.com/treeform/taggy/blob/HEAD/taggy.nimble)
 

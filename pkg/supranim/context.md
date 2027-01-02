@@ -2,7 +2,7 @@
 
 > A fast Hyper Server & Web Framework
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/supranim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/supranim.html)
 
 [Repository](https://github.com/supranim/supranim) · [Manifest](https://github.com/supranim/supranim/blob/HEAD/supranim.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install supranim` · Atlas: `atlas use supranim`
 - Development manifest: 0.1.15
 - Requires Nim: >= 2.2.10
 - Last commit date: 2026-12-31
-- Stars: 47
+- Stars: 48
 - Documentation: unavailable
 
 Tags: [framework](https://nimble.eu.org/categories/framework.md), [web-development](https://nimble.eu.org/categories/web-development.md), [web](https://nimble.eu.org/categories/web.md), [webdev](https://nimble.eu.org/categories/webdev.md), [web-application](https://nimble.eu.org/categories/web-application.md), [http](https://nimble.eu.org/categories/http.md), [httpframework](https://nimble.eu.org/categories/httpframework.md), [supranim](https://nimble.eu.org/categories/supranim.md)

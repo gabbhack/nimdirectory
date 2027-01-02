@@ -2,7 +2,7 @@
 
 > Nim wrapper for libbacktrace
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/libbacktrace.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/libbacktrace.html)
 
 [Repository](https://github.com/status-im/nim-libbacktrace) · [Manifest](https://github.com/status-im/nim-libbacktrace/blob/HEAD/libbacktrace.nimble)
 

@@ -2,7 +2,7 @@
 
 > High precision and high performance task scheduler
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/taskqueue.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/taskqueue.html)
 
 [Repository](https://github.com/jackhftang/taskqueue.nim) · [Manifest](https://github.com/jackhftang/taskqueue.nim/blob/HEAD/taskqueue.nimble) · [External documentation](https://jackhftang.github.io/taskqueue.nim/)
 

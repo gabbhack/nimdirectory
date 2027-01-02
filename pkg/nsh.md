@@ -2,7 +2,7 @@
 
 > nsh: Nim SHell(cross platform)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nsh.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nsh.html)
 
 [Repository](https://github.com/mtshiba/nsh) · [Manifest](https://github.com/mtshiba/nsh/blob/HEAD/nsh.nimble)
 

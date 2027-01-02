@@ -2,7 +2,7 @@
 
 > omni is a DSL for low-level audio programming.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/omni.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/omni.html)
 
 [Repository](https://github.com/vitreo12/omni) · [Manifest](https://github.com/vitreo12/omni/blob/HEAD/omni.nimble)
 

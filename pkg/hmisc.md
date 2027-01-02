@@ -2,7 +2,7 @@
 
 > Collection of helper utilities
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/hmisc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/hmisc.html)
 
 [Repository](https://github.com/haxscramper/hmisc) · [Manifest](https://github.com/haxscramper/hmisc/blob/HEAD/hmisc.nimble)
 

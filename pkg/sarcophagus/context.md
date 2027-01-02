@@ -2,7 +2,7 @@
 
 > mummy higher level api wrapper
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sarcophagus.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sarcophagus.html)
 
 [Repository](https://github.com/elcritch/sarcophagus) · [Manifest](https://github.com/elcritch/sarcophagus/blob/HEAD/sarcophagus.nimble)
 

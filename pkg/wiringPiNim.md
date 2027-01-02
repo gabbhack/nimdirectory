@@ -2,7 +2,7 @@
 
 > Wrapper that implements some of wiringPi's function for controlling a Raspberry Pi
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/wiringPiNim.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/wiringPiNim.html)
 
 [Repository](https://github.com/ThomasTJdev/nim_wiringPiNim) · [Manifest](https://github.com/ThomasTJdev/nim_wiringPiNim/blob/HEAD/wiringPiNim.nimble)
 

@@ -2,7 +2,7 @@
 
 > Additions to the Nim's standard library, like boost for C++
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimboost.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimboost.html)
 
 [Repository](https://github.com/vegansk/nimboost) · [Manifest](https://github.com/vegansk/nimboost/blob/HEAD/nimboost.nimble) · [Website](https://vegansk.github.io/nimboost/)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [nimboost](https://nimble.eu.org/pkg/nimboost.md) | Selected | v0.4.8 | >= 0.19.0 | MIT | 2019-03-25 | 4
-[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #stdlib | — | >= 1.7.3 | MIT | 2026-02-11 | 23
+[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #stdlib | — | >= 1.7.3 | MIT | 2026-02-11 | 22
 [smtp](https://nimble.eu.org/pkg/smtp.md) | #stdlib | — | >= 0.15.0 | MIT | 2026-06-22 | 5
 [nimony\~aoughwl\~net](https://nimble.eu.org/pkg/nimony~aoughwl~net.md) | #stdlib | — | Nimony | MIT | 2026-11-19 | 3
 

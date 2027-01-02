@@ -2,7 +2,7 @@
 
 > Wrapper to interface with the Lua interpreter
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lua.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lua.html)
 
 [Repository](https://github.com/nim-lang/lua) · [Manifest](https://github.com/nim-lang/lua/blob/HEAD/lua.nimble)
 

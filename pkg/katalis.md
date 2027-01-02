@@ -2,7 +2,7 @@
 
 > Katalis is nim lang micro web framework
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/katalis.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/katalis.html)
 
 [Repository](https://github.com/zendbit/katalis) · [Manifest](https://github.com/zendbit/katalis/blob/HEAD/katalis.nimble)
 

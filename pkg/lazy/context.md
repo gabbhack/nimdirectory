@@ -2,7 +2,7 @@
 
 > Iterator library for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/lazy.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/lazy.html)
 
 [Repository](https://github.com/petermora/nimLazy) · [Manifest](https://github.com/petermora/nimLazy/blob/HEAD/lazy.nimble)
 

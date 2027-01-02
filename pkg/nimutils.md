@@ -2,7 +2,7 @@
 
 > some useful tools for programming with Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimutils.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimutils.html)
 
 [Repository](https://github.com/GeK2K/nimutils) · [Manifest](https://github.com/GeK2K/nimutils/blob/HEAD/nimutils.nimble)
 

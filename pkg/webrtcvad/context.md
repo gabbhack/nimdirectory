@@ -2,7 +2,7 @@
 
 > Nim bindings for the WEBRTC VAD(voice actitvity Detection)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/webrtcvad.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/webrtcvad.html)
 
 [Repository](https://gitlab.com/eagledot/nim-webrtcvad) · [Manifest](https://gitlab.com/eagledot/nim-webrtcvad/-/blob/HEAD/webrtcvad.nimble)
 

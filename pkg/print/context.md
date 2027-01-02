@@ -2,7 +2,7 @@
 
 > Print is a set of pretty print macros, useful for print-debugging.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/print.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/print.html)
 
 [Repository](https://github.com/treeform/print) · [Manifest](https://github.com/treeform/print/blob/HEAD/print.nimble)
 

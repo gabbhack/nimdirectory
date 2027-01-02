@@ -2,7 +2,7 @@
 
 > A front-end web server specialized for real-time message exchange
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/caprese.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/caprese.html)
 
 [Repository](https://github.com/zenywallet/caprese) · [Manifest](https://github.com/zenywallet/caprese/blob/HEAD/caprese.nimble)
 

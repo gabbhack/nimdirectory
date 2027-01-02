@@ -2,7 +2,7 @@
 
 > Static BearSSL TLS, tiered OS/embedded CA trust store, Sans-I/O engine, HTTP fetch, C-ABI, and readable TLS errors for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimtls.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimtls.html)
 
 [Repository](https://github.com/cryogenicdeadfrost/nimtls) · [Manifest](https://github.com/cryogenicdeadfrost/nimtls/blob/HEAD/nimtls.nimble)
 

@@ -2,7 +2,7 @@
 
 > A escape-character translator for string literals, in Python format
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/translateEscape.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/translateEscape.html)
 
 [Repository](https://github.com/nimpylib/translateEscape) · [Manifest](https://github.com/nimpylib/translateEscape/blob/HEAD/translateEscape.nimble) · [External documentation](https://translateescape.nimpylib.org/)
 

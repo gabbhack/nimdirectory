@@ -2,7 +2,7 @@
 
 > PC/SC library for smart card access
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pcsc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pcsc.html)
 
 [Repository](https://github.com/mmlado/pcsc-nim) · [Manifest](https://github.com/mmlado/pcsc-nim/blob/HEAD/pcsc.nimble)
 

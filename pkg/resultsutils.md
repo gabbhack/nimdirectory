@@ -2,7 +2,7 @@
 
 > Utility macros for easier handling of Result
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/resultsutils.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/resultsutils.html)
 
 **Archived repository.**
 

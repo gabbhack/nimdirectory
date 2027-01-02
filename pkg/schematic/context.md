@@ -2,7 +2,7 @@
 
 > Object validation with type inference
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/schematic.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/schematic.html)
 
 [Repository](https://github.com/cryo2010/nim-schematic) · [Manifest](https://github.com/cryo2010/nim-schematic/blob/HEAD/schematic.nimble)
 

@@ -2,7 +2,7 @@
 
 > UI Engine for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/figdraw.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/figdraw.html)
 
 [Repository](https://github.com/elcritch/figdraw) · [Manifest](https://github.com/elcritch/figdraw/blob/HEAD/figdraw.nimble)
 
@@ -15,9 +15,9 @@ Nimble: `nimble install figdraw` · Atlas: `atlas use figdraw`
 - License: MIT
 - Owner: elcritch
 - Author: Jaremy Creechley
-- Stable release: v0.56.0
-- Latest tag: v0.56.0
-- Development manifest: 0.56.0
+- Stable release: v0.56.1
+- Latest tag: v0.56.1
+- Development manifest: 0.56.1
 - Requires Nim: >= 2.2.12
 - Last commit date: 2027-01-01
 - Stars: 61
@@ -60,7 +60,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[figdraw](https://nimble.eu.org/pkg/figdraw.md) | Selected | v0.56.0 | >= 2.2.12 | MIT | 2027-01-01 | 1
+[figdraw](https://nimble.eu.org/pkg/figdraw.md) | Selected | v0.56.1 | >= 2.2.12 | MIT | 2027-01-01 | 1
 [windy](https://nimble.eu.org/pkg/windy.md) | #graphics | 0.5.0 | >= 1.4.8 | MIT | 2026-12-22 | 6
 [surfer](https://nimble.eu.org/pkg/surfer.md) | #graphics | 0.2.5 | >= 2.2.0 | BSD-3-Clause | 2026-11-08 | 0
 [impeller](https://nimble.eu.org/pkg/impeller.md) | #graphics | — | >= 2.0.0 | MIT | 2026-09-18 | 0

@@ -2,7 +2,7 @@
 
 > A consistent markup language
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/xidoc.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/xidoc.html)
 
 [Repository](https://github.com/xigoi/xidoc) · [Manifest](https://github.com/xigoi/xidoc/blob/HEAD/xidoc.nimble) · [Website](https://xidoc.nim.town/)
 

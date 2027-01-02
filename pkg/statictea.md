@@ -2,7 +2,7 @@
 
 > A template processor and language.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/statictea.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/statictea.html)
 
 [Repository](https://github.com/flenniken/statictea) · [Manifest](https://github.com/flenniken/statictea/blob/HEAD/statictea.nimble)
 

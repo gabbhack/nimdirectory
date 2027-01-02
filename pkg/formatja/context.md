@@ -2,7 +2,7 @@
 
 > A simple runtime string interpolation library, that leverages nimjas lexer.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/formatja.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/formatja.html)
 
 [Repository](https://github.com/enthus1ast/formatja) · [Manifest](https://github.com/enthus1ast/formatja/blob/HEAD/formatja.nimble)
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [formatja](https://nimble.eu.org/pkg/formatja.md) | Selected | — | >= 1.6.10 | MIT | 2024-09-02 | 0
-[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #runtime | v2.1.7 | >= 2.0.0 | MIT | 2026-12-30 | 5
+[cps\_runtime](https://nimble.eu.org/pkg/cps_runtime.md) | #runtime | v3.0.0 | >= 2.4.4 | MIT | 2027-01-01 | 5
 [onnx\_rt](https://nimble.eu.org/pkg/onnx_rt.md) | #runtime | — | >= 2.2.0 | MIT | 2026-12-16 | 0
 [weave](https://nimble.eu.org/pkg/weave.md) | #runtime | v0.4.10 | >= 1.2.0 | MIT or Apache License 2.0 | 2023-12-09 | 4
 

@@ -2,7 +2,7 @@
 
 > Expression-based pipe operators with placeholder argument
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pipexp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pipexp.html)
 
 [Repository](https://codeberg.org/emanresu3/nim-pipexp) · [Manifest](https://codeberg.org/emanresu3/nim-pipexp/src/branch/main/pipexp.nimble)
 

@@ -2,7 +2,7 @@
 
 > A metadata reading & writing library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/metatag.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/metatag.html)
 
 [Repository](https://github.com/sauerbread/metatag) · [Manifest](https://github.com/sauerbread/metatag/blob/HEAD/metatag.nimble)
 

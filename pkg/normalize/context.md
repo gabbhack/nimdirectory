@@ -2,7 +2,7 @@
 
 > Unicode normalization forms (tr15)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/normalize.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/normalize.html)
 
 [Repository](https://github.com/nitely/nim-normalize) · [Manifest](https://github.com/nitely/nim-normalize/blob/HEAD/normalize.nimble)
 

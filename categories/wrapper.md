@@ -1,6 +1,6 @@
 # wrapper packages
 
-261 packages · 24 active GitHub repositories in 90 days · 2027-01-01 UTC
+261 packages · 24 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -153,6 +153,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [libevent](https://nimble.eu.org/pkg/libevent.md): Bindings for Libevent · Nim >= 2.0.0
 - [libvlc](https://nimble.eu.org/pkg/libvlc.md): libvlc bindings for Nim · Nim >= 1.0.0
 - [linuxfb](https://nimble.eu.org/pkg/linuxfb.md): Wrapper around the Linux framebuffer driver ioctl API · Nim >= 0.15.3
+- [mersal](https://nimble.eu.org/pkg/mersal.md): Send SMS and Otp in nim, a wrapper for TextBelt's public API · stable v0.1.0 · Nim >= 1.6.2
 - [nimfastText](https://nimble.eu.org/pkg/nimfastText.md): fastText wrapper for Nim · Nim >= 0.19.0
 - [nimphea](https://nimble.eu.org/pkg/nimphea.md): Nimphea - Elegant Nim bindings for libDaisy Hardware Abstraction Library (Daisy Audio Platform: Seed, Patch, Pod, Field, Petal, Versio) · stable v1.1.0 · Nim >= 2.0.0
 - [nsdl2](https://nimble.eu.org/pkg/nsdl2.md): High level SDL 2.0 shared library wrapper · stable 0.9.10
@@ -164,7 +165,6 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [clang](https://nimble.eu.org/pkg/clang.md): Wrapper for libclang C headers · stable v0.59 · Nim >= 1.0.0
 - [hannah](https://nimble.eu.org/pkg/hannah.md): xxhash wrapper library for Nim
 - [libclang](https://nimble.eu.org/pkg/libclang.md): wrapper for libclang (the C-interface of the clang LLVM frontend)
-- [mersal](https://nimble.eu.org/pkg/mersal.md): Send SMS and Otp in nim, a wrapper for TextBelt's public API · stable v0.1.0 · Nim >= 1.6.2
 - [nclip](https://nimble.eu.org/pkg/nclip.md): A simple wrapper around the winapi to control the clipboard · Nim >= 1.4.0
 - [nimbase](https://nimble.eu.org/pkg/nimbase.md): Nim Codegen – OAPI 3.x, C wrappers, FFI bindings & native extensions · Nim >= 2.2.10
 - [nimbooru](https://nimble.eu.org/pkg/nimbooru.md): Basic wrapper for APIs of various Boorus · Nim >= 1.6.0

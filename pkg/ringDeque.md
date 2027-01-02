@@ -2,7 +2,7 @@
 
 > deque implementatoin using DoublyLinkedRing
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ringDeque.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ringDeque.html)
 
 [Repository](https://github.com/technicallyagd/ringDeque) · [Manifest](https://github.com/technicallyagd/ringDeque/blob/HEAD/ringDeque.nimble)
 

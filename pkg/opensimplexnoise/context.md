@@ -2,7 +2,7 @@
 
 > A pure nim port of the open simplex noise algorithm from Kurt Spencer
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/opensimplexnoise.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/opensimplexnoise.html)
 
 [Repository](https://github.com/betofloresbaca/nim-opensimplexnoise) · [Manifest](https://github.com/betofloresbaca/nim-opensimplexnoise/blob/HEAD/opensimplexnoise.nimble)
 

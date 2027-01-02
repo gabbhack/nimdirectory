@@ -1,6 +1,6 @@
 # search packages
 
-15 packages · 4 active GitHub repositories in 90 days · 2027-01-01 UTC
+16 packages · 5 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -12,6 +12,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [sphinx](https://nimble.eu.org/pkg/sphinx.md): Sphinx wrapper for Nim
 - [nim\_searches](https://nimble.eu.org/pkg/nim_searches.md): search algorithms · Nim >= 1.0.2
 - [goldie](https://nimble.eu.org/pkg/goldie.md): Fast, multi-threaded recursive text and regex file searcher · stable 0.8.0 · Nim >= 2.0.0
+- [TextProcessing](https://nimble.eu.org/pkg/TextProcessing.md): Text extraction and processing for books and office documents (English, Belarusian, Russian) · Nim >= 2.0
 - [libXapian](https://nimble.eu.org/pkg/libXapian.md): Nim wrapper and high-level indexing/search API for Xapian >= 2.0 · Nim >= 2.2.8
 - [ahocorasick](https://nimble.eu.org/pkg/ahocorasick.md): Aho-Corasick multi-pattern string search and replace. Zero dependencies, pure stdlib. · Nim >= 1.6
 - [bisect](https://nimble.eu.org/pkg/bisect.md): Bisection algorithms ported from Python · Nim >= 1.0.0

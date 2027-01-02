@@ -2,7 +2,7 @@
 
 > Special mathematical functions in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/special_functions.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/special_functions.html)
 
 [Repository](https://github.com/ayman-albaz/special-functions) · [Manifest](https://github.com/ayman-albaz/special-functions/blob/HEAD/special_functions.nimble)
 

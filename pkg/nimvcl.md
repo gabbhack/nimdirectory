@@ -2,7 +2,7 @@
 
 > Delphi VCL-style UI library for Nim, drawn with SDL3
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimvcl.html)
 
 [Repository](https://github.com/Vyrnexis/nimvcl) · [Manifest](https://github.com/Vyrnexis/nimvcl/blob/HEAD/nimvcl.nimble)
 
@@ -19,7 +19,7 @@ Nimble: `nimble install nimvcl` · Atlas: `atlas use nimvcl`
 - Development manifest: 0.11.5
 - Requires Nim: >= 2.4.0
 - Last commit date: 2026-12-30
-- Stars: 28
+- Stars: 29
 - Documentation: unavailable
 
 Tags: [gui](https://nimble.eu.org/categories/gui.md), [ui](https://nimble.eu.org/categories/ui.md), [sdl3](https://nimble.eu.org/categories/sdl3.md), [vcl](https://nimble.eu.org/categories/vcl.md), [delphi](https://nimble.eu.org/categories/delphi.md), [widgets](https://nimble.eu.org/categories/widgets.md), [desktop](https://nimble.eu.org/categories/desktop.md)

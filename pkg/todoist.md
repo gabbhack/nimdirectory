@@ -2,7 +2,7 @@
 
 > A Nim client for Todoist's REST API
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/todoist.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/todoist.html)
 
 [Repository](https://github.com/ruivieira/nim-todoist) · [Manifest](https://github.com/ruivieira/nim-todoist/blob/HEAD/todoist.nimble) · [Website](https://ruivieira.github.io/nim-todoist/index.html)
 

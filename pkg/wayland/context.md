@@ -2,7 +2,7 @@
 
 > Nim bindings for Wayland
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/wayland.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/wayland.html)
 
 **Archived repository.**
 

@@ -2,7 +2,7 @@
 
 > Thesaurus CLI/Library & Analyzer in Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/thes.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/thes.html)
 
 [Repository](https://github.com/c-blake/thes) · [Manifest](https://github.com/c-blake/thes/blob/HEAD/thes.nimble)
 

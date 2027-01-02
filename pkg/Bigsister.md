@@ -2,7 +2,7 @@
 
 > Multithreading-safe single-file in-process observability solution; logging, metrics and incident reporting
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/Bigsister.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/Bigsister.html)
 
 [Repository](https://codeberg.org/olliNiinivaara/Bigsister) · [Manifest](https://codeberg.org/olliNiinivaara/Bigsister/src/branch/main/Bigsister.nimble)
 

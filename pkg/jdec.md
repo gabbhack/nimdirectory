@@ -2,7 +2,7 @@
 
 > Flexible JSON manshal/unmarshal library for nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jdec.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jdec.html)
 
 [Repository](https://github.com/diegogub/jdec) · [Manifest](https://github.com/diegogub/jdec/blob/HEAD/jdec.nimble)
 

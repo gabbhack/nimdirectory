@@ -2,7 +2,7 @@
 
 > Handler framework for the Mongrel2 web server.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mongrel2.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mongrel2.html)
 
 [Repository](https://github.com/mahlonsmith/nim-mongrel2) · [Manifest](https://github.com/mahlonsmith/nim-mongrel2/blob/HEAD/mongrel2.nimble)
 

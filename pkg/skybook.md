@@ -2,7 +2,7 @@
 
 > Light weight bookmark manager(delicious alternative)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/skybook.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/skybook.html)
 
 [Repository](https://github.com/muxueqz/skybook) · [Manifest](https://github.com/muxueqz/skybook/blob/HEAD/skybook.nimble)
 

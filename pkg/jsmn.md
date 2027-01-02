@@ -2,7 +2,7 @@
 
 > Jsmn - a world fastest JSON parser - in pure Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jsmn.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jsmn.html)
 
 [Repository](https://github.com/OpenSystemsLab/jsmn.nim) · [Manifest](https://github.com/OpenSystemsLab/jsmn.nim/blob/HEAD/jsmn.nimble)
 

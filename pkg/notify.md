@@ -2,7 +2,7 @@
 
 > A wrapper to notification libraries
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/notify.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/notify.html)
 
 [Repository](https://github.com/xbello/notify-nim) · [Manifest](https://github.com/xbello/notify-nim/blob/HEAD/notify.nimble)
 

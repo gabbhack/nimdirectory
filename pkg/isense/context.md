@@ -2,7 +2,7 @@
 
 > Bindings for the InterSense SDK
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/isense.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/isense.html)
 
 [Repository](https://github.com/nimious/isense) · [Manifest](https://github.com/nimious/isense/blob/HEAD/isense.nimble)
 

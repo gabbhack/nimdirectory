@@ -2,7 +2,7 @@
 
 > An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/narry.html)
 
 Declared Nimony (Nim 3) support.
 
@@ -23,11 +23,11 @@ requires "https://github.com/pietroppeter/narry"
 - License: MIT
 - Owner: pietroppeter
 - Author: Pietro Peterlongo
-- Stable release: v0.3.1
-- Latest tag: v0.3.1
-- Development manifest: 0.3.1
+- Stable release: v0.3.2
+- Latest tag: v0.3.2
+- Development manifest: 0.3.2
 - Requires Nim: >= 2.4.0
-- Last commit date: 2027-01-01
+- Last commit date: 2027-01-02
 - Stars: 3
 - Documentation: unavailable
 
@@ -53,7 +53,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[narry](https://nimble.eu.org/pkg/narry.md) | Selected | v0.3.1 | Nimony >= 2.4.0 | MIT | 2027-01-01 | 0
+[narry](https://nimble.eu.org/pkg/narry.md) | Selected | v0.3.2 | Nimony >= 2.4.0 | MIT | 2027-01-02 | 0
 [arraymancer](https://nimble.eu.org/pkg/arraymancer.md) | #array | v0.7.0 | >= 1.6.0 | Apache-2.0 | 2026-11-01 | 15
 [nimpy\_numpy](https://nimble.eu.org/pkg/nimpy_numpy.md) | #numpy | v0.2.0 | >= 2.0.0 | MIT | 2026-10-07 | 0
 [pymod](https://nimble.eu.org/pkg/pymod.md) | #array | — | — | MIT | 2016-11-01 | 0
@@ -77,7 +77,7 @@ Fun with arrays, for Nim, for Nimony, the new Nim compiler, and for Python.
 
 - It is fun. The side quests are small projects made with it: snowflakes, old songs, planets, the history of arrays.
 
-The last release is 0.3.1. narry is young, and names and syntax can still change: the changelog says what did.
+The last release is 0.3.2. narry is young, and names and syntax can still change: the changelog says what did.
 
 Install it
 
@@ -103,6 +103,9 @@ echo table ∙ table.T                  # the matrix product of the table and it
 [[1.0, 2.0], [4.0, 5.0]]
 [2.5, 3.5, 4.5]
 [[14.0, 32.0], [32.0, 77.0]]
+
+∙ is the matrix product, which Python writes @ and Arraymancer and Julia *. Here * multiplies item by item, as in NumPy, and matmul(a, b) is the same
+product in ASCII. Why a dot.
 
 The user guide goes on from here.
 
@@ -134,7 +137,7 @@ Use it
 
 Follow the work
 
-- Devlog: Every step, explained: research, the library itself, tooling, performance and side quests.
+- Devlog: Every step, explained: research, the library itself, tooling, performance, prose, the look and side quests.
 
 - Changelog: Every change to narry, release by release: what is new for a program, and every pull request, with a search.
 
@@ -148,27 +151,31 @@ Follow the work
 
 How it is made
 
+- How agents build narry: For people: who does what, one change followed from a question to the site, the mistakes behind the rules, and who decides.
+
+- Architecture: How narry is built up: its goals in order, its parts and what each may use, a few calls followed through them, and our own words explained.
+
+- The look: The colours, the typefaces and every piece the pages are made of, each at work: notes, tables, pictures, and the sliders and buttons of the figures.
+
+- Upstream debt: Fixes and small pieces of code written for narry that would be more useful inside another project, such as Nim, nimib or Arraymancer.
+
 - Decisions: The design choices behind narry: for each one, what we chose, why, and what follows from it.
 
 - Human decisions: Coding agents write narry and Pietro directs them. This is the list of what Pietro decided, and of what was left to the agents.
+
+- Nim 2 and Nimony: narry compiles with Nim 2 and with Nimony, the new Nim compiler. Where the two behave differently, and what narry does there.
+
+- How side quests work: A side quest is a post that plays with narry, or tells a piece of the history of arrays. How we choose them, and what we learned from the ones that are done.
+
+- How the home page is made: The band of moving squares at the top of the home page: what was decided about it, and how a square or a film is made.
 
 - Effort: What each release of narry took: the tokens the coding agents used, and the hours of attention Pietro gave. Counted again after each release.
 
 - Weight: What you download to use narry or to read this site: the installs, the repository and the home page, weighed again after each release.
 
-- How side quests work: A side quest is a post that plays with narry, or tells a piece of the history of arrays. How we choose them, and what we learned from the ones that are done.
-
-- Nim 2 and Nimony: narry compiles with Nim 2 and with Nimony, the new Nim compiler. Where the two behave differently, and what narry does there.
-
-- Upstream debt: Fixes and small pieces of code written for narry that would be more useful inside another project, such as Nim, nimib or Arraymancer.
-
 - Switches: The options you can give the compiler to change how narry is built, and which combinations we test.
 
-- The look: The colours, the typefaces and every piece the pages are made of, each at work: notes, tables, pictures, and the sliders and buttons of the figures.
-
-- How the home page is made: The band of moving squares at the top of the home page: what was decided about it, and how a square or a film is made.
-
-- For agents building narry: The instructions the coding agents follow when they work on narry itself: how a step is done, tested and explained.
+- AGENTS.md, the rules for agents: The file AGENTS.md, word for word: the instructions that a coding agent reads before it works on narry itself. Long, and written for agents.
 
 A coding agent can also install the guide for agents. In Claude Code: claude plugin marketplace add pietroppeter/narry, then claude plugin install narry@narry.
 
@@ -199,7 +206,8 @@ narry is written by Pietro Peterlongo with Claude, an AI model by Anthropic: Cla
 the code and the pages, Pietro decides and reviews. Every step is explained in the devlog, so
 the work can be checked. It began as an experiment: how much of SciPy and scikit-learn can be written in Nim? The programs in examples/ are the first pieces.
 
-If something does not work, open an issue.
+If something does not work, or you like something, press Bubble Star, the speech bubble at the top of every page of the site: what you write or say there becomes an issue on GitHub
+(how). You can also open an issue yourself.
 
 narry was called nimarray until 26 December 2026 (why, and what changed).
 

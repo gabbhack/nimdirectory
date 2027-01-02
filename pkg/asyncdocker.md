@@ -2,7 +2,7 @@
 
 > Asynchronous docker client written by Nim-lang
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/asyncdocker.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/asyncdocker.html)
 
 [Repository](https://github.com/tulayang/asyncdocker) · [Manifest](https://github.com/tulayang/asyncdocker/blob/HEAD/asyncdocker.nimble) · [Website](https://tulayang.github.io/asyncdocker.html)
 

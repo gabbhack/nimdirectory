@@ -2,7 +2,7 @@
 
 > threadsafe memory pool
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sharedmempool.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sharedmempool.html)
 
 [Repository](https://github.com/mikra01/sharedmempool) · [Manifest](https://github.com/mikra01/sharedmempool/blob/HEAD/sharedmempool.nimble)
 

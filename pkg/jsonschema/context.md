@@ -2,7 +2,7 @@
 
 > JSON schema validation and creation.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/jsonschema.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/jsonschema.html)
 
 [Repository](https://github.com/PMunch/jsonschema) · [Manifest](https://github.com/PMunch/jsonschema/blob/HEAD/jsonschema.nimble)
 

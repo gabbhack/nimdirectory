@@ -2,7 +2,7 @@
 
 > Strip metadata tags from audio, image, raw and video files (WAV, JPEG, PNG, GIF, WebP, TIFF RAW, CR3, HEIC, MP4/MOV, AVI, MKV)
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/striptease.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/striptease.html)
 
 [Repository](https://github.com/openpeeps/striptease) · [Manifest](https://github.com/openpeeps/striptease/blob/HEAD/striptease.nimble)
 

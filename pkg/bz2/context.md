@@ -2,7 +2,7 @@
 
 > Nim module for the bzip2 compression format.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/bz2.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/bz2.html)
 
 [Repository](https://codeberg.org/Yepoleb/nim-bz2)
 
@@ -37,7 +37,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [bz2](https://nimble.eu.org/pkg/bz2.md) | Selected | — | — | MIT | — | 0
-[archive](https://nimble.eu.org/pkg/archive.md) | #bzip2 | — | >= 2.2.10 | MIT | 2026-12-23 | 5
+[archive](https://nimble.eu.org/pkg/archive.md) | #bzip2 | — | >= 2.2.10 | MIT | 2026-12-23 | 4
 [snappy](https://nimble.eu.org/pkg/snappy.md) | #compression | — | >= 1.6.0 | MIT | 2026-10-27 | 3
 [zxc](https://nimble.eu.org/pkg/zxc.md) | #compression | — | >= 2.0.0 | MIT | 2026-07-07 | 0
 

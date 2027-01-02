@@ -2,7 +2,7 @@
 
 > Simple linear algebra for nim. Js too.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/snail.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/snail.html)
 
 [Repository](https://github.com/stisa/snail) · [Manifest](https://github.com/stisa/snail/blob/HEAD/snail.nimble) · [Website](https://stisa.space/snail/)
 

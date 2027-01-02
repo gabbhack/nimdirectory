@@ -2,7 +2,7 @@
 
 > untitled shell history application
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/usha.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/usha.html)
 
 [Repository](https://github.com/subsetpark/untitled-shell-history-application) · [Manifest](https://github.com/subsetpark/untitled-shell-history-application/blob/HEAD/usha.nimble)
 

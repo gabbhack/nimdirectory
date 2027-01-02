@@ -2,7 +2,7 @@
 
 > A Nim source only UUID generator
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nuuid.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nuuid.html)
 
 [Repository](https://github.com/yglukhov/nim-only-uuid) · [Manifest](https://github.com/yglukhov/nim-only-uuid/blob/HEAD/nuuid.nimble)
 

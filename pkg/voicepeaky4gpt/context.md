@@ -2,7 +2,7 @@
 
 > Voicepeak Server With GPT
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/voicepeaky4gpt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/voicepeaky4gpt.html)
 
 [Repository](https://github.com/solaoi/voicepeaky4gpt) · [Manifest](https://github.com/solaoi/voicepeaky4gpt/blob/HEAD/voicepeaky4gpt.nimble)
 

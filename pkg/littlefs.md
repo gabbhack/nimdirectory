@@ -2,7 +2,7 @@
 
 > API and bindings for littlefs. Includes a fuse implementation.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/littlefs.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/littlefs.html)
 
 [Repository](https://github.com/Graveflo/nim-littlefs) · [Manifest](https://github.com/Graveflo/nim-littlefs/blob/HEAD/littlefs.nimble)
 

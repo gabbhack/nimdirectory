@@ -2,7 +2,7 @@
 
 > Automatically send invitations regarding planned Zoom meetings.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/zoominvitr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/zoominvitr.html)
 
 [Repository](https://github.com/theAkito/zoominvitr) · [Manifest](https://github.com/theAkito/zoominvitr/blob/HEAD/zoominvitr.nimble)
 

@@ -2,7 +2,7 @@
 
 > Zero-cost typed SIMD operations for Nim using familiar math operators (\`+\`, \`-\`, \`\*\`, \`/\`, etc.) that compile directly to AVX2 instructions.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/mmops.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/mmops.html)
 
 [Repository](https://github.com/capocasa/mmops) · [Manifest](https://github.com/capocasa/mmops/blob/HEAD/mmops.nimble)
 

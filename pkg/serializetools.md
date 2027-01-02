@@ -2,7 +2,7 @@
 
 > Support for serialization of objects
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/serializetools.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/serializetools.html)
 
 [Repository](https://github.com/JeffersonLab/serializetools) · [Manifest](https://github.com/JeffersonLab/serializetools/blob/HEAD/serializetools.nimble)
 

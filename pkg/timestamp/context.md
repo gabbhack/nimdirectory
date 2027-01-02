@@ -2,7 +2,7 @@
 
 > An alternative time library
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/timestamp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/timestamp.html)
 
 [Repository](https://github.com/jackhftang/timestamp.nim) · [Manifest](https://github.com/jackhftang/timestamp.nim/blob/HEAD/timestamp.nimble) · [External documentation](https://jackhftang.github.io/timestamp.nim/)
 

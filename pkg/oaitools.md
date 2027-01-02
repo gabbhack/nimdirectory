@@ -2,7 +2,7 @@
 
 > A high-level OAI-PMH library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/oaitools.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/oaitools.html)
 
 [Repository](https://github.com/markpbaggett/oaitools.nim) · [Manifest](https://github.com/markpbaggett/oaitools.nim/blob/HEAD/oaitools.nimble) · [External documentation](https://markpbaggett.github.io/oaitools.nim/)
 

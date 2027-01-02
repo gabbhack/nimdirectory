@@ -2,7 +2,7 @@
 
 > Control AnyBar instances with Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/anybar.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/anybar.html)
 
 [Repository](https://github.com/ba0f3/anybar.nim) · [Manifest](https://github.com/ba0f3/anybar.nim/blob/HEAD/anybar.nimble)
 

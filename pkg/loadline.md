@@ -2,7 +2,7 @@
 
 > Cross-platform system monitor: Nim + native web view (\~1 MB binary), with TUI and Prometheus modes
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/loadline.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/loadline.html)
 
 [Repository](https://github.com/mrichman/loadline) · [Manifest](https://github.com/mrichman/loadline/blob/HEAD/loadline.nimble)
 
@@ -18,7 +18,7 @@ Nimble: `nimble install loadline` · Atlas: `atlas use loadline`
 - Development manifest: 1.0.0
 - Requires Nim: >= 2.2.0
 - Last commit date: 2026-12-27
-- Stars: 7
+- Stars: 8
 - Documentation: unavailable
 
 Tags: [app](https://nimble.eu.org/categories/app.md), [desktop](https://nimble.eu.org/categories/desktop.md), [system-monitor](https://nimble.eu.org/categories/system-monitor.md), [webview](https://nimble.eu.org/categories/webview.md), [tui](https://nimble.eu.org/categories/tui.md), [prometheus](https://nimble.eu.org/categories/prometheus.md)

@@ -2,7 +2,7 @@
 
 > pgvector support for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/pgvector.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/pgvector.html)
 
 [Repository](https://github.com/pgvector/pgvector-nim) · [Manifest](https://github.com/pgvector/pgvector-nim/blob/HEAD/pgvector.nimble)
 

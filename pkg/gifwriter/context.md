@@ -2,7 +2,7 @@
 
 > Animated GIF writing library based on jo\_gif
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/gifwriter.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/gifwriter.html)
 
 [Repository](https://github.com/rxi/gifwriter) · [Manifest](https://github.com/rxi/gifwriter/blob/HEAD/gifwriter.nimble)
 

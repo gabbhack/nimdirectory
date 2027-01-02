@@ -2,7 +2,7 @@
 
 > A Discord Bot & REST Library.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/dimscord.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/dimscord.html)
 
 [Repository](https://github.com/krisppurg/dimscord) · [Manifest](https://github.com/krisppurg/dimscord/blob/HEAD/dimscord.nimble)
 

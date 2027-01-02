@@ -1,6 +1,6 @@
 # library packages
 
-651 packages · 71 active GitHub repositories in 90 days · 2027-01-01 UTC
+651 packages · 72 active GitHub repositories in 90 days · 2027-01-02 UTC
 
 A declared compiler requirement is not evidence that a package builds or passes tests.
 
@@ -87,7 +87,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [anonimongo](https://nimble.eu.org/pkg/anonimongo.md): ANOther pure NIm MONGO driver. · Nim >= 1.6.12
 - [hashtree\_abi](https://nimble.eu.org/pkg/hashtree_abi.md): Low-level ABI package for hashtree, a SHA256 implementation specialized for merkle trees and 64-byte chunks · stable v0.2.6 · Nim >= 1.6.0
 - [units](https://nimble.eu.org/pkg/units.md): Statically-typed quantity units. · Nim >= 0.17.2
-- [glfw](https://nimble.eu.org/pkg/glfw.md): A high-level GLFW 3 wrapper · Nim >= 2.0.8
+- [glfw](https://nimble.eu.org/pkg/glfw.md): A high-level GLFW 3 wrapper · stable v3.5.1.0 · Nim >= 2.0.8
 - [mike](https://nimble.eu.org/pkg/mike.md): A very simple micro web framework · Nim >= 2.2.4
 - [syscall](https://nimble.eu.org/pkg/syscall.md): Raw system calls for Nim · Nim >= 0.10.3
 - [adix](https://nimble.eu.org/pkg/adix.md): An Adaptive Index Library For Nim · stable 0.7.9 · Nim >= 2.0.0
@@ -402,7 +402,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [luhny](https://nimble.eu.org/pkg/luhny.md): Luhn's Algorithm implementation in Nim · Nim >= 0.17.2
 - [moduleinit](https://nimble.eu.org/pkg/moduleinit.md): Nim module/thread initialisation ordering library · Nim >= 0.18.0
 - [mongrel2](https://nimble.eu.org/pkg/mongrel2.md): Handler framework for the Mongrel2 web server. · Nim >= 1.4.0
-- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.1 · Nim >= 2.4.0
+- [narry](https://nimble.eu.org/pkg/narry.md): An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values (Nimony) · stable v0.3.2 · Nim >= 2.4.0
 - [networkutils](https://nimble.eu.org/pkg/networkutils.md): Various networking utils · Nim >= 2.0
 - [nimgeos](https://nimble.eu.org/pkg/nimgeos.md): Nim wrapper for the GEOS geometry engine (\`libgeos\_c\`). · stable v1.0.0 · Nim >= 2.0.0
 - [nimosc](https://nimble.eu.org/pkg/nimosc.md): A wrapper around liblo for the Open Sound Control (OSC) protocol · Nim >= 1.0

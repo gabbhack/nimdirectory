@@ -2,7 +2,7 @@
 
 > Small library for working with vectors
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/prettyvec.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/prettyvec.html)
 
 [Repository](https://github.com/prettybauble/prettyvec) · [Manifest](https://github.com/prettybauble/prettyvec/blob/HEAD/prettyvec.nimble)
 

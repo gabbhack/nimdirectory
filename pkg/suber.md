@@ -2,7 +2,7 @@
 
 > Pub/Sub engine
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/suber.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/suber.html)
 
 **Archived repository.**
 

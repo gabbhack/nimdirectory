@@ -2,7 +2,7 @@
 
 > One Time Password library for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/otp.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/otp.html)
 
 [Repository](https://github.com/OpenSystemsLab/otp.nim) · [Manifest](https://github.com/OpenSystemsLab/otp.nim/blob/HEAD/otp.nimble)
 

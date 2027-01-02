@@ -2,7 +2,7 @@
 
 > A wrapper for SQLite
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/sqlite3_abi.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/sqlite3_abi.html)
 
 [Repository](https://github.com/arnetheduck/nim-sqlite3-abi) · [Manifest](https://github.com/arnetheduck/nim-sqlite3-abi/blob/HEAD/sqlite3_abi.nimble)
 

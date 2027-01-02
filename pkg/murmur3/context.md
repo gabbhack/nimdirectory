@@ -2,7 +2,7 @@
 
 > A simple MurmurHash3 wrapper for Nim
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/murmur3.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/murmur3.html)
 
 [Repository](https://github.com/boydgreenfield/nimrod-murmur) · [Manifest](https://github.com/boydgreenfield/nimrod-murmur/blob/HEAD/murmur3.nimble)
 

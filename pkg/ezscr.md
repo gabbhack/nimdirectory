@@ -2,7 +2,7 @@
 
 > Portable and easy Nimscript runner. Nim compiler not needed
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/ezscr.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/ezscr.html)
 
 [Repository](https://github.com/thisago/ezscr) · [Manifest](https://github.com/thisago/ezscr/blob/HEAD/ezscr.nimble)
 

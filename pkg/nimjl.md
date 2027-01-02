@@ -2,7 +2,7 @@
 
 > Nim Julia bridge
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nimjl.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nimjl.html)
 
 [Repository](https://github.com/SciNim/nimjl) · [Manifest](https://github.com/SciNim/nimjl/blob/HEAD/nimjl.nimble)
 

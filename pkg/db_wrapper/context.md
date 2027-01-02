@@ -2,7 +2,7 @@
 
 > this libraly able to use database/sql of Go
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/db_wrapper.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/db_wrapper.html)
 
 **Archived repository.**
 
@@ -46,7 +46,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [db\_wrapper](https://nimble.eu.org/pkg/db_wrapper.md) | Selected | — | >= 1.0.0 | MIT | 2021-05-25 | 0
-[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #database | — | >= 1.7.3 | MIT | 2026-02-11 | 23
+[db\_connector](https://nimble.eu.org/pkg/db_connector.md) | #database | — | >= 1.7.3 | MIT | 2026-02-11 | 22
 [LimDB](https://nimble.eu.org/pkg/LimDB.md) | #database | — | >= 0.20.0 | MIT | 2026-02-11 | 2
 [nimyottadb](https://nimble.eu.org/pkg/nimyottadb.md) | #database | v0.5.4 | >= 2.2.4 | MIT | 2026-12-26 | 0
 

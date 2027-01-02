@@ -2,7 +2,7 @@
 
 > Implementation of KYBER in NIM
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/nim_kyber.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/nim_kyber.html)
 
 [Repository](https://github.com/roger-padrell/nim-kyber) · [Website](https://roger-padrell.github.io/nim-kyber/)
 

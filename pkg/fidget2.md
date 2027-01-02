@@ -2,7 +2,7 @@
 
 > Cross platform UI, with Figma API and OpenGL backend.
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/fidget2.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/fidget2.html)
 
 [Repository](https://github.com/treeform/fidget2) · [Manifest](https://github.com/treeform/fidget2/blob/HEAD/fidget2.nimble)
 

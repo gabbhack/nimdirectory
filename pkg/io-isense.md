@@ -2,7 +2,7 @@
 
 > Obsolete - please use isense instead!
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/io-isense.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/io-isense.html)
 
 [Repository](https://github.com/nimious/isense) · [Manifest](https://github.com/nimious/isense/blob/HEAD/isense.nimble) · [Website](https://github.com/nimious/io-isense)
 

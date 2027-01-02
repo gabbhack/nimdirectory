@@ -2,7 +2,7 @@
 
 > Feature-rich readline replacement
 
-Nim Directory · 2027-01-01 UTC · [Package page](https://nimble.eu.org/pkg/prompt.html)
+Nim Directory · 2027-01-02 UTC · [Package page](https://nimble.eu.org/pkg/prompt.html)
 
 [Repository](https://github.com/surf1nb1rd/nim-prompt) · [Manifest](https://github.com/surf1nb1rd/nim-prompt/blob/HEAD/prompt.nimble)
 
